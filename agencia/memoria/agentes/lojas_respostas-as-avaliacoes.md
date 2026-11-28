@@ -178,3 +178,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - **Próximo degrau:** Analista (100 XP); tenho 50, faltam 50.
 - **Conquista:** Dez aceitas seguidas.
 - **Item:** café Jacu Bird (C$ 24).
+
+## 2026-11-28 13:20
+- fiz: atualizei as avaliações (coleta 16:15Z): 6 da App Store, todas já respondidas na loja; nenhuma nova sem resposta, nada a escrever nem publicar.
+- aprendi: o clone veio em HEAD solto; `git checkout -B main origin/main` resolveu. A avaliação 00000196-...-726a-cc73 está respondida na loja mas fora de respostas.json (resposta é a mesma do id -7127, de mesmo texto); sem ação.
+- recebi: —
+- pendente: rascunho 1★ ec124592 segue aguardando OK do Léo (já avisado, não reavisar).
