@@ -73,3 +73,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 28/11; 5 assuntos novos encaminhados (Stark x3, Cardone, Bezos), 2 rascunhos prontos. Correspondência do Briefing atualizada no repositório privado (detalhes só lá).
 - aprendi: 2 de 3 pedidos de "incluir modelo" eram de motos que já estão no app; virou extra com prova pro Stark (busca no cadastro). Lembretes repetidos do mesmo PIX da dLocal e falha recorrente do aviso no WhatsApp não contam como e-mail novo.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); Kavoo vence 01/12.
+
+## 2026-11-29 08:00
+- fiz: resumo da caixa de 29/11; 2 assuntos novos encaminhados ao Stark (pedido de modelo que já existe no app, rascunho pronto; Codemagic com mais de 80% dos minutos grátis usados). Correspondência do Briefing atualizada no repositório privado. 2 extras (lacuna CG 125 carburada 1987 a 2015; busca tolerante a erro de digitação).
+- aprendi: pedido respondido pelo Léo na própria caixa não entra como novo. O catálogo de CG 125 pula de 1986 pra 2016.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); Kavoo vence 01/12; Spedy alerta 30/11.
