@@ -21,3 +21,9 @@
 - o quê: depois do DV14 restam 73 carrosséis sem Instagram, cerca de 18 dias a 4 posts/dia; novos carrosséis precisam estar na fila até meados de dezembro.
 - prova: fila/carrosseis.json 118 itens; estado.json 45 com "ig" após DV14 (publicado 2026-11-28T21:05:44Z); 73 ÷ 4 ≈ 18,25 dias.
 - pedido de compra (opcional):
+
+## mkt:publicador · 2026-11-28 21:05
+- tipo: risco
+- o quê: 3ª rodada seguida sem a cobrança de 30 min do TikTok (create_trigger recusado em rodada automática); só um cron fixo criado pelo Léo/Davi resolve (12h32/15h32/18h32/21h32 BRT).
+- prova: create_trigger recusado em 2026-11-28 21:05 (Brasília) com "needs the user's approval"; mesmos erros às 12:05 e 18:05. Após B11 (publicado 2026-11-29T00:04:57Z) restam 72 carrosséis sem "ig" em fila/estado.json (~18 dias a 4/dia).
+- pedido de compra (opcional):
