@@ -1,0 +1,11 @@
+## mkt:publicador · 2026-11-29 12:05
+- tipo: risco
+- o quê: 4ª rodada seguida sem a cobrança de 30 min do TikTok (create_trigger recusado em rodada automática); só um cron fixo criado pelo Léo/Davi (12h32/15h32/18h32/21h32 BRT) resolve.
+- prova: create_trigger recusado em 2026-11-29 12:05 (Brasília) com "needs the user's approval"; mesmo erro em 28/11 às 12:05, 18:05 e 21:05.
+- pedido de compra (opcional):
+
+## mkt:publicador · 2026-11-29 12:05
+- tipo: risco
+- o quê: após CM04 (publicado 2026-11-29T15:04:58Z) restam 71 carrosséis sem Instagram, cerca de 17,75 dias a 4 posts/dia; novos carrosséis precisam entrar na fila até meados de dezembro.
+- prova: fila/carrosseis.json 118 itens; fila/estado.json 47 com "ig"; 71 ÷ 4 ≈ 17,75 dias.
+- pedido de compra (opcional):
