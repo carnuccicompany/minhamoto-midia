@@ -1,0 +1,27 @@
+# CLAUDE.md: instruções pra qualquer sessão do Claude (Claude Code ou chat) neste repositório
+
+Repositório da agência Carnucci (Léo e Davi). Aqui ficam as regras, os playbooks e a memória dos agentes de marketing do **MinhaMoto** (app) e dos **Corretores** (infoproduto da Ana Paula). **Repositório público:** nada de credenciais, IDs sensíveis, dados de usuários, vídeos, PDFs ou números de venda da Ana Paula.
+
+## Ler primeiro, conforme o trabalho
+- **Qualquer trabalho:** `agencia/memoria/decisoes.md` (decisões e correções do Léo; vale a mais nova) e `agencia/estudio/ERROS-QUE-NAO-SE-REPETEM.md`.
+- **Criativo, vídeo, carrossel, story ou post:** `agencia/estudio/ESTUDIO.md`, depois o DESIGN do produto:
+  - MinhaMoto: `agencia/DESIGN-MINHAMOTO.md`
+  - Corretores: `agencia/DESIGN-CORRETORES.md` e `agencia/estudio/PLAYBOOK-CRIATIVO-SOBRE-PRONTO.md`
+- **Aprendizado de vídeos que o Léo mandou:** `agencia/estudio/APRENDIZADO-VIDEOS.md`.
+- **Contexto do negócio:** `agencia/conhecimento/` (empresa, produto, cliente, concorrentes, marca, regras, números).
+
+## Regras fixas do Léo (valem pra todas as sessões)
+- **Uma peça por vez.** Mostrar parte por parte e só seguir com o OK dele; a aprovada vira referência da próxima.
+- **Zero erro de edição.** Revisão crítica antes de entregar. Nunca cortar no meio da fala.
+- **Nome de criativo aprovado feito pelo Claude:** `K<n> - <produto> - <nome>`, numeração corrida.
+- **Toda correção do Léo vira regra escrita** no arquivo certo (DESIGN do produto ou `decisoes.md`). A regra antiga fica riscada.
+- **Anúncios:** campanhas sobem só pela conta da Ana Paula (Dolphin), nunca pelo perfil do Léo. Nunca mover dinheiro, pôr saldo ou digitar senha/código.
+- **Números "de hoje":** só o dia de hoje, filtrado em "Hoje" em todas as ferramentas.
+- **Pasta de documentos do PC do Léo:** só leitura. Peça aprovada só vai pro PC com o OK dele.
+
+## Manter este repositório como memória compartilhada (regra de 29/11)
+Tudo o que o Léo ou o Davi disserem em qualquer chat e for útil pro Claude Code (MinhaMoto, Corretores ou só do Claude Code), e tudo o que o Claude achar bom pro próprio aprendizado, vai pra cá e recebe push, sem precisar pedir. Assim todas as conversas e o Claude Code trabalham com a mesma informação.
+- Decisão ou correção: `agencia/memoria/decisoes.md`.
+- Regra de conteúdo: DESIGN do produto.
+- Método aprendido: playbook em `agencia/estudio/`.
+- Git: `git pull --rebase` antes de commitar; nunca force-push nem stash.
