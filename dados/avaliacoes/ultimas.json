@@ -1,10 +1,21 @@
 {
- "coletado_em": "2026-11-28T16:15:39.077648Z",
+ "coletado_em": "2026-11-29T16:15:44.887871Z",
  "status": {
-  "google_play": "ok (0 avaliações)",
+  "google_play": "ok (1 avaliações)",
   "app_store": "ok (5 avaliações)"
  },
  "avaliacoes": [
+  {
+   "loja": "google_play",
+   "id": "9cf8bcc9-6483-466e-a3ac-1d0e7ab1f5b0",
+   "nota": 1,
+   "texto": "Não conecta após o login",
+   "data": "2026-11-29T12:20:43Z",
+   "versao_app": null,
+   "aparelho": "vienna (motorola edge 50 neo)",
+   "respondida": false,
+   "resposta_atual": null
+  },
   {
    "loja": "app_store",
    "id": "00000196-3b7b-1103-726a-cc7300000000",
