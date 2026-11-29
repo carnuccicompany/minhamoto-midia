@@ -184,3 +184,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: o clone veio em HEAD solto; `git checkout -B main origin/main` resolveu. A avaliação 00000196-...-726a-cc73 está respondida na loja mas fora de respostas.json (resposta é a mesma do id -7127, de mesmo texto); sem ação.
 - recebi: —
 - pendente: rascunho 1★ ec124592 segue aguardando OK do Léo (já avisado, não reavisar).
+
+## 2026-11-29 16:25
+- fiz: coleta 29/11 16:15Z (Play 1, App Store 5). Nova: Play 1★ 9cf8bcc9 "Não conecta após o login" → rascunho em respostas.json, aguarda OK do Léo. App Store: 5 já respondidas. 1 extra (login recorrente no Play).
+- aprendi: o clone veio divergente; `git reset --hard origin/main` resolveu. respostas.json usa indent de 1 espaço.
+- recebi: —
+- pendente: OK do Léo nos rascunhos ec124592 (já avisado) e 9cf8bcc9 (avisado nesta rodada).
