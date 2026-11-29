@@ -119,6 +119,14 @@
    "avaliacao": "app não funciona, baixei, consegui logar e da falha ao sincronizar.",
    "resposta": "Sentimos muito pelo transtorno! Você conseguiu entrar, mas a sincronização falhou, e isso não deveria acontecer. Escreva para suporte@carnucci.com com o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
    "status": "rascunho"
+  },
+  {
+   "loja": "google_play",
+   "id": "9cf8bcc9-6483-466e-a3ac-1d0e7ab1f5b0",
+   "nota": 1,
+   "avaliacao": "Não conecta após o login",
+   "resposta": "Sentimos muito pelo transtorno! O app não conectar depois do login não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
+   "status": "rascunho"
   }
  ]
 }
