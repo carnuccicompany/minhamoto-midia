@@ -18,6 +18,6 @@
 
 ## mkt:publicador · 2026-11-29 18:08
 - tipo: melhoria
-- o quê: A17 saiu às 18:04Z (15h BRT) e o 18h BRT ainda não rodou; a cobrança de 30 min do TikTok segue bloqueada (create_trigger recusado de novo às 18:06Z). Criar 4 tarefas recorrentes fixas (12h32/15h32/18h32/21h32 BRT) com a mensagem pronta tiraria o bloqueio de vez.
+- o quê: A17 saiu às 21:04Z (18h BRT); a cobrança de 30 min do TikTok segue bloqueada (create_trigger recusado de novo às 18:06Z). Criar 4 tarefas recorrentes fixas (12h32/15h32/18h32/21h32 BRT) com a mensagem pronta tiraria o bloqueio de vez.
 - prova: erro "needs the user's approval" em 2026-11-29 21:06Z; restam 69 carrosséis sem "ig" em fila/estado.json (~17 dias a 4/dia).
 - pedido de compra (opcional):
