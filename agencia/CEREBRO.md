@@ -35,4 +35,4 @@
 2. **Decisão nova do Léo ou do Davi** vai pro `decisoes.md` com data, e a linha do assunto na seção 1 deste arquivo é atualizada.
 3. **Ideia que surgiu numa conversa** (oferta, criativo, produto) vai pro arquivo do assunto, marcada como ideia, com data e quem teve.
 4. **Número** vai pro `carnucci-dados`, nunca pra cá.
-5. **Toda noite o Arquivista** (tarefa agendada) confere o que mudou no dia, atualiza a seção 1 e avisa o Léo só se achar contradição ou ponta solta.
+5. **Toda noite o Arquivista** (tarefa agendada "MM: Arquivista", aguardando o OK do Léo pra ser criada) confere o que mudou no dia, atualiza a seção 1 e avisa o Léo só se achar contradição ou ponta solta.
