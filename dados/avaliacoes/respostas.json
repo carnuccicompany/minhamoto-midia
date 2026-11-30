@@ -127,6 +127,31 @@
    "avaliacao": "Não conecta após o login",
    "resposta": "Sentimos muito pelo transtorno! O app não conectar depois do login não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
    "status": "rascunho"
+  },
+  {
+   "loja": "google_play",
+   "id": "f99c85f9-f057-498e-8ff5-b65f55ccf99c",
+   "nota": 5,
+   "avaliacao": "O app é bem bacana, tem muitas funcionalidades legais e te dá uma noção legal de quando trocar e fazer ajustes nos componentes da moto. eu acho que você deveria ter pelo menos uma opção de comprar o APP em vez de apenas fazer uma assinatura. mas em geral é um app bom e prático",
+   "resposta": "Obrigado pela avaliação! Ficamos felizes em saber que o MinhaMoto ajuda você a saber a hora de trocar e ajustar os componentes da moto. Sua sugestão de compra única foi encaminhada ao nosso time e entrou na lista de melhorias. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+   "status": "aprovada",
+   "aprovada_por": "modo automático 4–5★ (rotina 30/11)"
+  },
+  {
+   "loja": "google_play",
+   "id": "0a2d444d-0637-4c11-a0df-6f4e572d429e",
+   "nota": 1,
+   "avaliacao": "Não esta acessando após o cadastro. Lamento informar, o app após o cadastro simplesmente não consegue acessar.",
+   "resposta": "Sentimos muito pelo transtorno! Não conseguir acessar o app depois do cadastro não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
+   "status": "rascunho"
+  },
+  {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-74fd-7fc000000000",
+   "nota": 3,
+   "avaliacao": "Mais está travando quando vou mudar as manutenção fica carregando infinitamente",
+   "resposta": "Obrigado pelo retorno! Sentimos muito que a edição das manutenções fique carregando sem parar, isso não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu iPhone para ajudarmos você. — Equipe MinhaMoto",
+   "status": "rascunho"
   }
  ]
 }
