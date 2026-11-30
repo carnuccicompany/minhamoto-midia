@@ -125,3 +125,4 @@ Formato: data · decisão · contexto. Mais recente em cima. Repositório públi
 - 30/11 (Léo): Corretores é UM produto só. K1, K2... são só nomes dos criativos dele; ao falar de números, saldo ou status, tratar sempre como uma coisa só ("Corretores"), nunca "Corretores e o K-1".
 - 30/11 (Léo): autorizou e foi criada a tarefa noturna "MM: Arquivista" (22h47), que atualiza o CEREBRO.md e só notifica se achar contradição ou ponta solta.
 - 30/11 (Léo): ele sempre liga o notebook com o Claude e o Chrome abertos. Sempre que o Claude precisar de login, permissão ou clique dele em alguma ferramenta, já deixa a página aberta no Chrome, no ponto certo, antes de pedir. Ele só faz a parte dele.
+- 30/11 (Léo): hoje (30/11) as duas contas ficam sem saldo de propósito (CA 01 Corretores e CA MinhaMoto). Não cobrar saldo hoje; voltar a lembrar a partir de 01/12.
