@@ -78,3 +78,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 29/11; 2 assuntos novos encaminhados ao Stark (pedido de modelo que já existe no app, rascunho pronto; Codemagic com mais de 80% dos minutos grátis usados). Correspondência do Briefing atualizada no repositório privado. 2 extras (lacuna CG 125 carburada 1987 a 2015; busca tolerante a erro de digitação).
 - aprendi: pedido respondido pelo Léo na própria caixa não entra como novo. O catálogo de CG 125 pula de 1986 pra 2016.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); Kavoo vence 01/12; Spedy alerta 30/11.
+
+## 2026-11-30 07:55
+- fiz: resumo da caixa de 30/11; 7 assuntos novos (6 pro Stark, 1 pro Turing), 6 rascunhos prontos. Correspondência do Briefing atualizada no repositório privado. 3 extras (cliente que não entra no app no Android; apelidos na busca do cadastro; confirmação de envio no formulário).
+- aprendi: no catálogo, Titan, Fan e Start 160 ficam dentro de "CG 160"; cliente procura pelo nome popular. Pedido duplicado do mesmo cliente vira um item só.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); Kavoo vence 01/12; verificação do perfil de comerciante do Google até 24/12.
