@@ -1,0 +1,28 @@
+{
+  "id": "D-20261130-master-2",
+  "de": "master",
+  "para": "dados",
+  "copia": [
+    "master",
+    "produto",
+    "trafego"
+  ],
+  "titulo": "Prioridade 2: mostrar onde o instalador do anúncio morre entre o cadastro e o pagamento, por plataforma, em %",
+  "por_que": "Em 28/11 a Meta trouxe instalações e cerca de 90% delas cadastraram (AppsFlyer, iOS e Android), mas o app ainda não registrou assinante pago novo. Cerca de 3 em cada 4 instalações de anúncio de 28/11 vieram do Android, que tem o bug de sincronização aberto (F-005). Também há 5 testes ativos no RevenueCat num app sem teste grátis e 3 semanas de notas fiscais rejeitadas, cobradas no fechamento de 27/11 para hoje (30/11).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-2.md, só em %: (1) funil instalação → cadastro → paywall visto → pago por plataforma para 28 a 30/11, marcando o que não tem evento (Funil visível, pergunta B do pacote do Davi); (2) explicação de 'testes ativos' no RevenueCat sem teste grátis (conferir produto e oferta); (3) causa das notas fiscais rejeitadas (ou 'sem acesso' com o que falta). Sem R$ nem absoluto.",
+  "prioridade": "P1",
+  "prazo": "2026-12-02T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-11-30T09:10:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T09:10:00-03:00",
+      "quem": "master",
+      "o_que": "criou (plano da semana 30/11)"
+    }
+  ],
+  "atualizada_em": "2026-11-30T09:10:00-03:00"
+}

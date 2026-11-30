@@ -1,0 +1,28 @@
+{
+  "id": "D-20261130-master-3",
+  "de": "master",
+  "para": "cardone",
+  "copia": [
+    "master",
+    "cria",
+    "trafego"
+  ],
+  "titulo": "Prioridade 3 e cobrança: Corretores com custo por venda de volta ao teto e o cliente do Mapa Visual atendido",
+  "por_que": "Fechamento de 27/11: Corretores com custo por venda acima do teto em ~35% e ROAS abaixo de 1. Em 28/11 os criativos K-2 a K-6 tiveram custo por venda ~40% abaixo do teto (1 dia, poucas vendas: pista, não prova; carnucci-dados, meta_ads de 28/11). A cobrança de 27/11 pedia que o cliente que escreveu em 25/11 sem receber o Mapa Visual fosse atendido até 30/11; não há prova no repositório. Produto pago sem entrega é erro que o Léo veria.",
+  "pronto_quando": "(1) Até 30/11 23h: prova do atendimento ao cliente do Mapa Visual (rascunho de resposta no Gmail para o Léo aprovar, sem enviar, e o que foi conferido na Kavoo). (2) Até 04/12 12h: arquivo agencia/demandas/entregas/D-20261130-master-3.md com o custo por venda dos criativos K-2 a K-6 e do primeiro dos 3 estilos novos (Historinha, Quiz, Split-screen), em % do teto, e a regra para cortar ou manter. Sem R$, sem prometer renda, sem a palavra 'reembolso' até o Léo confirmar a Kavoo.",
+  "prioridade": "P1",
+  "prazo": "2026-12-04T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-11-30T09:10:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T09:10:00-03:00",
+      "quem": "master",
+      "o_que": "criou (plano da semana 30/11)"
+    }
+  ],
+  "atualizada_em": "2026-11-30T09:10:00-03:00"
+}

@@ -10,12 +10,12 @@
   "por_que": "O Léo decidiu em 26/11 (decisoes.md) que o MinhaMoto começa com tráfego pra landing e loja, otimizando IC (clique pra loja). Hipótese minha: landing com o modelo no título converte clique em IC mais que a genérica. O que já está provado: CG 160 no catálogo com tabela oficial em 21 perfis, 2016 a 2026, código 1.0.1 de 17/11 (agencia/demandas/entregas/D-20261124-mercado-1.md); a CG 160 lidera a parcial de novembro (car.blog.br, 19/11, citando Fenabrave). Sem texto aprovado, a variante não existe e não há o que medir.",
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-mercado-1.md com: 1 título (até 8 palavras), 1 subtítulo, 3 tópicos, cada um com o fato e a fonte (arquivo e linha ou link). Sem 'grátis', 'teste', 'X dias', 'por mês', 'vitalício', preço e 'qualquer moto'; sem afirmar nada do app da Honda. Para o Shelby revisar a promessa antes de qualquer uso; nada vai ao ar.",
   "prioridade": "P2",
-  "prazo": "2026-11-29T12:00:00-03:00",
+  "prazo": "2026-12-04T12:00:00-03:00",
   "status": "em_andamento",
   "criada_em": "2026-11-26T12:00:00-03:00",
   "fio": "F-002",
   "entrega": null,
-  "cobrancas": 0,
+  "cobrancas": 1,
   "historico": [
     {
       "quando": "2026-11-26T12:00:00-03:00",
@@ -26,7 +26,17 @@
       "quando": "2026-11-26T21:30:00-03:00",
       "quem": "cria",
       "o_que": "aceitei; texto em 28/11 12h, só fato provado (Biz 125, sem Honda app, sem preço); nada sobe sem sim do Léo e revisão do Shelby; anúncio segue sem modelo"
+    },
+    {
+      "quando": "2026-11-30T08:45-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 1: prazo vencido há 20 h; cobrado Walt Disney"
+    },
+    {
+      "quando": "2026-11-30T09:25:00-03:00",
+      "quem": "master",
+      "o_que": "prazo movido de 29/11 para 04/12: a variante da CG 160 é o 2º teste, só depois da 1ª leitura de 03/12 (plano da semana 30/11)."
     }
   ],
-  "atualizada_em": "2026-11-26T21:30:00-03:00"
+  "atualizada_em": "2026-11-30T09:25:00-03:00"
 }

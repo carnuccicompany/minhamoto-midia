@@ -1,13 +1,106 @@
 {
- "atualizado": "2026-11-30T01:20-03:00",
+ "atualizado": "2026-11-30T08:45-03:00",
  "resumo": {
-  "abertas": 17,
+  "abertas": 21,
   "atrasadas": 0,
-  "entregues": 15,
+  "entregues": 17,
   "aceitas": 73,
   "bloqueadas_lider": 24
  },
  "demandas": [
+  {
+   "id": "D-20261130-master-2",
+   "de": "master",
+   "para": "dados",
+   "copia": [
+    "master",
+    "produto",
+    "trafego"
+   ],
+   "titulo": "Prioridade 2: mostrar onde o instalador do anúncio morre entre o cadastro e o pagamento, por plataforma, em %",
+   "por_que": "Em 28/11 a Meta trouxe instalações e cerca de 90% delas cadastraram (AppsFlyer, iOS e Android), mas o app ainda não registrou assinante pago novo. Cerca de 3 em cada 4 instalações de anúncio de 28/11 vieram do Android, que tem o bug de sincronização aberto (F-005). Também há 5 testes ativos no RevenueCat num app sem teste grátis e 3 semanas de notas fiscais rejeitadas, cobradas no fechamento de 27/11 para hoje (30/11).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-2.md, só em %: (1) funil instalação → cadastro → paywall visto → pago por plataforma para 28 a 30/11, marcando o que não tem evento (Funil visível, pergunta B do pacote do Davi); (2) explicação de 'testes ativos' no RevenueCat sem teste grátis (conferir produto e oferta); (3) causa das notas fiscais rejeitadas (ou 'sem acesso' com o que falta). Sem R$ nem absoluto.",
+   "prioridade": "P1",
+   "prazo": "2026-12-02T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-11-30T09:10:00-03:00",
+   "fio": "F-001",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T09:10:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 30/11)"
+    }
+   ],
+   "atualizada_em": "2026-11-30T09:10:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261130-master-1",
+   "de": "master",
+   "para": "trafego",
+   "copia": [
+    "master",
+    "dados",
+    "cria"
+   ],
+   "titulo": "Prioridade 1: ler todo dia o custo por assinante pago do dia 1 (landing → loja) e cortar em % do teto",
+   "por_que": "Gargalo da semana: 0% da meta de assinantes pagos novos em 23 a 29/11. Os anúncios do MinhaMoto entraram em 28/11 (carnucci-dados, meta_ads e AppsFlyer de 28/11: o topo e o cadastro funcionam, falta o 1º pagante). Sem leitura diária de custo por assinante pago em % do teto, a empresa gasta sem aprender (decisoes.md 26/11: a régua é assinante pago, IC só dá volume).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-1.md com, para 30/11, 01/12, 02/12 e 03/12 (um bloco por dia, só %): custo por assinante pago em % do teto (ou 'sem pagante'), iOS e Android separados, e o corte ou manutenção de cada conjunto com a regra usada. Sem R$ nem número absoluto. Na 1ª leitura sem pagante em 72 h, dizer o que muda (criativo, destino ou paywall) em vez de só esperar. Nada de verba nova sem OK do Léo.",
+   "prioridade": "P1",
+   "prazo": "2026-12-04T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-11-30T09:10:00-03:00",
+   "fio": "F-008",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T09:10:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 30/11)"
+    }
+   ],
+   "atualizada_em": "2026-11-30T09:10:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261130-master-3",
+   "de": "master",
+   "para": "cardone",
+   "copia": [
+    "master",
+    "cria",
+    "trafego"
+   ],
+   "titulo": "Prioridade 3 e cobrança: Corretores com custo por venda de volta ao teto e o cliente do Mapa Visual atendido",
+   "por_que": "Fechamento de 27/11: Corretores com custo por venda acima do teto em ~35% e ROAS abaixo de 1. Em 28/11 os criativos K-2 a K-6 tiveram custo por venda ~40% abaixo do teto (1 dia, poucas vendas: pista, não prova; carnucci-dados, meta_ads de 28/11). A cobrança de 27/11 pedia que o cliente que escreveu em 25/11 sem receber o Mapa Visual fosse atendido até 30/11; não há prova no repositório. Produto pago sem entrega é erro que o Léo veria.",
+   "pronto_quando": "(1) Até 30/11 23h: prova do atendimento ao cliente do Mapa Visual (rascunho de resposta no Gmail para o Léo aprovar, sem enviar, e o que foi conferido na Kavoo). (2) Até 04/12 12h: arquivo agencia/demandas/entregas/D-20261130-master-3.md com o custo por venda dos criativos K-2 a K-6 e do primeiro dos 3 estilos novos (Historinha, Quiz, Split-screen), em % do teto, e a regra para cortar ou manter. Sem R$, sem prometer renda, sem a palavra 'reembolso' até o Léo confirmar a Kavoo.",
+   "prioridade": "P1",
+   "prazo": "2026-12-04T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-11-30T09:10:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T09:10:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 30/11)"
+    }
+   ],
+   "atualizada_em": "2026-11-30T09:10:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "cardone"
+  },
   {
    "id": "D-20261120-dados-2",
    "de": "dados",
@@ -350,76 +443,6 @@
    "_para_nome": "Jeff Bezos"
   },
   {
-   "id": "D-20261126-mercado-1",
-   "de": "mercado",
-   "para": "cria",
-   "copia": [
-    "master",
-    "trafego"
-   ],
-   "titulo": "Texto da variante de landing 'o plano da sua CG 160': título, subtítulo e 3 tópicos, só com fato provado",
-   "por_que": "O Léo decidiu em 26/11 (decisoes.md) que o MinhaMoto começa com tráfego pra landing e loja, otimizando IC (clique pra loja). Hipótese minha: landing com o modelo no título converte clique em IC mais que a genérica. O que já está provado: CG 160 no catálogo com tabela oficial em 21 perfis, 2016 a 2026, código 1.0.1 de 17/11 (agencia/demandas/entregas/D-20261124-mercado-1.md); a CG 160 lidera a parcial de novembro (car.blog.br, 19/11, citando Fenabrave). Sem texto aprovado, a variante não existe e não há o que medir.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-mercado-1.md com: 1 título (até 8 palavras), 1 subtítulo, 3 tópicos, cada um com o fato e a fonte (arquivo e linha ou link). Sem 'grátis', 'teste', 'X dias', 'por mês', 'vitalício', preço e 'qualquer moto'; sem afirmar nada do app da Honda. Para o Shelby revisar a promessa antes de qualquer uso; nada vai ao ar.",
-   "prioridade": "P2",
-   "prazo": "2026-11-29T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-11-26T12:00:00-03:00",
-   "fio": "F-002",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-26T12:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-11-26T21:30:00-03:00",
-     "quem": "cria",
-     "o_que": "aceitei; texto em 28/11 12h, só fato provado (Biz 125, sem Honda app, sem preço); nada sobe sem sim do Léo e revisão do Shelby; anúncio segue sem modelo"
-    }
-   ],
-   "atualizada_em": "2026-11-26T21:30:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Walt Disney"
-  },
-  {
-   "id": "D-20261126-trafego-5",
-   "de": "trafego",
-   "para": "cria",
-   "copia": [
-    "cria",
-    "trafego"
-   ],
-   "titulo": "Ficha de anúncio de A1 e B1 pra campanha de landing→loja: texto, título, formatos 9:16 e 4:5 e CR-ID, sem 'grátis', sem modelo de moto, sem ângulo de Android",
-   "por_que": "Os 2 anúncios vão sair no mesmo teste e hoje A1 e B1 diferem em mais de uma variável (r1 de 24/11 e F-004); sem ficha pronta e sem CR-ID no utm_content, a leitura por criativo não fecha e o custo por assinante por anúncio fica sem dono. Meta (guia de testes da casa, aulas/2026-11-25) pede ideias realmente diferentes por criativo, 9:16 e 4:5.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, para A1 e B1: texto principal (até 125 caracteres) e título (até 40), CTA, 9:16 e 4:5 conferidos, utm_content CR-<ângulo>-<nn>, a frase 'por R$19,90' sem 'por mês', e a lista do que mudou entre A1 e B1 (ângulo, gancho, pessoa, cena). Nada vai pro ar.",
-   "prioridade": "P2",
-   "prazo": "2026-11-29T18:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-11-26T19:30:00-03:00",
-   "fio": "F-004",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-26T19:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (Conselho 26/11, r1)"
-    },
-    {
-     "quando": "2026-11-26T21:30:00-03:00",
-     "quem": "cria",
-     "o_que": "aceitei; ficha de A1/B1 em 28/11 21h, como rascunho: nada vai ao ar sem o sim do Léo (cria-2)"
-    }
-   ],
-   "atualizada_em": "2026-11-26T21:30:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Walt Disney"
-  },
-  {
    "id": "D-20261126-mercado-3",
    "de": "mercado",
    "para": "mercado:radar-de-concorrentes",
@@ -535,6 +558,51 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "id": "D-20261126-trafego-5",
+   "de": "trafego",
+   "para": "cria",
+   "copia": [
+    "cria",
+    "trafego"
+   ],
+   "titulo": "Ficha de anúncio de A1 e B1 pra campanha de landing→loja: texto, título, formatos 9:16 e 4:5 e CR-ID, sem 'grátis', sem modelo de moto, sem ângulo de Android",
+   "por_que": "Os 2 anúncios vão sair no mesmo teste e hoje A1 e B1 diferem em mais de uma variável (r1 de 24/11 e F-004); sem ficha pronta e sem CR-ID no utm_content, a leitura por criativo não fecha e o custo por assinante por anúncio fica sem dono. Meta (guia de testes da casa, aulas/2026-11-25) pede ideias realmente diferentes por criativo, 9:16 e 4:5.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, para A1 e B1: texto principal (até 125 caracteres) e título (até 40), CTA, 9:16 e 4:5 conferidos, utm_content CR-<ângulo>-<nn>, a frase 'por R$19,90' sem 'por mês', e a lista do que mudou entre A1 e B1 (ângulo, gancho, pessoa, cena). Nada vai pro ar.",
+   "prioridade": "P2",
+   "prazo": "2026-11-30T20:00:00-03:00",
+   "status": "em_andamento",
+   "criada_em": "2026-11-26T19:30:00-03:00",
+   "fio": "F-004",
+   "entrega": null,
+   "cobrancas": 2,
+   "historico": [
+    {
+     "quando": "2026-11-26T19:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho 26/11, r1)"
+    },
+    {
+     "quando": "2026-11-26T21:30:00-03:00",
+     "quem": "cria",
+     "o_que": "aceitei; ficha de A1/B1 em 28/11 21h, como rascunho: nada vai ao ar sem o sim do Léo (cria-2)"
+    },
+    {
+     "quando": "2026-11-30T08:45-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Walt Disney"
+    },
+    {
+     "quando": "2026-11-30T09:25:00-03:00",
+     "quem": "master",
+     "o_que": "cobrança 1 (venceu 29/11 18h): os anúncios do MinhaMoto entraram em 28/11 com outros criativos; entregar a ficha de A1 e B1 ou dizer que a demanda caducou, até 30/11 20h. Diretora Disney em cópia."
+    }
+   ],
+   "atualizada_em": "2026-11-30T09:25:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Walt Disney"
+  },
+  {
    "id": "D-20261127-trafego-1",
    "de": "trafego",
    "para": "dados",
@@ -564,38 +632,163 @@
    "_para_nome": "Alan Turing"
   },
   {
-   "id": "D-20261125-dados-2",
-   "de": "dados",
-   "para": "dados:relatorio-semanal",
+   "id": "D-20261130-master-4",
+   "de": "master",
+   "para": "produto",
    "copia": [
+    "master",
     "dados"
    ],
-   "titulo": "Fechar D-20261123-dados_relatorio-semanal-1 e pôr o alcance por formato no relatorio de 30/11",
-   "por_que": "insights-2026-11-25.json ja existe (cron, erros vazio) com ig_alcance_28d_formato; o aceite da dados-5 e o relatorio de segunda dependem dele. Resultado: AD 98,8% do alcance 28d, feed ~2% (agencia/demandas/entregas/D-20261124-master-2.md §4).",
-   "pronto_quando": "Relatorio de 30/11 com linha 'alcance por formato' em %, a ressalva (soma >100%, REELS = sem dado, 1 corte de 28 dias) e a relatorio-semanal-1 marcada com a prova do cron de 25/11.",
-   "prioridade": "P3",
-   "prazo": "2026-11-30T08:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-11-25T12:30:00-03:00",
-   "fio": "F-001",
+   "titulo": "Correção e cobrança: os 2 workflows que falharam no GitHub Actions (coleta de insights e publicação do carrossel)",
+   "por_que": "Cobrança do fechamento de 27/11 (Stark, prazo 30/11; a segunda falha igual vira refação). Sem prova de execução verde no repositório. A publicação 18h de 24 e 26/11 já foi explicada (limite de uso); este item é a causa nos workflows.",
+   "pronto_quando": "Entrega em agencia/demandas/entregas/D-20261130-master-4.md com o id da execução verde de cada um dos 2 workflows (ou a causa e o que muda se ainda falhar), sem segredo no texto.",
+   "prioridade": "P2",
+   "prazo": "2026-12-01T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-11-30T09:10:00-03:00",
+   "fio": null,
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-11-25T12:30:00-03:00",
-     "quem": "dados",
+     "quando": "2026-11-30T09:10:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 30/11)"
+    }
+   ],
+   "atualizada_em": "2026-11-30T09:10:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "de": "professor",
+   "copia": [
+    "master"
+   ],
+   "status": "aberta",
+   "criada_em": "2026-11-30T12:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "id": "D-20261130-professor-1",
+   "para": "trafego",
+   "titulo": "Confirmar que só o AppsFlyer manda a compra do app pro dataset da Meta (sem duplicar com a integração Meta do RevenueCat)",
+   "por_que": "A campanha do MinhaMoto otimiza IC e vai trocar pra compra quando 'Compra' aparecer no dataset do app. RevenueCat (Web-to-App Handbook, cap. 7 e 8) manda ter um único remetente autorizado da compra; duas fontes mandando a mesma compra contam em dobro e ensinam errado o algoritmo. Desde 26/11 o AppsFlyer manda fb_mobile_purchase; não há registro de que a integração Meta do RevenueCat esteja desligada. Ver areas/trafego/aulas/2026-11-30-funil-web-to-app-landing-loja.md §4.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ dizendo, por plataforma (iOS/Android), quem manda a compra pro dataset do app (AppsFlyer, RevenueCat ou os dois), com a prova (tela/print descrito ou arquivo de configuração), sem mexer em nada. Se forem os dois, pergunta sim/não pro Léo/Davi sobre qual desligar e status 'bloqueada' com bloqueio 'lider'.",
+   "prioridade": "P2",
+   "prazo": "2026-12-03T21:00:00-03:00",
+   "historico": [
+    {
+     "quando": "2026-11-30T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 30/11)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261130-leo-1",
+   "de": "leo",
+   "para": "claude",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Colocar todo o conhecimento do Alex Hormozi nos agentes (vídeos, filosofia, livros)",
+   "por_que": "Pedido do Léo (30/11, 01h16): todos os agentes precisam pensar oferta, aquisição, retenção e monetização com o método do Hormozi pra vender mais no MinhaMoto e nos Corretores.",
+   "pronto_quando": "Playbook agencia/conhecimento/HORMOZI.md com: (1) a filosofia e os princípios dele em regras curtas; (2) os frameworks dos livros ($100M Offers: equação de valor e Grand Slam Offer; $100M Leads: Core Four e lead magnets; $100M Money Models: atração, upsell, downsell e continuidade); (3) cada regra aplicada a um caso real do MinhaMoto e dos Corretores; (4) uma lista do que veio de vídeo que o Léo mandou e o que ainda falta estudar. Referenciado no CLAUDE.md da raiz pra todo agente ler. Aprovado pelo Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-03T23:59:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-11-30T01:16:00-03:00",
+   "entrega": null,
+   "cobrancas": 0,
+   "observacoes": "O Claude já conhece os livros e o pensamento público do Hormozi; dá pra montar a primeira versão do playbook sem esperar material. Vídeos específicos (YouTube, cursos, Skool) precisam vir como arquivo, porque o Claude não baixa direto do YouTube; cada vídeo enviado é estudado pelo método de agencia/estudio/APRENDIZADO-VIDEOS.md e o que o Léo aprovar entra no playbook.",
+   "historico": [
+    {
+     "quando": "2026-11-30T01:16:00-03:00",
+     "quem": "leo",
+     "o_que": "criou (pedido no chat)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "leo",
+   "_para_nome": "claude"
+  },
+  {
+   "id": "D-20261126-mercado-1",
+   "de": "mercado",
+   "para": "cria",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Texto da variante de landing 'o plano da sua CG 160': título, subtítulo e 3 tópicos, só com fato provado",
+   "por_que": "O Léo decidiu em 26/11 (decisoes.md) que o MinhaMoto começa com tráfego pra landing e loja, otimizando IC (clique pra loja). Hipótese minha: landing com o modelo no título converte clique em IC mais que a genérica. O que já está provado: CG 160 no catálogo com tabela oficial em 21 perfis, 2016 a 2026, código 1.0.1 de 17/11 (agencia/demandas/entregas/D-20261124-mercado-1.md); a CG 160 lidera a parcial de novembro (car.blog.br, 19/11, citando Fenabrave). Sem texto aprovado, a variante não existe e não há o que medir.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-mercado-1.md com: 1 título (até 8 palavras), 1 subtítulo, 3 tópicos, cada um com o fato e a fonte (arquivo e linha ou link). Sem 'grátis', 'teste', 'X dias', 'por mês', 'vitalício', preço e 'qualquer moto'; sem afirmar nada do app da Honda. Para o Shelby revisar a promessa antes de qualquer uso; nada vai ao ar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-04T12:00:00-03:00",
+   "status": "em_andamento",
+   "criada_em": "2026-11-26T12:00:00-03:00",
+   "fio": "F-002",
+   "entrega": null,
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-11-26T12:00:00-03:00",
+     "quem": "mercado",
      "o_que": "criou"
     },
     {
-     "quando": "2026-11-26T10:20:00-03:00",
-     "quem": "dados",
-     "o_que": "em andamento: parte da prova pronta (relatorio-semanal-1 entregue, tabela de 25 e 26/11 na sec. 6 de D-20261123-dados_relatorio-semanal-1.md). Falta o relatorio de 30/11 do Hemingway incluir a linha em % com a ressalva; atualizo com a coleta de 30/11."
+     "quando": "2026-11-26T21:30:00-03:00",
+     "quem": "cria",
+     "o_que": "aceitei; texto em 28/11 12h, só fato provado (Biz 125, sem Honda app, sem preço); nada sobe sem sim do Léo e revisão do Shelby; anúncio segue sem modelo"
+    },
+    {
+     "quando": "2026-11-30T08:45-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 20 h; cobrado Walt Disney"
+    },
+    {
+     "quando": "2026-11-30T09:25:00-03:00",
+     "quem": "master",
+     "o_que": "prazo movido de 29/11 para 04/12: a variante da CG 160 é o 2º teste, só depois da 1ª leitura de 03/12 (plano da semana 30/11)."
     }
    ],
-   "atualizada_em": "2026-11-26T10:20:00-03:00",
+   "atualizada_em": "2026-11-30T09:25:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Ernest Hemingway"
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Walt Disney"
+  },
+  {
+   "de": "professor",
+   "copia": [
+    "master"
+   ],
+   "status": "aberta",
+   "criada_em": "2026-11-30T12:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "id": "D-20261130-professor-2",
+   "para": "dados",
+   "titulo": "Levar ao contador (via Léo) o impacto em % da CBS a partir de 01/01/2027 na margem dos Corretores e a NFS-e de produto digital de 01/03/2027",
+   "por_que": "A Receita manteve a cobrança da CBS em 01/01/2027 (InvestNews 11/11/2026; 1º pagamento pode ir pra fevereiro se o Congresso aprovar) e a nova NFS-e pra software e conteúdo digital vale a partir de 01/03/2027 (CGIBS, 10/11). Muda margem e ROAS de equilíbrio dos Corretores e talvez a nota fiscal da Kavoo. Ver areas/dados-financas/NOVIDADES.md (11/11). Decisão tributária é do contador.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) o que muda pra Carnucci em 2027 em linguagem simples, com links; (2) as 3 perguntas sim/não pro contador (regime da Carnucci entra na CBS em janeiro? a Kavoo emite a nota nova em março? o ROAS de equilíbrio muda quanto em %?), status 'bloqueada' com bloqueio 'lider' pra entrar no Bilhete. Só %, nada de R$ no público.",
+   "prioridade": "P2",
+   "prazo": "2026-12-10T21:00:00-03:00",
+   "historico": [
+    {
+     "quando": "2026-11-30T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 30/11)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261123-trafego-3",
@@ -657,41 +850,6 @@
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261125-master-1",
-   "de": "master",
-   "para": "dados:relatorio-semanal",
-   "copia": [
-    "dados",
-    "master"
-   ],
-   "titulo": "Ler o insights diario sabendo que o cron dispara ~9h atrasado (coleta de manha, nao 23h41 BRT)",
-   "por_que": "Runs agendados de insights.yml em 24/11 (12:56Z) e 25/11 (11:44Z) saíram 9 a 10h depois do cron 02:41Z. O arquivo insights-AAAA-MM-DD.json (data UTC) cobre o dia anterior inteiro mais a madrugada, então o placar diário e o alerta de anomalia precisam usar coletado_em, não o nome do arquivo, ou a leitura de um dia vai se misturar com o outro.",
-   "pronto_quando": "Nota de 5 linhas no playbook ou na memória do coletor dizendo qual coletado_em usar como fechamento do dia, e o placar de 25/11 em % (sem absoluto) calculado com essa regra, em agencia/demandas/entregas/D-20261125-master-1.md.",
-   "prioridade": "P3",
-   "prazo": "2026-12-02T21:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-11-25T11:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-25T11:00:00-03:00",
-     "quem": "master",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-11-26T21:30:00-03:00",
-     "quem": "master",
-     "o_que": "reatribuida: estava com dados:coletor-de-metricas (reserva, nao recebe demanda). Agora com o Hemingway (dados:relatorio-semanal, ativo). Pedido do Turing em D-20261126-dados-2."
-    }
-   ],
-   "atualizada_em": "2026-11-26T21:30:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Ernest Hemingway"
   },
   {
    "id": "D-20261126-lojas-2",
@@ -6093,6 +6251,48 @@
    "_para_nome": "Alan Turing"
   },
   {
+   "id": "D-20261125-dados-2",
+   "de": "dados",
+   "para": "dados:relatorio-semanal",
+   "copia": [
+    "dados"
+   ],
+   "titulo": "Fechar D-20261123-dados_relatorio-semanal-1 e pôr o alcance por formato no relatorio de 30/11",
+   "por_que": "insights-2026-11-25.json ja existe (cron, erros vazio) com ig_alcance_28d_formato; o aceite da dados-5 e o relatorio de segunda dependem dele. Resultado: AD 98,8% do alcance 28d, feed ~2% (agencia/demandas/entregas/D-20261124-master-2.md §4).",
+   "pronto_quando": "Relatorio de 30/11 com linha 'alcance por formato' em %, a ressalva (soma >100%, REELS = sem dado, 1 corte de 28 dias) e a relatorio-semanal-1 marcada com a prova do cron de 25/11.",
+   "prioridade": "P3",
+   "prazo": "2026-11-30T08:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-11-25T12:30:00-03:00",
+   "fio": "F-001",
+   "entrega": {
+    "arquivo": "dados/relatorios/2026-11-30.md",
+    "resumo": "Relatório de 30/11, §1 ressalvas: alcance por formato em % (anúncio 99,6%, carrossel 0,6%, Story 0,6%, post 0,3%), com soma >100%, Reels sem dado e corte de 28 dias. A relatorio-semanal-1 já estava entregue com a prova do cron de 25/11 (insights-2026-11-25.json, erros vazio)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-25T12:30:00-03:00",
+     "quem": "dados",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-11-26T10:20:00-03:00",
+     "quem": "dados",
+     "o_que": "em andamento: parte da prova pronta (relatorio-semanal-1 entregue, tabela de 25 e 26/11 na sec. 6 de D-20261123-dados_relatorio-semanal-1.md). Falta o relatorio de 30/11 do Hemingway incluir a linha em % com a ressalva; atualizo com a coleta de 30/11."
+    },
+    {
+     "quando": "2026-11-30T08:50:00-03:00",
+     "quem": "dados:relatorio-semanal",
+     "o_que": "entregue: dados/relatorios/2026-11-30.md"
+    }
+   ],
+   "atualizada_em": "2026-11-30T08:50:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Ernest Hemingway"
+  },
+  {
    "id": "D-20261123-mercado-2",
    "de": "mercado",
    "para": "cria",
@@ -6497,13 +6697,47 @@
    "_para_nome": "Pablo Escobar"
   },
   {
-   "id": "D-20261130-leo-1",
-   "de": "leo",
-   "para": "claude",
-   "titulo": "Colocar todo o conhecimento do Alex Hormozi nos agentes (vídeos, filosofia, livros)",
-   "prioridade": "P2",
-   "prazo": "2026-12-03T23:59:00-03:00",
-   "status": "aberta"
+   "id": "D-20261125-master-1",
+   "de": "master",
+   "para": "dados:relatorio-semanal",
+   "copia": [
+    "dados",
+    "master"
+   ],
+   "titulo": "Ler o insights diario sabendo que o cron dispara ~9h atrasado (coleta de manha, nao 23h41 BRT)",
+   "por_que": "Runs agendados de insights.yml em 24/11 (12:56Z) e 25/11 (11:44Z) saíram 9 a 10h depois do cron 02:41Z. O arquivo insights-AAAA-MM-DD.json (data UTC) cobre o dia anterior inteiro mais a madrugada, então o placar diário e o alerta de anomalia precisam usar coletado_em, não o nome do arquivo, ou a leitura de um dia vai se misturar com o outro.",
+   "pronto_quando": "Nota de 5 linhas no playbook ou na memória do coletor dizendo qual coletado_em usar como fechamento do dia, e o placar de 25/11 em % (sem absoluto) calculado com essa regra, em agencia/demandas/entregas/D-20261125-master-1.md.",
+   "prioridade": "P3",
+   "prazo": "2026-12-02T21:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-11-25T11:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261125-master-1.md",
+    "resumo": "Regra: fechamento do dia D-1 = coletado_em do arquivo D (~8h BRT). Placar de 25/11: mediana 0,47% dos seguidores, 0 salv.+comp.; os mesmos posts crescem ~2x em 4 dias."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-25T11:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-11-26T21:30:00-03:00",
+     "quem": "master",
+     "o_que": "reatribuida: estava com dados:coletor-de-metricas (reserva, nao recebe demanda). Agora com o Hemingway (dados:relatorio-semanal, ativo). Pedido do Turing em D-20261126-dados-2."
+    },
+    {
+     "quando": "2026-11-30T08:50:00-03:00",
+     "quem": "dados:relatorio-semanal",
+     "o_que": "entregue: agencia/demandas/entregas/D-20261125-master-1.md"
+    }
+   ],
+   "atualizada_em": "2026-11-30T08:50:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Ernest Hemingway"
   }
  ]
 }

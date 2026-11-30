@@ -91,3 +91,8 @@ Setor: Direção-Geral · Cargo: Diretor-Geral · Playbook: agencia/diretoria/01
 
 ## 27/11 licao
 Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta sem cortes (caso H/P-001 'sem o km da configuracao'). Ao corrigir linha pedida, usar a expressao exata do pedido e conferir com grep. Reentregues: D-20261124-produto_analista-do-paywall-1 e D-20261126-dados-2.
+
+## 2026-11-30 · Plano da semana
+- fiz: conselho/plano-semana-2026-11-30.md; 4 demandas (D-20261130-master-1 Escobar, -2 Turing, -3 Cardone, -4 Stark); cobrei Disney (trafego-5) e reprogramei mercado-1 (2º teste); metas.json com a semana de 30/11 e o fechamento de 23 a 29/11 em 0%; edição 006 do Briefing (privado) com a resolução 2026-11-019.
+- aprendi: (1) os anúncios do MinhaMoto entraram em 28/11 e a coleta já mostra topo e cadastro funcionando (≈9 em 10 instaladores cadastram) sem pagante: o gargalo agora é cadastro → primeiro pagante, não aquisição. (2) ~3 em 4 instalações de anúncio são Android, que tem o bug de sync. (3) Com 1 dia de dado não se dá veredito: primeira leitura útil em 03/12. (4) Cobrança sem demanda aberta some: Cardone, Stark e Turing tinham prazo de 30/11 sem item no quadro; agora têm.
+- pendente: conferir 01/12 a 04/12 as 4 demandas do plano; Folha de 04/12 (padrão por meta); pacote do Davi (9 perguntas) no bilhete; resolução 2026-11-013 (Supabase) vence hoje.

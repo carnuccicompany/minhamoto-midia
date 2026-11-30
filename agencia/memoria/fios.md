@@ -74,3 +74,8 @@ Reuniões do Conselho até hoje: 20/11, 22/11, 23/11, 24/11 e 26/11 (5). Fio que
 - F-005 1★ do Play: Bezos/Turing; prova na coleta de 27/11 (lojas-1, dados-3 em andamento).
 - F-006 publicação 18h: Fogg provou 24/11 (limite de uso); 26/11 não provado.
 - F-002 modelo: Greco mantém 4 líderes; variante CG 160 fica pro 2º teste (Escobar, Disney, Shelby concordam).
+
+## Estado em 30/11 (plano da semana)
+- **F-008** dia 1 landing → loja: no ar desde 28/11 (Escobar). Primeira leitura útil de custo por assinante pago em 03/12; demanda D-20261130-master-1.
+- **F-001** medição: o funil sem evento de paywall e de compra por etapa segue sem resposta do Davi (pergunta B); Turing cobre por inferência na D-20261130-master-2.
+- **F-005** 1★ de sync: Android é ~3 em 4 instalações dos anúncios; decisão 2026-11-019 (manter até 03/12).

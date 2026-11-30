@@ -1,0 +1,28 @@
+{
+  "id": "D-20261130-master-1",
+  "de": "master",
+  "para": "trafego",
+  "copia": [
+    "master",
+    "dados",
+    "cria"
+  ],
+  "titulo": "Prioridade 1: ler todo dia o custo por assinante pago do dia 1 (landing → loja) e cortar em % do teto",
+  "por_que": "Gargalo da semana: 0% da meta de assinantes pagos novos em 23 a 29/11. Os anúncios do MinhaMoto entraram em 28/11 (carnucci-dados, meta_ads e AppsFlyer de 28/11: o topo e o cadastro funcionam, falta o 1º pagante). Sem leitura diária de custo por assinante pago em % do teto, a empresa gasta sem aprender (decisoes.md 26/11: a régua é assinante pago, IC só dá volume).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-1.md com, para 30/11, 01/12, 02/12 e 03/12 (um bloco por dia, só %): custo por assinante pago em % do teto (ou 'sem pagante'), iOS e Android separados, e o corte ou manutenção de cada conjunto com a regra usada. Sem R$ nem número absoluto. Na 1ª leitura sem pagante em 72 h, dizer o que muda (criativo, destino ou paywall) em vez de só esperar. Nada de verba nova sem OK do Léo.",
+  "prioridade": "P1",
+  "prazo": "2026-12-04T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-11-30T09:10:00-03:00",
+  "fio": "F-008",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T09:10:00-03:00",
+      "quem": "master",
+      "o_que": "criou (plano da semana 30/11)"
+    }
+  ],
+  "atualizada_em": "2026-11-30T09:10:00-03:00"
+}

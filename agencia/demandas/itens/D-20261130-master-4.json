@@ -1,0 +1,27 @@
+{
+  "id": "D-20261130-master-4",
+  "de": "master",
+  "para": "produto",
+  "copia": [
+    "master",
+    "dados"
+  ],
+  "titulo": "Correção e cobrança: os 2 workflows que falharam no GitHub Actions (coleta de insights e publicação do carrossel)",
+  "por_que": "Cobrança do fechamento de 27/11 (Stark, prazo 30/11; a segunda falha igual vira refação). Sem prova de execução verde no repositório. A publicação 18h de 24 e 26/11 já foi explicada (limite de uso); este item é a causa nos workflows.",
+  "pronto_quando": "Entrega em agencia/demandas/entregas/D-20261130-master-4.md com o id da execução verde de cada um dos 2 workflows (ou a causa e o que muda se ainda falhar), sem segredo no texto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-01T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-11-30T09:10:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T09:10:00-03:00",
+      "quem": "master",
+      "o_que": "criou (plano da semana 30/11)"
+    }
+  ],
+  "atualizada_em": "2026-11-30T09:10:00-03:00"
+}
