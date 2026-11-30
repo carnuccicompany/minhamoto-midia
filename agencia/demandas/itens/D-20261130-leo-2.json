@@ -1,0 +1,16 @@
+{
+ "id": "D-20261130-leo-2",
+ "de": "leo",
+ "para": "claude",
+ "copia": ["master"],
+ "titulo": "Responder as 3 avaliações pendentes (2× 1★ login Android no Google Play, 1× 3★ manutenção travando no iPhone)",
+ "por_que": "Léo (30/11 16h38): não responder agora, mas não esquecer. Avaliação ruim sem resposta derruba a conversão da página da loja.",
+ "pronto_quando": "Léo dá o OK no texto (rascunhos 9cf8bcc9, 0a2d444d e 00000196-...-74fd em dados/avaliacoes/respostas.json, status rascunho) e o robô publica. Se o bug de login do Android já estiver corrigido, trocar o texto por 'já corrigimos, atualize o app'.",
+ "prioridade": "P2",
+ "prazo": null,
+ "status": "aguardando_leo",
+ "criada_em": "2026-11-30T16:38:00-03:00",
+ "cobrancas": 0,
+ "observacoes": "Lembrar o Léo nas pendências até ele liberar. Não publicar sem OK (regra: 1–3★ só com OK do Léo).",
+ "historico": [{"quando": "2026-11-30T16:38:00-03:00", "quem": "leo", "o_que": "adiou a resposta, pediu pra não esquecer"}]
+}
