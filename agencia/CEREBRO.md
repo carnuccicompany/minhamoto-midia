@@ -6,10 +6,10 @@
 ## 1. Estado atual (atualizado pelo Arquivista toda noite e por qualquer conversa que mudar algo)
 | Assunto | Estado em uma linha | Onde está o detalhe |
 |---|---|---|
-| **MinhaMoto: tráfego** | 10 campanhas de ganchos (G01–G10) e 9 cópias no ar desde 28/11; saldo pausado de propósito enquanto resolvem problema de cliente. Gargalo: instalação → cartão cadastrado. Métrica principal: teste iniciado (7 dias) por campanha. | `carnucci-dados/desempenho/`, `agencia/diretoria/05-trafego.md` |
-| **MinhaMoto: app** | Versão 1.0.2; bugs de login/sincronização no Android em avaliações 1★; confirmar com o Davi SDK AppsFlyer → RevenueCat. Código só pelo repo `minhamotooficial` (o `AGENTS.md` de lá manda). | `minhamotooficial/AGENTS.md`, `agencia/diretoria/06-produto.md` |
+| **MinhaMoto: tráfego** | 10 campanhas de ganchos (G01–G10) e 9 cópias no ar desde 28/11; CA MinhaMoto sem saldo (Léo segurou de propósito enquanto resolvem problema de cliente). Gargalo: instalação → cartão cadastrado. Métrica principal: teste iniciado (7 dias) por campanha. | `carnucci-dados/desempenho/`, `agencia/diretoria/05-trafego.md` |
+| **MinhaMoto: app** | Versão 1.0.2; bugs de login/sincronização no Android em avaliações 1★; vínculo AppsFlyer → RevenueCat (setAppsflyerID) já está no código desde 18/11, entrou na 1.0.2. Código só pelo repo `minhamotooficial` (o `AGENTS.md` de lá manda). | `minhamotooficial/AGENTS.md`, `agencia/diretoria/06-produto.md` |
 | **MinhaMoto: conteúdo orgânico** | Fila automática de carrosséis; régua de design no DESIGN. | `agencia/DESIGN-MINHAMOTO.md`, `fila/`, `agencia/estudio/` |
-| **Corretores** | K1–K6 no ar (K-1 ligado em 30/11); K-3, K-5 e K-6 vendem mais barato; decisão: fazer mais no estilo do K-6 (próximo: K7). Saldo da CA 01 colocado à mão pelo Léo. | `carnucci-dados/desempenho/`, `agencia/DESIGN-CORRETORES.md`, `agencia/diretoria/12-infoprodutos.md` |
+| **Corretores** | Um produto só (os K1–K6 são só nomes de criativos dele); K-3, K-5 e K-6 vendem mais barato; decisão: fazer mais no estilo do K-6 (próximo: K7). CA 01 sem saldo em 30/11 (Léo coloca à mão). | `carnucci-dados/desempenho/`, `agencia/DESIGN-CORRETORES.md`, `agencia/diretoria/12-infoprodutos.md` |
 | **Diretoria de agentes** | Conselho, Mérito, Mesa de Demandas e Folha rodando; teste de fogo da semana ainda não feito (remarcar). | `agencia/diretoria/`, `agencia/merito/`, `agencia/demandas/` |
 | **Conhecimento** | Playbook Hormozi v1 (30/11); aprendizado com vídeos começando. | `agencia/conhecimento/` (inclui `HORMOZI.md` e `estudos/`), `agencia/estudio/APRENDIZADO-VIDEOS.md` |
 | **Dados e rastreamento** | Robôs coletam RevenueCat, AppsFlyer, App Store, Google Play, Meta e Kavoo 4x por dia. | `carnucci-dados/README.md`, `carnucci-dados/resumo/` |
@@ -35,4 +35,4 @@
 2. **Decisão nova do Léo ou do Davi** vai pro `decisoes.md` com data, e a linha do assunto na seção 1 deste arquivo é atualizada.
 3. **Ideia que surgiu numa conversa** (oferta, criativo, produto) vai pro arquivo do assunto, marcada como ideia, com data e quem teve.
 4. **Número** vai pro `carnucci-dados`, nunca pra cá.
-5. **Toda noite o Arquivista** (tarefa agendada "MM: Arquivista", aguardando o OK do Léo pra ser criada) confere o que mudou no dia, atualiza a seção 1 e avisa o Léo só se achar contradição ou ponta solta.
+5. **Toda noite o Arquivista** (tarefa agendada "MM: Arquivista", criada em 30/11, roda 22h47) confere o que mudou no dia, atualiza a seção 1 e avisa o Léo só se achar contradição ou ponta solta.
