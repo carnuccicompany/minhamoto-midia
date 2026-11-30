@@ -53,3 +53,8 @@
 ## Atualização 27/11 (professor-2)
 - Pendências do Davi: registro Android na Home do Play Console (hoje), descritores Apple até 05/01/2027, IARC até 11/12/2026 com print. Entrega: D-20261127-professor-2 (bloqueada, lider).
 - Calendário meu: cobrar o Davi em 04/12 (IARC) e 29/12 (Apple). Sem demandas novas.
+
+## Atualização 30/11
+- Nota do Play 3,8 (meta 4,7+); 1★ novo de login em 29/11. Demanda P1 ao Stark: D-20261130-lojas-1 (prazo 01/12 12h).
+- Pendências do Léo: OK dos 1★ ec124592 e 9cf8bcc9. Sem ranking nem ficha atual (lojas bloqueadas); ASO só quando houver texto vivo.
+- Coletor do Play parado desde 25/11: conferir na próxima rodada.

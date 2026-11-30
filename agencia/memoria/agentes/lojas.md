@@ -112,3 +112,14 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - **Conquista:** Nota subiu (histórico + nota oficial do Console).
 - **Item:** Creed Aventus.
 - **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".
+
+## 2026-11-30 · Relatório semanal das lojas
+- fiz: agencia/lojas/relatorio-2026-11-30.md; criei D-20261130-lojas-1 (Stark, P1, bug de login/conexão no Android).
+- aprendi: nota do Play 3,8 no Console (dado até 25/11, coletor parado há mais de 4 dias); 4 de 5 1★ do Play são falha de entrada no app; App Store 5★. iOS ganhou muito download com o anúncio, assinatura paga da semana em 0% da meta: o gargalo é depois do download.
+- pendente: OK do Léo nos 1★ ec124592 e 9cf8bcc9; ranking de palavras (sem ferramenta); ficha atual sem acesso; prints provisórios precisam da build nova.
+
+## Minha ambição (atualizada em 30/11/2026)
+- **Próximo degrau:** Diretor do Mês.
+- **Conquista:** Nota subiu: precisa do reparo do login e do histórico de avaliações.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".

@@ -1,0 +1,17 @@
+{
+  "id": "D-20261130-lojas-1",
+  "de": "lojas",
+  "para": "produto",
+  "copia": ["lojas"],
+  "titulo": "Bug de login/conexão no Android: 1★ 'não conecta após o login' (29/11) e outros 3 do mesmo tipo desde 10/11",
+  "por_que": "4 de 5 comentários de 1★ do Google Play são falha de entrada no app (não abre, não funciona, falha ao sincronizar, não conecta após o login); nota do Play em 3,8 contra meta 4,7+. Quem não conecta não chega ao paywall: trava novo assinante pago do Android (fonte: dados/avaliacoes/ultimas.json e respostas.json; agencia/lojas/relatorio-2026-11-30.md).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: causa provável ou 'a investigar', versões do app e do Android afetadas (aparelho do 1★ de 29/11: motorola edge 50 neo), se é bug de servidor, de sessão ou do app, plano de correção e o que o Davi precisa decidir. Nada publicado nem mexido no app por esta demanda.",
+  "prioridade": "P1",
+  "prazo": "2026-12-01T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-11-30T12:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [{"quando": "2026-11-30T12:00:00-03:00", "quem": "lojas", "o_que": "criou"}]
+}
