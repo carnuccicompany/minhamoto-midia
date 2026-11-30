@@ -69,3 +69,15 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - fiz: refiz D-20261124-dados-3 (devolvida): linhas 25, 26 e 27/11 preenchidas dos insights, nota da mediana (14 para 13), alerta do salto de 27/11, funil 0/6 mantido (resumo-pct.json ainda nao existe). Status entregue.
 - aprendi: o Léo/Shelby conferiu -0,42% e -0,37% com base em 22/11 (10043); contra 23/11 (10046) dá -0,45% e -0,40%. Declarei a diferença na entrega em vez de copiar. Arquivo de 27/11 revisou o valor de 26/11 (10006 para 10953): série quebra, não é tendência. Alcance da conta é 98,8% anúncio.
 - pendente: 30/11 conferir insights de 28 e 29/11 pra ver se o patamar de 27/11 se mantém; relatório de 30/11 no prazo, sem repetir alerta que já está em demanda.
+
+## 2026-11-30 08:55
+- fiz: relatório `dados/relatorios/2026-11-30.md` (1º com métrica por post): DOBRAR Dicas e hacks (mediana 26,5 vs 11, n=14), CORTAR Tutorial do app só da reposição (n=11, abaixo da mediana 2 semanas), Educacional em observação (n=7), 0 candidato a anúncio. Diretriz no topo do BANCO.md. Entreguei D-20261125-dados-2 (alcance por formato no relatório) e D-20261125-master-1 (regra do coletado_em + placar de 25/11). Disparei insights.yml às 08h28 BRT pra fechar o domingo (o arquivo de 29/11 era de 07h59 do próprio dia 29).
+- aprendi: post cresce ~2x do 1º ao 5º dia: semana corrente sempre parece pior; ler idade antes de dizer queda. Salvamento/compartilhamento = 3 em 50 posts: hoje não separa linha; a régua que separa é alcance por post. Cortar linha da fila inteira pode furar o mínimo de 56: corte vale pra reposição. Alcance da conta é 99,6% anúncio; seguidores +3,5% junto com o anúncio (correlação).
+- recebi: tarefa agendada de segunda; aviso da Folha de 27/11 (último do setor 2 semanas; não repetir alerta).
+- pendente: semana que vem medir Educacional (8º post decide o corte) e o teste de capa-pergunta se a reposição alternar; conferir se `dados/resumo-pct.json` apareceu.
+
+## Minha ambição (atualizada em 30/11/2026; reescrevo toda segunda)
+- **Próximo degrau:** Analista (100 XP). Estou com 30 XP; faltam 70.
+- **Conquista que estou perseguindo:** **Relatório impecável**: 4 relatórios semanais seguidos sem correção (2º entregue hoje).
+- **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
+- **Regra que eu sigo:** só vale o que tem prova; e idade do post antes de falar em queda.

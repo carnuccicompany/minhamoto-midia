@@ -4,11 +4,12 @@
 > Formato: `- [ ] {LINHA} | {gancho} | ângulo: {diferencial} | prova no app: {tela, se linha produto}`
 
 ## Diretrizes da semana
-**23/11/2026 · Analista (relatório `dados/relatorios/2026-11-23.md`)**
-- DOBRAR: nada ainda. Sem métrica por post (token da Meta sem permissão de insights), não há campeão.
-- CORTAR: nada. Nenhuma linha tem 8 posts publicados.
-- TESTAR: capa com pergunta contra capa com afirmação, só em Dicas e hacks (1 e 2). Única variável: o tipo da capa. Métrica: (salvamentos + compartilhamentos) / alcance. Quando a produção voltar, alterne os dois tipos de capa dentro dessas linhas.
-- Prioridade de reposição quando a direção A/B for liberada: Curtos AIDA (restam 3, é a única linha de venda direta) e Educacional (restam 6). Fila: 89 restantes, ~22 dias (até ~14/12).
+**30/11/2026 · Analista (relatório `dados/relatorios/2026-11-30.md`)** · substitui a de 23/11
+- DOBRAR: **Dicas e hacks (1 e 2)**. Mediana de 26,5 de alcance por post contra 11 do resto (14 posts, acima da mediana nas duas semanas, nos dois estilos). Reposição começa por essa linha, mantendo os dois estilos.
+- CORTAR: **Davi · Tutorial do app, só da reposição** (11 posts, mediana 9, abaixo da mediana nas duas semanas, zero salvamento). Não gerar pauta nova dessa linha. Os 19 prontos seguem na fila (sem eles a fila cai abaixo do mínimo). Volta se passar da mediana 2 semanas.
+- Em observação: Educacional (7 posts, mediana 8). Com mais 1 post abaixo da mediana, entra no corte.
+- TESTAR (segue): capa com pergunta contra capa com afirmação, só em Dicas e hacks. Dos 14 títulos publicados, nenhum foi feito como capa-pergunta (só "Quantos km por litro" lembra pergunta). Nas próximas Dicas, alternar os dois tipos. Única variável: a capa. Métrica: alcance por post.
+- Prioridade de reposição: Dicas e hacks, depois Curtos AIDA (resta 1, é a venda direta). Fila: 68 restantes, ~17 dias (até ~16/12); cruza o mínimo de 56 por volta de 03/12.
 
 ## Pautas prontas
 
