@@ -3,6 +3,7 @@
 Repositório da agência Carnucci (Léo e Davi). Aqui ficam as regras, os playbooks e a memória dos agentes de marketing do **MinhaMoto** (app) e dos **Corretores** (infoproduto da Ana Paula). **Repositório público:** nada de credenciais, IDs sensíveis, dados de usuários, vídeos, PDFs ou números de venda da Ana Paula.
 
 ## Ler primeiro, conforme o trabalho
+- **Sempre, antes de tudo:** `agencia/CEREBRO.md` (o mapa da empresa e o estado atual de cada assunto).
 - **Qualquer trabalho:** `agencia/memoria/decisoes.md` (decisões e correções do Léo; vale a mais nova) e `agencia/estudio/ERROS-QUE-NAO-SE-REPETEM.md`.
 - **Criativo, vídeo, carrossel, story ou post:** `agencia/estudio/ESTUDIO.md`, depois o DESIGN do produto:
   - MinhaMoto: `agencia/DESIGN-MINHAMOTO.md`
