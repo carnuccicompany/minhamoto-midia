@@ -1,10 +1,32 @@
 {
- "coletado_em": "2026-11-29T16:15:44.887871Z",
+ "coletado_em": "2026-11-30T16:15:45.787849Z",
  "status": {
-  "google_play": "ok (1 avaliações)",
-  "app_store": "ok (5 avaliações)"
+  "google_play": "ok (3 avaliações)",
+  "app_store": "ok (6 avaliações)"
  },
  "avaliacoes": [
+  {
+   "loja": "google_play",
+   "id": "0a2d444d-0637-4c11-a0df-6f4e572d429e",
+   "nota": 1,
+   "texto": "Não esta acessando após o cadastro. Lamento informar, o app após o cadastro simplesmente não consegue acessar.",
+   "data": "2026-11-30T10:14:06Z",
+   "versao_app": "1.0.3",
+   "aparelho": "e2s (Galaxy S24+)",
+   "respondida": false,
+   "resposta_atual": null
+  },
+  {
+   "loja": "google_play",
+   "id": "f99c85f9-f057-498e-8ff5-b65f55ccf99c",
+   "nota": 5,
+   "texto": "O app é bem bacana, tem muitas funcionalidades legais e te dá uma noção legal de quando trocar e fazer ajustes nos componentes da moto. eu acho que você deveria ter pelo menos uma opção de comprar o APP em vez de apenas fazer uma assinatura. mas em geral é um app bom e prático",
+   "data": "2026-11-29T18:41:52Z",
+   "versao_app": "1.0.3",
+   "aparelho": "cybert (motorola edge 60s pro)",
+   "respondida": false,
+   "resposta_atual": null
+  },
   {
    "loja": "google_play",
    "id": "9cf8bcc9-6483-466e-a3ac-1d0e7ab1f5b0",
@@ -13,6 +35,17 @@
    "data": "2026-11-29T12:20:43Z",
    "versao_app": null,
    "aparelho": "vienna (motorola edge 50 neo)",
+   "respondida": false,
+   "resposta_atual": null
+  },
+  {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-74fd-7fc000000000",
+   "nota": 3,
+   "titulo": "Aplicativo excelente",
+   "texto": "Mais está travando quando vou mudar as manutenção fica carregando infinitamente",
+   "data": "2026-11-28T18:31:46-08:00",
+   "pais": "BRA",
    "respondida": false,
    "resposta_atual": null
   },
