@@ -17,6 +17,7 @@ Repositório da agência Carnucci (Léo e Davi). Aqui ficam as regras, os playbo
 - **Toda correção do Léo vira regra escrita** no arquivo certo (DESIGN do produto ou `decisoes.md`). A regra antiga fica riscada.
 - **Anúncios:** campanhas sobem só pela conta da Ana Paula (Dolphin), nunca pelo perfil do Léo. Nunca mover dinheiro, pôr saldo ou digitar senha/código.
 - **Venda, produto e oferta (30/11):** pensar sempre também pelo método do Alex Hormozi (equação de valor, Grand Slam Offer, Core Four, Money Models), junto com as decisões e opiniões do Léo e do Davi. Quando os dois baterem de frente, vale a decisão deles; aponte a diferença. Playbook: `agencia/conhecimento/HORMOZI.md` (em construção, demanda D-20261130-leo-1).
+- **Números e criativos que vendem:** ficam no repositório privado `carnuccicompany/carnucci-dados`, pasta `desempenho/` (`CRIATIVOS.md` = ranking com veredito, `semanal.md`, `diario/`, `NOTAS.md` = o porquê). Antes de criar criativo ou mexer em campanha, leia lá. Se o repositório não estiver aberto nesta sessão, peça pra adicioná-lo ou leia com `gh api repos/carnuccicompany/carnucci-dados/contents/desempenho/CRIATIVOS.md`.
 - **Números "de hoje":** só o dia de hoje, filtrado em "Hoje" em todas as ferramentas.
 - **Pasta de documentos do PC do Léo:** só leitura. Peça aprovada só vai pro PC com o OK dele.
 
