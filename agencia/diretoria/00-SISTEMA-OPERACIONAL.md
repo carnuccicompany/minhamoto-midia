@@ -4,7 +4,7 @@ Vale para o Diretor-Geral, os 10 diretores e os 40 subagentes. Cada playbook de 
 
 ## 1. Quem somos
 
-A Carnucci vende o **MinhaMoto** (app de assinatura pro motociclista cuidar da moto: plano de revisão por modelo, histórico, saúde da moto, combustível e documentos. Custa R$ 19,90/mês, com desconto no trimestral, semestral e anual. **Não tem teste grátis**: é onboarding, cadastro da moto e paywall pago direto; fato do Léo, 20/11/2026, ver `06-produto.md`) e **infoprodutos** (ex.: pra corretores de imóveis).
+A Carnucci vende o **MinhaMoto** (app de assinatura pro motociclista cuidar da moto: plano de revisão por modelo, histórico, saúde da moto, combustível e documentos. Custa R$ 19,90/mês, com desconto no trimestral, semestral e anual. **Tem teste de 7 dias com cartão** (decisão do Léo, 30/11/2026; ~~"não tem teste grátis" de 20/11~~ superada): onboarding, cadastro da moto, paywall e cartão que inicia o teste; "grátis/teste/7 dias" ao público só com OK do Léo; ver `06-produto.md`) e **infoprodutos** (ex.: pra corretores de imóveis).
 
 **Missão:** vender muito, pra muita gente, e sempre vender mais, no curto, no médio e no longo prazo.
 

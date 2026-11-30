@@ -2,15 +2,29 @@
  "id": "D-20261130-leo-2",
  "de": "leo",
  "para": "claude",
- "copia": ["master"],
+ "copia": [
+  "master"
+ ],
  "titulo": "Responder as 3 avaliações pendentes (2× 1★ login Android no Google Play, 1× 3★ manutenção travando no iPhone)",
  "por_que": "Léo (30/11 16h38): não responder agora, mas não esquecer. Avaliação ruim sem resposta derruba a conversão da página da loja.",
  "pronto_quando": "Léo dá o OK no texto (rascunhos 9cf8bcc9, 0a2d444d e 00000196-...-74fd em dados/avaliacoes/respostas.json, status rascunho) e o robô publica. Se o bug de login do Android já estiver corrigido, trocar o texto por 'já corrigimos, atualize o app'.",
  "prioridade": "P2",
- "prazo": null,
+ "prazo": "2026-12-03T16:38:00-03:00",
  "status": "aguardando_leo",
  "criada_em": "2026-11-30T16:38:00-03:00",
  "cobrancas": 0,
- "observacoes": "Lembrar o Léo nas pendências até ele liberar. Não publicar sem OK (regra: 1–3★ só com OK do Léo).",
- "historico": [{"quando": "2026-11-30T16:38:00-03:00", "quem": "leo", "o_que": "adiou a resposta, pediu pra não esquecer"}]
+ "observacoes": "Lembrar o Léo nas pendências até ele liberar. Não publicar sem OK (regra: 1–3★ só com OK do Léo). Shelby 30/11: prazo 03/12 (P2 = 72 h, mesmo critério das demais) só pra a pendência não sumir do quadro; não é cobrança do Léo. O OK fixo pro Ted usar o texto do guia nos 1-2★ de bug (antes na D-20261130-lojas-3) entra aqui, junto.",
+ "historico": [
+  {
+   "quando": "2026-11-30T16:38:00-03:00",
+   "quem": "leo",
+   "o_que": "adiou a resposta, pediu pra não esquecer"
+  },
+  {
+   "quando": "2026-11-30T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "prazo null trocado por 03/12 (P2 = 72 h); lojas-3 cancelada por duplicar esta (Léo adiou hoje 16h38)"
+  }
+ ],
+ "atualizada_em": "2026-11-30T19:40:00-03:00"
 }

@@ -1,34 +1,45 @@
 {
-  "id": "D-20261124-dados-5",
-  "de": "dados",
-  "para": "trafego",
-  "copia": [
-    "master"
-  ],
-  "titulo": "Somar ao teste pago mínimo o portão 'Meta ligada ao AppsFlyer (SKAN) e eventos mapeados'",
-  "por_que": "Pela AppsFlyer, sem a integração SKAN com a Meta as instalações vindas do anúncio aparecem como orgânicas (https://support.appsflyer.com/hc/en-us/articles/360017095198); sem esse portão o teste D-20261123-dados-6 pode rodar e a instalação do anúncio contar como orgânica, e o custo por pagante não existe.",
-  "pronto_quando": "Em agencia/demandas/entregas/D-20261123-dados-6.md (ou arquivo novo ligado a ele) um 6º portão: a integração Meta-AppsFlyer ativa e os eventos mapeados no SKAN Conversion Studio, com sim/não pro Léo, antes de qualquer verba. Nada é ligado nem gasto.",
-  "prioridade": "P2",
-  "prazo": "2026-11-27T19:00:00-03:00",
-  "status": "entregue",
-  "criada_em": "2026-11-24T19:30:00-03:00",
-  "fio": null,
-  "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261124-dados-5.md",
-    "resumo": "6o portao escrito (Meta-AppsFlyer ativa e eventos de compra mapeados, verificado com instalacao de teste a verba zero). Estado do repo: integracao Meta e TikTok feita em 18/11, mapeamento dos eventos de compra pendente (so af_app_opened), SKAN sem registro; portao nao passa hoje. Sim/nao pro Leo anexo."
+ "id": "D-20261124-dados-5",
+ "de": "dados",
+ "para": "trafego",
+ "copia": [
+  "master",
+  "trafego"
+ ],
+ "titulo": "Somar ao teste pago mínimo o portão 'Meta ligada ao AppsFlyer (SKAN) e eventos mapeados'",
+ "por_que": "Pela AppsFlyer, sem a integração SKAN com a Meta as instalações vindas do anúncio aparecem como orgânicas (https://support.appsflyer.com/hc/en-us/articles/360017095198); sem esse portão o teste D-20261123-dados-6 pode rodar e a instalação do anúncio contar como orgânica, e o custo por pagante não existe.",
+ "pronto_quando": "Em agencia/demandas/entregas/D-20261123-dados-6.md (ou arquivo novo ligado a ele) um 6º portão: a integração Meta-AppsFlyer ativa e os eventos mapeados no SKAN Conversion Studio, com sim/não pro Léo, antes de qualquer verba. Nada é ligado nem gasto.",
+ "prioridade": "P2",
+ "prazo": "2026-11-27T19:00:00-03:00",
+ "status": "devolvida",
+ "criada_em": "2026-11-24T19:30:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261124-dados-5.md",
+  "resumo": "6o portao escrito (Meta-AppsFlyer ativa e eventos de compra mapeados, verificado com instalacao de teste a verba zero). Estado do repo: integracao Meta e TikTok feita em 18/11, mapeamento dos eventos de compra pendente (so af_app_opened), SKAN sem registro; portao nao passa hoje. Sim/nao pro Leo anexo."
+ },
+ "cobrancas": 3,
+ "historico": [
+  {
+   "quando": "2026-11-24T19:30:00-03:00",
+   "quem": "dados",
+   "o_que": "criou"
   },
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-11-24T19:30:00-03:00",
-      "quem": "dados",
-      "o_que": "criou"
-    },
-    {
-      "quando": "2026-11-26T12:00:00-03:00",
-      "quem": "trafego",
-      "o_que": "entregou o 6o portao (arquivo novo ligado a dados-6); estado do portao conferido em PENDENCIAS"
-    }
-  ],
-  "atualizada_em": "2026-11-26T12:00:00-03:00"
+  {
+   "quando": "2026-11-26T12:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "entregou o 6o portao (arquivo novo ligado a dados-6); estado do portao conferido em PENDENCIAS"
+  },
+  {
+   "quando": "2026-11-30T12:00-03:00",
+   "quem": "dados",
+   "o_que": "devolvida: (1) a entrega diz 'o app nao tem teste gratis (Leo, 20/11)' e exclui StartTrial/rc_trial_*; vale o fato de 30/11 (decisoes.md): o app TEM teste de 7 dias com cartao. Corrigir o texto e incluir no 6o portao o mapeamento do evento de teste iniciado (rc_trial_started -> StartTrial na Meta) e a verificacao dele na instalacao de teste. (2) Manter o resto (estado do portao, 3 verificacoes, sim/nao ao Leo), ja ok e honesto sobre o que nao foi conferido."
+  },
+  {
+   "quando": "2026-11-30T19:44-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 3: prazo vencido há 72 h; cobrado Thomas Shelby"
+  }
+ ],
+ "atualizada_em": "2026-11-30T19:44-03:00"
 }

@@ -11,10 +11,13 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261126-lojas-3.md, só %, sem absoluto: por loja, % de instalações com origem anúncio (OneLink/UTM) contra busca e outras, e % visita→instalação de cada grupo, nos primeiros 7 dias de tráfego; ou a lista do que falta ligar, com dono. Se não houver tráfego até o prazo, entregar só a lista.",
   "prioridade": "P3",
   "prazo": "2026-12-03T20:00:00-03:00",
-  "status": "em_andamento",
+  "status": "entregue",
   "criada_em": "2026-11-26T20:30:00-03:00",
   "fio": "F-001",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-lojas-3.md",
+    "resumo": "Lista do que falta ligar, com dono; leitura em % após 05/12."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -26,7 +29,12 @@
       "quando": "2026-11-26T21:00:00-03:00",
       "quem": "dados",
       "o_que": "aceitei; duplica o item (2) da trafego-4 (origem por plataforma) e usa a mesma base, só recorta por loja; entrego junto ou logo depois da trafego-4; sem tráfego até 03/12 entrego só a lista do que falta, com dono"
+    },
+    {
+      "quando": "2026-11-30T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entregue: Lista do que falta ligar, com dono; leitura em % após 05/12."
     }
   ],
-  "atualizada_em": "2026-11-26T21:00:00-03:00"
+  "atualizada_em": "2026-11-30T23:00:00-03:00"
 }

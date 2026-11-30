@@ -79,3 +79,11 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal mantida: 1º custo por assinante (em % do teto) até 07/12, só depois do OK do Léo. Aviso na hora se escorregar.
 - Aposta: 7º portão (idade mínima 18 por controle fixo em cada conjunto) antes de a verba rodar; teste da landing só depois da Onda 1 (uma variável por vez).
 - Perguntas pro Léo: idade 18 fixa nos conjuntos de 28/11 6h (sim/não, recomendo sim); 2ª URL da landing com o mesmo repasse de UTM (sim/não, recomendo sim).
+
+## Atualização 30/11/2026
+- Mudança de rota: Léo corrigiu em 30/11 que o app TEM teste de 7 dias com cartão; a régua do tráfego passa a incluir teste iniciado. Tirei "sem teste" das minhas regras.
+- Meta pessoal: 1º custo por assinante pago (em % do teto) até 07/12, só com leitura do privado ou ponte de %. Sem isso aviso na hora. Hoje: sem número (8ª rodada).
+- Aposta: "Teste iniciado como régua de volume": 2º conjunto só com OK do Léo e ~50 testes/semana planejados; IC segue como evento do que roda.
+- Criadas: D-20261130-trafego-1 (Turing, P1, 01/12 20h30), -2 (Shelby, P2, 03/12), -3 (Stark, P2, 03/12).
+- Devo: D-20261120-mkt-2 (bloqueada), D-20261130-master-1 (04/12), D-20261130-professor-1 (03/12).
+- Perguntas pro Léo: "7 dias" na copy; 2º conjunto por teste iniciado; teto de custo por teste em %.

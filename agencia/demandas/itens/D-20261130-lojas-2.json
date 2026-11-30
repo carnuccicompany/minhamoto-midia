@@ -1,0 +1,31 @@
+{
+  "id": "D-20261130-lojas-2",
+  "de": "lojas",
+  "para": "produto",
+  "copia": [
+    "lojas",
+    "dados"
+  ],
+  "titulo": "iOS: 3★ de 28/11 diz que editar manutenção 'fica carregando infinitamente'; confirmar se reproduz",
+  "por_que": "É a primeira avaliação abaixo de 5★ na App Store (1 de 6 na coleta de 30/11, que derruba a média de 5,0 para cerca de 4,7, na meta limite; fonte: dados/avaliacoes/ultimas.json, id terminado em 74fd). É relato de 1 pessoa, não padrão. O fluxo de editar manutenção é o uso que segura o assinante depois do paywall. D-20261130-produto-1 cobre só o login no Android; este caso é outro.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-lojas-2.md com: 'reproduz', 'não reproduz' ou 'a investigar' (com o caminho do código de edição de manutenção, arquivo:linha e commit rodado antes), versão do app em que acontece e se existe loading sem tempo limite nessa tela. Só leitura; nada mexido no app nem publicado.",
+  "prioridade": "P2",
+  "prazo": "2026-12-03T21:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-11-30T21:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T21:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-11-30T23:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: só leitura, sem reproduzir; prazo 03/12"
+    }
+  ]
+}

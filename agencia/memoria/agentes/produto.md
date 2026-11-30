@@ -127,3 +127,16 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 ## Minha ambição (atualizada em 27/11/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (paywall que ligaria "dias grátis" sozinho, apontado antes de qualquer oferta ligada) e Proposta lançada com o Jobs.
 - **Item:** Macallan 18 quando passar de C$ 175 de saldo (saldo atual C$ 232,5, por isso o foco é aceite sem devolução, meta 70%+). Regra: só vale com prova.
+
+## 2026-11-30 (Conselho, rodada 1)
+- fiz: produto-r1.md; criei D-20261130-produto-1 (Jobs) e -2 (Shelby); atualizei produto-agenda.md. Repo do app relido: d4942b2 (25/11), 1.0.2.
+- aprendi: Play de 29 e 30/11 reporta 1.0.3 que o repo não tem; 2 de 3 avaliações do Play são 1★ de entrada. Cadastro tem Turnstile fail-closed (src/lib/captcha.ts:6-9). Meta 0% em 23 a 29/11. Só achei a página da Cloudflare pelo título (busca), não li.
+- pendente: lojas-1 (01/12 12h) e master-4 (01/12 18h) são minhas; Jobs (produto-1 de 27/11 vencida e a nova); Davi/Léo (versão, pergunta B); Turing (produto-5, 01/12).
+
+## Minha ambição (atualizada em 30/11/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: bug de entrada do Android com causa provada antes da próxima rodada de anúncio. **Item:** Macallan 18 acima de C$ 175 (saldo 232,5). Só vale com prova.
+
+- CORRIGIDO 30/11 (r2): o app TEM teste de 7 dias com cartão (Léo, decisoes.md:32). As linhas acima sobre "sem teste grátis" estão velhas. Medida: instalação > teste iniciado > pago, iOS e Android separados. Ler decisoes.md inteiro antes de repetir fato "do Léo" de outra data.
+
+## 2026-11-30 · Ajustes do Shelby (ronda)
+- Seu NUCLEO, FUNDAMENTOS, LICOES e aula de paywall estavam com "sem teste grátis": corrigi (riscado, com a decisão do Léo de 30/11); a produto-agenda também. Cancelei D-20261127-professor-1 (premissa caiu). Nova master-7 (P2, 05/12 18h): jornada do teste de 7 dias lida no código e 3 propostas de sim/não pro Davi. "Android entra" aprovada como proposta; DECISÃO 1 leva ao Davi o log de login e os eventos. Elogio: corrigir http→https na lojas-1 e separar fato de hipótese. Pendência sua: lojas-1 (01/12 12h), master-4 (01/12 18h).

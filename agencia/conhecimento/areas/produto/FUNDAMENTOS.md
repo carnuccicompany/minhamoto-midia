@@ -18,7 +18,7 @@ Instalação → abertura → cadastro → ativação (primeiro valor) → paywa
 - Elementos: título de benefício, prova (o que a pessoa já viu do próprio plano), planos com preço claro, plano recomendado pré-selecionado, renovação e cancelamento explicados, termos e privacidade.
 - **Âncora:** mostrar o anual com o equivalente mensal; o plano que você quer vender aparece selecionado (hoje: mensal selecionado, decisão do Davi de 17/11).
 - **Momento:** paywall depois de entregar valor converte melhor que paywall seco na abertura; "valor antes do paywall" é a tese que a RevenueCat defende (17/11/2026).
-- Sem teste grátis no MinhaMoto: nunca escrever "grátis" em tela, loja ou anúncio.
+- ~~Sem teste grátis no MinhaMoto~~ (superado em 30/11: o app TEM teste de 7 dias com cartão). Escrever "grátis"/"teste"/"7 dias" em tela, loja ou anúncio só com OK do Léo.
 - Exigências das lojas na tela que cobra, checklist e números hard × freemium: ver `aulas/2026-11-27-paywall-pago-direto.md`.
 
 ## 4. Retenção e cancelamento

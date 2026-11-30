@@ -3,10 +3,13 @@
   "copia": [
     "master"
   ],
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-11-30T12:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-professor-1.md",
+    "resumo": "AppsFlyer manda fb_mobile_purchase em iOS e Android (mapeado 26/11); o lado RevenueCat->Meta nao tem prova no repositorio (RevenueCat esta ligado via AppsFlyer, nao necessariamente direto na Meta). Risco hoje baixo (campanha em IC). Falta so a tela do RevenueCat."
+  },
   "cobrancas": 0,
   "id": "D-20261130-professor-1",
   "para": "trafego",
@@ -20,6 +23,14 @@
       "quando": "2026-11-30T12:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 30/11)"
+    },
+    {
+      "quando": "2026-11-30T22:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "bloqueada: sem prova da integração Meta do RevenueCat, só o Léo vê na tela"
     }
-  ]
+  ],
+  "atualizada_em": "2026-11-30T22:00:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo, sim ou não: a integração direta do RevenueCat com a Meta está LIGADA hoje? Se SIM, desligue-a (o AppsFlyer fica como único remetente da compra). Recomendação: conferir hoje, 2 minutos."
 }

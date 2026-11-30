@@ -1,0 +1,26 @@
+{
+  "id": "D-20261130-dados-3",
+  "de": "dados",
+  "para": "dados:relatorio-semanal",
+  "copia": [
+    "dados",
+    "master"
+  ],
+  "titulo": "Relatório de 07/12 com bloco de funil em % (instalação, cadastro, paywall, pagante, por plataforma) e a regra de quebra de série na abertura",
+  "por_que": "Relatório de 30/11 saiu sem funil (0 de 6 etapas) e a série de alcance foi revisada pela Meta duas vezes (26/11 e 28/11). Alcance 28d subiu 163% de 23 a 30/11 e 99,6% é anúncio, então o relatório de segunda precisa trocar atenção por venda: onde o instalador morre (benchmark RevenueCat 2026: download→pago com paywall duro, mediana 10,7%, https://www.revenuecat.com/state-of-subscription-apps-2026/). É a base da meta de assinantes pagos por semana.",
+  "pronto_quando": "Arquivo dados/relatorios/2026-12-07.md com: (1) abertura com 'quebra de série' quando a fonte revisou o passado; (2) bloco funil em % por plataforma, cada etapa com fonte ou 'sem dado + quem libera'; (3) comparação com a mediana de 10,7% marcada como referência, não como meta; (4) conferido por mim contra insights-*.json e resumo-pct.json antes de entregar.",
+  "prioridade": "P3",
+  "prazo": "2026-12-07T08:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-11-30T13:30:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T13:30:00-03:00",
+      "quem": "dados",
+      "o_que": "criou"
+    }
+  ]
+}

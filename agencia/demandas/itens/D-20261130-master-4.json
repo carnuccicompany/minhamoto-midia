@@ -11,7 +11,7 @@
   "pronto_quando": "Entrega em agencia/demandas/entregas/D-20261130-master-4.md com o id da execução verde de cada um dos 2 workflows (ou a causa e o que muda se ainda falhar), sem segredo no texto.",
   "prioridade": "P2",
   "prazo": "2026-12-01T18:00:00-03:00",
-  "status": "aberta",
+  "status": "em_andamento",
   "criada_em": "2026-11-30T09:10:00-03:00",
   "fio": null,
   "entrega": null,
@@ -21,6 +21,11 @@
       "quando": "2026-11-30T09:10:00-03:00",
       "quem": "master",
       "o_que": "criou (plano da semana 30/11)"
+    },
+    {
+      "quando": "2026-11-30T23:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: leitura de .github/workflows e log via gh api, entrega 01/12 18h"
     }
   ],
   "atualizada_em": "2026-11-30T09:10:00-03:00"

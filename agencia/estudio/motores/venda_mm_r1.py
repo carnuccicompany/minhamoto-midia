@@ -11,7 +11,7 @@ Travas deste motor (qualquer falha = não renderiza):
   - texto: zona segura x 140–940 / y 150–1500, linha única, sem preposição no fim da linha, sem nome de peça partido,
     nunca encostando na tela do app; >= 0,35 s por palavra; nenhum quadro vazio (texto seguinte entra antes do anterior sumir);
   - CTA de 4 s com respiro (sem trecho parado > 1,5 s);
-  - preço só "por R$19,90"; sem teste grátis; CTA "Baixe agora o MinhaMoto" + selos.
+  - preço só "por R$19,90"; sem "grátis/teste/7 dias" até o OK do Léo; CTA "Baixe agora o MinhaMoto" + selos.
 
 Uso:
   python3 venda_mm_r1.py check V1|todos     # travas (layout, leitura, quebras, fantasma)

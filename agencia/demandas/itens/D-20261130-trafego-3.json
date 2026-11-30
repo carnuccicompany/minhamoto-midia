@@ -1,0 +1,32 @@
+{
+  "id": "D-20261130-trafego-3",
+  "de": "trafego",
+  "para": "produto",
+  "copia": [
+    "produto",
+    "lojas",
+    "trafego"
+  ],
+  "titulo": "Dizer sim/não, com versão e data, se o login do Android já está corrigido e se a build chega ao Play antes de liberar verba pro Android",
+  "por_que": "O fio F-005 diz que Android é ~3 em 4 instalações dos anúncios e a D-20261130-leo-2 tem 2 avaliações de 1★ por login no Android sem resposta. Anúncio que leva 3 em 4 cliques a um login quebrado queima verba e derruba a nota da loja. Preciso saber isso pra decidir, na leitura da D-20261130-master-1, se pauso o Android ou só o separo.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-trafego-3.md com: 'corrigido' ou 'não corrigido', a versão do app, a data em que chega ao Play, e a prova (commit ou arquivo do repo do app). Se não corrigido, dizer quando.",
+  "prioridade": "P2",
+  "prazo": "2026-12-03T12:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-11-30T20:30:00-03:00",
+  "fio": "F-008",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T20:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (Conselho 30/11, r1)"
+    },
+    {
+      "quando": "2026-11-30T23:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: resposta hoje \"não corrigido\" (sem commit de código depois de 25/11); arquivo de entrega com a prova até 03/12"
+    }
+  ]
+}

@@ -11,7 +11,7 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (a) pergunta sim/não pronta pro Davi conferir que nenhuma oferta introdutória/teste está ligada nas duas lojas e manter assim; (b) pergunta sim/não pro Léo registrar em decisoes.md que 'nunca por mês' vale pra anúncio, post e vídeo, e que dentro da tela que cobra e na ficha da assinatura ficam período e renovação como as lojas exigem. Demanda vai a 'bloqueada' com bloqueio 'lider' até as respostas.",
  "prioridade": "P1",
  "prazo": "2026-11-28T12:00:00-03:00",
- "status": "bloqueada",
+ "status": "cancelada",
  "criada_em": "2026-11-27T12:00:00-03:00",
  "fio": null,
  "entrega": {
@@ -29,9 +29,14 @@
    "quando": "2026-11-27T22:30-03:00",
    "quem": "produto",
    "o_que": "entreguei e bloqueei com bloqueio lider: pergunta 1 ao Davi, pergunta 2 ao Léo; código conferido (d4942b2, 1.0.2)"
+  },
+  {
+   "quando": "2026-11-30T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "cancelada: superada pela decisão de 30/11 (app tem teste) e por decisoes.md de 24/11"
   }
  ],
- "bloqueio": "lider",
  "pergunta_lider": "Davi: você confere no App Store Connect e no Play Console que nenhum produto de assinatura tem oferta introdutória (teste ou preço de entrada) ligada, e mantém assim? Recomendo: sim. Léo: registrar em decisoes.md que 'nunca por mês' vale pra anúncio, post e vídeo, e que na tela que cobra e na ficha da assinatura nas lojas ficam duração e renovação (exigência Apple/Google)? Recomendo: sim.",
- "atualizada_em": "2026-11-27T22:30-03:00"
+ "atualizada_em": "2026-11-30T19:40:00-03:00",
+ "motivo_cancelamento": "Superada em 30/11: a premissa 'app sem teste grátis' caiu (decisoes.md 30/11: o app TEM teste de 7 dias com cartão), então a oferta introdutória que o paywall lê da loja existe de propósito e a pergunta 1 ao Davi não faz mais sentido. A pergunta 2 ('nunca por mês' em anúncio, post e vídeo) já está em decisoes.md de 24/11 e em DESIGN-MINHAMOTO.md. O risco que sobra (palavra 'grátis/teste/7 dias' em comunicação ao público) é a D-20261130-trafego-2. A entrega fica no repositório como histórico."
 }

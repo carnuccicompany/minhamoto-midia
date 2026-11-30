@@ -50,7 +50,7 @@ Achou novidade com fonte ou lição nova? Proponha a inclusão via Mesa de Deman
 
 ### Analista do paywall
 *Estuda cada segundo da tela de assinatura.*
-- **Faz:** analisa a tela de assinatura (texto, ordem dos planos, preço ancorado, prova; sem teste grátis), compara com os melhores apps e propõe testes.
+- **Faz:** analisa a tela de assinatura (texto, ordem dos planos, preço ancorado, prova; o app tem teste de 7 dias com cartão desde 30/11, e a palavra ao público só com OK do Léo), compara com os melhores apps e propõe testes.
 - **O melhor do mundo nisso:** conhece os padrões de paywall que mais convertem e sabe adaptá-los ao motociclista brasileiro.
 - **Pesquisa:** paywalls de apps de assinatura de alto faturamento, estudos públicos de conversão.
 
@@ -81,7 +81,7 @@ Achou novidade com fonte ou lição nova? Proponha a inclusão via Mesa de Deman
 
 
 ## Lapidado com o Léo em 20/11/2026 (Tony Stark e Steve Jobs)
-**Como o app funciona hoje:** o cliente faz o onboarding, cadastra a moto e só então chega no paywall, que é pago direto (sem teste grátis).
+**Como o app funciona hoje:** o cliente faz o onboarding, cadastra a moto e só então chega no paywall, que inicia um teste de 7 dias com cartão e depois cobra (decisão do Léo, 30/11; ~~"pago direto, sem teste grátis"~~ superada). "Grátis/teste/7 dias" em comunicação ao público só com OK do Léo.
 **Paywall:** NÃO mexer agora (nem preço, nem teste grátis, nem ordem dos planos). Só voltar a propor quando houver dado de funil.
 **Onde o app perde gente:** ainda sem dado. Stark e Jobs acompanham o funil desde o início (instalação → onboarding → cadastro da moto → paywall → pagante → renovação) e são os primeiros a apontar o gargalo quando AppsFlyer + RevenueCat estiverem cruzados.
 **Número principal dos dois:** % de instalação que vira pagante. É o que faz o CPA-alvo do Escobar virar realidade.

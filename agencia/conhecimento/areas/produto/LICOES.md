@@ -8,7 +8,7 @@ Treino de 27/11/2026 (professor-chefe): lidas as demandas e entregas do setor de
 - **26/11 · Visual novo do app (1.0.2) é o único que vale.** O app trocou a estética inteira; telas antigas (`ios-1.0/`, código de 17/11) viraram material proibido. Regra: mockup, proposta e página de decisão do Produto usam só telas da 1.0.2 em diante (`telas-app/v1.0.2/`); o que for desenho novo diz "proposta", nunca parece tela real. Prova: agencia/DESIGN-MINHAMOTO.md (26/11, 15h02).
 - **26/11 · Sem preço nos carrosséis.** Regra: nenhum card de carrossel com "R$19,90" ou selo de preço; CTA só "baixe o app". Anúncio e vídeo seguem podendo "R$19,90" sem "por mês". Prova: agencia/DESIGN-MINHAMOTO.md (26/11, 14h26).
 - **26/11 · Tráfego do MinhaMoto vai pra landing → loja; régua é custo por assinante pago.** Regra: proposta de produto que mexe no funil diz como aparece nessa entrada (landing → loja → onboarding → paywall); instalação e clique não são resultado. Prova: agencia/memoria/decisoes.md (26/11).
-- **20–22/11 · App sem teste grátis.** Regra: nada de "grátis", "teste", "X dias". Prova: decisoes.md 22/11.
+- **20–22/11 · App sem teste grátis.** Regra: nada de "grátis", "teste", "X dias". Prova: decisoes.md 22/11. **Superada em 30/11 (Léo): o app TEM teste de 7 dias com cartão; o que segue valendo é "grátis/teste/7 dias" ao público só com OK do Léo.**
 - **24/11 · Preço "R$19,90" sem "por mês"; App Store sem preço.** Prova: decisoes.md 24/11.
 - **19/11 · Sem Black Friday.** Prova: decisoes.md 19/11.
 - **23/11 · Perguntas já respondidas não voltam ao Léo.** Prova: decisoes.md 23/11.

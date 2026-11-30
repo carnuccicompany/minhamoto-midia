@@ -8,7 +8,7 @@ _Status: pré-preenchido pelo Claude em 23/11/2026; inclui também o produto dos
 - App pra motociclista cuidar da moto: **plano de revisão por modelo e km**, histórico de manutenção, saúde da moto (em dia, atenção, vencido, acompanhamento, sem histórico), combustível e consumo, documentos, gastos, várias motos na garagem, notificações de marcos. (ficha do produto, `agencia/estudio/produtos/minhamoto.md`)
 - Lojas: App Store (id 6815447825) e Google Play (com.carnuccicompany.minhamoto). (Léo, 16/11)
 - Preço de vitrine: "por R$19,90" (preço público da loja); descontos no trimestral, semestral e anual. Nunca "vitalício" (oferta antiga). (Léo, 16/11)
-- **Não existe teste grátis.** Fluxo: onboarding → cadastro da moto → paywall pago direto. Ninguém escreve "grátis" ou "X dias". (Léo, 20/11)
+- **TEM teste de 7 dias com cartão** (Léo, 30/11; o RevenueCat mostra testes desde 26/11). Fluxo: onboarding → cadastro da moto → paywall → cartão cadastrado inicia o teste → depois do teste vira pago. ~~"Não existe teste grátis" (Léo, 20/11)~~ superada. Medida do funil: instalação → teste iniciado → pago. **Comunicação ao público: "grátis", "teste" e "7 dias" só com OK do Léo** (pergunta aberta em D-20261130-trafego-2); até lá, nada disso em anúncio, loja, print, vídeo, roteiro ou resposta de avaliação.
 - Paywall não se mexe agora (preço, ordem dos planos); só volta a ser proposto com dado de funil. (Léo, 20/11)
 - Próxima build (semana de 23/11): estética nova + SDK do AppsFlyer. (Léo, 18/11)
 - Falha de sincronização no Android: o Davi corrige depois da build de 23/11. (Léo, 19/11)

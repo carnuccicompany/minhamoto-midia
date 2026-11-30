@@ -70,3 +70,6 @@ Setor: Marketing · Cargo: Estagiário · Playbook: agencia/diretoria/03-marketi
 - **Conquista:** Pontualidade britânica (30 posts seguidos no horário), recomeçando a contagem.
 - **Item:** Moët & Chandon ao virar Analista.
 - **Regra:** um alerta vale uma vez; só prova.
+
+## 2026-11-30 · Aviso do Shelby (ronda)
+- O extra de 30/11 18h repete o do `create_trigger` sem aprovação (8ª seguida) e a solução (tarefas fixas criadas pelo Léo) já foi dada em 24 e 27/11: sem fato novo, conta como ruído (−5 na Folha de 04/12). F-006 está fechado (3 dias de 4 de 4); a pontualidade conta a favor.

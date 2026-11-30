@@ -4,7 +4,7 @@
 - **Onde:** App Store (id 6815447825) e Google Play (com.carnuccicompany.minhamoto).
 - **Oferta:** "por R$19,90" (sem dizer "por mês" quando citar no vídeo). Descontos em trimestral, semestral e anual. **Tem teste grátis de 7 dias** (confirmado 27/11: landing diz "7 dias grátis" e o RevenueCat mostra testes; ~~sem teste grátis~~ era a regra antiga). Nunca "vitalício" (oferta antiga).
 - **Público:** motociclista brasileiro do dia a dia: trabalha de moto (motoboy, entregador), usa pra se locomover, cuida da própria moto. Simples, direto, odeia enrolação.
-- **Meta da empresa:** novos assinantes pagos por semana (degrau atual: 100/semana; alvo império 700).
+- **Meta da empresa:** novos assinantes pagos por semana (degraus e alvo em número só no privado `carnucci-dados/metas/`).
 - **CTA fixo das legendas:** "📲 Baixe agora o MinhaMoto na App Store e no Google Play."
 - **Régua do Léo (ler inteiro antes de cada lote):** `agencia/DESIGN-MINHAMOTO.md`.
 - **Manual da agência (linhas editoriais, legendas, formatos, publicação):** `agencia/MANUAL.md` (onde conflitar com o DESIGN, vale o DESIGN).

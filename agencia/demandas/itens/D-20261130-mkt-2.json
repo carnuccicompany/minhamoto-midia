@@ -1,0 +1,39 @@
+{
+  "id": "D-20261130-mkt-2",
+  "de": "mkt",
+  "para": "cria",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Roteiro do K7 no estilo do K-6 (Só motion), mudando só o gancho e acrescentando a faixa 'Garantia de 30 dias' no frame do CTA",
+  "por_que": "Léo mandou fazer mais no estilo do K-6 (CEREBRO.md, linha Corretores; HORMOZI.md l.80: K-6 teve o menor custo por compra em 28/11, 1 dia, pista e não prova). Custo por venda dos Corretores estava ~35% acima do teto em 27/11 (master-3). A garantia de 30 dias já tem parecer do Shelby (D-20261123-mkt-2, D-20261124-mkt-1); concorrentes mostram 7 dias (D-20261120-mkt-3). Com um só elemento mudado a leitura separa o efeito do gancho e o da garantia.",
+  "pronto_quando": "Roteiro do K7 em agencia/demandas/entregas/D-20261130-mkt-2.md: mesma estrutura de K-6 (cenas e ritmo copiados do K-6, citar o arquivo de referência em DESIGN-CORRETORES.md), 1 gancho novo de até 8 palavras com o ângulo de origem (banco de 15 ângulos de corretores.md), 'R$27,90' sem parcelas, 'Clique em Saiba Mais', garantia só como '30 dias', sem a palavra reembolso, sem promessa de renda. Nome por partes (ex.: K7 - Corretores - G.. B.. C..). Só roteiro: nada produzido nem subido; o Léo aprova antes (uma peça por vez).",
+  "prioridade": "P2",
+  "prazo": "2026-12-03T21:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-11-30T11:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-mkt-2.md",
+    "resumo": "Roteiro K7 (G3 BK6 CG30): gancho angulo 3 em 6 palavras, estrutura K6 igual, faixa Garantia de 30 dias no CTA. Aviso: preco e instrucao tambem mudam; pergunta sim/nao ao Leo."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T11:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-11-30T21:00:00-03:00",
+      "quem": "cria",
+      "o_que": "aceitou; roteiro so do K7, uma variavel, entrega ate 03/12 21h"
+    },
+    {
+      "quando": "2026-11-30T21:30-03:00",
+      "quem": "cria",
+      "o_que": "Walt Disney entregou o roteiro; so roteiro, Leo aprova antes"
+    }
+  ],
+  "atualizada_em": "2026-11-30T21:30-03:00"
+}

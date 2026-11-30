@@ -64,7 +64,7 @@
 
 **Bloco 4 · criativo de venda e autonomia**
 - **Criativo de venda MinhaMoto, formatos da 1ª rodada:** demonstração do app (motion das telas reais do iPhone), historinha da dor (quebrou na rua → o app teria avisado) e nativo TikTok/POV (parece post, não anúncio). · 24/11
-- **Teste grátis: o app NÃO tem; nunca citar.** · 24/11
+- ~~**Teste grátis: o app NÃO tem; nunca citar.** · 24/11~~ → **30/11 (Léo): o app TEM teste de 7 dias com cartão. "Grátis", "teste" e "7 dias" em criativo só com OK do Léo (pergunta em D-20261130-trafego-2); até lá, não citar nem negar.**
 - **Duração do criativo de venda:** testar 15–30 s e 30–45 s. · 24/11
 - **Economia em reais:** pode prometer, só com base checada (fonte guardada na folha). · 24/11
 - **Comparação:** pode comparar com caderninho, planilha, "lembrar de cabeça"; **nunca citar outro app**. · 24/11

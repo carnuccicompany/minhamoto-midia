@@ -10,7 +10,7 @@
 - Preço e duração do teste grátis são decisão do Léo e do Davi: eu levo o teste desenhado e o risco.
 
 ## Iniciativa em curso (atualizada 2026-11-22)
-- "Plano da moto visível antes do paywall", refeita pro fluxo real (onboarding > cadastro da moto > paywall pago direto, SEM teste grátis; fonte: lapidado com o Léo 20/11 em 06-produto.md). Mede-se % instalação>pagante por etapa. Sem baseline até o SDK entrar; 1ª leitura até 7 dias após a build; teste 50/50 de 14 dias; se não subir, eu mato. Desenho refeito pelo Jobs em D-20261122-produto-1.
+- "Plano da moto visível antes do paywall", refeita pro fluxo real (onboarding > cadastro da moto > paywall pago direto, ~~SEM teste grátis~~ [superado 30/11: o app TEM teste de 7 dias com cartão]; fonte: lapidado com o Léo 20/11 em 06-produto.md). Mede-se % instalação>pagante por etapa. Sem baseline até o SDK entrar; 1ª leitura até 7 dias após a build; teste 50/50 de 14 dias; se não subir, eu mato. Desenho refeito pelo Jobs em D-20261122-produto-1.
 - Erro meu a não repetir: na rodada de 20/11 não li a seção lapidada e tratei teste grátis como incógnita. Ler 06-produto.md inteiro antes de cada rodada.
 
 ## Pendências (22/11)
@@ -63,3 +63,10 @@
 - Criadas: produto-1 (Jobs varre a P-001 por palavra de teste, 30/11) e produto-2 (Turing: regra de leitura da % por origem, 04/12).
 - Meta pessoal: zero devolução na semana (aceite hoje 60%): reler cada item do pronto_quando contra o arquivo antes de marcar entregue.
 - Pendências: respostas do Davi e do Léo; pacote do Davi (A: 1.0.2 nas lojas?); Turing produto-5 (01/12).
+
+## Rodada 30/11 (Conselho, r1)
+- Iniciativa trocada: "Android entra" (por que 2 das 3 avaliações do Play de 30/11 são 1★ de entrada e ~3 em 4 instalações de anúncio são Android). Hipótese (não provada): CAPTCHA Turnstile fail-closed na WebView, sessão ou RevenueCat. Mato se a causa for servidor ou se iOS e Android chegarem ao paywall na mesma %. "Funil visível" e P-001 esperam.
+- Fato novo: Play mostra 1.0.3; repo do app (d4942b2, 25/11) tem 1.0.2.
+- Criadas: D-20261130-produto-1 (Jobs, caminho no código) e -2 (Shelby, versão nas lojas), P1 01/12 20h.
+- Devo: D-20261130-lojas-1 (01/12 12h) e master-4 (01/12 18h). Jobs deve D-20261127-produto-1. Meta pessoal: zero devolução.
+- Pesquisa: Cloudflare Turnstile mobile implementation (só título lido).

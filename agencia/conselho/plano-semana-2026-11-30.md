@@ -9,13 +9,13 @@ Público: só %, variação e status. Números absolutos ficam no Briefing priva
 - **Casa:** 73 demandas aceitas, 0 atrasadas depois da ronda (2 venciam no fim de semana: uma cobrada, uma reprogramada), 21 abertas, 24 bloqueadas esperando os sócios. A Folha de 27/11 deixou o padrão em Ouro; a avaliação por meta entra na Folha de 04/12.
 
 ## 2. Gargalo único
-**Do cadastro ao primeiro pagante.** Antes de 28/11 o gargalo era aquisição; agora há instalação e cadastro, e nenhum assinante pago novo lido. Pode ser só tempo (paywall pago direto, sem teste grátis), plataforma (Android com bug) ou o paywall. Ninguém sabe qual, porque o app só registra 1 evento de funil (pergunta B do pacote do Davi). Sem esse número a verba não tem como ser cortada nem escalada com critério. IC mede clique, não assinante: a régua segue sendo custo por assinante pago em % do teto.
+**Do cadastro ao primeiro pagante.** Antes de 28/11 o gargalo era aquisição; agora há instalação e cadastro, e nenhum assinante pago novo lido. Pode ser só tempo (o app tem teste de 7 dias com cartão: o primeiro pagante dos anúncios de 28/11 só aparece a partir de 05/12), plataforma (Android com bug) ou o paywall. Ninguém sabe qual, porque o app só registra 1 evento de funil (pergunta B do pacote do Davi). Sem esse número a verba não tem como ser cortada nem escalada com critério. IC mede clique, não assinante: a régua segue sendo custo por assinante pago em % do teto.
 
 ## 3. As 3 prioridades da empresa
 | # | Prioridade | Dono | Número esperado | Prazo | Demanda |
 |---|---|---|---|---|---|
 | 1 | Ler todo dia o custo por assinante pago do dia 1 (landing → loja), iOS e Android separados, cortando em % do teto | Pablo Escobar (Tráfego) | Meta da semana: sair de 0% e chegar a 5% a 15% do alvo semanal (hipótese; a 1ª leitura corrige a faixa); 4 leituras diárias com regra de corte | 04/12, 12h | D-20261130-master-1 |
-| 2 | Mostrar onde o instalador morre entre cadastro e pagamento, por plataforma, e explicar os "testes ativos" do RevenueCat num app sem teste grátis | Alan Turing (Dados) | Funil instalação → cadastro → paywall → pago em %, por plataforma, para 28 a 30/11; 0 etapas "sem dado" que tenham evento possível | 02/12, 12h | D-20261130-master-2 |
+| 2 | Mostrar onde o instalador morre entre cadastro e pagamento, por plataforma, e ler os testes de 7 dias do RevenueCat (o app tem teste com cartão, decisão do Léo de 30/11) | Alan Turing (Dados) | Funil instalação → cadastro → paywall → pago em %, por plataforma, para 28 a 30/11; 0 etapas "sem dado" que tenham evento possível | 02/12, 12h | D-20261130-master-2 |
 | 3 | Corretores de volta ao teto de custo por venda e cliente do Mapa Visual atendido | Grant Cardone (Infoprodutos) | Custo por venda de 135% do teto para até 100% do teto; cliente atendido hoje | 30/11 23h (cliente) e 04/12 12h (custo) | D-20261130-master-3 |
 
 
@@ -41,3 +41,6 @@ Regra de leitura: com 1 dia de dado e poucas vendas, **não se escala nem se dá
 - **Resolução 2026-11-013, Supabase Pro, vence hoje (30/11):** recomendo **manter** enquanto o tráfego pago estiver ligado (parar por limite do plano gratuito custaria venda), a não ser que o Davi diga que o upgrade foi indevido.
 - Seguem de pé: 2026-11-018 (versão 1.0.2 do iOS), 2026-11-016 (pagamento do Google Play, 24/12), 2026-11-017 (PIX dLocal, 03/12), 2026-11-015 (BM Operação, 07/12) e as 9 perguntas do pacote do Davi.
 - Nova, 2026-11-019: **manter o Android no anúncio até a leitura por plataforma de 03/12** (recomendo manter; sem baseline, cortar não decide nada).
+
+
+> **Correção do Shelby, 30/11 à noite (ronda):** o app TEM teste de 7 dias com cartão (decisoes.md, 30/11). Por isso a leitura de custo por assinante **pago** da prioridade 1 só é possível a partir de 05/12; até 04/12 a régua é custo por **teste iniciado** (D-20261130-master-1 corrigida). A meta da semana de 30/11 (faixa de 5% a 15% do alvo) é hipótese que provavelmente só se mede na leitura de 07/12.

@@ -11,10 +11,13 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, para A1 e B1: texto principal (até 125 caracteres) e título (até 40), CTA, 9:16 e 4:5 conferidos, utm_content CR-<ângulo>-<nn>, a frase 'por R$19,90' sem 'por mês', e a lista do que mudou entre A1 e B1 (ângulo, gancho, pessoa, cena). Nada vai pro ar.",
   "prioridade": "P2",
   "prazo": "2026-11-30T20:00:00-03:00",
-  "status": "em_andamento",
+  "status": "entregue",
   "criada_em": "2026-11-26T19:30:00-03:00",
   "fio": "F-004",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-trafego-5.md",
+    "resumo": "Ficha A1 (CR-org-11) e B1 (CR-org-12): texto 86/100 chars, titulos, CTA, lista do que muda. 9:16 conferido, 4:5 nao existe. Rascunho: nada no ar; caducidade so o Escobar/Leo dizem."
+  },
   "cobrancas": 2,
   "historico": [
     {
@@ -36,7 +39,12 @@
       "quando": "2026-11-30T09:25:00-03:00",
       "quem": "master",
       "o_que": "cobrança 1 (venceu 29/11 18h): os anúncios do MinhaMoto entraram em 28/11 com outros criativos; entregar a ficha de A1 e B1 ou dizer que a demanda caducou, até 30/11 20h. Diretora Disney em cópia."
+    },
+    {
+      "quando": "2026-11-30T21:30-03:00",
+      "quem": "cria",
+      "o_que": "Walt Disney entregou ficha como rascunho; 4:5 pendente"
     }
   ],
-  "atualizada_em": "2026-11-30T09:25:00-03:00"
+  "atualizada_em": "2026-11-30T21:30-03:00"
 }

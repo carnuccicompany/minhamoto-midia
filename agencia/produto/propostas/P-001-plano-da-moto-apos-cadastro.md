@@ -28,10 +28,10 @@ Tela nova, em texto: título "Plano da sua {moto}", destaque "Próxima revisão"
 5. "Continuar" leva à configuração atual sem perder o que foi escolhido.
 6. Paywall, planos, preço, ordem e "Restaurar compra" idênticos.
 7. Eventos `moto_cadastrada` e `plano_visto` (parâmetro `momento`: pos_cadastro ou fim_tour) disparam uma vez cada, com `variante` (atual ou novo).
-8. Fora do ar até o OK do Davi e do Léo. Nada de teste grátis, "grátis" ou "X dias" em lugar nenhum da tela.
+8. Fora do ar até o OK do Davi e do Léo. ~~Nada de teste grátis, "grátis" ou "X dias" em lugar nenhum da tela.~~ CORRIGIDO 30/11 (Léo): o app tem teste de 7 dias com cartão. Esta tela não mexe no paywall nem promete teste; "grátis"/"7 dias" só com OK do Léo.
 
 ## 3. O que mede
-- **Principal:** % instalação > pagante, **iOS e Android separados desde o dia 1** (a base de apps com teste grátis não serve de meta: RevenueCat mostra Android abaixo do iOS já na 1ª etapa, `agencia/conselho/rodadas/2026-11-23/produto-r1.md`).
+- **Principal:** % instalação > pagante, **iOS e Android separados desde o dia 1** (~~a base de apps com teste grátis não serve de meta~~ corrigido 30/11: o app tem teste, então o benchmark teste>pago vale; medir instalação > teste iniciado > pago; RevenueCat mostra Android abaixo do iOS já na 1ª etapa, `agencia/conselho/rodadas/2026-11-23/produto-r1.md`).
 - **Etapas (leitura por evento, não por ordem de tela):** instalação > onboarding concluído > moto cadastrada > plano visto > paywall visto > pagante. `plano_visto` pode chegar antes de `onboarding_complete`.
 - **Fontes:** AppsFlyer (instalação, eventos) + RevenueCat `INITIAL_PURCHASE`. Hoje o código lido não tem SDK do AppsFlyer nem `logEvent`; sem evento não há teste (pacote do Davi, itens 1 e 2).
 - **Guarda-corpo:** nota e reclamações nas lojas por versão (vigia D-20261123-produto-2). Se a tela aumentar queda de avaliação, para.

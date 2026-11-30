@@ -3,7 +3,7 @@
 Para: Thomas Shelby, Moneypenny e Eliot Ness (e Jurídico em reserva). Reescrito em 27/11/2026 pelo professor-chefe, no treino do setor. Curto de propósito; o resto está na biblioteca (índice no fim). Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/direcao-geral/`.
 
 ## 1. Correções do Léo (nunca repetir)
-- App **sem teste grátis**: nada de "grátis", "teste", "X dias", **nem na negação** (20/11; devolvida em 26/11).
+- App **TEM teste de 7 dias com cartão** (Léo, 30/11; ~~sem teste grátis, 20/11~~). Comunicação ao público: "grátis", "teste" e "7 dias" só com OK do Léo (até lá, nem afirmar nem negar). Erro de 20 a 30/11: 6 NUCLEOs e 4 playbooks diziam "sem teste"; corrigidos em 30/11 pelo Shelby.
 - Preço "R$19,90", nunca "por mês"; asset dentro da App Store sem preço (24/11). Nunca "vitalício".
 - Sem Black Friday (19/11). Pix dos Corretores **cancelado** (25/11). "Garantia de 30 dias" sem "reembolso" até o Léo confirmar a Kavoo (24/11).
 - Nunca anunciar função fora da **versão das lojas** (23/11). Só o visual da 1.0.2 vale (26/11).

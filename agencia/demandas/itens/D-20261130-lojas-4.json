@@ -1,0 +1,36 @@
+{
+  "id": "D-20261130-lojas-4",
+  "de": "lojas",
+  "para": "trafego",
+  "copia": [
+    "lojas",
+    "master",
+    "cria"
+  ],
+  "titulo": "Plano de 1 página de produto personalizada da App Store ligada ao link iOS da landing, com metade do tráfego iOS",
+  "por_que": "Anúncios entraram em 28/11 e o iOS ganhou muito download (dezenas por dia, relatório lojas de 30/11); a página que recebe o clique é a padrão. Apple permite até 70 páginas personalizadas, cada uma com prints, texto promocional e palavras-chave próprios, ligadas por URL própria e aprovadas pelo App Review; analytics só depois de 5 primeiros downloads (https://developer.apple.com/help/app-store-connect/create-custom-product-pages/configure-multiple-product-page-versions/, lido em 30/11). Página personalizada não é teste A/B, então só se prova dividindo o link. Esta demanda responde à D-20261122-trafego-2, que pedia isso e ficou sem resposta por falta de fonte. Android fica fora até o login ser corrigido (D-20261130-trafego-3).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-lojas-4.md com: qual ângulo (A1 ou B1), como dividir o link iOS da landing 50/50 (padrão x personalizada), o parâmetro af_ios_store_cpp no OneLink, a régua (custo por assinante pago em % do teto, não instalação) e a data da 1ª leitura. Nada vai ao ar nem gasta verba; arte e OK final são do Léo.",
+  "prioridade": "P3",
+  "prazo": "2026-12-07T21:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-11-30T21:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-lojas-4.md",
+    "resumo": "Plano da pagina personalizada iOS: angulo A1 (uma pagina por intencao cobre A1 e B1), dois OneLinks iOS 50/50 com af_ios_store_cpp so em um, versao em utm_term/af_sub1, regua custo por teste iniciado (pagante a partir de 05/12), 1a leitura 14/12. Divisao na landing e arte sao do Davi/Leo; limiares sem historico."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T21:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-11-30T22:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei o plano de 1 página personalizada iOS com link 50/50, régua e leitura em 14/12"
+    }
+  ],
+  "atualizada_em": "2026-11-30T22:00:00-03:00"
+}

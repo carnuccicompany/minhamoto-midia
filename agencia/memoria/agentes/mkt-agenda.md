@@ -42,3 +42,10 @@
 - Corrigir: recuperação de Pix foi CANCELADA pelo Léo (25/11); NUCLEO e 06-historico dizem "adiada". Pedi o conserto ao Shelby (D-20261126-mkt-2). Não propor Pix de novo.
 - Eu devo: conferir D-20261126-mkt-1 em até 24h da entrega; conferir mkt-2 de hoje em até 24h.
 - Black Friday 27/11: NÃO. Agentes enxutos: só crio demanda quando serve (2 hoje).
+
+## Atualização 2026-11-30 (rodada 1)
+- Iniciativa nova: "Dobrar o K-6 com uma variável só" (K7 = estilo Só motion, gancho novo, garantia de 30 dias no CTA). Alvo: custo por venda do K7 até 100% do teto na leitura de 04/12 (hoje ~135%, master-3). Depende de OK do Léo (roteiro), Disney (D-20261130-mkt-2), Turing (D-20261130-mkt-1, série em %). Mapa Visual EUA/Portugal vira 2ª fila (D-20261126-mkt-1, Sun Tzu, 03/12).
+- Eu devo: D-20261130-master-3: item 1 (cliente do Mapa Visual, 30/11 23h) travado no pedido do cliente (D-20261130-mkt-3, Shelby/Léo); item 2 (arquivo com custo por venda em % do teto, 04/12 12h) depende da mkt-1.
+- Conferência: D-20261124-mkt-2 aceita hoje, 3 dias depois da entrega: regra pra mim, conferir em 24h mesmo sem número novo.
+- Fábrica de infoprodutos segue parada até o placar em % existir e o K7 ler.
+- Black Friday: NÃO. Pix: cancelado, não propor.

@@ -10,17 +10,30 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261127-produto-1.md com: lista de cada ocorrência de 'grátis', 'teste', 'dias' e 'vitalício' em P-001 (.md e .html) e no mockup D-20261122-produto-1 (zero, ou onde estão e a troca); confirmação de que nenhuma tela proposta tira duração/renovação do paywall; só leitura, nada publicado.",
  "prioridade": "P2",
  "prazo": "2026-11-30T18:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-11-27T22:30-03:00",
  "fio": "F-001",
- "entrega": null,
- "cobrancas": 0,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261127-produto-1.md",
+  "resumo": "P-001 .md e mockup sem oferta indevida; faltam 3 trocas de texto (.html linha 32, mockup linha 20, P5). Nenhuma tela tira período do paywall."
+ },
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-11-27T22:30-03:00",
    "quem": "produto",
    "o_que": "criou"
+  },
+  {
+   "quando": "2026-11-30T19:24-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Steve Jobs"
+  },
+  {
+   "quando": "2026-11-30T21:00-03:00",
+   "quem": "produto:analista-do-paywall",
+   "o_que": "entregou: P-001 .md e mockup sem oferta indevida; faltam 3 trocas de texto (.html linha 32, mockup linha 20, P5). Nenhuma tela tira período do paywall."
   }
  ],
- "atualizada_em": "2026-11-27T22:30-03:00"
+ "atualizada_em": "2026-11-30T21:00-03:00"
 }

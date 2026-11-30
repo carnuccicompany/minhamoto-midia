@@ -10,16 +10,26 @@
   "pronto_quando": "Na 1ª leitura depois da build com SDK (Turing prevê 30/11), arquivo em agencia/demandas/entregas/D-20261123-trafego-3.md com, para onboarding_complete, paywall_view e compra inicial (RevenueCat): eventos da semana como % de 50 e a % de eventos com origem identificada; recomendação de qual é o evento mais perto da compra que passa de 50 por semana. Se o SDK não entrou na build, status 'bloqueada' dizendo isso e usando o Plano B de D-20261122-master-5. Só % e variação, nenhum absoluto.",
   "prioridade": "P3",
   "prazo": "2026-11-30T20:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-11-23T19:30:00-03:00",
   "fio": "F-001",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261123-trafego-3.md",
+    "resumo": "Régua de % de 50 com teste iniciado como 1º candidato; leitura sem dado até a ponte de % existir."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-11-23T19:30:00-03:00",
       "quem": "trafego",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-11-30T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entregue a régua (agencia/demandas/entregas/D-20261123-trafego-3.md); leitura de eventos por semana sem dado: falta ponte de % com funil_app (QG) ou o Léo abrir o carnucci-dados"
     }
-  ]
+  ],
+  "atualizada_em": "2026-11-30T20:00:00-03:00",
+  "bloqueio": "qg"
 }

@@ -76,3 +76,9 @@
 - Entregue: mkt-2 (spec Corretores). Bloqueadas pro Léo: trafego-4 (print do pixel após 1º clique pago de 28/11) e produto-3 (1.0.2 ao vivo? que dia?). Sem demanda nova.
 - Cobrar: QG (ponte resumo-pct.json, bloco corretores e funil_app), Léo (UTMify diária, Kavoo Pix/reembolso).
 - Prazos: 29/11 14h produto-3 e 18h trafego-4 (dependem da resposta); 30/11 relatório, trafego-3, linha de base; 01/12 produto-5.
+
+## Atualização 2026-11-30 (rodada 1 do Conselho)
+- Iniciativa: "Onde o instalador do anúncio morre" (cadastro → pagamento, por plataforma). Hipótese: vazamento maior no Android (bug de login, lojas-1). 1ª leitura 03/12; régua de referência RevenueCat 2026: paywall duro, download→pago mediana 10,7%.
+- Criadas: D-20261130-dados-1 (Escobar, nome por partes + código no link, 03/12), -2 (Moneypenny, notas fiscais rejeitadas, 01/12), -3 (Hemingway, relatório 07/12 com funil).
+- Devo: D-20261126-trafego-1 (venceu hoje 18h), D-20261123-trafego-3 (hoje 20h), trafego-1 de 27/11 (01/12), master-2 (02/12), produto-2 (04/12), produto-5 (01/12), professor-2 (10/12). Sem carnucci-dados: entrego "sem dado + dono".
+- Esperar: Léo (1.0.2, testes ativos no RevenueCat, print do pixel), lojas-1, ponte de % com funil_app.

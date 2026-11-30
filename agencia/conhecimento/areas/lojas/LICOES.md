@@ -6,7 +6,7 @@ Semente de 25/11/2026; treino completo em 27/11/2026 (professor-chefe): demandas
 ## Correções e decisões do Léo
 - **26/11 · Anúncio → landing → loja.** O MinhaMoto começa com tráfego pra landing e dali pra loja; a loja vira a última etapa antes do assinante. Regra: a promessa do anúncio tem que aparecer nos 3 primeiros prints (e, com CPP, no print 1 da página do anúncio). Prova: decisoes.md 26/11; itens/D-20261126-lojas-2.json; aula 2026-11-27.
 - **25/11 · Avaliações 1x/dia.** Agentes enxutos: a coleta e a resposta de avaliações rodam uma vez por dia, não a cada rodada. Prova: decisoes.md 25/11.
-- **20–22/11 · App sem teste grátis.** Regra: nada de "grátis", "teste", "X dias". Prova: decisoes.md 22/11.
+- **20–22/11 · App sem teste grátis.** Regra: nada de "grátis", "teste", "X dias". Prova: decisoes.md 22/11. **Superada em 30/11 (Léo): o app TEM teste de 7 dias com cartão; o que segue valendo é "grátis/teste/7 dias" ao público só com OK do Léo.**
 - **24/11 · Preço "R$19,90" sem "por mês"; App Store sem preço.** Prova: decisoes.md 24/11.
 - **19/11 · Sem Black Friday.** Prova: decisoes.md 19/11.
 - **23/11 · Perguntas já respondidas não voltam ao Léo.** Prova: decisoes.md 23/11.

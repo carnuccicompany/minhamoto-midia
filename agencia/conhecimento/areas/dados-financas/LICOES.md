@@ -22,7 +22,7 @@ Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de
 - **30/11 · LTV de fórmula com pouca base engana.** **Regra:** payback por coorte (ARPPU:CAC no dia 0/30/60/90) e LTV previsto marcado "baixa confiança". **Prova:** aulas/2026-11-30-ltv-e-payback-com-pouca-base.md.
 
 ## Correções e decisões do Léo
-- **20–22/11 · App sem teste grátis.** Regra: nada de "grátis", "teste", "X dias". Prova: decisoes.md 22/11.
+- **20–22/11 · App sem teste grátis.** Regra: nada de "grátis", "teste", "X dias". Prova: decisoes.md 22/11. **Superada em 30/11 (Léo): o app TEM teste de 7 dias com cartão; o que segue valendo é "grátis/teste/7 dias" ao público só com OK do Léo.**
 - **24/11 · Preço "R$19,90" sem "por mês"; App Store sem preço.** Prova: decisoes.md 24/11.
 - **19/11 · Sem Black Friday.** Prova: decisoes.md 19/11.
 - **23/11 · Perguntas já respondidas não voltam ao Léo.** Prova: decisoes.md 23/11.
@@ -30,6 +30,6 @@ Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de
 
 ## Lições da equipe
 - **20–24/11 ·** Tudo em % no público; absoluto só no carnucci-dados. A ponte de resumo em % é pendência do QG, não do Léo (24/11).
-- **20–24/11 ·** Benchmark de teste→pago não vale (app sem teste grátis).
+- **20–24/11 ·** Benchmark de teste→pago não vale (app sem teste grátis). **Superada em 30/11: o benchmark teste→pago passa a valer por etapa (app tem teste de 7 dias).**
 - **20–24/11 ·** Prova de coleta = arquivo gerado pelo cron com coletado_em e erros vazio; manual não conta (D-20261123-dados-5, devolvida 24/11).
 - **20–24/11 ·** Tributo da Meta (~+12,15% desde 01/01/2026) entra no custo de aquisição.

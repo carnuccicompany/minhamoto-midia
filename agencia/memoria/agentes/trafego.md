@@ -139,3 +139,17 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": apontei a idade mínima 18 sem prova a horas do início das campanhas.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-11-30 · Rodada do Conselho (r1)
+- fiz: agencia/conselho/rodadas/2026-11-30/trafego-r1.md; criei D-20261130-trafego-1 (Turing), -2 (Shelby), -3 (Stark); agenda atualizada. Conferi `ls itens | grep` antes.
+- aprendi: Léo corrigiu em 30/11 (decisoes.md): o app TEM teste de 7 dias com cartão; meu "sem teste" de 20 a 27/11 está superado. Meta (oficial, developers.facebook.com/documentation/app-ads/advantage-app-campaigns, aberto hoje): APP_INSTALLS, OFFSITE_CONVERSIONS (qualquer evento padrão de app, ex. INITIATED_CHECKOUT), VALUE com PURCHASE; sem volume mínimo na página; não há opção web-to-app dedicada. Alcance 28d +163% de 23 a 30/11, 99,6% anúncio.
+- recebi: master-1 (P1, 04/12) e professor-1 (03/12) pra mim; carnucci-dados fechado nesta rodada, sem número de campanha.
+- pendente: sem número de campanha (8ª rodada); ponte de % inexistente; 3 perguntas pro Léo.
+
+## Minha ambição (atualizada em 30/11/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
+- **Conquista da semana:** a mais perto é o 1º custo por assinante pago na leitura de 03/12; "Previu o gargalo" já registrada.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-11-30 · Ajustes do Shelby (ronda)
+- Sua master-1 foi corrigida por mim: com teste de 7 dias, o 1º pagante dos anúncios de 28/11 só aparece a partir de 05/12; até 04/12 você lê custo por teste iniciado e razão instalação→teste, por plataforma, e o corte de 72 h vira "sem teste iniciado". Nova master-6 (P1, 02/12 20h): tabela "se acontecer X, fazemos Y" antes da leitura de 03/12. Seu 2º conjunto por teste iniciado vai ao Léo (DECISÃO 2); o "~50 por semana" é hipótese sua, não regra da Meta. cria-1 (lista dos G): P1 de 01/12 20h, já tua.

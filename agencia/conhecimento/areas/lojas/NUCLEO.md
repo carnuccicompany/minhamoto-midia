@@ -3,7 +3,7 @@
 Para: Jeff Bezos e Ted Lasso. Reescrito em 27/11/2026 pelo professor-chefe (treino do rodízio). Curto de propósito: o resto está na biblioteca (índice no fim). Antes de propor, busque o tema: `grep -ril "<tema>" agencia/conhecimento/areas/lojas/`.
 
 ## 1. Correções do Léo (nunca repetir)
-- App MinhaMoto **sem teste grátis**: nada de "grátis", "teste" ou "X dias" em loja, anúncio, print ou resposta de avaliação (20/11).
+- App MinhaMoto **TEM teste de 7 dias com cartão** (Léo, 30/11; ~~sem teste grátis, 20/11~~). Em loja, anúncio, print ou resposta de avaliação, "grátis", "teste" e "X dias" só com OK do Léo (pergunta em D-20261130-trafego-2); até lá, nem afirmar nem negar.
 - Preço: pode "R$19,90", nunca "por mês"; imagens e vídeos dentro da App Store **sem preço** (Apple 2.3.14) (24/11). Nunca "vitalício". Sem Black Friday (19/11).
 - **Anúncio → landing → loja** (26/11): a loja é a última etapa; a promessa do anúncio tem que estar na página.
 - Nada vai à loja, gasta dinheiro ou mexe no app sem OK do Léo/Davi. Resposta de 1 a 3★ só com OK do Léo; 4–5★ o Ted responde pelo guia. Avaliações rodam 1x/dia (25/11).

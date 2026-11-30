@@ -58,3 +58,10 @@
 - Nota do Play 3,8 (meta 4,7+); 1★ novo de login em 29/11. Demanda P1 ao Stark: D-20261130-lojas-1 (prazo 01/12 12h).
 - Pendências do Léo: OK dos 1★ ec124592 e 9cf8bcc9. Sem ranking nem ficha atual (lojas bloqueadas); ASO só quando houver texto vivo.
 - Coletor do Play parado desde 25/11: conferir na próxima rodada.
+
+## Atualização 30/11 noite (r1)
+- Iniciativa nova: página de produto personalizada da App Store (iOS) com print 1 = promessa do A1, link da landing dividido 50/50; Apple permite até 70 páginas, por URL e App Review ([fonte](https://developer.apple.com/help/app-store-connect/create-custom-product-pages/configure-multiple-product-page-versions/)). Barra: +10% relativo visita→instalação e custo por assinante pago menor. Mato em 07/12 sem base e sem link dividido. Android só depois do login (trafego-3).
+- Novas: D-20261130-lojas-2 (Stark, iOS 3★ edição de manutenção, 03/12), -3 (Shelby, OK dos 4 rascunhos, 01/12 21h), -4 (Escobar, plano da página iOS, 07/12).
+- Correção de rota: decisão de 30/11 do Léo, o app TEM teste de 7 dias; comunicação sem "grátis/teste/dias" até o OK dele. Meu NUCLEO.md e o guia ainda dizem "sem teste": pedir revisão ao professor.
+- Cobrar: Disney (lojas-2, tabela até 30/11) em 01/12; lembrete ao Davi 04/12 (IARC).
+- Pendências do Léo: 4 rascunhos (ec124592, 9cf8bcc9, 0a2d444d, 3★ iOS), nota oficial do Play, texto vivo da ficha (apps.apple.com e play.google.com seguem sem abrir).

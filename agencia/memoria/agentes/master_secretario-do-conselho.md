@@ -83,3 +83,7 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 30/11; 7 assuntos novos (6 pro Stark, 1 pro Turing), 6 rascunhos prontos. Correspondência do Briefing atualizada no repositório privado. 3 extras (cliente que não entra no app no Android; apelidos na busca do cadastro; confirmação de envio no formulário).
 - aprendi: no catálogo, Titan, Fan e Start 160 ficam dentro de "CG 160"; cliente procura pelo nome popular. Pedido duplicado do mesmo cliente vira um item só.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); Kavoo vence 01/12; verificação do perfil de comerciante do Google até 24/12.
+
+## 2026-11-30 · Correção do Shelby (ronda)
+- recebi: D-20261130-master-5 (P1, 01/12 9h, cc Cardone): confirmar que o rascunho de resposta ao cliente do Mapa Visual (mensagem de 25/11) existe e o estado do pedido, e explicar em 1 linha o "Kavoo vence 01/12" das suas pendências. A mkt-3 do Cardone pedia o e-mail ao Léo; cancelei: você já tinha a mensagem.
+- muda: pendência que você anota por 5 dias sem o Léo agir sobe como pergunta com relógio no bilhete das 9h, não fica só na memória.

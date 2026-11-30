@@ -1,7 +1,7 @@
 # Aula 27/11/2026 · Paywall pago direto: o que o top 1% mostra antes de cobrar e como desenha a tela que cobra
 
 Para: Tony Stark (Produto) e Steve Jobs (designer do paywall), com cópia útil pro Turing (Dados) e pro Bezos (Lojas).
-Por que importa agora: o MinhaMoto não tem teste grátis; o caminho é onboarding → cadastro da moto → "Esse é o MinhaMoto" → paywall pago direto (Léo, 20/11). O tráfego pago começa pra landing → loja (Léo, 26/11) e o SDK do AppsFlyer já está no código de 25/11. Cada instalação paga cai nessa tela: o que vem antes dela e o que ela mostra decidem o custo por assinante.
+Por que importa agora (**nota de 30/11: a premissa "sem teste grátis" caiu, o app TEM teste de 7 dias com cartão; ler esta aula como paywall com cartão na entrada**): o MinhaMoto não tem teste grátis [superado]; o caminho é onboarding → cadastro da moto → "Esse é o MinhaMoto" → paywall pago direto (Léo, 20/11). O tráfego pago começa pra landing → loja (Léo, 26/11) e o SDK do AppsFlyer já está no código de 25/11. Cada instalação paga cai nessa tela: o que vem antes dela e o que ela mostra decidem o custo por assinante.
 Legenda das fontes: **[OF]** oficial lido direto · **[OF*]** oficial citado por terceiro com o link oficial (conferir antes de virar regra dura) · **[ESP]** especialista ou fornecedor (RevenueCat, Adapty, Superwall vendem ferramenta de paywall: dado bom, interesse próprio).
 
 ## 1. O que é

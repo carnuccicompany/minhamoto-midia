@@ -9,20 +9,33 @@
   ],
   "titulo": "Prioridade 1: ler todo dia o custo por assinante pago do dia 1 (landing → loja) e cortar em % do teto",
   "por_que": "Gargalo da semana: 0% da meta de assinantes pagos novos em 23 a 29/11. Os anúncios do MinhaMoto entraram em 28/11 (carnucci-dados, meta_ads e AppsFlyer de 28/11: o topo e o cadastro funcionam, falta o 1º pagante). Sem leitura diária de custo por assinante pago em % do teto, a empresa gasta sem aprender (decisoes.md 26/11: a régua é assinante pago, IC só dá volume).",
-  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-1.md com, para 30/11, 01/12, 02/12 e 03/12 (um bloco por dia, só %): custo por assinante pago em % do teto (ou 'sem pagante'), iOS e Android separados, e o corte ou manutenção de cada conjunto com a regra usada. Sem R$ nem número absoluto. Na 1ª leitura sem pagante em 72 h, dizer o que muda (criativo, destino ou paywall) em vez de só esperar. Nada de verba nova sem OK do Léo.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-1.md com, para 30/11, 01/12, 02/12 e 03/12 (um bloco por dia, só %): custo por assinante pago em % do teto (ou 'sem pagante'), iOS e Android separados, e o corte ou manutenção de cada conjunto com a regra usada. Sem R$ nem número absoluto. Na 1ª leitura sem pagante em 72 h, dizer o que muda (criativo, destino ou paywall) em vez de só esperar. Nada de verba nova sem OK do Léo. CORREÇÃO DO SHELBY (30/11): como o app tem teste de 7 dias com cartão, o primeiro pagante dos anúncios de 28/11 só pode aparecer a partir de 05/12. Então, até 04/12, a régua lida é CUSTO POR TESTE INICIADO em % do teto (por plataforma) e a razão instalação→teste; 'sem pagante' antes de 05/12 não é sinal de falha, e o corte de 72 h sem pagante vira 72 h sem teste iniciado. Custo por assinante pago em % do teto entra a partir de 05/12 (e na entrega de 07/12).",
   "prioridade": "P1",
   "prazo": "2026-12-04T12:00:00-03:00",
-  "status": "aberta",
+  "status": "em_andamento",
   "criada_em": "2026-11-30T09:10:00-03:00",
   "fio": "F-008",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-master-1.md",
+    "resumo": "Regua ate 04/12 = custo por teste iniciado em % do teto e razao instalacao->teste, por plataforma; regras de corte escritas; bloco de 30/11 \"sem dado\" (carnucci-dados fechado, contas sem saldo de proposito). Blocos de 01, 02 e 03/12 entram por dia ate o prazo de 04/12."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-11-30T09:10:00-03:00",
       "quem": "master",
       "o_que": "criou (plano da semana 30/11)"
+    },
+    {
+      "quando": "2026-11-30T19:40:00-03:00",
+      "quem": "master",
+      "o_que": "régua corrigida: teste de 7 dias implica primeiro pagante só a partir de 05/12; até lá vale custo por teste iniciado"
+    },
+    {
+      "quando": "2026-11-30T22:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "abri a entrega com régua corrigida, regra de corte e o bloco de 30/11 (sem dado); demais dias a preencher"
     }
   ],
-  "atualizada_em": "2026-11-30T09:10:00-03:00"
+  "atualizada_em": "2026-11-30T22:00:00-03:00"
 }

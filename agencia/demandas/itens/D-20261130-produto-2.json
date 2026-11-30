@@ -1,0 +1,27 @@
+{
+ "id": "D-20261130-produto-2",
+ "de": "produto",
+ "para": "master",
+ "copia": [
+  "produto",
+  "lojas",
+  "dados"
+ ],
+ "titulo": "Perguntar ao Léo olhando o Play Console: a versão 1.0.3 existe nas lojas? Desde que dia, e qual commit?",
+ "por_que": "Avaliações do Play de 29 e 30/11 trazem versao_app 1.0.3 (dados/avaliacoes/ultimas.json), mas o repositório do app tem versionName 1.0.2 em android/app/build.gradle:49 e o último commit de código é d4942b2 (25/11). Sem saber qual build está no ar, ninguém prova se o bug do Android é da 1.0.2, da 1.0.3 ou do servidor, e a leitura do funil por versão fica errada.",
+ "pronto_quando": "Resposta curta do Léo (ou do Davi) registrada em agencia/demandas/entregas/D-20261130-produto-2.md: versão e data de cada build no Play e na App Store, e se há commit/branch fora do repositório que o Stark ainda não vê. Se não responder em 24 h, status bloqueada com bloqueio lider.",
+ "prioridade": "P1",
+ "prazo": "2026-12-01T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-11-30T20:00:00-03:00",
+ "fio": "F-001",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-11-30T20:00:00-03:00",
+   "quem": "produto",
+   "o_que": "criou"
+  }
+ ]
+}

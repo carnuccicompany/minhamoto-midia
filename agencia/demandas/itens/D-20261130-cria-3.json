@@ -1,0 +1,32 @@
+{
+ "id": "D-20261130-cria-3",
+ "de": "cria",
+ "status": "aberta",
+ "criada_em": "2026-11-30T20:00:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "para": "mercado",
+ "copia": [
+  "cria",
+  "mercado"
+ ],
+ "titulo": "Até 10 frases exatas de motoqueiro (avaliações e comentários) com a força de cada uma: empurrão, puxão, ansiedade ou hábito",
+ "por_que": "A aula JTBD de 30/11 (areas/mercado/aulas/2026-11-30-jtbd-do-motoqueiro-com-avaliacoes.md) diz que anúncio que só fala de puxão perde pra quem derruba a ansiedade. O app cobra com cartão no teste de 7 dias (Léo, 30/11; antes aqui estava 'pago direto', superado), e nenhum gancho meu usa a palavra real do usuário. Hoje os ganchos saem de hipótese; frase exata vira gancho testável sem inventar dado.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-cria-3.md com até 10 frases literais (nossas avaliações, comentários e avaliações públicas de concorrente), cada uma com fonte e data, etiqueta da força e a situação (quando acontece). Sem dado pessoal. Se existirem menos de 10, diga quantas e onde procurou.",
+ "prioridade": "P2",
+ "prazo": "2026-12-02T18:00:00-03:00",
+ "historico": [
+  {
+   "quando": "2026-11-30T20:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (Conselho r1 30/11)"
+  },
+  {
+   "quando": "2026-11-30T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "texto 'pago direto' corrigido (teste de 7 dias, Léo 30/11)"
+  }
+ ],
+ "atualizada_em": "2026-11-30T19:40:00-03:00"
+}

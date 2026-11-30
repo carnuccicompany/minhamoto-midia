@@ -1,0 +1,37 @@
+{
+  "id": "D-20261130-cria-1",
+  "de": "cria",
+  "status": "bloqueada",
+  "criada_em": "2026-11-30T20:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-cria-1.md",
+    "resumo": "Texto de G01-G10 e das copias nao esta em nenhum arquivo do repositorio (so decisoes/CEREBRO citam os IDs; AG01-AG10 sao outro lote, descartado). Entreguei os fatos provados, a divergencia 9 x 18 copias e a tabela vazia; so o Gerenciador do Leo tem o texto."
+  },
+  "cobrancas": 0,
+  "para": "trafego",
+  "copia": [
+    "cria",
+    "master"
+  ],
+  "titulo": "Lista dos criativos no ar (G01 a G10 e as 9 cópias): ângulo, 1ª frase, formato e nome da campanha, só texto",
+  "por_que": "Decisão do Léo de 30/11: criativo novo nasce de criativo validado, com nome por partes. Os anúncios do MinhaMoto entraram em 28/11 com G01–G10 e 9 cópias (CEREBRO.md, decisoes.md 28/11), mas o texto deles não está no repositório público (busca por G01 só acha decisoes.md, CEREBRO.md e a aula do Greco). Sem a lista não consigo variar o vencedor na leitura de 03/12 nem conferir promessa e público infantil (D-20261127-trafego-2).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-cria-1.md com uma linha por criativo no ar: id (G01 a G10 e cópias), ângulo, 1ª frase falada ou escrita, formato (vídeo ou estático), duração, nome da campanha e utm_content. Sem R$, sem número absoluto, sem link de conta. Se algum texto só existir no Gerenciador, diga qual e peça ao Léo.",
+  "prioridade": "P1",
+  "prazo": "2026-12-01T20:00:00-03:00",
+  "historico": [
+    {
+      "quando": "2026-11-30T20:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (Conselho r1 30/11)"
+    },
+    {
+      "quando": "2026-11-30T22:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "bloqueada: o texto dos G01–G10 e das cópias só existe no Gerenciador do Léo"
+    }
+  ],
+  "atualizada_em": "2026-11-30T22:00:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo, sim ou não: você manda (print ou exportação, sem R$ nem conta) nome da campanha, texto principal, 1ª frase, formato, duração e link de cada G01–G10 e das cópias, e autoriza esse texto a ficar no repositório público? Recomendação: SIM."
+}

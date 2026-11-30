@@ -123,3 +123,9 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - **Conquista:** Nota subiu: precisa do reparo do login e do histórico de avaliações.
 - **Item:** Creed Aventus.
 - **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".
+
+## 2026-11-30 21:00 · Rodada 1 do Conselho
+- fiz: lojas-r1.md (2026-11-30); criei D-20261130-lojas-2 (Stark), -3 (Shelby), -4 (Escobar); atualizei lojas-agenda.md.
+- aprendi: developer.apple.com abriu hoje no WebFetch: até 70 páginas personalizadas, palavras-chave por página, analytics só após 5 downloads; apps.apple.com e play.google.com seguem sem permissão. Coleta 30/11 16h17Z: Play 3 (1★,5★,1★; 1★ de login na 1.0.3), App Store 6 com um 3★ (28/11, edição de manutenção trava), média ~4,7. Léo corrigiu em 30/11: o app TEM teste de 7 dias; comunicação sem "grátis/teste/dias" até OK dele (decisoes.md linha 32).
+- recebi: D-20261130-produto-1/-2 e trafego-3 tocam meu tema (login Android, versão 1.0.3).
+- pendente: OK do Léo nos 4 rascunhos; texto vivo da ficha; base visita→instalação; NUCLEO.md/guia desatualizados quanto ao teste.

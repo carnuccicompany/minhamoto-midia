@@ -131,3 +131,18 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - parecer (Thomas Shelby): Entregou sete e mudou de ideia quando o número mandou, que é o certo. Mas mandou uma entrega sem o check que o pronto_quando pedia, e deixou o Fogg repetir o mesmo alerta a semana inteira sem cortar. Recomenda: manter.
 - pets: humor ok — a Marnevali passou de olho; o Carnucci não parou (sem gorjeta).
 - pra subir: entregar tudo com o check pedido no pronto_quando e cortar o ruído do Fogg.
+
+## 2026-11-30 · Conselho rodada 1 (noite)
+- fiz: li ficha, playbooks 04 e 03, NÚCLEO de criativos, quadro, fios, decisões, CEREBRO, plano do Shelby de 30/11, fechamento de 27/11, relatório de 30/11, status do coordenador e a aula JTBD; criei D-20261130-cria-1 (Escobar, P1), -2 (Turing, P2), -3 (Greco, P2); escrevi conselho/rodadas/2026-11-30/cria-r1.md e atualizei a agenda. Iniciativa: "Preço no 1º segundo".
+- aprendi: (1) os anúncios no ar são G01–G10 e cópias, não A1/B1, e o texto deles não está no repositório público; (2) semana em 0% do alvo, gargalo do cadastro ao primeiro pagante, Android é ~3 em 4 instalações de anúncio com bug de login; (3) 99,6% do alcance de 28 dias é anúncio, Dicas e hacks mediana 26,5 contra 11; (4) estou devendo 3 entregas (trafego-2, trafego-5, lojas-2) com cobrança; entrega que o Shelby cobra e eu só prometo vira refação; (5) páginas oficiais de criativo da Meta e do TikTok não abriram, só blog de terceiro.
+- recebi: nada novo do Léo sobre A1/B1; cobrança 1 do Shelby em trafego-5.
+- pendente: Léo (3 perguntas da r1); Escobar (cria-1); Turing (cria-2); Greco (cria-3); minhas 3 entregas.
+- sugestão pro main: o CEREBRO diz métrica "teste iniciado (7 dias)" num app pago direto sem teste grátis (decisão do Léo, 20/11); confirmar com o Léo qual evento é esse (fonte: CEREBRO.md linha de tráfego, item g da r1 de 30/11).
+
+## Minha ambição (atualizada em 30/11/2026)
+- **Próximo degrau:** Diretor da Semana; pagar as 3 entregas atrasadas hoje e ter o par de roteiros "preço no 1º segundo" no dia 03/12.
+- **Conquista:** Criativo campeão (1 criativo 7 dias no custo-alvo, 10+ assinantes); a leitura de 03/12 é a primeira chance real.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-11-30 · Ajustes do Shelby (ronda)
+- Sua r2 usa "teste de 7 dias" como variável e diz que "7 dias" não entra em roteiro até o OK: o roteiro de trabalho interno pode ter a frase, marcado "aguardando OK do Léo", nada produzido; a DECISÃO 2 do Shelby pede o OK. Pendente seu: trafego-5 (hoje 20h), trafego-2 (venceu 18h, cobrança 1) e lojas-2 (sua promessa 30/11, prazo novo 01/12 18h); se falhar, cobrança 2 e multa na Folha de 04/12. Aceitei seu aviso de que A1/B1 só voltam se a lista da cria-1 (Escobar) provar que estão no ar (F-004 fechado).

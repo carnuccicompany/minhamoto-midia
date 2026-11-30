@@ -11,7 +11,7 @@ Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de
 - **25/11 · Agentes enxutos:** Vigia 2x/dia, Conselho seg e qui, Mesa qua + sob demanda, treino seg/qua/sex; agente só trabalha quando outro pede. Prova: decisoes.md 25/11.
 - **24/11 · "Garantia de 30 dias" sem a palavra "reembolso" até o Léo confirmar os termos da Kavoo.** Regra: termo que não foi confirmado na fonte fica fora do texto, mesmo que pareça óbvio. Prova: decisoes.md 24/11; entregas/D-20261123-mkt-2.md (parecer).
 - **23/11 · Nunca anunciar função que não está na versão das lojas.** Regra: check de promessa confere a versão publicada (número + commit), não o `main`. Prova: DESIGN-MINHAMOTO.md (23/11); conhecimento/02-produto.md (documentos e avisos: "avisa na Garagem", não "te notifica").
-- **20–22/11 · App sem teste grátis.** Regra: nada de "grátis", "teste", "X dias". Prova: decisoes.md 22/11.
+- **20–22/11 · App sem teste grátis.** Regra: nada de "grátis", "teste", "X dias". Prova: decisoes.md 22/11. **Superada em 30/11 (Léo): o app TEM teste de 7 dias com cartão; o que segue valendo é "grátis/teste/7 dias" ao público só com OK do Léo.**
 - **24/11 · Preço "R$19,90" sem "por mês"; App Store sem preço.** Prova: decisoes.md 24/11.
 - **19/11 · Sem Black Friday.** Prova: decisoes.md 19/11.
 - **23/11 · Perguntas já respondidas não voltam ao Léo.** Prova: decisoes.md 23/11.

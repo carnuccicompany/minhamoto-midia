@@ -6,7 +6,7 @@ Para: Pablo Escobar. Reescrito em 30/11/2026 pelo professor-chefe. Curto de prop
 - **Campanha só sobe pela conta da Ana Paula (Dolphin), feita pelo Léo** (28/11). Nunca pelo perfil do Léo (Matriz) nem pelo Chrome dele. O Tráfego entrega PACOTE: artes nomeadas, checklist, textos, links com UTM.
 - **MinhaMoto = landing → loja, otimizando IC no Pixel Novo** (26–27/11); nunca "Compra no site". Régua = **custo por assinante pago** (RevenueCat); IC só dá volume. Nada de verba sem OK.
 - Conjunto novo nasce com **posicionamento manual sem WhatsApp Status**, identidade "Página do Facebook", recomendações da Meta desmarcadas, Destinos conferidos (27–28/11). Não pausar DD10 nem LC9.
-- App **sem teste grátis**: nada de "teste", "trial", "grátis", "X dias" (20/11). StartTrial nunca dispara.
+- App **TEM teste de 7 dias com cartão** (Léo, 30/11; ~~sem teste grátis, 20/11~~). Medida principal: teste iniciado por campanha, depois teste → pago. "Teste", "grátis" e "7 dias" na copy só com OK do Léo. ~~StartTrial nunca dispara~~: evento de teste iniciado existe e é o candidato a otimização (D-20261130-trafego-1).
 - Campanhas dos **Corretores não se editam sem OK do Léo** (18/11). Destino do anúncio conferido antes de verba (link do @minhamotoapp bloqueado, 23/11).
 - **Perfect Class (25/11):** proteger conta e sinal vem ANTES de escalar; um pixel/conversão por produto; oferta saturada volta com ângulo novo. "Dois produtos juntos, um para": diagnosticar com dado.
 - Margem dos Corretores se mede em mês cheio e boas fases, nunca no fim de campanha morrendo (25/11).

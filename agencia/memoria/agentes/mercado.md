@@ -85,3 +85,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - parecer (Thomas Shelby): Leva o Diretor da Semana e o Fogo da Marnevali pelo setor, e quem carregou foi o Sun Tzu. Conferiu bem as entregas do Stark, mas dois erros de fonte numa semana é muito pra quem vive de ver primeiro. Recomenda: manter.
 - pets: humor foda — a Marnevali soltou fogo pro alto na passagem e o Carnucci subiu na mesa pra ganhar carinho (Fogo + Carinho: +15 XP, C$ 8).
 - pra subir: zero erro de fonte; voltar a passar o Sun Tzu no placar.
+
+## 2026-11-30 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-11-30/mercado-r1.md; criei D-20261130-mercado-1 (Sun Tzu, apps por país), -2 (Stark, idioma do app) e -3 (Turing, % por modelo); corrigi o prazo da D-20261126-mercado-3 (erro meu); atualizei a agenda.
+- aprendi: EUA motos +0,3% em 9 meses de 2026 (MIC via Powersports Business, 17/11); UK +12,9% só em janeiro (MCIA via Visordown). Nenhuma parcial de novembro após dia 18 nem calendário de licenciamento 2027 oficial achado; Detrans soltam em dezembro.
+- pendente: radar de 01/12; Biblioteca de Anúncios (Léo); idioma do app; mapa gringo 03/12.

@@ -68,3 +68,15 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - parecer (Thomas Shelby): Primeira semana na cadeira e só fala de reunião. Diretor de Infoprodutos se mede em venda dos Corretores; sem placar, não tem como ganhar ponto. A Marnevali passou acuada. Recomenda: manter.
 - pets: humor fraco — a Marnevali passou acuadinha, de cabeça baixa; o Carnucci não foi e a Fartuzzi encarou mais tempo (sem multa, fica registrado).
 - pra subir: colocar de pé o placar de vendas dos Corretores (em %) e entregar uma demanda conferida.
+
+## 2026-11-30 (Conselho, rodada 1)
+- fiz: li ficha, estrutura enxuta, playbook 12, núcleo, decisões (até 30/11), fios, quadro, boletim, metas, coordenador, master-3. Escrevi agencia/conselho/rodadas/2026-11-30/mkt-r1.md; criei D-20261130-mkt-1 (Turing, série em % por criativo), -2 (Disney, roteiro K7 estilo K-6) e -3 (Shelby, pedido do cliente do Mapa Visual); aceitei D-20261124-mkt-2 com 3 dias de atraso de conferência (meu erro); atualizei mkt-agenda.md.
+- aprendi: (1) Shelby me deu a D-20261130-master-3 (P1): custo por venda ~135% do teto em 27/11, K-2 a K-6 ~40% abaixo em 28/11 (1 dia), e cliente do Mapa Visual sem receber desde 25/11 (prova até 30/11 23h). (2) Léo 30/11: "Corretores" é um produto só; K1, K2 são nomes de criativo. (3) Léo 30/11: criativo novo nasce de criativo validado, nome por partes (K8 - Corretores - G03 B02 C01); nada de mexer em campanha pelo navegador. (4) Kavoo: sem documento achado que confirme reembolso para a UTMify. Página oficial da Meta sobre Andromeda bloqueada nesta sessão.
+- recebi: Turing entregou D-20261124-mkt-2 (só especificação); carnucci-dados segue fechado nesta sessão.
+- pendente: respostas do Léo (pedido do cliente, OK do K7, termos da Kavoo); mkt-1/-2/-3 de 30/11; D-20261120-mkt-2 e D-20261123-mkt-1 bloqueadas "qg"; conferir cada entrega em até 24h.
+
+## Minha ambição (atualizada em 30/11/2026)
+- Próximo degrau: Diretor do Mês. Conquista que persigo: Primeira venda atribuída (K7 ou K-6 com variável isolada). Item: Rolex Submariner. Regra: só vale o que tem prova.
+
+## 2026-11-30 · Ajustes do Shelby (ronda)
+- A mkt-3 foi cancelada: o pedido do cliente do Mapa Visual está com a Moneypenny (master-5, 01/12 9h); o item 1 da master-3 passa pra lá. A meta "custo por venda do K7 dentro de 100% do teto até 04/12" não é medível (roteiro 03/12, produção só com OK do Léo); K7 é lido na semana de 07/12, até 04/12 vale K-2 a K-6. Roteiro do K7 aprovado como texto. Pergunta da garantia/Kavoo (reembolso e UTMify) segue pro Léo (PERGUNTA 2). Conferir entrega em até 24 h continua regra (falha de 27/11 registrada).

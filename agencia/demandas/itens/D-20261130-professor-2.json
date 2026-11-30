@@ -3,10 +3,13 @@
   "copia": [
     "master"
   ],
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-11-30T12:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-professor-2.md",
+    "resumo": "O que muda em 2027 com links e 3 perguntas pro contador; só o Léo leva ao contador."
+  },
   "cobrancas": 0,
   "id": "D-20261130-professor-2",
   "para": "dados",
@@ -20,6 +23,14 @@
       "quando": "2026-11-30T12:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 30/11)"
+    },
+    {
+      "quando": "2026-11-30T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "preparada; bloqueada pro líder (contador é via Léo)"
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo, posso mandar ao contador as 3 perguntas sim/não da CBS 2027 e da NFS-e de março (regime entra na CBS em janeiro? Kavoo emite a nota nova? quanto muda o ROAS de equilíbrio em %)? sim/não",
+  "atualizada_em": "2026-11-30T23:00:00-03:00"
 }

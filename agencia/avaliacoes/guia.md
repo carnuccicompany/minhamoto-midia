@@ -12,6 +12,7 @@ Aprovado pelo Léo em 17/11/2026. Vale para o robô de respostas e para qualquer
 - **Não pedir ideias/sugestões** para quem não deu sugestão.
 - **Personalize:** cite o que a pessoa escreveu (o recurso que elogiou, o problema que relatou). Nunca a mesma resposta para duas avaliações seguidas.
 - **Fechamento das positivas (4–5★):** "Conte com a gente em cada quilômetro!" (escolhido pelo Léo).
+- **Teste e preço (30/11):** o app tem teste de 7 dias com cartão, mas a resposta pública não escreve "grátis", "teste" nem "7 dias" sem OK do Léo; se a pessoa perguntar sobre cobrança ou teste, orientar o cancelamento pela loja (modelo de cobrança abaixo) e passar ao Léo.
 - **Sugestão / "não tem tal recurso":** dizer que a sugestão foi encaminhada ao time e entrou na lista de melhorias. Se o recurso já existe no app, explicar onde está.
 
 ## Quem responde

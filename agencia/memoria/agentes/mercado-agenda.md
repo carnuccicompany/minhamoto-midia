@@ -53,3 +53,10 @@
 - Prova de que errei: IC por clique da variante não passar da genérica em 7 dias com mesmo orçamento, ou o texto exigir fato não provado.
 - Correção minha: queda de novembro é sazonal (CG 160 −13,5% de out pra nov/2025, AutoPapo); "mercado esfriou" sai do meu vocabulário sem comparar com novembro do ano anterior.
 - Pendente: meta em número, SDK, item 6 do Davi, Biblioteca de Anúncios (Léo), resposta às 3 perguntas de hoje.
+
+## Atualização 30/11/2026 (rodada 1)
+- Iniciativa nova que escolhi: **mapa de entrada gringo em 1 página** (D-20261126-master-2, 03/12). Hipótese: Portugal primeiro (mesmo idioma, euro); EUA/UK só depois de tradução. Demandas: D-20261130-mercado-1 (Sun Tzu, apps e preços), -2 (Stark, idioma do app), -3 (Turing, % por modelo desde 28/11).
+- F-002: variante CG 160 espera a leitura de 03/12 do dia 1 (F-008). Landing por modelo só com fato provado.
+- Prova de que errei: o app já estar em inglês/PT-PT e eu ter descartado cedo; ou % por modelo não concentrar nos 4 líderes.
+- Correção minha: prazo errado na D-20261126-mercado-3 (30/11 12h pra radar de 01/12); movi e anulei a cobrança.
+- Pendente: Biblioteca de Anúncios (Léo), radar de 01/12, calendário de licenciamento 2027 oficial.

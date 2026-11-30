@@ -1,0 +1,39 @@
+{
+  "id": "D-20261130-mkt-1",
+  "de": "mkt",
+  "para": "dados",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Custo por venda dos criativos K-2 a K-6 e dos 3 estilos novos em % do teto (28/11 a 03/12), por criativo, no resumo em %",
+  "por_que": "D-20261130-master-3 (P1, 04/12 12h) me manda entregar o custo por venda de K-2 a K-6 e do primeiro dos 3 estilos em % do teto, e esta sessão não lê o carnucci-dados. Fonte do ponto de partida: master-3 diz custo por venda ~35% acima do teto em 27/11 e ~40% abaixo em 28/11 (1 dia, poucas vendas). Sem a série por criativo não há regra de cortar ou manter (regra em % de D-20261123-mkt-3 já aceita).",
+  "pronto_quando": "Linha por criativo (K-2, K-3, K-4, K-5, K-6 e cada estilo novo) em agencia/demandas/entregas/D-20261130-mkt-1.md ou no bloco corretores de dados/resumo-pct.json: custo por venda em % do teto por dia de 28/11 a 03/12, nº de vendas só como faixa (menos de 10 / 10 a 29 / 30 ou mais) com a marca amostra_insuficiente quando valer, fonte e data da leitura. Sem R$ e sem contagem absoluta. Se não der pra ler, status bloqueada dizendo o quê e de quem.",
+  "prioridade": "P2",
+  "prazo": "2026-12-03T09:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-11-30T11:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-mkt-1.md",
+    "resumo": "Sem dado: não há série diária por criativo nem resumo-pct.json; libera QG ou Léo (UTMify)."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T11:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-11-30T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceita; custo por venda em % do teto por dia só sai com série diária por criativo (Corretores); sem a ponte entrego 'sem dado'"
+    },
+    {
+      "quando": "2026-11-30T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entregue: Sem dado: não há série diária por criativo nem resumo-pct.json; libera QG ou Léo (UTMify)."
+    }
+  ],
+  "atualizada_em": "2026-11-30T23:00:00-03:00"
+}

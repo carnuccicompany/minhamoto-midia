@@ -1,0 +1,32 @@
+{
+ "id": "D-20261130-lojas-3",
+ "de": "lojas",
+ "para": "master",
+ "copia": [
+  "lojas"
+ ],
+ "titulo": "Levar ao Léo hoje 2 sim/não: OK dos 4 rascunhos de 1-3★ parados e OK fixo pro Ted usar o texto do guia nos 1-2★ de bug",
+ "por_que": "4 rascunhos esperam o Léo: Play 1★ ec124592 (11 dias, já fora da janela da API), 9cf8bcc9 (29/11), 0a2d444d (30/11) e o 3★ da App Store de 28/11 (dados/avaliacoes/respostas.json e ultimas.json). Nota do Play em 3,8 contra meta 4,7+; resposta rápida ao 1★ é a única alavanca de nota que depende só de um OK. Pergunta já foi feita 4 vezes (22, 23, 24 e 27/11 em perguntas-pendentes.md) sem resposta registrada. Textos já seguem o guia, sem 'grátis', 'teste' ou 'X dias' (a regra de comunicação segue valendo até o Léo liberar, decisões de 30/11).",
+ "pronto_quando": "Dois sim/não escritos pro Léo, com os 4 textos colados: (1) publica os 4 rascunhos como estão? (2) o Ted pode publicar sozinho 1-2★ de bug usando o texto do guia, com aviso no celular depois? Status 'bloqueada' com bloqueio 'lider' e a resposta registrada em decisoes.md quando vier.",
+ "prioridade": "P1",
+ "prazo": "2026-12-01T21:00:00-03:00",
+ "status": "cancelada",
+ "criada_em": "2026-11-30T21:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-11-30T21:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-11-30T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "cancelada: duplica a D-20261130-leo-2 (Léo adiou em 30/11 16h38)"
+  }
+ ],
+ "motivo_cancelamento": "O Léo já respondeu hoje (30/11 16h38, D-20261130-leo-2): não responder agora, mas não esquecer. Perguntar de novo hoje seria repetir pergunta resolvida (regra 'Antes de levar decisão'). O 'OK fixo pro Ted' ficou anotado na leo-2.",
+ "atualizada_em": "2026-11-30T19:40:00-03:00"
+}

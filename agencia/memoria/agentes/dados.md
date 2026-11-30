@@ -157,3 +157,17 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - **Próximo degrau:** seguir Diretor (XP 96 de 1500) e Conselheiro; defender a cadeira com número provado.
 - **Conquista da semana:** Previu o gargalo (precisa da 1ª leitura em % por etapa; depende da 1.0.2 ao vivo e da ponte).
 - **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-11-30 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-11-30/dados-r1.md; criei D-20261130-dados-1 (Escobar), -2 (Moneypenny), -3 (Hemingway).
+- aprendi: RevenueCat State of Subscription Apps 2026 (https://www.revenuecat.com/state-of-subscription-apps-2026/): download→pago D35 mediana 10,7% com paywall duro, 2,1% freemium. Alcance 28d +163% de 23 a 30/11, 99,6% anúncio (insights-2026-11-30.json). Meta 0% em 23 a 29/11 (metas.json). Pesquisa SKAN/AdAttributionKit: nada novo com data relevante.
+- erro a evitar: nenhum novo. Sem carnucci-dados, funil por etapa é "sem dado"; os 90% de cadastro e 3 em 4 Android vêm da master-2 (Shelby), não conferi.
+- pendente: trafego-1 (H2/H8) e trafego-3 vencem hoje; master-2 02/12; 1ª leitura da iniciativa 03/12; respostas do Léo (1.0.2, testes ativos, print do pixel).
+
+## Minha ambição (atualizada em 30/11/2026)
+- **Próximo degrau:** seguir Diretor (XP 96 de 1500) e Conselheiro; defender a cadeira com número provado.
+- **Conquista da semana:** Previu o gargalo: a 1ª razão pagante÷instalação por plataforma em 03/12.
+- **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-11-30 · Ajustes do Shelby (ronda)
+- A master-2 foi corrigida: o item 2 ("explicar testes ativos num app sem teste grátis") caiu, o app TEM teste de 7 dias; agora pede quantos testes já têm 7 dias completos. Seu NUCLEO e LICOES voltaram a dizer que o benchmark teste→pago vale por etapa. Pergunta 3 aprovada pro Léo (print do Events Manager). A master-6 do Escobar pede que você confira a conta de cada linha da regra de decisão. Pendências bloqueadas pela ponte seguem sem culpa sua; entregar "sem dado + quem libera".

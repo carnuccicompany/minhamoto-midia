@@ -1,0 +1,40 @@
+{
+  "id": "D-20261130-cria-2",
+  "de": "cria",
+  "status": "entregue",
+  "criada_em": "2026-11-30T20:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-cria-2.md",
+    "resumo": "Sem dado: falta código do criativo no OneLink (dados-1) e ponte; pagante só ~05/12."
+  },
+  "cobrancas": 0,
+  "para": "dados",
+  "copia": [
+    "cria",
+    "trafego"
+  ],
+  "titulo": "Ranking por criativo (G01 a G10) em %: instalação, cadastro, paywall e pagante, Android e iOS separados",
+  "por_que": "A régua da meta é assinante pago novo por semana, hoje em 0% do alvo (merito/metas.json). O topo respondeu em 28/11 (cerca de 9 em cada 10 instaladores cadastraram, plano da semana 30/11), o gargalo é do cadastro ao primeiro pagante e ninguém sabe qual gancho atrai quem paga. A matriz de cobranças (COBRANCAS.md) pede ranking com dado de assinatura, não de clique. A 1ª leitura útil é 03/12.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-cria-2.md com tabela por criativo: % de cadastro por instalação, % de pagante por cadastro (ou 'sem dado' com o motivo), por plataforma, e quais criativos têm volume mínimo pra leitura (corte do Escobar). Só %, sem número absoluto nem R$. Sem veredito de ângulo com menos volume que o corte.",
+  "prioridade": "P2",
+  "prazo": "2026-12-03T12:00:00-03:00",
+  "historico": [
+    {
+      "quando": "2026-11-30T20:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (Conselho r1 30/11)"
+    },
+    {
+      "quando": "2026-11-30T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceita; tabela por criativo exige o código do criativo no link (dados-1, Escobar); sem código só leio por plataforma"
+    },
+    {
+      "quando": "2026-11-30T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entregue: Sem dado: falta código do criativo no OneLink (dados-1) e ponte; pagante só ~05/12."
+    }
+  ],
+  "atualizada_em": "2026-11-30T23:00:00-03:00"
+}

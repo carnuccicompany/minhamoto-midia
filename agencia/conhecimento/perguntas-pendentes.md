@@ -32,3 +32,8 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - A 1.0.2 já está nas duas lojas? Que dia? (Stark, Turing, Bezos)
 - A primeira tela da landing mostra "R$19,90" e a escolha da moto? O dia 1 roda em iOS e Android ou só iOS? Qual endereço o Instagram recusou? (Disney, Escobar)
 - Corretores: a garantia de 30 dias é reembolso total pela Kavoo e a Kavoo manda o reembolso pra UTMify? O Acesso Essencial listar os mesmos itens do Completo é erro da página? (Cardone)
+
+## Aprovadas pelo Shelby, Conselho 30/11/2026
+- Léo/Davi: a versão 1.0.3 existe no Play e a 1.0.2 no iOS? Que data e build de quem? (o repositório do app termina na 1.0.2; D-20261130-produto-2) (Stark, Bezos, Turing)
+- Léo, Corretores: a garantia de 30 dias é reembolso total pela Kavoo, e a Kavoo avisa a UTMify? Sim/não (Cardone; já perguntado em 24 e 26/11)
+- Léo: o Events Manager do pixel novo mostra "Compra" e "Teste iniciado"? Print ou sim/não (Turing)

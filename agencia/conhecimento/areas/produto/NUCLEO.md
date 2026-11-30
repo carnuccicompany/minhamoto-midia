@@ -3,7 +3,7 @@
 Para: Tony Stark e Steve Jobs. Reescrito em 27/11/2026 pelo professor-chefe, no 1º treino do setor. Curto de propósito: o resto está na biblioteca (índice no fim). Antes de propor, busque o tema: `grep -ril "<tema>" agencia/conhecimento/areas/produto/`. Antes de falar do app: `git log -1` no minhamotooficial (só leitura).
 
 ## 1. Correções do Léo (nunca repetir)
-- **Sem teste grátis:** nada de "grátis", "teste" ou "X dias" em tela, loja, anúncio ou proposta (20/11).
+- **TEM teste de 7 dias com cartão** (Léo, 30/11; ~~sem teste grátis, 20/11~~): medida instalação > teste iniciado > pago, por plataforma. "Grátis", "teste" e "X dias" em tela, loja, anúncio ou proposta só com OK do Léo.
 - **Preço:** "R$19,90", nunca "por mês" em anúncio, post e vídeo; carrossel sem preço (26/11); criativo da App Store sem preço (24/11, Apple 2.3.14). Nunca "vitalício".
 - **Paywall não se mexe** (preço, planos, ordem, texto) sem OK do Léo/Davi; código do app é só leitura.
 - **Visual 1.0.2 é o único:** telas de 17/11 e `ios-1.0/` proibidas em mockup e proposta (26/11).
@@ -19,7 +19,7 @@ Para: Tony Stark e Steve Jobs. Reescrito em 27/11/2026 pelo professor-chefe, no 
 5. Medir por plataforma (iOS e Android separados) e com receita depois de reembolso, não conversão bruta.
 
 ## 3. Lições recentes da casa (LICOES.md)
-- 27/11: o paywall escreve "dias grátis" sozinho se a loja tiver oferta introdutória. Ninguém liga oferta na App Store Connect ou no Play.
+- 27/11: o paywall escreve "dias grátis" sozinho se a loja tiver oferta introdutória. ~~Ninguém liga oferta na App Store Connect ou no Play.~~ Superado em 30/11: o app TEM teste de 7 dias com cartão, então a oferta existe e o paywall pode mostrar o texto; conferir na tela publicada o que aparece antes do OK do Léo pra copy.
 - 26/11: código tratado como de 17/11 por 3 dias. `git log -1` no começo de toda rodada.
 - 26/11: SDK do AppsFlyer no código desde 24/11; compra chega na Meta desde 26/11 (corrige a lição de 24/11).
 - 26/11: pergunta copiada com corte mudou de sentido (devolvida). Copiar sem cortar.

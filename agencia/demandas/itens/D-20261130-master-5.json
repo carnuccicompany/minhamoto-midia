@@ -1,0 +1,42 @@
+{
+ "id": "D-20261130-master-5",
+ "de": "master",
+ "para": "master:secretario-do-conselho",
+ "copia": [
+  "mkt",
+  "master"
+ ],
+ "titulo": "Cliente do Mapa Visual que escreveu em 25/11 sem receber o produto: confirmar o rascunho de resposta no Gmail e o estado do pedido",
+ "por_que": "Produto pago sem entrega há 5 dias é o erro que o Léo veria (fechamento de 27/11; master-3 item 1). O Cardone não vê Gmail nem Kavoo nesta rotina e a mkt-3 pedia o e-mail ao Léo, mas a Moneypenny já tem a mensagem e o rascunho desde 25/11 (resumo da caixa de 25/11). Cliente esperando derruba a nota do produto e vira pedido de estorno.",
+ "pronto_quando": "Em agencia/demandas/entregas/D-20261130-master-5.md, sem nome, e-mail ou dado do cliente: (a) se a mensagem de 25/11 ainda está na caixa e se o rascunho de resposta existe no Gmail (sim/não; se não, criar rascunho curto, sem a palavra 'reembolso', sem enviar); (b) se alguém já respondeu; (c) a linha 'Léo: aprovar e enviar o rascunho X' pro bilhete das 9h. Nada é enviado por agente. (d) Em uma linha, sem valor: o que é o 'Kavoo vence 01/12' das suas pendências (cobrança da plataforma de vendas dos Corretores?), quem paga e se o prazo é amanhã; se for pagamento que pode tirar a página de vendas do ar, vai pro bilhete das 9h como pergunta com relógio.",
+ "prioridade": "P1",
+ "prazo": "2026-12-01T09:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-11-30T19:40:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261130-master-5.md",
+  "resumo": "Sem Gmail nesta rodada: (a) e (b) não verificados; linha pro bilhete das 9h pronta; Kavoo 01/12 detalhado só no privado, vai como pergunta com relógio."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-11-30T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda 30/11): troca da mkt-3"
+  },
+  {
+   "quando": "2026-11-30T19:45:00-03:00",
+   "quem": "master",
+   "o_que": "item (d) acrescentado: vencimento da Kavoo em 01/12"
+  },
+  {
+   "quando": "2026-11-30T21:00:00-03:00",
+   "quem": "master:secretario-do-conselho",
+   "o_que": "bloqueada: rodada em nuvem sem Gmail/Kavoo/repo privado; prova só existe lá; entrega parcial gravada, nada inventado"
+  }
+ ],
+ "atualizada_em": "2026-11-30T21:00:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Léo: (1) já respondeu ao cliente do Mapa Visual de 25/11? (2) o vencimento da Kavoo em 01/12 é pagamento que pode tirar a página de vendas do ar? (sim/não)"
+}

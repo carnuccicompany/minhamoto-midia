@@ -56,3 +56,11 @@
 - Criadas: D-20261126-cria-1 (Escobar, P1 27/11 19h), -2 (Turing, P2 29/11), -3 (Fogg, P1 27/11 19h; 18h de 24/11 falhou, F-006 não fecha).
 - Aguardando: Léo (D-20261123-cria-2, vence 26/11 20h; landing mostra preço e escolha da moto; iOS/Android; data do dia 1); Stark/Davi (D-20261120-cria-3); Greco (D-20261122-cria-3).
 - Se o Léo disser não em A1/B1: dia 1 sobe só com roteiro em texto e o motivo vira regra no DESIGN-MINHAMOTO.
+
+## Atualização 30/11 (noite, r1)
+- Fato novo: anúncios do MinhaMoto no ar desde 28/11 com G01–G10 e 9 cópias (não são A1/B1); CA sem saldo hoje por decisão do Léo. Plano do Shelby (30/11): 1ª leitura útil em 03/12; produção diária e os outros anúncios do dia 1 só depois dela e do OK dos sócios. Regra nova de 30/11: criativo novo nasce de criativo validado; nada em massa; nada pelo Gerenciador no navegador.
+- Iniciativa nova: "Preço no 1º segundo" (3 pares, 1 variável, texto em roteiro até 03/12 21h, depois do ranking das 12h). Critério: pagante por instalação maior no par com preço, Android e iOS separados, depois do volume mínimo do Escobar. Sem baseline: não prometo %. Se a lista dos G (cria-1) não vier, o par vira chute e eu não escrevo.
+- Criadas: D-20261130-cria-1 (Escobar, P1 01/12 20h, lista dos G), -2 (Turing, P2 03/12 12h, ranking em %), -3 (Greco, P2 02/12 18h, frases de usuário).
+- Devo (entrego na rodada de demandas de hoje): D-20261127-trafego-2 (cobrança 1), D-20261126-trafego-5 (Shelby cobra, 20h; se A1/B1 não estão no ar, declaro caducada), D-20261126-lojas-2 (prometi 30/11). D-20261126-mercado-1 foi reprogramada pro Shelby para 04/12 (2º teste).
+- Aguardando: Léo (cria-2 antiga, 3 perguntas desta r1); Stark/Davi (cria-3 de 20/11, 3 dias de atraso); Greco (cria-3 de 22/11, biblioteca); Stark (master-4, workflows, 01/12 18h); Escobar (cria-1 nova).
+- Cobrar o Fogg: nenhum alerta sem fato novo (Folha 27/11, 11 repetidos).

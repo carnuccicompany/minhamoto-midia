@@ -1,0 +1,31 @@
+{
+ "id": "D-20261130-mkt-3",
+ "de": "mkt",
+ "para": "master",
+ "copia": [],
+ "titulo": "Cliente do Mapa Visual que escreveu em 25/11: preciso do pedido (só o Léo tem) pra conferir na Kavoo e deixar o rascunho de resposta pronto",
+ "por_que": "D-20261130-master-3, item 1 (30/11 23h): prova do atendimento ao cliente que escreveu em 25/11 sem receber o produto. Produto pago sem entrega é o erro que o Léo veria (fechamento de 27/11). Nesta sessão não vejo o Gmail nem a Kavoo e nome ou e-mail de cliente não entram no repositório público; sem o pedido eu só consigo fazer o texto genérico.",
+ "pronto_quando": "O Léo passa por canal privado o e-mail do comprador ou o número do pedido; em seguida está registrado (sem dado do cliente) em agencia/demandas/entregas/D-20261130-mkt-3.md: (a) se a compra consta na Kavoo como aprovada, (b) se o e-mail de acesso saiu, (c) rascunho de resposta curto pro Léo aprovar, sem enviar, sem a palavra reembolso. Se o Léo não responder até o prazo, status bloqueada com bloqueio lider.",
+ "prioridade": "P1",
+ "prazo": "2026-11-30T21:00:00-03:00",
+ "status": "cancelada",
+ "criada_em": "2026-11-30T11:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-11-30T11:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-11-30T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "cancelada: o pedido do cliente está no Gmail da Moneypenny; trocada pela master-5"
+  }
+ ],
+ "atualizada_em": "2026-11-30T19:40:00-03:00",
+ "pergunta_ao_leo": "Léo, pode me passar o e-mail ou o número do pedido do cliente que escreveu em 25/11 dizendo que não recebeu o Mapa Visual? (resposta curta)",
+ "motivo_cancelamento": "Não precisa pedir o e-mail ao Léo: a Moneypenny leu a mensagem do cliente na caixa em 25/11 e deixou rascunho de resposta no Gmail (memória dela, 25/11). Falta só localizar, conferir a compra na Kavoo e o Léo aprovar e enviar. Trocada por D-20261130-master-5 (Moneypenny, cc Cardone)."
+}

@@ -1,0 +1,34 @@
+{
+ "id": "D-20261130-produto-1",
+ "de": "produto",
+ "para": "produto:analista-do-paywall",
+ "copia": [
+  "produto"
+ ],
+ "titulo": "Jobs: mapear no código o caminho cadastro > sessão > paywall no Android e listar onde ele pode falhar (alimenta D-20261130-lojas-1)",
+ "por_que": "Play de 30/11 (dados/avaliacoes/ultimas.json): 2 de 3 avaliações são 1★ de entrada ('não acessa após o cadastro', 'não conecta após o login'), uma delas na 1.0.3; D-20261130-lojas-1 conta 4 de 5 1★ do tipo e cerca de 3 em 4 instalações de anúncio são Android (D-20261130-master-2). Quem não entra não chega ao paywall: trava assinante pago novo.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-produto-1.md com: o caminho do código do cadastro até o paywall, com arquivo:linha e commit (git log -1 rodado antes); cada ponto onde pode falhar só no Android (ex.: verificação Turnstile fail-closed em src/lib/captcha.ts e src/components/turnstile.tsx na WebView http://localhost; sessão; RevenueCat configure), marcado como provado, hipótese ou não visto; que log ou evento falta pra provar. Só leitura, nada mexido no app, sem chute de causa.",
+ "prioridade": "P1",
+ "prazo": "2026-12-01T20:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-11-30T20:00:00-03:00",
+ "fio": "F-005",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261130-produto-1.md",
+  "resumo": "Caminho cadastro>sessão>paywall com arquivo:linha no commit 03bfa3f; 10 pontos de falha marcados provado/hipótese/não visto. Premissa corrigida: Android é https://localhost e o Turnstile roda no iframe de /verificacao-app."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-11-30T20:00:00-03:00",
+   "quem": "produto",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-11-30T21:00-03:00",
+   "quem": "produto:analista-do-paywall",
+   "o_que": "entregou: Caminho cadastro>sessão>paywall com arquivo:linha no commit 03bfa3f; 10 pontos de falha marcados provado/hipótese/não visto. Premissa corrigida: Android é https://localhost e o Turnstile roda no iframe de /verificacao-app."
+  }
+ ],
+ "atualizada_em": "2026-11-30T21:00-03:00"
+}

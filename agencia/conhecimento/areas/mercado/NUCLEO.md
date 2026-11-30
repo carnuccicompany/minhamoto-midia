@@ -3,7 +3,7 @@
 Para: Salvatore Greco e Sun Tzu. Reescrito em 30/11/2026 pelo professor-chefe (primeiro treino completo do setor). Curto de propósito; o resto está na biblioteca. Antes de propor ou produzir, busque o tema: `grep -ril "<tema>" agencia/conhecimento/areas/mercado/`.
 
 ## 1. Correções do Léo (nunca repetir)
-- App MinhaMoto **sem teste grátis**: nada de "grátis", "teste" ou "X dias" em lugar nenhum (20/11).
+- App MinhaMoto **TEM teste de 7 dias com cartão** (Léo, 30/11; ~~sem teste grátis, 20/11~~). "Grátis", "teste" e "X dias" em comunicação ao público só com OK do Léo.
 - Preço "R$19,90", nunca "por mês"; asset da App Store sem preço (24/11). Nunca "vitalício". Sem Black Friday (19/11).
 - MinhaMoto anuncia pra **landing → loja (IC)** (26/11); landing por modelo é variante medida por `utm_term`, só com fato provado, nada no ar sem sim do Léo.
 - Norte (25/11): levar a Carnucci pra fora (EUA/Europa). Dossiê de país novo segue o FUNDAMENTOS §6.

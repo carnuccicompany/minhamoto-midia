@@ -79,3 +79,11 @@ Reuniões do Conselho até hoje: 20/11, 22/11, 23/11, 24/11 e 26/11 (5). Fio que
 - **F-008** dia 1 landing → loja: no ar desde 28/11 (Escobar). Primeira leitura útil de custo por assinante pago em 03/12; demanda D-20261130-master-1.
 - **F-001** medição: o funil sem evento de paywall e de compra por etapa segue sem resposta do Davi (pergunta B); Turing cobre por inferência na D-20261130-master-2.
 - **F-005** 1★ de sync: Android é ~3 em 4 instalações dos anúncios; decisão 2026-11-019 (manter até 03/12).
+
+## Estado em 30/11 à noite (6 reuniões; ronda do Shelby)
+- **F-001** medição: a parte do Davi (pergunta B: `paywall_view` e eventos de funil) está parada há 6 reuniões. Entra na DECISÃO 1 de 30/11 junto com o login do Android. Plano B do Turing (inferência) segue na D-20261130-master-2.
+- **F-004** vídeos A/B: **FECHADO por superação** (Shelby, 30/11). O Léo refez as campanhas em 27/11 (G01–G10 e cópias, no ar desde 28/11); A1/B1 só voltam se a lista da D-20261130-cria-1 (Escobar, 01/12 20h) mostrar que estão no ar. A D-20261126-trafego-5 caduca com essa lista.
+- **F-005** 1★ Android: **mudou de natureza** (era "sync da 1.0.1", agora é entrada/login: 4 de 5 1★ do Play, a maior parte das instalações dos anúncios é Android). Dono: Stark (lojas-1, produto-1, trafego-3). Vira a DECISÃO 1.
+- **F-006** executores: **FECHADO** (Shelby, 30/11). 27, 28 e 29/11 fecharam 4 de 4 e 30/11 foi cumprido; falhas de 18h só em 24 e 26/11 (Fogg, cria-3 aceita). Reabre se falhar de novo.
+- **F-002** modelo: estável (4 líderes; variante CG 160 depois da leitura de 03/12). Greco: o app só tem PT-BR e compra em BRL (Stark, código), o que muda o mapa da gringa.
+- **F-008** dia 1 landing → loja: no ar. **Correção do Shelby:** com teste de 7 dias com cartão, a 1ª leitura de 03/12 vê cadastro e teste iniciado; custo por assinante PAGO só a partir de 05/12 (D-20261130-master-1 e master-6).

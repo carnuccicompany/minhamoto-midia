@@ -5,7 +5,7 @@ Para: Alan Turing e Ernest Hemingway. Reescrito em 30/11/2026 pelo professor-che
 ## 1. Correções do Léo (nunca repetir)
 - **Régua do MinhaMoto = custo por assinante pago (RevenueCat)**; IC é volume (26/11). Venda por anúncio no AppsFlyer (OneLink: Android exato, iOS parcial), total no RevenueCat. UTMify nunca vê venda de dentro do app.
 - Margem e meta dos Corretores: **mês cheio e melhores fases**, nunca o fim de uma campanha morrendo; sempre dizer a janela (25/11).
-- App **sem teste grátis**: nada de "grátis", "teste", "X dias"; benchmark teste→pago não vale (20/11).
+- App **TEM teste de 7 dias com cartão** (Léo, 30/11; ~~sem teste grátis, 20/11~~): o benchmark teste→pago passa a valer por etapa (instalação→teste, teste→pago; só leio teste→pago a partir do 8º dia). "Grátis/teste/7 dias" ao público só com OK do Léo.
 - **Recuperação de Pix cancelada** (25/11): não propor de novo sem o Léo pedir.
 - Público só com %; R$, assinantes e custo só no `carnucci-dados`. Vazamento de chave é prioridade máxima (23/11).
 - Preço "R$19,90", nunca "por mês". Sem Black Friday. Não perguntar de novo: Kavoo + UTMify; garantia de 30 dias; teto por assinante no privado.

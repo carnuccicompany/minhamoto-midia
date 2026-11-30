@@ -11,7 +11,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com IC ÷ cliques no link da genérica por dia, em % (índice, sem número absoluto), razão A1/B1 e dias de leitura; se a ponte de % do QG não existir, 'sem dado' com o dono do bloqueio.",
   "prioridade": "P2",
   "prazo": "2026-12-01T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-11-27T23:20:00-03:00",
   "fio": "F-002",
   "entrega": null,
@@ -21,6 +21,13 @@
       "quando": "2026-11-27T23:20:00-03:00",
       "quem": "trafego",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-11-30T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "sem dado: IC por clique da genérica depende da ponte de % do QG; leio no dia seguinte à ponte"
     }
-  ]
+  ],
+  "atualizada_em": "2026-11-30T20:00:00-03:00",
+  "bloqueio": "qg"
 }

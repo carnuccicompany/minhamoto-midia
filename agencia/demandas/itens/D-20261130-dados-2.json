@@ -1,0 +1,36 @@
+{
+ "id": "D-20261130-dados-2",
+ "de": "dados",
+ "para": "master:secretario-do-conselho",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Ler no Gmail o aviso das notas fiscais rejeitadas e dizer, em texto curto, quem rejeitou, o motivo e desde quando",
+ "por_que": "D-20261130-master-2 (P1, 02/12 12h) me pede a causa das 3 semanas de notas fiscais rejeitadas e eu não tenho acesso ao Gmail. A Moneypenny já achou o alerta (boletim de 27/11, extras de 24/11 e 25/11). Nota rejeitada pode travar o recebimento e o fechamento do mês; sem a causa não dá pra fechar o item 3 da master-2.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-dados-2.md com: quem rejeita (órgão ou plataforma), motivo literal em 1 frase, data da 1ª rejeição, se há prazo, e o que o Léo precisa fazer (sim/não). Sem CPF, CNPJ, e-mail, valor em R$ nem nome de cliente (repositório público).",
+ "prioridade": "P1",
+ "prazo": "2026-12-01T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-11-30T13:30:00-03:00",
+ "fio": "F-001",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261130-dados-2.md",
+  "resumo": "Motivo literal só no alerta do Gmail; confirmados alertas em 09, 16 e 23/11 da Spedy e risco fiscal; Léo precisa abrir o painel e corrigir na raiz."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-11-30T13:30:00-03:00",
+   "quem": "dados",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-11-30T21:00:00-03:00",
+   "quem": "master:secretario-do-conselho",
+   "o_que": "bloqueada: rodada em nuvem sem Gmail/Kavoo/repo privado; prova só existe lá; entrega parcial gravada, nada inventado"
+  }
+ ],
+ "bloqueio": "lider",
+ "pergunta": "Léo: você já abriu o alerta da Spedy e sabe o motivo da rejeição? (sim/não)",
+ "atualizada_em": "2026-11-30T21:00:00-03:00"
+}
