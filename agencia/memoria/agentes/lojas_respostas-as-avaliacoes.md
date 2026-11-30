@@ -190,3 +190,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: o clone veio divergente; `git reset --hard origin/main` resolveu. respostas.json usa indent de 1 espaço.
 - recebi: —
 - pendente: OK do Léo nos rascunhos ec124592 (já avisado) e 9cf8bcc9 (avisado nesta rodada).
+
+## 2026-11-30 16:30
+- fiz: coleta 30/11 16:15Z (Play 3, App Store 6). Novas: Play 5★ f99c85f9 (sugestão de compra única) respondida e publicada; Play 1★ 0a2d444d (login, v1.0.3, Galaxy S24+) e App Store 3★ 00000196-...-74fd (edição de manutenção carrega sem parar) em rascunho, aguardando OK do Léo. 2 extras registrados.
+- aprendi: `gh api` disparou listar e responder normalmente; publicação em ~2 min sem erro. Clone já estava em main.
+- recebi: —
+- pendente: OK do Léo nos rascunhos ec124592 e 9cf8bcc9 (já avisados, não reavisar), 0a2d444d e 00000196-...-74fd (avisados agora).
