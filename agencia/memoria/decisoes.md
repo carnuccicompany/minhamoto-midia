@@ -29,7 +29,7 @@ Formato: data · decisão · contexto. Mais recente em cima. Repositório públi
 - **Repositório público limpo (Shelby, 23/11):** saíram do texto e-mails pessoais do Léo e da empresa, o número do WhatsApp (que o guia manda passar só por e-mail) e a relação familiar da expert dos Corretores. O histórico do git ainda guarda os e-mails e o telefone; reescrever histórico é do Léo (decisão na pauta só se ele quiser).
 
 ## 2026-11-22 (registro do Shelby, ronda do Conselho)
-- **O app MinhaMoto NÃO tem teste grátis** (decisão do Léo em 20/11, antes só em `diretoria/06-produto.md`; agora registrada aqui pra todo agente ler). Fluxo real: onboarding, cadastro da moto, paywall pago direto. Paywall não se mexe agora. Ninguém escreve "grátis" ou "X dias" em loja, anúncio, roteiro ou resposta de avaliação. O benchmark teste->pago da RevenueCat não vale pra nós.
+- ~~**O app MinhaMoto NÃO tem teste grátis** (decisão do Léo em 20/11)~~ → **ATUALIZADO 30/11 (Léo):** o app TEM teste grátis de 7 dias (a pessoa cadastra o cartão e começa o teste; RevenueCat mostra os testes desde 26/11). A medida principal do tráfego passa a ser **teste iniciado** (cartão cadastrado), por campanha, e depois teste → pago. Antes de escrever "grátis" ou "7 dias" em anúncio, loja ou roteiro, confirmar com o Léo se pode usar na comunicação.
 - **Black Friday:** a decisão de 19/11 ("não preparar oferta") vale também pros Corretores até o Léo dizer o contrário.
 - **Dono da porra toda** (20/11) segue valendo: correção pequena é do Shelby, que corrige e cobra sem perguntar. Ver `diretoria/01-direcao-geral.md`.
 
