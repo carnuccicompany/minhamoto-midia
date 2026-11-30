@@ -1,0 +1,25 @@
+{
+  "de": "professor",
+  "copia": [
+    "master"
+  ],
+  "status": "aberta",
+  "criada_em": "2026-11-30T12:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "id": "D-20261130-professor-1",
+  "para": "trafego",
+  "titulo": "Confirmar que só o AppsFlyer manda a compra do app pro dataset da Meta (sem duplicar com a integração Meta do RevenueCat)",
+  "por_que": "A campanha do MinhaMoto otimiza IC e vai trocar pra compra quando 'Compra' aparecer no dataset do app. RevenueCat (Web-to-App Handbook, cap. 7 e 8) manda ter um único remetente autorizado da compra; duas fontes mandando a mesma compra contam em dobro e ensinam errado o algoritmo. Desde 26/11 o AppsFlyer manda fb_mobile_purchase; não há registro de que a integração Meta do RevenueCat esteja desligada. Ver areas/trafego/aulas/2026-11-30-funil-web-to-app-landing-loja.md §4.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ dizendo, por plataforma (iOS/Android), quem manda a compra pro dataset do app (AppsFlyer, RevenueCat ou os dois), com a prova (tela/print descrito ou arquivo de configuração), sem mexer em nada. Se forem os dois, pergunta sim/não pro Léo/Davi sobre qual desligar e status 'bloqueada' com bloqueio 'lider'.",
+  "prioridade": "P2",
+  "prazo": "2026-12-03T21:00:00-03:00",
+  "historico": [
+    {
+      "quando": "2026-11-30T12:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 30/11)"
+    }
+  ]
+}

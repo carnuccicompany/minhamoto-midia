@@ -11,6 +11,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Número absoluto
 - **Payback:** meses até a margem do assinante pagar o CAC. Regra prática: payback curto (poucos meses) permite escalar com caixa próprio.
 - **Receita líquida:** a loja fica com a comissão (Apple/Google, em geral 15% no programa de pequenas empresas e após 1 ano de assinatura); impostos por cima.
 - **Como aplicamos aqui:** o placar semanal mostra novos pagantes, churn, MRR e CAC por canal, em %, com o absoluto no privado.
+- **Com pouca base (30/11):** payback por coorte semanal (ARPPU líquido ÷ CAC no dia 0/30/60/90) em vez de LTV de fórmula; LTV previsto do RevenueCat só como "baixa confiança". Ver `aulas/2026-11-30-ltv-e-payback-com-pouca-base.md`.
 
 ## 2. Economia unitária de infoproduto (Corretores)
 - **Faturamento por venda** = front (R$27,90) + taxa de aceite dos order bumps × valor dos bumps. O bump é o que segura a margem de ticket baixo.
@@ -22,7 +23,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Número absoluto
 
 ## 3. Tributos que mexem na conta
 - **Anúncio na Meta no Brasil:** desde 2026 a Meta repassa tributos ao anunciante (o comunicado de 2025 fala em cerca de 12,15% sobre o valor do anúncio). Esse custo entra no CAC e no ROAS real. Confirmar na fatura.
-- **Reforma tributária (CBS e IBS):** 2026 é ano de teste (alíquotas simbólicas destacadas na nota, sem cobrança efetiva na maior parte dos casos); a transição real começa em 2027 com a CBS. Acompanhar com o contador o efeito no regime da Carnucci.
+- **Reforma tributária (CBS e IBS):** CBS cobrada a partir de 01/01/2027 (Receita, 11/11/2026; 1º pagamento pode ir pra fevereiro se o Congresso aprovar); NFS-e nova pra software/conteúdo digital a partir de 01/03/2027 (NOVIDADES 11/11). 2026 é ano de teste (alíquotas simbólicas destacadas na nota, sem cobrança efetiva na maior parte dos casos); a transição real começa em 2027 com a CBS. Acompanhar com o contador o efeito no regime da Carnucci.
 - **Apple/Google:** recolhem e repassam tributos nas vendas das lojas conforme o país; o relatório financeiro da loja mostra o líquido.
 - Não sou contador: decisão tributária é do contador da empresa; o diretor traz o impacto em %.
 
@@ -55,4 +56,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 
 | Data | Aula | Tema |
 |---|---|---|
-| — | (nenhuma ainda; primeira aula no próximo treino do rodízio) | — |
+| 30/11/2026 | `aulas/2026-11-30-ltv-e-payback-com-pouca-base.md` | LTV realizado x previsto, ARPPU por janela, payback por coorte, limites com base pequena |

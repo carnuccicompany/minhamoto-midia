@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-11-27",
-  "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados.",
+  "atualizado": "2026-11-30",
+  "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados. Em 30/11 (teste ainda 'planejado'): dados-financas e mercado (nunca treinados) + trafego (prioridade e treino mais antigo, empatado com criativos e infoprodutos).",
   "prioridade_enquanto_teste_de_criativo": [
     "trafego",
     "criativos",
@@ -11,9 +11,10 @@
       "quem": [
         "trafego"
       ],
-      "ultimo_treino": "2026-11-25",
+      "ultimo_treino": "2026-11-30",
       "temas": [
-        "2026-11-25 teste de criativo na Meta pós-Andromeda"
+        "2026-11-25 teste de criativo na Meta pós-Andromeda",
+        "2026-11-30 funil web-to-app pago: landing → loja → compra no app (placar, remetente único, troca IC→compra)"
       ]
     },
     "criativos": {
@@ -51,8 +52,10 @@
         "dados",
         "dados:relatorio-semanal"
       ],
-      "ultimo_treino": null,
-      "temas": []
+      "ultimo_treino": "2026-11-30",
+      "temas": [
+        "2026-11-30 LTV e payback de assinatura com pouca base"
+      ]
     },
     "produto": {
       "quem": [
@@ -79,14 +82,16 @@
         "mercado",
         "mercado:radar-de-concorrentes"
       ],
-      "ultimo_treino": null,
-      "temas": []
+      "ultimo_treino": "2026-11-30",
+      "temas": [
+        "2026-11-30 Jobs to be Done do motoqueiro com entrevistas e avaliações"
+      ]
     }
   },
   "proximos_temas_sugeridos": {
     "trafego": [
-      "escada de evento e sinal de compra no app (SKAN/AdAttributionKit + AppsFlyer)",
-      "incrementalidade e conversion lift com verba pequena"
+      "incrementalidade e conversion lift com verba pequena",
+      "oferta e criativo pra público de entregador (Mottu/aplicativo) com JTBD"
     ],
     "criativos": [
       "estrutura de criativo de app de assinatura que converte (tela em ação)",
@@ -101,7 +106,8 @@
       "reforma tributária CBS/IBS pra infoproduto e app (2027)"
     ],
     "dados-financas": [
-      "LTV e payback de assinatura com pouca base"
+      "autópsia de meta com funil e coorte (método)",
+      "reforma tributária CBS/IBS na margem (com o contador)"
     ],
     "produto": [
       "carência e recuperação de pagamento recusado (billing retry) no Android",
@@ -112,7 +118,8 @@
       "experimentos de página da loja (Play) e Product Page Optimization (iOS)"
     ],
     "mercado": [
-      "Jobs to be Done do motoqueiro com dados de avaliações"
+      "dossiê de expansão pra EUA/Europa: mercado de moto e apps de manutenção (norte de 25/11)",
+      "preço e disposição a pagar: Van Westendorp com pouca base"
     ]
   }
 }

@@ -14,3 +14,10 @@
 
 ## Pista (confirmar na fonte oficial)
 - Repasse de tributos da Meta no Brasil, comunicado de 2025: https://www.reformatributaria.com/wp-content/uploads/2025/09/Comunicado-oficial-Meta.pdf
+
+## Acrescentadas em 30/11/2026 (professor-chefe)
+- RevenueCat, Prediction Explorer (LTV previsto, limites de confiança): https://www.revenuecat.com/docs/dashboard-and-metrics/charts/prediction-explorer
+- RevenueCat blog, alternativas ao LTV:CAC (ARPPU por janela, payback): https://www.revenuecat.com/blog/growth/ltv-cac-subscription-apps-alternatives
+- Receita Federal, reforma tributária do consumo (manuais e comunicados): https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo
+- InvestNews e Jornal Contábil (cobertura da Receita sobre CBS; conferir no oficial): https://investnews.com.br/ · https://jornalcontabil.com.br/
+- Obs. (30/11): o State of Subscription Apps 2026 não abriu aqui (permissão); não citar benchmark dele de memória.

@@ -71,3 +71,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | Data | Aula | Tema |
 |---|---|---|
 | 2026-11-25 | `aulas/2026-11-25-teste-de-criativo-meta-pos-andromeda.md` | Teste de criativo na Meta depois do Andromeda |
+| 2026-11-30 | `aulas/2026-11-30-funil-web-to-app-landing-loja.md` | Funil web-to-app pago (anúncio → landing → loja → compra no app): placar por etapa, um remetente de compra, quando trocar IC por compra |

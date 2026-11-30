@@ -15,3 +15,10 @@
 
 ## Mercado de apps de assinatura
 - RevenueCat, State of Subscription Apps 2026: https://www.revenuecat.com/state-of-subscription-apps-2026/
+
+## Acrescentadas em 30/11/2026 (professor-chefe)
+- Fenabrave parcial diária replicada (cita a fonte): https://www.car.blog.br/ (pista; conferir no relatório mensal da Fenabrave)
+- Jobs to be Done (Moesta e Spiek): https://jobstobedone.org/ (switch interview, forças, momento de aperto)
+- RevenueCat, mineração de avaliações pra app de assinatura: https://www.revenuecat.com/blog/growth/review-mining-for-subscription-apps
+- Detrans estaduais (portaria do licenciamento): só o site do Detran/Diário Oficial vale; sites que vendem licenciamento mostram "previsão".
+- Cuidado: AutoPapo tem URL "novembro-2026" com conteúdo de 2025.

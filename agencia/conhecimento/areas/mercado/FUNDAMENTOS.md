@@ -7,6 +7,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Concorrentes e f
 - A pessoa não compra um app, ela contrata uma solução pra um trabalho: "quero não ser pego de surpresa por manutenção cara", "quero vender a moto com histórico", "quero estar em dia com documento".
 - Funcional, emocional (tranquilidade, controle) e social (parecer cuidadoso, valorizar a moto).
 - **Como aplicamos aqui:** cada pauta e ângulo nasce de um trabalho do motoqueiro, com a palavra dele (avaliações, comentários).
+- **Método completo (30/11):** 4 forças (empurrão, puxão, ansiedade, hábito), entrevista de troca (30–90 dias), etiquetas JTBD por avaliação e histórias "Quando eu…, quero…, pra…". Ver `aulas/2026-11-30-jtbd-do-motoqueiro-com-avaliacoes.md`.
 
 ## 2. Posicionamento
 - Para quem, que problema, qual categoria, por que nós e não a alternativa. A alternativa real muitas vezes não é outro app, é caderno, planilha, memória ou a oficina.
@@ -40,4 +41,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 
 | Data | Aula | Tema |
 |---|---|---|
-| — | (nenhuma ainda; primeira aula no próximo treino do rodízio) | — |
+| 30/11/2026 | `aulas/2026-11-30-jtbd-do-motoqueiro-com-avaliacoes.md` | Jobs to be Done: 4 forças, entrevista de troca, mineração de avaliações com etiquetas, histórias de trabalho do motoqueiro |

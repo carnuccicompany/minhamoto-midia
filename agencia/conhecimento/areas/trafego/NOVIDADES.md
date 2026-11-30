@@ -1,6 +1,29 @@
 # Tráfego: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 25/11/2026. Pesquisado em 24/11/2026 e 25/11/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+Janela coberta: 26/08/2026 a 30/11/2026. Pesquisado em 24/11, 25/11 e 30/11/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+
+## Rodada de 30/11/2026 (professor-chefe) · 25/11 a 30/11
+> Páginas oficiais da Meta seguem sem leitura automática aqui. Itens de rastreador marcados **[confirmar no oficial]**.
+
+### 18/11/2026 (registro tardio) · Meta: novos termos comerciais em espera, com consulta em fases; aviso antes de valer
+- Meta Newsroom (18/11, citado pela JXT): termos em espera, consulta em fases, conversa prevista pro começo de 2027; titular da conta é avisado antes de qualquer termo novo valer. Confirma que 20/11 não valeu.
+- **O que muda pra nós:** nada a aceitar; aviso de aceite no Gerenciador continua indo ao Léo antes (é contrato).
+- Fontes: JXT (23/11/2026) https://www.jxtgroup.com/this-week-google-meta-ads-nov-23-2026/ · oficial citado: https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service/
+
+### 19/11/2026 · Um anúncio da Meta com até 5 posts existentes [confirmar no oficial]
+- Gerenciador mostra "1 de 5 posts selecionados"; a Meta não anunciou e a Central de Ajuda ainda fala em 1 post.
+- **O que muda pra nós:** possível teste de "posts que já performaram no orgânico" num anúncio só; não planejar em cima disso até aparecer na conta da Ana Paula.
+- Fonte: JXT (23/11/2026) https://www.jxtgroup.com/this-week-google-meta-ads-nov-23-2026/
+
+### ~fev/2027 · v27: "alcançar mais pessoas em outros dispositivos" vira padrão em TODAS as versões da API [confirmar no oficial]
+- ~90 dias após 04/11, a mudança de conjunto de Vendas que mira aparelho específico chega a todas as versões; públicos semelhantes novos deixam de aceitar país/local na criação.
+- **O que muda pra nós:** a conferência "só iOS / só Android" no rascunho vira obrigatória pra sempre, não só em conjunto novo pela API.
+- Fontes: adsuploader (atualizado 25/11/2026) https://adsuploader.com/blog/meta-ads-updates · oficial: https://developers.facebook.com/blog/post/2026/11/04/introducing-graph-api-v27-and-marketing-api-v27/
+
+### Pistas sem data nem fonte oficial (não viram regra)
+- Meta mirando 90% da receita de anúncio vinda de anunciante verificado até o fim de 2026 (resumo da admakeai, sem link). Se aparecer pedido de verificação na conta da Ana Paula, levar ao Léo.
+- Nenhuma mudança de TikTok Ads datada de 20/11 em diante nas fontes lidas.
+
 
 ## Rodada de 25/11/2026 (professor-chefe) · itens de out–nov que faltavam
 > Páginas oficiais da Meta e do TikTok não abriram neste ambiente (permissão). Itens marcados **[confirmar no oficial]** vêm de fonte secundária séria que cita o link oficial: valem como pista forte, não como regra dura, até alguém abrir o link oficial no navegador.

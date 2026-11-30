@@ -32,3 +32,9 @@ Fonte oficial primeiro. Blog de agência só como pista, nunca como regra.
 - RevenueCat, blog de growth (testes na Meta pra app de assinatura): https://www.revenuecat.com/blog/growth/
 - Rastreadores de mudança da Meta (pista, conferir no oficial): https://adsuploader.com/blog/meta-ads-updates · https://commonthreadco.com/blogs/coachs-corner/meta-ads-changes-2026
 - Obs. de ambiente (25/11): facebook.com/business/help e ads.tiktok.com/business recusam leitura automática aqui; quando der, abrir pelo navegador e marcar o item como confirmado.
+
+## Acrescentadas em 30/11/2026 (professor-chefe)
+- RevenueCat, Web-to-App Funnels Handbook (medição, conectores Meta/CAPI, validação): https://www.revenuecat.com/guides/web-to-app-funnels
+- JXT Group, resumo semanal Google + Meta (cita o Newsroom da Meta): https://www.jxtgroup.com/this-week-google-meta-ads-nov-23-2026/ (pista)
+- Meta Newsroom, termos comerciais (18/11/2026): https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service/
+- Obs. (30/11): a página "pros and cons of web-to-app" da RevenueCat não abriu aqui (permissão).

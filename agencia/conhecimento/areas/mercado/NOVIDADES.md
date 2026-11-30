@@ -1,6 +1,17 @@
 # Mercado: novidades (últimos 90 dias)
 
-Janela: 26/08/2026 a 24/11/2026. Pesquisado em 24/11/2026. Mais novo em cima. Números de mercado são públicos (Fenabrave), não da Carnucci.
+Janela: 26/08/2026 a 30/11/2026. Pesquisado em 24/11/2026 e 30/11/2026. Mais novo em cima. Números de mercado são públicos (Fenabrave), não da Carnucci.
+
+## 19/11/2026 · Parcial de novembro (até dia 18): mesmo top 5, todos em queda contra outubro
+- Fenabrave via car.blog.br (19/11): CG 160 −4,9%, Pop 110i −4,9%, Biz −0,7%, NXR 160 Bros −4,1%, Mottu Sport 110i −14,0% (ritmo diário contra outubro). Acumulado do ano: CG 160 passa de 480 mil unidades; Biz à frente da Pop no acumulado.
+- **O que muda pra nós:** os 4 modelos do plano de revisão seguem sendo os que importam; a Mottu esfria em novembro. Fechamento oficial de novembro sai no começo de dezembro (D-20261126-mercado-3).
+- Fonte: https://www.car.blog.br/2026/11/motos-mais-vendidas-brasil-novembro-2026-dia-19.html (cita Fenabrave; números parciais). Atenção: a página do AutoPapo com "novembro-2026" na URL é de 04/12/2025 e traz novembro de 2025 — não usar.
+
+## 18/10/2026 (registro de 30/11) · Licenciamento 2027: nenhum Detran grande publicou calendário até 30/11 nas fontes lidas
+- Detrans costumam publicar entre novembro e dezembro (o RJ publicou o de 2026 em 15/12/2025). Base legal: Resolução Contran 110/2000 (prazo por final de placa). Sites comerciais mostram "previsão", não portaria.
+- **O que muda pra nós:** pauta de licenciamento 2027 só com portaria oficial do Detran; até lá, nada de data em peça.
+- Fontes: https://consultadeplaca.net/blog/calendario-licenciamento-2027 (18/10/2026) · https://gringo.com.vc/licenciamento/sp/licenciamento-2027-sp/ (diz "previsão")
+
 
 ## 09/11/2026 · Calendário do IPVA 2027 em São Paulo
 - Vencimentos de 11 a 22/01/2027, desconto de 3% à vista em janeiro (confirmar regra de moto na Sefaz-SP).
