@@ -26,7 +26,7 @@
 | Regras de conteúdo por produto | `agencia/DESIGN-MINHAMOTO.md`, `agencia/DESIGN-CORRETORES.md` |
 | Como o estúdio produz | `agencia/estudio/ESTUDIO.md` |
 | Negócio (empresa, produto, cliente, concorrentes, marca, números em %) | `agencia/conhecimento/01..09` |
-| Métodos estudados (livros, vídeos, Hormozi) | `agencia/conhecimento/HORMOZI.md`, `agencia/conhecimento/estudos/` |
+| Métodos estudados (livros, vídeos, Hormozi, Sun Tzu) | `agencia/conhecimento/HORMOZI.md`, `agencia/conhecimento/SUN-TZU.md`, `agencia/conhecimento/estudos/` |
 | Números absolutos e ranking de criativos | `carnucci-dados/desempenho/` (privado) |
 | Erros que não podem se repetir | `agencia/estudio/ERROS-QUE-NAO-SE-REPETEM.md` |
 

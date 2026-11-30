@@ -87,5 +87,53 @@ Antes de propor qualquer coisa de venda, o agente responde em 3 linhas:
 2. Isso aumenta resultado/probabilidade ou diminui tempo/esforço pro cliente?
 3. É fazer **mais** do que já funciona, **melhor**, ou **novo**? (Novo só se mais e melhor já foram feitos.)
 
+## 9. Pesquisa de 30/11/2026: o que ele vem ensinando de mais recente (2025–2026)
+> Fontes: resumos públicos dos episódios do podcast *The Game* e páginas sobre os livros (links no fim). Reescrito com palavras nossas.
+
+### 9.1 Money Models em detalhe (livro de ago/2025, recorde mundial de vendas)
+- O objetivo do modelo é **o lucro bruto do cliente nos primeiros 30 dias passar o custo de adquirir e atender esse cliente**. Assim a empresa cresce sem depender de caixa.
+- Três estágios: **conseguir caixa** (oferta de atração), **conseguir mais caixa** (upsell e downsell) e **caixa recorrente** (continuidade). Pra ele, o upsell costuma ser de onde vem a maior parte do lucro.
+- Os mecanismos que ele lista:
+  - **Atração:** ganhe seu dinheiro de volta (cumprindo uma meta), sorteio, oferta isca (decoy), compre X e leve Y, pague menos agora ou mais depois, brinde de boa vontade.
+  - **Upsell:** upsell clássico (o próximo problema), upsell de menu, upsell com âncora (mostrar primeiro o caro), rollover (o que já pagou vira crédito no maior).
+  - **Downsell:** parcelamento, teste com multa (cartão cadastrado, cobra se não cumprir/cancelar fora do prazo), versão com menos recursos.
+  - **Continuidade:** bônus por continuar, desconto por pagar adiantado, taxa de adesão que some se ficar.
+
+### 9.2 Tráfego e criativos
+- **Mais, melhor, novo:** primeiro aumentar o volume do que já funciona (10x), depois atacar o maior ponto de perda do funil, e só então abrir canal novo. Abaixo de 1 milhão de lucro, quase sempre a resposta é "mais".
+- **"Volume vence a sorte"**, **"claro vence esperto"** e **"criar fluxo, monetizar o fluxo, depois colocar atrito"**. A métrica que manda é **LTV ÷ CAC**.
+- **Criativo é o limite, não a verba:** em casos de 2026 ele diz que quem trava o gasto em anúncio é a qualidade e a quantidade de criativo. O time tem que produzir **centenas** de peças, não meia dúzia.
+- **Divisão do orçamento:** na primeira semana, 5–10% da verba só pra testar criativo novo; o resto vai pro que já provou. Separar 15–20% do lucro pra testar canal/palavra-chave nova.
+- **Crescer pelo volume, não só pelo custo:** a alavanca principal é aumentar quantas pessoas entram, não espremer o custo por cliente. Não travar campanha por um teto de CPA arbitrário; olhar o que gera lucro.
+- **Público frio = gancho de dor:** pra alcançar quem ainda não conhece o produto, a maioria dos criativos deve abrir pela dor. Usa os 5 níveis de consciência (Eugene Schwartz) pra casar gancho com o quanto a pessoa já sabe do problema.
+- **Ache gancho bom antes de gastar:** testar ganchos no orgânico e olhar os anúncios que rodam há muito tempo na Biblioteca de Anúncios (anúncio que dura muito costuma ser lucrativo).
+- **Converter mais o tráfego que já existe** antes de comprar tráfego novo.
+
+### 9.3 Preço
+- Só existem duas posições: **o mais barato** ou **o de maior valor**. O meio-termo mata.
+- "Se eu começasse em 2026": vender **muito caro pra poucos** ou **muito barato pra muitos**, nunca o meio.
+- Testar preços 4–5x acima do que parece possível; quando há concorrência direta, **subir o valor da oferta em vez de baixar o preço**.
+
+### 9.4 Retenção (assinatura)
+- Churn é balde furado: crescer = entrar mais gente do que sai. Referência que ele cita: 80% de retenção mensal é a média; os melhores ficam acima de 90%. Cair o churn de 20% pra 10% **dobra o LTV**.
+- O churn é maior nos **primeiros 90 dias**: o trabalho é fazer a pessoa ter uma vitória logo no começo.
+- Ter mais de um nível de preço, simplificar a experiência (excesso de coisa faz cancelar) e ouvir o motivo de cada cancelamento.
+
+### 9.5 Conteúdo e marca
+- Estratégia de redes de 2026: mais conversa crua, menos vídeo superproduzido; quadro SPCL (status, poder, credibilidade, semelhança) pra construir influência.
+- Abrace o "cringe": os primeiros anúncios e posts dele eram ruins; o que melhora é repetição.
+
+### 9.6 O que isso muda pra nós (aplicação imediata)
+- **MinhaMoto:** o app já tem uma versão de "teste com cartão" (downsell que vira continuidade). Próximos passos pelo método: (1) vitória rápida antes do paywall; (2) bônus de continuidade no plano anual; (3) gancho de dor na maioria dos criativos pra público frio; (4) volume de criativo muito maior (centenas, não 10).
+- **Corretores:** dobrar no que vende (K-3, K-5, K-6 e {AP - 4}); upsell logo depois da compra; produção de criativo em volume.
+
+### Fontes da pesquisa
+- Money Models, estágios e mecanismos: supersummary.com/100m-money-models, ursummary.com (resumo de Money Models), goodreads.com/book/show/240367486, skills.sh (hundred-million-money-models).
+- Recorde de vendas: selfpublishing.com/alex-hormozi-book-launch.
+- Mais/melhor/novo e frases: rosetta.to/u/alexhormozi/13-years-of-marketing-advice-in-85-mins, margin-notes (more-better-new).
+- Criativo e verba em 2026: shortform.com (episódios de 09/04/2026, 16/04/2026 e 21/07/2026 do The Game).
+- Preço: youngandprofiting.com (YAPClassic), shortform.com/blog/alex-hormozi-pricing, pocketcasts (Ep 947), rosetta.to/u/alexhormozi/topic/marketing/2025.
+- Retenção: sozai.app/transcript/get-customers-to-stay-forever, glasp.co (How to Reduce Churn).
+
 ## 8. O que ainda falta
 - Vídeos específicos que o Léo mandar: estudar pelo método de `agencia/estudio/APRENDIZADO-VIDEOS.md` e acrescentar aqui só o que ele aprovar.
