@@ -1,15 +1,15 @@
 {
- "rodada": "2026-11-29T21:45:00-03:00",
+ "rodada": "2026-11-30T08:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada a re-disparar",
+  "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); Relatório semanal, Treino e Moneypenny de hoje ok; nada a re-disparar",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
   ]
  },
  "publicacao_hoje": {
-  "slots": "29/11: 4/4 IG+FB (CM04 12h, S02 15h, A17 18h, CM05 21h)",
+  "slots": "29/11: 4/4 IG+FB (último CM05 21h); 30/11 ainda sem slot (primeiro 12h02)",
   "proximo": "12h02 BRT 30/11"
  },
  "dias_de_fila": 17.0,
@@ -17,19 +17,19 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Nenhuma ação: sem tarefa falha, sem P1 aberta/devolvida, sem atrasada; Mesa (última 27/11 21h42) não re-disparada"
+  "Nenhuma ação: sem tarefa falha, sem P1 aberta/devolvida, sem atrasada; Mesa (última 28/11 00h42 UTC) não re-disparada"
  ],
  "alertas": [],
  "insights_diario": {
   "data_utc_hoje": "2026-11-30",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-11-29.json",
+  "ultimo_arquivo": "dados/insights-2026-11-30.json",
   "erros": [],
-  "linha": "insights-2026-11-29.json coletado 07h59 BRT · aguardando cron 23h41 BRT · erros vazio"
+  "linha": "insights-2026-11-30.json coletado 08h28 BRT · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": "nenhuma (P1 só bloqueada pelo líder/entregue; 0 atrasadas)",
+  "P1_aberta": "nenhuma (0 atrasadas)",
   "mesa": "última 27/11 21h42 BRT"
  },
  "avaliacoes_play": {
