@@ -21,3 +21,9 @@
 - o quê: A17 saiu às 21:04Z (18h BRT); a cobrança de 30 min do TikTok segue bloqueada (create_trigger recusado de novo às 18:06Z). Criar 4 tarefas recorrentes fixas (12h32/15h32/18h32/21h32 BRT) com a mensagem pronta tiraria o bloqueio de vez.
 - prova: erro "needs the user's approval" em 2026-11-29 21:06Z; restam 69 carrosséis sem "ig" em fila/estado.json (~17 dias a 4/dia).
 - pedido de compra (opcional):
+
+## mkt:publicador · 2026-11-29 21:08
+- tipo: risco
+- o quê: CM05 saiu às 00:04Z (21h BRT) e a cobrança de 30 min do TikTok foi recusada de novo (5ª rodada seguida); sem tarefa fixa 12h32/15h32/18h32/21h32 BRT o Léo não recebe o lembrete.
+- prova: create_trigger recusado em 2026-11-30T00:36Z com "needs the user's approval"; fila/estado.json: CM05 ig em 2026-11-30T00:04:47Z, restam 68 sem "ig".
+- pedido de compra (opcional):
