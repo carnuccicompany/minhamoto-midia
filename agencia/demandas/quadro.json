@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-11-27T21:55-03:00",
+ "atualizado": "2026-11-30T01:20-03:00",
  "resumo": {
-  "abertas": 16,
+  "abertas": 17,
   "atrasadas": 0,
   "entregues": 15,
   "aceitas": 73,
@@ -6495,6 +6495,15 @@
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261130-leo-1",
+   "de": "leo",
+   "para": "claude",
+   "titulo": "Colocar todo o conhecimento do Alex Hormozi nos agentes (vídeos, filosofia, livros)",
+   "prioridade": "P2",
+   "prazo": "2026-12-03T23:59:00-03:00",
+   "status": "aberta"
   }
  ]
 }

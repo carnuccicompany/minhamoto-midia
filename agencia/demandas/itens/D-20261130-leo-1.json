@@ -1,0 +1,17 @@
+{
+  "id": "D-20261130-leo-1",
+  "de": "leo",
+  "para": "claude",
+  "copia": ["master"],
+  "titulo": "Colocar todo o conhecimento do Alex Hormozi nos agentes (vídeos, filosofia, livros)",
+  "por_que": "Pedido do Léo (30/11, 01h16): todos os agentes precisam pensar oferta, aquisição, retenção e monetização com o método do Hormozi pra vender mais no MinhaMoto e nos Corretores.",
+  "pronto_quando": "Playbook agencia/conhecimento/HORMOZI.md com: (1) a filosofia e os princípios dele em regras curtas; (2) os frameworks dos livros ($100M Offers: equação de valor e Grand Slam Offer; $100M Leads: Core Four e lead magnets; $100M Money Models: atração, upsell, downsell e continuidade); (3) cada regra aplicada a um caso real do MinhaMoto e dos Corretores; (4) uma lista do que veio de vídeo que o Léo mandou e o que ainda falta estudar. Referenciado no CLAUDE.md da raiz pra todo agente ler. Aprovado pelo Léo.",
+  "prioridade": "P2",
+  "prazo": "2026-12-03T23:59:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-11-30T01:16:00-03:00",
+  "entrega": null,
+  "cobrancas": 0,
+  "observacoes": "O Claude já conhece os livros e o pensamento público do Hormozi; dá pra montar a primeira versão do playbook sem esperar material. Vídeos específicos (YouTube, cursos, Skool) precisam vir como arquivo, porque o Claude não baixa direto do YouTube; cada vídeo enviado é estudado pelo método de agencia/estudio/APRENDIZADO-VIDEOS.md e o que o Léo aprovar entra no playbook.",
+  "historico": [{"quando": "2026-11-30T01:16:00-03:00", "quem": "leo", "o_que": "criou (pedido no chat)"}]
+}
