@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-11-30T11:28:47.428078Z",
+ "coletado_em": "2026-11-30T12:20:43.528770Z",
  "erros": {},
  "ig_conta": {
   "id": "17841478100957290",
@@ -51,7 +51,7 @@
    "media_product_type": "FEED",
    "timestamp": "2026-11-29T21:04:45+0000",
    "insights": {
-    "reach": 13,
+    "reach": 14,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -883,9 +883,9 @@
   "janela_dias": 28,
   "total": 26439,
   "por_formato": {
-   "POST": 73,
-   "AD": 26339,
    "STORY": 146,
+   "AD": 26339,
+   "POST": 73,
    "CAROUSEL_CONTAINER": 170
   }
  }
