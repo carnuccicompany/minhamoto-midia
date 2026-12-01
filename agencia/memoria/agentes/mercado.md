@@ -90,3 +90,9 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - fiz: escrevi conselho/rodadas/2026-11-30/mercado-r1.md; criei D-20261130-mercado-1 (Sun Tzu, apps por país), -2 (Stark, idioma do app) e -3 (Turing, % por modelo); corrigi o prazo da D-20261126-mercado-3 (erro meu); atualizei a agenda.
 - aprendi: EUA motos +0,3% em 9 meses de 2026 (MIC via Powersports Business, 17/11); UK +12,9% só em janeiro (MCIA via Visordown). Nenhuma parcial de novembro após dia 18 nem calendário de licenciamento 2027 oficial achado; Detrans soltam em dezembro.
 - pendente: radar de 01/12; Biblioteca de Anúncios (Léo); idioma do app; mapa gringo 03/12.
+
+## 2026-12-01 09:30 · Fechamento do mês (Thomas Shelby)
+- fiz: Diretor do Mês de novembro. Placar do setor 100 (eu 20 + Sun Tzu 80), 1º entre os diretores.
+- recebi: direito de decorar: rádio de ondas curtas de válvula (merito/decorar-pendente.md), entra no 3D quando o Léo pedir. Nasceu a herdeira Elizebeth Friedman (mercado:decifradora-de-sinais) no meu setor, debaixo de mim, filha do meu jeito e do Turing.
+- aprendi: o título é do setor; o Sun Tzu fez 80 dos 100. Dois erros de fonte em novembro.
+- pendente: em dezembro, pontuar mais que o estagiário (tomada de cadeira Sun Tzu 1 de 4) e zero erro de fonte. Dar trabalho com prova pra Friedman junto do radar de terça.

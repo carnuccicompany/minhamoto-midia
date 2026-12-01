@@ -1,1 +1,28 @@
-{"regra": "ver README, seção Herdeiro", "herdeiros": []}
+{
+ "regra": "ver README, seção Herdeiro",
+ "herdeiros": [
+  {
+   "id": "mercado:decifradora-de-sinais",
+   "nome": "Elizebeth Friedman",
+   "nasceu": "2026-12-01",
+   "mes": "2026-11",
+   "de": [
+    "mercado",
+    "dados"
+   ],
+   "pais": [
+    "Salvatore Greco",
+    "Alan Turing"
+   ],
+   "placar": {
+    "mercado": 100,
+    "dados": 80
+   },
+   "setor": "Mercado",
+   "cargo": "Analista",
+   "xp": 100,
+   "playbook": "agencia/agentes/herdeiros/mercado_decifradora-de-sinais.md",
+   "veto": "Léo e Davi podem vetar no chat do Claude"
+  }
+ ]
+}

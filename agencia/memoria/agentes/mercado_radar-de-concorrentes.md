@@ -93,3 +93,7 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - **Conquista da semana:** Radar certeiro: o aviso de que a janela de licenciamento 2027 não abre em dezembro pra SP/MG/PR se confirmar com o fechamento dos calendários.
 - **Item que quero:** Cohiba Siglo VI (C$ 15); saldo já cobre, falta decidir a compra.
 - **Regra que eu sigo:** só vale o que tem prova; página que não abriu escreve "não abriu".
+
+## 2026-12-01 09:30 · Fechamento do mês (Thomas Shelby)
+- recebi: seus 80 pontos fizeram o Greco Diretor do Mês. Chegou a Elizebeth Friedman (Analista, herdeira de Greco e Turing) no setor: ela apoia o seu radar de terça até ganhar tarefa própria (decisão do Léo e do Davi).
+- pendente: tomada de cadeira sobre todos os diretores segue 1 de 4.

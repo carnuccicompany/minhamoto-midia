@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27",
+ "atualizado": "2026-12-01",
  "piloto_desde": "2026-11-20",
  "moeda": "Carnutes (C$)",
  "cambio_estoque": "C$ 1 = R$ 20",
@@ -1508,6 +1508,44 @@
    "aumento_pct": 0,
    "elogios_total": 0,
    "status": "reserva"
+  },
+  {
+   "id": "mercado:decifradora-de-sinais",
+   "nome": "Elizebeth Friedman",
+   "tipo": "subagente",
+   "setor": "Mercado",
+   "cargo": "Analista",
+   "chefe": "mercado",
+   "funcao": "Decifradora de sinais: transforma o que os concorrentes fazem (anúncios que rodam há mais tempo, preço, lançamentos, avaliações) em padrão com número e fonte, e diz o que a Carnucci faz antes deles.",
+   "salario": 25,
+   "saldo": 0,
+   "xp": 100,
+   "moral": 50,
+   "regra": "Quem vê primeiro e prova, ganha.",
+   "jeito": "Calada como o Greco, lógica como o Turing. Lê o concorrente como mensagem cifrada: acha o padrão, conta quantas vezes ele aparece e só leva pra mesa o que tem fonte.",
+   "gosta": [
+    "nespresso",
+    "monte2"
+   ],
+   "itens": [],
+   "tarefa_real": "pendente: sem tarefa agendada própria (a ativação na estrutura enxuta é decisão do Léo e do Davi); até lá, apoia o Radar de mercado semanal do Sun Tzu",
+   "playbook": "agencia/agentes/herdeiros/mercado_decifradora-de-sinais.md",
+   "memoria": "agencia/memoria/agentes/mercado_decifradora-de-sinais.md",
+   "broche": "nenhum",
+   "semanas_sem_erro": 0,
+   "erros_total": 0,
+   "padrao": "ouro",
+   "aumento_pct": 0,
+   "elogios_total": 0,
+   "status": "ativo",
+   "ativado_em": "2026-12-01",
+   "herdeiro_de": [
+    "mercado",
+    "dados"
+   ],
+   "batizado": true,
+   "batismo": "Elizebeth Smith Friedman, criptoanalista americana que quebrou os códigos dos contrabandistas na Lei Seca e desmontou redes de espiões nazistas na América do Sul. Junta o faro de inteligência do Greco com a quebra de código do Turing.",
+   "modelo": "claude-sonnet-5-5"
   }
  ],
  "enxuta_desde": "2026-11-20"

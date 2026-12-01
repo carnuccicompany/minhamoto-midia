@@ -171,3 +171,9 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 
 ## 2026-11-30 · Ajustes do Shelby (ronda)
 - A master-2 foi corrigida: o item 2 ("explicar testes ativos num app sem teste grátis") caiu, o app TEM teste de 7 dias; agora pede quantos testes já têm 7 dias completos. Seu NUCLEO e LICOES voltaram a dizer que o benchmark teste→pago vale por etapa. Pergunta 3 aprovada pro Léo (print do Events Manager). A master-6 do Escobar pede que você confira a conta de cada linha da regra de decisão. Pendências bloqueadas pela ponte seguem sem culpa sua; entregar "sem dado + quem libera".
+
+## 2026-12-01 09:30 · Fechamento do mês (Thomas Shelby)
+- fiz: 2º no placar de novembro entre os diretores (setor 80: eu 55 + Hemingway 25).
+- recebi: meu jeito (padrão com prova, amostra antes de conclusão, "não temos esse dado ainda") foi pra herdeira Elizebeth Friedman, que nasce no Mercado, debaixo do Greco.
+- aprendi: o Mercado passou na frente pela equipe (Sun Tzu 80); a minha parte pessoal (55) foi a maior entre os diretores.
+- pendente: tirar o Hemingway do último lugar do setor (aviso de 2 semanas seguidas).

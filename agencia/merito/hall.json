@@ -6,7 +6,23 @@
   "motivo": "Mercado e Concorrência foi o setor que mais desenrolou com prova: 95 pontos, 9 demandas aceitas sem refazer (7 do Sun Tzu, 2 do Greco) e os 3 extras do radar aprovados. O título é do setor; quem segurou o placar foi o Sun Tzu, e o Greco levou dois erros de fonte na semana.",
   "data": "2026-11-27"
  },
- "mes": null,
+ "mes": {
+  "mes": "2026-11",
+  "id": "mercado",
+  "nome": "Salvatore Greco",
+  "simbolo": "luneta",
+  "motivo": "Placar de novembro (Folhas de 20 e 27/11, bônus com prova − multas, diretor + equipe): Mercado e Concorrência 100 (Greco 20 + Sun Tzu 80), à frente de Dados e Finanças 80. Duas vezes 1º no próprio setor ou no topo do Hall da semana, 9 demandas aceitas sem refazer na semana 2 e os 3 extras do radar aprovados. O título é do setor; o Greco ainda deve fonte limpa: dois erros de fonte em novembro.",
+  "data": "2026-12-01",
+  "placar": {
+   "mercado": 100,
+   "dados": 80,
+   "lojas": 70,
+   "cria": 65,
+   "trafego": 55,
+   "produto": 25,
+   "mkt": 5
+  }
+ },
  "historico": [
   {
    "semana": "2026-11-20",
@@ -23,6 +39,14 @@
    "simbolo": "luneta",
    "motivo": "Mercado e Concorrência foi o setor que mais desenrolou com prova: 95 pontos, 9 demandas aceitas sem refazer (7 do Sun Tzu, 2 do Greco) e os 3 extras do radar aprovados. O título é do setor; quem segurou o placar foi o Sun Tzu, e o Greco levou dois erros de fonte na semana.",
    "data": "2026-11-27"
+  },
+  {
+   "mes": "2026-11",
+   "id": "mercado",
+   "nome": "Salvatore Greco",
+   "simbolo": "luneta",
+   "motivo": "Placar de novembro (Folhas de 20 e 27/11, bônus com prova − multas, diretor + equipe): Mercado e Concorrência 100 (Greco 20 + Sun Tzu 80), à frente de Dados e Finanças 80. Duas vezes 1º no próprio setor ou no topo do Hall da semana, 9 demandas aceitas sem refazer na semana 2 e os 3 extras do radar aprovados. O título é do setor; o Greco ainda deve fonte limpa: dois erros de fonte em novembro.",
+   "data": "2026-12-01"
   }
  ]
 }

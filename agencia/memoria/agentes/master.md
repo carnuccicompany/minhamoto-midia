@@ -107,3 +107,8 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - fiz: D-20261126-dados-2 reentregue (PENDENCIAS l.105 = custo por teste iniciado, depois teste -> pago; "não tem teste grátis" removido; entrega reescrita). D-20261130-trafego-2 bloqueada (lider) com 2 sim/não e recomendação, em entregas/.
 - aprendi: devolução por fato superado: a correção de 27/11 estava certa na época e errada em 30/11; ao corrigir linha de produto, conferir decisoes.md do dia antes de fechar, e dar grep no arquivo todo. Sem número real nesta rodada (carnucci-dados fechado): não projetei custo.
 - pendente: levar as 2 perguntas ao Léo até 02/12 (junto da decisão 2026-11-021); conferir master-5 a master-7; Folha de 04/12.
+
+## 2026-12-01 09:30 · Fechamento do mês de novembro
+- fiz: placar do mês (Greco 100, Turing 80, Bezos 70, Disney 65, Escobar 55, Stark 25, Cardone 5) em merito/folhas/fechamento-2026-11.md; Diretor do Mês Greco em hall.json; peça do Greco em decorar-pendente.md; nasceu a herdeira Elizebeth Friedman (mercado:decifradora-de-sinais); 15 de 60 preços do estoque revisados com fonte.
+- aprendi: trabalho de 28 a 30/11 ainda não julgado fica pra Folha de 04/12, não entra no placar do mês.
+- pendente: o Briefing do Shelby (seção "mes") não foi preenchido. A rodada agendada não tem acesso ao carnucci-dados; o Léo precisa adicionar o repositório e recriar a tarefa.

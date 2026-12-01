@@ -46,3 +46,8 @@ Batizados por Thomas Shelby, Diretor-Geral, em 20/11/2026, com o critério do L�
 | Mercado | Leitor de avaliações | **Mata Hari** | A espiã que lia o inimigo por dentro: acha nas avaliações deles o que eles não resolvem. |
 
 A função continua em `funcao` no livro.json; o nome só muda pela Folha daqui pra frente. Agente novo ou herdeiro: batismo pelo Shelby, mesmo critério.
+
+## Herdeiros
+| Data | Setor | Função | Nome | Por quê |
+|---|---|---|---|---|
+| 01/12/2026 | Mercado | Decifradora de sinais (herdeira de Greco e Turing) | **Elizebeth Friedman** | Quebrou os códigos dos contrabandistas na Lei Seca e desmontou as redes de espiões nazistas na América do Sul: inteligência de campo com prova de laboratório. |

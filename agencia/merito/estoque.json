@@ -1,5 +1,5 @@
 {
- "consultado": "20/11/2026",
+ "consultado": "01/12/2026 (revisão do Fechamento de novembro: 60 itens com preço real conferidos; 15 mudaram; o resto mantido por variação < 3% ou falta de fonte nova)",
  "cambio": "C$ 1 = R$ 20",
  "itens": [
   {
@@ -138,34 +138,40 @@
    "id": "cachaca51",
    "nome": "Cachaça 51 (965 ml)",
    "tipo": "Bebida da casa (Crise)",
-   "reais": 21.9,
+   "reais": 16.09,
    "cs": 1,
    "consome": true,
-   "fonte": "https://www.buscape.com.br/cachaca-pinga/cachaca-51-ouro-965ml",
+   "fonte": "https://www.paodeacucar.com/produto/72566/cachaca-tradicional-51-garrafa-965ml",
    "categoria": "bebida",
-   "nivel_min": "Estagiário"
+   "nivel_min": "Estagiário",
+   "consultado": "01/12/2026",
+   "obs_preco": "Pão de Açúcar, 965 ml"
   },
   {
    "id": "redlabel",
    "nome": "Johnnie Walker Red Label 1 L",
    "tipo": "Uísque (Prata)",
-   "reais": 57.9,
-   "cs": 3,
+   "reais": 94.99,
+   "cs": 5,
    "consome": true,
-   "fonte": "https://www.buscape.com.br/whisky/whisky-johnnie-walker-red-label-1l",
+   "fonte": "https://www.paodeacucar.com/produto/16238/whisky-escoces-blended-red-label-johnnie-walker-garrafa-1l",
    "categoria": "bebida",
-   "nivel_min": "Estagiário"
+   "nivel_min": "Estagiário",
+   "consultado": "01/12/2026",
+   "obs_preco": "Pão de Açúcar, 1 L (cheio R$ 139,90)"
   },
   {
    "id": "chivas12",
    "nome": "Chivas Regal 12 anos 1 L",
    "tipo": "Uísque (Ouro)",
-   "reais": 164.25,
-   "cs": 8,
+   "reais": 109.99,
+   "cs": 5,
    "consome": true,
-   "fonte": "https://m.magazineluiza.com.br/busca/chivas+12+anos/",
+   "fonte": "https://www.paodeacucar.com/produto/172342/chivas-regal-whisky-12-anos-escoces-1l",
    "categoria": "bebida",
-   "nivel_min": "Estagiário"
+   "nivel_min": "Estagiário",
+   "consultado": "01/12/2026",
+   "obs_preco": "Pão de Açúcar, 1 L em promoção (cheio R$ 179,90; Magalu R$ 138,50 no Pix)"
   },
   {
    "id": "dannemann",
@@ -193,12 +199,14 @@
    "id": "casio",
    "nome": "Casio Vintage A168",
    "tipo": "Relógio",
-   "reais": 252.71,
-   "cs": 13,
+   "reais": 289.9,
+   "cs": 14,
    "consome": false,
-   "fonte": "https://www.buscape.com.br/relogio-pulso/relogio-unissex-digital-casio-vintage-a168wa-1wdf-prata",
+   "fonte": "https://www.magazineluiza.com.br/relogio-casio-unissex-vintage-a168wa-1wdf/p/fba8fa1kdh/re/rgma/",
    "categoria": "relogio",
-   "nivel_min": "Estagiário"
+   "nivel_min": "Estagiário",
+   "consultado": "01/12/2026",
+   "obs_preco": "Magalu (MisterTime), A168WA-1WDF"
   },
   {
    "id": "tissot",
@@ -296,13 +304,14 @@
    "nome": "Cartier Santos (modelo de entrada)",
    "tipo": "Relógio",
    "categoria": "relogio",
-   "reais": 35000,
-   "cs": 1750,
+   "reais": 58500,
+   "cs": 2925,
    "consome": false,
-   "fonte": "https://www.seudinheiro.com/2025/lifestyle/este-relogio-praticamente-brasileiro-e-um-simbolo-da-relojoaria-mundial-ha-mais-de-um-seculo-mas-ele-nao-e-da-rolex-mnog/",
-   "consultado": "20/11/2026",
+   "fonte": "https://www.cartier.com.br/wssa0029-relogio-santos-de-cartier/p",
+   "consultado": "01/12/2026",
    "nivel_min": "Braço-direito",
-   "obs": "\"a partir de\", segundo o site brasileiro da marca citado na matéria"
+   "obs": "\"a partir de\", segundo o site brasileiro da marca citado na matéria",
+   "obs_preco": "Site oficial Cartier BR, Santos médio aço WSSA0029"
   },
   {
    "id": "speedmaster",
@@ -334,12 +343,13 @@
    "nome": "Caneta esferográfica Montblanc Meisterstück Classique",
    "tipo": "Caneta",
    "categoria": "caneta",
-   "reais": 4200,
-   "cs": 210,
+   "reais": 3825,
+   "cs": 191,
    "consome": false,
-   "fonte": "https://www.montblanc.com.br/caneta-esferografica-meisterstuck-classique-branca-137122/p",
-   "consultado": "20/11/2026",
-   "nivel_min": "Sênior"
+   "fonte": "https://www.montblanc.com.br/caneta-esferografica-meisterstuck-classique-revestida-a-ouro-132453/p",
+   "consultado": "01/12/2026",
+   "nivel_min": "Sênior",
+   "obs_preco": "montblanc.com.br, Classique revestida a ouro 132453 (a branca 137122 saiu de linha na loja)"
   },
   {
    "id": "mb_platinum",
@@ -444,37 +454,40 @@
    "nome": "Dior Sauvage Eau de Parfum 100 ml",
    "tipo": "Perfume",
    "categoria": "perfume",
-   "reais": 851.9,
-   "cs": 43,
+   "reais": 904.9,
+   "cs": 45,
    "consome": true,
-   "fonte": "https://www.belezanaweb.com.br/sauvage-dior-eau-de-parfum-refilavel-perfume-masculino-100ml/",
-   "consultado": "20/11/2026",
+   "fonte": "https://www.belezanaweb.com.br/sauvage-dior-eau-de-parfum-refilavel-perfume-masculino-100ml",
+   "consultado": "01/12/2026",
    "nivel_min": "Analista",
-   "obs": "com desconto da loja (cheio R$ 1.065)"
+   "obs": "com desconto da loja (cheio R$ 1.065)",
+   "obs_preco": "Beleza na Web, EDP refilável 100 ml"
   },
   {
    "id": "bleu_chanel",
    "nome": "Bleu de Chanel Eau de Parfum 100 ml",
    "tipo": "Perfume",
    "categoria": "perfume",
-   "reais": 1635,
-   "cs": 82,
+   "reais": 1149,
+   "cs": 57,
    "consome": true,
-   "fonte": "https://www.perfumari.com.br/perfumaria-importada/masculino/bleu-de-chanel-eau-de-parfum-100ml",
-   "consultado": "20/11/2026",
-   "nivel_min": "Analista"
+   "fonte": "https://www.drogaraia.com.br/perfume-bleu-de-chanel-eua-de-parfum-edp-100-ml-1452502.html",
+   "consultado": "01/12/2026",
+   "nivel_min": "Analista",
+   "obs_preco": "Droga Raia, EDP 100 ml"
   },
   {
    "id": "oud_wood",
    "nome": "Tom Ford Oud Wood Eau de Parfum 50 ml",
    "tipo": "Perfume",
    "categoria": "perfume",
-   "reais": 1939,
-   "cs": 97,
+   "reais": 2157.9,
+   "cs": 108,
    "consome": true,
-   "fonte": "https://www.epocacosmeticos.com.br/oud-wood-tom-ford-perfume-masculino-edp/p",
-   "consultado": "20/11/2026",
-   "nivel_min": "Analista"
+   "fonte": "https://www.belezanaweb.com.br/oud-wood-tom-ford-eau-de-parfum-perfume-unissex-50ml/",
+   "consultado": "01/12/2026",
+   "nivel_min": "Analista",
+   "obs_preco": "Beleza na Web, EDP 50 ml"
   },
   {
    "id": "siglo6",
@@ -493,48 +506,52 @@
    "nome": "Glenfiddich 18 anos 750 ml",
    "tipo": "Uísque",
    "categoria": "bebida",
-   "reais": 1499.99,
-   "cs": 75,
+   "reais": 948.01,
+   "cs": 47,
    "consome": true,
-   "fonte": "https://www.imigrantesbebidas.com.br/whisky-glenfiddich-18-anos-750ml",
-   "consultado": "20/11/2026",
-   "nivel_min": "Analista"
+   "fonte": "https://www.superadega.com.br/produtos/whisky-glenfiddich-18-anos-750ml/",
+   "consultado": "01/12/2026",
+   "nivel_min": "Analista",
+   "obs_preco": "Super Adega, Pix (cheio R$ 997,90)"
   },
   {
    "id": "zacapa_xo",
    "nome": "Rum Zacapa XO 750 ml",
    "tipo": "Rum",
    "categoria": "bebida",
-   "reais": 2433.99,
-   "cs": 122,
+   "reais": 1478.31,
+   "cs": 74,
    "consome": true,
-   "fonte": "https://www.imigrantesbebidas.com.br/ron-zacapa-xo-gran-reserva-750ml",
-   "consultado": "20/11/2026",
-   "nivel_min": "Analista"
+   "fonte": "https://www.magazineluiza.com.br/busca/rum+zacapa/",
+   "consultado": "01/12/2026",
+   "nivel_min": "Analista",
+   "obs_preco": "Magalu (Lojathebar), Pix"
   },
   {
    "id": "clase_azul",
-   "nome": "Tequila Clase Azul Reposado 700 ml",
+   "nome": "Tequila Clase Azul Reposado 750 ml",
    "tipo": "Tequila",
    "categoria": "bebida",
-   "reais": 6637,
-   "cs": 332,
+   "reais": 3980.41,
+   "cs": 199,
    "consome": true,
-   "fonte": "https://www.santaluzia.com.br/tequila-clase-azul-reposado---700ml-3208621/p",
-   "consultado": "20/11/2026",
-   "nivel_min": "Sênior"
+   "fonte": "https://www.superadega.com.br/produtos/tequila-classe-azul-reposado-750ml/",
+   "consultado": "01/12/2026",
+   "nivel_min": "Sênior",
+   "obs_preco": "Super Adega, garrafa de 750 ml, Pix (cheio R$ 4.189,90)"
   },
   {
    "id": "moet",
    "nome": "Moët & Chandon Brut Impérial 750 ml",
    "tipo": "Champanhe",
    "categoria": "bebida",
-   "reais": 499.99,
-   "cs": 25,
+   "reais": 370.41,
+   "cs": 19,
    "consome": true,
-   "fonte": "https://www.supernosso.com/90757-champagne-moet---chandon-brut-imperial-750ml/p",
-   "consultado": "20/11/2026",
-   "nivel_min": "Estagiário"
+   "fonte": "https://www.superadega.com.br/produtos/champagne-moet-chandon-brut-imperial-750ml/",
+   "consultado": "01/12/2026",
+   "nivel_min": "Estagiário",
+   "obs_preco": "Super Adega, Pix (cheio R$ 482,90)"
   },
   {
    "id": "cristal",
@@ -553,12 +570,13 @@
    "nome": "Café Jacu Bird em grãos (lata 250 g)",
    "tipo": "Café",
    "categoria": "cafe",
-   "reais": 470,
-   "cs": 24,
+   "reais": 425.62,
+   "cs": 21,
    "consome": true,
-   "fonte": "https://cafedomercadocuritiba.com.br/produto/cafe-jacu-bird-graos-torrados-lata-250-grs/",
-   "consultado": "20/11/2026",
-   "nivel_min": "Estagiário"
+   "fonte": "https://www.magazineluiza.com.br/busca/jacubird/",
+   "consultado": "01/12/2026",
+   "nivel_min": "Estagiário",
+   "obs_preco": "Magalu (capsulasverdeshop), lata 250 g, Pix"
   },
   {
    "id": "poltrona_mole",
@@ -578,13 +596,14 @@
    "nome": "Poltrona Eames Lounge e otomana (Herman Miller)",
    "tipo": "Poltrona",
    "categoria": "sala",
-   "reais": 61696.5,
-   "cs": 3085,
+   "reais": 71892.75,
+   "cs": 3595,
    "consome": false,
    "fonte": "https://store.hermanmiller.com.br/poltrona-eames-lounge-e-otomana/p",
-   "consultado": "20/11/2026",
+   "consultado": "01/12/2026",
    "nivel_min": "Diretor",
-   "obs": "preço com desconto da loja oficial (cheio R$ 82.262)"
+   "obs": "preço com desconto da loja oficial (cheio R$ 82.262)",
+   "obs_preco": "Herman Miller Store BR (25% off sobre R$ 95.857)"
   },
   {
    "id": "mesa_exec",
@@ -2968,7 +2987,7 @@
    "so_com_conquista": "diretor_do_mes"
   }
  ],
- "obs_zegna": "Preço do Zegna sob medida vem de matéria antiga da IstoÉ Dinheiro; o Fechamento do mês deve confirmar.",
+ "obs_zegna": "Fechamento de 01/12/2026: nenhuma fonte mais nova achada pro Zegna sob medida; preço mantido com a matéria antiga da IstoÉ Dinheiro.",
  "regras_compra": {
   "nivel_min": "Só compra quem já chegou no cargo indicado (ordem: Estagiário < Analista < Sênior < Braço-direito < Diretor < Diretor-Geral).",
   "lendario": "Item lendário: além do saldo, exige a conquista indicada em so_com_conquista (conquistas.json).",
