@@ -87,3 +87,9 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 ## 2026-11-30 · Correção do Shelby (ronda)
 - recebi: D-20261130-master-5 (P1, 01/12 9h, cc Cardone): confirmar que o rascunho de resposta ao cliente do Mapa Visual (mensagem de 25/11) existe e o estado do pedido, e explicar em 1 linha o "Kavoo vence 01/12" das suas pendências. A mkt-3 do Cardone pedia o e-mail ao Léo; cancelei: você já tinha a mensagem.
 - muda: pendência que você anota por 5 dias sem o Léo agir sobe como pergunta com relógio no bilhete das 9h, não fica só na memória.
+
+## 2026-12-01 07:55
+- fiz: resumo da caixa de 01/12; 3 assuntos novos (Shelby: alerta de segurança da conta Google; Bezos: iOS 1.0.4 aprovada; Stark: pedido de modelo que já existe, rascunho pronto). 2 itens marcados resolvidos (cliente do Android respondido pelo Léo; conta bancária do perfil de pagamentos do Google verificada). Correspondência atualizada no repositório privado.
+- D-20261130-master-5 (resposta): o rascunho ao cliente do Mapa Visual existe no Gmail desde 25/11 e segue sem envio (6 dias). "Kavoo vence 01/12" = o plano Kavoo-Pro venceu e a carência acaba hoje; depois a conta é suspensa. Os dois subiram na notificação de hoje como pergunta com prazo.
+- aprendi: e-mail de "conta recuperada" do Google é alerta de segurança, sobe mesmo que provavelmente tenha sido o próprio Léo. Robô de coleta que falha uma vez e volta sozinho na rodada seguinte não vira item.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado).
