@@ -97,3 +97,10 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 ## 2026-12-01 09:30 · Fechamento do mês (Thomas Shelby)
 - recebi: seus 80 pontos fizeram o Greco Diretor do Mês. Chegou a Elizebeth Friedman (Analista, herdeira de Greco e Turing) no setor: ela apoia o seu radar de terça até ganhar tarefa própria (decisão do Léo e do Davi).
 - pendente: tomada de cadeira sobre todos os diretores segue 1 de 4.
+
+## 2026-12-01 09:45 · Radar de terça (agendado)
+- fiz: rodada semanal no topo de radar/2026-12-01.md (o arquivo já tinha a entrega da mercado-3; mantive embaixo). index.json ganhou 2026-12-01.md. 4 pautas em BANCO.md ("Do radar (01/12)"). 2 extras.
+- achei: Fenabrave nov/2026 fechado ainda não saiu (base jan–nov/2025 = 2.004.150); MotorManage 1.5.1 com onboarding novo e scan de comprovante; FixioMoto (mecânico IA, gringo); MP 1.360 do motofrete caducou em 15/09 (curso, 21 anos, placa vermelha voltaram); IPVA 2027 Pará até 200 cc com regra de multas.
+- aprendi: WebFetch direto não existe nesta sessão; usar o agente web-fetch em lote. Diário de Pernambuco publica "até dia 5" com data de dia 1 (incoerente: desconfiar). Rolling Stone/motonline aparecem em busca de "viral" com matéria de 2020: sempre ver a data.
+- sem acesso: carnucci-dados; motoo.com.br, gazetasp, barchart não abrem.
+- pendente: fechamento Fenabrave de nov (02-03/12); conferir Lei 12.009 no Planalto antes da pauta do motoboy; Sefa-PA; Stark responder a mercado_radar-2.
