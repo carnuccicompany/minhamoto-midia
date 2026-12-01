@@ -321,3 +321,4 @@
 - 29/11 08h45 · Vigia: tarefas MM todas SUCCEEDED; 28/11 4/4 posts IG+FB; fila 18,0 dias (72); 0 pendentes; sem P1/atrasadas (Mesa não disparada); segredos ok; insights ok. Sem ação, sem aviso.
 - 29/11 21h45 · Vigia: tarefas MM todas SUCCEEDED; 29/11 4/4 posts IG+FB; fila 17,0 dias (68); 0 pendentes; sem P1/atrasadas (Mesa não disparada); segredos ok; insights ok. Sem ação, sem aviso.
 - 30/11 08h45 · Vigia: tarefas MM todas SUCCEEDED; 29/11 4/4 posts IG+FB; fila 17,0 dias (68); 0 pendentes; sem P1/atrasadas (Mesa não disparada); segredos ok; insights ok. Sem ação, sem aviso.
+- 30/11 21h41 · Vigia: tarefas MM todas SUCCEEDED; 30/11 4/4 posts IG+FB; fila 16,0 dias (64); 0 pendentes; P1 devolvida já cobrada pela Mesa hoje (não disparada); segredos ok; insights ok. Sem ação, sem aviso.

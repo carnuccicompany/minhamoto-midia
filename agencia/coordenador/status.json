@@ -1,36 +1,36 @@
 {
- "rodada": "2026-11-30T08:45:00-03:00",
+ "rodada": "2026-11-30T21:41:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); Relatório semanal, Treino e Moneypenny de hoje ok; nada a re-disparar",
+  "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada; Conselho 19h23 ok); nada a re-disparar",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
   ]
  },
  "publicacao_hoje": {
-  "slots": "29/11: 4/4 IG+FB (último CM05 21h); 30/11 ainda sem slot (primeiro 12h02)",
-  "proximo": "12h02 BRT 30/11"
+  "slots": "30/11: 4/4 IG+FB (DV02 12h, M04 15h, A20 18h, DV22 21h)",
+  "proximo": "12h02 BRT 01/12"
  },
- "dias_de_fila": 17.0,
- "nao_publicados": 68,
+ "dias_de_fila": 16.0,
+ "nao_publicados": 64,
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Nenhuma ação: sem tarefa falha, sem P1 aberta/devolvida, sem atrasada; Mesa (última 28/11 00h42 UTC) não re-disparada"
+  "Nenhuma ação: sem tarefa falha; P1 devolvida (D-20261125-professor-1) já cobrada pela Mesa/Conselho hoje 19h44, então Mesa não re-disparada"
  ],
  "alertas": [],
  "insights_diario": {
-  "data_utc_hoje": "2026-11-30",
+  "data_utc_hoje": "2026-12-01",
   "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-11-30.json",
   "erros": [],
-  "linha": "insights-2026-11-30.json coletado 08h28 BRT · erros vazio"
+  "linha": "insights-2026-11-30.json ok; cron 23h41 BRT ainda por rodar"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": "nenhuma (0 atrasadas)",
-  "mesa": "última 27/11 21h42 BRT"
+  "P1_aberta": "1 devolvida (professor-1, cobrada hoje pela Mesa no Conselho)",
+  "mesa": "última 30/11 19h44 BRT (Conselho)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
