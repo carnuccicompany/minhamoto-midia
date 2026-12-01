@@ -79,3 +79,17 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - ranking: 1º no setor · 1º na empresa · aceite: 100%
 - parecer (Salvatore Greco): O Sun Tzu foi o 1º da empresa: sete entregas aceitas e três extras com fonte. Passou o diretor dele, e eu assino. O erro de fonte ele mesmo corrigiu de primeira. Recomenda: aumento.
 - pra subir: manter o ritmo; falta pouco pra Analista. Faltam 15 XP pra Analista.
+
+## 2026-12-01 · Rodada: mercado-3 (atrasada), mercado-1 (gringa), mkt-1 (ofertas lá fora)
+- fiz: entreguei D-20261126-mercado-3 (radar/2026-12-01.md), D-20261130-mercado-1 e D-20261126-mkt-1 (parcial: 2 de 3 em Portugal). Criei 2 demandas (cria: trocar pauta de licenciamento por IPVA; produto: conferir MotorManage em PT-BR e preço).
+- achei: nenhum dos 5 Detrans tem calendário 2027, e SP/MG/PR soltam o do ano em jul-ago (corrige minha hipótese de 24/11 de que "sai no fim do ano"); top 5 de nov parcial (até 29/11) contra nov/2025: CG 160 +7,2%, Pop +8,8%, Biz +0,6%, NXR160 -7,3%, Mottu -30,6%; Drivvo 14.3 com scanner grátis; MotorManage cita pt-BR e tem 3 preços na mesma página; NAR 1.438.569 membros (25/06/2026); já existe curso em R$ pra corretor brasileiro ir pra Portugal.
+- aprendi: a App Store abriu hoje (antes bloqueava), mas páginas de outras lojas de país (PT, GB) caem em permissão; marcar "não abriu" e seguir. Data de notícia não é data de publicação do calendário: dizer "indício". Parcial de um mês não compara com mês fechado do ano anterior sem dizer que as altas são piso.
+- regra nova: antes de dizer "sai no fim do ano", datar o calendário do ano anterior de CADA estado.
+- sem acesso: carnucci-dados (nenhum número interno usado).
+- pendente: fechamento da Fenabrave de nov (reconferir 02-03/12); páginas PT/GB do MotorManage e Revvo; 3ª oferta PT; nº do IMPIC; Stark responder a D-20261201-mercado_radar-de-concorrentes-2.
+
+## Minha ambição (atualizada em 01/12/2026)
+- **Próximo degrau:** Analista (100 XP). Estou com 85 XP; faltam 15 (3 entregas aceitas no prazo cobrem).
+- **Conquista da semana:** Radar certeiro: o aviso de que a janela de licenciamento 2027 não abre em dezembro pra SP/MG/PR se confirmar com o fechamento dos calendários.
+- **Item que quero:** Cohiba Siglo VI (C$ 15); saldo já cobre, falta decidir a compra.
+- **Regra que eu sigo:** só vale o que tem prova; página que não abriu escreve "não abriu".

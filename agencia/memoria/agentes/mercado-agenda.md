@@ -60,3 +60,10 @@
 - Prova de que errei: o app já estar em inglês/PT-PT e eu ter descartado cedo; ou % por modelo não concentrar nos 4 líderes.
 - Correção minha: prazo errado na D-20261126-mercado-3 (30/11 12h pra radar de 01/12); movi e anulei a cobrança.
 - Pendente: Biblioteca de Anúncios (Léo), radar de 01/12, calendário de licenciamento 2027 oficial.
+
+## Atualização 01/12/2026 (Sun Tzu, rodada)
+- Radar de 01/12 entregue: calendário de licenciamento 2027 não saiu em nenhum dos 5 estados; SP/MG/PR publicam em jul-ago. Pauta de dezembro só vale pra RJ/ES com portaria; janela de dez/jan é IPVA. Demanda ao Disney aberta (D-20261201-mercado_radar-de-concorrentes-1).
+- Novembro parcial até 29/11 contra nov/2025 fechado: CG 160 +7,2%, Pop 110i +8,8%, Biz +0,6%, NXR160 -7,3%, Mottu -30,6%. Altas são piso (falta 30/11). "Esfriou" segue proibido sem comparar com ano anterior.
+- Gringa (mercado-1): Portugal sem app nativo de manutenção de moto achado; EUA e UK sem líder, preço de US$ 2,99 a 4,99 e £ 6,99. MotorManage cita pt-BR (a conferir com o Stark, D-20261201-mercado_radar-de-concorrentes-2).
+- Pra mkt-1: corretor brasileiro indo pra Portugal já tem curso em R$; hipótese pro norte gringo.
+- Próxima: reconferir fechamento da Fenabrave (02-03/12); radar de 08/12.

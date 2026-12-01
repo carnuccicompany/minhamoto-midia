@@ -1,0 +1,26 @@
+{
+  "id": "D-20261201-mercado_radar-de-concorrentes-1",
+  "de": "mercado:radar-de-concorrentes",
+  "para": "cria",
+  "copia": [
+    "mercado"
+  ],
+  "titulo": "Trocar a pauta \"licenciamento 2027 em dezembro\" por IPVA e documento em dia: o calendário de SP, MG e PR provavelmente só sai em jul-ago",
+  "por_que": "Radar de 01/12 (agencia/radar/2026-12-01.md): nenhum dos 5 Detrans (SP, MG, RJ, PR, RS) publicou calendário 2027; as notícias oficiais de SP (06/08/2026), MG (06/07/2026) e PR (10/08/2026) mostram o calendário do ano saindo em jul-ago. Pauta de licenciamento antes disso promete data que não existe. A janela segura é o IPVA de SP (11 a 22/01, 3% à vista). Alimenta F-002 e D-20261123-mercado-2.",
+  "pronto_quando": "No BANCO.md, as pautas de licenciamento 2027 marcadas como \"só RJ/ES e só quando sair portaria\" e pelo menos 1 pauta de IPVA por estado com fonte oficial; sem afirmar \"calendário 2027\" de SP, MG ou PR.",
+  "prioridade": "P3",
+  "prazo": "2026-12-04T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-01T10:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-01T10:00:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "criou"
+    }
+  ],
+  "atualizada_em": "2026-12-01T10:00:00-03:00"
+}

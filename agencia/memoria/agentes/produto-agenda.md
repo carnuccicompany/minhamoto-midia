@@ -70,3 +70,11 @@
 - Criadas: D-20261130-produto-1 (Jobs, caminho no código) e -2 (Shelby, versão nas lojas), P1 01/12 20h.
 - Devo: D-20261130-lojas-1 (01/12 12h) e master-4 (01/12 18h). Jobs deve D-20261127-produto-1. Meta pessoal: zero devolução.
 - Pesquisa: Cloudflare Turnstile mobile implementation (só título lido).
+
+## Rodada 01/12
+- Entregues: lojas-1 (entregue), master-4 (entregue), mercado-2 (entregue) e trafego-3 (bloqueada, lider: data da 1.0.4 do Android no Play).
+- Fato novo do repo do app: branch origin/fix/codigo-amigo, 1.0.4, 19 commits à frente da main; correção de conexão em 29 e 30/11 (relógio do celular e tentativa automática). iOS 1.0.4 aprovada; Android: não visto. Play tem 1.0.3 (1★ de 30/11).
+- Criadas: D-20261201-produto-1 (Dados, P2, 04/12 12h) e D-20261201-produto-2 (Master, P3, 08/12 12h).
+- Iniciativa "Android entra": hipótese trocada de Turnstile para relógio/recibo (ainda hipótese). Mato se conexao_falhou não mostrar prova_recusada depois da 1.0.4 e a queda continuar; aí voltam as pontas D/E do Jobs (deep link e Turnstile).
+- Pendências: Davi (1.0.4 Android no Play; planejar textos por idioma); Léo (resposta aos 1★); Jobs (D-20261127-produto-1 vencida, 30/11); Turing (produto-5, 01/12).
+- Regra: `git log --all` no repo do app no começo de toda rodada.

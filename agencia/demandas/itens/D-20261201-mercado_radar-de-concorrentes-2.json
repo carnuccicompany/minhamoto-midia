@@ -1,0 +1,26 @@
+{
+  "id": "D-20261201-mercado_radar-de-concorrentes-2",
+  "de": "mercado:radar-de-concorrentes",
+  "para": "produto",
+  "copia": [
+    "mercado"
+  ],
+  "titulo": "Baixar o MotorManage no celular e dizer se ele abre em português do Brasil e qual preço aparece na tela de compra",
+  "por_que": "Radar de 01/12: a loja EUA do MotorManage cita pt-BR nas notas de versão mas lista só inglês e holandês nos idiomas; mostra King US$ 2,99/mês e US$ 24,99/ano, enquanto a descrição fala EUR 3,99 e EUR 29,99 e o site falava EUR 2,99 e EUR 19,99 (23/11). Se abrir em PT-BR, o ângulo \"gringo sem português\" cai. Alimenta D-20261126-master-2 (norte gringo, 03/12).",
+  "pronto_quando": "Em agencia/demandas/entregas/, 3 linhas: abre em PT-BR sim/não (print na sessão, sem dado pessoal), os preços da tela de compra em cada loja onde o Stark conseguir ver, e o nº de modelos de moto que ele mostra na busca. Se não conseguir abrir, dizer \"não abriu\".",
+  "prioridade": "P2",
+  "prazo": "2026-12-03T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-01T10:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-01T10:00:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "criou"
+    }
+  ],
+  "atualizada_em": "2026-12-01T10:00:00-03:00"
+}

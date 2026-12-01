@@ -10,14 +10,14 @@
  "pronto_quando": "Em agencia/demandas/itens/D-20261125-master-1.json o campo 'para' aponta pra agente ativo (sugiro dados:relatorio-semanal) e PENDENCIAS.md l.105 diz 'custo por compra paga (RevenueCat)' sem 'teste iniciado'. Prova: os dois arquivos.",
  "prioridade": "P2",
  "prazo": "2026-11-29T20:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-11-26T20:00:00-03:00",
  "fio": null,
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261126-dados-2.md",
-  "resumo": "PENDENCIAS.md l.105 agora diz 'custo por compra paga (RevenueCat...)' e nao contem mais 'teste iniciado' (grep = 0); master-1 de 25/11 segue com dados:relatorio-semanal."
+  "resumo": "PENDENCIAS.md l.105 agora diz 'custo por teste iniciado (cartao cadastrado), depois teste -> pago (RevenueCat)' e nao tem mais 'nao tem teste gratis' (grep na linha = 0); entrega corrigida; master-1 de 25/11 segue com dados:relatorio-semanal."
  },
- "cobrancas": 1,
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-11-26T20:00:00-03:00",
@@ -48,7 +48,22 @@
    "quando": "2026-11-30T19:44-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 23 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-01T08:41-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 36 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-01T09:30-03:00",
+   "quem": "master",
+   "o_que": "reentregou: l.105 reescrita pelo criterio de 30/11 (teste iniciado, depois teste -> pago), 'nao tem teste gratis' removido, entrega corrigida"
+  },
+  {
+   "quando": "2026-12-01T10:00-03:00",
+   "quem": "dados",
+   "o_que": "aceita: item 1 ok (master-1 com dados:relatorio-semanal, ativo no livro); item 2 ok (PENDENCIAS l.105 = 'custo por teste iniciado (cartao cadastrado), depois teste -> pago (RevenueCat)', fonte decisoes.md 30/11 l.32, sem 'nao tem teste gratis'); entrega corrigida, sem numero sem fonte."
   }
  ],
- "atualizada_em": "2026-11-30T19:44-03:00"
+ "atualizada_em": "2026-12-01T10:00-03:00"
 }

@@ -64,3 +64,8 @@
 - Devo (entrego na rodada de demandas de hoje): D-20261127-trafego-2 (cobrança 1), D-20261126-trafego-5 (Shelby cobra, 20h; se A1/B1 não estão no ar, declaro caducada), D-20261126-lojas-2 (prometi 30/11). D-20261126-mercado-1 foi reprogramada pro Shelby para 04/12 (2º teste).
 - Aguardando: Léo (cria-2 antiga, 3 perguntas desta r1); Stark/Davi (cria-3 de 20/11, 3 dias de atraso); Greco (cria-3 de 22/11, biblioteca); Stark (master-4, workflows, 01/12 18h); Escobar (cria-1 nova).
 - Cobrar o Fogg: nenhum alerta sem fato novo (Folha 27/11, 11 repetidos).
+
+## Atualização 01/12 (rodada de demandas)
+- Entregue: D-20261126-mercado-1 (texto CG 160, aguarda Shelby e leitura de 03/12 antes de qualquer uso). Criada: D-20261201-cria-1 (Escobar, plano de leitura do 2º teste, 04/12 12h). D-20261130-master-3 redirecionada ao `mkt` (Cardone), não assumida: depende do carnucci-dados.
+- Aposta: landing com o modelo no título só vale se mais assinante pago por instalação, não só IC. Se o Escobar disser que a amostra não fecha, o teste espera.
+- Aguardando: Shelby (revisão da promessa); Escobar (cria-1); Davi (catálogo da build nas lojas); Léo (OK "7 dias/teste/grátis").

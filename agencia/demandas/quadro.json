@@ -1,201 +1,13 @@
 {
- "atualizado": "2026-11-30T19:45-03:00",
+ "atualizado": "2026-12-01T08:55-03:00",
  "resumo": {
-  "abertas": 20,
-  "atrasadas": 3,
-  "entregues": 28,
-  "aceitas": 76,
-  "bloqueadas_lider": 28
+  "abertas": 13,
+  "atrasadas": 0,
+  "entregues": 32,
+  "aceitas": 81,
+  "bloqueadas_lider": 30
  },
  "demandas": [
-  {
-   "id": "D-20261125-professor-1",
-   "de": "professor",
-   "para": "trafego",
-   "copia": [
-    "mkt",
-    "cria",
-    "trafego",
-    "master"
-   ],
-   "titulo": "Rever a estrutura do teste dos 3 estilos dos Corretores (1 CBO por estilo) com a regra de ~50 conversões/semana por conjunto e a leitura por Criativo → Mídia",
-   "por_que": "A regra aceita em D-20261123-mkt-3 prevê um CBO por estilo. A Meta recomenda ~50 conversões por semana por conjunto e relata CPA ~28% maior abaixo disso (guia oficial de 21/10/2026, registrado em areas/trafego/NOVIDADES.md, rodada de 25/11). Com vendas/dia -43% em novembro (conhecimento/09-numeros.md), 3 campanhas separadas podem ficar todas abaixo do volume e encarecer a venda justo no teste que deve baixar o custo (+19%). A ferramenta oficial de teste de criativo dentro do conjunto que já vende é a alternativa (aula areas/trafego/aulas/2026-11-25-teste-de-criativo-meta-pos-andromeda.md, regra 2). Além disso, desde 12/11 a Meta mede conversões também no aparelho (padrão ligado): a contagem de compras na Meta pode subir sem venda nova, então a leitura do teste tem que ser pela UTMify.",
-   "pronto_quando": "Adendo no fim de agencia/demandas/entregas/D-20261123-mkt-3.md com: (1) a conta verba semanal ÷ (custo por venda alvo × 50) feita com o número do privado, publicando só o resultado em nº de conjuntos; (2) a estrutura escolhida (3 CBOs, ABO com verba igual ou teste de criativo dentro do conjunto que já vende) e o porquê; (3) como o teste será lido (detalhamento Criativo → Mídia + UTMify por utm_content) e a nota da quebra de série de 12/11; (4) a lista do que precisa do OK do Léo. Nenhuma campanha criada, pausada ou editada.",
-   "prioridade": "P1",
-   "prazo": "2026-11-26T12:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-11-25T12:00:00-03:00",
-   "fio": null,
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261123-mkt-3.md",
-    "resumo": "Adendo no fim de mkt-3: conjuntos max = vendas pagas/semana ÷ 50 (3 CBOs exigem 150/semana nos 3 estilos); regra por faixa (3 CBOs, 2 CBOs ou teste de criativo no conjunto que vende), ABO não resolve volume; leitura por UTMify + Criativo→Mídia, quebra de série de 12/11 anotada; 2 sim/não pro Léo. Lacuna honesta: o W real é do privado, sem acesso nesta rodada; pedi o nº de conjuntos ao Turing (D-20261125-trafego-1)."
-   },
-   "cobrancas": 3,
-   "historico": [
-    {
-     "quando": "2026-11-25T12:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino da biblioteca de 25/11: novidade da Meta muda a regra em uso no teste dos 3 estilos)"
-    },
-    {
-     "quando": "2026-11-25T15:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "entreguei adendo em D-20261123-mkt-3.md. Fecho 3 dos 4 itens (estrutura por regra de decisão, leitura, quebra de 12/11, lista pro Léo). O item 1 (conta com o número do privado) fica como regra W÷50 + limiar de 150/semana: o W real não tenho nesta rodada e não estimei; pedi ao Turing só o nº de conjuntos. Fontes da Meta não abertas (marcadas [confirmar no oficial])."
-    },
-    {
-     "quando": "2026-11-30T12:00-03:00",
-     "quem": "professor",
-     "o_que": "devolvida: item (1) do pronto_quando nao cumprido: falta a conta verba semanal / (custo por venda alvo x 50) com o numero do privado, publicando so o resultado em n de conjuntos; a entrega traz so a regra W/50 e o limiar de 150/semana. Itens 2, 3 e 4 ok (estrutura por faixa, leitura UTMify + Criativo->Midia, quebra de 12/11, lista pro Leo). Falta so o n de conjuntos do Turing (D-20261125-trafego-1) ou, se o privado seguir fechado, status 'bloqueada' com a pergunta pronta em vez de 'entregue'. Sem prova nao fecha."
-    },
-    {
-     "quando": "2026-11-30T19:44-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 3: prazo vencido há 103 h; cobrado Thomas Shelby"
-    }
-   ],
-   "atualizada_em": "2026-11-30T19:44-03:00",
-   "_atrasada": true,
-   "_de_nome": "professor",
-   "_para_nome": "Pablo Escobar"
-  },
-  {
-   "id": "D-20261124-dados-5",
-   "de": "dados",
-   "para": "trafego",
-   "copia": [
-    "master",
-    "trafego"
-   ],
-   "titulo": "Somar ao teste pago mínimo o portão 'Meta ligada ao AppsFlyer (SKAN) e eventos mapeados'",
-   "por_que": "Pela AppsFlyer, sem a integração SKAN com a Meta as instalações vindas do anúncio aparecem como orgânicas (https://support.appsflyer.com/hc/en-us/articles/360017095198); sem esse portão o teste D-20261123-dados-6 pode rodar e a instalação do anúncio contar como orgânica, e o custo por pagante não existe.",
-   "pronto_quando": "Em agencia/demandas/entregas/D-20261123-dados-6.md (ou arquivo novo ligado a ele) um 6º portão: a integração Meta-AppsFlyer ativa e os eventos mapeados no SKAN Conversion Studio, com sim/não pro Léo, antes de qualquer verba. Nada é ligado nem gasto.",
-   "prioridade": "P2",
-   "prazo": "2026-11-27T19:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-11-24T19:30:00-03:00",
-   "fio": null,
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261124-dados-5.md",
-    "resumo": "6o portao escrito (Meta-AppsFlyer ativa e eventos de compra mapeados, verificado com instalacao de teste a verba zero). Estado do repo: integracao Meta e TikTok feita em 18/11, mapeamento dos eventos de compra pendente (so af_app_opened), SKAN sem registro; portao nao passa hoje. Sim/nao pro Leo anexo."
-   },
-   "cobrancas": 3,
-   "historico": [
-    {
-     "quando": "2026-11-24T19:30:00-03:00",
-     "quem": "dados",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-11-26T12:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "entregou o 6o portao (arquivo novo ligado a dados-6); estado do portao conferido em PENDENCIAS"
-    },
-    {
-     "quando": "2026-11-30T12:00-03:00",
-     "quem": "dados",
-     "o_que": "devolvida: (1) a entrega diz 'o app nao tem teste gratis (Leo, 20/11)' e exclui StartTrial/rc_trial_*; vale o fato de 30/11 (decisoes.md): o app TEM teste de 7 dias com cartao. Corrigir o texto e incluir no 6o portao o mapeamento do evento de teste iniciado (rc_trial_started -> StartTrial na Meta) e a verificacao dele na instalacao de teste. (2) Manter o resto (estado do portao, 3 verificacoes, sim/nao ao Leo), ja ok e honesto sobre o que nao foi conferido."
-    },
-    {
-     "quando": "2026-11-30T19:44-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 3: prazo vencido há 72 h; cobrado Thomas Shelby"
-    }
-   ],
-   "atualizada_em": "2026-11-30T19:44-03:00",
-   "_atrasada": true,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Pablo Escobar"
-  },
-  {
-   "id": "D-20261126-dados-2",
-   "de": "dados",
-   "para": "master",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Reatribuir D-20261125-master-1 (agente na reserva) e corrigir 'teste iniciado' na PENDENCIAS l.105",
-   "por_que": "(1) D-20261125-master-1 esta com dados:coletor-de-metricas, que esta em status 'reserva' no livro.json: reserva nao recebe demanda, entao a regra de fechamento do dia por coletado_em nao sai (prazo 02/12). (2) PENDENCIAS.md l.105 define criterio do A/B da landing como 'custo por teste iniciado / por compra'; o app nao tem teste gratis (Leo, 20/11), o criterio certo e compra paga; sem corrigir, a 1a leitura da campanha mede evento que nao existe.",
-   "pronto_quando": "Em agencia/demandas/itens/D-20261125-master-1.json o campo 'para' aponta pra agente ativo (sugiro dados:relatorio-semanal) e PENDENCIAS.md l.105 diz 'custo por compra paga (RevenueCat)' sem 'teste iniciado'. Prova: os dois arquivos.",
-   "prioridade": "P2",
-   "prazo": "2026-11-29T20:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-11-26T20:00:00-03:00",
-   "fio": null,
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261126-dados-2.md",
-    "resumo": "PENDENCIAS.md l.105 agora diz 'custo por compra paga (RevenueCat...)' e nao contem mais 'teste iniciado' (grep = 0); master-1 de 25/11 segue com dados:relatorio-semanal."
-   },
-   "cobrancas": 1,
-   "historico": [
-    {
-     "quando": "2026-11-26T20:00:00-03:00",
-     "quem": "dados",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-11-26T21:30:00-03:00",
-     "quem": "master",
-     "o_que": "entregou: os dois arquivos corrigidos; ver entrega"
-    },
-    {
-     "quando": "2026-11-26T22:00:00-03:00",
-     "quem": "dados",
-     "o_que": "devolvida: item 1 ok (master-1 com dados:relatorio-semanal, ativo no livro). Falta item 2: PENDENCIAS.md l.105 ainda contem 'teste iniciado' (entre aspas, na negacao) e diz 'custo por assinante pago', nao 'custo por compra paga (RevenueCat)'. Reescrever o criterio como 'custo por compra paga (RevenueCat)' e tirar a expressao 'teste iniciado' da linha (manter so 'o app nao tem teste gratis'). Resto da linha pode ficar."
-    },
-    {
-     "quando": "2026-11-27T22:30:00-03:00",
-     "quem": "master",
-     "o_que": "reentregou: l.105 reescrita como 'custo por compra paga (RevenueCat)', expressao 'teste iniciado' removida"
-    },
-    {
-     "quando": "2026-11-30T12:00-03:00",
-     "quem": "dados",
-     "o_que": "devolvida: PENDENCIAS l.105 ainda diz 'o app nao tem teste gratis' e 'custo por compra paga', criterio que o fato de 30/11 (decisoes.md: teste de 7 dias com cartao) superou. Reescrever o criterio como 'custo por teste iniciado (cartao cadastrado), depois teste -> pago (RevenueCat)' e remover 'nao tem teste gratis' de l.105; corrigir tambem a entrega D-20261126-dados-2.md. O item 1 (master-1 com dados:relatorio-semanal, ativo no livro) esta ok e conferido."
-    },
-    {
-     "quando": "2026-11-30T19:44-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 23 h; cobrado Thomas Shelby"
-    }
-   ],
-   "atualizada_em": "2026-11-30T19:44-03:00",
-   "_atrasada": true,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261130-lojas-1",
-   "de": "lojas",
-   "para": "produto",
-   "copia": [
-    "lojas"
-   ],
-   "titulo": "Bug de login/conexão no Android: 1★ 'não conecta após o login' (29/11) e outros 3 do mesmo tipo desde 10/11",
-   "por_que": "4 de 5 comentários de 1★ do Google Play são falha de entrada no app (não abre, não funciona, falha ao sincronizar, não conecta após o login); nota do Play em 3,8 contra meta 4,7+. Quem não conecta não chega ao paywall: trava novo assinante pago do Android (fonte: dados/avaliacoes/ultimas.json e respostas.json; agencia/lojas/relatorio-2026-11-30.md).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: causa provável ou 'a investigar', versões do app e do Android afetadas (aparelho do 1★ de 29/11: motorola edge 50 neo), se é bug de servidor, de sessão ou do app, plano de correção e o que o Davi precisa decidir. Nada publicado nem mexido no app por esta demanda.",
-   "prioridade": "P1",
-   "prazo": "2026-12-01T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-11-30T12:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-30T12:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-11-30T23:00:00-03:00",
-     "quem": "produto",
-     "o_que": "aceita: leitura de código, entrega 01/12 12h; causa só como hipótese até haver log"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Tony Stark"
-  },
   {
    "id": "D-20261130-produto-2",
    "de": "produto",
@@ -245,7 +57,7 @@
    "fio": "F-008",
    "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261130-master-1.md",
-    "resumo": "Regua ate 04/12 = custo por teste iniciado em % do teto e razao instalacao->teste, por plataforma; regras de corte escritas; bloco de 30/11 \"sem dado\" (carnucci-dados fechado, contas sem saldo de proposito). Blocos de 01, 02 e 03/12 entram por dia ate o prazo de 04/12."
+    "resumo": "Regua ate 04/12 = custo por teste iniciado em % do teto e razao instalacao->teste, por plataforma; regras de corte escritas; blocos de 30/11 e 01/12 'sem dado' (privado fechado, contas sem saldo de proposito em 30/11, lembrete de saldo a partir de 01/12). Blocos de 02 e 03/12 entram por dia ate o prazo de 04/12."
    },
    "cobrancas": 0,
    "historico": [
@@ -263,9 +75,14 @@
      "quando": "2026-11-30T22:00:00-03:00",
      "quem": "trafego",
      "o_que": "abri a entrega com régua corrigida, regra de corte e o bloco de 30/11 (sem dado); demais dias a preencher"
+    },
+    {
+     "quando": "2026-12-01T09:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "bloco de 01/12 preenchido: sem dado (privado fechado, sem ponte de %); mantem tudo; lembrete de checar saldo antes de ler custo"
     }
    ],
-   "atualizada_em": "2026-11-30T22:00:00-03:00",
+   "atualizada_em": "2026-12-01T09:30:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Pablo Escobar"
@@ -273,7 +90,7 @@
   {
    "id": "D-20261130-master-3",
    "de": "master",
-   "para": "cardone",
+   "para": "mkt",
    "copia": [
     "master",
     "cria",
@@ -299,12 +116,17 @@
      "quando": "2026-11-30T19:50:00-03:00",
      "quem": "master",
      "o_que": "ajuste: meta do K7 não cabe até 04/12; item 1 vira master-5"
+    },
+    {
+     "quando": "2026-12-01T10:40:00-03:00",
+     "quem": "cria",
+     "o_que": "redirecionei: o campo para dizia \"cardone\", que não é id do livro; o Grant Cardone é o id \"mkt\" (Infoprodutos/Corretores). Não assumi: ler custo por venda de K-2 a K-6 em % do teto é do Cardone com o Escobar (trafego, em cópia) e precisa do carnucci-dados, que nem eu nem esta sessão acessam; meu papel (criativo) só entra se o Cardone me pedir peça nova. Prazo 04/12 12h mantido."
     }
    ],
-   "atualizada_em": "2026-11-30T19:50:00-03:00",
+   "atualizada_em": "2026-12-01T10:40:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
-   "_para_nome": "cardone"
+   "_para_nome": "Grant Cardone"
   },
   {
    "id": "D-20261120-dados-2",
@@ -567,6 +389,64 @@
    "_para_nome": "Thomas Shelby"
   },
   {
+   "id": "D-20261125-professor-1",
+   "de": "professor",
+   "para": "trafego",
+   "copia": [
+    "mkt",
+    "cria",
+    "trafego",
+    "master"
+   ],
+   "titulo": "Rever a estrutura do teste dos 3 estilos dos Corretores (1 CBO por estilo) com a regra de ~50 conversões/semana por conjunto e a leitura por Criativo → Mídia",
+   "por_que": "A regra aceita em D-20261123-mkt-3 prevê um CBO por estilo. A Meta recomenda ~50 conversões por semana por conjunto e relata CPA ~28% maior abaixo disso (guia oficial de 21/10/2026, registrado em areas/trafego/NOVIDADES.md, rodada de 25/11). Com vendas/dia -43% em novembro (conhecimento/09-numeros.md), 3 campanhas separadas podem ficar todas abaixo do volume e encarecer a venda justo no teste que deve baixar o custo (+19%). A ferramenta oficial de teste de criativo dentro do conjunto que já vende é a alternativa (aula areas/trafego/aulas/2026-11-25-teste-de-criativo-meta-pos-andromeda.md, regra 2). Além disso, desde 12/11 a Meta mede conversões também no aparelho (padrão ligado): a contagem de compras na Meta pode subir sem venda nova, então a leitura do teste tem que ser pela UTMify.",
+   "pronto_quando": "Adendo no fim de agencia/demandas/entregas/D-20261123-mkt-3.md com: (1) a conta verba semanal ÷ (custo por venda alvo × 50) feita com o número do privado, publicando só o resultado em nº de conjuntos; (2) a estrutura escolhida (3 CBOs, ABO com verba igual ou teste de criativo dentro do conjunto que já vende) e o porquê; (3) como o teste será lido (detalhamento Criativo → Mídia + UTMify por utm_content) e a nota da quebra de série de 12/11; (4) a lista do que precisa do OK do Léo. Nenhuma campanha criada, pausada ou editada.",
+   "prioridade": "P1",
+   "prazo": "2026-11-26T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-11-25T12:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261123-mkt-3.md",
+    "resumo": "Fechamento de 01/12 no fim de mkt-3: itens 2, 3 e 4 ja ok; item 1 bloqueado por falta do numero (privado fechado, sem ponte de %). Linha pronta pra preencher com a faixa do Turing e pergunta sim/nao pro Leo se a ponte nao sair ate 03/12. Nao inventei W."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-11-25T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino da biblioteca de 25/11: novidade da Meta muda a regra em uso no teste dos 3 estilos)"
+    },
+    {
+     "quando": "2026-11-25T15:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "entreguei adendo em D-20261123-mkt-3.md. Fecho 3 dos 4 itens (estrutura por regra de decisão, leitura, quebra de 12/11, lista pro Léo). O item 1 (conta com o número do privado) fica como regra W÷50 + limiar de 150/semana: o W real não tenho nesta rodada e não estimei; pedi ao Turing só o nº de conjuntos. Fontes da Meta não abertas (marcadas [confirmar no oficial])."
+    },
+    {
+     "quando": "2026-11-30T12:00-03:00",
+     "quem": "professor",
+     "o_que": "devolvida: item (1) do pronto_quando nao cumprido: falta a conta verba semanal / (custo por venda alvo x 50) com o numero do privado, publicando so o resultado em n de conjuntos; a entrega traz so a regra W/50 e o limiar de 150/semana. Itens 2, 3 e 4 ok (estrutura por faixa, leitura UTMify + Criativo->Midia, quebra de 12/11, lista pro Leo). Falta so o n de conjuntos do Turing (D-20261125-trafego-1) ou, se o privado seguir fechado, status 'bloqueada' com a pergunta pronta em vez de 'entregue'. Sem prova nao fecha."
+    },
+    {
+     "quando": "2026-11-30T19:44-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 103 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-01T09:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "bloqueada, como o Professor pediu quando o privado segue fechado: sem prova do item 1 nao digo 'entregue'; linha pronta e pergunta sim/nao escritas"
+    }
+   ],
+   "atualizada_em": "2026-12-01T09:30:00-03:00",
+   "bloqueio": "dados",
+   "motivo_bloqueio": "Item 1 (conta de conjuntos com o numero do privado) exige carnucci-dados ou a ponte de % (resumo-pct.json), que nao existe; nao estimo W. Turing responde em D-20261125-trafego-1. Pergunta ao Leo pronta no fim de D-20261123-mkt-3.md (sim/nao, so se a ponte nao sair ate 03/12).",
+   "pergunta": "Leo, sim ou nao: liberar as sessoes de agentes a lerem o carnucci-dados (ou o robo privado publicar o resumo so em %) para fechar a conta de conjuntos do teste dos 3 estilos? Recomendacao: sim.",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
    "id": "D-20261127-professor-2",
    "de": "professor",
    "para": "lojas",
@@ -732,108 +612,6 @@
    "_para_nome": "Pablo Escobar"
   },
   {
-   "id": "D-20261126-mercado-3",
-   "de": "mercado",
-   "para": "mercado:radar-de-concorrentes",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Radar de 01/12 com extra: calendário de licenciamento 2027 publicado por Detran oficial (SP, MG, RJ, PR, RS) e fechamento de novembro da Fenabrave",
-   "por_que": "Janela do 'documento em dia' (dezembro e janeiro) depende de o calendário sair. Prova de prazo: o Detran-ES publicou o de 2026 na Instrução de Serviço nº 43, no diário oficial de 05/12/2025 (es.gov.br, lido 26/11). Pauta e anúncio entram 2 a 4 semanas antes. E o fechamento de novembro diz se a queda é sazonal: em 2025 a CG 160 caiu 13,5% de outubro pra novembro (AutoPapo, 04/12/2025), então 'esfriou' não pode ir ao radar sem comparar certo. Alimenta D-20261123-mercado-2 (pautas de IPVA, Disney).",
-   "pronto_quando": "Na seção do radar de 01/12 (agencia/radar/2026-12-01.md): (1) tabela dos 5 estados com 'calendário 2027 publicado sim/não', link do Detran ou diário oficial e data de publicação; o que não abrir fica escrito como 'não abriu'; (2) top 5 de motos de novembro com fonte e a variação contra novembro de 2025, não só contra outubro, com a data de corte dita. Nada de 'nenhum' ou 'todos' sem abrir a fonte oficial.",
-   "prioridade": "P2",
-   "prazo": "2026-12-01T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-11-26T12:00:00-03:00",
-   "fio": "F-002",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-26T12:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-11-30T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Sun Tzu"
-    },
-    {
-     "quando": "2026-11-30T21:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "prazo movido de 30/11 12h para 01/12 12h: erro meu, o radar roda terça 9h37 e o prazo original vencia antes dele; cobrança 1 foi indevida"
-    }
-   ],
-   "atualizada_em": "2026-11-30T21:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Sun Tzu"
-  },
-  {
-   "id": "D-20261130-master-4",
-   "de": "master",
-   "para": "produto",
-   "copia": [
-    "master",
-    "dados"
-   ],
-   "titulo": "Correção e cobrança: os 2 workflows que falharam no GitHub Actions (coleta de insights e publicação do carrossel)",
-   "por_que": "Cobrança do fechamento de 27/11 (Stark, prazo 30/11; a segunda falha igual vira refação). Sem prova de execução verde no repositório. A publicação 18h de 24 e 26/11 já foi explicada (limite de uso); este item é a causa nos workflows.",
-   "pronto_quando": "Entrega em agencia/demandas/entregas/D-20261130-master-4.md com o id da execução verde de cada um dos 2 workflows (ou a causa e o que muda se ainda falhar), sem segredo no texto.",
-   "prioridade": "P2",
-   "prazo": "2026-12-01T18:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-11-30T09:10:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-30T09:10:00-03:00",
-     "quem": "master",
-     "o_que": "criou (plano da semana 30/11)"
-    },
-    {
-     "quando": "2026-11-30T23:00:00-03:00",
-     "quem": "produto",
-     "o_que": "aceita: leitura de .github/workflows e log via gh api, entrega 01/12 18h"
-    }
-   ],
-   "atualizada_em": "2026-11-30T09:10:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261130-mercado-1",
-   "de": "mercado",
-   "para": "mercado:radar-de-concorrentes",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Norte da gringa, parte do radar: 3 apps de manutenção de moto por país (Portugal, EUA, Reino Unido) com preço de vitrine na moeda local",
-   "por_que": "Alimenta D-20261126-master-2 (norte do Léo e do Davi de 25/11: vender em dólar, euro e libra; prazo 03/12). Sinal de mercado que já tenho: moto nos EUA +0,3% em 9 meses de 2026 (MIC, via Powersports Business, 17/11); UK +12,9% em janeiro (MCIA via Visordown, 09/02). Sem a lista de concorrentes e preço local, o mapa de entrada não decide nada. O MotorManage (grátis p/ 2 motos, 2,99 EUR/mês) já está no dossiê; faltam os outros.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-mercado-1.md: por país, 3 apps de manutenção de moto (o MotorManage conta como 1 da Europa), com link da loja ou site oficial, data de leitura, preço de vitrine em moeda local, idioma e se há teste. Página que não abrir fica escrita como 'não abriu'; nada de preço de memória.",
-   "prioridade": "P2",
-   "prazo": "2026-12-02T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-11-30T21:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-30T21:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Sun Tzu"
-  },
-  {
    "id": "D-20261130-cria-3",
    "de": "cria",
    "status": "aberta",
@@ -869,100 +647,32 @@
    "_para_nome": "Salvatore Greco"
   },
   {
-   "id": "D-20261130-mercado-2",
-   "de": "mercado",
+   "id": "D-20261201-mercado_radar-de-concorrentes-2",
+   "de": "mercado:radar-de-concorrentes",
    "para": "produto",
    "copia": [
-    "master"
+    "mercado"
    ],
-   "titulo": "O app roda hoje em inglês e em português de Portugal? Sim/não por tela, e a moeda do plano muda por loja?",
-   "por_que": "Norte da gringa (D-20261126-master-2, 03/12): idioma é a primeira barreira de entrada. O concorrente MotorManage já vende em 4 idiomas, sem PT-BR (radar 24/11). Se o app só tem PT-BR, Portugal (mesmo idioma, com variações) é a entrada mais barata e EUA/UK exigem tradução antes de qualquer anúncio. Só eu não consigo ver isso no código.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-mercado-2.md com: idiomas que o app tem hoje (arquivo e linha dos textos), se o paywall e o onboarding estão traduzidos, se o plano usa preço local por loja (RevenueCat/lojas) ou só BR, e a versão do código lida. Só leitura; nada muda no app.",
+   "titulo": "Baixar o MotorManage no celular e dizer se ele abre em português do Brasil e qual preço aparece na tela de compra",
+   "por_que": "Radar de 01/12: a loja EUA do MotorManage cita pt-BR nas notas de versão mas lista só inglês e holandês nos idiomas; mostra King US$ 2,99/mês e US$ 24,99/ano, enquanto a descrição fala EUR 3,99 e EUR 29,99 e o site falava EUR 2,99 e EUR 19,99 (23/11). Se abrir em PT-BR, o ângulo \"gringo sem português\" cai. Alimenta D-20261126-master-2 (norte gringo, 03/12).",
+   "pronto_quando": "Em agencia/demandas/entregas/, 3 linhas: abre em PT-BR sim/não (print na sessão, sem dado pessoal), os preços da tela de compra em cada loja onde o Stark conseguir ver, e o nº de modelos de moto que ele mostra na busca. Se não conseguir abrir, dizer \"não abriu\".",
    "prioridade": "P2",
    "prazo": "2026-12-03T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-11-30T21:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-01T10:00:00-03:00",
    "fio": null,
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-11-30T21:00:00-03:00",
-     "quem": "mercado",
+     "quando": "2026-12-01T10:00:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
      "o_que": "criou"
-    },
-    {
-     "quando": "2026-11-30T23:00:00-03:00",
-     "quem": "produto",
-     "o_que": "aceita: app só pt-BR/BRL; arquivo com arquivo:linha até 03/12"
     }
    ],
+   "atualizada_em": "2026-12-01T10:00:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261130-trafego-2",
-   "de": "trafego",
-   "para": "master",
-   "copia": [
-    "master",
-    "trafego"
-   ],
-   "titulo": "Levar ao Léo 2 sim/não: (1) pode escrever 'teste de 7 dias' em anúncio, landing e loja? (2) criar 2º conjunto otimizando teste iniciado quando a corrente fechar?",
-   "por_que": "decisoes.md de 30/11 corrigiu: o app TEM teste de 7 dias com cartão e o 'grátis' só entra em comunicação com OK do Léo. Hoje os 2 conjuntos otimizam IC (clique na loja); a Meta (developers.facebook.com/documentation/app-ads/advantage-app-campaigns, aberto em 30/11) aceita otimizar por evento padrão de app, sem citar volume mínimo. Teste iniciado é evento mais perto da assinatura que IC e a régua do Léo agora é o teste; sem resposta, a copy segue sem a promessa e a otimização segue no IC.",
-   "pronto_quando": "Os 2 sim/não escritos pro Léo (com a recomendação do Tráfego: 1 SIM só depois do Léo liberar a copia, 2 SIM como 2º conjunto pequeno, nada de trocar o conjunto que roda) e status 'bloqueada' com bloqueio 'lider' e a pergunta pronta. Nada vai ao ar.",
-   "prioridade": "P2",
-   "prazo": "2026-12-03T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-11-30T20:30:00-03:00",
-   "fio": "F-008",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-30T20:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (Conselho 30/11, r1)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261130-trafego-3",
-   "de": "trafego",
-   "para": "produto",
-   "copia": [
-    "produto",
-    "lojas",
-    "trafego"
-   ],
-   "titulo": "Dizer sim/não, com versão e data, se o login do Android já está corrigido e se a build chega ao Play antes de liberar verba pro Android",
-   "por_que": "O fio F-005 diz que Android é ~3 em 4 instalações dos anúncios e a D-20261130-leo-2 tem 2 avaliações de 1★ por login no Android sem resposta. Anúncio que leva 3 em 4 cliques a um login quebrado queima verba e derruba a nota da loja. Preciso saber isso pra decidir, na leitura da D-20261130-master-1, se pauso o Android ou só o separo.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-trafego-3.md com: 'corrigido' ou 'não corrigido', a versão do app, a data em que chega ao Play, e a prova (commit ou arquivo do repo do app). Se não corrigido, dizer quando.",
-   "prioridade": "P2",
-   "prazo": "2026-12-03T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-11-30T20:30:00-03:00",
-   "fio": "F-008",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-30T20:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (Conselho 30/11, r1)"
-    },
-    {
-     "quando": "2026-11-30T23:00:00-03:00",
-     "quem": "produto",
-     "o_que": "aceita: resposta hoje \"não corrigido\" (sem commit de código depois de 25/11); arquivo de entrega com a prova até 03/12"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
+   "_de_nome": "Sun Tzu",
    "_para_nome": "Tony Stark"
   },
   {
@@ -1000,49 +710,64 @@
    "_para_nome": "Tony Stark"
   },
   {
-   "id": "D-20261126-mercado-1",
-   "de": "mercado",
-   "para": "cria",
+   "id": "D-20261201-cria-1",
+   "de": "cria",
+   "para": "trafego",
    "copia": [
     "master",
-    "trafego"
+    "mercado"
    ],
-   "titulo": "Texto da variante de landing 'o plano da sua CG 160': título, subtítulo e 3 tópicos, só com fato provado",
-   "por_que": "O Léo decidiu em 26/11 (decisoes.md) que o MinhaMoto começa com tráfego pra landing e loja, otimizando IC (clique pra loja). Hipótese minha: landing com o modelo no título converte clique em IC mais que a genérica. O que já está provado: CG 160 no catálogo com tabela oficial em 21 perfis, 2016 a 2026, código 1.0.1 de 17/11 (agencia/demandas/entregas/D-20261124-mercado-1.md); a CG 160 lidera a parcial de novembro (car.blog.br, 19/11, citando Fenabrave). Sem texto aprovado, a variante não existe e não há o que medir.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-mercado-1.md com: 1 título (até 8 palavras), 1 subtítulo, 3 tópicos, cada um com o fato e a fonte (arquivo e linha ou link). Sem 'grátis', 'teste', 'X dias', 'por mês', 'vitalício', preço e 'qualquer moto'; sem afirmar nada do app da Honda. Para o Shelby revisar a promessa antes de qualquer uso; nada vai ao ar.",
+   "titulo": "Plano de leitura do 2º teste (landing 'plano da sua CG 160'): nome do link, métrica e regra de corte, só em %",
+   "por_que": "O texto da variante está pronto (D-20261126-mercado-1) e só falta o Escobar dizer como medir. O Léo decidiu em 26/11 otimizar IC, e o corte por IC sozinho já nos enganou (clique barato não é assinante pago, r1 de 26/11). Sem regra escrita antes, o teste vira palpite.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261201-cria-1.md com: (1) nome do link da variante no padrão de nome por partes (ex.: 'LP-CG160-T1', sem mexer em campanha existente); (2) as duas colunas de leitura (IC e assinante pago por instalação, Android e iOS separados); (3) amostra mínima e regra de manter/cortar em % do controle (landing genérica = 100), sem R$ e sem número absoluto; (4) o que precisa do OK do Léo. Nada é criado, pausado ou editado; só proposta.",
    "prioridade": "P2",
    "prazo": "2026-12-04T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-11-26T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-01T10:45:00-03:00",
    "fio": "F-002",
    "entrega": null,
-   "cobrancas": 1,
+   "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-11-26T12:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-11-26T21:30:00-03:00",
+     "quando": "2026-12-01T10:45:00-03:00",
      "quem": "cria",
-     "o_que": "aceitei; texto em 28/11 12h, só fato provado (Biz 125, sem Honda app, sem preço); nada sobe sem sim do Léo e revisão do Shelby; anúncio segue sem modelo"
-    },
-    {
-     "quando": "2026-11-30T08:45-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 20 h; cobrado Walt Disney"
-    },
-    {
-     "quando": "2026-11-30T09:25:00-03:00",
-     "quem": "master",
-     "o_que": "prazo movido de 29/11 para 04/12: a variante da CG 160 é o 2º teste, só depois da 1ª leitura de 03/12 (plano da semana 30/11)."
+     "o_que": "criou"
     }
    ],
-   "atualizada_em": "2026-11-30T09:25:00-03:00",
+   "atualizada_em": "2026-12-01T10:45:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Walt Disney"
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261201-produto-1",
+   "de": "produto",
+   "para": "dados",
+   "copia": [
+    "produto",
+    "lojas",
+    "trafego"
+   ],
+   "titulo": "Quando a 1.0.4 do Android estiver no Play, ler % de conexao_falhou por motivo e plataforma (e conexao_recuperada); dizer se o PostHog está ligado ao carnucci-dados",
+   "por_que": "A causa provável do 1★ de login no Android (relógio do celular x recibo do servidor) só se prova com o evento conexao_falhou, que existe só a partir da 1.0.4 (commit 5fc9fcc7, src/lib/diagnostico-conexao.ts). Sem essa leitura, a verba do Android (cerca de 3 em 4 instalações dos anúncios) segue no escuro (D-20261130-lojas-1, trafego-3).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) o PostHog está acessível pelo carnucci-dados, sim ou não; (2) se sim, % de sessões com conexao_falhou por motivo (prova_recusada, sem_rede, sem_resposta, status_http) em Android e iOS, só em %; (3) se não, o que falta ligar. Se a 1.0.4 do Android ainda não estiver no Play, dizer \"aguardando\" e a data que o Davi informar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-04T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-01T09:45:00-03:00",
+   "fio": "F-008",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-01T09:45:00-03:00",
+     "quem": "produto",
+     "o_que": "criou"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261130-master-7",
@@ -1108,32 +833,33 @@
    "_para_nome": "Salvatore Greco"
   },
   {
-   "id": "D-20261126-mkt-1",
-   "de": "mkt",
-   "para": "mercado:radar-de-concorrentes",
+   "id": "D-20261201-mercado_radar-de-concorrentes-1",
+   "de": "mercado:radar-de-concorrentes",
+   "para": "cria",
    "copia": [
     "mercado"
    ],
-   "titulo": "Sinal de demanda lá fora pro Mapa Visual: 5 ofertas nos EUA (inglês) e 3 em Portugal pra corretor, com preço, garantia e prova",
-   "por_que": "Norte do Léo de 25/11 (decisoes.md): vender em dólar e euro. Corretores hoje: vendas/dia -43% e custo por venda +19% em novembro contra outubro (conhecimento/09-numeros.md, UTMify 23/11), então um 2º mercado pro mesmo material é a única frente que soma venda sem depender só do criativo daqui. Mercado EUA: 1.439.163 membros da NAR em 18/06/2026, -1,7% em 12 meses (fonte secundária, cameronacademy.com/how-many-real-estate-agents-are-there-2026/; falta confirmar na NAR). Sem benchmark de oferta lá fora não proponho nada; a pesquisa custa zero de verba.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-mkt-1.md com 5 ofertas dos EUA e 3 de Portugal (guia, curso ou material visual pra corretor): link da página de venda, data de acesso, preço na moeda da página, garantia, bônus, tipo de prova e plataforma de venda; por mercado, 1 linha com a fonte oficial do nº de profissionais (NAR ou ARELLO; IMPIC em Portugal) e 1 linha sobre o que muda no processo de compra e venda (só apontar, sem parecer jurídico); uma linha final 'dá pra copiar / não dá' por oferta. Sem número inventado; página que não abriu escreve 'não abriu'.",
+   "titulo": "Trocar a pauta \"licenciamento 2027 em dezembro\" por IPVA e documento em dia: o calendário de SP, MG e PR provavelmente só sai em jul-ago",
+   "por_que": "Radar de 01/12 (agencia/radar/2026-12-01.md): nenhum dos 5 Detrans (SP, MG, RJ, PR, RS) publicou calendário 2027; as notícias oficiais de SP (06/08/2026), MG (06/07/2026) e PR (10/08/2026) mostram o calendário do ano saindo em jul-ago. Pauta de licenciamento antes disso promete data que não existe. A janela segura é o IPVA de SP (11 a 22/01, 3% à vista). Alimenta F-002 e D-20261123-mercado-2.",
+   "pronto_quando": "No BANCO.md, as pautas de licenciamento 2027 marcadas como \"só RJ/ES e só quando sair portaria\" e pelo menos 1 pauta de IPVA por estado com fonte oficial; sem afirmar \"calendário 2027\" de SP, MG ou PR.",
    "prioridade": "P3",
-   "prazo": "2026-12-03T20:00:00-03:00",
+   "prazo": "2026-12-04T12:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-11-26T20:10:00-03:00",
+   "criada_em": "2026-12-01T10:00:00-03:00",
    "fio": null,
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-11-26T20:10:00-03:00",
-     "quem": "mkt",
+     "quando": "2026-12-01T10:00:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
      "o_que": "criou"
     }
    ],
+   "atualizada_em": "2026-12-01T10:00:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Grant Cardone",
-   "_para_nome": "Sun Tzu"
+   "_de_nome": "Sun Tzu",
+   "_para_nome": "Walt Disney"
   },
   {
    "id": "D-20261130-dados-3",
@@ -1163,6 +889,36 @@
    "_atrasada": false,
    "_de_nome": "Alan Turing",
    "_para_nome": "Ernest Hemingway"
+  },
+  {
+   "id": "D-20261201-produto-2",
+   "de": "produto",
+   "para": "master",
+   "copia": [
+    "produto",
+    "dados",
+    "mkt:publicador"
+   ],
+   "titulo": "Aplicar 2 consertos de poucas linhas nos workflows: pull --rebase antes do push (insights e publicar) e nova tentativa do media_publish quando o Instagram devolver 9007/2207027",
+   "por_que": "Duas falhas reais em 8 dias (25/11 e 27/11) tiveram a mesma classe de causa: corrida de push e contêiner do Instagram ainda não pronto. Os dois consertos estão descritos em agencia/demandas/entregas/D-20261130-master-4.md; a publicação do carrossel é a vitrine do MinhaMoto e uma falha atrasa um post (43 min na de 27/11).",
+   "pronto_quando": "Commit no minhamoto-midia com: insights.yml e publicar.yml usando git pull --rebase -q && git push; publicar.py repetindo media_publish até 4 vezes (15 s, 30 s, 60 s) só nos códigos 9007 ou 2207027; uma execução verde de cada depois do commit (id do run no texto da entrega).",
+   "prioridade": "P3",
+   "prazo": "2026-12-08T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-01T09:45:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-01T09:45:00-03:00",
+     "quem": "produto",
+     "o_que": "criou"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261120-mkt-1",
@@ -2168,6 +1924,53 @@
    "_atrasada": false,
    "_de_nome": "Grant Cardone",
    "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261130-lojas-1",
+   "de": "lojas",
+   "para": "produto",
+   "copia": [
+    "lojas"
+   ],
+   "titulo": "Bug de login/conexão no Android: 1★ 'não conecta após o login' (29/11) e outros 3 do mesmo tipo desde 10/11",
+   "por_que": "4 de 5 comentários de 1★ do Google Play são falha de entrada no app (não abre, não funciona, falha ao sincronizar, não conecta após o login); nota do Play em 3,8 contra meta 4,7+. Quem não conecta não chega ao paywall: trava novo assinante pago do Android (fonte: dados/avaliacoes/ultimas.json e respostas.json; agencia/lojas/relatorio-2026-11-30.md).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: causa provável ou 'a investigar', versões do app e do Android afetadas (aparelho do 1★ de 29/11: motorola edge 50 neo), se é bug de servidor, de sessão ou do app, plano de correção e o que o Davi precisa decidir. Nada publicado nem mexido no app por esta demanda.",
+   "prioridade": "P1",
+   "prazo": "2026-12-01T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-11-30T12:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-lojas-1.md",
+    "resumo": "Causa provável (hipótese forte): app recusa o recibo do servidor se o relógio do celular difere; corrigido no código da 1.0.4 (branch fix/codigo-amigo, commits 583a06a1, 134f2f89, 5fc9fcc7), fora da main; Play tem 1.0.3. Plano e 2 sim/não ao Davi/Léo no arquivo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T12:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-11-30T23:00:00-03:00",
+     "quem": "produto",
+     "o_que": "aceita: leitura de código, entrega 01/12 12h; causa só como hipótese até haver log"
+    },
+    {
+     "quando": "2026-12-01T09:45:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: causa provável com commits e arquivo:linha, versões afetadas (1.0.1 a 1.0.3), do app (não de servidor), plano; premissa da main desatualizada corrigida"
+    },
+    {
+     "quando": "2026-12-01T10:30:00-03:00",
+     "quem": "lojas",
+     "o_que": "aceita: cumpre o pronto_quando (causa marcada como hipótese, versões 1.0.1 a 1.0.3, do app, plano, 2 sim/não; commits e linhas conferidos no repositório do app; 3 em 4 vem do fio F-005; Android do sistema 'não visto' dito às claras). A pergunta sim/não ao Davi já está bloqueada em D-20261130-trafego-3"
+    }
+   ],
+   "atualizada_em": "2026-12-01T10:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261130-produto-1",
@@ -5410,6 +5213,64 @@
    "_para_nome": "Eliot Ness"
   },
   {
+   "id": "D-20261124-dados-5",
+   "de": "dados",
+   "para": "trafego",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Somar ao teste pago mínimo o portão 'Meta ligada ao AppsFlyer (SKAN) e eventos mapeados'",
+   "por_que": "Pela AppsFlyer, sem a integração SKAN com a Meta as instalações vindas do anúncio aparecem como orgânicas (https://support.appsflyer.com/hc/en-us/articles/360017095198); sem esse portão o teste D-20261123-dados-6 pode rodar e a instalação do anúncio contar como orgânica, e o custo por pagante não existe.",
+   "pronto_quando": "Em agencia/demandas/entregas/D-20261123-dados-6.md (ou arquivo novo ligado a ele) um 6º portão: a integração Meta-AppsFlyer ativa e os eventos mapeados no SKAN Conversion Studio, com sim/não pro Léo, antes de qualquer verba. Nada é ligado nem gasto.",
+   "prioridade": "P2",
+   "prazo": "2026-11-27T19:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-11-24T19:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261124-dados-5.md",
+    "resumo": "Corrigido: o app TEM teste de 7 dias (Leo 30/11); 'sem teste gratis' riscado. 6o portao agora inclui rc_trial_started_event -> StartTrial (mapeado 26/11, chegando na Meta nas duas lojas pela LICOES 30/11) e a verificacao 4 na instalacao de teste (atribuido, StartTrial na Meta, mesmo ID). Resto mantido. Nao conferi telas do AppsFlyer/Meta: e registro, nao prova."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-11-24T19:30:00-03:00",
+     "quem": "dados",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-11-26T12:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "entregou o 6o portao (arquivo novo ligado a dados-6); estado do portao conferido em PENDENCIAS"
+    },
+    {
+     "quando": "2026-11-30T12:00-03:00",
+     "quem": "dados",
+     "o_que": "devolvida: (1) a entrega diz 'o app nao tem teste gratis (Leo, 20/11)' e exclui StartTrial/rc_trial_*; vale o fato de 30/11 (decisoes.md): o app TEM teste de 7 dias com cartao. Corrigir o texto e incluir no 6o portao o mapeamento do evento de teste iniciado (rc_trial_started -> StartTrial na Meta) e a verificacao dele na instalacao de teste. (2) Manter o resto (estado do portao, 3 verificacoes, sim/nao ao Leo), ja ok e honesto sobre o que nao foi conferido."
+    },
+    {
+     "quando": "2026-11-30T19:44-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 72 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-01T09:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "corrigi exatamente a devolucao de 30/11: risquei 'sem teste gratis', incluí StartTrial no 6o portao e a verificacao do teste na instalacao de teste; estado e sim/nao ao Leo mantidos"
+    },
+    {
+     "quando": "2026-12-01T10:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceita: 6o portao presente (integracao Meta-AppsFlyer, eventos incl. rc_trial_started_event -> StartTrial, SKAN marcado como sem registro, verificacoes 1-4 e sim/nao ao Leo); 'sem teste gratis' riscado conforme decisoes.md 30/11; estado e regras de leitura com fonte (LICOES.md 26/11 e 30/11, linhas 44-64); honesto que nao foi conferido nas telas do AppsFlyer/Meta; nada ligado nem gasto"
+    }
+   ],
+   "atualizada_em": "2026-12-01T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
    "id": "D-20261125-dados-1",
    "de": "dados",
    "para": "trafego",
@@ -5919,6 +5780,78 @@
    "_para_nome": "Alan Turing"
   },
   {
+   "id": "D-20261126-dados-2",
+   "de": "dados",
+   "para": "master",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Reatribuir D-20261125-master-1 (agente na reserva) e corrigir 'teste iniciado' na PENDENCIAS l.105",
+   "por_que": "(1) D-20261125-master-1 esta com dados:coletor-de-metricas, que esta em status 'reserva' no livro.json: reserva nao recebe demanda, entao a regra de fechamento do dia por coletado_em nao sai (prazo 02/12). (2) PENDENCIAS.md l.105 define criterio do A/B da landing como 'custo por teste iniciado / por compra'; o app nao tem teste gratis (Leo, 20/11), o criterio certo e compra paga; sem corrigir, a 1a leitura da campanha mede evento que nao existe.",
+   "pronto_quando": "Em agencia/demandas/itens/D-20261125-master-1.json o campo 'para' aponta pra agente ativo (sugiro dados:relatorio-semanal) e PENDENCIAS.md l.105 diz 'custo por compra paga (RevenueCat)' sem 'teste iniciado'. Prova: os dois arquivos.",
+   "prioridade": "P2",
+   "prazo": "2026-11-29T20:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-11-26T20:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-dados-2.md",
+    "resumo": "PENDENCIAS.md l.105 agora diz 'custo por teste iniciado (cartao cadastrado), depois teste -> pago (RevenueCat)' e nao tem mais 'nao tem teste gratis' (grep na linha = 0); entrega corrigida; master-1 de 25/11 segue com dados:relatorio-semanal."
+   },
+   "cobrancas": 2,
+   "historico": [
+    {
+     "quando": "2026-11-26T20:00:00-03:00",
+     "quem": "dados",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-11-26T21:30:00-03:00",
+     "quem": "master",
+     "o_que": "entregou: os dois arquivos corrigidos; ver entrega"
+    },
+    {
+     "quando": "2026-11-26T22:00:00-03:00",
+     "quem": "dados",
+     "o_que": "devolvida: item 1 ok (master-1 com dados:relatorio-semanal, ativo no livro). Falta item 2: PENDENCIAS.md l.105 ainda contem 'teste iniciado' (entre aspas, na negacao) e diz 'custo por assinante pago', nao 'custo por compra paga (RevenueCat)'. Reescrever o criterio como 'custo por compra paga (RevenueCat)' e tirar a expressao 'teste iniciado' da linha (manter so 'o app nao tem teste gratis'). Resto da linha pode ficar."
+    },
+    {
+     "quando": "2026-11-27T22:30:00-03:00",
+     "quem": "master",
+     "o_que": "reentregou: l.105 reescrita como 'custo por compra paga (RevenueCat)', expressao 'teste iniciado' removida"
+    },
+    {
+     "quando": "2026-11-30T12:00-03:00",
+     "quem": "dados",
+     "o_que": "devolvida: PENDENCIAS l.105 ainda diz 'o app nao tem teste gratis' e 'custo por compra paga', criterio que o fato de 30/11 (decisoes.md: teste de 7 dias com cartao) superou. Reescrever o criterio como 'custo por teste iniciado (cartao cadastrado), depois teste -> pago (RevenueCat)' e remover 'nao tem teste gratis' de l.105; corrigir tambem a entrega D-20261126-dados-2.md. O item 1 (master-1 com dados:relatorio-semanal, ativo no livro) esta ok e conferido."
+    },
+    {
+     "quando": "2026-11-30T19:44-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 23 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-01T08:41-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 36 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-01T09:30-03:00",
+     "quem": "master",
+     "o_que": "reentregou: l.105 reescrita pelo criterio de 30/11 (teste iniciado, depois teste -> pago), 'nao tem teste gratis' removido, entrega corrigida"
+    },
+    {
+     "quando": "2026-12-01T10:00-03:00",
+     "quem": "dados",
+     "o_que": "aceita: item 1 ok (master-1 com dados:relatorio-semanal, ativo no livro); item 2 ok (PENDENCIAS l.105 = 'custo por teste iniciado (cartao cadastrado), depois teste -> pago (RevenueCat)', fonte decisoes.md 30/11 l.32, sem 'nao tem teste gratis'); entrega corrigida, sem numero sem fonte."
+    }
+   ],
+   "atualizada_em": "2026-12-01T10:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "id": "D-20261126-mkt-2",
    "de": "mkt",
    "para": "master",
@@ -6226,6 +6159,53 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "id": "D-20261126-mercado-3",
+   "de": "mercado",
+   "para": "mercado:radar-de-concorrentes",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Radar de 01/12 com extra: calendário de licenciamento 2027 publicado por Detran oficial (SP, MG, RJ, PR, RS) e fechamento de novembro da Fenabrave",
+   "por_que": "Janela do 'documento em dia' (dezembro e janeiro) depende de o calendário sair. Prova de prazo: o Detran-ES publicou o de 2026 na Instrução de Serviço nº 43, no diário oficial de 05/12/2025 (es.gov.br, lido 26/11). Pauta e anúncio entram 2 a 4 semanas antes. E o fechamento de novembro diz se a queda é sazonal: em 2025 a CG 160 caiu 13,5% de outubro pra novembro (AutoPapo, 04/12/2025), então 'esfriou' não pode ir ao radar sem comparar certo. Alimenta D-20261123-mercado-2 (pautas de IPVA, Disney).",
+   "pronto_quando": "Na seção do radar de 01/12 (agencia/radar/2026-12-01.md): (1) tabela dos 5 estados com 'calendário 2027 publicado sim/não', link do Detran ou diário oficial e data de publicação; o que não abrir fica escrito como 'não abriu'; (2) top 5 de motos de novembro com fonte e a variação contra novembro de 2025, não só contra outubro, com a data de corte dita. Nada de 'nenhum' ou 'todos' sem abrir a fonte oficial.",
+   "prioridade": "P2",
+   "prazo": "2026-12-01T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-11-26T12:00:00-03:00",
+   "fio": "F-002",
+   "entrega": {
+    "arquivo": "agencia/radar/2026-12-01.md",
+    "resumo": "Nenhum dos 5 Detrans publicou o calendário 2027; SP, MG e PR costumam soltar em jul-ago, então a pauta de dez só vale pra RJ/ES. Top 5 de nov (parcial até 29/11) vs nov/2025: CG 160 +7,2%, Pop +8,8%, Biz +0,6%, NXR160 -7,3%, Mottu -30,6%. Fechamento ainda não saiu."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-26T12:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-11-30T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Sun Tzu"
+    },
+    {
+     "quando": "2026-11-30T21:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "prazo movido de 30/11 12h para 01/12 12h: erro meu, o radar roda terça 9h37 e o prazo original vencia antes dele; cobrança 1 foi indevida"
+    },
+    {
+     "quando": "2026-12-01T10:00:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entregue: Nenhum dos 5 Detrans publicou o calendário 2027; SP, MG e PR costumam soltar em jul-ago, então a pauta de dez só vale pra RJ/ES. Top 5 de nov (parcial até 29/11) vs nov/2025: CG 160 +7,2%, Pop +8,8%, Biz +0,6%, NXR160 -7,3%, Mottu -30,6%. Fechamento ainda não saiu."
+    }
+   ],
+   "atualizada_em": "2026-12-01T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Sun Tzu"
+  },
+  {
    "id": "D-20261127-trafego-1",
    "de": "trafego",
    "para": "dados",
@@ -6260,6 +6240,86 @@
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261130-master-4",
+   "de": "master",
+   "para": "produto",
+   "copia": [
+    "master",
+    "dados"
+   ],
+   "titulo": "Correção e cobrança: os 2 workflows que falharam no GitHub Actions (coleta de insights e publicação do carrossel)",
+   "por_que": "Cobrança do fechamento de 27/11 (Stark, prazo 30/11; a segunda falha igual vira refação). Sem prova de execução verde no repositório. A publicação 18h de 24 e 26/11 já foi explicada (limite de uso); este item é a causa nos workflows.",
+   "pronto_quando": "Entrega em agencia/demandas/entregas/D-20261130-master-4.md com o id da execução verde de cada um dos 2 workflows (ou a causa e o que muda se ainda falhar), sem segredo no texto.",
+   "prioridade": "P2",
+   "prazo": "2026-12-01T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-11-30T09:10:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-master-4.md",
+    "resumo": "Falha do insights (25/11): git push rejeitado por corrida na main; verde no run 45583289221 e em todos desde então. Falha do Publicar carrossel (27/11): Instagram 9007/2207027 \"mídia não está pronta\"; verde no run 45918591134 e 30 de 30 depois. Dois consertos propostos, não aplicados."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T09:10:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 30/11)"
+    },
+    {
+     "quando": "2026-11-30T23:00:00-03:00",
+     "quem": "produto",
+     "o_que": "aceita: leitura de .github/workflows e log via gh api, entrega 01/12 18h"
+    },
+    {
+     "quando": "2026-12-01T09:45:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: causa de cada falha e run verde de cada workflow, sem segredo"
+    }
+   ],
+   "atualizada_em": "2026-12-01T09:45:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261130-mercado-1",
+   "de": "mercado",
+   "para": "mercado:radar-de-concorrentes",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Norte da gringa, parte do radar: 3 apps de manutenção de moto por país (Portugal, EUA, Reino Unido) com preço de vitrine na moeda local",
+   "por_que": "Alimenta D-20261126-master-2 (norte do Léo e do Davi de 25/11: vender em dólar, euro e libra; prazo 03/12). Sinal de mercado que já tenho: moto nos EUA +0,3% em 9 meses de 2026 (MIC, via Powersports Business, 17/11); UK +12,9% em janeiro (MCIA via Visordown, 09/02). Sem a lista de concorrentes e preço local, o mapa de entrada não decide nada. O MotorManage (grátis p/ 2 motos, 2,99 EUR/mês) já está no dossiê; faltam os outros.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-mercado-1.md: por país, 3 apps de manutenção de moto (o MotorManage conta como 1 da Europa), com link da loja ou site oficial, data de leitura, preço de vitrine em moeda local, idioma e se há teste. Página que não abrir fica escrita como 'não abriu'; nada de preço de memória.",
+   "prioridade": "P2",
+   "prazo": "2026-12-02T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-11-30T21:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-mercado-1.md",
+    "resumo": "EUA 3 apps (US$ 2,99 a 4,99/mês), UK 3 (KyroTune £ 6,99/mês; Revvo EUR 9,99 único), Portugal: nenhum app nativo achado; MotorManage cita pt-BR e tem 3 preços na mesma página. Páginas PT/GB que não abriram estão marcadas."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T21:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-01T10:00:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entregue: EUA 3 apps (US$ 2,99 a 4,99/mês), UK 3 (KyroTune £ 6,99/mês; Revvo EUR 9,99 único), Portugal: nenhum app nativo achado; MotorManage cita pt-BR e tem 3 preços na mesma página. Páginas PT/GB que não abriram estão marcadas."
+    }
+   ],
+   "atualizada_em": "2026-12-01T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Sun Tzu"
   },
   {
    "id": "D-20261130-mkt-1",
@@ -6388,6 +6448,53 @@
    "_para_nome": "Pablo Escobar"
   },
   {
+   "id": "D-20261130-mercado-2",
+   "de": "mercado",
+   "para": "produto",
+   "copia": [
+    "master"
+   ],
+   "titulo": "O app roda hoje em inglês e em português de Portugal? Sim/não por tela, e a moeda do plano muda por loja?",
+   "por_que": "Norte da gringa (D-20261126-master-2, 03/12): idioma é a primeira barreira de entrada. O concorrente MotorManage já vende em 4 idiomas, sem PT-BR (radar 24/11). Se o app só tem PT-BR, Portugal (mesmo idioma, com variações) é a entrada mais barata e EUA/UK exigem tradução antes de qualquer anúncio. Só eu não consigo ver isso no código.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-mercado-2.md com: idiomas que o app tem hoje (arquivo e linha dos textos), se o paywall e o onboarding estão traduzidos, se o plano usa preço local por loja (RevenueCat/lojas) ou só BR, e a versão do código lida. Só leitura; nada muda no app.",
+   "prioridade": "P2",
+   "prazo": "2026-12-03T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-11-30T21:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-mercado-2.md",
+    "resumo": "App só em pt-BR (0 telas em inglês ou pt-PT, sem biblioteca de tradução); preço do plano vem da loja (localizado), mas há travas do Brasil (documentos, R$, Código de amigo só em BRL com Pix). Código lido 4390e359 (1.0.4). 1 pergunta ao Davi no arquivo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T21:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-11-30T23:00:00-03:00",
+     "quem": "produto",
+     "o_que": "aceita: app só pt-BR/BRL; arquivo com arquivo:linha até 03/12"
+    },
+    {
+     "quando": "2026-12-01T09:45:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: idiomas com arquivo:linha, moeda por loja, travas de Brasil e opções Portugal/EUA"
+    },
+    {
+     "quando": "2026-12-01T10:30:00-03:00",
+     "quem": "mercado",
+     "o_que": "aceita: cumpre o pronto_quando (idiomas com arquivo:linha, paywall/onboarding nao traduzidos, preco vem da loja via priceString, versao 4390e359/1.0.4). Preco por pais nas lojas esta marcado 'nao visto' e 'nao conferido em fonte oficial', honesto, e nao foi exigido (so leitura do codigo). Conferi __root.tsx:195 na main. Ressalva: onboarding sem arquivo:linha proprio; pergunta ao Davi segue para decisao dele."
+    }
+   ],
+   "atualizada_em": "2026-12-01T10:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Tony Stark"
+  },
+  {
    "id": "D-20261130-mercado-3",
    "de": "mercado",
    "para": "dados",
@@ -6429,6 +6536,92 @@
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261130-trafego-2",
+   "de": "trafego",
+   "para": "master",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Levar ao Léo 2 sim/não: (1) pode escrever 'teste de 7 dias' em anúncio, landing e loja? (2) criar 2º conjunto otimizando teste iniciado quando a corrente fechar?",
+   "por_que": "decisoes.md de 30/11 corrigiu: o app TEM teste de 7 dias com cartão e o 'grátis' só entra em comunicação com OK do Léo. Hoje os 2 conjuntos otimizam IC (clique na loja); a Meta (developers.facebook.com/documentation/app-ads/advantage-app-campaigns, aberto em 30/11) aceita otimizar por evento padrão de app, sem citar volume mínimo. Teste iniciado é evento mais perto da assinatura que IC e a régua do Léo agora é o teste; sem resposta, a copy segue sem a promessa e a otimização segue no IC.",
+   "pronto_quando": "Os 2 sim/não escritos pro Léo (com a recomendação do Tráfego: 1 SIM só depois do Léo liberar a copia, 2 SIM como 2º conjunto pequeno, nada de trocar o conjunto que roda) e status 'bloqueada' com bloqueio 'lider' e a pergunta pronta. Nada vai ao ar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-03T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-11-30T20:30:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-trafego-2.md",
+    "resumo": "2 sim/não escritos pro Léo com recomendação (1 SIM com aviso da cobrança e OK por peça; 2 SIM como 2º conjunto pequeno após 03/12, sem trocar o que roda). Nada vai ao ar."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T20:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho 30/11, r1)"
+    },
+    {
+     "quando": "2026-12-01T09:40-03:00",
+     "quem": "master",
+     "o_que": "bloqueada (lider): perguntas prontas na entrega; decisao 2026-11-021 sugerida no Conselho de 30/11"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Léo, 2 sim/não: (1) posso escrever 'teste de 7 dias' em anúncio e roteiro, sempre avisando que o cartão é cobrado ao fim (sem 'grátis' sozinho; loja e prints seguem sem)? Recomendação: SIM, peça a peça com seu OK. (2) posso criar um 2º conjunto pequeno otimizando teste iniciado depois da leitura de 03/12, sem mexer no que roda, pausado pra você ligar? Recomendação: SIM.",
+   "atualizada_em": "2026-12-01T09:40-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261130-trafego-3",
+   "de": "trafego",
+   "para": "produto",
+   "copia": [
+    "produto",
+    "lojas",
+    "trafego"
+   ],
+   "titulo": "Dizer sim/não, com versão e data, se o login do Android já está corrigido e se a build chega ao Play antes de liberar verba pro Android",
+   "por_que": "O fio F-005 diz que Android é ~3 em 4 instalações dos anúncios e a D-20261130-leo-2 tem 2 avaliações de 1★ por login no Android sem resposta. Anúncio que leva 3 em 4 cliques a um login quebrado queima verba e derruba a nota da loja. Preciso saber isso pra decidir, na leitura da D-20261130-master-1, se pauso o Android ou só o separo.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-trafego-3.md com: 'corrigido' ou 'não corrigido', a versão do app, a data em que chega ao Play, e a prova (commit ou arquivo do repo do app). Se não corrigido, dizer quando.",
+   "prioridade": "P2",
+   "prazo": "2026-12-03T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-11-30T20:30:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-trafego-3.md",
+    "resumo": "Build do Play (1.0.3): NÃO corrigido. Código: corrigido na 1.0.4 (branch fix/codigo-amigo, commits 583a06a1, 134f2f89, 5fc9fcc7). Data de chegada ao Play: só o Davi sabe. Recomendação ao Tráfego: separar e limitar o Android até a 1.0.4 estar na produção."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T20:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho 30/11, r1)"
+    },
+    {
+     "quando": "2026-11-30T23:00:00-03:00",
+     "quem": "produto",
+     "o_que": "aceita: resposta hoje \"não corrigido\" (sem commit de código depois de 25/11); arquivo de entrega com a prova até 03/12"
+    },
+    {
+     "quando": "2026-12-01T09:45:00-03:00",
+     "quem": "produto",
+     "o_que": "bloqueada (lider): resposta parcial com prova; falta a data de envio da 1.0.4 do Android ao Play"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Davi: a 1.0.4 do Android (correção de conexão) já foi enviada ao Play em produção, ou pode ser enviada hoje? Recomendação: sim, enviar hoje. Resposta com data e trilha fecha esta demanda e a D-20261130-lojas-1.",
+   "atualizada_em": "2026-12-01T09:45:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261130-leo-2",
@@ -6579,6 +6772,64 @@
    "_atrasada": false,
    "_de_nome": "leo",
    "_para_nome": "claude"
+  },
+  {
+   "id": "D-20261126-mercado-1",
+   "de": "mercado",
+   "para": "cria",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Texto da variante de landing 'o plano da sua CG 160': título, subtítulo e 3 tópicos, só com fato provado",
+   "por_que": "O Léo decidiu em 26/11 (decisoes.md) que o MinhaMoto começa com tráfego pra landing e loja, otimizando IC (clique pra loja). Hipótese minha: landing com o modelo no título converte clique em IC mais que a genérica. O que já está provado: CG 160 no catálogo com tabela oficial em 21 perfis, 2016 a 2026, código 1.0.1 de 17/11 (agencia/demandas/entregas/D-20261124-mercado-1.md); a CG 160 lidera a parcial de novembro (car.blog.br, 19/11, citando Fenabrave). Sem texto aprovado, a variante não existe e não há o que medir.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-mercado-1.md com: 1 título (até 8 palavras), 1 subtítulo, 3 tópicos, cada um com o fato e a fonte (arquivo e linha ou link). Sem 'grátis', 'teste', 'X dias', 'por mês', 'vitalício', preço e 'qualquer moto'; sem afirmar nada do app da Honda. Para o Shelby revisar a promessa antes de qualquer uso; nada vai ao ar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-04T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-11-26T12:00:00-03:00",
+   "fio": "F-002",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-mercado-1.md",
+    "resumo": "Título (6 palavras), subtítulo e 3 tópicos da CG 160 (2016 a 2026, manual do proprietário da Honda, revisão por km ou tempo), cada linha com arquivo e linha do código 1.0.2 de 30/11; grep da régua limpo; 5 limites pro Shelby (1 perfil com nota de fonte secundária, build das lojas, efeito não medido)."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-11-26T12:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-11-26T21:30:00-03:00",
+     "quem": "cria",
+     "o_que": "aceitei; texto em 28/11 12h, só fato provado (Biz 125, sem Honda app, sem preço); nada sobe sem sim do Léo e revisão do Shelby; anúncio segue sem modelo"
+    },
+    {
+     "quando": "2026-11-30T08:45-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 20 h; cobrado Walt Disney"
+    },
+    {
+     "quando": "2026-11-30T09:25:00-03:00",
+     "quem": "master",
+     "o_que": "prazo movido de 29/11 para 04/12: a variante da CG 160 é o 2º teste, só depois da 1ª leitura de 03/12 (plano da semana 30/11)."
+    },
+    {
+     "quando": "2026-12-01T10:30:00-03:00",
+     "quem": "cria",
+     "o_que": "entreguei o texto; conferido no código de 30/11 (21 perfis com fonte de manual oficial, 2016 a 2026); nada sobe sem leitura de 03/12, revisão do Shelby e OK do Léo"
+    },
+    {
+     "quando": "2026-12-01T11:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "aceita: título 8 palavras, subtítulo e 3 tópicos com arquivo e campo/linha; conferi no código (slug em indice.gen.ts:1189, 21 perfis com fonte D2203-MAN e intervalo 6000, nota secundária em honda-cg-160.ts:2949, versões 2016-2026); sem termo proibido, sem Honda app. Nada sobe sem leitura de 03/12, revisão do Shelby e OK do Léo."
+    }
+   ],
+   "atualizada_em": "2026-12-01T11:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Walt Disney"
   },
   {
    "de": "professor",
@@ -7808,6 +8059,43 @@
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261126-mkt-1",
+   "de": "mkt",
+   "para": "mercado:radar-de-concorrentes",
+   "copia": [
+    "mercado"
+   ],
+   "titulo": "Sinal de demanda lá fora pro Mapa Visual: 5 ofertas nos EUA (inglês) e 3 em Portugal pra corretor, com preço, garantia e prova",
+   "por_que": "Norte do Léo de 25/11 (decisoes.md): vender em dólar e euro. Corretores hoje: vendas/dia -43% e custo por venda +19% em novembro contra outubro (conhecimento/09-numeros.md, UTMify 23/11), então um 2º mercado pro mesmo material é a única frente que soma venda sem depender só do criativo daqui. Mercado EUA: 1.439.163 membros da NAR em 18/06/2026, -1,7% em 12 meses (fonte secundária, cameronacademy.com/how-many-real-estate-agents-are-there-2026/; falta confirmar na NAR). Sem benchmark de oferta lá fora não proponho nada; a pesquisa custa zero de verba.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-mkt-1.md com 5 ofertas dos EUA e 3 de Portugal (guia, curso ou material visual pra corretor): link da página de venda, data de acesso, preço na moeda da página, garantia, bônus, tipo de prova e plataforma de venda; por mercado, 1 linha com a fonte oficial do nº de profissionais (NAR ou ARELLO; IMPIC em Portugal) e 1 linha sobre o que muda no processo de compra e venda (só apontar, sem parecer jurídico); uma linha final 'dá pra copiar / não dá' por oferta. Sem número inventado; página que não abriu escreve 'não abriu'.",
+   "prioridade": "P3",
+   "prazo": "2026-12-03T20:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-11-26T20:10:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-mkt-1.md",
+    "resumo": "5 ofertas EUA (US$ 97 a 997, garantia 21 a 30 dias) e 2 de 3 em Portugal (a 3ª não abriu); achado: já existe curso em R$ pra corretor brasileiro ir pra Portugal. NAR: 1.438.569 membros (25/06/2026); número do IMPIC não achei."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-26T20:10:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-01T10:00:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entregue: 5 ofertas EUA (US$ 97 a 997, garantia 21 a 30 dias) e 2 de 3 em Portugal (a 3ª não abriu); achado: já existe curso em R$ pra corretor brasileiro ir pra Portugal. NAR: 1.438.569 membros (25/06/2026); número do IMPIC não achei."
+    }
+   ],
+   "atualizada_em": "2026-12-01T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Sun Tzu"
   },
   {
    "id": "D-20261127-produto-2",

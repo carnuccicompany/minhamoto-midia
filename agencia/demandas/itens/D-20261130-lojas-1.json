@@ -10,10 +10,13 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: causa provável ou 'a investigar', versões do app e do Android afetadas (aparelho do 1★ de 29/11: motorola edge 50 neo), se é bug de servidor, de sessão ou do app, plano de correção e o que o Davi precisa decidir. Nada publicado nem mexido no app por esta demanda.",
   "prioridade": "P1",
   "prazo": "2026-12-01T12:00:00-03:00",
-  "status": "em_andamento",
+  "status": "aceita",
   "criada_em": "2026-11-30T12:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-lojas-1.md",
+    "resumo": "Causa provável (hipótese forte): app recusa o recibo do servidor se o relógio do celular difere; corrigido no código da 1.0.4 (branch fix/codigo-amigo, commits 583a06a1, 134f2f89, 5fc9fcc7), fora da main; Play tem 1.0.3. Plano e 2 sim/não ao Davi/Léo no arquivo."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -25,6 +28,17 @@
       "quando": "2026-11-30T23:00:00-03:00",
       "quem": "produto",
       "o_que": "aceita: leitura de código, entrega 01/12 12h; causa só como hipótese até haver log"
+    },
+    {
+      "quando": "2026-12-01T09:45:00-03:00",
+      "quem": "produto",
+      "o_que": "entregue: causa provável com commits e arquivo:linha, versões afetadas (1.0.1 a 1.0.3), do app (não de servidor), plano; premissa da main desatualizada corrigida"
+    },
+    {
+      "quando": "2026-12-01T10:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceita: cumpre o pronto_quando (causa marcada como hipótese, versões 1.0.1 a 1.0.3, do app, plano, 2 sim/não; commits e linhas conferidos no repositório do app; 3 em 4 vem do fio F-005; Android do sistema 'não visto' dito às claras). A pergunta sim/não ao Davi já está bloqueada em D-20261130-trafego-3"
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-01T10:30:00-03:00"
 }

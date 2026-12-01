@@ -87,3 +87,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Criadas: D-20261130-trafego-1 (Turing, P1, 01/12 20h30), -2 (Shelby, P2, 03/12), -3 (Stark, P2, 03/12).
 - Devo: D-20261120-mkt-2 (bloqueada), D-20261130-master-1 (04/12), D-20261130-professor-1 (03/12).
 - Perguntas pro Léo: "7 dias" na copy; 2º conjunto por teste iniciado; teto de custo por teste em %.
+
+## Atualização 01/12/2026
+- Entregue: D-20261124-dados-5 (corrigida pelo fato do teste de 7 dias). Bloqueada com motivo: D-20261125-professor-1 (falta o W do privado; Turing em D-20261125-trafego-1). Em andamento: D-20261130-master-1 (blocos 02 e 03/12 a preencher).
+- Meta pessoal mantida: 1º custo por teste iniciado em % do teto na leitura de 02 a 03/12 e o 1º por assinante pago a partir de 05/12, só com leitura do privado ou ponte de %. Sem isso, aviso na hora. Hoje: sem número.
+- Aposta: antes de ler custo, confirmar que há saldo e veiculação (sem saldo, "sem teste" não é falha de anúncio).
+- Perguntas pro Léo: saldo das contas voltou? "7 dias" na copy (trafego-2); ponte de % ou acesso ao privado (sim/não em mkt-3).

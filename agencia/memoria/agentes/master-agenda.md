@@ -25,3 +25,7 @@
 - Pacote do Davi com 19 sim/não (itens 17 a 19 de paywall-2): bilhete de sexta 27/11 9h; registrar a resposta na entrega de paywall-2.
 
 - 27/11: aguardar conferencia do Jobs (paywall-1) e do Turing (dados-2); proxima rodada, reconferir o pacote v3 contra as fontes antes de entregar.
+
+## 01/12 · pendências
+- Levar ao Léo até 02/12 os 2 sim/não de D-20261130-trafego-2 (junto da 2026-11-021); ao responder, registrar em decisoes.md e destravar Tráfego.
+- Conferir D-20261126-dados-2 (aceite do Turing) e master-5 a master-7.

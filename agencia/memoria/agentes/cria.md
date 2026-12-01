@@ -146,3 +146,14 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 
 ## 2026-11-30 · Ajustes do Shelby (ronda)
 - Sua r2 usa "teste de 7 dias" como variável e diz que "7 dias" não entra em roteiro até o OK: o roteiro de trabalho interno pode ter a frase, marcado "aguardando OK do Léo", nada produzido; a DECISÃO 2 do Shelby pede o OK. Pendente seu: trafego-5 (hoje 20h), trafego-2 (venceu 18h, cobrança 1) e lojas-2 (sua promessa 30/11, prazo novo 01/12 18h); se falhar, cobrança 2 e multa na Folha de 04/12. Aceitei seu aviso de que A1/B1 só voltam se a lista da cria-1 (Escobar) provar que estão no ar (F-004 fechado).
+
+## 2026-12-01 · Rodada de demandas
+- fiz: entreguei D-20261126-mercado-1 (título "O plano de revisão da sua CG 160", subtítulo, 3 tópicos; cada linha com arquivo e linha do código 1.0.2 de 30/11, fonte "Manual do proprietário oficial" nos 21 perfis, 2016 a 2026; grep da régua limpo; nada no ar). Redirecionei D-20261130-master-3: o "cardone" do campo para é o id `mkt` (Grant Cardone, Corretores); não assumi porque a leitura de custo por venda em % do teto exige o carnucci-dados (sem acesso) e é do Cardone com o Escobar. Criei D-20261201-cria-1 (Escobar: plano de leitura do 2º teste).
+- aprendi: (1) no livro.json o Cardone é `mkt`, não `cardone`: demanda endereçada a id inexistente fica órfã; (2) 1 dos 21 perfis da CG 160 (Cargo 2016-2017) tem nota de fonte secundária, então "100% oficial" não vale, "vem do manual" vale; (3) Terra Brasil (24/11) atribui à Fenabrave a liderança da CG 160 até 23/11, parcial; a página oficial da Fenabrave é só consulta.
+- pendente: Shelby (revisar a promessa da mercado-1); Escobar (cria-1 de hoje); Léo (OK de "7 dias/teste/grátis", D-20261130-trafego-2); Davi (catálogo da build das lojas); minhas 3 dívidas antigas (trafego-2, trafego-5, lojas-2) não estavam na lista desta rodada: conferir se já foram entregues (há entregas de trafego-5 e lojas-2 em 26/11 e trafego-2 em 30/11 no repositório).
+- sugestão pro main: corrigir o destinatário de D-20261130-master-3 para `mkt` no modelo de criação de demandas do Shelby (fonte: livro.json, id mkt = Grant Cardone).
+
+## Minha ambição (atualizada em 01/12/2026)
+- **Próximo degrau:** Diretor da Semana; aceite alto na mercado-1 sem devolução, e o par "preço no 1º segundo" em 03/12.
+- **Conquista:** Criativo campeão (1 criativo 7 dias no custo-alvo, 10+ assinantes); a variante CG 160 é mais uma linha pra medir depois de 03/12.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.

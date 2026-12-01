@@ -12,10 +12,13 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-trafego-3.md com: 'corrigido' ou 'não corrigido', a versão do app, a data em que chega ao Play, e a prova (commit ou arquivo do repo do app). Se não corrigido, dizer quando.",
   "prioridade": "P2",
   "prazo": "2026-12-03T12:00:00-03:00",
-  "status": "em_andamento",
+  "status": "bloqueada",
   "criada_em": "2026-11-30T20:30:00-03:00",
   "fio": "F-008",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-trafego-3.md",
+    "resumo": "Build do Play (1.0.3): NÃO corrigido. Código: corrigido na 1.0.4 (branch fix/codigo-amigo, commits 583a06a1, 134f2f89, 5fc9fcc7). Data de chegada ao Play: só o Davi sabe. Recomendação ao Tráfego: separar e limitar o Android até a 1.0.4 estar na produção."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -27,6 +30,14 @@
       "quando": "2026-11-30T23:00:00-03:00",
       "quem": "produto",
       "o_que": "aceita: resposta hoje \"não corrigido\" (sem commit de código depois de 25/11); arquivo de entrega com a prova até 03/12"
+    },
+    {
+      "quando": "2026-12-01T09:45:00-03:00",
+      "quem": "produto",
+      "o_que": "bloqueada (lider): resposta parcial com prova; falta a data de envio da 1.0.4 do Android ao Play"
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Davi: a 1.0.4 do Android (correção de conexão) já foi enviada ao Play em produção, ou pode ser enviada hoje? Recomendação: sim, enviar hoje. Resposta com data e trilha fecha esta demanda e a D-20261130-lojas-1.",
+  "atualizada_em": "2026-12-01T09:45:00-03:00"
 }

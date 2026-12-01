@@ -1,0 +1,27 @@
+{
+  "id": "D-20261201-cria-1",
+  "de": "cria",
+  "para": "trafego",
+  "copia": [
+    "master",
+    "mercado"
+  ],
+  "titulo": "Plano de leitura do 2º teste (landing 'plano da sua CG 160'): nome do link, métrica e regra de corte, só em %",
+  "por_que": "O texto da variante está pronto (D-20261126-mercado-1) e só falta o Escobar dizer como medir. O Léo decidiu em 26/11 otimizar IC, e o corte por IC sozinho já nos enganou (clique barato não é assinante pago, r1 de 26/11). Sem regra escrita antes, o teste vira palpite.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261201-cria-1.md com: (1) nome do link da variante no padrão de nome por partes (ex.: 'LP-CG160-T1', sem mexer em campanha existente); (2) as duas colunas de leitura (IC e assinante pago por instalação, Android e iOS separados); (3) amostra mínima e regra de manter/cortar em % do controle (landing genérica = 100), sem R$ e sem número absoluto; (4) o que precisa do OK do Léo. Nada é criado, pausado ou editado; só proposta.",
+  "prioridade": "P2",
+  "prazo": "2026-12-04T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-01T10:45:00-03:00",
+  "fio": "F-002",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-01T10:45:00-03:00",
+      "quem": "cria",
+      "o_que": "criou"
+    }
+  ],
+  "atualizada_em": "2026-12-01T10:45:00-03:00"
+}

@@ -10,16 +10,25 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-mkt-1.md com 5 ofertas dos EUA e 3 de Portugal (guia, curso ou material visual pra corretor): link da página de venda, data de acesso, preço na moeda da página, garantia, bônus, tipo de prova e plataforma de venda; por mercado, 1 linha com a fonte oficial do nº de profissionais (NAR ou ARELLO; IMPIC em Portugal) e 1 linha sobre o que muda no processo de compra e venda (só apontar, sem parecer jurídico); uma linha final 'dá pra copiar / não dá' por oferta. Sem número inventado; página que não abriu escreve 'não abriu'.",
   "prioridade": "P3",
   "prazo": "2026-12-03T20:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-11-26T20:10:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-mkt-1.md",
+    "resumo": "5 ofertas EUA (US$ 97 a 997, garantia 21 a 30 dias) e 2 de 3 em Portugal (a 3ª não abriu); achado: já existe curso em R$ pra corretor brasileiro ir pra Portugal. NAR: 1.438.569 membros (25/06/2026); número do IMPIC não achei."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-11-26T20:10:00-03:00",
       "quem": "mkt",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-01T10:00:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "entregue: 5 ofertas EUA (US$ 97 a 997, garantia 21 a 30 dias) e 2 de 3 em Portugal (a 3ª não abriu); achado: já existe curso em R$ pra corretor brasileiro ir pra Portugal. NAR: 1.438.569 membros (25/06/2026); número do IMPIC não achei."
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-01T10:00:00-03:00"
 }

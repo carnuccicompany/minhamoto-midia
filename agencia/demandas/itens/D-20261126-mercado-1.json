@@ -11,10 +11,13 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-mercado-1.md com: 1 título (até 8 palavras), 1 subtítulo, 3 tópicos, cada um com o fato e a fonte (arquivo e linha ou link). Sem 'grátis', 'teste', 'X dias', 'por mês', 'vitalício', preço e 'qualquer moto'; sem afirmar nada do app da Honda. Para o Shelby revisar a promessa antes de qualquer uso; nada vai ao ar.",
   "prioridade": "P2",
   "prazo": "2026-12-04T12:00:00-03:00",
-  "status": "em_andamento",
+  "status": "aceita",
   "criada_em": "2026-11-26T12:00:00-03:00",
   "fio": "F-002",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-mercado-1.md",
+    "resumo": "Título (6 palavras), subtítulo e 3 tópicos da CG 160 (2016 a 2026, manual do proprietário da Honda, revisão por km ou tempo), cada linha com arquivo e linha do código 1.0.2 de 30/11; grep da régua limpo; 5 limites pro Shelby (1 perfil com nota de fonte secundária, build das lojas, efeito não medido)."
+  },
   "cobrancas": 1,
   "historico": [
     {
@@ -36,7 +39,17 @@
       "quando": "2026-11-30T09:25:00-03:00",
       "quem": "master",
       "o_que": "prazo movido de 29/11 para 04/12: a variante da CG 160 é o 2º teste, só depois da 1ª leitura de 03/12 (plano da semana 30/11)."
+    },
+    {
+      "quando": "2026-12-01T10:30:00-03:00",
+      "quem": "cria",
+      "o_que": "entreguei o texto; conferido no código de 30/11 (21 perfis com fonte de manual oficial, 2016 a 2026); nada sobe sem leitura de 03/12, revisão do Shelby e OK do Léo"
+    },
+    {
+      "quando": "2026-12-01T11:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita: título 8 palavras, subtítulo e 3 tópicos com arquivo e campo/linha; conferi no código (slug em indice.gen.ts:1189, 21 perfis com fonte D2203-MAN e intervalo 6000, nota secundária em honda-cg-160.ts:2949, versões 2016-2026); sem termo proibido, sem Honda app. Nada sobe sem leitura de 03/12, revisão do Shelby e OK do Léo."
     }
   ],
-  "atualizada_em": "2026-11-30T09:25:00-03:00"
+  "atualizada_em": "2026-12-01T11:00:00-03:00"
 }

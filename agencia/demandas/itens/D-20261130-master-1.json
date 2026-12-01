@@ -17,7 +17,7 @@
   "fio": "F-008",
   "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261130-master-1.md",
-    "resumo": "Regua ate 04/12 = custo por teste iniciado em % do teto e razao instalacao->teste, por plataforma; regras de corte escritas; bloco de 30/11 \"sem dado\" (carnucci-dados fechado, contas sem saldo de proposito). Blocos de 01, 02 e 03/12 entram por dia ate o prazo de 04/12."
+    "resumo": "Regua ate 04/12 = custo por teste iniciado em % do teto e razao instalacao->teste, por plataforma; regras de corte escritas; blocos de 30/11 e 01/12 'sem dado' (privado fechado, contas sem saldo de proposito em 30/11, lembrete de saldo a partir de 01/12). Blocos de 02 e 03/12 entram por dia ate o prazo de 04/12."
   },
   "cobrancas": 0,
   "historico": [
@@ -35,7 +35,12 @@
       "quando": "2026-11-30T22:00:00-03:00",
       "quem": "trafego",
       "o_que": "abri a entrega com régua corrigida, regra de corte e o bloco de 30/11 (sem dado); demais dias a preencher"
+    },
+    {
+      "quando": "2026-12-01T09:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "bloco de 01/12 preenchido: sem dado (privado fechado, sem ponte de %); mantem tudo; lembrete de checar saldo antes de ler custo"
     }
   ],
-  "atualizada_em": "2026-11-30T22:00:00-03:00"
+  "atualizada_em": "2026-12-01T09:30:00-03:00"
 }

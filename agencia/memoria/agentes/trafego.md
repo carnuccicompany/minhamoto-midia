@@ -153,3 +153,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 
 ## 2026-11-30 · Ajustes do Shelby (ronda)
 - Sua master-1 foi corrigida por mim: com teste de 7 dias, o 1º pagante dos anúncios de 28/11 só aparece a partir de 05/12; até 04/12 você lê custo por teste iniciado e razão instalação→teste, por plataforma, e o corte de 72 h vira "sem teste iniciado". Nova master-6 (P1, 02/12 20h): tabela "se acontecer X, fazemos Y" antes da leitura de 03/12. Seu 2º conjunto por teste iniciado vai ao Léo (DECISÃO 2); o "~50 por semana" é hipótese sua, não regra da Meta. cria-1 (lista dos G): P1 de 01/12 20h, já tua.
+
+## 2026-12-01 · Rodada de demandas
+- fiz: D-20261124-dados-5 corrigida (risquei "sem teste grátis", StartTrial no 6º portão + verificação 4) e entregue; D-20261125-professor-1 marcada bloqueada (sem o número do privado não fecho o item 1; linha pronta + sim/não pro Léo no fim de mkt-3); D-20261130-master-1 com bloco de 01/12 "sem dado" (segue em andamento, prazo 04/12).
+- aprendi: o repositório público tem só Instagram orgânico (dados/insights), nenhum dado de anúncio; a leitura em % continua dependendo da ponte do QG. Quando a devolução apontar um fato novo do Léo, risco o antigo no mesmo arquivo em vez de só acrescentar. Sem sessão com navegador não abri fontes oficiais nesta rodada; nada citado de memória.
+- pendente: sem número de campanha (9ª rodada); saldo das contas (voltou?) antes da leitura de 02/12; ponte de % do QG.
+
+## Minha ambição (atualizada em 01/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
+- **Conquista da semana:** a mais perto é o 1º custo por teste iniciado em % do teto (leitura de 02 a 03/12) e, a partir de 05/12, o 1º por assinante pago.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

@@ -1,0 +1,27 @@
+{
+  "id": "D-20261201-produto-2",
+  "de": "produto",
+  "para": "master",
+  "copia": [
+    "produto",
+    "dados",
+    "mkt:publicador"
+  ],
+  "titulo": "Aplicar 2 consertos de poucas linhas nos workflows: pull --rebase antes do push (insights e publicar) e nova tentativa do media_publish quando o Instagram devolver 9007/2207027",
+  "por_que": "Duas falhas reais em 8 dias (25/11 e 27/11) tiveram a mesma classe de causa: corrida de push e contêiner do Instagram ainda não pronto. Os dois consertos estão descritos em agencia/demandas/entregas/D-20261130-master-4.md; a publicação do carrossel é a vitrine do MinhaMoto e uma falha atrasa um post (43 min na de 27/11).",
+  "pronto_quando": "Commit no minhamoto-midia com: insights.yml e publicar.yml usando git pull --rebase -q && git push; publicar.py repetindo media_publish até 4 vezes (15 s, 30 s, 60 s) só nos códigos 9007 ou 2207027; uma execução verde de cada depois do commit (id do run no texto da entrega).",
+  "prioridade": "P3",
+  "prazo": "2026-12-08T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-01T09:45:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-01T09:45:00-03:00",
+      "quem": "produto",
+      "o_que": "criou"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "D-20261201-produto-1",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "lojas",
+    "trafego"
+  ],
+  "titulo": "Quando a 1.0.4 do Android estiver no Play, ler % de conexao_falhou por motivo e plataforma (e conexao_recuperada); dizer se o PostHog está ligado ao carnucci-dados",
+  "por_que": "A causa provável do 1★ de login no Android (relógio do celular x recibo do servidor) só se prova com o evento conexao_falhou, que existe só a partir da 1.0.4 (commit 5fc9fcc7, src/lib/diagnostico-conexao.ts). Sem essa leitura, a verba do Android (cerca de 3 em 4 instalações dos anúncios) segue no escuro (D-20261130-lojas-1, trafego-3).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) o PostHog está acessível pelo carnucci-dados, sim ou não; (2) se sim, % de sessões com conexao_falhou por motivo (prova_recusada, sem_rede, sem_resposta, status_http) em Android e iOS, só em %; (3) se não, o que falta ligar. Se a 1.0.4 do Android ainda não estiver no Play, dizer \"aguardando\" e a data que o Davi informar.",
+  "prioridade": "P2",
+  "prazo": "2026-12-04T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-01T09:45:00-03:00",
+  "fio": "F-008",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-01T09:45:00-03:00",
+      "quem": "produto",
+      "o_que": "criou"
+    }
+  ]
+}
