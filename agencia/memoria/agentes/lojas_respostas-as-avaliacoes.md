@@ -196,3 +196,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: `gh api` disparou listar e responder normalmente; publicação em ~2 min sem erro. Clone já estava em main.
 - recebi: —
 - pendente: OK do Léo nos rascunhos ec124592 e 9cf8bcc9 (já avisados, não reavisar), 0a2d444d e 00000196-...-74fd (avisados agora).
+
+## 2026-12-01 16:30
+- fiz: coleta 01/12 16:15Z (Play 3, App Store 6). Nova: Play 5★ e22f3332 (assinou o plano, elogiou o atendimento por e-mail) respondida e enviada para publicação. Demais já respondidas ou em rascunho.
+- aprendi: `gh api` disparou normalmente; coleta pronta em ~2 min; clone veio em HEAD solto (`git checkout -B main origin/main`).
+- recebi: —
+- pendente: OK do Léo nos rascunhos ec124592, 9cf8bcc9, 0a2d444d e 00000196-...-74fd (todos já avisados; não reavisar).
