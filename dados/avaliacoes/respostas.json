@@ -118,8 +118,9 @@
    "nota": 1,
    "avaliacao": "app não funciona, baixei, consegui logar e da falha ao sincronizar.",
    "resposta": "Sentimos muito pelo transtorno! Você conseguiu entrar, mas a sincronização falhou, e isso não deveria acontecer. Escreva para suporte@carnucci.com com o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
-   "status": "aprovada",
-   "aprovada_por": "Léo (chat 30/11 15h42)"
+   "status": "publicada",
+   "aprovada_por": "Léo (chat 30/11 15h42)",
+   "publicada_em": "2026-12-01T16:17:54.907701Z"
   },
   {
    "loja": "google_play",
@@ -161,7 +162,8 @@
    "nota": 5,
    "avaliacao": "App com interface moderna e de fácil uso! Tive um probleminha, enviei email e resolveram no mesmo dia. Realizei a assinatura do plano e a partir disso vou poder organizar melhor os cuidados com minha motooo. Desde ja obg pelo app e pelo atendimento.",
    "resposta": "Obrigado pela avaliação! Ficamos felizes que o atendimento resolveu o seu problema no mesmo dia e que o MinhaMoto vai ajudar você a organizar os cuidados com a sua moto. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "aprovada"
+   "status": "publicada",
+   "publicada_em": "2026-12-01T16:17:56.020328Z"
   }
  ]
 }
