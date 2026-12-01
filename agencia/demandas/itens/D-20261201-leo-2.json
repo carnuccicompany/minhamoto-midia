@@ -1,0 +1,16 @@
+{
+ "id": "D-20261201-leo-2",
+ "de": "leo",
+ "para": "claude",
+ "copia": ["master"],
+ "titulo": "Resolver a contabilidade da empresa (Carnucci Co. Ltda)",
+ "por_que": "Léo (01/12 18h34): pediu pra entrar nas pendências; a contabilidade da empresa precisa ser resolvida.",
+ "pronto_quando": "Léo define o que precisa ser resolvido na contabilidade (contador, obrigações em aberto, notas fiscais, impostos) e cada item vira tarefa com responsável e prazo.",
+ "prioridade": "P2",
+ "prazo": null,
+ "status": "aguardando_leo",
+ "criada_em": "2026-12-01T18:34:00-03:00",
+ "cobrancas": 0,
+ "observacoes": "Detalhar com o Léo o que está pendente antes de agir. Lembrar nas pendências até ele detalhar.",
+ "historico": [{"quando": "2026-12-01T18:34:00-03:00", "quem": "leo", "o_que": "pediu pra pôr nas pendências"}]
+}
