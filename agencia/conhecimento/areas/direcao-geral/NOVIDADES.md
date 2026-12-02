@@ -1,7 +1,31 @@
 # Direção-geral e jurídico: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 27/11/2026. Pesquisado em 24/11/2026 e 27/11/2026. Nada se apaga. Só entra o que tem fonte e data.
+Janela coberta: 26/08/2026 a 02/12/2026. Pesquisado em 24/11, 27/11 e 02/12/2026. Nada se apaga. Só entra o que tem fonte e data.
 Legenda: **[OF]** oficial lido direto · **[OF*]** link oficial citado por fonte séria, não aberto aqui (conferir antes de virar regra dura) · **[ESP]** análise de especialista.
+
+## Rodada de 02/12/2026 (professor-chefe, treino do setor)
+> Sem mudança encontrada no CDC (art. 49 relido) e no Decreto 7.962; Senacon, Procon-SP e CONAR sem nada que nos atinja; Play Assinaturas só com a mudança de 27/01/2027 já registrada. **Não abriram (permissão ou erro):** developer.apple.com/news, comunicado da ANPD sobre dosimetria, STJ.
+
+### 30/11/2026 · ANPD encerra a consulta da nova dosimetria de multas (ECA Digital e Marco Civil) [ESP] (oficial citado [OF*])
+- Minuta com 17 situações que tornam a infração "grave", entre elas perfilar menor pra publicidade e falhar na aferição de idade. Sem versão final nem data.
+- **O que muda pra nós:** reforça a avaliação de "acesso provável" escrita até 18/12 e idade mínima 18 nos anúncios (aula de 27/11).
+- Fontes: https://telesintese.com.br/anpd-encerra-hoje-consulta-sobre-novas-regras-para-aplicacao-de-multas/ · https://ppc.land/brazils-anpd-lists-17-platform-practices-that-would-draw-its-harshest-fines/
+
+### 26/11/2026 (conferido em 02/12) · ANPD: página do ECA Digital alterada, guia definitivo de aferição de idade ainda não saiu [OF]
+- **O que muda pra nós:** nada novo; vale o guia preliminar; fiscalização com foco em idade segue prevista pra jan/2027.
+- Fonte: https://www.gov.br/anpd/pt-br/assuntos/eca-digital
+
+### 01/12/2026 · Calendário fiscal de dezembro: 20/12 é o último dia pra cancelar opções de 2027 (Simples e regime regular de IBS/CBS no 1º semestre de 2027, sem volta); DeRE em 15/12 [ESP]
+- **O que muda pra nós:** decisão do Léo com o contador ANTES de 20/12, junto com as notas rejeitadas (resolução 2026-12-028) e a D-20261201-leo-2 (contabilidade). Confirmar a data no oficial com o contador. Demanda D-20261202-professor-2 (Shelby).
+- Fontes: https://gazetamercantil.com/calendario-tributario-dezembro-2026 · contexto: https://reformatributaria.substack.com/p/a-conta-ja-chegou-so-nao-sabemos
+
+### 28/11/2026 · Google Play: toda conta declara se é "trader" até 01/02/2027; trader que vende na UE/Reino Unido terá endereço e telefone públicos a partir de 01/03/2027 [ESP] (base oficial [OF])
+- **O que muda pra nós:** o Davi faz a declaração no Play Console. Liga com o norte da gringa: vender na Europa expõe o endereço da empresa.
+- Fontes: https://www.androidheadlines.com/2026/11/google-play-force-developers-publish-home-addresses.html · https://support.google.com/googleplay/android-developer/answer/18100766?hl=en-GB
+
+### 27/11–02/12/2026 · Apple ainda não publicou o aviso de revisão nas festas [ESP]
+- **O que muda pra nós:** em anos anteriores a revisão ficou lenta perto do Natal; a resposta dos descritores de idade (prazo 12/01/2027) vai antes de meados de dezembro.
+- Fonte: https://www.codeflamme.com/insights/app-store-holiday-reviews-b2b-release-plan-before-december
 
 ## Rodada de 27/11/2026 (professor-chefe, treino do setor)
 > Lidos direto: ANPD (página e cronograma do ECA Digital, notícia de 16/09, votos do CD 35/2026, perguntas e respostas de 30/07), Planalto (Lei 15.211), Senado (Decreto 13.135), Apple Developer News e App Store Connect Help, Android Developers e Play Console Help. **Não abriram neste ambiente (permissão):** DOU do Ato Conjunto RFB/CGIBS 7 e a página de Q&A em inglês da Apple (a versão em português abriu). Sem mudança encontrada nos Padrões de Publicidade da Meta e no CDC (art. 49 segue igual).

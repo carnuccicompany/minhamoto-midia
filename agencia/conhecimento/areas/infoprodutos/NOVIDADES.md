@@ -1,6 +1,17 @@
 # Infoprodutos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 25/11/2026. Pesquisado em 24/11/2026 e 25/11/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 02/12/2026. Pesquisado em 24/11, 25/11 e 02/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 02/12/2026 (professor-chefe)
+> Janela 26/11 a 02/12: **nada relevante nas fontes oficiais** (Meta transparency e about.fb.com/br, Banco Central/Pix, Kiwify, Hotmart, Eduzz, Kavoo, UTMify, WhatsApp Business, Procon, Senacon). Entram 2 itens anteriores que faltavam.
+
+### 06/11/2026 · Meta pode pôr nos anúncios descontos que detecta no site, até em cópias com promoção desligada [confirmar no oficial]
+- **O que muda pra nós:** risco de a Meta mostrar sozinha o "De R$133,40" do Completo ou o "de R$19,90" dos bumps como oferta nos criativos dos Corretores, o que bate na regra do "de/por" falso. Conferir em Commerce Manager > Configurações > Offer merchandising se "Detected offers" está ligado (só se a conta usar Commerce Manager). Demanda D-20261202-professor-3 (Escobar).
+- Fonte: https://ppc.land/meta-can-add-website-offers-to-copied-ads-even-with-promotions-turned-off/ (sem documentação oficial achada)
+
+### 21/09/2026 · Resolução BCB 587: boleto com QR Pix (fev/2027) e Pix Automático em conta-salário (jul/2027) [OF*] [contexto]
+- **O que muda pra nós:** nada no checkout Pix da Kavoo agora.
+- Fonte: https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=587 (citado pelo Correio Braziliense em 19/11; não aberto)
 
 ## Rodada de 26/11/2026 (correção do Shelby)
 ### 26/11/2026 · Kavoo descreve upsell e downsell de 1 clique, order bump e Exit Popup [texto comercial; comportamento no Pix e reembolso não confirmados]

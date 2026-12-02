@@ -40,9 +40,10 @@ Anúncio → página → checkout → compra → bumps → entrega → (reembols
 - Lê NOVIDADES (Meta, pagamentos, WhatsApp).
 
 ---
-## Índice da biblioteca completa (atualizado em 25/11/2026)
+## Índice da biblioteca completa (atualizado em 02/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
 |---|---|---|
 | 2026-11-25 | `aulas/2026-11-25-valor-medio-do-pedido-bump-upsell.md` | Valor médio do pedido em low ticket: order bump, upsell 1 clique, downsell e funil autoliquidável |
+| 2026-12-02 | `aulas/2026-12-02-pagina-de-vendas-low-ticket-estrutura-e-velocidade.md` | Página de vendas de ticket baixo no celular: 1ª dobra, prova, planos honestos, velocidade (LCP/INP/CLS) e auditoria da página dos Corretores |

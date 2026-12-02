@@ -31,3 +31,12 @@
 - Data Privacy Brasil, guias da ANPD sobre escopo ("acesso provável") e aferição de idade (18/06/2026): https://dataprivacy.com.br/escopo-e-afericao-de-idade-entenda-as-propostas-de-guias-da-anpd/
 - Cescon Barrieu, novo guia do CONAR para influenciadores (23/07/2026): https://cesconbarrieu.com.br/marketing-de-influencia-conar/
 - Resumo do decreto do ECA Digital e orientações da ANPD (Chambers, 23/06/2026): https://chambers.com/articles/eca-digital-é-regulamentado-e-anpd-publica-orientações-sobre-verificação-etária
+
+## Acrescentadas em 02/12/2026 (professor-chefe)
+- Decreto 7.962/2013, comércio eletrônico (identificação, resposta em 5 dias, arrependimento): https://planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Decreto/D7962.htm
+- Banco Central, Guia do MED do Pix (80 dias; não cobre desacordo comercial): https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf
+- Senacon, Boletim consumidor.gov.br 2025: https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/Biblioteca/boletins-1/boletim-consumidor-gov-br-2025-vfinal.pdf
+- Apple, reembolso e cancelamento de assinatura: https://support.apple.com/en-us/118223 · https://support.apple.com/en-us/118428 · o que a tela de assinatura/teste tem que mostrar: https://developer.apple.com/app-store/subscriptions/
+- Google Play, política de Assinaturas: https://support.google.com/googleplay/android-developer/answer/9900533?hl=pt-BR · reembolso e revogação pelo Console: https://support.google.com/googleplay/android-developer/answer/2741495?hl=pt-br
+- Google Play, declaração de trader: https://support.google.com/googleplay/android-developer/answer/18100766?hl=en-GB
+- Hotmart, termo de compra (referência de mercado pra garantia e chargeback; regra da plataforma, não lei): https://www.hotmart.com/legal/pt-BR/purchase-terms

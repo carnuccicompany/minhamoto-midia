@@ -1,6 +1,37 @@
 # Criativos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 25/11/2026. Pesquisado em 24/11/2026 e 25/11/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 02/12/2026. Pesquisado em 24/11, 25/11 e 02/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 02/12/2026 (professor-chefe)
+> Janela 25/11 a 02/12: **nenhuma mudança oficial nova** em formato, especificação, política de criativo ou IA de anúncio na Meta, TikTok ou Instagram (newsroom da Meta, mudanças fora de ciclo da Marketing API (última 22/10), newsroom e blog do TikTok, agregadores). developer.apple.com/news não abriu neste ambiente.
+
+### 01/12/2026 · Threads: comunidades (nomear, entrar, cartões de membro, respostas só pra membros) [OF]
+- **O que muda pra nós:** nada no pago. No orgânico, possível casa pra comunidade de corretores ou de motociclistas se um dia fizer sentido.
+- Fonte: https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/
+
+### 27/11/2026 · Edits (app de edição do Instagram) testa checagem de música com direito autoral antes de publicar [confirmar no oficial]
+- **O que muda pra nós:** confirma a regra de trilha original; música de terceiro pode ser barrada já na edição.
+- Fonte: https://www.threads.com/@jonahmanzano/post/DgGC9cNEzMA (via https://geekout.mattnavarra.com/instagram-updates). Sem link oficial.
+
+### 27/11/2026 · Instagram para TV chega à Índia (Reels assistidos em grupo) [OF]
+- **O que muda pra nós:** nada (só Índia). 9:16 com legenda queimada segue o padrão.
+- Fonte: https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/
+
+### 20/11/2026 · Meta: regras das ferramentas de IA generativa passam pros Termos de Anúncios Self-serve [confirmar no oficial]
+- Fontes se contradizem (Common Thread: adiado sem data em 03/11; valendo em 20/11 em 19/11). **O que muda pra nós:** anunciante pode responder pelo que a IA do Advantage+ cria; melhorias automáticas de criativo seguem desligadas por padrão e toda variação é revisada antes.
+- Fonte: https://segwise.ai/blog/meta-ads-updates.md · oficial citado: https://www.facebook.com/business/help/2481113349080785
+
+### 09/11/2026 · TikTok Symphony: modelos Seedance, vídeo de até 30 s por comando, até 50 referências, API [confirmar no oficial]
+- **O que muda pra nós:** nada no rosto/voz da Ana Paula (proibido). No máximo B-roll genérico, revisado.
+- Fonte: https://www.socialmediatoday.com/news/tiktok-updates-its-ai-video-ad-tools/874209/ · oficial citado: https://ads.tiktok.com/business/en/blog/tiktok-symphony-ai-creative-suite
+
+### 19/10/2026 · Meta: idade e gênero definidos no próprio criativo, personas por anúncio ou por mídia ("creative audience pairing") [OF] (faltava)
+- **O que muda pra nós:** dá pra dizer pra quem cada criativo foi feito; útil quando abrirmos famílias por persona de corretor.
+- Fonte: https://developers.facebook.com/documentation/ads-commerce/marketing-api/out-of-cycle-changes/occ-2026
+
+### 06/10/2026 · Meta: anúncio em vídeo nos resultados de busca do Instagram, liberação gradual [OF] (faltava)
+- **O que muda pra nós:** mais um posicionamento automático; mais um motivo pra todo criativo existir em 9:16 e 4:5.
+- Fonte: https://developers.facebook.com/documentation/ads-commerce/marketing-api/out-of-cycle-changes/occ-2026
 
 ## Rodada de 25/11/2026 (professor-chefe) · itens de out–nov que faltavam
 > Páginas oficiais da Meta e do TikTok não abriram neste ambiente. **[confirmar no oficial]** = fonte secundária séria que cita o link oficial.

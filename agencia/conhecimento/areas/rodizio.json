@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-11-30",
-  "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados. Em 30/11 (teste ainda 'planejado'): dados-financas e mercado (nunca treinados) + trafego (prioridade e treino mais antigo, empatado com criativos e infoprodutos).",
+  "atualizado": "2026-12-02",
+  "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados. Em 30/11 (teste ainda 'planejado'): dados-financas e mercado (nunca treinados) + trafego (prioridade e treino mais antigo, empatado com criativos e infoprodutos). Em 02/12 (teste de 6 criativos dos Corretores subindo em ABO 1-2-1; Corretores único no pago): criativos e infoprodutos (prioridade e treino mais antigo, 25/11) + direcao-geral (empatado em 27/11 com produto e lojas; escolhido por tocar a venda dos Corretores: CDC, garantia e atendimento).",
   "prioridade_enquanto_teste_de_criativo": [
     "trafego",
     "criativos",
@@ -22,18 +22,20 @@
         "cria",
         "mkt:publicador"
       ],
-      "ultimo_treino": "2026-11-25",
+      "ultimo_treino": "2026-12-02",
       "temas": [
-        "2026-11-25 retenção de vídeo: taxa de gancho, retenção e iteração de ganchos"
+        "2026-11-25 retenção de vídeo: taxa de gancho, retenção e iteração de ganchos",
+        "2026-12-02 criativo modular com a expert: roteiro e direção de gravação em blocos (gancho × corpo × CTA)"
       ]
     },
     "infoprodutos": {
       "quem": [
         "mkt"
       ],
-      "ultimo_treino": "2026-11-25",
+      "ultimo_treino": "2026-12-02",
       "temas": [
-        "2026-11-25 valor médio do pedido: order bump, upsell 1 clique, downsell, funil autoliquidável"
+        "2026-11-25 valor médio do pedido: order bump, upsell 1 clique, downsell, funil autoliquidável",
+        "2026-12-02 página de vendas low ticket no celular: estrutura, prova e velocidade"
       ]
     },
     "direcao-geral": {
@@ -42,9 +44,10 @@
         "master:secretario-do-conselho",
         "master:auditor-de-entregas"
       ],
-      "ultimo_treino": "2026-11-27",
+      "ultimo_treino": "2026-12-02",
       "temas": [
-        "2026-11-27 classificação etária e ECA Digital pra app de assinatura no Brasil"
+        "2026-11-27 classificação etária e ECA Digital pra app de assinatura no Brasil",
+        "2026-12-02 CDC e arrependimento em infoproduto e assinatura: garantia, reembolso, chargeback/MED, cancelamento"
       ]
     },
     "dados-financas": {
@@ -95,15 +98,15 @@
     ],
     "criativos": [
       "estrutura de criativo de app de assinatura que converte (tela em ação)",
-      "UGC e roteiro de expert: direção de gravação"
+      "ganchos por persona de corretor (iniciante, autônomo, de imobiliária) com creative audience pairing"
     ],
     "infoprodutos": [
-      "página de vendas low ticket: estrutura e velocidade",
-      "carrinho abandonado e upsell (recuperação de Pix cancelada pelo Léo em 25/11, não treinar)"
+      "carrinho abandonado e upsell (recuperação de Pix cancelada pelo Léo em 25/11, não treinar)",
+      "oferta pós-compra sem novo Pix: upsell no cartão, área de membros e e-mail (com a Kavoo)"
     ],
     "direcao-geral": [
-      "CDC e direito de arrependimento em infoproduto e assinatura (reembolso, Procon)",
-      "reforma tributária CBS/IBS pra infoproduto e app (2027)"
+      "reforma tributária CBS/IBS pra infoproduto e app (2027)",
+      "segurança de contas da empresa (Google, Meta, Apple): 2FA, recuperação e contingência"
     ],
     "dados-financas": [
       "autópsia de meta com funil e coorte (método)",

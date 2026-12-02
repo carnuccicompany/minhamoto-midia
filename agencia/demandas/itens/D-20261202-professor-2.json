@@ -1,0 +1,25 @@
+{
+  "id": "D-20261202-professor-2",
+  "de": "professor",
+  "para": "master",
+  "copia": [
+    "dados"
+  ],
+  "titulo": "Até 05/12 levar ao Léo: opções tributárias de 2027 com prazo de cancelamento em 20/12 (Simples e regime de IBS/CBS), junto das notas rejeitadas",
+  "por_que": "Calendário fiscal de dezembro (Gazeta Mercantil 01/12, fonte especialista, confirmar com o contador) diz que 20/12/2026 é o último dia pra cancelar opções de 2027 (entrar no Simples e desistir do regime regular de IBS/CBS no 1º semestre de 2027, sem volta). A Carnucci vende infoproduto e app (bem imaterial, documento fiscal novo em 01/01/2027) e tem notas rejeitadas no emissor há semanas (resolução 2026-12-028). O Léo já pediu pra resolver a contabilidade (D-20261201-leo-2). Errar o regime mexe na margem de todo o lucro. Ver direcao-geral/NOVIDADES.md (rodada 02/12).",
+  "pronto_quando": "Pergunta pronta no Bilhete (registrado o envio pelo QG) com: o que vence em 20/12, a pergunta ao contador em 3 linhas (regime atual, se cabe manter/cancelar a opção, o que muda nas notas de bem imaterial em 01/01/2027), recomendação 'falar com o contador até 12/12' e ligação com D-20261201-leo-2 e a resolução 2026-12-028. Sem R$ no repositório público. Status 'bloqueada' com bloqueio 'lider' depois de levado.",
+  "prioridade": "P1",
+  "prazo": "2026-12-03T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-02T12:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-02T12:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 02/12)"
+    }
+  ]
+}

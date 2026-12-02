@@ -1,0 +1,25 @@
+{
+  "id": "D-20261202-professor-3",
+  "de": "professor",
+  "para": "trafego",
+  "copia": [
+    "mkt"
+  ],
+  "titulo": "Conferir se a Meta pode inserir sozinha 'desconto detectado' ou texto de IA nos criativos dos Corretores (Detected offers e melhorias automáticas Advantage+)",
+  "por_que": "Fonte secundária (ppc.land, 06/11/2026, sem documento oficial achado) diz que a Meta pode pôr nos anúncios descontos que detecta no site, até em cópias com promoção desligada; a página dos Corretores tem 'De R$133,40' e bumps 'de R$19,90'. Os termos novos de IA generativa da Meta (20/11, fontes conflitantes) podem deixar o anunciante responsável pelo que o Advantage+ gerar. Regra do Léo: nada de de/por falso, nada que não foi revisado. 6 criativos sobem em 02/12.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ dizendo, para as campanhas dos Corretores, se 'Detected offers' (Commerce Manager > Offer merchandising) e as melhorias automáticas de criativo do Advantage+ estão ligadas ou desligadas, com a prova (tela descrita pelo Léo ou leitura pelo conector oficial), sem mexer em nada. Se estiver ligado: status 'bloqueada', bloqueio 'lider', pergunta sim/não ('Léo, posso desligar Detected offers e as melhorias automáticas nas campanhas dos Corretores? Recomendação: sim').",
+  "prioridade": "P2",
+  "prazo": "2026-12-05T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-02T12:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-02T12:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 02/12)"
+    }
+  ]
+}

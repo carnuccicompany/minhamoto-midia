@@ -1,0 +1,26 @@
+{
+  "id": "D-20261202-professor-1",
+  "de": "professor",
+  "para": "mkt",
+  "copia": [
+    "master",
+    "cria"
+  ],
+  "titulo": "Página dos Corretores no celular: Essencial listando os itens do Completo, contador 'encerra hoje' e âncoras 'De' — conferir e levar ao Léo como correção",
+  "por_que": "Desde 01/12 toda a verba da casa passa por essa página (único produto no pago) e em 02/12 o C10 ('Menos de 30 reais') manda gente direto pro preço do Essencial. A ficha de 23/11 (estudio/produtos/corretores.md §1) aponta que o Essencial lista os mesmos itens do Completo: quem compra esperando os 6 itens é risco de reclamação, reembolso e CDC (oferta vincula, art. 30/35). O contador 'esta condição encerra hoje' e o 'De R$133,40'/'de R$19,90' só valem se forem verdade (CDC art. 37; regra do Léo contra urgência e de/por falsos). Ver infoprodutos/aulas/2026-12-02-pagina-de-vendas-low-ticket-estrutura-e-velocidade.md §5 e direcao-geral/aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, para cada ponto (planos Essencial x Completo, contador, âncora do Completo, âncora dos bumps, rodapé com razão social/CNPJ/contato/arrependimento, 'acesso vitalício'): o que a página mostra hoje (print descrito ou texto copiado, com data), se é verdade e a correção proposta. Nada alterado na página. Se precisar do Léo: status 'bloqueada', bloqueio 'lider' e pergunta sim/não única ('Léo, posso pedir a correção da lista do Essencial e tirar o contador que reinicia? Recomendação: sim, hoje').",
+  "prioridade": "P1",
+  "prazo": "2026-12-03T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-02T12:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-02T12:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 02/12)"
+    }
+  ]
+}

@@ -19,3 +19,14 @@
 - Motion, central de ajuda (métricas de criativo): https://help.motionapp.com/
 - Billo, blog (benchmarks de gancho e retenção, com metodologia): https://billo.app/blog/
 - WordStream/LocaliQ, benchmarks de anúncios Meta por setor: https://wordstream.com/blog/facebook-ads-benchmarks-2025
+
+## Acrescentadas em 02/12/2026 (professor-chefe)
+- Meta, "Demystifying creative diversification" (oficial, 16/12/2025): o sistema agrupa anúncios parecidos; iteração x diversificação: https://business.meta.com/news/demystifying-creative-diversification/
+- Meta, diversificação com Andromeda (oficial, 22/04/2025): https://business.meta.com/news/the-creative-advantage-unlocking-the-power-of-diversification-with-meta-andromeda/
+- Meta, mudanças fora de ciclo da Marketing API 2026 (oficial, com data; bom pra conferir novidade real): https://developers.facebook.com/documentation/ads-commerce/marketing-api/out-of-cycle-changes/occ-2026
+- TikTok SMB Creative Playbook 2025 (PDF oficial: celular 720p+, gancho em 3–6 s, 5+ criativos): https://ads.tiktok.com/business/library/TikTok_SMB_Creative_Playbook_2025.pdf
+- TikTok, pipeline de criativos e desempenho (oficial, 17/08/2026: mínimo 6 vídeos por campanha Smart+): https://ads.tiktok.com/business/en-GB/blog/creative-pipeline-campaign-performance
+- Shook, produção modular (definição e conta trechos × vídeos): https://intercom.help/shook-digital/en/articles/9729635-modular-production
+- Kalungi, vídeo com fundador/expert em formato de entrevista (24/07/2026): https://www.kalungi.com/blog/founder-led-video-ad-strategy
+- MagicBrief, nomenclatura de anúncio pra análise por parte: https://magicbrief.com/post/naming-conventions-for-ad-creative-analysis
+- Geekout (Matt Navarra), agregador de novidades de Instagram/Threads (pista, confirmar no oficial): https://geekout.mattnavarra.com/
