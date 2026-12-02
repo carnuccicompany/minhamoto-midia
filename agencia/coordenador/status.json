@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-01T21:41:00-03:00",
+ "rodada": "2026-12-02T08:41:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada falhou, nada a re-disparar",
@@ -20,15 +20,15 @@
  "alertas": [],
  "insights_diario": {
   "data_utc_hoje": "2026-12-02",
-  "alerta": false,
+  "alerta": true,
   "ultimo_arquivo": "dados/insights-2026-12-01.json",
   "erros": [],
-  "linha": "insights-2026-12-01.json coletado 16h56 BRT; aguardando cron 23h41 BRT; erros vazio"
+  "linha": "sem insights-2026-12-02 ainda; workflow rodou 01/12 19h56 UTC com sucesso (cron real roda 1x/dia, não às 23h41); erros vazio; sem ação"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": "produto-2 (prazo 01/12 20h, passou; ainda aberta), master-1 em andamento, master-3 aberta (prazo 04/12)",
-  "mesa": "já rodou 01/12 08h40 BRT; não disparada de novo"
+  "P1_aberta": "produto-2 (prazo 01/12 20h, vencida), master-3 aberta (prazo 04/12), master-1 em andamento",
+  "mesa": "ainda não rodou hoje, mas a Mesa agendada roda hoje 10h37 BRT (quarta); não disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
