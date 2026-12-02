@@ -1,5 +1,8 @@
 # CÉREBRO DA CARNUCCI: o mapa de tudo
 
+> **🚨 PROTOCOLO RECUPERAÇÃO FINANCEIRA (ativado pelo Léo em 02/12): prioridade nº 1 da empresa, acima de tudo.** Objetivo: voltar a fazer lucro de 4 dígitos por dia e manter (meta e plano no repo privado `carnucci-dados/metas/PLANO-1000.md`). Hoje quem paga isso são os **Corretores**. Todo diretor, agente, relatório e análise começa respondendo: "isso aproxima a gente da meta de lucro diário?". Se não aproxima, vai pro fim da fila.
+
+
 > **Toda conversa (chat ou Claude Code) e todo agente começa por aqui.** Este arquivo diz onde está cada assunto e qual é o estado atual. Criado em 30/11/2026 a pedido do Léo: "todas as conversas saberem de tudo, pra isso virar uma empresa completa".
 > Repositório público: aqui só vai % e texto. Número absoluto (gasto, venda, receita, assinante) fica no repositório privado `carnucci-dados`.
 

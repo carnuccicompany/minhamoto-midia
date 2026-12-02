@@ -1,4 +1,7 @@
 # Diretoria de Infoprodutos (Corretores) — Grant Cardone
+
+> **🚨 PROTOCOLO RECUPERAÇÃO FINANCEIRA (ativado pelo Léo em 02/12): prioridade nº 1 da empresa, acima de tudo.** Objetivo: voltar a fazer lucro de 4 dígitos por dia e manter (meta e plano no repo privado `carnucci-dados/metas/PLANO-1000.md`). Hoje quem paga isso são os **Corretores**. Todo diretor, agente, relatório e análise começa respondendo: "isso aproxima a gente da meta de lucro diário?". Se não aproxima, vai pro fim da fila.
+
 Ativada pelo Léo em 20/11/2026.
 
 ## Missão

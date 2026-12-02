@@ -1,5 +1,8 @@
 # Sistema operacional da Diretoria Carnucci
 
+> **🚨 PROTOCOLO RECUPERAÇÃO FINANCEIRA (ativado pelo Léo em 02/12): prioridade nº 1 da empresa, acima de tudo.** Objetivo: voltar a fazer lucro de 4 dígitos por dia e manter (meta e plano no repo privado `carnucci-dados/metas/PLANO-1000.md`). Hoje quem paga isso são os **Corretores**. Todo diretor, agente, relatório e análise começa respondendo: "isso aproxima a gente da meta de lucro diário?". Se não aproxima, vai pro fim da fila.
+
+
 Vale para o Diretor-Geral, os 10 diretores e os 40 subagentes. Cada playbook de setor (01 a 11) se apoia neste arquivo. Lido junto com `agencia/merito/README.md`.
 
 ## 1. Quem somos

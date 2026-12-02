@@ -2,6 +2,8 @@
 
 Repositório da agência Carnucci (Léo e Davi). Aqui ficam as regras, os playbooks e a memória dos agentes de marketing do **MinhaMoto** (app) e dos **Corretores** (infoproduto da Ana Paula). **Repositório público:** nada de credenciais, IDs sensíveis, dados de usuários, vídeos, PDFs ou números de venda da Ana Paula.
 
+> **🚨 PROTOCOLO RECUPERAÇÃO FINANCEIRA (ativado pelo Léo em 02/12): prioridade nº 1 da empresa, acima de tudo.** Objetivo: voltar a fazer lucro de 4 dígitos por dia e manter (meta e plano no repo privado `carnucci-dados/metas/PLANO-1000.md`). Hoje quem paga isso são os **Corretores**. Todo diretor, agente, relatório e análise começa respondendo: "isso aproxima a gente da meta de lucro diário?". Se não aproxima, vai pro fim da fila.
+
 ## Ler primeiro, conforme o trabalho
 - **Sempre, antes de tudo:** `agencia/CEREBRO.md` (o mapa da empresa e o estado atual de cada assunto).
 - **Qualquer trabalho:** `agencia/memoria/decisoes.md` (decisões e correções do Léo; vale a mais nova) e `agencia/estudio/ERROS-QUE-NAO-SE-REPETEM.md`.
