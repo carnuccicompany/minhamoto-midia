@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-01T08:41:00-03:00",
+ "rodada": "2026-12-01T21:41:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada falhou, nada a re-disparar",
@@ -9,28 +9,26 @@
   ]
  },
  "publicacao_hoje": {
-  "slots": "30/11: 4/4 IG+FB (DV02, M04, A20, DV22 às 21h BRT); 01/12 ainda sem slot vencido",
-  "proximo": "12h02 BRT 01/12"
+  "slots": "01/12: 4/4 IG+FB (E09 12h, B07 15h, A05 18h, DV07 21h BRT)",
+  "proximo": "12h02 BRT 02/12"
  },
- "dias_de_fila": 16.0,
- "nao_publicados": 64,
+ "dias_de_fila": 15.0,
+ "nao_publicados": 60,
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
- "acoes": [
-  "Disparada 1x a Mesa de Demandas (P1 professor-1 devolvida e atrasada 5 dias; dados-5 e dados-2 atrasadas; Mesa não tinha rodado hoje)"
- ],
+ "acoes": [],
  "alertas": [],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-01",
+  "data_utc_hoje": "2026-12-02",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-11-30.json",
+  "ultimo_arquivo": "dados/insights-2026-12-01.json",
   "erros": [],
-  "linha": "script apontou falta de insights-2026-12-01.json, mas o insights.yml roda ~08-09h BRT (ultimas 4 execucoes success, ultima 30/11 12:20Z) e ainda nao rodou hoje; sem alerta, rechecar 21h09"
+  "linha": "insights-2026-12-01.json coletado 16h56 BRT; aguardando cron 23h41 BRT; erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": "professor-1 devolvida (atrasada), lojas-1, produto-2, master-1, master-3 em curso/abertas no prazo",
-  "mesa": "disparada 01/12 08h40 BRT"
+  "P1_aberta": "produto-2 (prazo 01/12 20h, passou; ainda aberta), master-1 em andamento, master-3 aberta (prazo 04/12)",
+  "mesa": "já rodou 01/12 08h40 BRT; não disparada de novo"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
