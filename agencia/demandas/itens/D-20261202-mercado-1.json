@@ -1,0 +1,27 @@
+{
+ "id": "D-20261202-mercado-1",
+ "de": "mercado",
+ "para": "lojas:respostas-as-avaliacoes",
+ "copia": [
+  "lojas",
+  "cria"
+ ],
+ "titulo": "Guardar data, nota, versão e texto literal de TODA avaliação nova (sem nome) num banco de frases",
+ "por_que": "Na D-20261130-cria-3 achei 17 avaliações, mas 'respostas.json' perde a data de várias (ex.: 1e827411, a99845f6, 0a2d444d) e 'ultimas.json' só guarda a janela recente. Sem data e versão não dá pra provar frase de gancho nem ver se o 'não conecta' sumiu depois do conserto. Alimenta F-008 e o banco de trabalhos da aula JTBD de 30/11 (§7).",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261202-mercado-1.md com a proposta (pode ser um campo a mais em dados/avaliacoes/respostas.json ou arquivo novo) e as 17 avaliações atuais preenchidas com loja, nota, data, versão e texto literal, sem nome de usuário. Se a API não traz a data, dizer qual.",
+ "prioridade": "P3",
+ "prazo": "2026-12-09T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-02T10:10:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-02T10:10:00-03:00",
+   "quem": "mercado",
+   "o_que": "criou"
+  }
+ ],
+ "atualizada_em": "2026-12-02T10:10:00-03:00"
+}

@@ -11,7 +11,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-trafego-1.md com, por dia (28, 29, 30/11) e por iOS/Android, só em % ou índice: testes atribuídos à Meta no AppsFlyer, StartTrial recebido na Meta, razão entre os dois, e % de teste que virou pago quando já houver dado; sem R$ nem número absoluto. Onde não houver leitura, dizer 'sem dado' e o que falta.",
   "prioridade": "P1",
   "prazo": "2026-12-01T20:30:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-30T20:30:00-03:00",
   "fio": "F-008",
   "entrega": {
@@ -34,7 +34,12 @@
       "quando": "2026-11-30T23:00:00-03:00",
       "quem": "dados",
       "o_que": "entregue: Sem dado: StartTrial x AppsFlyer exige painel/ponte de % do QG; lista do que falta e regra de leitura."
+    },
+    {
+      "quando": "2026-12-02T09:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceita: sem número, sem R$, sem absoluto; 'sem dado' com o que falta (AppsFlyer por mídia, Eventos da Meta/StartTrial, ponte de % ou print do Léo, confirmar disparo do StartTrial) e regra de leitura, como o pronto_quando permite. Reabrir quando a ponte de % trouxer dado; teste→pago só ~05/12"
     }
   ],
-  "atualizada_em": "2026-11-30T23:00:00-03:00"
+  "atualizada_em": "2026-12-02T09:00:00-03:00"
 }

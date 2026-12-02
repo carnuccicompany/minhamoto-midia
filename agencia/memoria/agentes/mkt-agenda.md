@@ -49,3 +49,8 @@
 - Conferência: D-20261124-mkt-2 aceita hoje, 3 dias depois da entrega: regra pra mim, conferir em 24h mesmo sem número novo.
 - Fábrica de infoprodutos segue parada até o placar em % existir e o K7 ler.
 - Black Friday: NÃO. Pix: cancelado, não propor.
+
+## Atualização 2026-12-02
+- Eu devo: D-20261130-master-3 bloqueada pro Léo (pergunta: aprovar a regra de cortar/manter). Quando houver tabela em % do teto de K-2 a K-6 e do Historinha (K3), aplico a regra no mesmo dia.
+- K7 só é lido na semana de 07/12, com amostra mínima. Subida de 02/12 (3 K + 3 C): ler em 7 e 14 dias, nunca 1 dia.
+- Conferir em 24h: D-20261130-mkt-1 (Turing, sem dado) e mkt-2 (Disney, roteiro K7).

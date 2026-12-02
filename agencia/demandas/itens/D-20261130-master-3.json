@@ -12,10 +12,13 @@
   "pronto_quando": "(1) Até 30/11 23h: prova do atendimento ao cliente do Mapa Visual (rascunho de resposta no Gmail para o Léo aprovar, sem enviar, e o que foi conferido na Kavoo). (2) Até 04/12 12h: arquivo agencia/demandas/entregas/D-20261130-master-3.md com o custo por venda dos criativos K-2 a K-6 e do primeiro dos 3 estilos novos (Historinha, Quiz, Split-screen), em % do teto, e a regra para cortar ou manter. Sem R$, sem prometer renda, sem a palavra 'reembolso' até o Léo confirmar a Kavoo. AJUSTE DO SHELBY (30/11): a meta do Cardone 'custo por venda do K7 dentro de 100% do teto até 04/12' não é medível (roteiro do K7 sai em 03/12 e produção só com OK do Léo, depois). Até 04/12 vale a leitura de K-2 a K-6; o K7 é lido só depois de ir ao ar e ter a amostra mínima da regra D-20261123-mkt-3, na semana de 07/12. O item 1 (cliente do Mapa Visual) passa pra D-20261130-master-5 (Moneypenny).",
   "prioridade": "P1",
   "prazo": "2026-12-04T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-11-30T09:10:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-master-3.md",
+    "resumo": "Regra de cortar ou manter em % do teto pronta (proposta, precisa do OK do Léo). Custo por venda de K-2 a K-6 em % do teto NÃO disponível: carnucci-dados fechado; só leitura qualitativa do CEREBRO (K-3, K-5, K-6 abaixo da média; K-2, K-4 acima) e 28/11 = pista de 1 dia."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -32,7 +35,14 @@
       "quando": "2026-12-01T10:40:00-03:00",
       "quem": "cria",
       "o_que": "redirecionei: o campo para dizia \"cardone\", que não é id do livro; o Grant Cardone é o id \"mkt\" (Infoprodutos/Corretores). Não assumi: ler custo por venda de K-2 a K-6 em % do teto é do Cardone com o Escobar (trafego, em cópia) e precisa do carnucci-dados, que nem eu nem esta sessão acessam; meu papel (criativo) só entra se o Cardone me pedir peça nova. Prazo 04/12 12h mantido."
+    },
+    {
+      "quando": "2026-12-02T10:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "entreguei regra de cortar/manter + leitura qualitativa; sem % do teto por falta de acesso ao carnucci-dados; bloqueada pro líder (aprovar a regra)"
     }
   ],
-  "atualizada_em": "2026-12-01T10:40:00-03:00"
+  "atualizada_em": "2026-12-02T10:00:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo, aprova a regra de cortar ou manter (corta acima de ~119% do teto, dobra até 100%, só com 7 dias e amostra mínima, nunca por 1 dia) para K-2 a K-7 e os 6 criativos de 02/12? Recomendo sim. Os números em % do teto seguem pendentes do carnucci-dados."
 }

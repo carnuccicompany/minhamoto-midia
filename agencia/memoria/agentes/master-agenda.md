@@ -29,3 +29,6 @@
 ## 01/12 · pendências
 - Levar ao Léo até 02/12 os 2 sim/não de D-20261130-trafego-2 (junto da 2026-11-021); ao responder, registrar em decisoes.md e destravar Tráfego.
 - Conferir D-20261126-dados-2 (aceite do Turing) e master-5 a master-7.
+
+## 02/12 · pendências
+- Levar ao Davi a pergunta única da 1.0.4 do Android (D-20261130-produto-2 = trafego-3 = lojas-1); ao responder, registrar em decisoes.md e fechar as 3.

@@ -12,12 +12,12 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-1.md com, para 30/11, 01/12, 02/12 e 03/12 (um bloco por dia, só %): custo por assinante pago em % do teto (ou 'sem pagante'), iOS e Android separados, e o corte ou manutenção de cada conjunto com a regra usada. Sem R$ nem número absoluto. Na 1ª leitura sem pagante em 72 h, dizer o que muda (criativo, destino ou paywall) em vez de só esperar. Nada de verba nova sem OK do Léo. CORREÇÃO DO SHELBY (30/11): como o app tem teste de 7 dias com cartão, o primeiro pagante dos anúncios de 28/11 só pode aparecer a partir de 05/12. Então, até 04/12, a régua lida é CUSTO POR TESTE INICIADO em % do teto (por plataforma) e a razão instalação→teste; 'sem pagante' antes de 05/12 não é sinal de falha, e o corte de 72 h sem pagante vira 72 h sem teste iniciado. Custo por assinante pago em % do teto entra a partir de 05/12 (e na entrega de 07/12).",
   "prioridade": "P1",
   "prazo": "2026-12-04T12:00:00-03:00",
-  "status": "em_andamento",
+  "status": "bloqueada",
   "criada_em": "2026-11-30T09:10:00-03:00",
   "fio": "F-008",
   "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261130-master-1.md",
-    "resumo": "Regua ate 04/12 = custo por teste iniciado em % do teto e razao instalacao->teste, por plataforma; regras de corte escritas; blocos de 30/11 e 01/12 'sem dado' (privado fechado, contas sem saldo de proposito em 30/11, lembrete de saldo a partir de 01/12). Blocos de 02 e 03/12 entram por dia ate o prazo de 04/12."
+    "resumo": "Blocos de 30/11, 01/12 e 02/12 escritos (sem leitura: MinhaMoto pausado desde 01/12 por decisão do Léo); 03/12 idem. Régua reprogramada para o dia da reativação (0 a 3 dias: teste iniciado; dia 7+: assinante pago), com pré-condições. Pergunta sim/não ao Léo, recomendação SIM."
   },
   "cobrancas": 0,
   "historico": [
@@ -40,7 +40,14 @@
       "quando": "2026-12-01T09:30:00-03:00",
       "quem": "trafego",
       "o_que": "bloco de 01/12 preenchido: sem dado (privado fechado, sem ponte de %); mantem tudo; lembrete de checar saldo antes de ler custo"
+    },
+    {
+      "quando": "2026-12-02T09:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "bloco de 02/12 e 03/12: sem leitura, MinhaMoto pausado desde 01/12 (decisoes.md, CEREBRO); régua reprogramada pra reativação; bloqueada com pergunta sim/não ao Léo (recomendo SIM)"
     }
   ],
-  "atualizada_em": "2026-12-01T09:30:00-03:00"
+  "atualizada_em": "2026-12-02T09:30:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Reprogramar a régua (custo por teste iniciado em % do teto, depois por assinante pago) para começar a contar no dia em que o MinhaMoto for religado, já que o tráfego está pausado desde 01/12? Recomendo SIM."
 }

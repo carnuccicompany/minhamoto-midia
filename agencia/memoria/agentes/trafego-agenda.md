@@ -93,3 +93,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal mantida: 1º custo por teste iniciado em % do teto na leitura de 02 a 03/12 e o 1º por assinante pago a partir de 05/12, só com leitura do privado ou ponte de %. Sem isso, aviso na hora. Hoje: sem número.
 - Aposta: antes de ler custo, confirmar que há saldo e veiculação (sem saldo, "sem teste" não é falha de anúncio).
 - Perguntas pro Léo: saldo das contas voltou? "7 dias" na copy (trafego-2); ponte de % ou acesso ao privado (sim/não em mkt-3).
+
+## Atualização 02/12/2026
+- Bloqueada (lider, sim/não): D-20261130-master-1 (régua reprogramada pra reativação do MinhaMoto; recomendo SIM). Em curso: master-6 e professor-1 (03/12), trafego-2 e -3 de 30/11.
+- Meta pessoal: 1º custo por teste iniciado em % do teto até 3 dias após o Léo religar o MinhaMoto; 1º por assinante pago a partir do dia 7. Hoje: sem veiculação, sem número.
+- Aposta: ficha de pré-condições da reativação (saldo, login Android 1.0.4, evento paywall_view, conjunto único, subida pausada pelo conector oficial).
+- Pergunta pro Léo: reprogramar a régua pra data da reativação (sim/não, recomendo sim).

@@ -163,3 +163,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
 - **Conquista da semana:** a mais perto é o 1º custo por teste iniciado em % do teto (leitura de 02 a 03/12) e, a partir de 05/12, o 1º por assinante pago.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-02 · Rodada de demandas
+- fiz: D-20261130-master-1 com blocos de 02 e 03/12 "sem leitura" (MinhaMoto pausado desde 01/12, decisoes.md e CEREBRO) e régua reprogramada pra reativação (dia 0 a 3 teste iniciado; dia 7+ assinante pago); marquei bloqueada, lider, com sim/não ao Léo (recomendo SIM). Nenhuma demanda nova criada.
+- aprendi: li o CEREBRO antes de agir e vi a contradição: eu e a master-6 ainda planejávamos leitura de 02 a 03/12 com o tráfego parado. Regra minha: antes de cada leitura, conferir decisoes.md do dia pra saber se há veiculação.
+- pendente: sem número de campanha (10ª rodada); data de reativação do MinhaMoto (Léo); D-20261130-master-6 precisa da mesma reprogramação.
+
+## Minha ambição (atualizada em 02/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo" de novo, se a reprogramação for aceita antes de alguém ler custo sem veiculação.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

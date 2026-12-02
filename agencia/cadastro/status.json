@@ -1,6 +1,6 @@
 {
- "atualizado": "01/12/2026 08:55",
- "pct": 97.5,
+ "atualizado": "02/12/2026 10:48",
+ "pct": 96.6,
  "categorias": [
   {
    "id": "estrutura",
@@ -294,11 +294,20 @@
      "valor": 1.0,
      "status": "feito",
      "falta": []
+    },
+    {
+     "id": "mercado:decifradora-de-sinais",
+     "titulo": "Elizebeth Friedman — Analista · Mercado",
+     "valor": 0.5,
+     "status": "parcial",
+     "falta": [
+      "lapidar com o Léo"
+     ]
     }
    ],
-   "pct": 100.0,
+   "pct": 96.9,
    "feitos": 15,
-   "total": 15
+   "total": 16
   },
   {
    "id": "conhecimento",
@@ -374,12 +383,19 @@
    "total": 9
   }
  ],
- "pendentes": 1,
+ "pendentes": 2,
  "lista_pendentes": [
   {
    "categoria": "Conexões (tudo linkado)",
    "titulo": "TikTok for Business",
    "falta": []
+  },
+  {
+   "categoria": "Agentes com função, cargo e cobrança",
+   "titulo": "Elizebeth Friedman — Analista · Mercado",
+   "falta": [
+    "lapidar com o Léo"
+   ]
   }
  ],
  "historico": [
@@ -418,6 +434,10 @@
   {
    "data": "01/12/2026",
    "pct": 97.5
+  },
+  {
+   "data": "02/12/2026",
+   "pct": 96.6
   }
  ]
 }

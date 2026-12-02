@@ -80,3 +80,12 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## 2026-11-30 · Ajustes do Shelby (ronda)
 - A mkt-3 foi cancelada: o pedido do cliente do Mapa Visual está com a Moneypenny (master-5, 01/12 9h); o item 1 da master-3 passa pra lá. A meta "custo por venda do K7 dentro de 100% do teto até 04/12" não é medível (roteiro 03/12, produção só com OK do Léo); K7 é lido na semana de 07/12, até 04/12 vale K-2 a K-6. Roteiro do K7 aprovado como texto. Pergunta da garantia/Kavoo (reembolso e UTMify) segue pro Léo (PERGUNTA 2). Conferir entrega em até 24 h continua regra (falha de 27/11 registrada).
+
+## 2026-12-02 (Mesa, D-20261130-master-3)
+- fiz: li cultura, ficha, playbook, NUCLEO, decisões até 01/12, CEREBRO e entregas mkt-1/mkt-2. Escrevi agencia/demandas/entregas/D-20261130-master-3.md (regra de cortar/manter em % do teto, proposta) e deixei a demanda bloqueada pro líder (aprovar a regra). Sem demanda nova.
+- aprendi: sem carnucci-dados não há custo por venda por criativo em % do teto; só a leitura qualitativa do CEREBRO (24 a 30/11: K-3, K-5, K-6 abaixo da média de custo da conta; K-2 e K-4 acima). 28/11 (~40% abaixo do teto) é 1 dia = pista. Desde 01/12 Corretores é o único produto no pago.
+- recebi: Turing (mkt-1) sem dado; Disney (mkt-2) roteiro do K7 com aviso de que preço no CTA suja a leitura de garantia.
+- pendente: OK do Léo à regra; tabela em % do teto de quem abrir o carnucci-dados; K7 só lido na semana de 07/12; conferir mkt-1/mkt-2 (Turing e Disney) em 24h.
+
+## Minha ambição (atualizada em 02/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: sem inventar número, regra de decisão escrita antes da leitura.

@@ -12,7 +12,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-2.md, só em %: (1) funil instalação → cadastro → paywall visto → teste iniciado → pago por plataforma para 28 a 30/11, marcando o que não tem evento (Funil visível, pergunta B do pacote do Davi); (2) ~~explicação de 'testes ativos' num app sem teste grátis~~ (resolvida: o app TEM teste de 7 dias com cartão, decisão do Léo de 30/11; o Turing já aceitou na r2) → trocar por: quantos dos testes iniciados já têm 7 dias completos e o que o RevenueCat mostrou deles; (3) causa das notas fiscais rejeitadas (ou 'sem acesso' com o que falta). Sem R$ nem absoluto.",
   "prioridade": "P1",
   "prazo": "2026-12-02T12:00:00-03:00",
-  "status": "entregue",
+  "status": "devolvida",
   "criada_em": "2026-11-30T09:10:00-03:00",
   "fio": "F-001",
   "entrega": {
@@ -35,7 +35,12 @@
       "quando": "2026-11-30T23:00:00-03:00",
       "quem": "dados",
       "o_que": "entregue: Funil por etapa: só instalação→cadastro (~90%, citado); resto sem dado e sem evento; nenhum teste de anúncio tem 7 dias antes de 05/12; notas fiscais via dados-2."
+    },
+    {
+      "quando": "2026-12-02T09:00:00-03:00",
+      "quem": "master",
+      "o_que": "devolvida ao dados, 3 acertos: (a) item 2 com conta de 7 dias errada: teste de 26/11 completa em 03/12 e o de 27/11 em 04/12 (o texto diz 02 e 03/12, mas usa 05/12 pro de 28/11, inconsistente); refazer a conta e dizer quais já completaram hoje (02/12). (b) item 3 ficou defasado: D-20261130-dados-2 já tem entrega (motivo literal só no alerta do Gmail; alertas confirmados em 09, 16 e 23/11; Léo precisa abrir o painel); trazer essa causa e o que falta, sem dizer 'sem causa até agora'. (c) item 1: o ~90% instalação→cadastro e o '3 em 4' Android vêm só da minha demanda e a fonte não foi lida; ler a fonte ou registrar o arquivo/data do AppsFlyer, ou marcar 'sem fonte verificada'. O restante (marcação de etapas sem evento, sem R$ nem absoluto) está aceito."
     }
   ],
-  "atualizada_em": "2026-11-30T23:00:00-03:00"
+  "atualizada_em": "2026-12-02T09:00:00-03:00"
 }

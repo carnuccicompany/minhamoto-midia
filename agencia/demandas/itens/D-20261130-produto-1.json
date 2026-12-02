@@ -10,7 +10,7 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-produto-1.md com: o caminho do código do cadastro até o paywall, com arquivo:linha e commit (git log -1 rodado antes); cada ponto onde pode falhar só no Android (ex.: verificação Turnstile fail-closed em src/lib/captcha.ts e src/components/turnstile.tsx na WebView http://localhost; sessão; RevenueCat configure), marcado como provado, hipótese ou não visto; que log ou evento falta pra provar. Só leitura, nada mexido no app, sem chute de causa.",
  "prioridade": "P1",
  "prazo": "2026-12-01T20:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-11-30T20:00:00-03:00",
  "fio": "F-005",
  "entrega": {
@@ -28,7 +28,12 @@
    "quando": "2026-11-30T21:00-03:00",
    "quem": "produto:analista-do-paywall",
    "o_que": "entregou: Caminho cadastro>sessão>paywall com arquivo:linha no commit 03bfa3f; 10 pontos de falha marcados provado/hipótese/não visto. Premissa corrigida: Android é https://localhost e o Turnstile roda no iframe de /verificacao-app."
+  },
+  {
+   "quando": "2026-12-02T12:00:00-03:00",
+   "quem": "produto",
+   "o_que": "aceitou: entrega cumpre o pronto_quando. Caminho com arquivo:linha no commit 03bfa3f (conferi git log -1, capacitor.config.ts, auth.tsx:739-747, verificacao-app.ts, cadastro-nativo.ts:13: batem); pontos A-J marcados provado/hipótese/não visto; log/evento faltante listado; só leitura; sem número absoluto nem R$; só números de código (linha, prazos) com fonte no próprio arquivo. Premissa corrigida (https://localhost, iframe /verificacao-app) é achado útil."
   }
  ],
- "atualizada_em": "2026-11-30T21:00-03:00"
+ "atualizada_em": "2026-12-02T12:00:00-03:00"
 }

@@ -78,3 +78,6 @@
 - Iniciativa "Android entra": hipótese trocada de Turnstile para relógio/recibo (ainda hipótese). Mato se conexao_falhou não mostrar prova_recusada depois da 1.0.4 e a queda continuar; aí voltam as pontas D/E do Jobs (deep link e Turnstile).
 - Pendências: Davi (1.0.4 Android no Play; planejar textos por idioma); Léo (resposta aos 1★); Jobs (D-20261127-produto-1 vencida, 30/11); Turing (produto-5, 01/12).
 - Regra: `git log --all` no repo do app no começo de toda rodada.
+
+## Rodada 02/12
+- Entregue master-1 (CG 125 carburada: versões, fontes, plano por slug). Pendências: Davi decidir escopo da build; achar PDFs da Honda de Titan 1994-99 e Fan/Cargo 2007-15 e ler os 3 manuais inteiros; confirmar início da Fan (2004 ou 2005) e se o 125 de 2014-15 era carburado.

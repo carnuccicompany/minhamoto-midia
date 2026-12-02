@@ -148,3 +148,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 01/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: bug de entrada do Android com causa provável e correção já no código antes da próxima rodada de anúncio; falta provar com evento. **Item:** Macallan 18 acima de C$ 175 (saldo 232,5). Aceite sem devolução (meta 70%+): reli o pronto_quando de cada item antes de entregar.
+
+## 2026-12-02 · entrega master-1 (CG 125 carburada)
+- fiz: `git fetch` e `git log --all` no app antes (3e3bdd21, 01/12). Entreguei D-20261202-master-1: buraco real 1987-2015 (a 125i Fan do app vai só até 2018, o pedido dizia "2016 em diante"); tabela com grau de fonte; plano por slug; faltas. Nenhuma demanda nova.
+- aprendi: a Honda tem manuais da CG 125 no site (1987, 1990, 1993, 2001, 2002, 2006 achados); faltam Titan 1994-99 e Fan/Cargo 2007-15. A Titan 2002 manda trocar óleo a 1.500 km e a 125i a 6.000: ciclo muda por faixa, não copiar. Índice de manuais da Honda negado pelo ambiente; PDFs lidos só pela metade, disse isso na entrega.
+- pendente: Davi (pergunta: começar só pelo que tem manual); baixar PDFs faltantes; resolução 2026-12-030 não achada no repo público.
+
+## Minha ambição (atualizada em 02/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (premissa errada do pedido corrigida antes da build). **Item:** Macallan 18 acima de C$ 175. Meta: aceite 70%+ relendo o pronto_quando (feito: lista de versões, fonte, plano, falta confirmar, nada no app).

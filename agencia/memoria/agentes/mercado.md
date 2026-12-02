@@ -96,3 +96,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - recebi: direito de decorar: rádio de ondas curtas de válvula (merito/decorar-pendente.md), entra no 3D quando o Léo pedir. Nasceu a herdeira Elizebeth Friedman (mercado:decifradora-de-sinais) no meu setor, debaixo de mim, filha do meu jeito e do Turing.
 - aprendi: o título é do setor; o Sun Tzu fez 80 dos 100. Dois erros de fonte em novembro.
 - pendente: em dezembro, pontuar mais que o estagiário (tomada de cadeira Sun Tzu 1 de 4) e zero erro de fonte. Dar trabalho com prova pra Friedman junto do radar de terça.
+
+## 2026-12-02 · D-20261130-cria-3 (frases exatas de motoqueiro)
+- fiz: entrega em entregas/D-20261130-cria-3.md; status entregue. 10 frases (7 nossas de 17 avaliações lidas, 3 do Drivvo herdadas do radar 24/11) com fonte, data, força e situação. Criei D-20261202-mercado-1 (Bezos, banco de frases com data e versão).
+- aprendi: 5 de 5 avaliações 1★ do Play são falha de entrada (ansiedade real, vinda de uso que quebra). Hábito e empurrão com gatilho: zero frases achadas, não inventei. Vitrine BR da App Store e API itunes.apple.com não abrem (permissão/proxy). respostas.json perde data de várias avaliações.
+- pendente: entrevista de troca (precisa OK do Léo/Davi); gancho só depois do conserto do login Android e da volta do tráfego (pausado 01/12).

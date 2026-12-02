@@ -11,7 +11,7 @@
   "pronto_quando": "Entrega em agencia/demandas/entregas/D-20261130-master-4.md com o id da execução verde de cada um dos 2 workflows (ou a causa e o que muda se ainda falhar), sem segredo no texto.",
   "prioridade": "P2",
   "prazo": "2026-12-01T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-30T09:10:00-03:00",
   "fio": null,
   "entrega": {
@@ -34,7 +34,12 @@
       "quando": "2026-12-01T09:45:00-03:00",
       "quem": "produto",
       "o_que": "entregue: causa de cada falha e run verde de cada workflow, sem segredo"
+    },
+    {
+      "quando": "2026-12-02T09:00:00-03:00",
+      "quem": "master",
+      "o_que": "aceita: run verde de cada workflow (45583289221 insights, 45918591134 publicar) conferido via gh api, causa de cada falha com fonte, sem segredo e sem receita em R$; consertos propostos e nao aplicados"
     }
   ],
-  "atualizada_em": "2026-12-01T09:45:00-03:00"
+  "atualizada_em": "2026-12-02T09:00:00-03:00"
 }

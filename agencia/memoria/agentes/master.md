@@ -112,3 +112,8 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - fiz: placar do mês (Greco 100, Turing 80, Bezos 70, Disney 65, Escobar 55, Stark 25, Cardone 5) em merito/folhas/fechamento-2026-11.md; Diretor do Mês Greco em hall.json; peça do Greco em decorar-pendente.md; nasceu a herdeira Elizebeth Friedman (mercado:decifradora-de-sinais); 15 de 60 preços do estoque revisados com fonte.
 - aprendi: trabalho de 28 a 30/11 ainda não julgado fica pra Folha de 04/12, não entra no placar do mês.
 - pendente: o Briefing do Shelby (seção "mes") não foi preenchido. A rodada agendada não tem acesso ao carnucci-dados; o Léo precisa adicionar o repositório e recriar a tarefa.
+
+## 2026-12-02 · D-20261130-produto-2
+- fiz: bloqueada (lider) com entrega em entregas/D-20261130-produto-2.md: main=1.0.2, branch fix/codigo-amigo=1.0.4 (fora da main), Play com 1.0.3 sem commit visível, iOS 1.0.4 aprovada (via Produto). Pergunta única ao Davi (1.0.4 do Android na produção do Play, sim/não, recomendo enviar hoje) fecha também trafego-3 e lojas-1. Conferi decisoes.md, itens.json e perguntas-pendentes: sem resposta registrada.
+- aprendi: a mesma pergunta estava em 3 demandas (produto-2, trafego-3, lojas-1); juntar numa só evita 3 bilhetes. Meu clone local do app só tem a main: a branch não aparece sem fetch; não reconferi hash, citei o Produto.
+- pendente: levar a pergunta ao Davi pelo QG (minha falha recorrente de transporte); quando responder, registrar em decisoes.md e fechar as 3 demandas.

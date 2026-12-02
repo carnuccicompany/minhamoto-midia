@@ -10,16 +10,24 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261202-master-1.md com: lista de versões e anos (Titan, Fan, Cargo, ES/KS) com fonte oficial da Honda ou manual do proprietário, plano de revisão de cada uma no mesmo formato dos arquivos *.gen.ts do catálogo, e o que falta confirmar. Nada no repositório do app sem o OK do Davi.",
   "prioridade": "P1",
   "prazo": "2026-12-05T21:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-02T08:50:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261202-master-1.md",
+    "resumo": "Buraco real no app e 1987 a 2015 (a 125i Fan do app termina em 2018, nao e 2016 em diante). Tabela de versoes e anos com grau de fonte (manuais oficiais Honda para 1987, 1990, 1993, 2001, 2002, 2006; resto so imprensa), plano de perfis por slug no formato do catalogo e lista do que falta confirmar. Pergunta ao Davi: comecar so pelo que tem manual oficial (Titan 2000-2004, Fan 2005-2008)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-02T08:50:00-03:00",
       "quem": "master",
       "o_que": "criou (Bilhete de 02/12, lacuna CG 125 apontada pela Moneypenny)"
+    },
+    {
+      "quando": "2026-12-02T12:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregou (pesquisa + plano; nada tocado no app; manuais 2007-2015 e Titan 1994-1999 ainda a achar)"
     }
   ]
 }

@@ -67,3 +67,9 @@
 - Gringa (mercado-1): Portugal sem app nativo de manutenção de moto achado; EUA e UK sem líder, preço de US$ 2,99 a 4,99 e £ 6,99. MotorManage cita pt-BR (a conferir com o Stark, D-20261201-mercado_radar-de-concorrentes-2).
 - Pra mkt-1: corretor brasileiro indo pra Portugal já tem curso em R$; hipótese pro norte gringo.
 - Próxima: reconferir fechamento da Fenabrave (02-03/12); radar de 08/12.
+
+## Atualização 02/12/2026
+- Entregue D-20261130-cria-3 (10 frases com força JTBD). Lacuna que sigo cobrando: hábito e empurrão com gatilho sem nenhuma frase real; só entrevista de troca de 30-90 dias ou comentário público resolve.
+- Nova: D-20261202-mercado-1 (Bezos, banco de frases com data/versão, P3 09/12).
+- Prova de que errei: se os ganchos de "ansiedade" (não conecta) não subirem o teste iniciado quando o tráfego voltar, ou se o conserto do login mudar o padrão do Play.
+- Próxima: radar de 08/12; mapa gringo 03/12.
