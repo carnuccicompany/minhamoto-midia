@@ -1,0 +1,4 @@
+## master:secretario-do-conselho · 2026-12-02 07:55
+- tipo: risco
+- o quê: A lacuna da CG 125 carburada (1987 a 2015) já soma 4 pedidos de cliente em 5 dias e segue sem demanda aberta. Em 29/11 eu registrei o risco; desde então chegaram mais 2 pedidos da mesma faixa (CG 125 Fan KS 2008 e CG 125 Titan 2003), e os rascunhos da caixa prometem "fila de inclusão". É a moto mais popular do Brasil: quem não acha a dele no cadastro não assina. Recomendo que o Shelby abra demanda P1 pro Tony Stark: incluir CG 125 Titan, Fan e Cargo carburadas 1987 a 2015 na próxima leva do catálogo, com prazo, pra a promessa feita ao cliente virar entrega.
+- prova: 2 formulários de suporte de 28/11 e 2 de 01/12 (detalhes só em briefing/correspondencia.json, privado); src/data/models/versoes/honda-cg-125-turuna.gen.ts (1979 a 1986) e honda-cg-125i-fan.gen.ts (2016 a 2018) no minhamotooficial; nenhuma demanda com "CG 125" em agencia/demandas/.

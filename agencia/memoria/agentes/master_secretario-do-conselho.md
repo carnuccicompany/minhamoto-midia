@@ -93,3 +93,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - D-20261130-master-5 (resposta): o rascunho ao cliente do Mapa Visual existe no Gmail desde 25/11 e segue sem envio (6 dias). "Kavoo vence 01/12" = o plano Kavoo-Pro venceu e a carência acaba hoje; depois a conta é suspensa. Os dois subiram na notificação de hoje como pergunta com prazo.
 - aprendi: e-mail de "conta recuperada" do Google é alerta de segurança, sobe mesmo que provavelmente tenha sido o próprio Léo. Robô de coleta que falha uma vez e volta sozinho na rodada seguinte não vira item.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado).
+
+## 2026-12-02 07:55
+- fiz: resumo da caixa de 02/12; 3 assuntos novos, todos pedidos de modelo pro Stark, 3 rascunhos prontos (2 CG 125 carburada fora do catálogo; 1 "ESD 2013" que provavelmente é a CG 150 Fan ESDi já cadastrada, rascunho pede o modelo do documento). Correspondência atualizada no repositório privado. 1 extra: lacuna CG 125 carburada com 4 pedidos em 5 dias e sem demanda.
+- aprendi: aviso de descontinuação do sandbox da API do TikTok não afeta a gente (nenhum uso de sandbox nos repositórios); verificação de dispositivo do GitHub e login novo no PostHog no mesmo minuto do cadastro no Mobbin são o próprio Léo, não sobem.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); CG 125 carburada precisa virar demanda com dono.
