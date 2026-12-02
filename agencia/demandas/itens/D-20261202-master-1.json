@@ -1,0 +1,25 @@
+{
+  "id": "D-20261202-master-1",
+  "de": "master",
+  "para": "produto",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Preparar os dados da CG 125 Titan, Fan e Cargo carburadas (1987 a 2015) para a próxima versão do catálogo",
+  "por_que": "4 clientes pediram em 5 dias a CG 125 carburada pelo suporte (detalhes só em carnucci-dados/briefing/correspondencia.json) e os rascunhos prometem 'fila de inclusão'. Hoje o app só tem a Turuna (1979 a 1986) e a CG 125i Fan (2016 em diante). Extra da Moneypenny de 02/12. Pôr na versão é decisão do Davi (resolução 2026-12-030); os dados ficam prontos antes, pra não atrasar a próxima build.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261202-master-1.md com: lista de versões e anos (Titan, Fan, Cargo, ES/KS) com fonte oficial da Honda ou manual do proprietário, plano de revisão de cada uma no mesmo formato dos arquivos *.gen.ts do catálogo, e o que falta confirmar. Nada no repositório do app sem o OK do Davi.",
+  "prioridade": "P1",
+  "prazo": "2026-12-05T21:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-02T08:50:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-02T08:50:00-03:00",
+      "quem": "master",
+      "o_que": "criou (Bilhete de 02/12, lacuna CG 125 apontada pela Moneypenny)"
+    }
+  ]
+}

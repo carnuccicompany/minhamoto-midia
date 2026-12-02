@@ -7,3 +7,4 @@ Data · decisões novas · resoluções
 - 27/11/2026 · 1 nova · 2026-11-015 (009 atualizada; publicador resolvido pelo Shelby)
 - 30/11/2026 · 4 novas · 2026-11-020, 021, 022, 023 (016 e 018 atualizadas; Codemagic fica com o Stark: segurar builds até 01/12)
 - 01/12/2026 · 5 novas · 2026-12-024, 025, 026, 027, 028 (017 e 018 atualizadas; 025 e 027 vêm das DECISÕES 1 e 2 do Conselho de 30/11; perguntas 1 e 2 do Conselho juntadas às resoluções 018 e 010; pergunta 3 já respondida pela lição de 30/11 do StartTrial)
+- 02/12/2026 · 3 novas · 2026-12-029, 030, 031 (029 junta a opção tributária de 2027, a contabilidade pedida pelo Léo e a 028; 030 vem da lacuna da CG 125 apontada pela Moneypenny, dados já pedidos ao Stark em D-20261202-master-1; 031: aviso no WhatsApp parado, número não registrado na Meta)

@@ -10,7 +10,7 @@
   "pronto_quando": "Pergunta pronta no Bilhete (registrado o envio pelo QG) com: o que vence em 20/12, a pergunta ao contador em 3 linhas (regime atual, se cabe manter/cancelar a opção, o que muda nas notas de bem imaterial em 01/01/2027), recomendação 'falar com o contador até 12/12' e ligação com D-20261201-leo-2 e a resolução 2026-12-028. Sem R$ no repositório público. Status 'bloqueada' com bloqueio 'lider' depois de levado.",
   "prioridade": "P1",
   "prazo": "2026-12-03T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-02T12:00:00-03:00",
   "fio": null,
   "entrega": null,
@@ -20,6 +20,12 @@
       "quando": "2026-12-02T12:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 02/12)"
+    },
+    {
+      "quando": "2026-12-02T08:50:00-03:00",
+      "quem": "master",
+      "o_que": "levado no Bilhete de 02/12 como resolução 2026-12-029 (junto de D-20261201-leo-2 e da 028)"
     }
-  ]
+  ],
+  "bloqueio": "lider"
 }
