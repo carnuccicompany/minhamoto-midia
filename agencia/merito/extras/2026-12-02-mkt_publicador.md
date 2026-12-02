@@ -1,0 +1,11 @@
+## mkt:publicador · 2026-12-02 12:05
+- tipo: risco
+- o quê: a fila de carrosséis tem 59 posts sem publicar; com 4 posts por dia dura uns 15 dias. Vale pedir novos carrosséis ao setor de Criativos até o dia 12/12.
+- prova: fila/carrosseis.json tem 118 itens; em fila/estado.json, 59 já têm "ig" (último publicado hoje: J02, 15:04 UTC).
+- pedido de compra (opcional): nenhum
+
+## mkt:publicador · 2026-12-02 12:05
+- tipo: risco
+- o quê: a cobrança de TikTok de 30 min depois depende de create_trigger, e nas rodadas automáticas essa chamada pode ser bloqueada por falta de aprovação do usuário. Quando isso acontece, o lembrete não sai.
+- prova: na rodada de hoje (12h) a criação da tarefa "Cobrança TikTok 12h" foi recusada pelo sistema com a mensagem de que precisa de aprovação do usuário.
+- pedido de compra (opcional): nenhum
