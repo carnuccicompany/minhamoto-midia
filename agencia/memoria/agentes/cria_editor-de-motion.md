@@ -13,3 +13,7 @@ Setor: Criativos · Cargo: Estagiário · Playbook: agencia/diretoria/04-criativ
 - aprendi: porquê do nome: Criou as aberturas de Hitchcock: texto e tela se mexendo com propósito, sem enfeite.
 - recebi: batismo da Direção-Geral, decisão do Léo de 19/11 (quem batiza é o Shelby).
 - pendente: —
+
+## 2026-12-03 noite
+- recebi: decisão do Léo: vale testar "teste de 7 dias" em UM dos criativos do MinhaMoto (roteiro/edição podem incluir a variação, o Léo revisa a peça antes de ligar). Quando o MinhaMoto rodar, roda em iOS e Android juntos.
+- pendente: só produzir quando a Disney (cria) pedir a variação; regra da casa: aviso de cobrança ao fim, sem "grátis" sozinho.
