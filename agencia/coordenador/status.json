@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-02T21:41:00-03:00",
+ "rodada": "2026-12-03T08:41:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada a re-disparar",
@@ -9,28 +9,30 @@
   ]
  },
  "publicacao_hoje": {
-  "slots": "02/12: IG+FB 12h (J02), 18h (B14), 21h (S05); slot das 15h não saiu (sem execução do publicador às 15h02 BRT); não refeito: horário passou, publicador é por horário",
+  "slots": "02/12 fechou 3/4 (15h não saiu, não refeito); 03/12: 12h02 BRT ainda não chegou",
   "proximo": "12h02 BRT 03/12"
  },
  "dias_de_fila": 14.25,
  "nao_publicados": 57,
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
- "acoes": [],
+ "acoes": [
+  "disparada 1x a Mesa de Demandas (P1 master-2 devolvida vencida 02/12 12h; P1 professor-1 aberta, prazo 03/12 12h; Mesa ainda não tinha rodado em 03/12)"
+ ],
  "alertas": [
-  "slot 15h de 02/12 sem post IG/FB (4º buraco isolado desde 21/11; fila segue ≥14 dias)"
+  "slot 15h de 02/12 sem post IG/FB (já avisado na rodada anterior; fila segue ≥14 dias)"
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-03",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-01.json",
+  "ultimo_arquivo": "dados/insights-2026-12-03.json",
   "erros": [],
-  "linha": "último insights 01/12 16h56 BRT; erros vazio; sem ação"
+  "linha": "insights-03/12 coletado 02/12 22h05 BRT; erros vazio; sem ação"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": "master-2 devolvida, professor-1 aberta (prazo 03/12 12h), produto-2 vencida",
-  "mesa": "já rodou hoje 13h38 UTC-3 10h38; não disparada"
+  "P1_aberta": "master-2 devolvida (vencida), professor-1 aberta (prazo 03/12 12h)",
+  "mesa": "disparada às 08h41 BRT de 03/12 (uma vez)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
