@@ -98,3 +98,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 02/12; 3 assuntos novos, todos pedidos de modelo pro Stark, 3 rascunhos prontos (2 CG 125 carburada fora do catálogo; 1 "ESD 2013" que provavelmente é a CG 150 Fan ESDi já cadastrada, rascunho pede o modelo do documento). Correspondência atualizada no repositório privado. 1 extra: lacuna CG 125 carburada com 4 pedidos em 5 dias e sem demanda.
 - aprendi: aviso de descontinuação do sandbox da API do TikTok não afeta a gente (nenhum uso de sandbox nos repositórios); verificação de dispositivo do GitHub e login novo no PostHog no mesmo minuto do cadastro no Mobbin são o próprio Léo, não sobem.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); CG 125 carburada precisa virar demanda com dono.
+
+## 2026-12-03 07:55
+- fiz: resumo da caixa de 03/12; 13 e-mails em 24h, nenhum assunto novo que peça o Léo (pedido de exclusão de conta já respondido pelo Léo; recarga nova da conta de anúncios paga de madrugada). 1 item marcado resolvido (recarga de 27/11, substituída pela nova). Sem notificação.
+- aprendi: recarga da dLocal paga aparece como dois e-mails no mesmo minuto (Pix enviado + pedido efetuado); conferir o valor pra saber qual pedido foi pago. Coleta de dados falhou 1x de madrugada; só vira item se falhar de novo na próxima rodada.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); robô do WhatsApp segue falhando todo dia (item de 26/11).
