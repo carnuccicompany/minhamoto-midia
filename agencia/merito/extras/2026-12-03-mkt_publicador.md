@@ -8,3 +8,8 @@
 - tipo: risco
 - o quê: a cobrança de TikTok das 30 min segue sem sair (rodada das 15h de 03/12 também recusada: create_trigger exige aprovação do usuário em rodada automática). Sugestão: criar 4 tarefas recorrentes fixas (12h32, 15h32, 18h32, 21h32 Brasília) que só mandam a mensagem de cobrança.
 - prova: recusa "precisa de aprovação do usuário" em 03/12 15h; B13 publicado 18:04 UTC sem cobrança agendada.
+
+## mkt:publicador · 2026-12-03 18:08
+- tipo: risco
+- o quê: cobrança de TikTok das 18h de 03/12 também recusada (create_trigger exige aprovação em rodada automática); 3ª recusa seguida só hoje e 5ª desde 02/12. Fila de carrosséis: 55 sem Instagram, ~14 dias no ritmo de 4 por dia.
+- prova: E02 publicado 21:03 UTC (fila/estado.json); recusa "precisa de aprovação do usuário" na rodada das 18h.
