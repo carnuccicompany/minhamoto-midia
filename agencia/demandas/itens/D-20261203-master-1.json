@@ -1,0 +1,32 @@
+{
+  "id": "D-20261203-master-1",
+  "de": "master",
+  "para": "mercado",
+  "copia": [],
+  "titulo": "Corrigir ou provar o número de Portugal da r1 de 03/12: +14,8% jan-out, mas o link citado diz 14,2%",
+  "por_que": "A r1 do Greco (conselho/rodadas/2026-12-03/mercado-r1.md) escreve motos em Portugal +14,8% jan-out citando Motociclismo (18/11, ACAP), mas o próprio endereço do link traz 'cresce-142-ate-outubro-de-2026'. A página da gringa (D-20261126-master-2) usa esse número e vai pro Léo; número que não bate com a fonte vira erro dele.",
+  "pronto_quando": "Nota de 3 linhas em agencia/demandas/entregas/D-20261203-master-1.md com o número certo de Portugal (14,2% ou 14,8%) e a frase exata da fonte, e o mesmo número conferido na página de D-20261126-master-2 e na r1. Se a página da fonte não abrir, a r1 e a página passam a dizer 'cerca de 14%, fonte secundária, a conferir', sem casa decimal.",
+  "prioridade": "P1",
+  "prazo": "2026-12-04T20:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-03T19:55:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-master-1.md",
+    "resumo": "Fonte aberta (Motociclismo, 18/11, ACAP): motos +14,8% jan-out (45.395); o 14,2% do link é duas e três rodas inteiro. A r1 estava certa no número, faltava dizer 'motociclos'. Outubro motos -12,5% confere. Frases exatas na entrega."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T19:55:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda 03/12: número diferente da fonte citada)"
+    },
+    {
+      "quando": "2026-12-03T20:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "entregou: Fonte aberta (Motociclismo, 18/11, ACAP): motos +14,8% jan-out (45.395); o 14,2% do link é"
+    }
+  ],
+  "atualizada_em": "2026-12-03T20:00:00-03:00"
+}

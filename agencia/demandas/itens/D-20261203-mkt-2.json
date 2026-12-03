@@ -1,0 +1,40 @@
+{
+  "id": "D-20261203-mkt-2",
+  "de": "mkt",
+  "para": "dados",
+  "copia": [
+    "master",
+    "trafego"
+  ],
+  "titulo": "Linha de base da página dos Corretores em % (visualização÷clique, início de checkout÷visualização, compra÷início) e custo por venda por criativo em % do teto, últimos 7 e 14 dias",
+  "por_que": "Toda a verba passa pela página desde 01/12 e vou propor corrigir Essencial, contador e 'De R$' (D-20261202-professor-1). Sem linha de base não dá pra provar que a correção não derrubou a conversão. Último dado público: clique até página vista ~92% para ~75% em novembro contra outubro (09-numeros.md, 23/11). D-20261130-mkt-1 voltou 'sem dado'; esta demanda a substitui e pede só % (sem absoluto).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com as 3 razões da página e o custo por venda de AP-4, DD10, AP-1, LC9, K2, K5, K6, K7 em % do teto, janelas de 7 e 14 dias, fonte UTMify e data da leitura; criativo com amostra pequena marcado 'amostra insuficiente'. Sem acesso, entregar 'sem dado' dizendo quem libera (QG ou Léo) e o formato da ponte.",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T12:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-03T20:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-mkt-2.md",
+    "resumo": "Molde das 3 razões e do custo por venda por criativo pronto; todas 'sem dado' (UTMify/privado inacessíveis). Só consta o dado público de 23/11."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T20:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-03T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "bloqueada: lider; molde entregue, sem dado"
+    }
+  ],
+  "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Léo",
+    "pergunta": "O agendador pode ganhar leitura do carnucci-dados, ou o Léo cola o print? (sim/não)"
+  },
+  "atualizada_em": "2026-12-03T21:00:00-03:00"
+}

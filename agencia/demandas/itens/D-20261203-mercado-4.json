@@ -1,0 +1,27 @@
+{
+  "id": "D-20261203-mercado-4",
+  "de": "mercado",
+  "para": "mercado:radar-de-concorrentes",
+  "copia": [
+    "mercado",
+    "master"
+  ],
+  "titulo": "Fechar os \"sem dado\" do mapa da gringa: oficial da ACAP e páginas de loja PT/GB",
+  "por_que": "O mapa de entrada (entregas/D-20261126-master-2.md) recomenda Portugal só com números de imprensa e sem as lojas PT e GB, que não abriram em 01/12; o Davi não decide mercado de moeda forte em cima de \"sem dado\". Alimenta a escolha do norte de 25/11.",
+  "pronto_quando": "Em arquivo em entregas/: (1) comunicado ou tabela da ACAP com motociclos jan-out/2026 em % e link, ou \"não abriu\"; (2) vitrine da loja PT com MotorManage, Revvo e MotoMainte (preço em euro, nº de avaliações) e vitrine GB do Revvo e MotorManage, ou \"não abriu\". Só % e preço de vitrine, nada da Carnucci.",
+  "prioridade": "P3",
+  "prazo": "2026-12-10T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-03T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T20:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (mapa da gringa 03/12)"
+    }
+  ],
+  "atualizada_em": "2026-12-03T20:00:00-03:00"
+}

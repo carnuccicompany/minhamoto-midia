@@ -10,7 +10,7 @@
   "pronto_quando": "Roteiro do K7 em agencia/demandas/entregas/D-20261130-mkt-2.md: mesma estrutura de K-6 (cenas e ritmo copiados do K-6, citar o arquivo de referência em DESIGN-CORRETORES.md), 1 gancho novo de até 8 palavras com o ângulo de origem (banco de 15 ângulos de corretores.md), 'R$27,90' sem parcelas, 'Clique em Saiba Mais', garantia só como '30 dias', sem a palavra reembolso, sem promessa de renda. Nome por partes (ex.: K7 - Corretores - G.. B.. C..). Só roteiro: nada produzido nem subido; o Léo aprova antes (uma peça por vez).",
   "prioridade": "P2",
   "prazo": "2026-12-03T21:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-30T11:00:00-03:00",
   "fio": null,
   "entrega": {
@@ -33,6 +33,11 @@
       "quando": "2026-11-30T21:30-03:00",
       "quem": "cria",
       "o_que": "Walt Disney entregou o roteiro; so roteiro, Leo aprova antes"
+    },
+    {
+      "quando": "2026-12-03T20:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita: roteiro com uma variavel de gancho, faixa 'Garantia de 30 dias' sem 'reembolso' e aviso honesto de que preco e instrucao tambem mudam; K7 so produz com OK do Leo. Conferencia fora das 24h (meu atraso)."
     }
   ],
   "atualizada_em": "2026-11-30T21:30-03:00"

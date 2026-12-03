@@ -1,0 +1,39 @@
+{
+  "id": "D-20261203-mercado-1",
+  "de": "mercado",
+  "para": "produto",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Cadastro do app: quantos toques e campos até o plano de revisão da moto aparecer, lido no código",
+  "por_que": "Três concorrentes mexeram no atrito do cadastro em ~15 dias: Drivvo 14.3 com scanner por foto grátis, MotorManage 1.5.1 com onboarding novo e scan de comprovante (radar de 01/12, links na entrega). O funil só passa a render assinante pago se o cadastro for curto; sem a contagem nossa, não sei se perdemos o argumento de facilidade. Mexe em cadastro→paywall, etapa antes do assinante pago.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-1.md com a sequência do abrir o app até o plano do modelo na tela (Android e iOS se diferirem): nº de toques, nº de campos digitados, em que passo pede login e em que passo aparece o paywall, com arquivo e linha e a versão do código lida. Só leitura; o que não der pra provar no código vai como 'não visto'. Sem comparar com concorrente (isso eu faço).",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-03T10:30:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-mercado-1.md",
+    "resumo": "Lido na 1.0.4 (branch fix/codigo-amigo, 305ad9cb): login vem antes de tudo; caminho mínimo por e-mail até a 1ª tela com o plano = 16 toques no app + 1 no link do e-mail e 4 campos (e-mail, senha, confirmar, km); o plano aparece depois da configuração e o paywall depois do tour (se a compra estiver ligada na build: não visto). Sem segundos medidos (app não executado); nº de perguntas por modelo: não visto."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T10:30:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-03T21:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceitou (Conselho r2 03/12): mesma leitura de código da D-20261203-cria-3; uma entrega vale as duas; não executo o app, o que não der pra provar vai como 'não visto'"
+    },
+    {
+      "quando": "2026-12-03T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregou (leitura de código da 1.0.4; vale também para a cria-3 cancelada)"
+    }
+  ],
+  "atualizada_em": "2026-12-03T22:00:00-03:00"
+}

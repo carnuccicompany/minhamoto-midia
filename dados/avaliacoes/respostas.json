@@ -146,7 +146,9 @@
    "nota": 1,
    "avaliacao": "Não esta acessando após o cadastro. Lamento informar, o app após o cadastro simplesmente não consegue acessar.",
    "resposta": "Sentimos muito pelo transtorno! Não conseguir acessar o app depois do cadastro não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
-   "status": "rascunho"
+   "status": "descartada",
+   "descartada_em": "2026-12-03",
+   "motivo_descarte": "1★ ausente da listagem do Play em 4 coletas seguidas (01/12 16:15Z a 03/12 16:14Z); sem avaliação visível não há onde publicar. Prova em agencia/demandas/entregas/D-20261203-lojas-1.md"
   },
   {
    "loja": "app_store",

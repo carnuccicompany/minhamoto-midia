@@ -101,3 +101,16 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - fiz: entrega em entregas/D-20261130-cria-3.md; status entregue. 10 frases (7 nossas de 17 avaliações lidas, 3 do Drivvo herdadas do radar 24/11) com fonte, data, força e situação. Criei D-20261202-mercado-1 (Bezos, banco de frases com data e versão).
 - aprendi: 5 de 5 avaliações 1★ do Play são falha de entrada (ansiedade real, vinda de uso que quebra). Hábito e empurrão com gatilho: zero frases achadas, não inventei. Vitrine BR da App Store e API itunes.apple.com não abrem (permissão/proxy). respostas.json perde data de várias avaliações.
 - pendente: entrevista de troca (precisa OK do Léo/Davi); gancho só depois do conserto do login Android e da volta do tráfego (pausado 01/12).
+
+## 2026-12-03 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-03/mercado-r1.md; criei D-20261203-mercado-1 (Stark, toques/campos até o plano), -2 (Sun Tzu, Fenabrave oficial + Lei 12.009), -3 (Friedman, 60 dias de versões); aceitei D-20261130-mercado-1 e -3; atualizei a agenda.
+- aprendi: fechamento de novembro saiu em 03/12 em fonte secundária (Autoinforme): 192.795 motos no mês, jan-nov 2.178.608, ambos recorde; jan-nov +8,7% (conta minha contra Motor Agora). Portugal jan-out +14,8%, outubro -12,5% (ACAP via Motociclismo, 18/11). Portaria PR nº 1337 (26/08) tem datas ago-nov e o exercício ficou incerto: não usei.
+- pendente: Fenabrave oficial (mercado-2); página da gringa até 20h de hoje; Léo: Biblioteca de Anúncios, prints MotorManage, entrevistas de troca.
+
+## 2026-12-03 · Cobrança do Shelby (ronda)
+- D-20261203-master-1 (P1, 04/12 20h): Portugal +14,8% na r1, mas o endereço do link diz 14,2%. Provar com a frase da fonte ou escrever "cerca de 14%, fonte secundária". Cobrança 1: aceitar ou devolver D-20261126-mercado-3. Aprendizado: número de fonte secundária entra com a frase exata copiada, não de memória.
+
+
+## 2026-12-03 · D-20261203-master-1 e D-20261126-master-2
+- fiz: abri o Motociclismo (18/11, ACAP): motos +14,8% jan-out, o 14,2% do link é duas e três rodas; a r1 acertou o número e errou por não dizer "motociclos". Entregas em entregas/D-20261203-master-1.md e D-20261126-master-2.md (mapa PT/EUA/UK, recomenda Portugal, hipótese). Criei D-20261203-mercado-4 (Sun Tzu) e -5 (Friedman).
+- aprendi: título e endereço de matéria podem medir outra coisa que o corpo (duas e três rodas vs motos); copiar a frase e o recorte (motociclos, período). EUA motos +0,3% (MIC, 17/11), UK motos +14,8% até setembro (MCIA via Visordown, 12/10). RGPD art. 27 e lojas PT/GB: sem dado.

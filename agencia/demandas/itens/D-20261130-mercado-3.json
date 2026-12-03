@@ -11,7 +11,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-mercado-3.md, só em %: parcela dos instaladores com moto escolhida por modelo (4 líderes, outros, sem moto escolhida), iOS e Android separados, com o nome do arquivo/fonte lido. Se o app não registra o modelo, dizer 'sem dado' e qual evento falta (sem inventar).",
   "prioridade": "P2",
   "prazo": "2026-12-03T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-30T21:00:00-03:00",
   "fio": "F-002",
   "entrega": {
@@ -34,7 +34,12 @@
       "quando": "2026-11-30T23:00:00-03:00",
       "quem": "dados",
       "o_que": "entregue: Sem dado: o app não registra o modelo da moto como evento; falta pergunta C do Davi ou contagem do banco."
+    },
+    {
+      "quando": "2026-12-03T10:35:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita: 'sem dado' honesto, com o evento que falta (pergunta C do Davi ou contagem do banco)"
     }
   ],
-  "atualizada_em": "2026-11-30T23:00:00-03:00"
+  "atualizada_em": "2026-12-03T10:35:00-03:00"
 }

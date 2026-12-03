@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261120-dados-2.md dizendo sim/não se o SDK AppsFlyer entra na build de 23/11, a lista dos eventos que o app envia (abertura, visualização do paywall, início de teste, compra, cancelamento) e quem testou em sandbox; se algo ficar de fora, status bloqueada com a pergunta pro Davi",
   "prioridade": "P1",
   "prazo": "2026-11-21T20:00:00-03:00",
-  "status": "bloqueada",
+  "status": "cancelada",
   "criada_em": "2026-11-20T20:00:00-03:00",
   "fio": null,
   "entrega": null,
@@ -40,9 +40,15 @@
       "quando": "2026-11-22T23:40:00-03:00",
       "quem": "master",
       "o_que": "pergunta corrigida pelo Shelby: retirado 'início de teste'"
+    },
+    {
+      "quando": "2026-12-03T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 03/12: superada: SDK no código e funil PostHog na 1.0.4 (Stark, r1 de 03/12 mudou de posição); o que falta é a leitura por coorte (D-20261203-produto-1 e dados-1)."
     }
   ],
-  "bloqueio": "lider",
+  "bloqueio": null,
   "pergunta_lider": "Davi: o SDK AppsFlyer e o RevenueCat entram na build de 23/11? Quais eventos o app já envia (abertura, onboarding concluído, moto cadastrada, paywall, compra, cancelamento; o app não tem teste grátis)? Responda sim/não + lista.",
-  "atualizada_em": "2026-11-22T23:40:00-03:00"
+  "atualizada_em": "2026-11-22T23:40:00-03:00",
+  "cancelada_motivo": "superada: SDK no código e funil PostHog na 1.0.4 (Stark, r1 de 03/12 mudou de posição); o que falta é a leitura por coorte (D-20261203-produto-1 e dados-1)."
 }

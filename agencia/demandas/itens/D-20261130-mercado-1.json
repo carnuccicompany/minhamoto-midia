@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-mercado-1.md: por país, 3 apps de manutenção de moto (o MotorManage conta como 1 da Europa), com link da loja ou site oficial, data de leitura, preço de vitrine em moeda local, idioma e se há teste. Página que não abrir fica escrita como 'não abriu'; nada de preço de memória.",
   "prioridade": "P2",
   "prazo": "2026-12-02T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-30T21:00:00-03:00",
   "fio": null,
   "entrega": {
@@ -28,7 +28,12 @@
       "quando": "2026-12-01T10:00:00-03:00",
       "quem": "mercado:radar-de-concorrentes",
       "o_que": "entregue: EUA 3 apps (US$ 2,99 a 4,99/mês), UK 3 (KyroTune £ 6,99/mês; Revvo EUR 9,99 único), Portugal: nenhum app nativo achado; MotorManage cita pt-BR e tem 3 preços na mesma página. Páginas PT/GB que não abriram estão marcadas."
+    },
+    {
+      "quando": "2026-12-03T10:35:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita: 3 apps por país com link e data; Portugal 'nenhum nativo achado' escrito como hipótese, páginas PT/GB que não abriram marcadas"
     }
   ],
-  "atualizada_em": "2026-12-01T10:00:00-03:00"
+  "atualizada_em": "2026-12-03T10:35:00-03:00"
 }

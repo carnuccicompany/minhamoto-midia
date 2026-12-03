@@ -1,0 +1,40 @@
+{
+ "id": "D-20261203-mkt-3",
+ "de": "mkt",
+ "para": "trafego",
+ "copia": [
+  "master",
+  "dados"
+ ],
+ "titulo": "Proposta por escrito: excluir compradores dos Corretores das campanhas de aquisição (ESCALA, TESTE A, TESTE B), com o passo a passo e o risco",
+ "por_que": "NUCLEO §2.10 (aula 25/11): comprador vendo anúncio de aquisição gasta verba sem venda nova e distorce o custo por venda; com toda a verba nos Corretores desde 01/12 (Protocolo de 02/12) isso pesa mais. Só proposta: campanha não se edita sem OK do Léo (decisoes 28/11 e 30/11).",
+ "pronto_quando": "Texto curto em agencia/demandas/entregas/: se a exclusão já existe (sim/não, como confirmou), qual público de exclusão usar, o efeito esperado no custo por venda com a fonte, e o risco de mexer no aprendizado. Nenhuma campanha tocada, pelo navegador ou pela API.",
+ "prioridade": "P3",
+ "prazo": "2026-12-10T20:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-03T20:00:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261203-mkt-3.md",
+  "resumo": "Proposta escrita: público de exclusão (lista Kavoo no Drive privado + compra no pixel), passos começando por conjuntos novos de TESTE B, risco de aprendizado e custo; existência atual da exclusão e % de ganho sem dado. Nenhuma campanha tocada."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-03T20:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-03T21:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceitei (Conselho r2), P3 mantida, 10/12. Só proposta por escrito, nenhuma campanha tocada."
+  },
+  {
+   "quando": "2026-12-03T22:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "entreguei a proposta escrita; nenhuma campanha tocada"
+  }
+ ],
+ "atualizada_em": "2026-12-03T22:00:00-03:00"
+}

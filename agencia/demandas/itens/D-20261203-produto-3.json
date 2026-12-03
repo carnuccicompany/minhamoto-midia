@@ -1,0 +1,26 @@
+{
+  "id": "D-20261203-produto-3",
+  "de": "produto",
+  "para": "lojas",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Rascunhos de resposta às 2 avaliações abertas (1★ Play 29/11 e 3★ iOS 28/11) pedindo versão e aparelho",
+  "por_que": "As duas são as únicas sem resposta em dados/avaliacoes/ultimas.json (coleta de 03/12): 'Não conecta após o login' (sem versão) e 'travando ao mudar manutenção, carregando infinitamente' (iOS, sem versão). Sem versão não separo bug já corrigido na 1.0.4 de bug novo, e o 3★ pode virar 5★ com resposta.",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261203-produto-3.md: 2 rascunhos curtos de resposta pública (sem 'grátis', sem preço, sem e-mail), cada um pedindo versão do app e modelo do aparelho pelo canal de suporte do app e dizendo o que foi corrigido só se estiver confirmado; marcados como 'aguarda OK do Léo'. Nada é publicado.",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-03T09:30:00-03:00",
+  "fio": "F-005",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T09:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou"
+    }
+  ]
+}

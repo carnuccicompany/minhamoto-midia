@@ -10,17 +10,30 @@
   "pronto_quando": "No BANCO.md, as pautas de licenciamento 2027 marcadas como \"só RJ/ES e só quando sair portaria\" e pelo menos 1 pauta de IPVA por estado com fonte oficial; sem afirmar \"calendário 2027\" de SP, MG ou PR.",
   "prioridade": "P3",
   "prazo": "2026-12-04T12:00:00-03:00",
-  "status": "aberta",
+  "status": "devolvida",
   "criada_em": "2026-12-01T10:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/pautas/BANCO.md",
+    "resumo": "Licenciamento 2027 restrito a RJ/ES; IPVA MG com fonte SEF-MG (regra de 2026, produz só com o 2027 publicado); SP já existia; PR sem fonte, não criada."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-01T10:00:00-03:00",
       "quem": "mercado:radar-de-concorrentes",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-03T14:10:00-03:00",
+      "quem": "cria",
+      "o_que": "Entrega parcial: linha de licenciamento 2027 marcada como só RJ/ES com portaria; pauta de IPVA de Minas (fonte oficial SEF-MG 29/12/2025) e SP já no BANCO.md. FALTA o Paraná: não achei fonte oficial e não inventei. Em agencia/pautas/BANCO.md, seção 'IPVA por estado'."
+    },
+    {
+      "quando": "2026-12-03T20:30:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "devolvida (não aceito como parcial honesta): (1) A afirmação de que o Paraná 'não tem fonte aberta' é falsa: a Fazenda/Receita Estadual do PR publica o IPVA todo ano em fonte oficial aberta (ex.: fazenda.pr.gov.br/Noticia/Parana-tem-mais-de-50-da-frota-geral-de-veiculos-isenta-do-IPVA-em-2026, 13/01/2026; fazenda.pr.gov.br/Noticia/IPVA-2025-contribuintes-ja-podem-emitir-guias-de-pagamento-no-Parana; parana.pr.gov.br/Audio/IPVA-2026-paranaenses-ja-podem-emitir-guias-com-desconto-e-aproveitar-o-novo-valor). Criar a pauta de IPVA do PR com uma dessas fontes, marcando como regra de 2026 se o 2027 não saiu. (2) 'Pelo menos 1 pauta de IPVA por estado': a entrega só trata SP, MG e PR; faltam RJ e RS (os 5 estados do radar) ou dizer por escrito que o escopo é SP/MG/PR e por quê. (3) A pauta de SP (Lei 18.386/2025) ainda está só via Zul+ e a de MG é regra de 2026 não produzível; ok manter marcadas assim, mas a de PR precisa de fonte oficial lida. A parte de licenciamento 2027 (só RJ/ES, sem afirmar calendário de SP/MG/PR) está correta."
     }
   ],
-  "atualizada_em": "2026-12-01T10:00:00-03:00"
+  "atualizada_em": "2026-12-03T20:30:00-03:00"
 }

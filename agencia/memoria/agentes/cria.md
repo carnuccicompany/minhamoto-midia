@@ -157,3 +157,19 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - **Próximo degrau:** Diretor da Semana; aceite alto na mercado-1 sem devolução, e o par "preço no 1º segundo" em 03/12.
 - **Conquista:** Criativo campeão (1 criativo 7 dias no custo-alvo, 10+ assinantes); a variante CG 160 é mais uma linha pra medir depois de 03/12.
 - **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-12-03 · Conselho rodada 1
+- fiz: li ficha, ESTRUTURA-ENXUTA, playbooks 04 e 03, NÚCLEO, quadro, fios, decisões (até 03/12), CEREBRO, radar de 01/12, insights de 03/12, fila e coordenador; criei D-20261203-cria-1 (Escobar, P1), -2 (Turing, P2), -3 (Stark, P2); cancelei D-20261123-cria-2 e D-20261130-cria-1 por superação; entreguei em parte D-20261201-mercado_radar-de-concorrentes-1 (BANCO.md: licenciamento 2027 só RJ/ES, IPVA MG com fonte oficial SEF-MG de 29/12/2025; PR sem fonte, não inventei); escrevi conselho/rodadas/2026-12-03/cria-r1.md e atualizei a agenda.
+- aprendi: (1) o MinhaMoto volta ao pago em 03/12 com 5 criativos e BM nova; o texto deles não está no repo; (2) alcance de 28 dias +254% em 10 dias, mediana por post de feed +13%: o feed não carrega nada; (3) referência de teste de criativo pra app de assinatura: custo por trial depois de 10.000 impressões, pausar quem fica 20% acima da linha por 2 dias (RevenueCat, 03/07/2025); (4) a SEF-MG publicou o IPVA 2026 em 29/12/2025 (vale como padrão de "fim de dezembro", não como data de 2027); (5) a página oficial da Meta de diversificação não abriu (permissão).
+- recebi: nada novo do Léo além das decisões de 01/12 e 03/12.
+- pendente: Léo (trafego-2 "7 dias", 3 perguntas); Escobar (cria-1); Turing (cria-2, dados-1); Stark (cria-3 nova e a de 20/11); Cardone (aceite do K7).
+- sugestão pro main: guardar que o MinhaMoto volta ao tráfego em 03/12 com 5 criativos e que o CEREBRO ainda diz "PAUSADO desde 01/12" (fonte: decisoes.md 03/12 x CEREBRO.md linha de tráfego); também que o texto dos 5 criativos do relançamento só existe no Gerenciador.
+
+## Minha ambição (atualizada em 03/12/2026)
+- **Próximo degrau:** Diretor da Semana; entregar a ficha dos 5 com código e não deixar o K7 sem aceite.
+- **Conquista:** Criativo campeão (1 criativo 7 dias no custo-alvo, 10+ assinantes); a leitura de 05 a 07/12 é a primeira chance real, agora com código no link.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-12-03 · Cobrança do Shelby (ronda)
+- Cobrança 1: aceitar ou devolver D-20261130-cria-3 e D-20261130-cria-2. Correção de critério: "vence se 100% do melhor em teste iniciado" contradiz a régua de r2 (teste só pausa; escalar = teste→pago, coorte de 7 dias, 1ª leitura 09/12). D-20261203-cria-3 cancelada (duplicada). D-20261126-trafego-5 e D-20261127-trafego-2 canceladas por superação (entregas registradas, sem aceite).
+

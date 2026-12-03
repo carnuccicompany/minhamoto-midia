@@ -69,3 +69,9 @@
 - Entregue: D-20261126-mercado-1 (texto CG 160, aguarda Shelby e leitura de 03/12 antes de qualquer uso). Criada: D-20261201-cria-1 (Escobar, plano de leitura do 2º teste, 04/12 12h). D-20261130-master-3 redirecionada ao `mkt` (Cardone), não assumida: depende do carnucci-dados.
 - Aposta: landing com o modelo no título só vale se mais assinante pago por instalação, não só IC. Se o Escobar disser que a amostra não fecha, o teste espera.
 - Aguardando: Shelby (revisão da promessa); Escobar (cria-1); Davi (catálogo da build nas lojas); Léo (OK "7 dias/teste/grátis").
+
+## Atualização 03/12 (r1)
+- Fato novo: MinhaMoto volta ao tráfego em 03/12 (BM, conta e pixel novos, ABO 1-1-1, 5 criativos, julgados por custo por teste grátis); estava pausado de 01/12 (decisões 01/12 e 03/12). Corretores seguem sendo quem paga a meta de lucro (Protocolo de 02/12).
+- Iniciativa: "Segunda rodada nasce do vencedor" (1 variável no vencedor da leitura de 05 a 07/12; critério 100% do melhor em teste iniciado por instalação, Android e iOS separados). Retirei a promessa do par "preço no 1º segundo" (dependia da lista dos G).
+- Criadas: D-20261203-cria-1 (Escobar, P1 04/12 12h), -2 (Turing, P2 06/12), -3 (Stark, P2 06/12). Canceladas por superação: D-20261123-cria-2, D-20261130-cria-1. Entregue em parte: D-20261201-mercado_radar-de-concorrentes-1 (falta o Paraná).
+- Aguardando: Léo (trafego-2, "7 dias"; 3 perguntas da r1); Cardone (aceite do K7, mkt-2); Stark/Davi (cria-3 de 20/11); Escobar (cria-1 nova); Turing (dados-1, cria-2 nova).

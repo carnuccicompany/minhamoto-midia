@@ -10,7 +10,7 @@
   "pronto_quando": "As 3 perguntas da seção 'Perguntas pro Davi' da entrega anexadas ao pacote do Davi sem mudar o sentido, ou recusa com motivo; resposta registrada na entrega.",
   "prioridade": "P2",
   "prazo": "2026-11-27T18:00:00-03:00",
-  "status": "entregue",
+  "status": "cancelada",
   "criada_em": "2026-11-24T22:10:00-03:00",
   "fio": null,
   "entrega": {
@@ -28,7 +28,14 @@
       "quando": "2026-11-26T10:00:00-03:00",
       "quem": "master",
       "o_que": "entregue: itens 17 a 19 no pacote do Davi; aguarda resposta dele"
+    },
+    {
+      "quando": "2026-12-03T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 03/12: superada: itens 17 a 19 do pacote antigo; SDK e funil já estão no código (1.0.2/1.0.4)."
     }
   ],
-  "atualizada_em": "2026-11-26T10:00:00-03:00"
+  "atualizada_em": "2026-11-26T10:00:00-03:00",
+  "bloqueio": null,
+  "cancelada_motivo": "superada: itens 17 a 19 do pacote antigo; SDK e funil já estão no código (1.0.2/1.0.4)."
 }

@@ -87,3 +87,10 @@ Reuniões do Conselho até hoje: 20/11, 22/11, 23/11, 24/11 e 26/11 (5). Fio que
 - **F-006** executores: **FECHADO** (Shelby, 30/11). 27, 28 e 29/11 fecharam 4 de 4 e 30/11 foi cumprido; falhas de 18h só em 24 e 26/11 (Fogg, cria-3 aceita). Reabre se falhar de novo.
 - **F-002** modelo: estável (4 líderes; variante CG 160 depois da leitura de 03/12). Greco: o app só tem PT-BR e compra em BRL (Stark, código), o que muda o mapa da gringa.
 - **F-008** dia 1 landing → loja: no ar. **Correção do Shelby:** com teste de 7 dias com cartão, a 1ª leitura de 03/12 vê cadastro e teste iniciado; custo por assinante PAGO só a partir de 05/12 (D-20261130-master-1 e master-6).
+
+## Estado em 03/12 (7 reuniões; ronda do Shelby)
+- **F-001** medição: andou por fora do Davi (1.0.4 com funil PostHog; Stark mudou de posição). Falta dia 1 a 7 do teste (só RevenueCat) e a ponte de % (12 dias, minha). `D-20261120-dados-2` e `D-20261123-dados-2` canceladas por superação.
+- **F-002** modelo: estável; variante CG 160 espera volume do MinhaMoto.
+- **F-005** login Android: 7 reuniões; 5★ de 30/11 cita 1.0.4 (pista, não prova); falta o Léo/Davi confirmar a 1.0.4 em produção no Play (Pergunta 1 de 03/12).
+- **F-008** landing → loja: MinhaMoto religado em 03/12 (decisoes.md), BM/conta/pixel novos, ABO 1-1-1. Régua em duas camadas: teste só pausa (10.000 impressões); escalar exige teste→pago por coorte de 7 dias, 1ª leitura 09/12. Decisão 1 (iOS-only + "teste de 7 dias") pendente.
+- **Ambiente:** agendador sem acesso de leitura ao `carnucci-dados` (4ª noite). Não é decisão do Léo; falha de configuração da tarefa.

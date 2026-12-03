@@ -1,0 +1,26 @@
+{
+  "id": "D-20261203-produto-2",
+  "de": "produto",
+  "para": "produto:analista-do-paywall",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Página de decisão única pro Davi: P1, P2 e P3 do plano do teste de 7 dias + 2 eventos do dia 0",
+  "por_que": "Cancelamento de teste se concentra no dia 0 e 1 (RevenueCat 19/03/2026), e a lojas-2 achou espera sem limite em sessao.ts:41-49 que pode travar a edição de manutenção (avaliação 3★ iOS de 28/11: 'carrega infinitamente'). Sem pergunta pronta em sim/não o Davi não decide e o teste→pago segue sem leitura.",
+  "pronto_quando": "Página em agencia/produto/propostas/ com 5 itens sim/não (P3 data da cobrança, P2 primeira vitória, P1 aviso do dia 5, evento sessao_pronta_ms, evento edicao_manutencao_resultado), cada um com 1 variável, etapa, evento que mede e linha de base marcada como 'falta'; ordem de recomendação do Stark (evento e P3 antes, P2, depois P1); sem 'grátis' em texto público; lida contra D-20261130-master-7.md.",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-03T09:30:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T09:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou"
+    }
+  ]
+}

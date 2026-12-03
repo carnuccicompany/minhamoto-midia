@@ -4,7 +4,7 @@
   "copia": [
     "produto"
   ],
-  "status": "bloqueada",
+  "status": "cancelada",
   "criada_em": "2026-11-22T23:30:00-03:00",
   "entrega": {
     "arquivo": "agencia/conselho/rodadas/2026-11-22/master.md",
@@ -28,9 +28,15 @@
       "quando": "2026-11-22T23:55:00-03:00",
       "quem": "master",
       "o_que": "pergunta levada na pauta do Léo e do Davi de 22/11 como Decisão 1 (master.md); sem resposta registrada, a demanda fica bloqueada com a pergunta pronta. Fio F-001 atualizado."
+    },
+    {
+      "quando": "2026-12-03T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 03/12: superada: o SDK AppsFlyer está no código (1.0.2, 24/11) e a 1.0.4 traz funil PostHog (Stark, 03/12); não é mais pergunta ao Davi."
     }
   ],
-  "bloqueio": "lider",
+  "bloqueio": null,
   "pergunta_lider": "Davi, antes da build de 23/11: a build inclui (a) SDK AppsFlyer com o appsflyerID enviado ao RevenueCat, (b) os eventos onboarding_complete e paywall_view (e 'moto cadastrada', novo) e (c) o modelo da moto como propriedade do usuário? Sim/não por letra, e a data da build.",
-  "atualizada_em": "2026-11-22T23:55:00-03:00"
+  "atualizada_em": "2026-11-22T23:55:00-03:00",
+  "cancelada_motivo": "superada: o SDK AppsFlyer está no código (1.0.2, 24/11) e a 1.0.4 traz funil PostHog (Stark, 03/12); não é mais pergunta ao Davi."
 }

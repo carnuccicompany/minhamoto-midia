@@ -10,7 +10,7 @@
   "pronto_quando": "Resposta do Davi (sim/não + número da versão + dia) registrada em agencia/demandas/entregas/D-20261124-produto-3.md e avisada ao Bezos e ao Turing; ou registro de que a pergunta foi enviada, com data e hora, se o Davi não respondeu até o prazo.",
   "prioridade": "P1",
   "prazo": "2026-11-25T18:00:00-03:00",
-  "status": "bloqueada",
+  "status": "cancelada",
   "criada_em": "2026-11-24T21:30:00-03:00",
   "fio": "F-001",
   "entrega": {
@@ -28,9 +28,15 @@
       "quando": "2026-11-24T20:05:00-03:00",
       "quem": "master",
       "o_que": "somada ao pacote (item 16); vai ao Davi pelo QG hoje (D1 do master)"
+    },
+    {
+      "quando": "2026-12-03T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 03/12: superada: a build de 23/11 saiu há 10 dias; a pergunta viva é \"1.0.4 do Android no Play\" (D-20261130-produto-2 e Decisão do Conselho de 03/12)."
     }
   ],
-  "bloqueio": "lider",
+  "bloqueio": null,
   "pergunta_lider": "Davi: a build de 23/11 já está nas lojas? Sim/não, versão e dia.",
-  "atualizada_em": "2026-11-24T20:05:00-03:00"
+  "atualizada_em": "2026-11-24T20:05:00-03:00",
+  "cancelada_motivo": "superada: a build de 23/11 saiu há 10 dias; a pergunta viva é \"1.0.4 do Android no Play\" (D-20261130-produto-2 e Decisão do Conselho de 03/12)."
 }

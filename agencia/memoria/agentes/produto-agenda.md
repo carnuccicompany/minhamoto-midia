@@ -86,3 +86,9 @@
 - Entregue: D-20261130-lojas-2 (a investigar; H1 sessao.ts getSession sem limite; H3 randomUUID em iOS 15.0-15.3). Parcial: D-20261130-master-7 (itens 1 e 2; falta benchmark oficial e linha de base). produto-1: bloqueio registrado (carnucci-dados indisponível).
 - Repo do app: main d6daeb2 (1.0.2); branch viva origin/fix/codigo-amigo 305ad9cb (1.0.4, 02/12). Rodar `git fetch origin` antes.
 - Pendências: Davi (versão e iOS da 3★; OK dos eventos sessao_pronta_ms e edicao_manutencao_resultado; data da 1.0.4 no Play); master-7 completar até 05/12 18h; produto-1 com Dados até 04/12 12h.
+
+## Rodada 03/12 (Conselho, r1)
+- Iniciativa trocada: "Dia 0 que não trava" (eventos sessao_pronta_ms e edicao_manutencao_resultado + % de cancelamento dia 0/1). "Android entra" fica em vigia: avaliação do Play de 30/11 é da 1.0.4 e 5★ (n=1, não é prova). Mato se a falha de edição for rara e o dia 0 não mexer.
+- Fato: a 1.0.4 tem funil PostHog (paywall_visto, compra_concluida); falta teste_cancelado nos dias 1-7.
+- Benchmark (referência, não meta): RevenueCat 19/03/2026 e 28/09/2026, escrito em entregas/D-20261130-master-7.md item 3.
+- Criadas: D-20261203-produto-1 (Turing), -2 (Jobs), -3 (Bezos). Pendências: master-7 até 05/12 18h; trafego-3 vencida; Davi (dados-2, produto-3).

@@ -104,3 +104,10 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Entregue: D-20261201-cria-1 (plano de leitura do 2º teste). Bloqueada (lider): D-20261202-professor-3 (Detected offers; espero a tela do Léo).
 - Em curso: D-20261130-master-1 e D-20261130-master-6 (reprogramadas para o dia em que o MinhaMoto religar). Prioridade pelo Protocolo: Corretores; o 2º teste do MinhaMoto só roda com o OK e a religação.
 - Perguntas abertas pro Léo: religar MinhaMoto e quando; 2ª URL da landing; nomes LP-CG160-T1/LP-GEN-T0; Detected offers ligado ou não.
+
+## Atualização 03/12/2026 (r1)
+- Mudança de rota: decisoes.md de 03/12 religa o MinhaMoto (BM, conta e pixel novos, ABO, 5 criativos); tiro de vez o "pausado" da régua.
+- Criadas: D-20261203-trafego-1 (Turing, P1, StartTrial/compra no dataset novo), -2 (Turing, P2, placar 72 h em %), -3 (Shelby, P2, sim/não iOS-only).
+- Meta pessoal: 1º custo por teste iniciado em % do teto até 72 h depois da religação; só com placar ou privado. Sem isso, aviso.
+- Aposta: Android pausa se razão instalação→teste < 50% da do iOS em 72 h.
+- Perguntas pro Léo: iOS-only no dia 1; dataset novo recebe StartTrial; "7 dias" na copy.

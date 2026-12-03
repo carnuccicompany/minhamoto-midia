@@ -1,0 +1,44 @@
+{
+  "id": "D-20261203-cria-3",
+  "de": "cria",
+  "para": "produto",
+  "copia": [
+    "cria",
+    "mercado"
+  ],
+  "titulo": "Cronometrar o cadastro na 1.0.4: abrir o app até o plano do modelo na tela (passos e segundos), Android e iOS",
+  "por_que": "O radar de 01/12 achou 3 movimentos de concorrente no atrito do cadastro em ~15 dias (Drivvo 14.3 com scanner por foto, MotorManage 1.5.1 com onboarding novo, reclamação de modelo digitado no Drivvo; agencia/radar/2026-12-01.md). Meu ângulo 'escolha sua moto, o plano já vem pronto' só entra em anúncio se o cadastro for rápido de verdade. Meta do MinhaMoto: mais teste iniciado por instalação; cadastro lento mata o funil antes do paywall.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-cria-3.md com passos e segundos medidos (ou lidos do código com arquivo e linha) do primeiro toque até o plano do modelo, Android e iOS, para os 4 modelos líderes do catálogo; e um sim/não: a frase 'escolha sua moto na lista e o plano já vem pronto' é verdadeira na 1.0.4? Se precisar do Davi, status bloqueada com a pergunta pronta. Nada muda no app.",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T12:00:00-03:00",
+  "status": "cancelada",
+  "criada_em": "2026-12-03T14:00:00-03:00",
+  "fio": "F-002",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T14:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (Conselho r1 03/12)"
+    },
+    {
+      "quando": "2026-12-03T21:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceitou (Conselho r2 03/12): mesma leitura de código da D-20261203-cria-3; uma entrega vale as duas; não executo o app, o que não der pra provar vai como 'não visto'"
+    },
+    {
+      "quando": "2026-12-03T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 03/12: duplicada de D-20261203-mercado-1 (cadastro até o plano, Stark): o Stark não executa o app daqui, entrega uma leitura de código só, e a Disney usa a mercado-1. Cancelada pelo Shelby (ronda 03/12); a frase \"plano já vem pronto\" só sai se a mercado-1 provar."
+    },
+    {
+      "quando": "2026-12-03T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "sem nova entrega: a leitura de código está em agencia/demandas/entregas/D-20261203-mercado-1.md. Resposta ao sim/não: a frase 'escolha sua moto na lista e o plano já vem pronto' é NÃO na 1.0.4 como está escrita (o plano vem depois do km e da configuração); verdadeira: 'escolha a moto, diga o km, veja o plano'. Contagem por modelo líder: não visto."
+    }
+  ],
+  "atualizada_em": "2026-12-03T22:00:00-03:00",
+  "bloqueio": null,
+  "cancelada_motivo": "duplicada de D-20261203-mercado-1 (cadastro até o plano, Stark): o Stark não executa o app daqui, entrega uma leitura de código só, e a Disney usa a mercado-1. Cancelada pelo Shelby (ronda 03/12); a frase \"plano já vem pronto\" só sai se a mercado-1 provar."
+}

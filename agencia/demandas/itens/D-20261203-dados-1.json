@@ -1,0 +1,42 @@
+{
+ "id": "D-20261203-dados-1",
+ "de": "dados",
+ "para": "trafego",
+ "copia": [
+  "trafego",
+  "master"
+ ],
+ "titulo": "Reativação do MinhaMoto: dia e hora do 1º clique pago, código do criativo no link dos 5 anúncios e sim/não à regra de corte por custo por teste",
+ "por_que": "Decisão do Léo de 03/12: MinhaMoto volta ao tráfego (BM, conta e pixel novos, 5 criativos, julgar por custo por teste grátis). O teste dura 7 dias com cartão e só leio teste→pago no 8º dia (NUCLEO §1); sem a data do 1º clique pago não sei quando cada coorte fecha 7 dias. Os códigos g01–g10 da D-20261130-dados-1 são dos criativos antigos. Régua: RevenueCat State of Subscription Apps 2026, teste→pago mediana 25,5% (até 4 dias) e 37,4% (5 a 9 dias) (https://www.revenuecat.com/state-of-subscription-apps/); o teto é por pagante, então custo por teste ≤ taxa × teto. Meta em 0% (merito/metas.json).",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-dados-1.md com: (1) dia e hora (BRT) do 1º clique pago na conta nova e quantos conjuntos estão ligados (só a contagem, sem R$); (2) os 5 criativos (Se você não quer se piii, 3 coisas, Bento x Maurício, Curtos 1, Curtos 2) com o nome por partes e o mesmo código no link do OneLink, só nomes; (3) sim ou não: o corte do dia 1 usa 'custo por teste iniciado ≤ 25,5% do teto por pagante' (conta no dados-r1 de 03/12, item c); se não, a regra que vale e a fonte. Nada de verba nova sem OK do Léo.",
+ "prioridade": "P1",
+ "prazo": "2026-12-04T20:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-03T20:00:00-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261203-dados-1.md",
+  "resumo": "Regra 25,5%: SIM como régua, valendo só com o teto por pagante e piso de 10.000 impressões; 1º clique pago e códigos dos 5 sem dado (dependem do sim do Léo e da D-20261203-cria-1)."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-03T20:00:00-03:00",
+   "quem": "dados",
+   "o_que": "criou (Conselho r1 03/12)"
+  },
+  {
+   "quando": "2026-12-03T21:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceitei (Conselho r2). Itens 2 e 3 faço em proposta; item 1 (hora do 1º clique) só existe depois do sim do Léo, sem isso fica 'sem dado'. Regra de 25,5%: aceito como régua, ressalva na rodada 2."
+  },
+  {
+   "quando": "2026-12-03T22:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "entreguei parcial e bloqueei (lider): hora do 1º clique pago só existe depois do sim do Léo; itens 2 e 3 respondidos"
+  }
+ ],
+ "bloqueio": "lider",
+ "pergunta_lider": "Léo, sim ou não: pode ligar os 5 criativos do MinhaMoto (iOS-only, 1-1-1) depois que a ficha e o código no link estiverem prontos, e avisar o dia e a hora do 1º clique pago?",
+ "atualizada_em": "2026-12-03T22:00:00-03:00"
+}

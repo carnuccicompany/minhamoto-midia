@@ -11,7 +11,7 @@
   "pronto_quando": "Tabela em agencia/demandas/entregas/D-20261126-lojas-2.md: linha por anúncio (A1, B1), colunas: promessa em até 6 palavras | print 1, 2 ou 3 que a repete ou 'não repete' | se a tela existe na build (sim, não ou a conferir) | risco de regra (sem preço nos assets da App Store, Apple 2.3.14; sem grátis, teste, X dias). Nada vai à loja; só texto e apontamento.",
   "prioridade": "P3",
   "prazo": "2026-12-03T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-26T20:30:00-03:00",
   "fio": "F-004",
   "entrega": {
@@ -34,6 +34,11 @@
       "quando": "2026-11-30T21:30-03:00",
       "quem": "cria",
       "o_que": "Walt Disney entregou a tabela (coluna de risco atualizada pela regra de 30/11)"
+    },
+    {
+      "quando": "2026-12-03T20:45:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceitei: tabela A1/B1 x prints com as 4 colunas pedidas; a ordem de prints proposta vai pro Léo junto com a arte"
     }
   ],
   "atualizada_em": "2026-11-30T21:30-03:00"

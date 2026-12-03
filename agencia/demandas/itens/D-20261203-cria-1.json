@@ -1,0 +1,42 @@
+{
+ "id": "D-20261203-cria-1",
+ "de": "cria",
+ "para": "trafego",
+ "copia": [
+  "master",
+  "dados"
+ ],
+ "titulo": "Ficha dos 5 criativos do relançamento do MinhaMoto (BM nova, 03/12): 1ª frase, ângulo, formato, duração e código no link",
+ "por_que": "A decisão de 03/12 sobe o MinhaMoto com 5 criativos (ABO 1-1-1) julgados por custo por teste iniciado. O texto deles não está no repositório e, na rodada de 30/11, a lista dos G01 a G10 ficou 'só no Gerenciador' (D-20261130-cria-1) e travou o ranking (D-20261130-cria-2 saiu 'sem dado: falta código no link'). Sem código por criativo no link, a leitura de 05/12 repete o erro: dá pra ver o conjunto, não qual criativo trouxe o teste.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-cria-1.md com uma linha por criativo no ar: código (padrão de nome por partes, origem D-20261130-dados-1), ângulo, 1ª frase falada ou escrita, formato, duração, plataforma e utm_content. Sem R$, sem número absoluto, sem link de conta. Se o texto só existir no Gerenciador, diz qual e levanta a pergunta pronta pro Léo. Nada é criado, editado ou pausado.",
+ "prioridade": "P1",
+ "prazo": "2026-12-04T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-03T14:00:00-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261203-cria-1.md",
+  "resumo": "Molde da ficha dos 5 criativos com código por partes e utm_content; ângulo, 1ª frase, formato, duração e plataforma sem dado (só no Gerenciador). Não inventei texto."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-03T14:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (Conselho r1 03/12)"
+  },
+  {
+   "quando": "2026-12-03T21:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceitei (Conselho r2). A ficha sai se os 5 nomes e a 1ª frase estiverem no Drive; se só existirem no Gerenciador, entrego com a pergunta pronta pro Léo. Não invento texto."
+  },
+  {
+   "quando": "2026-12-03T22:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "bloqueei (lider): texto dos 5 só existe no Gerenciador; entreguei molde e pergunta pro Léo"
+  }
+ ],
+ "bloqueio": "lider",
+ "pergunta_lider": "Léo, sim ou não: você cola ou deixa no Drive a lista dos 5 anúncios como estão no Gerenciador novo (nome, 1ª frase, formato, duração, plataforma, utm_content) e autoriza aplicar o código por partes no link só dos anúncios novos antes de ligar?",
+ "atualizada_em": "2026-12-03T22:00:00-03:00"
+}

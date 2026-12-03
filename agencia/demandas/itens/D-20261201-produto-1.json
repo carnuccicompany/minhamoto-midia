@@ -12,10 +12,13 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) o PostHog está acessível pelo carnucci-dados, sim ou não; (2) se sim, % de sessões com conexao_falhou por motivo (prova_recusada, sem_rede, sem_resposta, status_http) em Android e iOS, só em %; (3) se não, o que falta ligar. Se a 1.0.4 do Android ainda não estiver no Play, dizer \"aguardando\" e a data que o Davi informar.",
   "prioridade": "P2",
   "prazo": "2026-12-04T12:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-01T09:45:00-03:00",
   "fio": "F-008",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261201-produto-1.md",
+    "resumo": "Entrego 'aguardando' honesto: sem data da 1.0.4 e sem acesso ao PostHog/carnucci-dados; molde pronto."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -27,7 +30,12 @@
       "quando": "2026-12-03T08:52:00-03:00",
       "quem": "produto",
       "o_que": "bloqueio honesto: carnucci-dados/PostHog indisponíveis nesta rodada, então não li % nenhuma. Fato do código (origin/fix/codigo-amigo 305ad9cb, 1.0.4): `conexao_falhou` existe (src/lib/diagnostico-conexao.ts, funil.ts) e vai ao PostHog (UE) só no app instalado e com VITE_POSTHOG_KEY; se o PostHog está ligado ao carnucci-dados não dá pra saber pelo código. Segue aberta pra Dados; falta o Davi informar a data da 1.0.4 no Play"
+    },
+    {
+      "quando": "2026-12-03T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entreguei 'aguardando' (sem número); molde por motivo e plataforma; pergunta ao Davi (data da 1.0.4) e ao Léo (leitura/print)"
     }
   ],
-  "atualizada_em": "2026-12-03T08:52:00-03:00"
+  "atualizada_em": "2026-12-03T21:00:00-03:00"
 }

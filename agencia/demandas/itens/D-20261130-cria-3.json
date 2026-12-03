@@ -1,40 +1,50 @@
 {
- "id": "D-20261130-cria-3",
- "de": "cria",
- "status": "entregue",
- "criada_em": "2026-11-30T20:00:00-03:00",
- "fio": "F-008",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261130-cria-3.md",
-  "resumo": "10 frases literais (7 nossas, 3 do Drivvo em inglês) com fonte, data, força e situação. Hábito e empurrão com gatilho: zero achados; 5 de 5 1★ do Play são falha de entrada."
- },
- "cobrancas": 0,
- "para": "mercado",
- "copia": [
-  "cria",
-  "mercado"
- ],
- "titulo": "Até 10 frases exatas de motoqueiro (avaliações e comentários) com a força de cada uma: empurrão, puxão, ansiedade ou hábito",
- "por_que": "A aula JTBD de 30/11 (areas/mercado/aulas/2026-11-30-jtbd-do-motoqueiro-com-avaliacoes.md) diz que anúncio que só fala de puxão perde pra quem derruba a ansiedade. O app cobra com cartão no teste de 7 dias (Léo, 30/11; antes aqui estava 'pago direto', superado), e nenhum gancho meu usa a palavra real do usuário. Hoje os ganchos saem de hipótese; frase exata vira gancho testável sem inventar dado.",
- "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-cria-3.md com até 10 frases literais (nossas avaliações, comentários e avaliações públicas de concorrente), cada uma com fonte e data, etiqueta da força e a situação (quando acontece). Sem dado pessoal. Se existirem menos de 10, diga quantas e onde procurou.",
- "prioridade": "P2",
- "prazo": "2026-12-02T18:00:00-03:00",
- "historico": [
-  {
-   "quando": "2026-11-30T20:00:00-03:00",
-   "quem": "cria",
-   "o_que": "criou (Conselho r1 30/11)"
+  "id": "D-20261130-cria-3",
+  "de": "cria",
+  "status": "aceita",
+  "criada_em": "2026-11-30T20:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-cria-3.md",
+    "resumo": "10 frases literais (7 nossas, 3 do Drivvo em inglês) com fonte, data, força e situação. Hábito e empurrão com gatilho: zero achados; 5 de 5 1★ do Play são falha de entrada."
   },
-  {
-   "quando": "2026-11-30T19:40:00-03:00",
-   "quem": "master",
-   "o_que": "texto 'pago direto' corrigido (teste de 7 dias, Léo 30/11)"
-  },
-  {
-   "quando": "2026-12-02T10:00:00-03:00",
-   "quem": "mercado",
-   "o_que": "aceita e entregue: 10 frases com força e situação; hábito = 0 achado; Biblioteca/vitrine BR e API da Apple não abriram"
-  }
- ],
- "atualizada_em": "2026-12-02T10:00:00-03:00"
+  "cobrancas": 1,
+  "para": "mercado",
+  "copia": [
+    "cria",
+    "mercado"
+  ],
+  "titulo": "Até 10 frases exatas de motoqueiro (avaliações e comentários) com a força de cada uma: empurrão, puxão, ansiedade ou hábito",
+  "por_que": "A aula JTBD de 30/11 (areas/mercado/aulas/2026-11-30-jtbd-do-motoqueiro-com-avaliacoes.md) diz que anúncio que só fala de puxão perde pra quem derruba a ansiedade. O app cobra com cartão no teste de 7 dias (Léo, 30/11; antes aqui estava 'pago direto', superado), e nenhum gancho meu usa a palavra real do usuário. Hoje os ganchos saem de hipótese; frase exata vira gancho testável sem inventar dado.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-cria-3.md com até 10 frases literais (nossas avaliações, comentários e avaliações públicas de concorrente), cada uma com fonte e data, etiqueta da força e a situação (quando acontece). Sem dado pessoal. Se existirem menos de 10, diga quantas e onde procurou.",
+  "prioridade": "P2",
+  "prazo": "2026-12-02T18:00:00-03:00",
+  "historico": [
+    {
+      "quando": "2026-11-30T20:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (Conselho r1 30/11)"
+    },
+    {
+      "quando": "2026-11-30T19:40:00-03:00",
+      "quem": "master",
+      "o_que": "texto 'pago direto' corrigido (teste de 7 dias, Léo 30/11)"
+    },
+    {
+      "quando": "2026-12-02T10:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita e entregue: 10 frases com força e situação; hábito = 0 achado; Biblioteca/vitrine BR e API da Apple não abriram"
+    },
+    {
+      "quando": "2026-12-03T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "cobrança 1 (Shelby, ronda 03/12): conferência passou de 24 h. Disney: aceitar ou devolver as 10 frases (entregue 02/12 10h)."
+    },
+    {
+      "quando": "2026-12-03T20:10:00-03:00",
+      "quem": "cria",
+      "o_que": "aceita: pronto_quando cumprido. Até 10 frases literais, cada uma com fonte, data, força e situação, sem dado pessoal (nomes retirados). Conferi contra dados/avaliacoes (respostas.json e ultimas.json): as 17 avaliações existem (10 Play, 7 App Store), os textos das frases 1 a 8 batem letra por letra, 5 de 5 1★ do Play são falha de entrada, e as frases 9 e 10 batem com o radar de 24/11 (Drivvo, em inglês, nota não confirmada, declarado). Ressalvas pra eu não usar errado: frase 2 está como 5★ na coleta (ultimas.json, id 726a), mas respostas.json guarda o mesmo texto com 4★ (id 7127), tratar a nota como 4 a 5★; data da frase 8 é aproximada (~20/11) e a da frase 5 (09/11) não consta nos arquivos que li; 'hábito' e 'empurrão com gatilho' = zero, dito com honestidade. Uso: fonte de linguagem, não depoimento em anúncio (precisa do OK do Léo); tráfego do MinhaMoto só com a reativação de 03/12."
+    }
+  ],
+  "atualizada_em": "2026-12-03T20:10:00-03:00"
 }

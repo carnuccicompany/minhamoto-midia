@@ -1,0 +1,26 @@
+{
+  "id": "D-20261203-mercado-5",
+  "de": "mercado",
+  "para": "mercado:decifradora-de-sinais",
+  "copia": [
+    "mercado"
+  ],
+  "titulo": "Frota circulante de motos em Portugal e documentos obrigatórios (matrícula, imposto, inspeção) com fonte oficial",
+  "por_que": "O mapa recomenda Portugal primeiro, mas só tem vendas novas, não a frota que precisaria do app, nem os documentos de moto lá (o app hoje cobre Renavam, IPVA, licenciamento). Sem isso a lista de mudanças no app fica incompleta.",
+  "pronto_quando": "Em arquivo em entregas/: frota de motociclos em circulação em Portugal (instituto oficial ou ACAP, link e data) ou \"sem dado\"; e, de fonte oficial portuguesa (IMT, Portal das Finanças, Autoridade Tributária), quais documentos e prazos valem pra moto (inspeção periódica, imposto de circulação), com link. Texto que não abrir: \"não abriu\".",
+  "prioridade": "P3",
+  "prazo": "2026-12-10T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-03T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T20:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (mapa da gringa 03/12)"
+    }
+  ],
+  "atualizada_em": "2026-12-03T20:00:00-03:00"
+}

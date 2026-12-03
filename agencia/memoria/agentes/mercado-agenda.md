@@ -77,3 +77,11 @@
 ## Atualização 03/12/2026 (Sun Tzu)
 - D-20261201-mercado_radar-de-concorrentes-2 (MotorManage em PT-BR e preço da tela de compra) bloqueada: só se vê com app instalado. Pergunta sim/não ao Léo (3 prints). Até lá, mapa gringo diz "pt-BR citado nas notas da loja, não confirmado".
 - Próxima: radar de 08/12; fechamento Fenabrave de nov.
+
+## Atualização 03/12/2026 (rodada 1)
+- Iniciativa nova que escolhi: **corrida do cadastro rápido**. Drivvo (scanner por foto), MotorManage (onboarding novo, scan de comprovante) e nós disputamos "vou perder tempo digitando". Demandas: D-20261203-mercado-1 (Stark, toques/campos até o plano, código, P2 06/12), -2 (Sun Tzu, Fenabrave oficial de novembro e Lei 12.009, radar de 08/12), -3 (Friedman, linha do tempo de 60 dias dos 4 concorrentes, 10/12).
+- Fato novo: motos jan-nov/2026 +8,7% sobre jan-nov/2025 (conta minha, Autoinforme 03/12 e Motor Agora 30/12/2025, secundárias). Portugal jan-out +14,8%, outubro -12,5% (Motociclismo/ACAP 18/11).
+- Hoje vence a D-20261126-master-2 (gringa, 20h): escrever a página com Portugal primeiro só como pesquisa, MotorManage PT-BR "citado, não confirmado".
+- Aceitas: D-20261130-mercado-1 e -3.
+- Prova de que errei: nosso cadastro ter mais toques/campos que os concorrentes, ou a contagem de versões não mostrar movimento deles no cadastro.
+- Pendente: Biblioteca de Anúncios (Léo), prints do MotorManage, pergunta C do Davi (modelo no evento), leitura de F-008 em 05/12.

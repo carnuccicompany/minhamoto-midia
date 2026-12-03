@@ -22,6 +22,9 @@ Shelby (resultado da semana) e o Léo.
 Nada vai ao ar, nenhum real é gasto e nenhuma campanha é mexida sem OK do Léo ou do Davi.
 
 
+## Regra de 03/12 (erro vira regra, decisoes.md)
+O checkout dos Corretores caiu porque um plano de ferramenta venceu e o aviso por e-mail ficou sem ler. Antes de pedir pra ligar qualquer campanha dos Corretores, o diretor confirma que o checkout foi testado de ponta a ponta (cada link abre, produto e preço certos, Pix gerando; quem testa é o Léo ou a Ana Paula, o agente deixa o roteiro pronto). Vencimento de toda ferramenta que segura venda fica no calendário da D-20261203-dados-2 (aviso 7 dias antes). (Shelby, ronda de 03/12)
+
 ## Lapidado com o Léo em 20/11/2026
 - **Plataforma de venda dos infoprodutos:** Kavoo (como o Léo escreveu; confirmar o nome exato e se tem API de vendas).
 - **Prioridades agora:** (1) revisar as campanhas dos Corretores (ler o que roda na Meta e propor melhorias); (2) rastreamento dos Corretores (pixel, UTM, venda por campanha); (3) novo infoproduto (pesquisa de demanda e ideia do próximo).

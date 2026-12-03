@@ -183,3 +183,17 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": régua do 2º teste escrita antes do gasto, com o aviso de que o pago só fecha no dia 15 e de que IC alto pode ser clique barato.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-03 · Rodada do Conselho (r1)
+- fiz: agencia/conselho/rodadas/2026-12-03/trafego-r1.md; criei D-20261203-trafego-1 (Turing), -2 (Turing), -3 (Shelby); agenda atualizada.
+- aprendi: decisoes.md de 03/12 religou o MinhaMoto com pixel novo; o mapeamento StartTrial era do pixel antigo, então vira portão. Alcance 28d +34% de 30/11 a 03/12. WebFetch das docs da Meta negado de novo (só link, marcado como não aberto). Regra: conferir decisoes.md do dia antes de escrever "pausado".
+- pendente: sem número de campanha (12ª rodada); ponte de % ausente; Play 1.0.4; 3 perguntas pro Léo.
+
+## Minha ambição (atualizada em 03/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": Android/login e dataset novo apontados antes da verba.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-03 · Correção do Shelby (ronda)
+- D-20261203-trafego-3: o por_que dizia "não corrigido no Play"; a fonte (Stark) é "não provado". Texto corrigido. A Decisão 1 do Conselho de 03/12 leva iOS-only + "teste de 7 dias" ao Léo. Cancelei por superação a D-20261126-trafego-5 e D-20261127-trafego-2 (F-004 fechado), que eram suas como requisitante.
+

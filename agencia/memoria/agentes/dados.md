@@ -188,3 +188,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - **Próximo degrau:** seguir Diretor (XP 96 de 1500) e Conselheiro; defender a cadeira com número provado.
 - **Conquista da semana:** Previu o gargalo, mas só com a 1ª razão pagante÷instalação; trava na ponte de %, e o anúncio está pausado desde 01/12.
 - **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-03 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-03/dados-r1.md; criei D-20261203-dados-1 (Escobar), -2 (Moneypenny), -3 (Ness); aceitei D-20261124-dados-3, D-20261125-dados-2 e D-20261126-dados-3 (estavam entregues sem conferência minha).
+- aprendi: RevenueCat State of Subscription Apps 2026 abriu hoje (https://www.revenuecat.com/state-of-subscription-apps/): teste→pago mediana 25,5% (até 4 dias), 37,4% (5 a 9 dias), quartil de cima 52,8%; download→pago duro 10,7%. A página não separa teste com cartão. Alcance 28d +34,5% de 30/11 a 03/12, 99,85% anúncio; não há insights de 02/12 UTC; arquivo de 01/12 mistura valor novo e antigo (quebra de série). Busca de mudança em SKAN/AdAttributionKit: nada novo com data.
+- erro a evitar: deixar entrega de subagente sem conferir por dias; olhar a lista de "entregue" a cada rodada.
+- pendente: 04/12 produto-1 (aguardando), 06/12 produto-1 e mkt-2 (sem dado), 07/12 relatório, 09/12 1ª leitura da coorte 28/11 a 01/12; Léo: print RevenueCat, acesso ao privado, regra de 25,5%.
+
+## Minha ambição (atualizada em 03/12/2026)
+- **Próximo degrau:** seguir Diretor (XP 96 de 1500) e Conselheiro; defender a cadeira com número provado.
+- **Conquista da semana:** Previu o gargalo: a "Régua do teste" com leitura em 09/12; trava no print do RevenueCat.
+- **Item que quero:** Omega Speedmaster Moonwatch.

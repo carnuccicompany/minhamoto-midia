@@ -87,3 +87,10 @@
 - master-2 (r2) entregue; Shelby confere em até 24 h (04/12).
 - 03/12: teste de 26/11 completa 7 dias; 04/12 o de 27/11; 05/12 o de 28/11. Quando houver print do RevenueCat, preencher a coluna data de início.
 - Seguem: ponte de % (resumo-pct.json) e acesso ao carnucci-dados; Spedy com o Léo (dados-2/029).
+
+## 2026-12-03 (rodada 1 do Conselho)
+- Iniciativa nova: "Régua do teste" (custo por teste ≤ taxa teste→pago × teto por pagante). RevenueCat 2026: mediana 25,5% (até 4 dias), 37,4% (5 a 9 dias), quartil de cima 52,8%. Regra conservadora proposta: 25,5% do teto. 1ª leitura real 09/12 na coorte de anúncio 28/11 a 01/12 ("x de n"). Precisa: dia do 1º clique pago da reativação, print do RevenueCat ou acesso ao privado.
+- Criadas: D-20261203-dados-1 (Escobar, P1 04/12 20h), -2 (Moneypenny, vencimento de ferramentas, P1 04/12 20h), -3 (Ness, dia sem arquivo de insights, P2 06/12 20h). Aceitas hoje: D-20261124-dados-3, D-20261125-dados-2, D-20261126-dados-3.
+- Devo: D-20261201-produto-1 (04/12 12h, aguardando 1.0.4/PostHog), D-20261203-produto-1 e -mkt-2 (06/12 12h, sem acesso entrego "sem dado + quem libera"), relatório de 07/12 (Hemingway, D-20261130-dados-3).
+- Fato: não há insights com data UTC 02/12 (29 h sem coleta); arquivo de 01/12 com alcance da conta revisado e corte por formato antigo (quebra de série).
+- Perguntas ao Léo: print RevenueCat 28/11 a 03/12; acesso de leitura ao carnucci-dados; regra de corte em 25,5% do teto.

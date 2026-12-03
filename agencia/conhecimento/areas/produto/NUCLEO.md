@@ -36,7 +36,7 @@ Para: Tony Stark e Steve Jobs. Reescrito em 27/11/2026 pelo professor-chefe, no 
 - 30/09 Google: verificação de desenvolvedor no Brasil. Conferir no Play Console se o app está registrado.
 - 29/09 Google Play: carência dinâmica e mensagem de pagamento recusado. Proposta pro Davi no Android.
 
-## 5. Paywall pago direto: regras da aula de 27/11
+## 5. Paywall (hoje com teste de 7 dias com cartão, Léo 30/11; a aula de 27/11 foi escrita como "pago direto": o checklist vale, o item "zero grátis/teste/dias" vale só pra anúncio, post e vídeo até o Léo liberar)
 1. **Checklist da tela que cobra:** nome e duração do plano · o que libera · valor cobrado em destaque e localizado · renovação automática e como cancelar · restaurar compras · Termos e Privacidade · sair visível · zero "grátis/teste/dias/vitalício".
 2. **Dentro da tela que cobra, duração e renovação ficam** ("mensal", "/mês"): Apple 3.1.2 e Google exigem. O "nunca por mês" é pra anúncio, post e vídeo (exceção levada ao Léo pra registrar).
 3. **Valor cobrado é o preço mais destacado;** equivalente mensal e economia menores e abaixo.

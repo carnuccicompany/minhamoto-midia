@@ -37,3 +37,8 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - Léo/Davi: a versão 1.0.3 existe no Play e a 1.0.2 no iOS? Que data e build de quem? (o repositório do app termina na 1.0.2; D-20261130-produto-2) (Stark, Bezos, Turing)
 - Léo, Corretores: a garantia de 30 dias é reembolso total pela Kavoo, e a Kavoo avisa a UTMify? Sim/não (Cardone; já perguntado em 24 e 26/11)
 - Léo: o Events Manager do pixel novo mostra "Compra" e "Teste iniciado"? Print ou sim/não (Turing)
+
+## Aprovadas pelo Shelby, Conselho 03/12/2026
+- Léo/Davi: a 1.0.4 do Android está em produção no Play para todos, e desde que dia? Sim/não + data (Stark, Escobar, Bezos, Turing; fecha D-20261130-produto-2, trafego-3, lojas-1)
+- Léo, Corretores: o Essencial entrega só o Mapa? O contador "encerra hoje" é prazo real ou reinicia? O "De R$133,40" do Completo já foi preço cobrado? Print dos planos de hoje ajuda (Cardone)
+- Léo: print do Events Manager do dataset novo (recebe "Iniciar período de teste"?) e a 1ª frase dos 5 anúncios do relançamento (Escobar, Turing, Disney; D-20261203-trafego-1 e cria-1)

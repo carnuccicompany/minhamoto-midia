@@ -16,7 +16,7 @@ O número do produto é % instalação > pagante. No código lido (17/11) o plan
 | 4 | Diagnóstico (briefing de 4 telas) | Configuração (igual ao 3 de hoje) |
 | 5 | Tour | Diagnóstico e tour (iguais) |
 | 6 | "Esse é o MinhaMoto" | igual |
-| 7 | Paywall pago direto | igual, intocado |
+| 7 | Paywall (teste de 7 dias com cartão, como já é) | igual, intocado |
 
 Tela nova, em texto: título "Plano da sua {moto}", destaque "Próxima revisão" com o item do manual e o km, mais 2 itens, nota "Sem pedir km agora", botão Continuar. Todo "X" é dado que o app já calcula para o briefing; nada inventado.
 

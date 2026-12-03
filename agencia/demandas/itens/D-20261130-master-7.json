@@ -1,36 +1,41 @@
 {
- "id": "D-20261130-master-7",
- "de": "master",
- "para": "produto",
- "copia": [
-  "master",
-  "dados",
-  "cria"
- ],
- "titulo": "Plano do teste de 7 dias: do dia 0 ao dia 7 e o que protege a conversão teste → pago (só proposta pro Davi)",
- "por_que": "O gargalo mudou: o app cobra no cartão ao fim de 7 dias, então a venda se decide entre o teste iniciado e o dia 7. Hoje ninguém no repositório descreve essa jornada nem o que o app faz nos dias 1 a 7 (lembrete, push, e-mail de fim de teste). Benchmarks de RevenueCat/Adapty tratam teste→pago como a etapa mais sensível de apps com teste.",
- "pronto_quando": "Em agencia/demandas/entregas/D-20261130-master-7.md até 05/12 18h: (1) o que o app e as lojas fazem hoje nos dias 0, 1, 3, 5, 6 e 7 do teste (lido no código, arquivo:linha; sem inventar o que não achar); (2) 3 propostas de sim/não pro Davi, cada uma com 1 variável e a métrica antes (ex.: lembrete no dia 5), sem a palavra 'grátis' em texto público; (3) o benchmark teste→pago por categoria com fonte oficial e data, marcado como referência e não como meta. Só proposta, nada mexe no app.",
- "prioridade": "P2",
- "prazo": "2026-12-05T18:00:00-03:00",
- "status": "em_andamento",
- "criada_em": "2026-11-30T19:45:00-03:00",
- "fio": null,
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261130-master-7.md",
-  "resumo": "Parcial: jornada dia 0 a 7 lida no código (nenhum aviso de teste nos dias 1 a 7) e 3 propostas sim/não pro Davi (P3 data da 1ª cobrança no Perfil, P1 aviso no dia 5, P2 primeira vitória). Falta o item 3 (benchmark oficial) e a linha de base (repo privado indisponível)."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-11-30T19:45:00-03:00",
-   "quem": "master",
-   "o_que": "criou (ronda 30/11, demanda estratégica)"
+  "id": "D-20261130-master-7",
+  "de": "master",
+  "para": "produto",
+  "copia": [
+    "master",
+    "dados",
+    "cria"
+  ],
+  "titulo": "Plano do teste de 7 dias: do dia 0 ao dia 7 e o que protege a conversão teste → pago (só proposta pro Davi)",
+  "por_que": "O gargalo mudou: o app cobra no cartão ao fim de 7 dias, então a venda se decide entre o teste iniciado e o dia 7. Hoje ninguém no repositório descreve essa jornada nem o que o app faz nos dias 1 a 7 (lembrete, push, e-mail de fim de teste). Benchmarks de RevenueCat/Adapty tratam teste→pago como a etapa mais sensível de apps com teste.",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261130-master-7.md até 05/12 18h: (1) o que o app e as lojas fazem hoje nos dias 0, 1, 3, 5, 6 e 7 do teste (lido no código, arquivo:linha; sem inventar o que não achar); (2) 3 propostas de sim/não pro Davi, cada uma com 1 variável e a métrica antes (ex.: lembrete no dia 5), sem a palavra 'grátis' em texto público; (3) o benchmark teste→pago por categoria com fonte oficial e data, marcado como referência e não como meta. Só proposta, nada mexe no app.",
+  "prioridade": "P2",
+  "prazo": "2026-12-05T18:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-11-30T19:45:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-master-7.md",
+    "resumo": "Os 3 itens do pronto_quando estão no arquivo: (1) jornada dos dias 0 a 7 lida no código (nenhum aviso de teste nos dias 1 a 7), (2) 3 propostas sim/não pro Davi (P3 data da 1ª cobrança no Perfil, P1 aviso no dia 5, P2 primeira vitória), (3) benchmark oficial da RevenueCat marcado como referência. Fora do pronto_quando e ainda sem dado: linha de base própria (RevenueCat/carnucci-dados fora do ar para mim), pedida à Dados na D-20261203-produto-1."
   },
-  {
-   "quando": "2026-12-03T08:50:00-03:00",
-   "quem": "produto",
-   "o_que": "aceita e entrega parcial (itens 1 e 2); item 3 e linha de base pendentes, sem inventar número; prazo 05/12 mantido"
-  }
- ],
- "atualizada_em": "2026-12-03T08:50:00-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T19:45:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda 30/11, demanda estratégica)"
+    },
+    {
+      "quando": "2026-12-03T08:50:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita e entrega parcial (itens 1 e 2); item 3 e linha de base pendentes, sem inventar número; prazo 05/12 mantido"
+    },
+    {
+      "quando": "2026-12-03T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregue (Conselho r2 03/12): itens 1 a 3 completos; código relido: a branch fix/codigo-amigo segue em 305ad9cb, sem mudança na jornada; linha de base própria depende da Dados (produto-1), sem número inventado"
+    }
+  ],
+  "atualizada_em": "2026-12-03T22:00:00-03:00"
 }

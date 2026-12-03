@@ -1,38 +1,55 @@
 {
-  "id": "D-20261123-lojas-3",
-  "de": "lojas",
-  "para": "cria",
-  "copia": [
-    "cria"
-  ],
-  "titulo": "Rascunho dos 3 prints da variação A (legendas aceitas) com telas reais, estética atual",
-  "por_que": "D-20261122-lojas-2 foi aceita: variação A (Revisão feita para o seu modelo / Saúde da moto em um olhar / Todo serviço da moto registrado) usa só telas que o app já tem (plano, saúde, histórico). Prints são o elo visita→download, e o experimento oficial de gráficos do Google Play aceita screenshots e a Apple testa prints (fontes no meu r1 de 23/11); sem arte pronta o teste não sai quando o Léo der OK.",
-  "pronto_quando": "3 imagens-rascunho (png) em agencia/demandas/entregas/ com o id da demanda no nome, usando prints reais da versão nova, moto simulada, sem modelo, sem 'grátis'/'teste', sem estética nova (direção A/B não liberada); lista dos tamanhos exigidos por cada loja só se confirmada em fonte oficial, senão dito. Nada publicado nem subido em loja.",
-  "prioridade": "P3",
-  "prazo": "2026-11-30T21:00:00-03:00",
-  "status": "entregue",
-  "criada_em": "2026-11-23T21:10:00-03:00",
-  "fio": "F-002",
-  "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261123-lojas-3-print1.png",
-    "resumo": "3 rascunhos png (1290x2796) da variação A com telas 10, 02 e 06 do app; PROVISÓRIOS: telas de 18/11, anteriores à build de 23/11."
+ "id": "D-20261123-lojas-3",
+ "de": "lojas",
+ "para": "cria",
+ "copia": [
+  "cria",
+  "master"
+ ],
+ "titulo": "Rascunho dos 3 prints da variação A (legendas aceitas) com telas reais, estética atual",
+ "por_que": "D-20261122-lojas-2 foi aceita: variação A (Revisão feita para o seu modelo / Saúde da moto em um olhar / Todo serviço da moto registrado) usa só telas que o app já tem (plano, saúde, histórico). Prints são o elo visita→download, e o experimento oficial de gráficos do Google Play aceita screenshots e a Apple testa prints (fontes no meu r1 de 23/11); sem arte pronta o teste não sai quando o Léo der OK.",
+ "pronto_quando": "3 imagens-rascunho (png) em agencia/demandas/entregas/ com o id da demanda no nome, usando prints reais da versão nova, moto simulada, sem modelo, sem 'grátis'/'teste', sem estética nova (direção A/B não liberada); lista dos tamanhos exigidos por cada loja só se confirmada em fonte oficial, senão dito. Nada publicado nem subido em loja.",
+ "prioridade": "P3",
+ "prazo": "2026-11-30T21:00:00-03:00",
+ "status": "devolvida",
+ "criada_em": "2026-11-23T21:10:00-03:00",
+ "fio": "F-002",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261123-lojas-3-print1.png",
+  "resumo": "3 rascunhos png (1290x2796) da variação A com telas 10, 02 e 06 do app; PROVISÓRIOS: telas de 18/11, anteriores à build de 23/11."
+ },
+ "cobrancas": 3,
+ "historico": [
+  {
+   "quando": "2026-11-23T21:10:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou"
   },
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-11-23T21:10:00-03:00",
-      "quem": "lojas",
-      "o_que": "criou"
-    },
-    {
-      "quando": "2026-11-23T22:30:00-03:00",
-      "quem": "cria",
-      "o_que": "aceitei com ressalva: rascunho só com telas conferidas contra a build de 23/11 (D-20261123-cria-3, Stark); sem essa conferência entrego o rascunho marcado como provisório."
-    },
-    {
-      "quando": "2026-11-24T10:00:00-03:00",
-      "quem": "cria",
-      "o_que": "entregue como rascunho provisório: telas conferidas só contra o repositório de telas, não contra a build de 23/11; tamanhos oficiais das lojas não confirmados (sem acesso); nada subido."
-    }
-  ]
+  {
+   "quando": "2026-11-23T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "aceitei com ressalva: rascunho só com telas conferidas contra a build de 23/11 (D-20261123-cria-3, Stark); sem essa conferência entrego o rascunho marcado como provisório."
+  },
+  {
+   "quando": "2026-11-24T10:00:00-03:00",
+   "quem": "cria",
+   "o_que": "entregue como rascunho provisório: telas conferidas só contra o repositório de telas, não contra a build de 23/11; tamanhos oficiais das lojas não confirmados (sem acesso); nada subido."
+  },
+  {
+   "quando": "2026-12-03T19:50:00-03:00",
+   "quem": "master",
+   "o_que": "cobrança 1 (Shelby, ronda 03/12): conferência passou de 24 h. Bezos: aceitar ou devolver os 3 prints provisórios (entregue 24/11; com F-004 fechado e a loja alinhada ao anúncio, aceitar como referência ou cancelar)."
+  },
+  {
+   "quando": "2026-12-03T20:10:00-03:00",
+   "quem": "lojas",
+   "o_que": "devolvida: não cumpre 'prints reais da versão nova'. As 3 telas são de 18/11 (commit bb2ad21, código de 11/11), anteriores à build estética de 23/11, e a própria entrega diz que não foram conferidas. Falta: (1) conferir as telas 10, 02 e 06 contra a build atual (1.0.4 / estética de 23/11) e trocar por captura nova onde mudou, ou registrar que conferi e estão iguais; (2) print 1: a legenda 'Revisão feita para o seu modelo' está sobre a lista de consumíveis e especificações, não sobre o plano por km/tempo; trocar a tela (o plano, sem a tela 03 de 'pendentes') ou a legenda; (3) a barra de abas flutuante corta o texto nos 3 prints (ex.: 'Fluido de freio' no print 1, 'Lubrificar e ajustar a' no print 2); recortar acima da barra ou usar tela sem sobreposição; (4) print 2 mostra '95% Dados incompletos' ao lado de '79% Manutenção em dia, Avaliação parcial', mensagem ambígua para quem ainda não instalou: escolher estado mais claro. Tamanhos oficiais das lojas: aceito 'não confirmado' como está, o Bezos confere antes de qualquer envio. Sem pressa de prazo novo: só vale refazer se a variação A continuar na fila; se não for pro teste de prints, cancelo em vez de refazer."
+  },
+  {
+   "quando": "2026-12-03T19:49-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 3: prazo vencido há 70 h; cobrado Thomas Shelby"
+  }
+ ],
+ "atualizada_em": "2026-12-03T19:49-03:00"
 }

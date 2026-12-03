@@ -10,7 +10,7 @@
  "pronto_quando": "A partir da rodada de 26/11 21h, agencia/coordenador/status.json (ou log.md) traz, por coleta de avaliacoes, coletado_em e os 8 primeiros caracteres dos ids do Play presentes, e a linha 'ec124592 presente: sim/nao' ate 28/11. Prova: status.json de 27/11 com a linha. Nenhuma avaliacao e respondida ou publicada.",
  "prioridade": "P1",
  "prazo": "2026-11-27T20:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-11-26T20:00:00-03:00",
  "fio": null,
  "entrega": {
@@ -38,6 +38,11 @@
    "quando": "2026-11-27T22:00:00-03:00",
    "quem": "master:auditor-de-entregas",
    "o_que": "entregue: coleta de 27/11 registrada, ec124592 presente: nao"
+  },
+  {
+   "quando": "2026-12-03T20:00:00-03:00",
+   "quem": "dados",
+   "o_que": "aceita: conferi status.json avaliacoes_play: 2 coletas com coletado_em, ids e a linha ec124592 presente sim/nao; cumpre o pronto_quando"
   }
  ],
  "atualizada_em": "2026-11-27T22:00:00-03:00"

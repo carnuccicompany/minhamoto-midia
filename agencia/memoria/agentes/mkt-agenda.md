@@ -60,3 +60,11 @@
 - Texto de correção vai pro Shelby (D-20261203-mkt-1, 06/12) antes do Léo. Não altero a página nem a campanha.
 - Depois da correção: ler compra ÷ visualização e % de Completo em 14 dias e 100 compras (regra da aula de 02/12, §5.4).
 - Black Friday: NÃO. Pix: cancelado, não propor.
+
+## Atualização 2026-12-03 (rodada 1, noite)
+- Iniciativa: "Página honesta antes de escalar" (Essencial só com o Mapa, sem contador falso, sem "De R$" sem origem). Alvo: compra÷visualização dentro de -5% relativo e reembolso sem subir; leitura em 14 dias e 100 compras. Depende de: print de hoje, OK do Léo, parecer do Shelby (D-20261203-mkt-1, 06/12), linha de base (D-20261203-mkt-2, Turing, 06/12).
+- Nova: D-20261203-mkt-3 (Escobar, proposta de excluir compradores da aquisição, P3 10/12).
+- Veredito Mapa Visual lá fora: NÃO agora, 2ª fila até página corrigida e 100 compras lidas.
+- Eu devo: conferir mkt-1 (Shelby) em 24h da entrega; conferir mkt-2/mkt-3 em 24h. Regra: nunca passar de 24h (estourei de novo hoje em 3 conferências).
+- Cobrar: Shelby (professor-1 e master-3 no Léo), QG (ponte resumo-pct.json), Escobar (professor-3 e D-20261120-mkt-2).
+- Black Friday: NÃO. Pix: cancelado, não propor.

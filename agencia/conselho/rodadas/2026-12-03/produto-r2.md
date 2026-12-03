@@ -1,0 +1,8 @@
+# Tony Stark (Produto) · r2 · 03/12/2026
+1. **Turing (régua 25,5% / 37,4%): concordo, com uma emenda.** A régua é de mercado, não nossa; e ela só vale se o teste→pago vier por criativo (pedi isso em produto-1). Se vier só por conta, volto a julgar conjunto, não criativo.
+2. **Escobar (iOS-only no dia 1): concordo, mudo de posição.** Em r1 eu só dizia "login não provado"; a conclusão certa é verba zero no Android até haver prova. Prova que eu aceito: build 1.0.4 no Play confirmada pelo Léo/Davi + 1 login real em Android. Sem isso, a razão Android/iOS dele no 72 h mede o bug, não o público.
+3. **Divergência de fato (Escobar x Bezos x eu):** Escobar escreve "Play na 1.0.3"; Bezos e eu temos 1 avaliação 5★ de 30/11 que cita a 1.0.4. Uma avaliação não decide. Quem decide é o console do Play: pergunta 1 do Bezos ao Léo é a mesma que a minha. Até lá vale o mais cauteloso (iOS-only).
+4. **Bezos (1★ virou 5★):** hipótese boa, mas não é prova de que o login foi corrigido; pode ter sido suporte. Aceito a lojas-2 (texto de suporte, cada linha marcada provado ou hipótese). Não publico nada.
+5. **Iniciativa dele me cobra do iOS:** a 3★ do iOS (manutenção em skeleton) continua sendo o meu risco na porta do teste, e o iOS é o único canal liberado. Mantenho "Dia 0 que não trava" como prioridade e peço o OK do Davi nos 2 eventos.
+6. **Mercado-1 e cria-3 (cadastro até o plano):** são a mesma leitura de código. Faço uma só e entrego nas duas, no prazo de 06/12 12h; a frase "plano já vem pronto" só sai como verdadeira se eu ler no código; senão, vai "não visto". Não cronometro segundo: não executo o app daqui.
+7. **Não mudo:** sem linha de base, não chuto número de queda de cancelamento. Meta da semana continua 0,0% do alvo; ninguém aqui provou o contrário.

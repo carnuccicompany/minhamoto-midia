@@ -129,3 +129,19 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: developer.apple.com abriu hoje no WebFetch: até 70 páginas personalizadas, palavras-chave por página, analytics só após 5 downloads; apps.apple.com e play.google.com seguem sem permissão. Coleta 30/11 16h17Z: Play 3 (1★,5★,1★; 1★ de login na 1.0.3), App Store 6 com um 3★ (28/11, edição de manutenção trava), média ~4,7. Léo corrigiu em 30/11: o app TEM teste de 7 dias; comunicação sem "grátis/teste/dias" até OK dele (decisoes.md linha 32).
 - recebi: D-20261130-produto-1/-2 e trafego-3 tocam meu tema (login Android, versão 1.0.3).
 - pendente: OK do Léo nos 4 rascunhos; texto vivo da ficha; base visita→instalação; NUCLEO.md/guia desatualizados quanto ao teste.
+
+## 2026-12-03 · Rodada 1 do Conselho
+- fiz: lojas-r1.md (2026-12-03); criei D-20261203-lojas-1 (Ted) e -2 (Stark); aceitei D-20261126-lojas-2, D-20261126-lojas-3 e D-20261130-lojas-4; atualizei lojas-agenda.md.
+- aprendi: o 1★ 0a2d444d sumiu da coleta de 01/12 junto com a entrada do 5★ e22f3332 (30/11, 1.0.4, mesmo modelo de aparelho): suporte por e-mail pode ter virado 1★ em 5★ e assinatura (hipótese). Esse 5★ cita 1.0.4 no Play. Coleta 03/12 16h14Z: Play 2 de 3 são 5★, App Store 4 de 5. MinhaMoto pausado em 01/12 e de volta em 03/12 (decisoes.md). WebFetch de Apple e Google bloqueado hoje.
+- recebi: D-20261202-mercado-1 (Ted, 09/12) aberta.
+- pendente: OK do Léo em 9cf8bcc9 e no 3★ iOS; 1.0.4 em produção?; destino do clique; lembrete IARC ao Davi 04/12.
+
+## Minha ambição (atualizada em 03/12/2026)
+- **Próximo degrau:** Diretor do Mês.
+- **Conquista:** Nota subiu (Play +0,2 em 30 dias), agora com a tática do suporte rápido nos 1★ de entrada.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".
+
+## 2026-12-03 · Cobrança do Shelby (ronda)
+- Cobrança 1: aceitar, devolver ou cancelar D-20261123-lojas-3 (entregue 24/11). D-20261124-dados-2 cancelada (o ec124592 saiu da janela). Resposta pública a 1–3★ só com OK do Léo (D-20261130-leo-2 dele).
+

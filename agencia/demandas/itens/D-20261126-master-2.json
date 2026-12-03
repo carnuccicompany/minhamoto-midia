@@ -13,17 +13,25 @@
   "pronto_quando": "Uma página em agencia/demandas/entregas/D-20261126-master-2.md comparando Portugal, EUA e Reino Unido: tamanho do mercado de moto (fonte oficial ou instituto, com link e data), 3 apps concorrentes de manutenção por país com preço de vitrine em moeda local, idioma e regras de loja/privacidade que o app teria que cumprir (GDPR/UK GDPR), e recomendação de 1 país primeiro com o que muda no app (só lista, quem decide é o Davi). Sem número da Carnucci; o que não abrir, marcar 'sem dado'.",
   "prioridade": "P3",
   "prazo": "2026-12-03T20:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-11-26T22:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-master-2.md",
+    "resumo": "Mapa PT/EUA/UK: recomendo Portugal primeiro (menor mudança de idioma, vitrine PT vazia na busca, hipótese). Mercado: PT motos +14,8%, EUA +0,3%, UK +14,8% (imprensa, oficial não aberta). Sem dado: lojas PT/GB, frota, RGPD art. 27, documentos PT."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-11-26T22:00:00-03:00",
       "quem": "master",
       "o_que": "criou (ronda do Shelby 26/11)"
+    },
+    {
+      "quando": "2026-12-03T20:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "entregou: Mapa PT/EUA/UK: recomendo Portugal primeiro (menor mudança de idioma, vitrine PT vazia na "
     }
   ],
-  "atualizada_em": "2026-11-26T22:00:00-03:00"
+  "atualizada_em": "2026-12-03T20:00:00-03:00"
 }

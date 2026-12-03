@@ -11,7 +11,7 @@
   "pronto_quando": "Checklist de 5 linhas por criativo (personagem, cena, cor, texto, música) em agencia/demandas/entregas/, 'ok' ou 'trocar' com o motivo, e regra de uma linha pra todo criativo novo. Nada vai ao ar.",
   "prioridade": "P2",
   "prazo": "2026-11-30T18:00:00-03:00",
-  "status": "entregue",
+  "status": "cancelada",
   "criada_em": "2026-11-27T23:20:00-03:00",
   "fio": "F-004",
   "entrega": {
@@ -34,7 +34,14 @@
       "quando": "2026-11-30T21:30-03:00",
       "quem": "cria",
       "o_que": "Walt Disney entregou: A1 e B1 ok nos 5 itens; regra de uma linha"
+    },
+    {
+      "quando": "2026-12-03T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 03/12: superada: F-004 fechado, A1/B1 não vão ao ar. Entrega da Disney (revisão visual) fica registrada, sem aceite por superação."
     }
   ],
-  "atualizada_em": "2026-11-30T21:30-03:00"
+  "atualizada_em": "2026-11-30T21:30-03:00",
+  "bloqueio": null,
+  "cancelada_motivo": "superada: F-004 fechado, A1/B1 não vão ao ar. Entrega da Disney (revisão visual) fica registrada, sem aceite por superação."
 }

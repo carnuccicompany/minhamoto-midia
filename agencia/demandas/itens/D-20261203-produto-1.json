@@ -1,0 +1,40 @@
+{
+  "id": "D-20261203-produto-1",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Teste de 7 dias do MinhaMoto: % que cancela no dia 0 e 1 e % teste→pago, por plataforma (RevenueCat)",
+  "por_que": "RevenueCat 2026 (19/03/2026) mostra o cancelamento de teste concentrado no começo (55,4% no dia 0 nos testes de 3 dias; referência, não meta). O MinhaMoto volta ao tráfego em 03/12 e será julgado por custo por teste; sem % teste→pago ninguém sabe se o teste atrai quem paga. Hoje não há linha de base (D-20261130-master-7 parou nisso).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261203-produto-1.md com, para as coortes cujo teste de 7 dias já fechou: % de testes cancelados no dia 0 e 1, % teste→pago e % de reembolso, iOS e Android separados, só em % (quantidade só em faixa: menos de 30 ou 30 ou mais). Se a coorte for pequena demais, dizer isso e a data em que fecha a próxima. Sem RevenueCat, dizer o que falta.",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T12:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-03T09:30:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-produto-1.md",
+    "resumo": "Molde por coorte com datas D+7 prontas; % 'sem dado' por falta de RevenueCat."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T09:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-03T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "bloqueada: lider; molde e datas D+7, sem dado"
+    }
+  ],
+  "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Léo",
+    "pergunta": "O agendador pode ganhar leitura do carnucci-dados, ou o Léo cola o print? (sim/não)"
+  },
+  "atualizada_em": "2026-12-03T21:00:00-03:00"
+}

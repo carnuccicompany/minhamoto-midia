@@ -65,3 +65,11 @@
 - Correção de rota: decisão de 30/11 do Léo, o app TEM teste de 7 dias; comunicação sem "grátis/teste/dias" até o OK dele. Meu NUCLEO.md e o guia ainda dizem "sem teste": pedir revisão ao professor.
 - Cobrar: Disney (lojas-2, tabela até 30/11) em 01/12; lembrete ao Davi 04/12 (IARC).
 - Pendências do Léo: 4 rascunhos (ec124592, 9cf8bcc9, 0a2d444d, 3★ iOS), nota oficial do Play, texto vivo da ficha (apps.apple.com e play.google.com seguem sem abrir).
+
+## Atualização 03/12 (r1)
+- Iniciativa nova: "1★ de entrada vira 5★". Indício: 1★ 0a2d444d sumiu na coleta de 01/12 quando entrou o 5★ e22f3332 (30/11, 1.0.4, mesmo modelo de aparelho, "e-mail resolveu no mesmo dia, assinei"). Hipótese a provar com o Ted (D-20261203-lojas-1, 06/12). Texto de suporte conferido no código vai com o Stark (D-20261203-lojas-2, 06/12). Barra: 1★ de entrada respondido em 24 h; nota do Play +0,2 em 30 dias (só com histórico). Mato em 10/12 se não for a mesma pessoa.
+- Página iOS (lojas-4 aceita hoje): mato em 07/12 se não houver link 50/50. MinhaMoto volta ao tráfego em 03/12.
+- Pista: avaliação de 30/11 cita 1.0.4 no Play; perguntar ao Léo sim/não.
+- Calendário: lembrar o Davi do IARC (04/12; vence 11/12); 9cf8bcc9 sai da janela do Play ~06/12; Apple descritores 12/01/2027 (29/12).
+- Pendências do Léo: OK dos rascunhos 9cf8bcc9 e 3★ iOS; 1.0.4 em produção?; destino do clique (iOS/Android).
+- Fontes: developer.apple.com e developer.android.com bloqueadas no WebFetch hoje; "a conferir".

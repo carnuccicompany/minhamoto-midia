@@ -164,3 +164,12 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 03/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (premissa "1.0.4 ausente" corrigida antes de entregar; hipótese H1 apontada antes de ter segundo relato). **Item:** Macallan 18 acima de C$ 175. Meta: aceite 70%+ relendo o pronto_quando; hoje a lojas-2 diz "a investigar" com arquivo:linha, versão e commit, como o pedido exige.
+
+## 2026-12-03 · r1 (Conselho)
+- fiz: produto-r1.md; completei o item 3 (benchmark oficial) da D-20261130-master-7 (RevenueCat 19/03/2026: teste→pago mediana 25,5% em testes <4 dias, cancelamento de teste de 3 dias 55,4% no dia 0; 28/09/2026: 5-9 dias, mensal 45,9%, semanal 24,3%; WebFetch funcionou nas páginas .md da RevenueCat). Criei D-20261203-produto-1 (Turing), -2 (Jobs), -3 (Bezos). Fetch do app antes: 1.0.4 em fix/codigo-amigo.
+- aprendi: a avaliação do Play de 30/11 tem versao_app 1.0.4: dá a data mínima da 1.0.4 no Play sem esperar o Davi. A 1.0.4 já tem paywall_visto no PostHog; minha frase "sem paywall_view" ficou velha. Rótulos do artigo da RevenueCat (hard paywall) são inconsistentes; usar como ordem de grandeza.
+- pendente: Davi (eventos, dados-2); Turing (RevenueCat em %); trafego-3 vencida (devo); master-7 linha de base até 05/12.
+
+## 2026-12-03 · Cobrança do Shelby (ronda)
+- Cobrança 1: aceitar ou devolver D-20261124-produto-5 e D-20261127-produto-2; D-20261127-produto-1 foi pra cobrança 2 (3 trocas de texto do P-001 pendentes). Formalizar na D-20261130-trafego-3 a resposta de r1 ("login corrigido: não provado"). D-20261203-cria-3 cancelada (duplica mercado-1): uma leitura de código só.
+

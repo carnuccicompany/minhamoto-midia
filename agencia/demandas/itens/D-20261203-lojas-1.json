@@ -1,0 +1,34 @@
+{
+  "id": "D-20261203-lojas-1",
+  "de": "lojas",
+  "para": "lojas:respostas-as-avaliacoes",
+  "copia": [
+    "lojas"
+  ],
+  "titulo": "Provar se o 1★ 0a2d444d virou o 5★ e22f3332 e fechar o rascunho morto",
+  "por_que": "O 1★ de login 0a2d444d (30/11, 1.0.3, Galaxy S24+) não aparece mais na coleta de 01/12; no mesmo ciclo entrou o 5★ e22f3332 (30/11, 1.0.4, mesmo modelo de aparelho) dizendo que o e-mail ao suporte resolveu no mesmo dia e que assinou o plano (dados/avaliacoes/ultimas.json). Se for a mesma pessoa, suporte rápido por e-mail troca 1★ por 5★ e gera assinatura, e vira regra do guia (iniciativa do Bezos de 03/12).",
+  "pronto_quando": "Nota curta em agencia/demandas/entregas/D-20261203-lojas-1.md com: ids, datas, versão e aparelho dos dois registros; veredito 'mesma pessoa provável', 'não dá pra provar' ou 'pessoas diferentes', com o que falta se não der; rascunho 0a2d444d marcado descartado em respostas.json só se o 1★ realmente saiu da loja. Sem texto literal além do já no repo, sem nome.",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T21:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-03T20:30:00-03:00",
+  "fio": "F-005",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-lojas-1.md",
+    "resumo": "Veredito: não dá pra provar. O 1★ 0a2d444d (30/11 10:14Z, 1.0.3) e o 5★ e22f3332 (30/11 23:46Z, 1.0.4) são do mesmo modelo de aparelho e a troca ocorre numa única janela de coleta, mas só o aparelho os liga (modelo comum) e falta conferir a caixa do suporte e o Play Console. Rascunho 0a2d444d marcado descartado: 1★ fora da listagem em 4 coletas seguidas."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T20:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-03T21:00:00-03:00",
+      "quem": "lojas:respostas-as-avaliacoes",
+      "o_que": "entregou: veredito não dá pra provar; rascunho 0a2d444d descartado"
+    }
+  ],
+  "atualizada_em": "2026-12-03T21:00:00-03:00"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "D-20261203-produto-4",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master",
+    "mercado"
+  ],
+  "titulo": "Onde cai o cadastro do app: % de contas que chegam a cada etapa do onboarding, iOS e Android separados",
+  "por_que": "Li o cadastro da 1.0.4: 16 toques no app até a 1ª tela com o plano (agencia/demandas/entregas/D-20261203-mercado-1.md). Sem saber em qual etapa a fila esvazia, não dá para dizer se encurtar o cadastro sobe teste iniciado por instalação; o app já emite o evento onboarding_etapa a cada etapa (lib/onboarding.ts:97-98) e moto_cadastrada (components/garagem-home.tsx:723).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-produto-4.md, só com percentuais (repo público), para as etapas nao_iniciado, em_andamento, moto_cadastrada, configuracao_em_andamento, diagnostico_visto, tour_concluido: % da etapa anterior que chega na seguinte, por plataforma e por versão do app (1.0.3 e 1.0.4 separadas), com a janela de datas e a fonte (PostHog). Etapa sem evento ou sem leitura: 'não visto'. Sem número absoluto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T21:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-03T22:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Conselho r2 03/12)"
+    }
+  ],
+  "atualizada_em": "2026-12-03T22:00:00-03:00"
+}

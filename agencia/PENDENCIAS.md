@@ -21,7 +21,7 @@
 - [ ] PRÓXIMO TEMA (pedido 19/11): desenhar o ecossistema de agentes "diretores" da empresa (Léo e Davi = CEOs; Claude = braço direito). Ponto de partida do Léo: agente de Dados/Rastreamento lê resultados (posts, anúncios, usuários, receita) → passa pro agente de Marketing/Direção criativa → produção faz variações do que converteu; todos conversando e se retroalimentando. Claude propõe quais agentes são cruciais pra automatizar a empresa
 
 ## Com o Davi
-- [ ] SDK AppsFlyer: implementar agora SEM build (prompt + adendo enviados ao Léo 18/11); mandar resumo de volta pro Claude revisar
+- [x] SDK AppsFlyer: no código do app desde 18/11 e 24/11 (versionName 1.0.2; ver fios.md F-001). Fecha aqui; o que falta é medição de funil (F-001) e o evento de compra por loja. (Shelby, 03/12)
 - [ ] Pedido de avaliação dentro do app (atualização seguinte à de 16/11)
 - [ ] Investigar 2 avaliações 1★ no Google Play: "não abre" / "baixei mas não funciona"
 
@@ -55,7 +55,7 @@
 - [x] Conta criada: login com o e-mail do Léo no Workspace (endereço fora do repositório público; e-mails caem na caixa do Workspace)
 - [x] Apps cadastrados: iOS id6815447825 + Android com.carnuccicompany.minhamoto — moeda BRL, fuso São Paulo
 - [x] OneLink: subdomínio minhamoto.onelink.me, template PL15 (iOS→App Store, Android→Google Play, computador→minhamotopagina.online)
-- [ ] Davi: SDK AppsFlyer no app — PAUSADO (18/11): código fica pronto agora, sai na próxima build (semana de 23/11, junto com a estética). Ver checklist PRÉ-BUILD abaixo
+- [x] Davi: SDK AppsFlyer no app. Superado: SDK entrou no código (1.0.2) e a 1.0.4 já traz o funil PostHog (Stark, 03/12). Não é mais pergunta pro Davi. (Shelby, 03/12)
 - [x] Codemagic: VITE_APPSFLYER_DEV_KEY (secret) cadastrada pelo Léo nos grupos minhamoto_pro_comercial_ios_publico e minhamoto_pro_comercial_android_publico (18/11)
 - [x] "onelink.me" adicionado na regra de InitiateCheckout das entradas Meta e TikTok da UTMify (18/11)
 - [x] Botões da página trocados pelo OneLink com UTMs mapeadas (pid=utm_source, c=utm_campaign, af_adset=utm_medium, af_ad=utm_content, af_sub1=utm_term, af_sub2=ios/android, af_sub3=fbclid, af_sub4=ttclid) — testado 18/11: links ok, IC dispara na Meta (fbq) e TikTok, OneLink leva pra App Store certa

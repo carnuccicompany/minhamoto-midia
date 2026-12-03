@@ -98,3 +98,16 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 03/12/2026)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: tirar do ar a promessa falsa da página (Essencial) antes de o C10 mandar mais gente pra ela; sem inventar o que a página mostra.
+
+## 2026-12-03 (Conselho, rodada 1)
+- fiz: li ficha, estrutura enxuta, playbook, memória, agenda, base (09-numeros, NUCLEO, FONTES, NOVIDADES), decisões até 03/12, fios, quadro, boletim, metas, coordenador, cobranças. Escrevi agencia/conselho/rodadas/2026-12-03/mkt-r1.md; criei D-20261203-mkt-2 (Turing, linha de base da página e custo por criativo em %) e -3 (Escobar, proposta de excluir compradores); aceitei D-20261130-mkt-1, D-20261130-mkt-2 e D-20261126-mkt-1 (as três com conferência fora das 24h, meu erro); veredito do Mapa Visual lá fora: NÃO agora.
+- aprendi: (1) busca na web: nada oficial novo da Meta; "Detected offers" só em fonte secundária (ppc.land). (2) Boletim de 27/11: meu aceite sem avaliação, potencial 3 "Precisa provar"; Shelby cobra placar de venda. (3) Decisão de 03/12 do Léo: checkout caiu por plano de ferramenta vencido; testar checkout ponta a ponta antes de ligar campanha. (4) Estrutura de 02/12 revisada: ESCALA AP-4, DD10, AP-1; testes A e B; ranking pela UTMify.
+- recebi: nada novo de outros agentes (não li os r1 deles). Sun Tzu entregou D-20261126-mkt-1 (EUA 5, Portugal 2).
+- pendente: resposta do Léo (3 perguntas no r1: Essencial, contador, "De R$"); parecer do Shelby na mkt-1; linha de base do Turing; prints de hoje da página.
+
+## Minha ambição (atualizada em 03/12/2026, noite)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: página honesta provada com 14 dias e 100 compras, e conferir toda entrega em 24h.
+
+## 2026-12-03 · Ronda do Shelby
+- Repetição apontada pra Folha de 04/12: conferência das entregas com atraso de 24 h pela 3ª vez (mkt-2, mkt-1 de 30/11 e mkt-1 de 26/11). Regra: conferir no mesmo dia da entrega. Pergunta 2 e Decisão 2 do Conselho de 03/12 levam a página dos Corretores ao Léo; meu parecer jurídico (mkt-1) sai até 04/12.
+

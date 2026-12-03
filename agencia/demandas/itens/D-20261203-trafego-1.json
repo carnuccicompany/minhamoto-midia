@@ -1,0 +1,40 @@
+{
+  "id": "D-20261203-trafego-1",
+  "de": "trafego",
+  "para": "dados",
+  "copia": [
+    "dados",
+    "produto"
+  ],
+  "titulo": "Portão do pixel e dataset novos: confirmar que AppsFlyer manda StartTrial e compra pro dataset NOVO da Meta (e só pra ele) antes de ligar o MinhaMoto",
+  "por_que": "decisoes.md (03/12) diz BM, conta e pixel novos. A integração AppsFlyer→Meta e o mapeamento rc_trial_started_event→StartTrial foram feitos no pixel antigo (LICOES 30/11). Se o dataset novo não recebe StartTrial, 'julgar pelo custo por teste grátis' (decisão 03/12) vira leitura cega e a meta de assinantes pagos novos (0% em 23 a 29/11 e na semana de 30/11, merito/metas.json) não ganha régua.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261203-trafego-1.md com sim/não, por dataset novo, para: (1) StartTrial chega na Meta vindo do AppsFlyer; (2) compra chega, de um remetente só (sem duplicar); (3) IC (clique na loja) chega do pixel da landing. Prova = tela do Gerenciador de Eventos ou do AppsFlyer descrita sem número absoluto; o que não deu pra ver vem como 'sem dado'.",
+  "prioridade": "P1",
+  "prazo": "2026-12-04T16:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-03T16:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-trafego-1.md",
+    "resumo": "Os 3 itens do portão estão 'sem dado'; falta a tela do Gerenciador de Eventos do dataset novo. Recomendo não ligar antes."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T16:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (Conselho 03/12, r1)"
+    },
+    {
+      "quando": "2026-12-03T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "bloqueada: lider; sem dado nos 3 itens; pedi print ao Léo"
+    }
+  ],
+  "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Léo",
+    "pergunta": "O agendador pode ganhar leitura do carnucci-dados, ou o Léo cola o print do Gerenciador de Eventos do dataset novo e do AppsFlyer? (sim/não)"
+  },
+  "atualizada_em": "2026-12-03T21:00:00-03:00"
+}
