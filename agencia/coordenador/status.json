@@ -1,34 +1,36 @@
 {
- "rodada": "2026-12-02T08:41:00-03:00",
+ "rodada": "2026-12-02T21:41:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada falhou, nada a re-disparar",
+  "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada a re-disparar",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
   ]
  },
  "publicacao_hoje": {
-  "slots": "01/12: 4/4 IG+FB (E09 12h, B07 15h, A05 18h, DV07 21h BRT)",
-  "proximo": "12h02 BRT 02/12"
+  "slots": "02/12: IG+FB 12h (J02), 18h (B14), 21h (S05); slot das 15h não saiu (sem execução do publicador às 15h02 BRT); não refeito: horário passou, publicador é por horário",
+  "proximo": "12h02 BRT 03/12"
  },
- "dias_de_fila": 15.0,
- "nao_publicados": 60,
+ "dias_de_fila": 14.25,
+ "nao_publicados": 57,
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [],
- "alertas": [],
+ "alertas": [
+  "slot 15h de 02/12 sem post IG/FB (4º buraco isolado desde 21/11; fila segue ≥14 dias)"
+ ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-02",
-  "alerta": true,
+  "data_utc_hoje": "2026-12-03",
+  "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-12-01.json",
   "erros": [],
-  "linha": "sem insights-2026-12-02 ainda; workflow rodou 01/12 19h56 UTC com sucesso (cron real roda 1x/dia, não às 23h41); erros vazio; sem ação"
+  "linha": "último insights 01/12 16h56 BRT; erros vazio; sem ação"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": "produto-2 (prazo 01/12 20h, vencida), master-3 aberta (prazo 04/12), master-1 em andamento",
-  "mesa": "ainda não rodou hoje, mas a Mesa agendada roda hoje 10h37 BRT (quarta); não disparada"
+  "P1_aberta": "master-2 devolvida, professor-1 aberta (prazo 03/12 12h), produto-2 vencida",
+  "mesa": "já rodou hoje 13h38 UTC-3 10h38; não disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
