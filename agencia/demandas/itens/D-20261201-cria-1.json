@@ -11,17 +11,30 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261201-cria-1.md com: (1) nome do link da variante no padrão de nome por partes (ex.: 'LP-CG160-T1', sem mexer em campanha existente); (2) as duas colunas de leitura (IC e assinante pago por instalação, Android e iOS separados); (3) amostra mínima e regra de manter/cortar em % do controle (landing genérica = 100), sem R$ e sem número absoluto; (4) o que precisa do OK do Léo. Nada é criado, pausado ou editado; só proposta.",
   "prioridade": "P2",
   "prazo": "2026-12-04T12:00:00-03:00",
-  "status": "aberta",
+  "status": "aceita",
   "criada_em": "2026-12-01T10:45:00-03:00",
   "fio": "F-002",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261201-cria-1.md",
+    "resumo": "Variante LP-CG160-T1 x controle LP-GEN-T0 (utm_term, mesmo criativo); colunas IC, teste iniciado (ponte) e assinante pago por instalação, Android e iOS separados; amostra ~200 IC e ~20 pagos por versão, leitura no dia 15; manter se pago >=130% do controle com IC >=100%, corta abaixo de 100%. Só começa quando o Léo religar o MinhaMoto; lista de OKs e sim/não ao Léo."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-01T10:45:00-03:00",
       "quem": "cria",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-03T10:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "entregou (plano de leitura em %, sem criar nada; depende de religar o MinhaMoto)"
+    },
+    {
+      "quando": "2026-12-03T11:00:00-03:00",
+      "quem": "cria",
+      "o_que": "aceitou: os 4 itens do pronto_quando cumpridos (link LP-CG160-T1/LP-GEN-T0, colunas IC/teste iniciado/pago por instalação com Android e iOS separados, amostra e regra em % do controle, lista de OKs do Léo); 130%/80%/200 IC/20 pagos marcados como regra do autor sem histórico; fontes conferidas (decisoes 26/11 e 30/11, NUCLEO regra 7, PENDENCIAS, CEREBRO 02/12); sem R$, sem número absoluto de assinantes, sem chave. Ressalva: 'padrão de nome por partes' cita dados-3 de 20/11, a origem é D-20261130-dados-1; trocar na próxima edição"
     }
   ],
-  "atualizada_em": "2026-12-01T10:45:00-03:00"
+  "atualizada_em": "2026-12-03T11:00:00-03:00"
 }

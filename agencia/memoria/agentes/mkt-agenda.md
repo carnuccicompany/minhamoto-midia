@@ -54,3 +54,9 @@
 - Eu devo: D-20261130-master-3 bloqueada pro Léo (pergunta: aprovar a regra de cortar/manter). Quando houver tabela em % do teto de K-2 a K-6 e do Historinha (K3), aplico a regra no mesmo dia.
 - K7 só é lido na semana de 07/12, com amostra mínima. Subida de 02/12 (3 K + 3 C): ler em 7 e 14 dias, nunca 1 dia.
 - Conferir em 24h: D-20261130-mkt-1 (Turing, sem dado) e mkt-2 (Disney, roteiro K7).
+
+## Atualização 2026-12-03
+- Eu devo: D-20261202-professor-1 bloqueada pro Léo (Essencial só com o Mapa e tirar contador que reinicia). Assim que alguém trouxer os prints de hoje da página, fecho a tabela com data de hoje no mesmo dia.
+- Texto de correção vai pro Shelby (D-20261203-mkt-1, 06/12) antes do Léo. Não altero a página nem a campanha.
+- Depois da correção: ler compra ÷ visualização e % de Completo em 14 dias e 100 compras (regra da aula de 02/12, §5.4).
+- Black Friday: NÃO. Pix: cancelado, não propor.

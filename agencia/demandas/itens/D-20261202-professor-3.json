@@ -10,16 +10,27 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ dizendo, para as campanhas dos Corretores, se 'Detected offers' (Commerce Manager > Offer merchandising) e as melhorias automáticas de criativo do Advantage+ estão ligadas ou desligadas, com a prova (tela descrita pelo Léo ou leitura pelo conector oficial), sem mexer em nada. Se estiver ligado: status 'bloqueada', bloqueio 'lider', pergunta sim/não ('Léo, posso desligar Detected offers e as melhorias automáticas nas campanhas dos Corretores? Recomendação: sim').",
   "prioridade": "P2",
   "prazo": "2026-12-05T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-02T12:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261202-professor-3.md",
+    "resumo": "Sem prova se estão ligados: não achei página oficial da Meta (só PPC Land e Jon Loomer, secundárias, marcadas confirmar no oficial) e não tenho leitura da conta. Entreguei onde o Léo olha (Commerce Manager > Offer merchandising > Detected offers; Advantage+ creative no anúncio) e a pergunta sim/não, recomendação SIM."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-02T12:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 02/12)"
+    },
+    {
+      "quando": "2026-12-03T10:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "bloqueou (lider): sem fonte oficial nem leitura da conta; pergunta sim/não ao Léo"
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo, 'Detected offers' (Offer merchandising) e as melhorias automáticas de criativo estão ligadas nas campanhas dos Corretores? Se sim, posso pedir pra você desligar? Recomendação: SIM.",
+  "atualizada_em": "2026-12-03T10:00:00-03:00"
 }

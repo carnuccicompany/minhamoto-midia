@@ -22,6 +22,12 @@
       "quando": "2026-12-01T09:45:00-03:00",
       "quem": "produto",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-03T08:52:00-03:00",
+      "quem": "produto",
+      "o_que": "bloqueio honesto: carnucci-dados/PostHog indisponíveis nesta rodada, então não li % nenhuma. Fato do código (origin/fix/codigo-amigo 305ad9cb, 1.0.4): `conexao_falhou` existe (src/lib/diagnostico-conexao.ts, funil.ts) e vai ao PostHog (UE) só no app instalado e com VITE_POSTHOG_KEY; se o PostHog está ligado ao carnucci-dados não dá pra saber pelo código. Segue aberta pra Dados; falta o Davi informar a data da 1.0.4 no Play"
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-03T08:52:00-03:00"
 }

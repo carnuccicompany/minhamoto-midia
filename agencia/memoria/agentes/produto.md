@@ -156,3 +156,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 02/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (premissa errada do pedido corrigida antes da build). **Item:** Macallan 18 acima de C$ 175. Meta: aceite 70%+ relendo o pronto_quando (feito: lista de versões, fonte, plano, falta confirmar, nada no app).
+
+## 2026-12-03 · entregas (lojas-2; master-7 parcial; produto-1 bloqueio)
+- fiz: D-20261130-lojas-2 entregue como **a investigar**: não reproduzi (app não executado); salvar e ler dados têm limite de 8 s (storage.ts:254,1007), a espera sem limite está em `sessao.ts:41-49` (getSession sem timeout) e deixa Manutenção/Histórico em skeleton com o botão de editar travado. Segundo fato: iOS mínimo 15.0 e `crypto.randomUUID()` sem polyfill (iOS 15.0-15.3). master-7 entregue em parte (jornada dos dias 0-7 lida no código: nenhum aviso de teste nos dias 1-7; 3 propostas sim/não; falta benchmark oficial e linha de base). produto-1: só histórico de bloqueio. Nenhuma demanda nova.
+- aprendi: REPETI o erro de 01/12: li a `main` (HEAD detached) e quase entreguei "1.0.4 não existe no repo". Peguei a tempo com `git branch -r`, mas só depois do `git fetch origin`: o clone local não tem `origin/fix/codigo-amigo` até buscar. Regra: `git fetch origin` + `git log --all` ANTES de qualquer frase sobre versão ou código. A 1.0.4 tem PostHog com conexao_falhou, mas sem evento de edição nem de teste (dias 1-7).
+- pendente: Davi (versão/iOS da avaliação 3★ de 28/11; OK pros 2 eventos novos); Dados (produto-1); benchmark da master-7 até 05/12 18h; Léo/Davi (propostas P1-P3).
+
+## Minha ambição (atualizada em 03/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (premissa "1.0.4 ausente" corrigida antes de entregar; hipótese H1 apontada antes de ter segundo relato). **Item:** Macallan 18 acima de C$ 175. Meta: aceite 70%+ relendo o pronto_quando; hoje a lojas-2 diz "a investigar" com arquivo:linha, versão e commit, como o pedido exige.

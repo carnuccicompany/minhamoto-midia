@@ -1,33 +1,38 @@
 {
-  "id": "D-20261202-master-1",
-  "de": "master",
-  "para": "produto",
-  "copia": [
-    "master"
-  ],
-  "titulo": "Preparar os dados da CG 125 Titan, Fan e Cargo carburadas (1987 a 2015) para a próxima versão do catálogo",
-  "por_que": "4 clientes pediram em 5 dias a CG 125 carburada pelo suporte (detalhes só em carnucci-dados/briefing/correspondencia.json) e os rascunhos prometem 'fila de inclusão'. Hoje o app só tem a Turuna (1979 a 1986) e a CG 125i Fan (2016 em diante). Extra da Moneypenny de 02/12. Pôr na versão é decisão do Davi (resolução 2026-12-030); os dados ficam prontos antes, pra não atrasar a próxima build.",
-  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261202-master-1.md com: lista de versões e anos (Titan, Fan, Cargo, ES/KS) com fonte oficial da Honda ou manual do proprietário, plano de revisão de cada uma no mesmo formato dos arquivos *.gen.ts do catálogo, e o que falta confirmar. Nada no repositório do app sem o OK do Davi.",
-  "prioridade": "P1",
-  "prazo": "2026-12-05T21:00:00-03:00",
-  "status": "entregue",
-  "criada_em": "2026-12-02T08:50:00-03:00",
-  "fio": null,
-  "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261202-master-1.md",
-    "resumo": "Buraco real no app e 1987 a 2015 (a 125i Fan do app termina em 2018, nao e 2016 em diante). Tabela de versoes e anos com grau de fonte (manuais oficiais Honda para 1987, 1990, 1993, 2001, 2002, 2006; resto so imprensa), plano de perfis por slug no formato do catalogo e lista do que falta confirmar. Pergunta ao Davi: comecar so pelo que tem manual oficial (Titan 2000-2004, Fan 2005-2008)."
+ "id": "D-20261202-master-1",
+ "de": "master",
+ "para": "produto",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Preparar os dados da CG 125 Titan, Fan e Cargo carburadas (1987 a 2015) para a próxima versão do catálogo",
+ "por_que": "4 clientes pediram em 5 dias a CG 125 carburada pelo suporte (detalhes só em carnucci-dados/briefing/correspondencia.json) e os rascunhos prometem 'fila de inclusão'. Hoje o app só tem a Turuna (1979 a 1986) e a CG 125i Fan (2016 em diante). Extra da Moneypenny de 02/12. Pôr na versão é decisão do Davi (resolução 2026-12-030); os dados ficam prontos antes, pra não atrasar a próxima build.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261202-master-1.md com: lista de versões e anos (Titan, Fan, Cargo, ES/KS) com fonte oficial da Honda ou manual do proprietário, plano de revisão de cada uma no mesmo formato dos arquivos *.gen.ts do catálogo, e o que falta confirmar. Nada no repositório do app sem o OK do Davi.",
+ "prioridade": "P1",
+ "prazo": "2026-12-05T21:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-02T08:50:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261202-master-1.md",
+  "resumo": "Buraco real no app e 1987 a 2015 (a 125i Fan do app termina em 2018, nao e 2016 em diante). Tabela de versoes e anos com grau de fonte (manuais oficiais Honda para 1987, 1990, 1993, 2001, 2002, 2006; resto so imprensa), plano de perfis por slug no formato do catalogo e lista do que falta confirmar. Pergunta ao Davi: comecar so pelo que tem manual oficial (Titan 2000-2004, Fan 2005-2008)."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-02T08:50:00-03:00",
+   "quem": "master",
+   "o_que": "criou (Bilhete de 02/12, lacuna CG 125 apontada pela Moneypenny)"
   },
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-02T08:50:00-03:00",
-      "quem": "master",
-      "o_que": "criou (Bilhete de 02/12, lacuna CG 125 apontada pela Moneypenny)"
-    },
-    {
-      "quando": "2026-12-02T12:00:00-03:00",
-      "quem": "produto",
-      "o_que": "entregou (pesquisa + plano; nada tocado no app; manuais 2007-2015 e Titan 1994-1999 ainda a achar)"
-    }
-  ]
+  {
+   "quando": "2026-12-02T12:00:00-03:00",
+   "quem": "produto",
+   "o_que": "entregou (pesquisa + plano; nada tocado no app; manuais 2007-2015 e Titan 1994-1999 ainda a achar)"
+  },
+  {
+   "quando": "2026-12-03T10:30:00-03:00",
+   "quem": "master",
+   "o_que": "aceita: cumpre o pronto_quando. Tabela de versoes e anos com grau de fonte (O manual oficial Honda / S imprensa / ? nao confirmado) e link, plano de perfis por slug no formato *.gen.ts, lista do que falta confirmar, correcao util (Fan 125i do app termina em 2018). Nada tocado no app, sem R$, sem chave, sem dado de cliente. Pergunta ao Davi segue pronta (so Titan 2000-2004 e Fan 2005-2008)."
+  }
+ ]
 }

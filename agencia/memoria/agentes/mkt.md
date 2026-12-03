@@ -89,3 +89,12 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 02/12/2026)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: sem inventar número, regra de decisão escrita antes da leitura.
+
+## 2026-12-03 (Mesa, D-20261202-professor-1)
+- fiz: li cultura, ficha, playbook, núcleo, aulas de 02/12 (página low ticket e CDC), ficha corretores.md, decisões e cadastro. Escrevi agencia/demandas/entregas/D-20261202-professor-1.md (7 pontos com correção e base legal) e deixei a demanda bloqueada pro líder com pergunta sim/não (Essencial só com o Mapa e tirar contador que reinicia; recomendação: sim, hoje). Criei D-20261203-mkt-1 (Shelby, check de promessa dos textos, P2 06/12).
+- aprendi: a página dos Corretores não abre daqui (403 do proxy, WebFetch sem permissão a tempo, Internet Archive também não). Tudo que digo da página vem da leitura de 23/11 e está marcado; sem print de hoje não fecho a coluna "o que a página mostra". "De R$133,40", "de R$19,90", contador, vitalício e "mais de 1000" nunca tiveram fonte de origem no repositório.
+- recebi: nada novo de outros agentes. A pergunta do Essencial segue só em perguntas-pendentes.md, não em decisoes.md.
+- pendente: resposta do Léo; prints de hoje (Léo, Davi ou sessão com acesso ao domínio) pra fechar a conferência; parecer do Shelby na D-20261203-mkt-1; conferir mkt-1/mkt-2 de 30/11 (Turing e Disney).
+
+## Minha ambição (atualizada em 03/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: tirar do ar a promessa falsa da página (Essencial) antes de o C10 mandar mais gente pra ela; sem inventar o que a página mostra.

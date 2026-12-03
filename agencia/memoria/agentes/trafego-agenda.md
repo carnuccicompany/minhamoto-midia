@@ -99,3 +99,8 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal: 1º custo por teste iniciado em % do teto até 3 dias após o Léo religar o MinhaMoto; 1º por assinante pago a partir do dia 7. Hoje: sem veiculação, sem número.
 - Aposta: ficha de pré-condições da reativação (saldo, login Android 1.0.4, evento paywall_view, conjunto único, subida pausada pelo conector oficial).
 - Pergunta pro Léo: reprogramar a régua pra data da reativação (sim/não, recomendo sim).
+
+## Atualização 03/12/2026
+- Entregue: D-20261201-cria-1 (plano de leitura do 2º teste). Bloqueada (lider): D-20261202-professor-3 (Detected offers; espero a tela do Léo).
+- Em curso: D-20261130-master-1 e D-20261130-master-6 (reprogramadas para o dia em que o MinhaMoto religar). Prioridade pelo Protocolo: Corretores; o 2º teste do MinhaMoto só roda com o OK e a religação.
+- Perguntas abertas pro Léo: religar MinhaMoto e quando; 2ª URL da landing; nomes LP-CG160-T1/LP-GEN-T0; Detected offers ligado ou não.

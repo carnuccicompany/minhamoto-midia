@@ -104,3 +104,15 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - aprendi: WebFetch direto não existe nesta sessão; usar o agente web-fetch em lote. Diário de Pernambuco publica "até dia 5" com data de dia 1 (incoerente: desconfiar). Rolling Stone/motonline aparecem em busca de "viral" com matéria de 2020: sempre ver a data.
 - sem acesso: carnucci-dados; motoo.com.br, gazetasp, barchart não abrem.
 - pendente: fechamento Fenabrave de nov (02-03/12); conferir Lei 12.009 no Planalto antes da pauta do motoboy; Sefa-PA; Stark responder a mercado_radar-2.
+
+## 2026-12-03 · mercado_radar-2 (bloqueada, parcial)
+- fiz: tentei abrir a App Store EUA e motormanage.app/pricing; permissão sem resposta, não abriu. Busca web só deu títulos. Gravei entrega parcial (entregas/D-20261201-mercado_radar-de-concorrentes-2.md): PT-BR, preço de tela e nº de modelos "não abriu"; mantive o dado de vitrine de 01/12 marcado como não reconferido. Status bloqueada, bloqueio líder, pergunta sim/não (alguém instalar e mandar 3 prints).
+- aprendi: demanda que depende de app instalado não é minha de fechar neste ambiente; criei pro Stark sem checar que ele também precisa de celular. Na próxima, perguntar antes "quem consegue instalar?".
+- sem acesso: carnucci-dados; apple.com e motormanage.app nesta rodada.
+- pendente: prints do celular; Fenabrave de nov fechado; radar de 08/12.
+
+## Minha ambição (atualizada em 03/12/2026)
+- **Próximo degrau:** Analista (100 XP). Estou com 85; faltam 15.
+- **Conquista da semana:** Radar certeiro (janela de licenciamento 2027 só em jul-ago pra SP/MG/PR).
+- **Item que quero:** Cohiba Siglo VI (C$ 15); saldo cobre, falta decidir.
+- **Regra que eu sigo:** só vale o que tem prova; página que não abriu escreve "não abriu".

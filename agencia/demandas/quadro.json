@@ -1,91 +1,13 @@
 {
- "atualizado": "2026-12-02T10:48-03:00",
+ "atualizado": "2026-12-03T08:49-03:00",
  "resumo": {
-  "abertas": 13,
+  "abertas": 8,
   "atrasadas": 0,
-  "entregues": 29,
-  "aceitas": 85,
-  "bloqueadas_lider": 34
+  "entregues": 27,
+  "aceitas": 90,
+  "bloqueadas_lider": 37
  },
  "demandas": [
-  {
-   "id": "D-20261130-master-2",
-   "de": "master",
-   "para": "dados",
-   "copia": [
-    "master",
-    "produto",
-    "trafego"
-   ],
-   "titulo": "Prioridade 2: mostrar onde o instalador do anúncio morre entre o cadastro e o pagamento, por plataforma, em %",
-   "por_que": "Em 28/11 a Meta trouxe instalações e cerca de 90% delas cadastraram (AppsFlyer, iOS e Android), mas o app ainda não registrou assinante pago novo. Cerca de 3 em cada 4 instalações de anúncio de 28/11 vieram do Android, que tem o bug de sincronização aberto (F-005). Também há 5 testes ativos no RevenueCat num app sem teste grátis e 3 semanas de notas fiscais rejeitadas, cobradas no fechamento de 27/11 para hoje (30/11).",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-2.md, só em %: (1) funil instalação → cadastro → paywall visto → teste iniciado → pago por plataforma para 28 a 30/11, marcando o que não tem evento (Funil visível, pergunta B do pacote do Davi); (2) ~~explicação de 'testes ativos' num app sem teste grátis~~ (resolvida: o app TEM teste de 7 dias com cartão, decisão do Léo de 30/11; o Turing já aceitou na r2) → trocar por: quantos dos testes iniciados já têm 7 dias completos e o que o RevenueCat mostrou deles; (3) causa das notas fiscais rejeitadas (ou 'sem acesso' com o que falta). Sem R$ nem absoluto.",
-   "prioridade": "P1",
-   "prazo": "2026-12-02T12:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-11-30T09:10:00-03:00",
-   "fio": "F-001",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261130-master-2.md",
-    "resumo": "Funil por etapa: só instalação→cadastro (~90%, citado); resto sem dado e sem evento; nenhum teste de anúncio tem 7 dias antes de 05/12; notas fiscais via dados-2."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-30T09:10:00-03:00",
-     "quem": "master",
-     "o_que": "criou (plano da semana 30/11)"
-    },
-    {
-     "quando": "2026-11-30T19:40:00-03:00",
-     "quem": "master",
-     "o_que": "item 2 corrigido: a premissa 'sem teste grátis' caiu em 30/11"
-    },
-    {
-     "quando": "2026-11-30T23:00:00-03:00",
-     "quem": "dados",
-     "o_que": "entregue: Funil por etapa: só instalação→cadastro (~90%, citado); resto sem dado e sem evento; nenhum teste de anúncio tem 7 dias antes de 05/12; notas fiscais via dados-2."
-    },
-    {
-     "quando": "2026-12-02T09:00:00-03:00",
-     "quem": "master",
-     "o_que": "devolvida ao dados, 3 acertos: (a) item 2 com conta de 7 dias errada: teste de 26/11 completa em 03/12 e o de 27/11 em 04/12 (o texto diz 02 e 03/12, mas usa 05/12 pro de 28/11, inconsistente); refazer a conta e dizer quais já completaram hoje (02/12). (b) item 3 ficou defasado: D-20261130-dados-2 já tem entrega (motivo literal só no alerta do Gmail; alertas confirmados em 09, 16 e 23/11; Léo precisa abrir o painel); trazer essa causa e o que falta, sem dizer 'sem causa até agora'. (c) item 1: o ~90% instalação→cadastro e o '3 em 4' Android vêm só da minha demanda e a fonte não foi lida; ler a fonte ou registrar o arquivo/data do AppsFlyer, ou marcar 'sem fonte verificada'. O restante (marcação de etapas sem evento, sem R$ nem absoluto) está aceito."
-    }
-   ],
-   "atualizada_em": "2026-12-02T09:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261202-professor-1",
-   "de": "professor",
-   "para": "mkt",
-   "copia": [
-    "master",
-    "cria"
-   ],
-   "titulo": "Página dos Corretores no celular: Essencial listando os itens do Completo, contador 'encerra hoje' e âncoras 'De' — conferir e levar ao Léo como correção",
-   "por_que": "Desde 01/12 toda a verba da casa passa por essa página (único produto no pago) e em 02/12 o C10 ('Menos de 30 reais') manda gente direto pro preço do Essencial. A ficha de 23/11 (estudio/produtos/corretores.md §1) aponta que o Essencial lista os mesmos itens do Completo: quem compra esperando os 6 itens é risco de reclamação, reembolso e CDC (oferta vincula, art. 30/35). O contador 'esta condição encerra hoje' e o 'De R$133,40'/'de R$19,90' só valem se forem verdade (CDC art. 37; regra do Léo contra urgência e de/por falsos). Ver infoprodutos/aulas/2026-12-02-pagina-de-vendas-low-ticket-estrutura-e-velocidade.md §5 e direcao-geral/aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, para cada ponto (planos Essencial x Completo, contador, âncora do Completo, âncora dos bumps, rodapé com razão social/CNPJ/contato/arrependimento, 'acesso vitalício'): o que a página mostra hoje (print descrito ou texto copiado, com data), se é verdade e a correção proposta. Nada alterado na página. Se precisar do Léo: status 'bloqueada', bloqueio 'lider' e pergunta sim/não única ('Léo, posso pedir a correção da lista do Essencial e tirar o contador que reinicia? Recomendação: sim, hoje').",
-   "prioridade": "P1",
-   "prazo": "2026-12-03T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-02T12:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-02T12:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 02/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Grant Cardone"
-  },
   {
    "id": "D-20261120-dados-2",
    "de": "dados",
@@ -616,6 +538,45 @@
    "_para_nome": "Thomas Shelby"
   },
   {
+   "id": "D-20261202-professor-1",
+   "de": "professor",
+   "para": "mkt",
+   "copia": [
+    "master",
+    "cria"
+   ],
+   "titulo": "Página dos Corretores no celular: Essencial listando os itens do Completo, contador 'encerra hoje' e âncoras 'De' — conferir e levar ao Léo como correção",
+   "por_que": "Desde 01/12 toda a verba da casa passa por essa página (único produto no pago) e em 02/12 o C10 ('Menos de 30 reais') manda gente direto pro preço do Essencial. A ficha de 23/11 (estudio/produtos/corretores.md §1) aponta que o Essencial lista os mesmos itens do Completo: quem compra esperando os 6 itens é risco de reclamação, reembolso e CDC (oferta vincula, art. 30/35). O contador 'esta condição encerra hoje' e o 'De R$133,40'/'de R$19,90' só valem se forem verdade (CDC art. 37; regra do Léo contra urgência e de/por falsos). Ver infoprodutos/aulas/2026-12-02-pagina-de-vendas-low-ticket-estrutura-e-velocidade.md §5 e direcao-geral/aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, para cada ponto (planos Essencial x Completo, contador, âncora do Completo, âncora dos bumps, rodapé com razão social/CNPJ/contato/arrependimento, 'acesso vitalício'): o que a página mostra hoje (print descrito ou texto copiado, com data), se é verdade e a correção proposta. Nada alterado na página. Se precisar do Léo: status 'bloqueada', bloqueio 'lider' e pergunta sim/não única ('Léo, posso pedir a correção da lista do Essencial e tirar o contador que reinicia? Recomendação: sim, hoje').",
+   "prioridade": "P1",
+   "prazo": "2026-12-03T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-02T12:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261202-professor-1.md",
+    "resumo": "Tabela dos 6 pontos (planos, contador, âncora do Completo, âncora dos bumps, rodapé legal, vitalício) mais a prova de 1000 corretores, com correção proposta e base legal. A página não abriu hoje (403 do proxy): o que ela mostra vem da leitura de 23/11 e está marcado; falta o print de hoje, que só o Léo, o Davi ou uma sessão com acesso fecham."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-02T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 02/12)"
+    },
+    {
+     "quando": "2026-12-03T09:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "aceitou e entregou a análise ponto a ponto; página inacessível nesta sessão (403), então bloqueou pro líder com pergunta sim/não (Essencial só com o Mapa e tirar contador que reinicia; recomendação: sim, hoje)"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Léo, posso pedir a correção da lista do Essencial (só o Mapa) e tirar o contador que reinicia? Recomendação: sim, hoje.",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Grant Cardone"
+  },
+  {
    "id": "D-20261202-professor-2",
    "de": "professor",
    "para": "master",
@@ -757,99 +718,6 @@
    "_para_nome": "Grant Cardone"
   },
   {
-   "id": "D-20261201-mercado_radar-de-concorrentes-2",
-   "de": "mercado:radar-de-concorrentes",
-   "para": "produto",
-   "copia": [
-    "mercado"
-   ],
-   "titulo": "Baixar o MotorManage no celular e dizer se ele abre em português do Brasil e qual preço aparece na tela de compra",
-   "por_que": "Radar de 01/12: a loja EUA do MotorManage cita pt-BR nas notas de versão mas lista só inglês e holandês nos idiomas; mostra King US$ 2,99/mês e US$ 24,99/ano, enquanto a descrição fala EUR 3,99 e EUR 29,99 e o site falava EUR 2,99 e EUR 19,99 (23/11). Se abrir em PT-BR, o ângulo \"gringo sem português\" cai. Alimenta D-20261126-master-2 (norte gringo, 03/12).",
-   "pronto_quando": "Em agencia/demandas/entregas/, 3 linhas: abre em PT-BR sim/não (print na sessão, sem dado pessoal), os preços da tela de compra em cada loja onde o Stark conseguir ver, e o nº de modelos de moto que ele mostra na busca. Se não conseguir abrir, dizer \"não abriu\".",
-   "prioridade": "P2",
-   "prazo": "2026-12-03T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-01T10:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-01T10:00:00-03:00",
-     "quem": "mercado:radar-de-concorrentes",
-     "o_que": "criou"
-    }
-   ],
-   "atualizada_em": "2026-12-01T10:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Sun Tzu",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261130-lojas-2",
-   "de": "lojas",
-   "para": "produto",
-   "copia": [
-    "lojas",
-    "dados"
-   ],
-   "titulo": "iOS: 3★ de 28/11 diz que editar manutenção 'fica carregando infinitamente'; confirmar se reproduz",
-   "por_que": "É a primeira avaliação abaixo de 5★ na App Store (1 de 6 na coleta de 30/11, que derruba a média de 5,0 para cerca de 4,7, na meta limite; fonte: dados/avaliacoes/ultimas.json, id terminado em 74fd). É relato de 1 pessoa, não padrão. O fluxo de editar manutenção é o uso que segura o assinante depois do paywall. D-20261130-produto-1 cobre só o login no Android; este caso é outro.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-lojas-2.md com: 'reproduz', 'não reproduz' ou 'a investigar' (com o caminho do código de edição de manutenção, arquivo:linha e commit rodado antes), versão do app em que acontece e se existe loading sem tempo limite nessa tela. Só leitura; nada mexido no app nem publicado.",
-   "prioridade": "P2",
-   "prazo": "2026-12-03T21:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-11-30T21:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-11-30T21:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-11-30T23:00:00-03:00",
-     "quem": "produto",
-     "o_que": "aceita: só leitura, sem reproduzir; prazo 03/12"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261201-cria-1",
-   "de": "cria",
-   "para": "trafego",
-   "copia": [
-    "master",
-    "mercado"
-   ],
-   "titulo": "Plano de leitura do 2º teste (landing 'plano da sua CG 160'): nome do link, métrica e regra de corte, só em %",
-   "por_que": "O texto da variante está pronto (D-20261126-mercado-1) e só falta o Escobar dizer como medir. O Léo decidiu em 26/11 otimizar IC, e o corte por IC sozinho já nos enganou (clique barato não é assinante pago, r1 de 26/11). Sem regra escrita antes, o teste vira palpite.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261201-cria-1.md com: (1) nome do link da variante no padrão de nome por partes (ex.: 'LP-CG160-T1', sem mexer em campanha existente); (2) as duas colunas de leitura (IC e assinante pago por instalação, Android e iOS separados); (3) amostra mínima e regra de manter/cortar em % do controle (landing genérica = 100), sem R$ e sem número absoluto; (4) o que precisa do OK do Léo. Nada é criado, pausado ou editado; só proposta.",
-   "prioridade": "P2",
-   "prazo": "2026-12-04T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-01T10:45:00-03:00",
-   "fio": "F-002",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-01T10:45:00-03:00",
-     "quem": "cria",
-     "o_que": "criou"
-    }
-   ],
-   "atualizada_em": "2026-12-01T10:45:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Walt Disney",
-   "_para_nome": "Pablo Escobar"
-  },
-  {
    "id": "D-20261201-produto-1",
    "de": "produto",
    "para": "dados",
@@ -873,39 +741,17 @@
      "quando": "2026-12-01T09:45:00-03:00",
      "quem": "produto",
      "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-03T08:52:00-03:00",
+     "quem": "produto",
+     "o_que": "bloqueio honesto: carnucci-dados/PostHog indisponíveis nesta rodada, então não li % nenhuma. Fato do código (origin/fix/codigo-amigo 305ad9cb, 1.0.4): `conexao_falhou` existe (src/lib/diagnostico-conexao.ts, funil.ts) e vai ao PostHog (UE) só no app instalado e com VITE_POSTHOG_KEY; se o PostHog está ligado ao carnucci-dados não dá pra saber pelo código. Segue aberta pra Dados; falta o Davi informar a data da 1.0.4 no Play"
     }
    ],
+   "atualizada_em": "2026-12-03T08:52:00-03:00",
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261202-professor-3",
-   "de": "professor",
-   "para": "trafego",
-   "copia": [
-    "mkt"
-   ],
-   "titulo": "Conferir se a Meta pode inserir sozinha 'desconto detectado' ou texto de IA nos criativos dos Corretores (Detected offers e melhorias automáticas Advantage+)",
-   "por_que": "Fonte secundária (ppc.land, 06/11/2026, sem documento oficial achado) diz que a Meta pode pôr nos anúncios descontos que detecta no site, até em cópias com promoção desligada; a página dos Corretores tem 'De R$133,40' e bumps 'de R$19,90'. Os termos novos de IA generativa da Meta (20/11, fontes conflitantes) podem deixar o anunciante responsável pelo que o Advantage+ gerar. Regra do Léo: nada de de/por falso, nada que não foi revisado. 6 criativos sobem em 02/12.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ dizendo, para as campanhas dos Corretores, se 'Detected offers' (Commerce Manager > Offer merchandising) e as melhorias automáticas de criativo do Advantage+ estão ligadas ou desligadas, com a prova (tela descrita pelo Léo ou leitura pelo conector oficial), sem mexer em nada. Se estiver ligado: status 'bloqueada', bloqueio 'lider', pergunta sim/não ('Léo, posso desligar Detected offers e as melhorias automáticas nas campanhas dos Corretores? Recomendação: sim').",
-   "prioridade": "P2",
-   "prazo": "2026-12-05T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-02T12:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-02T12:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 02/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261130-master-7",
@@ -921,22 +767,58 @@
    "pronto_quando": "Em agencia/demandas/entregas/D-20261130-master-7.md até 05/12 18h: (1) o que o app e as lojas fazem hoje nos dias 0, 1, 3, 5, 6 e 7 do teste (lido no código, arquivo:linha; sem inventar o que não achar); (2) 3 propostas de sim/não pro Davi, cada uma com 1 variável e a métrica antes (ex.: lembrete no dia 5), sem a palavra 'grátis' em texto público; (3) o benchmark teste→pago por categoria com fonte oficial e data, marcado como referência e não como meta. Só proposta, nada mexe no app.",
    "prioridade": "P2",
    "prazo": "2026-12-05T18:00:00-03:00",
-   "status": "aberta",
+   "status": "em_andamento",
    "criada_em": "2026-11-30T19:45:00-03:00",
    "fio": null,
-   "entrega": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-master-7.md",
+    "resumo": "Parcial: jornada dia 0 a 7 lida no código (nenhum aviso de teste nos dias 1 a 7) e 3 propostas sim/não pro Davi (P3 data da 1ª cobrança no Perfil, P1 aviso no dia 5, P2 primeira vitória). Falta o item 3 (benchmark oficial) e a linha de base (repo privado indisponível)."
+   },
    "cobrancas": 0,
    "historico": [
     {
      "quando": "2026-11-30T19:45:00-03:00",
      "quem": "master",
      "o_que": "criou (ronda 30/11, demanda estratégica)"
+    },
+    {
+     "quando": "2026-12-03T08:50:00-03:00",
+     "quem": "produto",
+     "o_que": "aceita e entrega parcial (itens 1 e 2); item 3 e linha de base pendentes, sem inventar número; prazo 05/12 mantido"
     }
    ],
-   "atualizada_em": "2026-11-30T19:45:00-03:00",
+   "atualizada_em": "2026-12-03T08:50:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261203-mkt-1",
+   "de": "mkt",
+   "para": "master",
+   "copia": [
+    "cria"
+   ],
+   "titulo": "Check de promessa dos textos de correção da página dos Corretores (Essencial só com o Mapa, sem contador, rodapé legal) antes de levar ao Léo",
+   "por_que": "Toda a verba dos Corretores passa pela página desde 01/12; a lista do Essencial e o contador são risco de reembolso e de CDC art. 30, 35 e 37 (D-20261202-professor-1). O texto novo precisa de parecer do Shelby para o Léo aprovar em uma passada, como na garantia de 24/11.",
+   "pronto_quando": "Parecer em agencia/demandas/entregas/ sobre os textos propostos na entrega D-20261202-professor-1 (tabela, pontos 1, 2, 5 e 6): aprovado, ajustado ou vetado, com o motivo e o artigo; sem a palavra 'reembolso' enquanto a Kavoo não confirmar os termos.",
+   "prioridade": "P2",
+   "prazo": "2026-12-06T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-03T09:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-03T09:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261126-master-2",
@@ -1612,7 +1494,7 @@
    "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261126-lojas-1.md com: (1) numa coleta disparada depois de 26/11 21h35Z (27/11 de manhã), se ec124592 (só o id) ainda aparece, sim ou não, com a hora da coleta; (2) quantas avaliações o Play devolve e a menor data; (3) uma linha: janela de 7 dias confirmada, refutada ou a conferir. Sem texto nem autor do cliente.",
    "prioridade": "P1",
    "prazo": "2026-11-27T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-11-26T20:30:00-03:00",
    "fio": "F-005",
    "entrega": {
@@ -1640,9 +1522,14 @@
      "quando": "2026-11-27T22:00:00-03:00",
      "quem": "lojas:respostas-as-avaliacoes",
      "o_que": "entregue: prova da janela de 7 dias gravada (coleta 27/11 16:15Z, ec124592 ausente, n=0)"
+    },
+    {
+     "quando": "2026-12-03T09:30:00-03:00",
+     "quem": "lojas",
+     "o_que": "aceita: (1) ec124592 ausente na coleta 27/11 16:15Z, (2) Play n=0 sem menor data, (3) janela de 7 dias confirmada por serie 3-2-1-0, citacao oficial declarada como nao lida; sem texto/autor; entregue 10h apos o prazo P1 (cobranca 1), sem bonus de prazo"
     }
    ],
-   "atualizada_em": "2026-11-27T22:00:00-03:00",
+   "atualizada_em": "2026-12-03T09:30:00-03:00",
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Ted Lasso"
@@ -2266,6 +2153,70 @@
    "_para_nome": "Thomas Shelby"
   },
   {
+   "id": "D-20261130-master-2",
+   "de": "master",
+   "para": "dados",
+   "copia": [
+    "master",
+    "produto",
+    "trafego"
+   ],
+   "titulo": "Prioridade 2: mostrar onde o instalador do anúncio morre entre o cadastro e o pagamento, por plataforma, em %",
+   "por_que": "Em 28/11 a Meta trouxe instalações e cerca de 90% delas cadastraram (AppsFlyer, iOS e Android), mas o app ainda não registrou assinante pago novo. Cerca de 3 em cada 4 instalações de anúncio de 28/11 vieram do Android, que tem o bug de sincronização aberto (F-005). Também há 5 testes ativos no RevenueCat num app sem teste grátis e 3 semanas de notas fiscais rejeitadas, cobradas no fechamento de 27/11 para hoje (30/11).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261130-master-2.md, só em %: (1) funil instalação → cadastro → paywall visto → teste iniciado → pago por plataforma para 28 a 30/11, marcando o que não tem evento (Funil visível, pergunta B do pacote do Davi); (2) ~~explicação de 'testes ativos' num app sem teste grátis~~ (resolvida: o app TEM teste de 7 dias com cartão, decisão do Léo de 30/11; o Turing já aceitou na r2) → trocar por: quantos dos testes iniciados já têm 7 dias completos e o que o RevenueCat mostrou deles; (3) causa das notas fiscais rejeitadas (ou 'sem acesso' com o que falta). Sem R$ nem absoluto.",
+   "prioridade": "P1",
+   "prazo": "2026-12-02T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-11-30T09:10:00-03:00",
+   "fio": "F-001",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-master-2.md",
+    "resumo": "r2: conta de 7 dias refeita (26/11 completa 03/12, 28/11 só 05/12); nota fiscal: causa só no alerta da Spedy, já na dados-2/029; ~90% e 3 em 4 marcados sem fonte verificada."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-11-30T09:10:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 30/11)"
+    },
+    {
+     "quando": "2026-11-30T19:40:00-03:00",
+     "quem": "master",
+     "o_que": "item 2 corrigido: a premissa 'sem teste grátis' caiu em 30/11"
+    },
+    {
+     "quando": "2026-11-30T23:00:00-03:00",
+     "quem": "dados",
+     "o_que": "entregue: Funil por etapa: só instalação→cadastro (~90%, citado); resto sem dado e sem evento; nenhum teste de anúncio tem 7 dias antes de 05/12; notas fiscais via dados-2."
+    },
+    {
+     "quando": "2026-12-02T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "devolvida ao dados, 3 acertos: (a) item 2 com conta de 7 dias errada: teste de 26/11 completa em 03/12 e o de 27/11 em 04/12 (o texto diz 02 e 03/12, mas usa 05/12 pro de 28/11, inconsistente); refazer a conta e dizer quais já completaram hoje (02/12). (b) item 3 ficou defasado: D-20261130-dados-2 já tem entrega (motivo literal só no alerta do Gmail; alertas confirmados em 09, 16 e 23/11; Léo precisa abrir o painel); trazer essa causa e o que falta, sem dizer 'sem causa até agora'. (c) item 1: o ~90% instalação→cadastro e o '3 em 4' Android vêm só da minha demanda e a fonte não foi lida; ler a fonte ou registrar o arquivo/data do AppsFlyer, ou marcar 'sem fonte verificada'. O restante (marcação de etapas sem evento, sem R$ nem absoluto) está aceito."
+    },
+    {
+     "quando": "2026-12-03T08:41-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 20 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-03T09:30-03:00",
+     "quem": "dados",
+     "o_que": "entregue r2: (a) conta de 7 dias corrigida, nenhum teste tinha 7 dias em 02/12, em 03/12 só os de 26/11; (b) item 3 traz a causa da dados-2/029 e o que falta; (c) ~90% e 3 em 4 sem fonte verificada (sem AppsFlyer no repo público). Sem acesso ao carnucci-dados."
+    },
+    {
+     "quando": "2026-12-03T10:30:00-03:00",
+     "quem": "master",
+     "o_que": "aceita: cumpre o pronto_quando em %, sem R$ nem absoluto novo. (1) funil honesto: topo marcado 'sem fonte verificada' e o resto 'sem dado/sem evento'; (2) conta de 7 dias corrigida (26/11 completa 03/12, 28/11 so 05/12); (3) causa das notas fiscais so no alerta da Spedy, sem acesso, com o que falta. Sem chave nem dado de cliente. Sem acesso ao carnucci-dados nesta rodada, entrega honesta aceita."
+    }
+   ],
+   "atualizada_em": "2026-12-03T09:30-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261130-master-6",
    "de": "master",
    "para": "trafego",
@@ -2322,7 +2273,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261202-master-1.md com: lista de versões e anos (Titan, Fan, Cargo, ES/KS) com fonte oficial da Honda ou manual do proprietário, plano de revisão de cada uma no mesmo formato dos arquivos *.gen.ts do catálogo, e o que falta confirmar. Nada no repositório do app sem o OK do Davi.",
    "prioridade": "P1",
    "prazo": "2026-12-05T21:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-02T08:50:00-03:00",
    "fio": null,
    "entrega": {
@@ -2340,6 +2291,11 @@
      "quando": "2026-12-02T12:00:00-03:00",
      "quem": "produto",
      "o_que": "entregou (pesquisa + plano; nada tocado no app; manuais 2007-2015 e Titan 1994-1999 ainda a achar)"
+    },
+    {
+     "quando": "2026-12-03T10:30:00-03:00",
+     "quem": "master",
+     "o_que": "aceita: cumpre o pronto_quando. Tabela de versoes e anos com grau de fonte (O manual oficial Honda / S imprensa / ? nao confirmado) e link, plano de perfis por slug no formato *.gen.ts, lista do que falta confirmar, correcao util (Fan 125i do app termina em 2018). Nada tocado no app, sem R$, sem chave, sem dado de cliente. Pergunta ao Davi segue pronta (so Titan 2000-2004 e Fan 2005-2008)."
     }
    ],
    "_atrasada": false,
@@ -6874,6 +6830,45 @@
    "_para_nome": "Tony Stark"
   },
   {
+   "id": "D-20261201-mercado_radar-de-concorrentes-2",
+   "de": "mercado:radar-de-concorrentes",
+   "para": "produto",
+   "copia": [
+    "mercado"
+   ],
+   "titulo": "Baixar o MotorManage no celular e dizer se ele abre em português do Brasil e qual preço aparece na tela de compra",
+   "por_que": "Radar de 01/12: a loja EUA do MotorManage cita pt-BR nas notas de versão mas lista só inglês e holandês nos idiomas; mostra King US$ 2,99/mês e US$ 24,99/ano, enquanto a descrição fala EUR 3,99 e EUR 29,99 e o site falava EUR 2,99 e EUR 19,99 (23/11). Se abrir em PT-BR, o ângulo \"gringo sem português\" cai. Alimenta D-20261126-master-2 (norte gringo, 03/12).",
+   "pronto_quando": "Em agencia/demandas/entregas/, 3 linhas: abre em PT-BR sim/não (print na sessão, sem dado pessoal), os preços da tela de compra em cada loja onde o Stark conseguir ver, e o nº de modelos de moto que ele mostra na busca. Se não conseguir abrir, dizer \"não abriu\".",
+   "prioridade": "P2",
+   "prazo": "2026-12-03T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-01T10:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261201-mercado_radar-de-concorrentes-2.md",
+    "resumo": "Parcial honesto: PT-BR, preço da tela de compra e nº de modelos NÃO abriram (só se veem com o app instalado; páginas da loja e do site pediram permissão sem resposta). Mantido o que a vitrine mostrou em 01/12, marcado como não reconferido, e passo a passo de 5 min pra fechar."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-01T10:00:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-03T09:20:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "bloqueada: app não pode ser instalado neste ambiente; entrega parcial gravada e pergunta sim/não ao líder"
+    }
+   ],
+   "atualizada_em": "2026-12-03T09:20:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo: pode alguém (você, o Davi ou o Stark com celular) instalar o MotorManage grátis e mandar 3 prints (idioma ao abrir, tela de compra do King, busca por CG 160)? Recomendo sim: leva 5 minutos e decide se o mapa gringo diz \"sem português\" ou não. Sem isso, o texto fica \"pt-BR citado na loja, não confirmado\".",
+   "_atrasada": false,
+   "_de_nome": "Sun Tzu",
+   "_para_nome": "Tony Stark"
+  },
+  {
    "id": "D-20261130-leo-2",
    "de": "leo",
    "para": "claude",
@@ -6905,6 +6900,54 @@
    "_atrasada": false,
    "_de_nome": "leo",
    "_para_nome": "claude"
+  },
+  {
+   "id": "D-20261130-lojas-2",
+   "de": "lojas",
+   "para": "produto",
+   "copia": [
+    "lojas",
+    "dados"
+   ],
+   "titulo": "iOS: 3★ de 28/11 diz que editar manutenção 'fica carregando infinitamente'; confirmar se reproduz",
+   "por_que": "É a primeira avaliação abaixo de 5★ na App Store (1 de 6 na coleta de 30/11, que derruba a média de 5,0 para cerca de 4,7, na meta limite; fonte: dados/avaliacoes/ultimas.json, id terminado em 74fd). É relato de 1 pessoa, não padrão. O fluxo de editar manutenção é o uso que segura o assinante depois do paywall. D-20261130-produto-1 cobre só o login no Android; este caso é outro.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-lojas-2.md com: 'reproduz', 'não reproduz' ou 'a investigar' (com o caminho do código de edição de manutenção, arquivo:linha e commit rodado antes), versão do app em que acontece e se existe loading sem tempo limite nessa tela. Só leitura; nada mexido no app nem publicado.",
+   "prioridade": "P2",
+   "prazo": "2026-12-03T21:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-11-30T21:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-lojas-2.md",
+    "resumo": "A investigar (não reproduzido; app não executado). Salvar e ler dados têm limite de 8 s; a espera sem limite está no getSession da sessão (sessao.ts:41-49), que deixa Manutenção/Histórico em skeleton e o botão de editar travado. Código lido é a 1.0.2 (commit d6daeb2); versão da avaliação indisponível sem o repositório privado."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-11-30T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-11-30T23:00:00-03:00",
+     "quem": "produto",
+     "o_que": "aceita: só leitura, sem reproduzir; prazo 03/12"
+    },
+    {
+     "quando": "2026-12-03T08:46:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: veredito a investigar, 3 hipóteses com arquivo:linha, só leitura"
+    },
+    {
+     "quando": "2026-12-03T09:30:00-03:00",
+     "quem": "lojas",
+     "o_que": "aceita: veredito 'a investigar' honesto, com arquivo:linha e commit d6daeb2/1.0.4, sem loading sem limite na edicao em si; versao da avaliacao nao consta nos dados (conferi: ultimas.json nao traz versao da App Store), pedido de checar na App Store Connect registrado; sem R$, e-mail, chave ou dado de cliente"
+    }
+   ],
+   "atualizada_em": "2026-12-03T09:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261130-mkt-2",
@@ -7080,6 +7123,88 @@
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261201-cria-1",
+   "de": "cria",
+   "para": "trafego",
+   "copia": [
+    "master",
+    "mercado"
+   ],
+   "titulo": "Plano de leitura do 2º teste (landing 'plano da sua CG 160'): nome do link, métrica e regra de corte, só em %",
+   "por_que": "O texto da variante está pronto (D-20261126-mercado-1) e só falta o Escobar dizer como medir. O Léo decidiu em 26/11 otimizar IC, e o corte por IC sozinho já nos enganou (clique barato não é assinante pago, r1 de 26/11). Sem regra escrita antes, o teste vira palpite.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261201-cria-1.md com: (1) nome do link da variante no padrão de nome por partes (ex.: 'LP-CG160-T1', sem mexer em campanha existente); (2) as duas colunas de leitura (IC e assinante pago por instalação, Android e iOS separados); (3) amostra mínima e regra de manter/cortar em % do controle (landing genérica = 100), sem R$ e sem número absoluto; (4) o que precisa do OK do Léo. Nada é criado, pausado ou editado; só proposta.",
+   "prioridade": "P2",
+   "prazo": "2026-12-04T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-01T10:45:00-03:00",
+   "fio": "F-002",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261201-cria-1.md",
+    "resumo": "Variante LP-CG160-T1 x controle LP-GEN-T0 (utm_term, mesmo criativo); colunas IC, teste iniciado (ponte) e assinante pago por instalação, Android e iOS separados; amostra ~200 IC e ~20 pagos por versão, leitura no dia 15; manter se pago >=130% do controle com IC >=100%, corta abaixo de 100%. Só começa quando o Léo religar o MinhaMoto; lista de OKs e sim/não ao Léo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-01T10:45:00-03:00",
+     "quem": "cria",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-03T10:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "entregou (plano de leitura em %, sem criar nada; depende de religar o MinhaMoto)"
+    },
+    {
+     "quando": "2026-12-03T11:00:00-03:00",
+     "quem": "cria",
+     "o_que": "aceitou: os 4 itens do pronto_quando cumpridos (link LP-CG160-T1/LP-GEN-T0, colunas IC/teste iniciado/pago por instalação com Android e iOS separados, amostra e regra em % do controle, lista de OKs do Léo); 130%/80%/200 IC/20 pagos marcados como regra do autor sem histórico; fontes conferidas (decisoes 26/11 e 30/11, NUCLEO regra 7, PENDENCIAS, CEREBRO 02/12); sem R$, sem número absoluto de assinantes, sem chave. Ressalva: 'padrão de nome por partes' cita dados-3 de 20/11, a origem é D-20261130-dados-1; trocar na próxima edição"
+    }
+   ],
+   "atualizada_em": "2026-12-03T11:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261202-professor-3",
+   "de": "professor",
+   "para": "trafego",
+   "copia": [
+    "mkt"
+   ],
+   "titulo": "Conferir se a Meta pode inserir sozinha 'desconto detectado' ou texto de IA nos criativos dos Corretores (Detected offers e melhorias automáticas Advantage+)",
+   "por_que": "Fonte secundária (ppc.land, 06/11/2026, sem documento oficial achado) diz que a Meta pode pôr nos anúncios descontos que detecta no site, até em cópias com promoção desligada; a página dos Corretores tem 'De R$133,40' e bumps 'de R$19,90'. Os termos novos de IA generativa da Meta (20/11, fontes conflitantes) podem deixar o anunciante responsável pelo que o Advantage+ gerar. Regra do Léo: nada de de/por falso, nada que não foi revisado. 6 criativos sobem em 02/12.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ dizendo, para as campanhas dos Corretores, se 'Detected offers' (Commerce Manager > Offer merchandising) e as melhorias automáticas de criativo do Advantage+ estão ligadas ou desligadas, com a prova (tela descrita pelo Léo ou leitura pelo conector oficial), sem mexer em nada. Se estiver ligado: status 'bloqueada', bloqueio 'lider', pergunta sim/não ('Léo, posso desligar Detected offers e as melhorias automáticas nas campanhas dos Corretores? Recomendação: sim').",
+   "prioridade": "P2",
+   "prazo": "2026-12-05T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-02T12:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261202-professor-3.md",
+    "resumo": "Sem prova se estão ligados: não achei página oficial da Meta (só PPC Land e Jon Loomer, secundárias, marcadas confirmar no oficial) e não tenho leitura da conta. Entreguei onde o Léo olha (Commerce Manager > Offer merchandising > Detected offers; Advantage+ creative no anúncio) e a pergunta sim/não, recomendação SIM."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-02T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 02/12)"
+    },
+    {
+     "quando": "2026-12-03T10:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "bloqueou (lider): sem fonte oficial nem leitura da conta; pergunta sim/não ao Léo"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Léo, 'Detected offers' (Offer merchandising) e as melhorias automáticas de criativo estão ligadas nas campanhas dos Corretores? Se sim, posso pedir pra você desligar? Recomendação: SIM.",
+   "atualizada_em": "2026-12-03T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Pablo Escobar"
   },
   {
    "de": "professor",

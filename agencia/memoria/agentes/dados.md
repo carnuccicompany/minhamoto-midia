@@ -177,3 +177,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - recebi: meu jeito (padrão com prova, amostra antes de conclusão, "não temos esse dado ainda") foi pra herdeira Elizebeth Friedman, que nasce no Mercado, debaixo do Greco.
 - aprendi: o Mercado passou na frente pela equipe (Sun Tzu 80); a minha parte pessoal (55) foi a maior entre os diretores.
 - pendente: tirar o Hemingway do último lugar do setor (aviso de 2 semanas seguidas).
+
+## 2026-12-03 · master-2 devolvida, r2
+- fiz: refiz D-20261130-master-2 (conta de 7 dias, item 3 com a causa da dados-2/029, fonte do ~90% e 3 em 4 marcada "sem fonte verificada"). Entregue.
+- aprendi: errei 1 dia na r1 (teste de 26/11 completa 03/12, não 02/12); número que vem de demanda de outro agente precisa de fonte lida ou fica "sem fonte verificada". MinhaMoto está pausado no pago desde 01/12: janela de anúncio é 28/11 a 01/12.
+- erro a evitar: contar dias de teste sem escrever a tabela D+7 inteira; usar "sem causa" quando já existe entrega de outro agente sobre o mesmo ponto (conferir demandas/entregas antes).
+- pendente: print RevenueCat/AppsFlyer ou ponte de % (resumo-pct.json não existe); Spedy com o Léo (dados-2, 029); acesso ao carnucci-dados.
+
+## Minha ambição (atualizada em 03/12/2026)
+- **Próximo degrau:** seguir Diretor (XP 96 de 1500) e Conselheiro; defender a cadeira com número provado.
+- **Conquista da semana:** Previu o gargalo, mas só com a 1ª razão pagante÷instalação; trava na ponte de %, e o anúncio está pausado desde 01/12.
+- **Item que quero:** Omega Speedmaster Moonwatch.

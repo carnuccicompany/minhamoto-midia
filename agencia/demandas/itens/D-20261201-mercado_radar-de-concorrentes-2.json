@@ -10,17 +10,27 @@
   "pronto_quando": "Em agencia/demandas/entregas/, 3 linhas: abre em PT-BR sim/não (print na sessão, sem dado pessoal), os preços da tela de compra em cada loja onde o Stark conseguir ver, e o nº de modelos de moto que ele mostra na busca. Se não conseguir abrir, dizer \"não abriu\".",
   "prioridade": "P2",
   "prazo": "2026-12-03T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-01T10:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261201-mercado_radar-de-concorrentes-2.md",
+    "resumo": "Parcial honesto: PT-BR, preço da tela de compra e nº de modelos NÃO abriram (só se veem com o app instalado; páginas da loja e do site pediram permissão sem resposta). Mantido o que a vitrine mostrou em 01/12, marcado como não reconferido, e passo a passo de 5 min pra fechar."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-01T10:00:00-03:00",
       "quem": "mercado:radar-de-concorrentes",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-03T09:20:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "bloqueada: app não pode ser instalado neste ambiente; entrega parcial gravada e pergunta sim/não ao líder"
     }
   ],
-  "atualizada_em": "2026-12-01T10:00:00-03:00"
+  "atualizada_em": "2026-12-03T09:20:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo: pode alguém (você, o Davi ou o Stark com celular) instalar o MotorManage grátis e mandar 3 prints (idioma ao abrir, tela de compra do King, busca por CG 160)? Recomendo sim: leva 5 minutos e decide se o mapa gringo diz \"sem português\" ou não. Sem isso, o texto fica \"pt-BR citado na loja, não confirmado\"."
 }

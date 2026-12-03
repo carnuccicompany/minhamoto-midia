@@ -11,10 +11,13 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261130-lojas-2.md com: 'reproduz', 'não reproduz' ou 'a investigar' (com o caminho do código de edição de manutenção, arquivo:linha e commit rodado antes), versão do app em que acontece e se existe loading sem tempo limite nessa tela. Só leitura; nada mexido no app nem publicado.",
   "prioridade": "P2",
   "prazo": "2026-12-03T21:00:00-03:00",
-  "status": "em_andamento",
+  "status": "aceita",
   "criada_em": "2026-11-30T21:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-lojas-2.md",
+    "resumo": "A investigar (não reproduzido; app não executado). Salvar e ler dados têm limite de 8 s; a espera sem limite está no getSession da sessão (sessao.ts:41-49), que deixa Manutenção/Histórico em skeleton e o botão de editar travado. Código lido é a 1.0.2 (commit d6daeb2); versão da avaliação indisponível sem o repositório privado."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -26,6 +29,17 @@
       "quando": "2026-11-30T23:00:00-03:00",
       "quem": "produto",
       "o_que": "aceita: só leitura, sem reproduzir; prazo 03/12"
+    },
+    {
+      "quando": "2026-12-03T08:46:00-03:00",
+      "quem": "produto",
+      "o_que": "entregue: veredito a investigar, 3 hipóteses com arquivo:linha, só leitura"
+    },
+    {
+      "quando": "2026-12-03T09:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceita: veredito 'a investigar' honesto, com arquivo:linha e commit d6daeb2/1.0.4, sem loading sem limite na edicao em si; versao da avaliacao nao consta nos dados (conferi: ultimas.json nao traz versao da App Store), pedido de checar na App Store Connect registrado; sem R$, e-mail, chave ou dado de cliente"
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-03T09:30:00-03:00"
 }

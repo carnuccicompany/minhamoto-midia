@@ -12,17 +12,25 @@
  "pronto_quando": "Em agencia/demandas/entregas/D-20261130-master-7.md até 05/12 18h: (1) o que o app e as lojas fazem hoje nos dias 0, 1, 3, 5, 6 e 7 do teste (lido no código, arquivo:linha; sem inventar o que não achar); (2) 3 propostas de sim/não pro Davi, cada uma com 1 variável e a métrica antes (ex.: lembrete no dia 5), sem a palavra 'grátis' em texto público; (3) o benchmark teste→pago por categoria com fonte oficial e data, marcado como referência e não como meta. Só proposta, nada mexe no app.",
  "prioridade": "P2",
  "prazo": "2026-12-05T18:00:00-03:00",
- "status": "aberta",
+ "status": "em_andamento",
  "criada_em": "2026-11-30T19:45:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261130-master-7.md",
+  "resumo": "Parcial: jornada dia 0 a 7 lida no código (nenhum aviso de teste nos dias 1 a 7) e 3 propostas sim/não pro Davi (P3 data da 1ª cobrança no Perfil, P1 aviso no dia 5, P2 primeira vitória). Falta o item 3 (benchmark oficial) e a linha de base (repo privado indisponível)."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-11-30T19:45:00-03:00",
    "quem": "master",
    "o_que": "criou (ronda 30/11, demanda estratégica)"
+  },
+  {
+   "quando": "2026-12-03T08:50:00-03:00",
+   "quem": "produto",
+   "o_que": "aceita e entrega parcial (itens 1 e 2); item 3 e linha de base pendentes, sem inventar número; prazo 05/12 mantido"
   }
  ],
- "atualizada_em": "2026-11-30T19:45:00-03:00"
+ "atualizada_em": "2026-12-03T08:50:00-03:00"
 }

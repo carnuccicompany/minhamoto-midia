@@ -11,16 +11,26 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, para cada ponto (planos Essencial x Completo, contador, âncora do Completo, âncora dos bumps, rodapé com razão social/CNPJ/contato/arrependimento, 'acesso vitalício'): o que a página mostra hoje (print descrito ou texto copiado, com data), se é verdade e a correção proposta. Nada alterado na página. Se precisar do Léo: status 'bloqueada', bloqueio 'lider' e pergunta sim/não única ('Léo, posso pedir a correção da lista do Essencial e tirar o contador que reinicia? Recomendação: sim, hoje').",
   "prioridade": "P1",
   "prazo": "2026-12-03T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-02T12:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261202-professor-1.md",
+    "resumo": "Tabela dos 6 pontos (planos, contador, âncora do Completo, âncora dos bumps, rodapé legal, vitalício) mais a prova de 1000 corretores, com correção proposta e base legal. A página não abriu hoje (403 do proxy): o que ela mostra vem da leitura de 23/11 e está marcado; falta o print de hoje, que só o Léo, o Davi ou uma sessão com acesso fecham."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-02T12:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 02/12)"
+    },
+    {
+      "quando": "2026-12-03T09:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceitou e entregou a análise ponto a ponto; página inacessível nesta sessão (403), então bloqueou pro líder com pergunta sim/não (Essencial só com o Mapa e tirar contador que reinicia; recomendação: sim, hoje)"
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo, posso pedir a correção da lista do Essencial (só o Mapa) e tirar o contador que reinicia? Recomendação: sim, hoje."
 }

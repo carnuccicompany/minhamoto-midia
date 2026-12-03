@@ -173,3 +173,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo" de novo, se a reprogramação for aceita antes de alguém ler custo sem veiculação.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-03 · Rodada de demandas
+- fiz: entreguei D-20261201-cria-1 (LP-CG160-T1 x LP-GEN-T0 por `utm_term`; colunas IC, teste iniciado e assinante pago por instalação, Android/iOS separados; ~200 IC e ~20 pagos por versão, decisão no dia 15; manter com pago ≥130% do controle e IC ≥100%; só começa com MinhaMoto religado). D-20261202-professor-3 bloqueada (lider): sem prova do estado de "Detected offers"/melhorias; sem página oficial da Meta achada, só PPC Land e Jon Loomer (secundárias); sim/não ao Léo, recomendo SIM. Nenhuma demanda nova criada.
+- aprendi: com teste de 7 dias o pago só fecha 7 dias depois, então a régua do pago precisa de leitura no dia 15 e de uma coluna-ponte (teste iniciado). Bug de login do Android afeta as duas páginas igual: a razão em % vale, a amostra demora. A Offers API da Meta é de oferta cadastrada, não de oferta detectada.
+- pendente: sem número de campanha (11ª rodada); religar MinhaMoto (Léo); 2ª URL da landing; resposta do Léo sobre Detected offers; Play ainda na 1.0.3?
+
+## Minha ambição (atualizada em 03/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": régua do 2º teste escrita antes do gasto, com o aviso de que o pago só fecha no dia 15 e de que IC alto pode ser clique barato.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

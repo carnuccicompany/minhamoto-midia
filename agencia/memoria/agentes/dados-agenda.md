@@ -82,3 +82,8 @@
 - Criadas: D-20261130-dados-1 (Escobar, nome por partes + código no link, 03/12), -2 (Moneypenny, notas fiscais rejeitadas, 01/12), -3 (Hemingway, relatório 07/12 com funil).
 - Devo: D-20261126-trafego-1 (venceu hoje 18h), D-20261123-trafego-3 (hoje 20h), trafego-1 de 27/11 (01/12), master-2 (02/12), produto-2 (04/12), produto-5 (01/12), professor-2 (10/12). Sem carnucci-dados: entrego "sem dado + dono".
 - Esperar: Léo (1.0.2, testes ativos no RevenueCat, print do pixel), lojas-1, ponte de % com funil_app.
+
+## 2026-12-03
+- master-2 (r2) entregue; Shelby confere em até 24 h (04/12).
+- 03/12: teste de 26/11 completa 7 dias; 04/12 o de 27/11; 05/12 o de 28/11. Quando houver print do RevenueCat, preencher a coluna data de início.
+- Seguem: ponte de % (resumo-pct.json) e acesso ao carnucci-dados; Spedy com o Léo (dados-2/029).

@@ -1,0 +1,25 @@
+{
+  "id": "D-20261203-mkt-1",
+  "de": "mkt",
+  "para": "master",
+  "copia": [
+    "cria"
+  ],
+  "titulo": "Check de promessa dos textos de correção da página dos Corretores (Essencial só com o Mapa, sem contador, rodapé legal) antes de levar ao Léo",
+  "por_que": "Toda a verba dos Corretores passa pela página desde 01/12; a lista do Essencial e o contador são risco de reembolso e de CDC art. 30, 35 e 37 (D-20261202-professor-1). O texto novo precisa de parecer do Shelby para o Léo aprovar em uma passada, como na garantia de 24/11.",
+  "pronto_quando": "Parecer em agencia/demandas/entregas/ sobre os textos propostos na entrega D-20261202-professor-1 (tabela, pontos 1, 2, 5 e 6): aprovado, ajustado ou vetado, com o motivo e o artigo; sem a palavra 'reembolso' enquanto a Kavoo não confirmar os termos.",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-03T09:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T09:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    }
+  ]
+}

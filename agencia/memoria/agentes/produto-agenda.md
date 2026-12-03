@@ -81,3 +81,8 @@
 
 ## Rodada 02/12
 - Entregue master-1 (CG 125 carburada: versões, fontes, plano por slug). Pendências: Davi decidir escopo da build; achar PDFs da Honda de Titan 1994-99 e Fan/Cargo 2007-15 e ler os 3 manuais inteiros; confirmar início da Fan (2004 ou 2005) e se o 125 de 2014-15 era carburado.
+
+## Rodada 03/12
+- Entregue: D-20261130-lojas-2 (a investigar; H1 sessao.ts getSession sem limite; H3 randomUUID em iOS 15.0-15.3). Parcial: D-20261130-master-7 (itens 1 e 2; falta benchmark oficial e linha de base). produto-1: bloqueio registrado (carnucci-dados indisponível).
+- Repo do app: main d6daeb2 (1.0.2); branch viva origin/fix/codigo-amigo 305ad9cb (1.0.4, 02/12). Rodar `git fetch origin` antes.
+- Pendências: Davi (versão e iOS da 3★; OK dos eventos sessao_pronta_ms e edicao_manutencao_resultado; data da 1.0.4 no Play); master-7 completar até 05/12 18h; produto-1 com Dados até 04/12 12h.

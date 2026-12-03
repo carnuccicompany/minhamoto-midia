@@ -73,3 +73,7 @@
 - Nova: D-20261202-mercado-1 (Bezos, banco de frases com data/versão, P3 09/12).
 - Prova de que errei: se os ganchos de "ansiedade" (não conecta) não subirem o teste iniciado quando o tráfego voltar, ou se o conserto do login mudar o padrão do Play.
 - Próxima: radar de 08/12; mapa gringo 03/12.
+
+## Atualização 03/12/2026 (Sun Tzu)
+- D-20261201-mercado_radar-de-concorrentes-2 (MotorManage em PT-BR e preço da tela de compra) bloqueada: só se vê com app instalado. Pergunta sim/não ao Léo (3 prints). Até lá, mapa gringo diz "pt-BR citado nas notas da loja, não confirmado".
+- Próxima: radar de 08/12; fechamento Fenabrave de nov.
