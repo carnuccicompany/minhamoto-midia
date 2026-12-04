@@ -7,7 +7,7 @@
   ],
   "titulo": "Mandar 3 perguntas à contabilidade (DCON) sobre imposto da empresa",
   "por_que": "Léo quer resolver a parte de imposto de renda da Carnucci (Simples Nacional, contabilidade DCON via Hubstrom). Pediu pra guardar as perguntas e responder/mandar em 04/12.",
-  "pronto_quando": "Léo mandou à DCON e registrou as respostas: (1) o que falta da parte de imposto de renda da empresa — declaração ou documento pendente nosso? (2) receita em dólar (Apple e Google Play) e da Kavoo entram certo na apuração? o W-8BEN-E enviado ao Google em 03/12 muda algo pra eles?",
+  "pronto_quando": "Léo mandou à DCON e registrou as respostas: (1) o que falta da parte de imposto de renda da empresa — declaração ou documento pendente nosso? (2) a receita das lojas de app (Apple e Google, que pagam em real a partir do exterior) e a da Kavoo entram certo na apuração? o W-8BEN-E enviado ao Google em 03/12 muda algo pra eles?",
   "prioridade": "P2",
   "prazo": "2026-12-04T23:59:00-03:00",
   "status": "aguardando_leo",
@@ -25,6 +25,11 @@
       "quando": "2026-12-04T16:50:00-03:00",
       "quem": "master",
       "o_que": "tirada a pergunta do DAS: Léo confirmou que pagou todos; nada indicava atraso"
+    },
+    {
+      "quando": "2026-12-04T16:55:00-03:00",
+      "quem": "master",
+      "o_que": "corrigido: não há receita em dólar; Apple e Google pagam em real"
     }
   ]
 }
