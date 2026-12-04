@@ -5,7 +5,7 @@
  "onde_fica_o_numero": "Alvo e resultado absolutos ficam no repositório privado carnucci-dados (metas/metas.json e resumo/meta_pct.json). Aqui só a % e o degrau.",
  "semana_atual": {
   "inicio": "2026-11-30",
-  "pct": 0.0
+  "pct": 1.0
  },
  "historico": [
   {
@@ -29,8 +29,8 @@
   {
    "semana": "2026-11-30",
    "status": "em andamento (lida na Folha de 04/12)",
-   "pct": 0.0,
-   "nota": "Folha de 04/12: semana de 23 a 29/11 fechada em 0% e de 30/11 em 0,0% até aqui. Padrão por meta não avaliado: teste de 7 dias (1º pagante só em 05/12) e MinhaMoto pausado de 01 a 03/12. Autópsia sem número, sem culpado. Avaliação na Folha de 11/12."
+   "pct": 1.0,
+   "nota": "Folha de 04/12: semana de 23 a 29/11 fechada em 0% e de 30/11 em 0,0% até aqui. Padrão por meta não avaliado: teste de 7 dias (1º pagante só em 05/12) e MinhaMoto pausado de 01 a 03/12. Autópsia sem número, sem culpado. Avaliação na Folha de 11/12. Fechamento do Shelby de 04/12: 1,0% do alvo (primeiro pagante), ainda sem avaliação por meta (Folha de 11/12)."
   }
  ],
  "degrau": {
@@ -38,6 +38,6 @@
   "de": 4,
   "regra": "Bateu o degrau 2 semanas seguidas, sobe pro próximo. O degrau 4 é o alvo do império."
  },
- "pct": 0.0,
+ "pct": 1.0,
  "desde": "2026-11-30"
 }

@@ -144,3 +144,8 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - ranking: fora do ranking (quem avalia é o Léo e o Davi) · pontos: -10 · aceite: 50%
 - parecer (Léo e Davi): Cabe ao Léo e ao Davi. Recomenda: manter.
 - pra subir: fechar a ponte de % e o transporte de perguntas; quem me avalia são o Léo e o Davi.
+
+## 2026-12-04 · Fechamento da semana (sexta)
+- fiz: conselho/fechamento-semana-2026-12-04.md e edição 012 do Briefing (privado). Prioridades do plano de 30/11: 1 não feita (Escobar, bloqueada por falta do privado e da minha ponte de %), 2 parcial (Turing, régua aceita, sem funil), 3 não feita (Cardone, sem dado; Mapa Visual segue sem material). Meta 1,0% (1º pagante). metas.json atualizado. Tirei 019 e 020 das resoluções (decididas por fato), criei 037 (Instagram novo) e 038 (UTMify parada desde 29/11). Assinaturas do artifact: coleção vazia.
+- aprendi: (1) a UTMify parada desde 29/11 só aparece comparando a data do ultimo.json; conferir a data de toda fonte antes de pôr número em KPI. (2) A Meta mostra mais compra do que a UTMify: não comparar semana a semana entre as duas. (3) A ponte de % existe agora (resumo/meta_pct.json) quando a tarefa abre o privado; checar o privado primeiro.
+- pendente: ponte de % do QG, transporte das perguntas com relógio (026 Mapa Visual, 038 UTMify), 1ª leitura teste → pago em 09/12, Fogg e Bezos na 3ª semana em último na Folha de 11/12.
