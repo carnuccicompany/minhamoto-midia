@@ -103,3 +103,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 03/12; 13 e-mails em 24h, nenhum assunto novo que peça o Léo (pedido de exclusão de conta já respondido pelo Léo; recarga nova da conta de anúncios paga de madrugada). 1 item marcado resolvido (recarga de 27/11, substituída pela nova). Sem notificação.
 - aprendi: recarga da dLocal paga aparece como dois e-mails no mesmo minuto (Pix enviado + pedido efetuado); conferir o valor pra saber qual pedido foi pago. Coleta de dados falhou 1x de madrugada; só vira item se falhar de novo na próxima rodada.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); robô do WhatsApp segue falhando todo dia (item de 26/11).
+
+## 2026-12-04 07:55
+- fiz: resumo da caixa de 04/12; 11 e-mails em 24h, 2 assuntos novos (Escobar: recarga nova da conta de anúncios gerada à noite e ainda sem pagamento; Turing: dados fiscais da empresa alterados no Google Pagamentos, em análise). 1 item marcado resolvido (Kavoo: pagamento confirmado na caixa em 03/12). Correspondência atualizada no repositório privado.
+- aprendi: pendência que subiu com relógio (Kavoo, 01/12) foi fechada pelo Léo em 2 dias; o alerta com prazo funciona. Builds novas no TestFlight são rotina do Davi e não sobem.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); robô do WhatsApp segue falhando (item de 26/11).
