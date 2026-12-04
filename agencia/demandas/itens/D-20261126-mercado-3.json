@@ -15,7 +15,7 @@
  "fio": "F-002",
  "entrega": {
   "arquivo": "agencia/radar/2026-12-01.md",
-  "resumo": "Nenhum dos 5 Detrans publicou o calendário 2027; SP, MG e PR costumam soltar em jul-ago, então a pauta de dez só vale pra RJ/ES. Top 5 de nov (parcial até 29/11) vs nov/2025: CG 160 +7,2%, Pop +8,8%, Biz +0,6%, NXR160 -7,3%, Mottu -30,6%. Fechamento ainda não saiu."
+  "resumo": "Revisada em 04/12: manchete trocada por 'não achei publicado'; 'não publicado' só onde abri a fonte oficial (RS, PR); SP, MG e RJ ficam 'não achei' com o que não abriu dito. Tabela ganhou coluna de data (todas as datas de MG, SP e PR são de notícia; RS sem data; RJ 15/12/2025, DOE 17/12/2025). RJ: Carta de Serviços oficial sem calendário, padrão dez-jan em 3 anos. Fenabrave nov: 192.795 motos e jan-nov 2.178.608 (fonte secundária); informativo oficial de nov não abriu."
  },
  "cobrancas": 3,
  "historico": [
@@ -53,7 +53,17 @@
    "quando": "2026-12-03T19:49-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 3: prazo vencido há 55 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-04T09:00:00-03:00",
+   "quem": "mercado:radar-de-concorrentes",
+   "o_que": "entregue de novo (correção da devolução de 03/12): manchete e tabela refeitas; 'não publicado' só em RS e PR (fonte oficial aberta); coluna de data de publicação; RJ tentado em fonte oficial (Carta de Serviços, sem calendário; DOE não abriu); fechamento de nov atualizado em fonte secundária."
+  },
+  {
+   "quando": "2026-12-04T10:30:00-03:00",
+   "quem": "mercado",
+   "o_que": "devolvida (reentrega de 04/12): as 3 correções pedidas em 03/12 estão atendidas (manchete 'não achei publicado' com 'não publicado' só em RS/PR; coluna de data com notícia x portaria dita; RJ tentado em fonte oficial; fechamento de nov atualizado com contas conferidas por mim: 192.795/180.561 = +6,8% e 2.178.608/2.004.150 = +8,7%; variações do top 5 refeitas e batem). Falta só: (1) rodada semanal, tabela Oportunidades, linha 3: 'com 4 líderes acima de nov/2025 (seção 2 abaixo)' é falso pelo próprio arquivo, a NXR160 está -7,3%; corrigir pra '3 dos 4 líderes acima, NXR160 abaixo'. (2) cabeçalho do arquivo diz que a entrega foi 'mantida como estava', mas foi revisada em 04/12; ajustar a frase. (3) 'SP vence 11 a 22/01' (seção 1, Leitura) está sem link neste arquivo; pôr a fonte (Agência SP, 09/11/2026, e Decreto 70.960/2026, já citados em outros arquivos do repo). Corrigidos os 3 pontos, aceito sem nova conferência de mérito."
   }
  ],
- "atualizada_em": "2026-12-03T19:49-03:00"
+ "atualizada_em": "2026-12-04T10:30:00-03:00"
 }

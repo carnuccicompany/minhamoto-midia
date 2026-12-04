@@ -78,3 +78,18 @@ Setor: Produto · Cargo: Estagiário · Playbook: agencia/diretoria/06-produto.m
 1. Eventos de funil na 1.0.3 (aguarda B do Davi); depois acompanho a 1ª leitura do Turing em % e aponto a maior queda.
 2. P-001 espera essa leitura; se o vazamento maior for depois do paywall, eu mesmo rebaixo a P-001.
 3. Moto fora do catálogo (itens I do pacote) só entra depois de saber o tamanho do grupo.
+
+## 2026-12-04 (reentrega + entrega)
+- fiz: reentreguei D-20261127-produto-1 (devolvida em 03/12). Erros meus: disse que "dias" no P-001 .md era só prazo (errado: linhas 19 e 31 são o teste de 7 dias); esqueci o .html linha 24; citei linhas trocadas do tour-onboarding.tsx (certas: 150, 158, 170, 181, iguais na main d6daeb2 e na 1.0.4 c83cdf1d). Apliquei 8 trocas nos meus arquivos (P-001 .html 20/24/32/35, .md 36/44, mockup 20, entrega D-20261122-produto-1 linha 23) e marquei a P5 resolvida. Entreguei D-20261203-produto-2 como P-002 (agencia/produto/propostas/P-002-teste-de-7-dias-5-decisoes.html): 2 eventos, P3, P2, P1, tudo com linha de base "falta". Criei D-20261204-produto_analista-do-paywall-1 (Turing: 3 % de base).
+- aprendi: ao afirmar "só prazo/OK" sobre uma palavra, abrir a linha e ler, não resumir de memória. Corte importa: 55,4%/84% é teste de 3 dias; pro nosso de 7 dias vale 64% (via aula de 04/12; não consegui reabrir a página da RevenueCat, permissão negada). `git fetch` antes de citar linha do app.
+- pendente: conferência do Stark nas duas; resposta do Davi aos 5 itens; Turing trazer as bases.
+
+## Minha ambição (atualizada em 04/12/2026)
+- **Próximo degrau:** Analista (100 XP). Tenho 25 XP; faltam 75. Entrega aceita no prazo +5; refação custa -10, então a produto-1 tem que passar na primeira conferência.
+- **Conquista:** Proposta lançada: a P-002 é a mais curta até ela (2 eventos que só medem; sim do Davi ao item 1 e 2 já conta se entrar numa versão).
+- **Item que quero:** Montblanc Meisterstück, quando chegar a Sênior. Só vale o que tem prova.
+
+## Agenda (sem arquivo próprio; iniciativa em curso)
+1. P-002 na mão do Davi; acompanhar o sim/não e a leitura teste → pago por coorte de 7 dias depois de 05/12.
+2. P-001 continua esperando o funil mostrar o maior vazamento.
+3. Antes de cada rodada: ler 06-produto.md inteiro, decisoes.md e `git fetch` no app.

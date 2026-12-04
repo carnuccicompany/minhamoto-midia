@@ -11,16 +11,25 @@
   "pronto_quando": "Página em agencia/produto/propostas/ com 5 itens sim/não (P3 data da cobrança, P2 primeira vitória, P1 aviso do dia 5, evento sessao_pronta_ms, evento edicao_manutencao_resultado), cada um com 1 variável, etapa, evento que mede e linha de base marcada como 'falta'; ordem de recomendação do Stark (evento e P3 antes, P2, depois P1); sem 'grátis' em texto público; lida contra D-20261130-master-7.md.",
   "prioridade": "P2",
   "prazo": "2026-12-06T18:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-03T09:30:00-03:00",
   "fio": "F-001",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/produto/propostas/P-002-teste-de-7-dias-5-decisoes.html",
+    "resumo": "Página sim/não com 5 itens (2 eventos, P3, P2, P1) na ordem do Stark, cada um com variável, etapa, evento e linha de base 'falta'. Detalhe e conferência com master-7 em agencia/demandas/entregas/D-20261203-produto-2.md."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-03T09:30:00-03:00",
       "quem": "produto",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-04T10:45:00-03:00",
+      "quem": "produto:analista-do-paywall",
+      "o_que": "entregou: página P-002 com 5 decisões sim/não; sem 'grátis'; linhas de base marcadas 'falta'; usei 64% (corte de 7 dias) no lugar do 55,4%/84% (3 dias) do master-7."
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-04T10:45:00-03:00"
 }

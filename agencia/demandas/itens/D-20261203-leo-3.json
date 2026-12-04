@@ -2,18 +2,36 @@
   "id": "D-20261203-leo-3",
   "de": "leo",
   "para": "master",
-  "copia": ["master", "social", "trafego"],
+  "copia": [
+    "master",
+    "social",
+    "trafego"
+  ],
   "titulo": "Criar Instagram novo do MinhaMoto e recomeçar do zero (repostar o conteúdo)",
   "por_que": "Léo (03/12): o Instagram atual do MinhaMoto está restrito — não deixa comentar, não deixa pôr link, não deixa fazer nada. Decisão: criar um perfil novo e repostar tudo.",
   "pronto_quando": "Perfil novo criado pelo Léo (nome, foto, bio com CTA e link da página), ligado à Página do Facebook e à BM nova do MinhaMoto; plano de repostagem pronto (ordem dos posts, legendas revisadas) e primeiros posts no ar; links do perfil antigo trocados (landing, app, anúncios).",
   "prioridade": "P1",
   "prazo": "2026-12-04T23:59:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-03T23:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-leo-3.md",
+    "resumo": "Plano pronto: 9 posts de maior alcance + fila inédita, cadência gradual, bio/nome/link a testar, inventário de links a trocar. Perfil, acesso do robô e troca de links só o Léo faz; regra da Meta sobre conta nova não confirmada."
+  },
   "cobrancas": 0,
   "historico": [
-    {"quando": "2026-12-03T23:00:00-03:00", "quem": "master", "o_que": "criou a pedido do Léo (fazer entre 03/12 e 04/12)"}
-  ]
+    {
+      "quando": "2026-12-03T23:00:00-03:00",
+      "quem": "master",
+      "o_que": "criou a pedido do Léo (fazer entre 03/12 e 04/12)"
+    },
+    {
+      "quando": "2026-12-04T09:20:00-03:00",
+      "quem": "master",
+      "o_que": "bloqueada (lider): plano entregue, falta perfil criado pelo Léo e 1 sim/não; nada criado nem publicado"
+    }
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo, sim/não: posso preparar o perfil novo começando com os 9 posts de maior alcance (tabela da entrega) mais a fila inédita, em vez de repostar os 65 antigos, e manter o @minhamotoapp sem excluir (seguimos pedindo a revisão)? Recomendação: SIM (53 de 60 posts antigos tiveram zero interação). Extra, uma palavra: os 5 anúncios novos usam o @minhamotoapp como identidade?"
 }

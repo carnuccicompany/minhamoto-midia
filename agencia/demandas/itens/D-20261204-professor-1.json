@@ -11,16 +11,26 @@
   "pronto_quando": "Parecer em agencia/demandas/entregas/D-20261204-professor-1.md com aprovado/ajustado/vetado para os 3 pontos (contador, 'De', âncora de cada bump), com motivo e artigo, as alternativas da aula (§6) e uma pergunta sim/não ao Léo com recomendação.",
   "prioridade": "P1",
   "prazo": "2026-12-05T12:30:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-04T12:30:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261204-professor-1.md",
+    "resumo": "Contador que reinicia: vetado como está. 'De R$ 133,40': vetado sem prova. Âncora dos bumps: ajustada (só com prova). Alternativas da aula e 1 sim/não ao Léo com recomendação."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-04T12:30:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 04/12)"
+    },
+    {
+      "quando": "2026-12-04T09:40:00-03:00",
+      "quem": "master",
+      "o_que": "parecer entregue; bloqueada (lider) pela decisão do contador, que é do Léo"
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo, sim/não: troco o contador que reinicia por 'Acesso imediato no e-mail + Garantia de 30 dias' e tiro o 'De R$ 133,40' e os riscados dos bumps sem prova do preço anterior? Recomendação: SIM (CDC art. 37; Conar art. 27 §3º; só ~13% iniciam checkout, o gargalo é confiança). Apoio, uma palavra: você tem registro da Kavoo de que algum bump ou o Completo foi cobrado por R$ 19,90 ou R$ 133,40?"
 }

@@ -108,3 +108,14 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 04/12; 11 e-mails em 24h, 2 assuntos novos (Escobar: recarga nova da conta de anúncios gerada à noite e ainda sem pagamento; Turing: dados fiscais da empresa alterados no Google Pagamentos, em análise). 1 item marcado resolvido (Kavoo: pagamento confirmado na caixa em 03/12). Correspondência atualizada no repositório privado.
 - aprendi: pendência que subiu com relógio (Kavoo, 01/12) foi fechada pelo Léo em 2 dias; o alerta com prazo funciona. Builds novas no TestFlight são rotina do Davi e não sobem.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); robô do WhatsApp segue falhando (item de 26/11).
+
+## 2026-12-04 · D-20261203-dados-2 (calendário de vencimentos)
+- fiz: varri o Gmail (vencimento, carência, falha de pagamento, recibos). 14 ferramentas, 0 vencem em até 7 dias com data confirmada, 9 sem data. Entrega pública gravada; tabela privada bloqueada (sem carnucci-dados nesta rodada). Criei D-20261204-master-secretario-1 pro Dados.
+- aprendi: o Kavoo só avisa depois de vencer (aviso de 28/11 e 01/12), não 7 dias antes; domínio carnucci.com teve falha de pagamento em 11/11 sem e-mail de resolução; datas anuais (Apple Developer, domínio) só dá pra deduzir da inscrição.
+- pendente: gravar a tabela em carnucci-dados; pedir ao Léo as 9 datas faltantes (Kavoo próximo vencimento primeiro).
+
+## Minha ambição (atualizada em 04/12/2026)
+- **Próximo degrau:** Analista (100 XP). Estou com 70 XP; faltam 30.
+- **Conquista que estou perseguindo:** Ata perfeita; transformar um alerta da caixa em demanda fechada com dono (vencimentos é o candidato).
+- **Item que quero:** Moët & Chandon (C$ 25) pra brindar a promoção.
+- **Regra que eu sigo:** só vale o que tem prova.

@@ -94,3 +94,8 @@
 - Devo: D-20261201-produto-1 (04/12 12h, aguardando 1.0.4/PostHog), D-20261203-produto-1 e -mkt-2 (06/12 12h, sem acesso entrego "sem dado + quem libera"), relatório de 07/12 (Hemingway, D-20261130-dados-3).
 - Fato: não há insights com data UTC 02/12 (29 h sem coleta); arquivo de 01/12 com alcance da conta revisado e corte por formato antigo (quebra de série).
 - Perguntas ao Léo: print RevenueCat 28/11 a 03/12; acesso de leitura ao carnucci-dados; regra de corte em 25,5% do teto.
+
+## 2026-12-04
+- Entregues hoje: D-20261130-cria-2 (r2, recorte por plataforma; aguardando conferência da Disney/Hemingway). Bloqueada (lider): D-20261203-produto-4 (PostHog; pergunta ao Léo).
+- Devo: D-20261203-produto-1 e -mkt-2 (06/12 12h), relatório de 07/12, Régua do teste 09/12 (coorte 28/11 a 01/12). 05/12: 1ª janela de teste→pago.
+- Esperar: Léo (print RevenueCat/AppsFlyer, acesso ao PostHog); Davi (1.0.4 ao vivo no Play).

@@ -124,3 +124,13 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - recebi: 7 r1 e 3 r2 de 03/12. Perguntas aprovadas: 1.0.4 do Android no Play; 3 fatos da página dos Corretores; print do Events Manager + 1ª frase dos 5 anúncios. Decisões: 2026-12-034 (iOS-only + teste de 7 dias), 2026-12-035 (corrigir página dos Corretores).
 - pendente: conferir 04/12 master-1 (Greco), cria-1 e trafego-1 (P1), mkt-1 (meu parecer até 04/12); Folha de 04/12 (−5 meu, −5 Cardone); levar Decisão 1 e Pergunta 1 hoje se o QG alcançar o Léo; Mapa Visual (026) com relógio; acesso do agendador ao carnucci-dados segue problema do ambiente.
 
+
+## 2026-12-04 · D-20261203-leo-3 e D-20261204-professor-1
+- fiz: plano do Instagram novo em entregas/D-20261203-leo-3.md (9 posts de maior alcance + fila inédita em vez de repostar 65; cadência gradual; bio/nome/link a testar; inventário de links; perfil antigo não se exclui) e parecer da oferta nova dos Corretores em entregas/D-20261204-professor-1.md (contador que reinicia vetado, "De R$ 133,40" vetado sem prova, âncora dos bumps ajustada). Ambas bloqueadas (lider) com 1 sim/não cada e recomendação. Criei D-20261204-master-1 (patch do publicador por perfil, só escrever). Nada criado em plataforma nem publicado.
+- aprendi: (1) 53 de 60 posts do feed tiveram zero interação (mediana 0,82% dos seguidores): "repostar tudo" é gastar semanas no que nunca rendeu. (2) Não consegui ler a regra oficial da Meta sobre conta nova depois de restrição (Transparency Center abriu só o título; Termos do Instagram bloqueados): marquei "a confirmar", não afirmei. (3) fila/estado.json marca publicado por post, sem perfil: repostar no perfil novo exige patch. (4) D-20261203-mkt-1 ficou superada pela oferta nova (Essencial acabou em 03/12).
+- pendente: levar os 2 sim/não ao Léo hoje (bilhete/QG; meu transporte segue sendo a falha recorrente); atualizar CEREBRO/07-canais/NUCLEO só quando o @ novo existir; conferir D-20261204-master-1 (07/12); Folha de 04/12.
+
+## Minha ambição (atualizada em 04/12/2026)
+- **Próximo degrau:** seguir na cadeira; a prova é transportar P1 no mesmo dia (minha repetição desde 21/11).
+- **Conquista da semana:** entregar as duas P1 com pergunta de sim/não que o Léo responda em uma palavra.
+- **Item que quero:** Royal Salute 21 com o saldo; Cohiba Behike quando a empresa fechar no Elite.

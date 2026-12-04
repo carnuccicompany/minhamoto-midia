@@ -1,0 +1,26 @@
+{
+  "id": "D-20261204-produto_analista-do-paywall-1",
+  "de": "produto:analista-do-paywall",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Linhas de base em % pra P-002: reembolso na 1ª cobrança, cancelamento por dia do teste e % com 1 registro até o dia 2 (iOS e Android separados)",
+  "por_que": "A página P-002 (D-20261203-produto-2) tem 5 itens e todas as linhas de base estão 'falta'. Sem elas o Davi decide às cegas e o Stark não mede efeito. Ligado ao teste → pago por coorte de 7 dias que decide manter ou escalar o tráfego de 05/12.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 % por plataforma (iOS e Android), cada uma com fonte e período: (1) reembolso ou disputa na 1ª cobrança; (2) cancelamento por dia do teste (dias 0, 1, 2 a 4, 5 a 7); (3) % de testes com 1 manutenção registrada até o dia 2. Amostra em faixa; abaixo de 30 testes, dizer 'sem veredito'. Sem número absoluto no repo público; se a fonte não abrir, escrever 'falta' e o motivo.",
+  "prioridade": "P2",
+  "prazo": "2026-12-07T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-04T10:50:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-04T10:50:00-03:00",
+      "quem": "produto:analista-do-paywall",
+      "o_que": "criou"
+    }
+  ]
+}

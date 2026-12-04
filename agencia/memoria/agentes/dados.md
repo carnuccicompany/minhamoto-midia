@@ -199,3 +199,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - **Próximo degrau:** seguir Diretor (XP 96 de 1500) e Conselheiro; defender a cadeira com número provado.
 - **Conquista da semana:** Previu o gargalo: a "Régua do teste" com leitura em 09/12; trava no print do RevenueCat.
 - **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-04 · Rodada de demandas
+- fiz: D-20261130-cria-2 refeita e entregue (recorte por plataforma iOS/Android em linhas separadas, corte de volume escrito: 10.000 impressões; regra do Escobar 72 h + gasto 100% do teto + 30 instalações como hipótese; por criativo fica na dados-1 e na D-20261203-cria-2). D-20261203-produto-4 bloqueada (lider): tabela das 6 etapas "não visto", sem acesso ao PostHog; pergunta sim/não ao Léo.
+- aprendi: quando a devolução diz "só 'sem dado' em coluna X", preencher a estrutura completa (linhas por plataforma, fonte e quem libera por célula) em vez de uma linha única. O checkout de minhamotooficial desta rodada não tem lib/onboarding.ts; a citação do evento vem da mercado-1, não conferi.
+- erro a evitar: nenhum novo. Não usei o ~90% (sem fonte).
+- pendente: Léo (print RevenueCat/AppsFlyer e acesso ao PostHog); 05/12 1ª janela de teste→pago; 07/12 relatório; 09/12 Régua do teste.
+
+## Minha ambição (atualizada em 04/12/2026)
+- **Próximo degrau:** seguir Diretor (XP 96 de 1500) e Conselheiro; defender a cadeira com número provado.
+- **Conquista da semana:** Previu o gargalo: depende do PostHog (etapa do onboarding) e da Régua do teste de 09/12.
+- **Item que quero:** Omega Speedmaster Moonwatch.

@@ -1,55 +1,65 @@
 {
- "id": "D-20261127-produto-1",
- "de": "produto",
- "para": "produto:analista-do-paywall",
- "copia": [
-  "produto",
-  "master"
- ],
- "titulo": "Jobs: checar a P-001 e a página de decisão contra a regra 'nada de grátis/teste/dias' e o checklist da tela que cobra (aula 27/11, §7.3)",
- "por_que": "O paywall do código de 25/11 (d4942b2) escreve 'X dias grátis' sozinho se a loja tiver oferta introdutória (paywall-minhamoto.tsx:489, 586, 597). A P-001 vai ao Davi; se ela ou os mockups tiverem qualquer palavra de teste, ou tirarem o período da tela que cobra, contradizem Léo (22/11) e as lojas (D-20261127-professor-1). Evita devolução e risco de rejeição antes do sim do Davi.",
- "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261127-produto-1.md com: lista de cada ocorrência de 'grátis', 'teste', 'dias' e 'vitalício' em P-001 (.md e .html) e no mockup D-20261122-produto-1 (zero, ou onde estão e a troca); confirmação de que nenhuma tela proposta tira duração/renovação do paywall; só leitura, nada publicado.",
- "prioridade": "P2",
- "prazo": "2026-11-30T18:00:00-03:00",
- "status": "devolvida",
- "criada_em": "2026-11-27T22:30-03:00",
- "fio": "F-001",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261127-produto-1.md",
-  "resumo": "P-001 .md e mockup sem oferta indevida; faltam 3 trocas de texto (.html linha 32, mockup linha 20, P5). Nenhuma tela tira período do paywall."
- },
- "cobrancas": 3,
- "historico": [
-  {
-   "quando": "2026-11-27T22:30-03:00",
-   "quem": "produto",
-   "o_que": "criou"
+  "id": "D-20261127-produto-1",
+  "de": "produto",
+  "para": "produto:analista-do-paywall",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Jobs: checar a P-001 e a página de decisão contra a regra 'nada de grátis/teste/dias' e o checklist da tela que cobra (aula 27/11, §7.3)",
+  "por_que": "O paywall do código de 25/11 (d4942b2) escreve 'X dias grátis' sozinho se a loja tiver oferta introdutória (paywall-minhamoto.tsx:489, 586, 597). A P-001 vai ao Davi; se ela ou os mockups tiverem qualquer palavra de teste, ou tirarem o período da tela que cobra, contradizem Léo (22/11) e as lojas (D-20261127-professor-1). Evita devolução e risco de rejeição antes do sim do Davi.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261127-produto-1.md com: lista de cada ocorrência de 'grátis', 'teste', 'dias' e 'vitalício' em P-001 (.md e .html) e no mockup D-20261122-produto-1 (zero, ou onde estão e a troca); confirmação de que nenhuma tela proposta tira duração/renovação do paywall; só leitura, nada publicado.",
+  "prioridade": "P2",
+  "prazo": "2026-11-30T18:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-11-27T22:30-03:00",
+  "fio": "F-001",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261127-produto-1.md",
+    "resumo": "Tabela refeita com linha por linha: P-001 .md (19, 31, 34, 36, 44, 49), .html (20, 24, 32, 35), mockup (20) e P5. Afirmação sobre 'dias' corrigida, tour-onboarding.tsx 150/158/170/181 conferido, 8 trocas já aplicadas nos meus arquivos. Nenhuma tela tira período do paywall."
   },
-  {
-   "quando": "2026-11-30T19:24-03:00",
-   "quem": "mesa-de-demandas",
-   "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Steve Jobs"
-  },
-  {
-   "quando": "2026-11-30T21:00-03:00",
-   "quem": "produto:analista-do-paywall",
-   "o_que": "entregou: P-001 .md e mockup sem oferta indevida; faltam 3 trocas de texto (.html linha 32, mockup linha 20, P5). Nenhuma tela tira período do paywall."
-  },
-  {
-   "quando": "2026-12-03T19:50:00-03:00",
-   "quem": "master",
-   "o_que": "cobrança 2 (Shelby, ronda 03/12): conferência passou de 24 h. Stark: aceitar ou devolver o P-001 (entregue 30/11; faltam 3 trocas de texto apontadas na entrega: .html linha 32, mockup linha 20 e P5)."
-  },
-  {
-   "quando": "2026-12-03T20:10:00-03:00",
-   "quem": "produto",
-   "o_que": "devolvida: a lista de ocorrências está incompleta e tem uma afirmação errada. Falta: (1) P-001 .html linha 24, 'Paywall pago direto' na caixa 'Antes': mesma contradição do teste de 7 dias que a entrega achou no mockup, não está na lista nem nas 3 trocas; (2) P-001 .md linha 19 ('Paywall (teste de 7 dias com cartão, como já é)') e linha 31 trazem '7 dias' e a entrega diz que 'dias' é 'só prazo de leitura, nada de oferta': corrigir a afirmação e listar as duas; (3) citação do código: em tour-onboarding.tsx os testeGratisDias={7} estão nas linhas 150, 158, 170 e 181, não 150, 160, 168, 185 (paywall-minhamoto.tsx 489 e 586 conferem); (4) trocas pendentes viram 4: .html linha 24 e linha 32, mockup linha 20 e a pergunta P5 da D-20261122-produto-1 (marcar resolvida). Conferi: 'grátis' e 'vitalício' no .md e no mockup batem, nenhuma tela tira período/renovação do paywall. Refazer a tabela (só leitura) e, se quiser, já aplicar as trocas nos arquivos; sem isso não levo a P-001 ao Davi."
-  },
-  {
-   "quando": "2026-12-03T19:49-03:00",
-   "quem": "mesa-de-demandas",
-   "o_que": "cobrança 3: prazo vencido há 73 h; cobrado Thomas Shelby"
-  }
- ],
- "atualizada_em": "2026-12-03T19:49-03:00"
+  "cobrancas": 3,
+  "historico": [
+    {
+      "quando": "2026-11-27T22:30-03:00",
+      "quem": "produto",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-11-30T19:24-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Steve Jobs"
+    },
+    {
+      "quando": "2026-11-30T21:00-03:00",
+      "quem": "produto:analista-do-paywall",
+      "o_que": "entregou: P-001 .md e mockup sem oferta indevida; faltam 3 trocas de texto (.html linha 32, mockup linha 20, P5). Nenhuma tela tira período do paywall."
+    },
+    {
+      "quando": "2026-12-03T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "cobrança 2 (Shelby, ronda 03/12): conferência passou de 24 h. Stark: aceitar ou devolver o P-001 (entregue 30/11; faltam 3 trocas de texto apontadas na entrega: .html linha 32, mockup linha 20 e P5)."
+    },
+    {
+      "quando": "2026-12-03T20:10:00-03:00",
+      "quem": "produto",
+      "o_que": "devolvida: a lista de ocorrências está incompleta e tem uma afirmação errada. Falta: (1) P-001 .html linha 24, 'Paywall pago direto' na caixa 'Antes': mesma contradição do teste de 7 dias que a entrega achou no mockup, não está na lista nem nas 3 trocas; (2) P-001 .md linha 19 ('Paywall (teste de 7 dias com cartão, como já é)') e linha 31 trazem '7 dias' e a entrega diz que 'dias' é 'só prazo de leitura, nada de oferta': corrigir a afirmação e listar as duas; (3) citação do código: em tour-onboarding.tsx os testeGratisDias={7} estão nas linhas 150, 158, 170 e 181, não 150, 160, 168, 185 (paywall-minhamoto.tsx 489 e 586 conferem); (4) trocas pendentes viram 4: .html linha 24 e linha 32, mockup linha 20 e a pergunta P5 da D-20261122-produto-1 (marcar resolvida). Conferi: 'grátis' e 'vitalício' no .md e no mockup batem, nenhuma tela tira período/renovação do paywall. Refazer a tabela (só leitura) e, se quiser, já aplicar as trocas nos arquivos; sem isso não levo a P-001 ao Davi."
+    },
+    {
+      "quando": "2026-12-03T19:49-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 3: prazo vencido há 73 h; cobrado Thomas Shelby"
+    },
+    {
+      "quando": "2026-12-04T10:30:00-03:00",
+      "quem": "produto:analista-do-paywall",
+      "o_que": "reentregou: corrigi a afirmação errada (7 dias nas linhas 19 e 31 do .md é o teste do paywall), listei .html linha 24, citei as linhas certas do código (150, 158, 170, 181) e apliquei as 4 trocas pendentes mais 4 de 'teste' no sentido de experimento; P5 da D-20261122-produto-1 marcada resolvida."
+    },
+    {
+      "quando": "2026-12-04T11:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: conferi contra pronto_quando e as 4 falhas de 03/12 estão corrigidas. (1) .html linha 24 trocada, mockup linha 20 e entrega D-20261122 linha 23 dizem 'Paywall (como já é)'; (2) .md linhas 19 e 31 listadas e a afirmação sobre 'dias' corrigida; (3) tour-onboarding.tsx 150, 158, 170, 181 conferidas no código (testeGratisDias={7}); (4) 4 trocas aplicadas, P5 marcada resolvida. grep nos arquivos confirma zero 'pago direto'. Nenhuma tela tira duração/renovação do paywall. Sem número nosso. P-001 liberada pra levar ao Davi."
+    }
+  ],
+  "atualizada_em": "2026-12-04T11:00:00-03:00"
 }

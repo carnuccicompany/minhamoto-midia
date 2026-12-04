@@ -85,3 +85,6 @@
 - Aceitas: D-20261130-mercado-1 e -3.
 - Prova de que errei: nosso cadastro ter mais toques/campos que os concorrentes, ou a contagem de versões não mostrar movimento deles no cadastro.
 - Pendente: Biblioteca de Anúncios (Léo), prints do MotorManage, pergunta C do Davi (modelo no evento), leitura de F-008 em 05/12.
+
+## Atualização 04/12/2026 (Sun Tzu)
+- D-20261126-mercado-3 devolvida e corrigida; D-20261203-mercado-2 entregue parcial (informativo de nov da Fenabrave não abriu). Pra Greco: RJ costuma soltar o calendário de licenciamento entre meados de dez e começo de jan; a pauta de licenciamento só vale pra RJ/ES e só com portaria.

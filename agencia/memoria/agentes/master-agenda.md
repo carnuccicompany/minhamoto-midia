@@ -32,3 +32,8 @@
 
 ## 02/12 · pendências
 - Levar ao Davi a pergunta única da 1.0.4 do Android (D-20261130-produto-2 = trafego-3 = lojas-1); ao responder, registrar em decisoes.md e fechar as 3.
+
+## 04/12 · pendências
+- Levar ao Léo os 2 sim/não: D-20261203-leo-3 (9 posts + manter o @ antigo; extra: identidade dos 5 anúncios) e D-20261204-professor-1 (contador/"De"/bumps; apoio: prova de preço anterior na Kavoo).
+- Resposta do Léo: registrar em decisoes.md; só então atualizar 07-canais, NUCLEO e LICOES com o @ novo.
+- Conferir 07/12 D-20261204-master-1 (patch do publicador). Sugerir ao mkt cancelar D-20261203-mkt-1 (superada).

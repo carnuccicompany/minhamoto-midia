@@ -11,17 +11,25 @@
   "pronto_quando": "No radar de 08/12 (ou em arquivo em entregas/): (1) o informativo mensal da Fenabrave de novembro aberto, com link, data, motos de novembro e jan-nov 2026 e, em % contra nov/2025 e jan-nov/2025, os 4 líderes; (2) o texto da Lei 12.009 no Planalto confirmando curso, 21 anos, 2 anos de categoria A e placa vermelha. Página que não abrir escreve 'não abriu'.",
   "prioridade": "P3",
   "prazo": "2026-12-08T12:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-03T10:30:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-mercado-2.md",
+    "resumo": "Fenabrave nov oficial não abriu; secundária (Autoinforme e Motormais, 03/12): nov 192.795 e jan-nov 2.178.608 motos; % meus (+6,8% nov, +8,7% acum) são estimativa; 4 líderes de nov fechado não achei. Lei 12.009 no Planalto: 2 anos de categoria confirmado; 21 anos e curso aparecem como revogados pela MP 1.360 com 'vigência encerrada' (leitura: voltam, conferir visualmente); placa vermelha não está no art. 2º, só 'categoria aluguel' (art. 139-A)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-03T10:30:00-03:00",
       "quem": "mercado",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-04T09:30:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "entregue parcial honesta: Fenabrave nov oficial não abriu; secundária (Autoinforme e Motormais, 03/12): nov 192.795 e jan-nov 2.178.608 motos; % meus (+6,8% nov, +8,7% acum) são estimativa; 4 líderes de nov fechado não achei. Lei 12.009 no Planalto: 2 anos de categoria confirmado; 21 anos e curso aparecem como revogados pela MP 1.360 com 'vigência encerrada' (leitura: voltam, conferir visualmente); placa vermelha não está no art. 2º, só 'categoria aluguel' (art. 139-A)."
     }
   ],
-  "atualizada_em": "2026-12-03T10:30:00-03:00"
+  "atualizada_em": "2026-12-04T09:30:00-03:00"
 }

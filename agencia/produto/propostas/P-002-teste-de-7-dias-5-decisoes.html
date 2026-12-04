@@ -1,0 +1,93 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>P-002 Teste de 7 dias, 5 decisões</title>
+<style>
+:root{--bg:#07070a;--card:#121217;--line:#26262f;--gold:#d8b46a;--txt:#f2efe8;--mut:#9a968c;--az:#5b8cff;--ok:#3ccf7a;--bad:#ff5b5b;--warn:#e0a53a}
+@media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--card:#fff;--line:#d9e0ef;--gold:#8a6a1f;--txt:#0b1b3a;--mut:#5b6784;--az:#1456f0;--ok:#157a45;--bad:#c0392b;--warn:#9a6a00}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 Poppins,Inter,system-ui,sans-serif;padding:16px}
+.w{max-width:860px;margin:0 auto}h1{font-size:21px;margin:8px 0}h2{font-size:15px;color:var(--gold);margin:22px 0 8px;text-transform:uppercase;letter-spacing:.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}.mut{color:var(--mut);font-size:13px}
+.n{display:inline-block;background:var(--az);color:#fff;border-radius:999px;padding:1px 10px;font-weight:700;font-size:13px;margin-right:6px}
+dl{display:grid;grid-template-columns:110px 1fr;gap:4px 12px;margin:10px 0;font-size:14px}dt{color:var(--mut)}dd{margin:0}
+.falta{color:var(--warn);font-weight:600}
+.q{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:10px}.q span{flex:1;min-width:230px}
+button.s,button.nao{font:600 14px inherit;border-radius:999px;padding:9px 18px;border:1px solid var(--line);background:var(--card);color:var(--txt);cursor:pointer;min-height:44px}
+button.on.s{background:var(--ok);color:#06140c;border-color:var(--ok)}button.on.nao{background:var(--bad);color:#fff;border-color:var(--bad)}
+code{font-size:13px}a{color:var(--az)}ul{padding-left:20px}
+</style></head><body><div class="w">
+<div class="mut">Proposta P-002 · Steve Jobs · 04/12/2026 · aguardando o Davi · nada mexe no app · só %, sem número absoluto</div>
+<h1>Teste de 7 dias: 2 eventos e 3 mudanças, cada uma sim ou não</h1>
+<p>Quem entra no teste decide cedo: no corte de 7 dias da RevenueCat, 64% dos cancelamentos de teste acontecem no dia 0 ou 1. Hoje o app não mede nada do teste depois da compra (só o RevenueCat vê o cancelamento) e não avisa quando a cobrança vem. Cinco decisões, na ordem que o Stark recomenda: <strong>medir primeiro, depois mexer</strong>.</p>
+<p class="mut">Regras seguidas: paywall e preço não mudam. Nenhum texto desta página vai a público. Nenhuma das 5 coisas escreve a palavra de oferta em anúncio ou loja. Toda linha de base é "falta" porque não tenho dado do RevenueCat nem do PostHog nesta rodada: nada de número de memória.</p>
+
+<h2>Ordem recomendada</h2>
+<div class="card">1) evento <code>sessao_pronta_ms</code> · 2) evento <code>edicao_manutencao_resultado</code> · 3) P3 data da cobrança no Perfil · 4) P2 primeira vitória · 5) P1 aviso do dia 5 (só como 50/50). Eventos e P3 primeiro: custo e risco menores e o P3 melhora a clareza que a Apple (3.1.2) já pede. P1 por último porque pode aumentar cancelamento.</div>
+
+<div class="card"><span class="n">1</span><strong>Evento <code>sessao_pronta_ms</code>: quanto o app demora pra saber quem é o usuário</strong>
+<dl>
+<dt>Por quê</dt><dd>Em <code>sessao.ts:41-49</code> o app espera <code>getSession()</code> sem limite de tempo e <code>pronto</code> só vira verdadeiro quando ele responde. Uma avaliação de 3 estrelas no iOS (28/11) disse que editar manutenção "fica carregando infinitamente". Relato único, sem padrão provado.</dd>
+<dt>1 variável</dt><dd>Passar a registrar o tempo entre abrir o app e a sessão ficar pronta. Não muda comportamento nenhum.</dd>
+<dt>Etapa</dt><dd>Dia 0 e 1 do teste (ativação), iOS e Android separados.</dd>
+<dt>Evento que mede</dt><dd><code>sessao_pronta_ms</code> no PostHog, com faixa de tempo, plataforma, versão e origem (leitura local ou evento de login). Nada de e-mail, nome ou id de moto.</dd>
+<dt>Linha de base</dt><dd class="falta">falta (o evento não existe; 1.0.4 não tem nenhum evento de tempo de sessão)</dd>
+</dl>
+<div class="q"><span>Registrar <code>sessao_pronta_ms</code> na próxima versão? <em class="mut">(recomendo: sim; só mede, risco quase zero)</em></span><span><button class="s" data-q="1" type="button">Sim</button> <button class="nao" data-q="1" type="button">Não</button></span></div></div>
+
+<div class="card"><span class="n">2</span><strong>Evento <code>edicao_manutencao_resultado</code>: editar manutenção deu certo, deu erro ou travou?</strong>
+<dl>
+<dt>Por quê</dt><dd>A edição de manutenção é o uso que segura quem já assinou. Hoje só existe <code>manutencao_registrada</code> quando grava com sucesso (<code>manutencao-previa.tsx:544</code>, <code>acoes.ts:117</code>, 1.0.4). Erro e espera não deixam rastro.</dd>
+<dt>1 variável</dt><dd>Registrar o resultado da edição (ok, erro, passou do limite de espera) e o tempo. Não muda a tela.</dd>
+<dt>Etapa</dt><dd>Dia 0 a 7 do teste e depois (retenção).</dd>
+<dt>Evento que mede</dt><dd><code>edicao_manutencao_resultado</code> com <code>resultado</code>, <code>ms</code>, plataforma e versão.</dd>
+<dt>Linha de base</dt><dd class="falta">falta (evento novo)</dd>
+</dl>
+<div class="q"><span>Registrar <code>edicao_manutencao_resultado</code> na próxima versão? <em class="mut">(recomendo: sim; junto com o 1, é o que diz se a 3 estrelas era caso isolado)</em></span><span><button class="s" data-q="2" type="button">Sim</button> <button class="nao" data-q="2" type="button">Não</button></span></div></div>
+
+<div class="card"><span class="n">3</span><strong>P3: mostrar no Perfil a data da primeira cobrança (dia 6 e 7)</strong>
+<dl>
+<dt>Por quê</dt><dd>Hoje o Perfil só diz "Continue na loja para alterar ou cancelar a renovação" (<code>assinatura-perfil.tsx:21</code>). Cobrança que a pessoa não esperava vira reembolso e avaliação ruim.</dd>
+<dt>1 variável</dt><dd>Mostrar ou não a data da cobrança no Perfil, durante o teste. Texto sem preço e sem palavra de oferta: "Seu plano continua em {data}."</dd>
+<dt>Etapa</dt><dd>Teste iniciado para pago (renovação e confiança).</dd>
+<dt>Evento que mede</dt><dd>Reembolso e disputa na 1ª cobrança (RevenueCat, por plataforma); avaliações com "cobrança" nos 14 dias seguintes (Lojas). Sem evento novo no app.</dd>
+<dt>Linha de base</dt><dd class="falta">falta (precisa % de reembolso na 1ª cobrança, do RevenueCat)</dd>
+</dl>
+<div class="q"><span>Mostrar a data da cobrança no Perfil durante o teste? <em class="mut">(recomendo: sim, 50/50 se a flag remota existir)</em></span><span><button class="s" data-q="3" type="button">Sim</button> <button class="nao" data-q="3" type="button">Não</button></span></div></div>
+
+<div class="card"><span class="n">4</span><strong>P2: "primeira vitória" guiada nos dias 1 a 3</strong>
+<dl>
+<dt>Por quê</dt><dd>Quem vê o valor que é dele (moto, manutenção, lembrete) cedo cancela menos. A pessoa que registra algo já é mais engajada, então não dá pra provar causa só olhando quem aceitou.</dd>
+<dt>1 variável</dt><dd>Na primeira abertura depois de iniciar o teste, convidar a registrar 1 serviço já feito ou ligar 1 lembrete. Existir ou não o convite.</dd>
+<dt>Etapa</dt><dd>Dia 0 a 3 do teste, para pago.</dd>
+<dt>Evento que mede</dt><dd>% com 1 registro ou lembrete até o dia 2 (<code>manutencao_registrada</code> já existe) e teste para pago nesse grupo. Só vale com 50/50 de usuários ao mesmo tempo.</dd>
+<dt>Linha de base</dt><dd class="falta">falta (% com registro até o dia 2 e teste para pago, do PostHog e do RevenueCat)</dd>
+</dl>
+<div class="q"><span>Criar o convite de primeira vitória em 50/50? <em class="mut">(recomendo: sim, depois que os eventos 1 e 2 estiverem no ar)</em></span><span><button class="s" data-q="4" type="button">Sim</button> <button class="nao" data-q="4" type="button">Não</button></span></div></div>
+
+<div class="card"><span class="n">5</span><strong>P1: aviso no dia 5 do teste (notificação local e aviso dentro do app)</strong>
+<dl>
+<dt>Por quê</dt><dd>Hoje nenhuma mensagem do app sabe que a pessoa está em teste (<code>lib/notificacoes/planejador.ts</code>: só cuidado da moto). Não afirmo que a loja avise antes da cobrança: a página oficial da Apple não trata disso e eu não li o equivalente do Google.</dd>
+<dt>1 variável</dt><dd>Existir ou não o aviso na manhã do dia 5: "Sua moto está com {n} cuidados em dia. Seu plano continua em {data}." Sem preço, sem palavra de oferta.</dd>
+<dt>Etapa</dt><dd>Teste iniciado para pago (cancelamento entre o dia 4 e o 7).</dd>
+<dt>Evento que mede</dt><dd>% de cancelamento entre o dia 4 e o 7 e % de reembolso na 1ª cobrança (RevenueCat, por plataforma). Risco: pode <strong>aumentar</strong> o cancelamento, por isso só em 50/50.</dd>
+<dt>Linha de base</dt><dd class="falta">falta (cancelamento por dia do teste, do RevenueCat)</dd>
+</dl>
+<div class="q"><span>Testar o aviso do dia 5 em 50/50? <em class="mut">(recomendo: sim, mas por último e só se o 3 já estiver no ar)</em></span><span><button class="s" data-q="5" type="button">Sim</button> <button class="nao" data-q="5" type="button">Não</button></span></div></div>
+
+<h2>Antes de decidir (não é pergunta, é limite)</h2>
+<div class="card"><ul>
+<li>Nenhuma % nossa foi lida nesta rodada. O que existe de referência é de mercado (RevenueCat), nunca meta.</li>
+<li>Leitura sempre iOS e Android separados, receita depois de reembolso, e amostra pequena (menos de 30 testes) sem veredito.</li>
+<li>Cada item é uma variável. Nada sobe junto com outro no mesmo grupo.</li>
+<li>Se o Davi disser sim ao 1 e ao 2, o limite de espera no <code>sessao.ts</code> fica como outra pergunta, já aberta pela Lojas (D-20261130-lojas-2).</li>
+</ul></div>
+
+<p class="mut">As respostas ficam só neste aparelho. Diga ao Léo ou ao Shelby o que marcou. Detalhe, fontes e código lido: <code>agencia/demandas/entregas/D-20261203-produto-2.md</code> e <code>D-20261130-master-7.md</code>.</p>
+</div>
+<script>
+document.querySelectorAll('button[data-q]').forEach(function(b){
+  var k='p002-q'+b.dataset.q,v=b.classList.contains('s')?'s':'n';
+  try{if(localStorage.getItem(k)===v)b.classList.add('on')}catch(e){}
+  b.addEventListener('click',function(){
+    document.querySelectorAll('button[data-q="'+b.dataset.q+'"]').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');try{localStorage.setItem(k,v)}catch(e){}
+  });
+});
+</script></body></html>

@@ -33,7 +33,7 @@ Tela nova, em texto: título "Plano da sua {moto}", destaque "Próxima revisão"
 ## 3. O que mede
 - **Principal:** % instalação > pagante, **iOS e Android separados desde o dia 1** (~~a base de apps com teste grátis não serve de meta~~ corrigido 30/11: o app tem teste, então o benchmark teste>pago vale; medir instalação > teste iniciado > pago; RevenueCat mostra Android abaixo do iOS já na 1ª etapa, `agencia/conselho/rodadas/2026-11-23/produto-r1.md`).
 - **Etapas (leitura por evento, não por ordem de tela):** instalação > onboarding concluído > moto cadastrada > plano visto > paywall visto > pagante. `plano_visto` pode chegar antes de `onboarding_complete`.
-- **Fontes:** AppsFlyer (instalação, eventos) + RevenueCat `INITIAL_PURCHASE`. Hoje o código lido não tem SDK do AppsFlyer nem `logEvent`; sem evento não há teste (pacote do Davi, itens 1 e 2).
+- **Fontes:** AppsFlyer (instalação, eventos) + RevenueCat `INITIAL_PURCHASE`. Hoje o código lido não tem SDK do AppsFlyer nem `logEvent`; sem evento não há experimento (pacote do Davi, itens 1 e 2).
 - **Guarda-corpo:** nota e reclamações nas lojas por versão (vigia D-20261123-produto-2). Se a tela aumentar queda de avaliação, para.
 - **Condição de morte (Stark):** se, no período combinado, a % de pagante do novo não ficar acima do atual, volta ao atual. Só dá pra afirmar efeito com divisão 50/50 de usuários simultâneos; "antes e depois" por data mistura efeito da build estética de 23/11 e não prova nada.
 - Sem baseline hoje. Duração e tamanho de amostra: Turing define quando houver % por plataforma.
@@ -41,7 +41,7 @@ Tela nova, em texto: título "Plano da sua {moto}", destaque "Próxima revisão"
 ## 4. Perguntas pro Davi (3, sim/não, não repetem o pacote)
 O pacote do Davi (`D-20261123-master-pacote-davi`) já pergunta, e valem aqui: **item 5** (a tela "Esse é o MinhaMoto" continua na build de 23/11? é a P1 desta proposta), **item 6** (cobertura CG 160, Pop 110i, Biz, Bros 160; moto sem plano) e **item 1** (SDK e eventos). Respondidos esses, só faltam:
 1. **Logo após o cadastro, o app já tem os dados pra montar o plano daquela moto (sem o km da configuração)?** Recomendo: sim, por ser o mesmo cálculo do briefing, mas só o Davi sabe. Se "não", a proposta vira "plano em km médio do modelo", e eu redesenho.
-2. **Dá pra dividir 50/50 por flag remota, sem build nova?** Recomendo perguntar: se não, o teste só entra numa próxima build e a leitura espera.
+2. **Dá pra dividir 50/50 por flag remota, sem build nova?** Recomendo perguntar: se não, o experimento só entra numa próxima build e a leitura espera.
 3. **Posso preparar um rascunho de código num branch separado (sem merge) depois do seu OK na proposta?** Recomendo sim, só depois do OK; sem isso nada é escrito.
 
 ## 5. Limites

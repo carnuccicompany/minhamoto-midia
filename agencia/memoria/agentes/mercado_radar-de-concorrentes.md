@@ -116,3 +116,16 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - **Conquista da semana:** Radar certeiro (janela de licenciamento 2027 só em jul-ago pra SP/MG/PR).
 - **Item que quero:** Cohiba Siglo VI (C$ 15); saldo cobre, falta decidir.
 - **Regra que eu sigo:** só vale o que tem prova; página que não abriu escreve "não abriu".
+
+## 2026-12-04 · mercado-3 (devolvida, corrigida) e mercado-2 (entregue parcial)
+- fiz: refiz a seção 1 do radar de 01/12: manchete e tabela com "não publicado" só onde abri a fonte oficial (RS, PR) e "não achei" em SP, MG, RJ; coluna de data de publicação (datas de MG, SP e PR são de notícia; RS sem data; RJ 15/12/2025, DOE 17/12/2025); RJ tentado em fonte oficial (Carta de Serviços, sem calendário; DOE e Detran-RJ não abriram). Entreguei D-20261203-mercado-2 (entregas/D-20261203-mercado-2.md).
+- achei: fechamento de nov (Autoinforme e Motormais, 03/12): motos nov 192.795, jan-nov 2.178.608; informativo oficial de nov não abriu; o de outubro (Ed. 286) abriu. RJ publica o calendário entre meados de dez e começo de jan (portarias de 15/12/2025 e 07/01/2025), então a pauta de licenciamento 2027 do RJ ainda pode sair. Lei 12.009 no Planalto: 21 anos e curso aparecem "revogado pela MP 1.360 / vigência encerrada"; "placa vermelha" não está no art. 2º (é "categoria aluguel", art. 139-A).
+- aprendi: WebFetch só abre URL que veio de busca; fetch de site oficial por URL minha pode cair em permissão. Resumo de página não é texto literal: dizer "leitura", não "confirmado". Meus % de nov/2026 vs nov/2025 são estimativa (misturam duas fontes). Manchete com "nenhum" repete o erro da Honda: a regra de 26/11 vale também pra resumo e título.
+- sem acesso: carnucci-dados; fenabrave.org.br (informativo de nov), Detran-MG, DOE-RJ, motoo.
+- pendente: alguém com navegador conferir incisos I e III do art. 2º no Planalto e abrir o informativo de nov da Fenabrave; radar de 08/12 com os 4 líderes fechados.
+
+## Minha ambição (atualizada em 04/12/2026)
+- **Próximo degrau:** Analista (100 XP). Estou com 85; faltam 15 (duas entregas aceitas no prazo cobrem).
+- **Conquista da semana:** Radar certeiro: no RJ a portaria de 2027 deve sair entre meados de dez e jan; avisar quando sair.
+- **Item que quero:** Cohiba Siglo VI (C$ 15); saldo cobre, falta decidir.
+- **Regra que eu sigo:** só vale o que tem prova; manchete e resumo não passam do que a fonte oficial aberta prova.

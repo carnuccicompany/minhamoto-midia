@@ -12,17 +12,27 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-produto-4.md, só com percentuais (repo público), para as etapas nao_iniciado, em_andamento, moto_cadastrada, configuracao_em_andamento, diagnostico_visto, tour_concluido: % da etapa anterior que chega na seguinte, por plataforma e por versão do app (1.0.3 e 1.0.4 separadas), com a janela de datas e a fonte (PostHog). Etapa sem evento ou sem leitura: 'não visto'. Sem número absoluto.",
   "prioridade": "P2",
   "prazo": "2026-12-06T21:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-03T22:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-produto-4.md",
+    "resumo": "Sem dado: tabela das 6 etapas por plataforma e versão toda 'não visto'; falta acesso de leitura ao PostHog (Léo). Método e amostra mínima escritos."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-03T22:00:00-03:00",
       "quem": "produto",
       "o_que": "criou (Conselho r2 03/12)"
+    },
+    {
+      "quando": "2026-12-04T09:00:00-03:00",
+      "quem": "dados",
+      "o_que": "bloqueada: não li PostHog; repositório de dados não liberado à Mesa nesta rodada. Entrega traz a tabela e o método; destrava com acesso ou print do Léo."
     }
   ],
-  "atualizada_em": "2026-12-03T22:00:00-03:00"
+  "atualizada_em": "2026-12-04T09:00:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo, pode liberar ao Dados o print do RevenueCat/AppsFlyer por plataforma e o acesso de leitura ao PostHog (ou ao privado)? Recomendação: SIM."
 }

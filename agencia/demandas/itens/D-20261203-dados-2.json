@@ -1,25 +1,35 @@
 {
- "id": "D-20261203-dados-2",
- "de": "dados",
- "para": "master:secretario-do-conselho",
- "copia": [
-  "master"
- ],
- "titulo": "Calendário de vencimento das ferramentas que seguram venda e medição (Corretores e MinhaMoto), pelo Gmail",
- "por_que": "Decisão de 03/12 (erro vira regra): o checkout dos Corretores caiu porque um plano de ferramenta venceu e o aviso por e-mail ficou sem ler; regra 3 manda anotar o vencimento de toda ferramenta que segura venda, com aviso 7 dias antes. Protocolo Recuperação Financeira de 02/12: venda parada é o maior custo do dia. Mesma lista cobre o que segura a medição do app (RevenueCat, AppsFlyer, PostHog, Supabase), que é o que falta pra meta de pagantes ter número.",
- "pronto_quando": "No privado (carnucci-dados, onde já fica a correspondência) uma tabela com ferramenta, o que para se vencer (checkout, página de vendas, anúncio, app, medição), data de vencimento ou 'não achei no Gmail', e o id do e-mail de origem. No público, em agencia/demandas/entregas/D-20261203-dados-2.md, só: quantas ferramentas foram listadas, quantas vencem em até 7 dias e quantas ficaram sem data. Sem valor em R$, sem e-mail, sem id.",
- "prioridade": "P1",
- "prazo": "2026-12-04T20:00:00-03:00",
- "status": "aberta",
- "criada_em": "2026-12-03T20:00:00-03:00",
- "fio": null,
- "entrega": null,
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-03T20:00:00-03:00",
-   "quem": "dados",
-   "o_que": "criou (Conselho r1 03/12)"
-  }
- ]
+  "id": "D-20261203-dados-2",
+  "de": "dados",
+  "para": "master:secretario-do-conselho",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Calendário de vencimento das ferramentas que seguram venda e medição (Corretores e MinhaMoto), pelo Gmail",
+  "por_que": "Decisão de 03/12 (erro vira regra): o checkout dos Corretores caiu porque um plano de ferramenta venceu e o aviso por e-mail ficou sem ler; regra 3 manda anotar o vencimento de toda ferramenta que segura venda, com aviso 7 dias antes. Protocolo Recuperação Financeira de 02/12: venda parada é o maior custo do dia. Mesma lista cobre o que segura a medição do app (RevenueCat, AppsFlyer, PostHog, Supabase), que é o que falta pra meta de pagantes ter número.",
+  "pronto_quando": "No privado (carnucci-dados, onde já fica a correspondência) uma tabela com ferramenta, o que para se vencer (checkout, página de vendas, anúncio, app, medição), data de vencimento ou 'não achei no Gmail', e o id do e-mail de origem. No público, em agencia/demandas/entregas/D-20261203-dados-2.md, só: quantas ferramentas foram listadas, quantas vencem em até 7 dias e quantas ficaram sem data. Sem valor em R$, sem e-mail, sem id.",
+  "prioridade": "P1",
+  "prazo": "2026-12-04T20:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-03T20:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-dados-2.md",
+    "resumo": "14 ferramentas listadas, 0 vencem em até 7 dias com data confirmada, 9 sem data no Gmail. Tabela privada pendente por falta do repositório carnucci-dados."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 03/12)"
+    },
+    {
+      "quando": "2026-12-04T09:00:00-03:00",
+      "quem": "master:secretario-do-conselho",
+      "o_que": "entregou a parte pública e bloqueou a parte privada (sem carnucci-dados); ver entrega"
+    }
+  ],
+  "bloqueio": "dados",
+  "motivo_bloqueio": "Falta o repositório privado carnucci-dados aberto nesta rodada para gravar a tabela completa (exigência do pronto_quando). A parte pública está entregue."
 }
