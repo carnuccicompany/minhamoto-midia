@@ -93,3 +93,13 @@ Setor: Produto · Cargo: Estagiário · Playbook: agencia/diretoria/06-produto.m
 1. P-002 na mão do Davi; acompanhar o sim/não e a leitura teste → pago por coorte de 7 dias depois de 05/12.
 2. P-001 continua esperando o funil mostrar o maior vazamento.
 3. Antes de cada rodada: ler 06-produto.md inteiro, decisoes.md e `git fetch` no app.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 10 (2 lançamentos) · multas: C$ 20 (2)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 0.0 · XP +10.0 (total 35.0) · saldo depois do pôquer C$ 26.7
+- broche: bronze → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 2 (D-20261127-produto-1 devolvida; D-20261203-produto-2 devolvida (64% sem fonte))
+- ranking: 2º no setor · 13º na empresa · pontos: -10 · aceite: 60%
+- parecer (Tony Stark): Quando lê o código, acerta de primeira. Quando escreve número, esquece a fonte. Página que vai pro Davi sem link e data volta, sempre. Recomenda: manter.
+- pra subir: todo número com link e data na própria página; faltam 65.0 XP pra Analista.

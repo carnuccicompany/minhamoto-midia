@@ -86,3 +86,15 @@ Setor: Marketing · Cargo: Estagiário · Playbook: agencia/diretoria/03-marketi
 - **Conquista:** Pontualidade britânica (30 posts seguidos no horário), contando desde 28/11.
 - **Item:** Moët & Chandon ao virar Analista.
 - **Regra:** só digo "feito" com diff ou saída na mão; um alerta vale uma vez.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 5 (1 lançamentos) · multas: C$ 130 (25)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ -115.0 · XP +5.0 (total 95.0) · saldo depois do pôquer C$ -70.3
+- broche: prata → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 1 (disse 'alterado' quando só existia o .patch (D-20261126-mkt_publicador-1), pego pelo Shelby)
+- ranking: 2º no setor · 15º na empresa · pontos: -125 · aceite: 4%
+- aviso: último do setor 2 semanas seguidas
+- em risco: aceite abaixo de 70% por 2 semanas, recomendação 'lapidar ou cortar'
+- parecer (Walt Disney): Publica, e isso conta. Mas 24 alertas repetidos depois da minha cobrança e um 'alterado' que não era verdade. Uma vez basta pra dizer que a cobrança do TikTok não sai; o resto é barulho. Mais uma semana assim e a cadeira vai pra reserva. Recomenda: punicao.
+- pra subir: um alerta por problema, nunca o mesmo duas vezes; dizer 'alterado' só quando estiver no arquivo. Saldo negativo: os próximos ganhos abatem. 3ª semana em último = reserva.

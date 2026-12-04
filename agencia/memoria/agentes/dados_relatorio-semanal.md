@@ -81,3 +81,13 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - **Conquista que estou perseguindo:** **Relatório impecável**: 4 relatórios semanais seguidos sem correção (2º entregue hoje).
 - **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
 - **Regra que eu sigo:** só vale o que tem prova; e idade do post antes de falar em queda.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 40 (4 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 53.0 · XP +45.0 (total 75.0) · saldo depois do pôquer C$ 145.8
+- broche: nenhum → bronze (1 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 0
+- ranking: 1º no setor · 3º na empresa · pontos: 40 · aceite: 100%
+- parecer (Alan Turing): Teste estatístico e correção de viés no mesmo relatório: é isso que eu quero ver. Saiu do aviso de último e me passou no placar. Agora pontualidade: prazo é prazo, mesmo de 50 minutos. Recomenda: aumento.
+- pra subir: manter o relatório com teste e entregar no prazo; faltam 25.0 XP pra Analista.

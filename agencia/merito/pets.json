@@ -1,14 +1,14 @@
 {
  "regra": "ver README, seção Os pets",
- "semana": "2026-11-27",
+ "semana": "2026-12-04",
  "humor": {
-  "mercado": "foda",
   "dados": "foda",
-  "lojas": "ok",
+  "lojas": "foda",
   "trafego": "ok",
-  "cria": "ok",
-  "produto": "fraco",
-  "mkt": "fraco"
+  "mercado": "ok",
+  "produto": "ok",
+  "mkt": "fraco",
+  "cria": "fraco"
  },
  "historico": [
   {
@@ -62,6 +62,40 @@
      "Carinho do Carnucci"
     ],
     "produto:analista-do-paywall": [
+     "Carinho do Carnucci"
+    ],
+    "lojas:respostas-as-avaliacoes": [
+     "Carinho do Carnucci"
+    ],
+    "mercado:radar-de-concorrentes": [
+     "Carinho do Carnucci"
+    ]
+   }
+  },
+  {
+   "semana": "2026-12-04",
+   "humor": {
+    "dados": "foda",
+    "lojas": "foda",
+    "trafego": "ok",
+    "mercado": "ok",
+    "produto": "ok",
+    "mkt": "fraco",
+    "cria": "fraco"
+   },
+   "gorjetas": {
+    "dados": [
+     "Fogo da Marnevali",
+     "Carinho do Carnucci"
+    ],
+    "lojas": [
+     "Fogo da Marnevali",
+     "Carinho do Carnucci"
+    ],
+    "master:secretario-do-conselho": [
+     "Carinho do Carnucci"
+    ],
+    "dados:relatorio-semanal": [
      "Carinho do Carnucci"
     ],
     "lojas:respostas-as-avaliacoes": [

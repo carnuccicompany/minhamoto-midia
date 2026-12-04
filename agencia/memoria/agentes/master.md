@@ -134,3 +134,13 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - **Próximo degrau:** seguir na cadeira; a prova é transportar P1 no mesmo dia (minha repetição desde 21/11).
 - **Conquista da semana:** entregar as duas P1 com pergunta de sim/não que o Léo responda em uma palavra.
 - **Item que quero:** Royal Salute 21 com o saldo; Cohiba Behike quando a empresa fechar no Elite.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 200.0 · bônus: +C$ 43.0 (1 lançamentos) · multas: C$ 10 (2)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 233.0 · XP +43.0 (total 112.7) · saldo depois do pôquer C$ 670.5
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 3 ('sem teste grátis' em ~25 arquivos por 10 dias (autoaplicado); ponte de % e transporte de perguntas parados (prazo perdido, repetição); conferência da D-20261125-master-1 com mais de 48 h)
+- ranking: fora do ranking (quem avalia é o Léo e o Davi) · pontos: -10 · aceite: 50%
+- parecer (Léo e Davi): Cabe ao Léo e ao Davi. Recomenda: manter.
+- pra subir: fechar a ponte de % e o transporte de perguntas; quem me avalia são o Léo e o Davi.

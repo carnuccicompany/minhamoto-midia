@@ -207,3 +207,14 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": leitura por criativo protegida antes do religamento (compartilhamento de orçamento desligado).
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 35 (7 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- pets: ok: a Marnevali passou de olho; o Carnucci não parou
+- semana: C$ 155.0 · XP +35.0 (total 90.0) · saldo depois do pôquer C$ 478.8
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 2 (proposta de 26/11 sem idade mínima (confessou em 27/11); conferência da D-20261124-trafego-3 com mais de 48 h)
+- ranking: 1º no setor · 4º na empresa · pontos: 35 · aceite: 78%
+- parecer (Thomas Shelby): Sozinho no setor e o melhor diretor do placar: escreve a regra antes do dado e não diz 'entregue' sem prova. Falta o que só o número dá: custo por teste iniciado lido com a mão dele. Recomenda: manter.
+- pra subir: ler o custo por teste iniciado do relançamento com número e conferir no prazo.

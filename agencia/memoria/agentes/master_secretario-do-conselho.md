@@ -119,3 +119,14 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - **Conquista que estou perseguindo:** Ata perfeita; transformar um alerta da caixa em demanda fechada com dono (vencimentos é o candidato).
 - **Item que quero:** Moët & Chandon (C$ 25) pra brindar a promoção.
 - **Regra que eu sigo:** só vale o que tem prova.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 100 (8 lançamentos) · multas: C$ 10 (2)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 103.0 · XP +105.0 (total 175.0) · saldo depois do pôquer C$ 164.4
+- broche: prata → prata (3 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 0
+- ranking: 1º no setor · 1º na empresa · pontos: 90 · aceite: 80%
+- promovido a Analista (salário novo a partir da próxima folha)
+- parecer (Thomas Shelby): Saiu do aviso de último com a melhor semana da casa: 8 extras aprovados, a CG 125 virou demanda no mesmo dia e o cliente sem material chegou ao bilhete. Bloqueou o que não tinha prova em vez de inventar. Contagem repetida eu corto. Recomenda: aumento.
+- pra subir: manter fato novo com prova e parar de recontar o mesmo placar; Analista a partir da próxima folha, faltam 125.0 XP pra Sênior.

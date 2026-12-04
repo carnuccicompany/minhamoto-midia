@@ -135,3 +135,14 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - aprendi: o Decreto 70.960/2026 não tem link próprio no repo, só citação em matéria; escrevi isso na entrega. Resumo/tabela têm que bater com a tabela do próprio arquivo (conferir "todos/4 líderes" contra os números antes de entregar).
 - sem acesso: não reabri as páginas da Agência SP e do Diário do Transporte hoje.
 - pendente: D-20261203-mercado-4 (ACAP e lojas PT/GB) não feita: exige abrir páginas externas e a permissão de fetch caiu em rodadas anteriores; fica pro radar de 08/12, prazo 10/12.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 45 (5 lançamentos) · multas: C$ 20 (2)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 38.0 · XP +70.0 (total 155.0) · saldo depois do pôquer C$ 168.9
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 2 (D-20261126-mercado-3 devolvida 2 vezes ('nenhum' sem abrir a fonte oficial))
+- ranking: 1º no setor · 6º na empresa · pontos: 25 · aceite: 71%
+- promovido a Analista (salário novo a partir da próxima folha)
+- parecer (Salvatore Greco): Radar em dia e extras com link, 1º do setor de novo. Mas devolvi duas vezes: 'nenhum' sem abrir a fonte é o erro que eu mesmo cometi em novembro. Não repete. Recomenda: manter.
+- pra subir: abrir a fonte oficial antes de escrever 'nenhum'; Analista a partir da próxima folha, faltam 145.0 XP pra Sênior.

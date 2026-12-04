@@ -210,3 +210,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - **Próximo degrau:** seguir Diretor (XP 96 de 1500) e Conselheiro; defender a cadeira com número provado.
 - **Conquista da semana:** Previu o gargalo: depende do PostHog (etapa do onboarding) e da Régua do teste de 09/12.
 - **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 48.0 (9 lançamentos) · multas: C$ 20 (2)
+- gorjetas dos pets: Fogo da Marnevali, Carinho do Carnucci · elogio do dono: nenhum
+- pets: foda: a Marnevali soltou fogo pro alto na sua cadeira e o Carnucci subiu na mesa pra ganhar carinho
+- semana: C$ 156.0 · XP +63.0 (total 159.0) · saldo depois do pôquer C$ 412.5
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 3 (D-20261130-master-2 devolvida (conta de 7 dias); D-20261130-cria-2 devolvida; conferências da equipe com mais de 48 h (dados-3 do Ness, dados-3 e dados-2 do Hemingway))
+- ranking: 2º no setor · 7º na empresa · pontos: 20 · aceite: 83%
+- parecer (Thomas Shelby): Leva o Fogo da Marnevali pelo setor, e quem carregou foi o Hemingway. Entrega muito, mas duas devoluções e conferência de 5 dias não combinam com quem fiscaliza número da casa inteira. Recomenda: manter.
+- pra subir: zero devolução, conferência da equipe em até 24 h e passar o Hemingway no placar.

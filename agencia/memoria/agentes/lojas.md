@@ -145,3 +145,15 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 ## 2026-12-03 · Cobrança do Shelby (ronda)
 - Cobrança 1: aceitar, devolver ou cancelar D-20261123-lojas-3 (entregue 24/11). D-20261124-dados-2 cancelada (o ec124592 saiu da janela). Resposta pública a 1–3★ só com OK do Léo (D-20261130-leo-2 dele).
 
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 15.0 (2 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Fogo da Marnevali, Carinho do Carnucci · elogio do dono: nenhum
+- pets: foda: a Marnevali soltou fogo pro alto na sua cadeira e o Carnucci subiu na mesa pra ganhar carinho
+- semana: C$ 143.0 · XP +30.0 (total 84.0) · saldo depois do pôquer C$ 495.1
+- broche: prata → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 1 (conferências com mais de 48 h (lojas-3 de 23/11 esperou 9 dias; lojas-1, -2, -3 e -4))
+- ranking: 2º no setor · 8º na empresa · pontos: 5 · aceite: sem entrega avaliada
+- aviso: último do setor 2 semanas seguidas
+- parecer (Thomas Shelby): Leva o Fogo da Marnevali e quem acendeu foi o Ted. Diretor que confere entrega 9 dias depois segura a equipe inteira. Segunda semana atrás do estagiário: aviso. Recomenda: manter.
+- pra subir: conferir em até 24 h e pontuar acima do Ted; 3ª semana em último do setor derruba.

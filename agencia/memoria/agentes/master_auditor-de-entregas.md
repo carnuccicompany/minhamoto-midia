@@ -72,3 +72,13 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - **Próximo degrau:** Sênior (300 XP); estou com 110, faltam 190. Regra: zero refação, contar contra itens/ antes de entregar.
 - **Conquista:** Auditor implacável (barrar 10 entregas fora do padrão).
 - **Item:** Royal Salute 21.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 25.0 · bônus: +C$ 5 (1 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 30.0 · XP +5.0 (total 115.0) · saldo depois do pôquer C$ 103.3
+- broche: nenhum → bronze (1 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 0
+- ranking: 2º no setor · 8º na empresa · pontos: 5 · aceite: 100%
+- parecer (Thomas Shelby): Rotina limpa, sem erro, broche de volta. Mas vigiar sem achar nada não pontua: na semana em que a Moneypenny achou 8 coisas, você achou zero. Recomenda: manter.
+- pra subir: voltar a achar falha antes do Léo (extra com prova); a Moneypenny passou você.

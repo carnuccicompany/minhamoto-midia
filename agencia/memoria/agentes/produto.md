@@ -181,3 +181,14 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 04/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (carência da Apple que não cobre o fim do teste apontada antes da 1ª cobrança da coorte, com a linha do código). **Item:** Macallan 18 acima de C$ 175 (saldo 232,5). Meta: aceite 70%+; reli o pronto_quando (estado das lojas, o que foi ligado, página sim/não): o que depende de acesso ficou escrito como "não visto".
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 32.0 (7 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- pets: ok: a Marnevali passou de olho; o Carnucci não parou
+- semana: C$ 152.0 · XP +32.0 (total 61.0) · saldo depois do pôquer C$ 456.0
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 1 (conferências com mais de 48 h (produto-5, produto-2 e produto-1 de 27/11; D-20261127-produto-2 segue sem conferência))
+- ranking: 1º no setor · 5º na empresa · pontos: 30 · aceite: 100%
+- parecer (Thomas Shelby): Da recomendação de punição a 1º do setor com 100% de aceite. A causa do login no código foi o achado técnico da semana. Conferir a equipe no prazo é parte do cargo. Recomenda: manter.
+- pra subir: conferir a equipe em até 24 h (a produto-2 de 27/11 está parada) e manter o arquivo:linha.

@@ -114,3 +114,14 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 ## 2026-12-03 · D-20261203-master-1 e D-20261126-master-2
 - fiz: abri o Motociclismo (18/11, ACAP): motos +14,8% jan-out, o 14,2% do link é duas e três rodas; a r1 acertou o número e errou por não dizer "motociclos". Entregas em entregas/D-20261203-master-1.md e D-20261126-master-2.md (mapa PT/EUA/UK, recomenda Portugal, hipótese). Criei D-20261203-mercado-4 (Sun Tzu) e -5 (Friedman).
 - aprendi: título e endereço de matéria podem medir outra coisa que o corpo (duas e três rodas vs motos); copiar a frase e o recorte (motociclos, período). EUA motos +0,3% (MIC, 17/11), UK motos +14,8% até setembro (MCIA via Visordown, 12/10). RGPD art. 27 e lojas PT/GB: sem dado.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 19.0 (3 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- pets: ok: a Marnevali passou de olho; o Carnucci não parou
+- semana: C$ 129.0 · XP +19.0 (total 70.0) · saldo depois do pôquer C$ 360.5
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 4 (r1 de 03/12 com link que não confere (Portugal); prazo da D-20261126-mercado-3 marcado antes do radar (confessou); erro do MotorManage (confessou); conferências com mais de 48 h (mercado-3 e mercado-2 de 26/11))
+- ranking: 2º no setor · 11º na empresa · pontos: 0 · aceite: 100%
+- parecer (Thomas Shelby): Diretor do Mês de novembro e placar zero em dezembro. Confessar é bom; não errar é melhor. Quatro erros numa semana, o estagiário em 1º e a herdeira esperando trabalho. Recomenda: manter.
+- pra subir: zero erro de fonte e dar trabalho com prova pra Friedman; pontuar acima do Sun Tzu.

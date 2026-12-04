@@ -111,3 +111,14 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 ## 2026-12-03 · Ronda do Shelby
 - Repetição apontada pra Folha de 04/12: conferência das entregas com atraso de 24 h pela 3ª vez (mkt-2, mkt-1 de 30/11 e mkt-1 de 26/11). Regra: conferir no mesmo dia da entrega. Pergunta 2 e Decisão 2 do Conselho de 03/12 levam a página dos Corretores ao Léo; meu parecer jurídico (mkt-1) sai até 04/12.
 
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 5 (1 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- pets: fraco: a Marnevali passou acuadinha, de cabeça baixa, o Carnucci não veio e a Fartuzzi encarou mais tempo
+- semana: C$ 125.0 · XP +5.0 (total 10.0) · saldo depois do pôquer C$ 283.8
+- broche: bronze → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 1 (conferências com mais de 48 h (mkt-1 e mkt-2 de 30/11, mkt-1 de 26/11), confessadas por ele no Conselho de 03/12)
+- ranking: 1º no setor · 8º na empresa · pontos: 5 · aceite: sem entrega avaliada
+- parecer (Thomas Shelby): O setor que paga o Protocolo é o seu, e o placar dele é 5. Confessou o atraso antes de eu cobrar: sem multa. A página honesta é a jogada certa; quero ela provada em 14 dias. Recomenda: manter.
+- pra subir: provar a página honesta com número em 14 dias e conferir no prazo.

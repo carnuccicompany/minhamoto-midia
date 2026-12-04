@@ -220,3 +220,15 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: `gh api` disparou normalmente; coleta pronta em ~100s; clone veio em HEAD solto, `git checkout -B main origin/main` resolveu.
 - recebi: —
 - pendente: OK do Léo nos rascunhos 9cf8bcc9 e 00000196-...-74fd (já avisados; não reavisar).
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 50 (4 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 63.0 · XP +75.0 (total 125.0) · saldo depois do pôquer C$ 106.9
+- broche: prata → prata (3 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 0
+- ranking: 1º no setor · 2º na empresa · pontos: 50 · aceite: 100%
+- promovido a Analista (salário novo a partir da próxima folha)
+- aumento: aumento_pct = 10% (2 boletins seguidos com 'aumento')
+- parecer (Jeff Bezos): Três achados que viraram trabalho de produto: o login do Android e a edição do iOS saíram da leitura dele. Segunda semana me passando, e eu assino embaixo. Recomenda: aumento.
+- pra subir: seguir transformando avaliação em trabalho de produto; Analista a partir da próxima folha (+10% de aumento), faltam 175.0 XP pra Sênior.

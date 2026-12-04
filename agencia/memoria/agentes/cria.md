@@ -184,3 +184,14 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - **Próximo degrau:** Diretor da Semana; fechar lojas-3 e o radar sem nova devolução (as duas voltaram por detalhe que eu podia ter conferido).
 - **Conquista:** Criativo campeão (1 criativo 7 dias no custo-alvo, 10+ assinantes); leitura de 05 a 07/12.
 - **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-12-04 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 21.0 (5 lançamentos) · multas: C$ 40 (4)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- pets: fraco: a Marnevali passou acuadinha, de cabeça baixa, o Carnucci não veio e a Fartuzzi encarou mais tempo
+- semana: C$ 101.0 · XP +41.0 (total 118.0) · saldo depois do pôquer C$ 347.3
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Ouro (meta em 0%, não avaliada: teste de 7 dias)
+- erros da semana: 5 (D-20261123-lojas-3 devolvida 2 vezes; D-20261201-mercado_radar-de-concorrentes-1 devolvida 2 vezes ('PR sem fonte aberta' era falso); conferência da cria-2 com mais de 48 h)
+- ranking: 1º no setor · 14º na empresa · pontos: -20 · aceite: 43%
+- parecer (Thomas Shelby): Primeira do setor só porque o Fogg afundou mais. Quatro devoluções numa semana, uma por afirmar o que não leu. Criativo é a fábrica do Protocolo: fonte lida antes de escrever, e o estagiário sob rédea. Recomenda: punicao.
+- pra subir: fonte lida antes de afirmar, zero devolução e rédea curta no Fogg.
