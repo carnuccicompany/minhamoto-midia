@@ -1,0 +1,140 @@
+--- a/scripts/publicar.py
++++ b/scripts/publicar.py
+@@ -4,7 +4,12 @@
+   META_TOKEN   token de página (longa duração) OU token de usuário do sistema (nunca expira) com
+                instagram_content_publish, pages_manage_posts, pages_show_list, pages_read_engagement.
+                Se for de usuário do sistema, o script troca sozinho pelo token da Página (sem gravar em lugar nenhum).
+-  IG_USER_ID   opcional (padrão: @minhamotoapp)
++  IG_USER_ID   ID do perfil do Instagram. Sem IG_PERFIL, padrão: @minhamotoapp (perfil antigo, comportamento de sempre)
++  IG_PERFIL    "novo" = Instagram novo (D-20261204-master-1): IG_USER_ID é OBRIGATÓRIO (sem padrão, não cai no perfil
++               antigo) e o "já publicado no Instagram" vem de estado["publicados_ig2"], sem tocar em estado["publicados"].
++  REPOST_IDS   só com IG_PERFIL=novo: IDs a repostar no Instagram novo, nesta ordem (ex.: "B05,J05,A04,..."). Repost vai
++               só no Instagram novo (o Facebook já tem). Esgotada a lista, segue a fila inédita (nunca publicada no antigo).
++  HORARIOS_BRT opcional, ex.: "12,18" (padrão "12,15,18,21"), pra cadência de 2 por dia
+   FB_PAGE_ID   opcional (padrão: página MinhaMoto)
+ Opcional: GRAPH_VERSION (padrão v27.0), REDES (padrão "ig,fb"), SIMULAR=1 (não publica; com AGORA_BRT="AAAA-MM-DD HH:MM" simula a hora)
+ """
+@@ -18,12 +23,14 @@
+ V = os.environ.get("GRAPH_VERSION", "v27.0")
+ API = f"https://graph.facebook.com/{V}/"
+ TOKEN = os.environ.get("META_TOKEN", "")
+-IG = os.environ.get("IG_USER_ID") or "17841478100957290"
++IG_NOVO = os.environ.get("IG_PERFIL") == "novo"
++IG = os.environ.get("IG_USER_ID") or ("" if IG_NOVO else "17841478100957290")
+ FB = os.environ.get("FB_PAGE_ID") or "1319425834577827"
+-REDES = [r.strip() for r in os.environ.get("REDES", "ig,fb").split(",") if r.strip()]
++REDES = [r.strip() for r in (os.environ.get("REDES") or "ig,fb").split(",") if r.strip()]
+ SIMULAR = os.environ.get("SIMULAR") == "1"
+ FORCAR = os.environ.get("FORCAR") == "1"  # execução manual: publica o próximo sem olhar horário
+-HORARIOS = [12, 15, 18, 21]  # horário de Brasília
++HORARIOS = [int(h) for h in (os.environ.get("HORARIOS_BRT") or "12,15,18,21").split(",") if h.strip()]  # horário de Brasília
++REPOST_IDS = [i.strip() for i in os.environ.get("REPOST_IDS", "").split(",") if i.strip()] if IG_NOVO else []
+ # Slot atrasado ou perdido é recuperado até 23h59 do mesmo dia (D-20261126-mkt_publicador-1).
+ 
+ 
+@@ -85,11 +92,42 @@
+         pass  # já é token de página: segue com ele
+ 
+ 
++def feito(post_id, rede, pub, pub_ig2):
++    """Já foi publicado nesta rede? No modo IG novo, o Instagram olha publicados_ig2 (histórico do antigo fica intacto)."""
++    if rede == "ig" and IG_NOVO:
++        return "ig" in pub_ig2.get(post_id, {})
++    return rede in pub.get(post_id, {})
++
++
++def escolher(fila, pub, pub_ig2):
++    """Devolve (post, redes_a_publicar). Sem IG_PERFIL=novo: regra de sempre (primeiro com alguma rede pendente)."""
++    if not IG_NOVO:
++        for p in fila:
++            if not all(r in pub.get(p["id"], {}) for r in REDES):
++                return p, [r for r in REDES]
++        return None, []
++    por_id = {p["id"]: p for p in fila}
++    if "ig" in REDES:
++        for i in REPOST_IDS:  # repost na ordem pedida, só Instagram novo
++            if i in por_id and not feito(i, "ig", pub, pub_ig2):
++                return por_id[i], ["ig"]
++    for p in fila:  # fila inédita: nunca saiu no Instagram antigo; o que já saiu no antigo só vira repost se estiver em REPOST_IDS
++        i = p["id"]
++        if i in REPOST_IDS:
++            continue
++        pend = [r for r in REDES if not feito(i, r, pub, pub_ig2)]
++        if not pend or ("ig" in pend and "ig" in pub.get(i, {})):
++            continue  # ou nada a fazer, ou já saiu no Instagram antigo (não repostar sem ordem)
++        return p, pend
++    return None, []
++
++
+ def main():
+     fila = json.load(open(os.path.join(RAIZ, "fila/carrosseis.json"), encoding="utf-8"))
+     caminho_estado = os.path.join(RAIZ, "fila/estado.json")
+     estado = json.load(open(caminho_estado, encoding="utf-8"))
+     pub = estado.setdefault("publicados", {})
++    pub_ig2 = estado.setdefault("publicados_ig2", {}) if IG_NOVO else {}
+     agora = datetime.now(timezone.utc) - timedelta(hours=3)
+     if SIMULAR and os.environ.get("AGORA_BRT"):  # só para teste com SIMULAR=1: "AAAA-MM-DD HH:MM"
+         agora = datetime.strptime(os.environ["AGORA_BRT"], "%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc)
+@@ -112,32 +150,42 @@
+     if estado.get("pausado"):
+         print("Fila pausada em fila/estado.json. Nada a fazer.")
+         return
+-    proximo = next((p for p in fila if not all(r in pub.get(p["id"], {}) for r in REDES)), None)
++    proximo, redes_post = escolher(fila, pub, pub_ig2)
+     if not proximo:
+         print("Fila vazia: todos os carrosséis já foram publicados.")
+         return
+     print(f"Próximo: {proximo['id']} · {proximo['titulo']} ({len(proximo['cards'])} cards)")
++    print(f"Perfil Instagram: {'NOVO (publicados_ig2)' if IG_NOVO else 'antigo (publicados)'} · redes deste post: {','.join(redes_post)}")
+     if SIMULAR:
+         print("SIMULAR=1: nada publicado.")
+         return
+-    if not (TOKEN and IG and FB):
++    if IG_NOVO and "ig" in REDES and not IG:
++        print("IG_PERFIL=novo exige IG_USER_ID (sem padrão, pra não postar no perfil antigo). Nada publicado.")
++        return
++    if not (TOKEN and (IG or "ig" not in REDES) and FB):
+         print("Segredos META_TOKEN / IG_USER_ID / FB_PAGE_ID ainda não configurados.")
+         return
+     token_da_pagina()
+     reg = pub.setdefault(proximo["id"], {})
++    reg_ig2 = pub_ig2.setdefault(proximo["id"], {}) if IG_NOVO else None
+     falhas = []
++    novos = 0
+     for rede, fn in (("ig", publicar_ig), ("fb", publicar_fb)):
+-        if rede not in REDES or rede in reg:
++        if rede not in REDES or rede not in redes_post or feito(proximo["id"], rede, pub, pub_ig2):
+             continue
+         try:
+-            reg[rede] = {"id": fn(proximo), "em": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+-            print(f"OK {rede}: {reg[rede]['id']}")
++            alvo = reg_ig2 if (rede == "ig" and IG_NOVO) else reg
++            alvo[rede] = {"id": fn(proximo), "em": datetime.now(timezone.utc).isoformat(timespec="seconds")}
++            novos += 1
++            print(f"OK {rede}: {alvo[rede]['id']}")
+         except Exception as e:
+             falhas.append(f"{rede}: {e}")
+             print(f"FALHA {rede}: {e}", file=sys.stderr)
+     if not reg:
+         pub.pop(proximo["id"], None)
+-    elif slot:
++    if reg_ig2 is not None and not reg_ig2:
++        pub_ig2.pop(proximo["id"], None)
++    if slot and (novos > 0 if IG_NOVO else bool(reg)):  # legado: igual a antes; IG novo: só conta slot se publicou algo agora
+         feitos = estado.setdefault("horarios_feitos", [])
+         if slot not in feitos:
+             feitos.append(slot)
+--- a/.github/workflows/publicar.yml
++++ b/.github/workflows/publicar.yml
+@@ -36,6 +36,11 @@
+           META_TOKEN: ${{ secrets.META_TOKEN }}
+           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
++          # Instagram novo (D-20261204-master-1): variáveis do repositório (Settings > Variables), vazias = comportamento de sempre
++          IG_PERFIL: ${{ vars.IG_PERFIL }}
++          REPOST_IDS: ${{ vars.REPOST_IDS }}
++          REDES: ${{ vars.REDES }}
++          HORARIOS_BRT: ${{ vars.HORARIOS_BRT }}
+           SIMULAR: ${{ inputs.simular && '1' || '0' }}
+           FORCAR: ${{ inputs.forcar && '1' || '0' }}
+         run: python scripts/publicar.py

@@ -25,3 +25,8 @@
 
 ## Ideias guardadas
 - Se o script passar a recuperar slot, mostrar no tiktok.html o aviso só quando o post sair de fato.
+
+## Atualização 04/12/2026
+- Patch do slot aplicado em scripts/publicar.py (sem commit): quem commitar leva `scripts/publicar.py` + entregas de D-20261126-mkt_publicador-1.
+- Aguardando: Shelby aceitar D-20261126-mkt_publicador-1 (devolvida); Léo dar OK ao patch do Instagram novo (D-20261204-master-1), depois eu aplico e rodo SIMULAR=1.
+- Próxima rodada: conferir `horarios_feitos` de 04/12 com run id; primeiro slot atrasado recuperado é a prova de produção.

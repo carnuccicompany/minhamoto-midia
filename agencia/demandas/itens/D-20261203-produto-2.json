@@ -11,7 +11,7 @@
   "pronto_quando": "Página em agencia/produto/propostas/ com 5 itens sim/não (P3 data da cobrança, P2 primeira vitória, P1 aviso do dia 5, evento sessao_pronta_ms, evento edicao_manutencao_resultado), cada um com 1 variável, etapa, evento que mede e linha de base marcada como 'falta'; ordem de recomendação do Stark (evento e P3 antes, P2, depois P1); sem 'grátis' em texto público; lida contra D-20261130-master-7.md.",
   "prioridade": "P2",
   "prazo": "2026-12-06T18:00:00-03:00",
-  "status": "entregue",
+  "status": "devolvida",
   "criada_em": "2026-12-03T09:30:00-03:00",
   "fio": "F-001",
   "entrega": {
@@ -29,7 +29,12 @@
       "quando": "2026-12-04T10:45:00-03:00",
       "quem": "produto:analista-do-paywall",
       "o_que": "entregou: página P-002 com 5 decisões sim/não; sem 'grátis'; linhas de base marcadas 'falta'; usei 64% (corte de 7 dias) no lugar do 55,4%/84% (3 dias) do master-7."
+    },
+    {
+      "quando": "2026-12-04T09:06:00-03:00",
+      "quem": "produto",
+      "o_que": "devolvida: numero sem fonte na pagina. O 64% (dia 0 ou 1, teste de 7 dias) esta no P-002 so como 'RevenueCat', sem link nem data, e o autor avisou que nao reabriu a fonte (eu tambem nao consegui abrir: permissao negada em 04/12). A fonte existe no repo (aulas/2026-12-04-teste-ao-pago-e-cobranca-recusada.md:51, RevenueCat 19/03/2026, https://www.revenuecat.com/blog/growth/7-day-trial-subscription-app), mas a pagina que o Davi le nao a carrega. Falta: (a) escrever na pagina a fonte do 64% (link e data) marcada 'citado da aula de 04/12, nao reaberto' ate o Turing fiscalizar; (b) a mesma coisa pra 'Apple 3.1.2 ja pede clareza' (sem link na pagina). Resto confere: 5 itens, 1 variavel/etapa/evento/linha de base 'falta', ordem do Stark, sem 'gratis', sessao.ts:43-48 confirmado em d6daeb2 e na 1.0.4, lido contra master-7 com a diferenca 55,4%/84% (3 dias) explicada"
     }
   ],
-  "atualizada_em": "2026-12-04T10:45:00-03:00"
+  "atualizada_em": "2026-12-04T09:06:00-03:00"
 }

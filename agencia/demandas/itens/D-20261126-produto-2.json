@@ -1,34 +1,39 @@
 {
- "id": "D-20261126-produto-2",
- "de": "produto",
- "para": "produto:analista-do-paywall",
- "copia": [
-  "produto"
- ],
- "titulo": "Proposta pro Davi: 3 eventos de funil (onboarding_complete, paywall_view, moto cadastrada) em cima do SDK que já está no código",
- "por_que": "O código de 25/11 só dispara 1 evento de funil (af_complete_registration, src/lib/appsflyer.ts:17); não existe onboarding_complete nem paywall_view (grep em src, 26/11). Com tráfego pago começando pra landing e loja (decisão do Léo, 26/11), sem esses 3 eventos não dá pra dizer em qual etapa o instalado some. Mexe na meta porque a % instalação>pagante só é atacável com a etapa certa à vista (RevenueCat, 'Fix onboarding funnels': mais de 80% das assinaturas saem nos 2 primeiros minutos).",
- "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) para cada evento, em que arquivo e momento do fluxo ele dispararia, lido no código de 25/11 (arquivo e linha); (2) nome, sem dado de cliente; (3) 1 sim/não pro Davi (cabe na 1.0.3?); (4) como o Turing lê em %. Só proposta: nada muda no app, paywall intocado, sem 'grátis', sem R$.",
- "prioridade": "P2",
- "prazo": "2026-11-29T14:00:00-03:00",
- "status": "entregue",
- "criada_em": "2026-11-26T14:00:00-03:00",
- "fio": "F-001",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261126-produto-2.md",
-  "resumo": "3 eventos (moto_cadastrada, onboarding_complete, paywall_view) com arquivo:linha no codigo de 25/11 (d4942b2, 1.0.2), nomes sem prefixo af_ e sem dado de cliente, leitura do Turing em % por plataforma. O sim/nao pro Davi ja e a pergunta B do pacote v3 (recomendo sim); paywall intocado."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-11-26T14:00:00-03:00",
-   "quem": "produto",
-   "o_que": "criou"
+  "id": "D-20261126-produto-2",
+  "de": "produto",
+  "para": "produto:analista-do-paywall",
+  "copia": [
+    "produto"
+  ],
+  "titulo": "Proposta pro Davi: 3 eventos de funil (onboarding_complete, paywall_view, moto cadastrada) em cima do SDK que já está no código",
+  "por_que": "O código de 25/11 só dispara 1 evento de funil (af_complete_registration, src/lib/appsflyer.ts:17); não existe onboarding_complete nem paywall_view (grep em src, 26/11). Com tráfego pago começando pra landing e loja (decisão do Léo, 26/11), sem esses 3 eventos não dá pra dizer em qual etapa o instalado some. Mexe na meta porque a % instalação>pagante só é atacável com a etapa certa à vista (RevenueCat, 'Fix onboarding funnels': mais de 80% das assinaturas saem nos 2 primeiros minutos).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) para cada evento, em que arquivo e momento do fluxo ele dispararia, lido no código de 25/11 (arquivo e linha); (2) nome, sem dado de cliente; (3) 1 sim/não pro Davi (cabe na 1.0.3?); (4) como o Turing lê em %. Só proposta: nada muda no app, paywall intocado, sem 'grátis', sem R$.",
+  "prioridade": "P2",
+  "prazo": "2026-11-29T14:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-11-26T14:00:00-03:00",
+  "fio": "F-001",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-produto-2.md",
+    "resumo": "3 eventos (moto_cadastrada, onboarding_complete, paywall_view) com arquivo:linha no codigo de 25/11 (d4942b2, 1.0.2), nomes sem prefixo af_ e sem dado de cliente, leitura do Turing em % por plataforma. O sim/nao pro Davi ja e a pergunta B do pacote v3 (recomendo sim); paywall intocado."
   },
-  {
-   "quando": "2026-11-27T22:00:00-03:00",
-   "quem": "produto:analista-do-paywall",
-   "o_que": "entregue: proposta dos 3 eventos; premissa conferida (so af_complete_registration existe, appsflyer.ts:17 e :125); pergunta B do pacote cobre o sim/nao pro Davi"
-  }
- ],
- "atualizada_em": "2026-11-27T22:00:00-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-26T14:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-11-27T22:00:00-03:00",
+      "quem": "produto:analista-do-paywall",
+      "o_que": "entregue: proposta dos 3 eventos; premissa conferida (so af_complete_registration existe, appsflyer.ts:17 e :125); pergunta B do pacote cobre o sim/nao pro Davi"
+    },
+    {
+      "quando": "2026-12-04T09:06:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: conferi contra pronto_quando. (1) arquivo:linha batem no codigo d4942b2 (appsflyer.ts:17 e :125, garagem-home.tsx:713, tour-onboarding.tsx:80, pro-producao-checkout.tsx:499, __root.tsx:277, build.gradle:49 = 1.0.2); (2) nomes sem af_ e sem dado de cliente; (3) sim/nao e a pergunta B do pacote v3 (linha 14, existe); (4) leitura em % por plataforma. Paywall intocado, sem 'gratis' como oferta, sem R$, sem numero absoluto; 10,7% e 80% trazem link RevenueCat e data"
+    }
+  ],
+  "atualizada_em": "2026-12-04T09:06:00-03:00"
 }

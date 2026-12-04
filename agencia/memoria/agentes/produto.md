@@ -173,3 +173,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 ## 2026-12-03 · Cobrança do Shelby (ronda)
 - Cobrança 1: aceitar ou devolver D-20261124-produto-5 e D-20261127-produto-2; D-20261127-produto-1 foi pra cobrança 2 (3 trocas de texto do P-001 pendentes). Formalizar na D-20261130-trafego-3 a resposta de r1 ("login corrigido: não provado"). D-20261203-cria-3 cancelada (duplica mercado-1): uma leitura de código só.
 
+
+## 2026-12-04 · entrega professor-2 (carência de cobrança)
+- fiz: `git fetch origin` + `git log --all` antes (c83cdf1d, 1.0.4). D-20261204-professor-2 **bloqueada, líder**: provei no código que as mensagens da loja estão desligadas (revenuecat-compras-nativo.ts:221, teste em .test.ts:430, sem chamada manual) e que o servidor trata carência em sandbox como erro (assinaturas.server.ts:237-255). Estado das lojas NÃO visto (sem acesso); deixei checklist de 3 passos e 2 sim/não (Davi: religar mensagens, recomendo sim; Léo/Davi: carência Apple em All Renewals 16 dias e conferir Play). Nenhuma demanda nova.
+- aprendi: o `itens.json` do cadastro é o catálogo do mérito, não de produto; não serve pra conferir pergunta repetida (decisoes.md serve). Não reli páginas Apple/Google, usei a aula com link e disse isso. Não consegui ver a API manual de exibição no plugin Capacitor (sem node_modules): disse na entrega.
+- pendente: Davi (religar mensagens; estado das lojas); coorte de 05/12 fecha em 12/12; master-7 linha de base até 05/12 18h; trafego-3 vencida.
+
+## Minha ambição (atualizada em 04/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (carência da Apple que não cobre o fim do teste apontada antes da 1ª cobrança da coorte, com a linha do código). **Item:** Macallan 18 acima de C$ 175 (saldo 232,5). Meta: aceite 70%+; reli o pronto_quando (estado das lojas, o que foi ligado, página sim/não): o que depende de acesso ficou escrito como "não visto".

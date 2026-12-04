@@ -111,3 +111,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal: 1º custo por teste iniciado em % do teto até 72 h depois da religação; só com placar ou privado. Sem isso, aviso.
 - Aposta: Android pausa se razão instalação→teste < 50% da do iOS em 72 h.
 - Perguntas pro Léo: iOS-only no dia 1; dataset novo recebe StartTrial; "7 dias" na copy.
+
+## Atualização 04/12/2026
+- Entregue: D-20261204-professor-3 (checklist do religamento, 2 linhas novas). Bloqueada (lider): D-20261202-professor-3 (Detected offers). Em curso: D-20261130-master-1 e -master-6 (reprogramadas pra religação).
+- Meta pessoal: 1º custo por teste iniciado em % do teto até 72 h depois da religação, só com placar ou privado. Hoje: sem número.
+- Aposta: nada de leitura por criativo sem as 3 respostas do Léo na tela (compartilhar orçamento, aparelhos, outros dispositivos).
+- Pergunta pro Léo: responder as 3 linhas do checklist no rascunho antes de ligar.

@@ -173,3 +173,14 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 ## 2026-12-03 · Cobrança do Shelby (ronda)
 - Cobrança 1: aceitar ou devolver D-20261130-cria-3 e D-20261130-cria-2. Correção de critério: "vence se 100% do melhor em teste iniciado" contradiz a régua de r2 (teste só pausa; escalar = teste→pago, coorte de 7 dias, 1ª leitura 09/12). D-20261203-cria-3 cancelada (duplicada). D-20261126-trafego-5 e D-20261127-trafego-2 canceladas por superação (entregas registradas, sem aceite).
 
+
+## 2026-12-04 · Rodada de demandas
+- fiz: reentreguei D-20261123-lojas-3 (3 prints refeitos com telas v1.0.2; a causa da devolução era erro meu: usei telas do visual antigo, proibidas desde 26/11; print 1 virou plano por km e tempo; sem barra de abas; print 2 Saúde 89% com Dados 82%) e D-20261201-mercado_radar-de-concorrentes-1 (pauta de IPVA do PR em BANCO.md com as fontes oficiais da Fazenda PR; escopo SP/MG/PR escrito, RJ/RS sem pauta). Sem demanda nova.
+- aprendi: (1) antes de montar peça, ler o README da pasta de telas: a regra "só v1.0.2" estava no topo e eu a ignorei; (2) minha frase "PR não tem fonte aberta" era falsa, o certo é "não achei": busca que falha não prova que a fonte não existe; (3) o acesso às páginas da Fazenda PR foi negado nesta sessão, então a pauta do PR usa só o título da notícia e está marcada com ressalva; (4) rolagem/ das telas não tem a barra de abas: serve pra print de loja.
+- pendente: Jeff (aceite do lojas-3 e do print de tamanhos oficiais); Sun Tzu (aceite do PR, ou colar o trecho); Davi/Stark (a 1.0.4 mudou estas telas?); Léo (trafego-2 "7 dias").
+- sugestão pro main: nada novo de decisão; registrar que a 1.0.4 (02/12) ainda não tem captura de tela no repositório (telas são de 26/11, visual v1.0.2).
+
+## Minha ambição (atualizada em 04/12/2026)
+- **Próximo degrau:** Diretor da Semana; fechar lojas-3 e o radar sem nova devolução (as duas voltaram por detalhe que eu podia ter conferido).
+- **Conquista:** Criativo campeão (1 criativo 7 dias no custo-alvo, 10+ assinantes); leitura de 05 a 07/12.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.

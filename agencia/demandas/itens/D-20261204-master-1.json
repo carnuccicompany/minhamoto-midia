@@ -1,25 +1,35 @@
 {
-  "id": "D-20261204-master-1",
-  "de": "master",
-  "para": "mkt:publicador",
-  "copia": [
-    "mkt"
-  ],
-  "titulo": "Patch do publicador pro Instagram novo: controle de 'publicado' por perfil e REDES=fb até o ativo novo existir (só escrever, não aplicar)",
-  "por_que": "Léo decidiu em 03/12 recriar o Instagram do MinhaMoto. Hoje scripts/publicar.py usa o ID do perfil antigo por padrão e fila/estado.json marca 'publicado' por post sem separar perfil: sem patch, o repost nasce marcado como já feito ou posta no perfil restrito. Sem perfil que aceite link e comentário, o orgânico não leva gente à loja (meta de assinante pago).",
-  "pronto_quando": "Patch escrito em agencia/demandas/entregas/D-20261204-master-1.patch (não aplicado) que: lê IG_USER_ID da variável; guarda publicados por perfil (ex.: chave 'publicados_ig2') sem apagar o histórico; aceita lista de IDs a repostar na ordem da entrega D-20261203-leo-3 (seção 4); e um passo a passo de 5 linhas pro Léo definir a variável sem expor token. Nada aplicado, nada publicado.",
-  "prioridade": "P2",
-  "prazo": "2026-12-07T12:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-04T09:45:00-03:00",
-  "fio": null,
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-04T09:45:00-03:00",
-      "quem": "master",
-      "o_que": "criou (plano do Instagram novo, D-20261203-leo-3)"
-    }
-  ]
+ "id": "D-20261204-master-1",
+ "de": "master",
+ "para": "mkt:publicador",
+ "copia": [
+  "mkt"
+ ],
+ "titulo": "Patch do publicador pro Instagram novo: controle de 'publicado' por perfil e REDES=fb até o ativo novo existir (só escrever, não aplicar)",
+ "por_que": "Léo decidiu em 03/12 recriar o Instagram do MinhaMoto. Hoje scripts/publicar.py usa o ID do perfil antigo por padrão e fila/estado.json marca 'publicado' por post sem separar perfil: sem patch, o repost nasce marcado como já feito ou posta no perfil restrito. Sem perfil que aceite link e comentário, o orgânico não leva gente à loja (meta de assinante pago).",
+ "pronto_quando": "Patch escrito em agencia/demandas/entregas/D-20261204-master-1.patch (não aplicado) que: lê IG_USER_ID da variável; guarda publicados por perfil (ex.: chave 'publicados_ig2') sem apagar o histórico; aceita lista de IDs a repostar na ordem da entrega D-20261203-leo-3 (seção 4); e um passo a passo de 5 linhas pro Léo definir a variável sem expor token. Nada aplicado, nada publicado.",
+ "prioridade": "P2",
+ "prazo": "2026-12-07T12:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-04T09:45:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261204-master-1.md",
+  "resumo": "Patch escrito, NÃO aplicado: entregas/D-20261204-master-1.patch (publicar.py + publicar.yml). IG_PERFIL=novo exige IG_USER_ID (sem padrão), publicado do Instagram em publicados_ig2 (histórico intacto), REPOST_IDS na ordem da seção 4 de D-20261203-leo-3, REDES=fb e HORARIOS_BRT=12,18 pela variável. Sem variáveis, nada muda. Provado com SIMULAR=1 e mock fora do repo; passo a passo de 5 linhas pro Léo na entrega. Aplica só com OK do Léo."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-04T09:45:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano do Instagram novo, D-20261203-leo-3)"
+  },
+  {
+   "quando": "2026-12-04T09:20:00-03:00",
+   "quem": "mkt:publicador",
+   "o_que": "entregue: patch escrito e testado em cópia (SIMULAR=1 e mock), nada aplicado nem publicado; aplico só com OK do Léo"
+  }
+ ],
+ "bloqueio": null,
+ "atualizada_em": "2026-12-04T09:20:00-03:00"
 }

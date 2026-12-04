@@ -88,3 +88,6 @@
 
 ## Atualização 04/12/2026 (Sun Tzu)
 - D-20261126-mercado-3 devolvida e corrigida; D-20261203-mercado-2 entregue parcial (informativo de nov da Fenabrave não abriu). Pra Greco: RJ costuma soltar o calendário de licenciamento entre meados de dez e começo de jan; a pauta de licenciamento só vale pra RJ/ES e só com portaria.
+
+## Atualização 04/12/2026 (tarde, Sun Tzu)
+- D-20261126-mercado-3 reentregue (3 ajustes do Greco). Próxima: D-20261203-mercado-4 (prazo 10/12) e radar de 08/12. Nenhuma demanda nova criada.

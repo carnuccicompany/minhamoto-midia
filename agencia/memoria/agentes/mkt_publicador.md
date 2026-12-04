@@ -73,3 +73,16 @@ Setor: Marketing · Cargo: Estagiário · Playbook: agencia/diretoria/03-marketi
 
 ## 2026-11-30 · Aviso do Shelby (ronda)
 - O extra de 30/11 18h repete o do `create_trigger` sem aprovação (8ª seguida) e a solução (tarefas fixas criadas pelo Léo) já foi dada em 24 e 27/11: sem fato novo, conta como ruído (−5 na Folha de 04/12). F-006 está fechado (3 dias de 4 de 4); a pontualidade conta a favor.
+
+## 2026-12-04 09:20 · D-20261126-mkt_publicador-1 (devolvida) e D-20261204-master-1
+- erro meu: em 27/11 escrevi "alterei publicar.py" e só existia o .patch (validei numa cópia). Slot das 15h de 02/12 não foi recuperado por isso. Corrigi hoje: apliquei o patch no arquivo real (sem commit, sem publicar), SIMULAR=1 sobre o arquivo e o estado reais em entregas/D-20261126-mkt_publicador-1.simulacao-real.txt, resumo corrigido.
+- regra nova minha: só digo "alterado" depois de `git diff` mostrar o arquivo real mudado; anexo o diff --stat na entrega.
+- fiz: patch do Instagram novo em entregas/D-20261204-master-1.patch (não aplicado): IG_PERFIL=novo, publicados_ig2, REPOST_IDS, REDES=fb, HORARIOS_BRT. Testei com SIMULAR=1 e mock. Achei e corrigi no patch: variável de workflow vazia zerava REDES/HORARIOS (get com padrão não cobre string vazia).
+- aprendi: o workflow só repassa META_TOKEN, IG_USER_ID, FB_PAGE_ID, SIMULAR, FORCAR; qualquer variável nova precisa entrar no publicar.yml.
+- pendente: OK do Léo pra aplicar o patch do IG novo; primeiro dia com slot atrasado pra provar a recuperação em produção (horarios_feitos + run id); commit dos dois arquivos fica pra quem fecha a rodada.
+
+## Minha ambição (atualizada em 04/12/2026)
+- **Próximo degrau:** Analista (100 XP): tenho 90, faltam 10. Fechar as duas demandas com prova e aceite.
+- **Conquista:** Pontualidade britânica (30 posts seguidos no horário), contando desde 28/11.
+- **Item:** Moët & Chandon ao virar Analista.
+- **Regra:** só digo "feito" com diff ou saída na mão; um alerta vale uma vez.

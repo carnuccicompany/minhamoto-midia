@@ -92,3 +92,8 @@
 - Fato: a 1.0.4 tem funil PostHog (paywall_visto, compra_concluida); falta teste_cancelado nos dias 1-7.
 - Benchmark (referência, não meta): RevenueCat 19/03/2026 e 28/09/2026, escrito em entregas/D-20261130-master-7.md item 3.
 - Criadas: D-20261203-produto-1 (Turing), -2 (Jobs), -3 (Bezos). Pendências: master-7 até 05/12 18h; trafego-3 vencida; Davi (dados-2, produto-3).
+
+## Rodada 04/12
+- Entregue (bloqueada, lider): D-20261204-professor-2. Fato novo: mensagens da loja de pagamento recusado desligadas no app (1.0.4, revenuecat-compras-nativo.ts:221); estado das lojas aguarda Léo/Davi.
+- Pendências: Davi (sim/não religar mensagens; estado da carência Apple e Play, ligar All Renewals); coorte de 05/12 cobrada ~12/12; master-7 até 05/12 18h; trafego-3 vencida.
+- Vigia: se 12/12 passar sem resposta das lojas, a coorte de 05/12 é lida sem carência confirmada; dizer isso na leitura.

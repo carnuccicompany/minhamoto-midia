@@ -197,3 +197,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 ## 2026-12-03 · Correção do Shelby (ronda)
 - D-20261203-trafego-3: o por_que dizia "não corrigido no Play"; a fonte (Stark) é "não provado". Texto corrigido. A Decisão 1 do Conselho de 03/12 leva iOS-only + "teste de 7 dias" ao Léo. Cancelei por superação a D-20261126-trafego-5 e D-20261127-trafego-2 (F-004 fechado), que eram suas como requisitante.
 
+
+## 2026-12-04 · Demanda do Professor (D-20261204-professor-3)
+- fiz: entreguei agencia/demandas/entregas/D-20261204-professor-3.md (checklist do religamento: "compartilhar orçamento entre conjuntos" desligado na criação, porque dá pra desligar rodando mas não ligar depois; "outros dispositivos" conferido contra iOS+Android de 03/12, com o caso iOS-only exigindo desligado; 3 respostas curtas pro Léo na tela). Sem demanda nova, sem bloqueio ao líder.
+- aprendi: a regra de "outros dispositivos" da v27 é descrita pra conjuntos de Vendas; não sei o objetivo da campanha nova, então a linha 2 depende do que o rascunho mostrar. Li decisoes.md e cadastro/itens.json antes: nada pede decisão nova do Léo.
+- pendente: print do rascunho com as 3 respostas; sem número de campanha (13ª rodada); nomes dos menus [confirmar no oficial].
+
+## Minha ambição (atualizada em 04/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 55. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": leitura por criativo protegida antes do religamento (compartilhamento de orçamento desligado).
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

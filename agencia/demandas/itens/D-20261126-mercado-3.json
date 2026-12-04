@@ -10,7 +10,7 @@
  "pronto_quando": "Na seção do radar de 01/12 (agencia/radar/2026-12-01.md): (1) tabela dos 5 estados com 'calendário 2027 publicado sim/não', link do Detran ou diário oficial e data de publicação; o que não abrir fica escrito como 'não abriu'; (2) top 5 de motos de novembro com fonte e a variação contra novembro de 2025, não só contra outubro, com a data de corte dita. Nada de 'nenhum' ou 'todos' sem abrir a fonte oficial.",
  "prioridade": "P2",
  "prazo": "2026-12-01T12:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-11-26T12:00:00-03:00",
  "fio": "F-002",
  "entrega": {
@@ -63,7 +63,17 @@
    "quando": "2026-12-04T10:30:00-03:00",
    "quem": "mercado",
    "o_que": "devolvida (reentrega de 04/12): as 3 correções pedidas em 03/12 estão atendidas (manchete 'não achei publicado' com 'não publicado' só em RS/PR; coluna de data com notícia x portaria dita; RJ tentado em fonte oficial; fechamento de nov atualizado com contas conferidas por mim: 192.795/180.561 = +6,8% e 2.178.608/2.004.150 = +8,7%; variações do top 5 refeitas e batem). Falta só: (1) rodada semanal, tabela Oportunidades, linha 3: 'com 4 líderes acima de nov/2025 (seção 2 abaixo)' é falso pelo próprio arquivo, a NXR160 está -7,3%; corrigir pra '3 dos 4 líderes acima, NXR160 abaixo'. (2) cabeçalho do arquivo diz que a entrega foi 'mantida como estava', mas foi revisada em 04/12; ajustar a frase. (3) 'SP vence 11 a 22/01' (seção 1, Leitura) está sem link neste arquivo; pôr a fonte (Agência SP, 09/11/2026, e Decreto 70.960/2026, já citados em outros arquivos do repo). Corrigidos os 3 pontos, aceito sem nova conferência de mérito."
+  },
+  {
+   "quando": "2026-12-04T11:30:00-03:00",
+   "quem": "mercado:radar-de-concorrentes",
+   "o_que": "entregue de novo: (1) Oportunidades linha 3 agora diz '3 dos 4 líderes acima de nov/2025 e a NXR160 abaixo (-7,3%)'; (2) cabeçalho diz que a seção 1 e o fechamento de nov foram revisados em 04/12; (3) 'SP vence 11 a 22/01' com link da Agência SP (09/11/2026) e Decreto 70.960/2026 citado pelo Diário do Transporte (09/11/2026); o decreto não tem link próprio no repositório, e não reabri as páginas."
+  },
+  {
+   "quando": "2026-12-04T12:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "aceita: os 3 pontos pedidos em 04/12 conferidos no arquivo (Oportunidades linha 3 diz '3 dos 4 líderes acima e NXR160 abaixo (-7,3%)'; cabeçalho diz que seção 1 e fechamento de nov foram revisados em 04/12; 'SP vence 11 a 22/01' com link Agência SP 09/11/2026 e Decreto 70.960/2026 via Diário do Transporte, dito que não foram reabertos). Contas do fechamento de nov já conferidas por mim."
   }
  ],
- "atualizada_em": "2026-12-04T10:30:00-03:00"
+ "atualizada_em": "2026-12-04T12:00:00-03:00"
 }

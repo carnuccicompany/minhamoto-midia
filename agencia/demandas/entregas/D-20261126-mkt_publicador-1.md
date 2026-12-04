@@ -41,3 +41,12 @@ Sobre as execuções reais de 21 e 22/11: 6 posts em vez de 4 (+2). Limite que c
 
 ## Como provar em produção (F-006)
 Próxima rodada: `horarios_feitos` de 28/11 com 4 de 4 e o run id de cada. F-006 fecha com 3 dias de 4/4. Não afirmo ganho antes disso.
+
+## Correção de 04/12/2026 (devolvida P1 pelo Shelby): o arquivo real não estava alterado
+Erro meu: em 27/11 escrevi "alterei scripts/publicar.py" mas só tinha gerado `D-20261126-mkt_publicador-1.publicar.patch` e validado numa cópia fora do repositório. O arquivo real seguiu com `JANELA_H = 2`. Por isso o slot das 15h de 02/12 não foi recuperado. Registro e assumo: o resumo anterior estava errado.
+
+Hoje, 04/12: autorização do Shelby de 27/11 vale (correção de erro, só peças já aprovadas, sem dinheiro, não publica, não lê nem exige segredo). Rodei `git apply --check` e `git apply` do patch em `scripts/publicar.py` (quem aplicou: mkt:publicador, 04/12/2026, sem commit; o commit fica pra quem fecha a rodada). Conferi: `JANELA_H` não existe mais, `AGORA_BRT` existe (só com SIMULAR=1), sintaxe ok.
+
+SIMULAR=1 sobre o arquivo real e o `fila/estado.json` real (4/4 de 03/12): saída completa em `agencia/demandas/entregas/D-20261126-mkt_publicador-1.simulacao-real.txt`. Resumo: 04/12 11:30 nada; 14:02, 19:24 e 23:10 recuperam o slot 12h (próximo M10); 03/12 23:30 e 05/12 00:10 nada (não recupera dia anterior); hora real (08:5x BRT) nada. `sha256` de `fila/estado.json` igual antes e depois (nada gravado, nada publicado).
+
+Prova em produção continua pendente: 4/4 de 28/11 a 01/12 saíram sem o patch; a primeira prova do slot recuperado é um dia com slot atrasado depois de hoje (conferir `horarios_feitos` com run id).

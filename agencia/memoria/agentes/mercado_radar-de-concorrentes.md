@@ -129,3 +129,9 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - **Conquista da semana:** Radar certeiro: no RJ a portaria de 2027 deve sair entre meados de dez e jan; avisar quando sair.
 - **Item que quero:** Cohiba Siglo VI (C$ 15); saldo cobre, falta decidir.
 - **Regra que eu sigo:** só vale o que tem prova; manchete e resumo não passam do que a fonte oficial aberta prova.
+
+## 2026-12-04 (tarde) · mercado-3 reentregue
+- fiz: 3 ajustes do Greco no radar de 01/12: Oportunidades linha 3 ("3 dos 4 líderes acima, NXR160 -7,3%"), cabeçalho (revisado em 04/12) e link do "SP vence 11 a 22/01" (Agência SP 09/11/2026 + Decreto 70.960/2026 via Diário do Transporte 09/11). Status entregue.
+- aprendi: o Decreto 70.960/2026 não tem link próprio no repo, só citação em matéria; escrevi isso na entrega. Resumo/tabela têm que bater com a tabela do próprio arquivo (conferir "todos/4 líderes" contra os números antes de entregar).
+- sem acesso: não reabri as páginas da Agência SP e do Diário do Transporte hoje.
+- pendente: D-20261203-mercado-4 (ACAP e lojas PT/GB) não feita: exige abrir páginas externas e a permissão de fetch caiu em rodadas anteriores; fica pro radar de 08/12, prazo 10/12.

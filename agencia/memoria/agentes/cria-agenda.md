@@ -75,3 +75,7 @@
 - Iniciativa: "Segunda rodada nasce do vencedor" (1 variável no vencedor da leitura de 05 a 07/12; critério 100% do melhor em teste iniciado por instalação, Android e iOS separados). Retirei a promessa do par "preço no 1º segundo" (dependia da lista dos G).
 - Criadas: D-20261203-cria-1 (Escobar, P1 04/12 12h), -2 (Turing, P2 06/12), -3 (Stark, P2 06/12). Canceladas por superação: D-20261123-cria-2, D-20261130-cria-1. Entregue em parte: D-20261201-mercado_radar-de-concorrentes-1 (falta o Paraná).
 - Aguardando: Léo (trafego-2, "7 dias"; 3 perguntas da r1); Cardone (aceite do K7, mkt-2); Stark/Davi (cria-3 de 20/11); Escobar (cria-1 nova); Turing (dados-1, cria-2 nova).
+
+## Atualização 04/12 (rodada de demandas)
+- Entregues de novo: D-20261123-lojas-3 (3 prints v1.0.2) e D-20261201-mercado_radar-de-concorrentes-1 (pauta IPVA PR, com ressalva de fonte não aberta). Sem demanda nova.
+- Aguardando: Jeff e Sun Tzu (aceite); Davi/Stark (1.0.4 nas telas); Léo (trafego-2); Escobar (cria-1 de 03/12); Cardone (K7).

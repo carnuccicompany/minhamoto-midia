@@ -10,16 +10,24 @@
   "pronto_quando": "Checklist do pacote de religamento traz as duas linhas, para o Léo conferir na tela antes de ligar; caminho do checklist no campo entrega.",
   "prioridade": "P1",
   "prazo": "2026-12-05T12:30:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-04T12:30:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261204-professor-3.md",
+    "resumo": "Checklist com as 2 linhas: compartilhar orçamento entre conjuntos DESLIGADO na criação (dá pra desligar rodando, não ligar depois) e 'outros dispositivos' conferido contra a ordem iOS+Android de 03/12. 3 respostas curtas pro Léo na tela; nome exato dos menus e objetivo da campanha marcados sem dado/confirmar."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-04T12:30:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 04/12)"
+    },
+    {
+      "quando": "2026-12-04T13:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "entregou o checklist (nenhum bloqueio ao líder: decisoes.md 03/12 já fixa ABO 1-1-1 e iOS+Android; só conferência de tela do Léo)"
     }
   ]
 }

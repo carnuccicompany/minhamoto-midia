@@ -10,16 +10,31 @@
   "pronto_quando": "Entrega com o estado atual das duas lojas e o que foi ligado (resposta curta ou print do Léo/Davi), mais página de decisão sim/não ao Davi sobre religar as mensagens da loja na próxima build (arquivo, linha, métrica). Nada é mexido no app pela demanda: se precisar do Davi, status bloqueada com bloqueio 'lider'.",
   "prioridade": "P1",
   "prazo": "2026-12-05T12:30:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-04T12:30:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261204-professor-2.md",
+    "resumo": "Código provado: mensagens da loja desligadas (revenuecat-compras-nativo.ts:221, 1.0.4). Estado das lojas não visto; checklist de 3 passos e sim/não ao Davi (religar, recomendo sim)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-04T12:30:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 04/12)"
+    },
+    {
+      "quando": "2026-12-04T14:00:00-03:00",
+      "quem": "produto",
+      "o_que": "bloqueada: lider; código provado (mensagens da loja desligadas), lojas sem acesso; sim/não ao Davi, recomendação sim"
     }
-  ]
+  ],
+  "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Davi",
+    "pergunta": "Religar as mensagens da loja de pagamento recusado na próxima build (mudar shouldShowInAppMessagesAutomatically de false para ligado, 1 linha em src/lib/revenuecat-compras-nativo.ts:221)? (sim/não) Recomendação: sim. Em paralelo, Léo ou Davi respondem o estado da carência na App Store (All Renewals ou Only Paid to Paid, dias) e no Play (carência e suspensão), e ligam 'All Renewals' se não estiver.",
+    "recomendacao": "sim"
+  },
+  "atualizada_em": "2026-12-04T14:00:00-03:00"
 }
