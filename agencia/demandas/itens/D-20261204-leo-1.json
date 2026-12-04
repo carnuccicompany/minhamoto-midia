@@ -1,0 +1,19 @@
+{
+  "id": "D-20261204-leo-1",
+  "de": "leo",
+  "para": "master",
+  "copia": ["master"],
+  "titulo": "Mandar 3 perguntas à contabilidade (DCON) sobre imposto da empresa",
+  "por_que": "Léo quer resolver a parte de imposto de renda da Carnucci (Simples Nacional, contabilidade DCON via Hubstrom). Pediu pra guardar as perguntas e responder/mandar em 04/12.",
+  "pronto_quando": "Léo mandou à DCON e registrou as respostas: (1) DAS de outubro (venc. 20/11) consta pago? quando sai a guia de novembro (venc. 20/12)? (2) o que falta da parte de imposto de renda da empresa — declaração ou documento pendente nosso? (3) receita em dólar (Apple e Google Play) e da Kavoo entram certo na apuração? o W-8BEN-E enviado ao Google em 03/12 muda algo pra eles?",
+  "prioridade": "P2",
+  "prazo": "2026-12-04T23:59:00-03:00",
+  "status": "aguardando_leo",
+  "criada_em": "2026-12-04T01:10:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {"quando": "2026-12-04T01:10:00-03:00", "quem": "master", "o_que": "criou a pedido do Léo (guardar as perguntas pra 04/12)"}
+  ]
+}
