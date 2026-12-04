@@ -1,15 +1,15 @@
 {
- "rodada": "2026-12-03T21:41:00-03:00",
+ "rodada": "2026-12-04T08:41:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "tarefas MM enabled com último status SUCCEEDED (3 páginas do list_triggers; Vigia = esta rodada); nada a re-disparar",
+  "resumo": "tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada a re-disparar",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
   ]
  },
  "publicacao_hoje": {
-  "slots": "03/12 fechou 4/4 IG+FB (12h, 15h, 18h, 21h)",
+  "slots": "03/12 fechou 4/4 IG+FB; 04/12 ainda sem slot (12h02 é o primeiro)",
   "proximo": "12h02 BRT 04/12"
  },
  "dias_de_fila": 13.25,
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "nenhuma: Mesa já rodou hoje (08h41); P1 dados-2 aberta com prazo 04/12 20h, não atrasada"
+  "Mesa de Demandas disparada 1x (não rodou em 04/12; atrasadas há 2+ dias: produto-1, mercado-3, lojas-3; P1 dados-2 prazo 04/12 20h)"
  ],
  "alertas": [
   "fila 13,25 dias (<14): aviso de estoque, produção diária desativada por decisão anterior; abaixo de 7 dias vira alerta urgente"
@@ -25,14 +25,19 @@
  "insights_diario": {
   "data_utc_hoje": "2026-12-04",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-03.json",
+  "ultimo_arquivo": "dados/insights-2026-12-04.json",
   "erros": [],
-  "linha": "último insights-03/12; aguardando cron 23h41 BRT; erros vazio"
+  "linha": "insights-2026-12-04 coletado 00h35 BRT; erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": "dados-2 (prazo 04/12 20h)",
-  "mesa": "já rodou 03/12, não disparada"
+  "atrasadas_2d+": [
+   "D-20261127-produto-1",
+   "D-20261126-mercado-3",
+   "D-20261123-lojas-3"
+  ],
+  "mesa": "disparada 04/12 08h41"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
