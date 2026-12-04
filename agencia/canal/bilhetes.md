@@ -9,3 +9,4 @@ Data · decisões novas · resoluções
 - 01/12/2026 · 5 novas · 2026-12-024, 025, 026, 027, 028 (017 e 018 atualizadas; 025 e 027 vêm das DECISÕES 1 e 2 do Conselho de 30/11; perguntas 1 e 2 do Conselho juntadas às resoluções 018 e 010; pergunta 3 já respondida pela lição de 30/11 do StartTrial)
 - 02/12/2026 · 3 novas · 2026-12-029, 030, 031 (029 junta a opção tributária de 2027, a contabilidade pedida pelo Léo e a 028; 030 vem da lacuna da CG 125 apontada pela Moneypenny, dados já pedidos ao Stark em D-20261202-master-1; 031: aviso no WhatsApp parado, número não registrado na Meta)
 - 03/12/2026 · 2 novas · 2026-12-032, 033
+- 04/12/2026 · 1 nova · 2026-12-036 (carência de cobrança nas lojas antes da 1ª cobrança do teste; 016, 017, 019, 027 e 032 atualizadas com as decisões do Léo de 03/12 e a caixa de 04/12; DECISÕES 1 e 2 do Conselho de 03/12 já respondidas pelo Léo em decisoes.md, não viraram resolução)
