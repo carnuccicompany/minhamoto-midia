@@ -38,3 +38,15 @@ Fonte oficial primeiro. Blog de agência só como pista, nunca como regra.
 - JXT Group, resumo semanal Google + Meta (cita o Newsroom da Meta): https://www.jxtgroup.com/this-week-google-meta-ads-nov-23-2026/ (pista)
 - Meta Newsroom, termos comerciais (18/11/2026): https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service/
 - Obs. (30/11): a página "pros and cons of web-to-app" da RevenueCat não abriu aqui (permissão).
+
+## Acrescentadas em 04/12/2026 (professor-chefe)
+- Marketing API, Advantage campaign budget (CBO; limites por conjunto "melhor esforço"), oficial: https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/guides/advantage-campaign-budget
+- Marketing API, compartilhamento de orçamento entre conjuntos (ABO, até 20%), oficial: https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/guides/adset-budget-sharing
+- Marketing API, visão geral de orçamentos (diário é média, estouro diário), oficial: https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/overview/budgets.md
+- Compartilhamento de pixel/dataset entre empresas (permissões ANALYZE/UPLOAD/ADVERTISE; base da contingência), oficial: https://developers.facebook.com/docs/business-management-apis/business-asset-management/guides/business-pixel-sharing
+- Padrões de Publicidade, evasão de fiscalização (o que a contingência NÃO pode ser), oficial: https://transparency.meta.com/policies/ad-standards/business-assets/evading-enforcement
+- Meta for Business, notícias de produto (ex.: janela de 28 dias em app, 02/12/2026): https://business.meta.com/news/ (não abriu aqui em 04/12; abrir no navegador)
+- PPC Land (imprensa especializada; sempre traz data, cita o oficial e aponta o que a Meta não provou): https://ppc.land/ (pista forte, não regra)
+- TheOptimizer, escala vertical x horizontal (regras práticas com números; sem citação oficial): https://theoptimizer.io/blog/vertical-vs-horizontal-scaling-on-meta-ads-when-to-use-each-and-how-to-automate-both (pista)
+- Comissário de Privacidade do Canadá (compromissos da Meta sobre recurso de conta): https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261203/
+- Obs. (04/12): a Central de Ajuda da Meta e business.meta.com seguem negadas aqui; a documentação de developers.facebook.com/documentation abre (preferir ela pra regra de orçamento e lance).

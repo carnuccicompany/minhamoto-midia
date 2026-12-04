@@ -1,6 +1,48 @@
 # Tráfego: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 30/11/2026. Pesquisado em 24/11, 25/11 e 30/11/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+Janela coberta: 26/08/2026 a 04/12/2026. Pesquisado em 24/11, 25/11, 30/11 e 04/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+
+## Rodada de 04/12/2026 (professor-chefe) · 30/11 a 04/12 (+ registros tardios de orçamento)
+> Lido direto nesta rodada: documentação oficial da Marketing API (Advantage campaign budget, compartilhamento de orçamento entre conjuntos, orçamentos, compartilhamento de pixel) e o blog oficial de produto do TikTok. Não abriram aqui (permissão): business.meta.com/news e a Central de Ajuda da Meta. O que veio por imprensa especializada que cita o oficial fica **[confirmar no oficial]**. TikTok: nada novo de 30/11 a 04/12 nas fontes lidas (o preview do 4º tri já está registrado em 30/10).
+
+### 02/12/2026 · Meta: janela de 28 dias na otimização por valor de compra no app (Android já; iOS em teste) [confirmar no oficial]
+- Além da janela de 7 dias, campanha de app que otimiza por valor de compra pode mirar o valor gasto em 28 dias. No ar pra campanhas elegíveis de Android desde 02/12; iOS "em breve", sem data. A Meta sugere pra app cujo valor cresce depois da 1ª semana.
+- **O que muda pra nós:** é exatamente o caso do MinhaMoto: com teste de 7 dias, a 1ª cobrança cai no dia 7–8 e a janela de 7 dias quase não enxerga o pago. Hoje nada muda (a campanha é landing → loja otimizando IC; não há campanha de app por valor). Fica anotado como **opção futura** pra quando existir campanha de app com compra chegando de um remetente só (aula de 30/11 §5) e com OK do Léo. Não vale pro iPhone ainda.
+- Fontes: PPC Land (03/12/2026) https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/ · oficial citado (não abriu aqui): https://business.meta.com/news/28d-app-value-optimzation/ · Central de Ajuda citada: https://www.facebook.com/business/help/1461395189520317
+
+### 03/12/2026 · Comissão Europeia: conclusão preliminar de que a Meta falhou contra anúncio-golpe (DSA) [confirmar no oficial]
+- Conclusão preliminar (sem multa ainda; teto legal de 6% do faturamento mundial). Entre as medidas que a Comissão diz faltarem: **verificação de anunciante** mais forte, denúncia em massa de anúncio suspeito e detecção melhor de contas falsas.
+- **O que muda pra nós:** nada operacional hoje (é UE). Tendência: revisão de anúncio e verificação de anunciante mais duras no mundo todo. Reforça o check de promessa do Shelby nos Corretores (nada de "ganho garantido", estatística sem prova, antes/depois) e a regra de 30/11: se a conta da Ana Paula pedir verificação, vai ao Léo na hora.
+- Fontes: PPC Land (04/12/2026) https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/ · PPC Land (contexto) https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/ · link da Comissão não localizado nesta rodada.
+
+### 27/11/2026 (divulgado em 03/12) · Canadá: Meta se compromete a decidir a maioria dos recursos de conta desativada em 15 dias [confirmar no oficial]
+- Carta de compromisso com o comissário de privacidade do Canadá: caminho de recurso mais visível, motivo explicado quando a suspensão é mantida, status do recurso visível, prazo-alvo de 15 dias (com todas as informações entregues). Prazo de entrega: ~6 meses. Vale pro Canadá; a UE fechou compromissos próprios sobre denúncias e recursos em 30/11 (não conferido).
+- **O que muda pra nós:** nada no Brasil. Lembrete prático: conta caída = recurso imediato com todos os dados, e a venda não pode depender só dele (contingência pronta antes; ver aula de 04/12 §6).
+- Fontes: PPC Land (03/12/2026) https://ppc.land/canadas-privacy-watchdog-gets-meta-to-answer-most-account-appeals-in-15-days/ · oficial citado (não aberto aqui): https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261203/ · https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-meta-cl/
+
+### Registro tardio (oficial, lido em 04/12) · ABO: conjuntos podem compartilhar até 20% do orçamento diário entre si
+- "Compartilhamento de orçamento do conjunto": em campanha SEM orçamento de campanha, cada conjunto pode ceder até 20% da verba diária pra outro que esteja indo melhor. Desde a v24 da API é obrigatório dizer ligado/desligado; dá pra desligar com a campanha rodando, não pra ligar. Página atualizada em 07/10/2025.
+- **O que muda pra nós:** o MinhaMoto religa em ABO 1-1-1 porque o IC é barato e cada conjunto aprende sozinho com a própria verba (decisoes.md 03/12); isso também dá leitura limpa por criativo. Com o compartilhamento ligado, até 20% vaza pro criativo que a Meta prefere e a comparação entre os 5 fica torta. Entra no checklist do pacote: **"compartilhar orçamento entre conjuntos" desligado** na criação (é decisão de configuração; vai no pacote pro Léo conferir).
+- Fonte oficial: https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/guides/adset-budget-sharing
+
+### Registro tardio (oficial, lido em 04/12) · CBO (Advantage campaign budget): mínimo e máximo por conjunto são "melhor esforço"
+- No orçamento de campanha, limite mínimo/máximo de gasto por conjunto é meta de melhor esforço, não garantia. Com lance automático, todos os conjuntos têm a mesma otimização e ela não se edita depois que os anúncios rodam. Acima de 70 conjuntos não se troca a estratégia de lance nem se desliga o orçamento de campanha.
+- **O que muda pra nós:** no TESTE CBO 1-1-5 dos Corretores não existe verba garantida por criativo (5 anúncios num conjunto só): criativo sem gasto em 2–3 dias não é "perdedor provado" (aula de 25/11 §4). Evento de otimização errado em CBO não se conserta editando: é campanha nova.
+- Fonte oficial: https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/guides/advantage-campaign-budget
+
+### Divergência a resolver · Quanto o orçamento diário pode estourar num dia: 25% (doc oficial) x 75% com teto semanal de 7× (especialista) [confirmar no oficial]
+- A documentação oficial de orçamentos diz: o diário é média e pode passar até 25% num dia bom. Jon Loomer relata liberação de até 75% acima do diário, com gasto semanal limitado a 7× o diário (sem data nem link oficial).
+- **O que muda pra nós:** dia com gasto acima do diário não é erro nem motivo pra mexer na verba (mexer reinicia aprendizado). Ler gasto e CPA na semana. Se o Léo vir dia "estourado" na conta da Ana Paula, é isso.
+- Fontes: oficial https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/overview/budgets.md · Jon Loomer https://www.jonloomer.com/qvt/increased-budget-flexibility/ e https://www.jonloomer.com/updates-to-meta-ads-budgeting/
+
+### Política vigente (relida em 04/12) · "Evasão de fiscalização": criar ativo novo depois de restrição é proibido [confirmar no oficial]
+- Os Padrões de Publicidade proíbem tentar contornar revisão ou punição, por exemplo rodar o mesmo anúncio violador em vários ativos ou **criar ativos novos depois que a Meta restringiu ativos por violação**; a punição pode chegar ao perfil e à BM, sem recurso.
+- **O que muda pra nós:** contingência (2ª BM/conta, pixel reserva) é legítima **quando montada antes, com uso real e anúncio dentro da política**. Nunca usar a conta reserva pra subir de novo anúncio reprovado ou continuar o que derrubou a conta principal. Regra na aula de 04/12 §6.
+- Fontes: página oficial (não renderizou aqui) https://transparency.meta.com/policies/ad-standards/business-assets/evading-enforcement · resumo Jon Loomer https://www.jonloomer.com/qvt/circumventing-systems-and-evading-enforcement/
+
+### Pistas sem fonte oficial (não viram regra)
+- Advantage+ de vendas saindo do aprendizado com ~25 compras (relatos de ferramentas, ago/2026), e limiar de 10 eventos relatado em 2024: a Meta não documentou. Regra da casa segue ~50 eventos em 7 dias. Fonte: https://ppc.land/learning-phase/
+- Gerenciador sugere "quanto dá pra subir o diário sem voltar ao aprendizado" (exemplo de +79% em Advantage campaign budget, visto numa conta de terceiro). Se aparecer na conta da Ana Paula, usar como teto, nunca como alvo. Fonte: https://www.jonloomer.com/updates-to-meta-ads-budgeting/
 
 ## Rodada de 30/11/2026 (professor-chefe) · 25/11 a 30/11
 > Páginas oficiais da Meta seguem sem leitura automática aqui. Itens de rastreador marcados **[confirmar no oficial]**.

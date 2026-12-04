@@ -1,0 +1,25 @@
+{
+  "id": "D-20261204-professor-2",
+  "de": "professor",
+  "para": "produto",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Conferir e ligar a carência de cobrança antes da 1ª cobrança da coorte do religamento (App Store 'All Renewals'; Play carência + suspensão)",
+  "por_que": "Tráfego do MinhaMoto religa ~05/12; quem iniciar o teste de 7 dias é cobrado ~12/12. Na Apple, carência em 'Only Paid to Paid' não cobre o fim do teste: cartão recusado no dia 7 perde o acesso na hora. Cobrança recusada é parcela relevante dos cancelamentos (RevenueCat, State of Subscription Apps). Além disso o SDK está com shouldShowInAppMessagesAutomatically=false (src/lib/revenuecat-compras-nativo.ts:221 no branch fix/codigo-amigo), então o cliente não vê o aviso da loja. É configuração de loja, sem build nem custo. Fonte: produto/aulas/2026-12-04-teste-ao-pago-e-cobranca-recusada.md.",
+  "pronto_quando": "Entrega com o estado atual das duas lojas e o que foi ligado (resposta curta ou print do Léo/Davi), mais página de decisão sim/não ao Davi sobre religar as mensagens da loja na próxima build (arquivo, linha, métrica). Nada é mexido no app pela demanda: se precisar do Davi, status bloqueada com bloqueio 'lider'.",
+  "prioridade": "P1",
+  "prazo": "2026-12-05T12:30:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-04T12:30:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-04T12:30:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 04/12)"
+    }
+  ]
+}

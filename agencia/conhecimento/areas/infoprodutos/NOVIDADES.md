@@ -1,6 +1,24 @@
 # Infoprodutos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 02/12/2026. Pesquisado em 24/11, 25/11 e 02/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 04/12/2026. Pesquisado em 24/11, 25/11, 02/12 e 04/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 04/12/2026 (professor-chefe)
+> Janela 03/12 a 04/12: **1 item novo** (Comissão Europeia × Meta, anúncios fraudulentos). Nada novo em Kavoo, Hotmart, Kiwify, Eduzz, Banco Central (normativos do Pix), Senacon e Procon nos dois dias. A página de políticas da Meta (transparency.meta.com) não mostra o texto sem JavaScript e não pôde ser relida. Entram **2 itens anteriores que faltavam** (17/11 e 26/11).
+
+### 03/12/2026 · Comissão Europeia: conclusão preliminar de que a Meta viola o DSA por não proteger os usuários de anúncios fraudulentos [oficial citado, não aberto]
+- O que é: posição preliminar, sem multa ainda (pode chegar a 6% do faturamento mundial se confirmada). A Comissão cita como medidas esperadas a **verificação de anunciante** ("quem está por trás" do anúncio), denúncia fácil de anúncios suspeitos e detecção proativa. Segundo a ppc.land, a Meta disse em março que a verificação cobriria 90% da receita de anúncios até o fim de 2026.
+- **O que muda pra nós:** a regra é da UE, nada muda no Brasil hoje. Mas a pressão é global pra a Meta apertar o filtro contra golpe e exigir verificação. (1) Página com sinal de golpe (preço riscado sem prova, prazo que nunca acaba, promessa de ganho) fica mais cara de manter: risco de reprovação na conta da Ana Paula (Dolphin), por onde passa toda a verba. (2) Conferir se o anunciante da conta usada pelos Corretores está verificado; se a Meta pedir verificação, o aviso vai ao Léo no mesmo dia (contingência). Ver aula 2026-12-04 §2.5.
+- Fontes: oficial citado, não aberto: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670 · lido: https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/ · https://brasil247.com/tecnologia/uniao-europeia-acusa-meta-de-violar-regras-digitais-ao-permitir-anuncios-fraudulentos
+
+### 26/11/2026 · Fórum Pix (BC) projeta 2027: indicador de fraude por transação e critérios mínimos pra rejeitar Pix [item que faltava] [contexto]
+- O que é: na 29ª plenária do Fórum Pix, o Banco Central anunciou para 2027 um indicador de probabilidade de fraude calculado por transação e compartilhado com os bancos, critérios mínimos e objetivos para rejeitar transações e bloquear valores de forma cautelar, ferramenta de devolução de Pix enviado por engano e melhorias no Pix Automático. Sem datas.
+- **O que muda pra nós:** nada agora. Em 2027, a taxa de Pix gerado que vira pago pode mudar por regra antifraude do banco do cliente, não por culpa da página. Quando cair, olhar isso antes de mexer na oferta. Recuperação de Pix segue cancelada (Léo, 25/11).
+- Fonte: https://agenciagov.ebc.com.br/noticias/202611/forum-pix-projeta-avancos-para-2027
+
+### 17/11/2026 · Procon-SP: relatório da Black Friday 2026 (percepção do consumidor) [OF] [item que faltava]
+- O que é: questionário com 585 respondentes espontâneos (08/10 a 10/11/2026). 69,85% de quem compra na Black Friday já se sentiu enganado, e "preço disfarçado de desconto" foi o motivo mais citado. Diante de "só hoje"/"últimas unidades", só 5,98% dizem comprar rápido por medo de perder; 35,21% analisam antes e 30,43% ignoram. A amostra se escolhe sozinha: descreve quem respondeu, não o mercado.
+- **O que muda pra nós:** reforça a regra contra "De/Por" sem prova e contador que reinicia: mexe em pouca gente e a desconfiança fica com todo mundo. Base da aula 2026-12-04.
+- Fonte: https://www.procon.sp.gov.br/wp-content/uploads/2026/11/Relatorio-Black-Friday-2026-div.pdf
 
 ## Rodada de 02/12/2026 (professor-chefe)
 > Janela 26/11 a 02/12: **nada relevante nas fontes oficiais** (Meta transparency e about.fb.com/br, Banco Central/Pix, Kiwify, Hotmart, Eduzz, Kavoo, UTMify, WhatsApp Business, Procon, Senacon). Entram 2 itens anteriores que faltavam.

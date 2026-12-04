@@ -8,7 +8,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Detalhes da ofer
 - **Order bump:** item complementar marcado com 1 clique no checkout, preço menor que o front, ligado à mesma dor. Taxa de aceite é número da semana.
 - **Ancoragem honesta:** preço "de" só se é verdade.
 - **Garantia:** reduz risco percebido; a nossa é de 30 dias na página (mais que os 7 dias do concorrente). Cumprir exatamente como escrita.
-- **Como aplicamos aqui:** Essencial (só o Mapa) e Completo (com 5 complementares), 4 bumps. Testes de oferta só com OK do Léo.
+- **Como aplicamos aqui:** ~~Essencial (só o Mapa) e Completo (com 5 complementares), 4 bumps.~~ **Desde 03/12 (Léo): um plano só (R$ 27,90) + order bumps;** contador e âncora em revisão (aula 2026-12-04, D-20261203-mkt-1). Testes de oferta só com OK do Léo.
 
 ## 2. Funil
 Anúncio → página → checkout → compra → bumps → entrega → (reembolso).
@@ -40,10 +40,11 @@ Anúncio → página → checkout → compra → bumps → entrega → (reembols
 - Lê NOVIDADES (Meta, pagamentos, WhatsApp).
 
 ---
-## Índice da biblioteca completa (atualizado em 02/12/2026)
+## Índice da biblioteca completa (atualizado em 04/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
 |---|---|---|
 | 2026-11-25 | `aulas/2026-11-25-valor-medio-do-pedido-bump-upsell.md` | Valor médio do pedido em low ticket: order bump, upsell 1 clique, downsell e funil autoliquidável |
 | 2026-12-02 | `aulas/2026-12-02-pagina-de-vendas-low-ticket-estrutura-e-velocidade.md` | Página de vendas de ticket baixo no celular: 1ª dobra, prova, planos honestos, velocidade (LCP/INP/CLS) e auditoria da página dos Corretores |
+| 2026-12-04 | `aulas/2026-12-04-urgencia-escassez-e-ancoragem-honestas.md` | Urgência, escassez e ancoragem honestas em oferta única low ticket: contador que reinicia, "De/Por", bônus com prazo, CDC/Conar/Procon/Meta, alternativas que convertem sem risco e ticket médio com plano único |

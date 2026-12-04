@@ -1,0 +1,25 @@
+{
+  "id": "D-20261204-professor-3",
+  "de": "professor",
+  "para": "trafego",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Checklist do pacote do MinhaMoto: 'compartilhar orçamento entre conjuntos' desligado e 'outros dispositivos' conferido",
+  "por_que": "O religamento (~05/12) é ABO 1-1-1 com 5 criativos para ler um por um. Pela doc oficial da Marketing API, em ABO com compartilhamento de orçamento ligado cada conjunto pode passar até 20% da verba para outro, o que entorta a leitura por criativo. Fonte: trafego/aulas/2026-12-04-estrutura-e-verba-que-saem-do-aprendizado.md e NOVIDADES.md (rodada 04/12).",
+  "pronto_quando": "Checklist do pacote de religamento traz as duas linhas, para o Léo conferir na tela antes de ligar; caminho do checklist no campo entrega.",
+  "prioridade": "P1",
+  "prazo": "2026-12-05T12:30:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-04T12:30:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-04T12:30:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 04/12)"
+    }
+  ]
+}

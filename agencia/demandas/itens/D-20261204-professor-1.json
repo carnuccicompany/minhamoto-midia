@@ -1,0 +1,26 @@
+{
+  "id": "D-20261204-professor-1",
+  "de": "professor",
+  "para": "master",
+  "copia": [
+    "mkt",
+    "juridico"
+  ],
+  "titulo": "Ampliar o parecer da D-20261203-mkt-1 para a oferta nova: contador que reinicia, 'De' riscado e âncoras dos bumps",
+  "por_que": "A D-20261203-mkt-1 cobre textos do Essencial, que deixou de existir em 03/12. A oferta nova (plano único + bumps, contador que reinicia) concentra toda a verba dos Corretores. Contador que reinicia com a mesma oferta é a definição de contador enganoso no estudo de Princeton e 'De' sem prova de preço anterior bate no Conar art. 27 §3º e CDC art. 37; com a UE pressionando a Meta por anúncio-golpe (03/12) há risco de reprovação na conta da Ana Paula. Fonte: infoprodutos/aulas/2026-12-04-urgencia-escassez-e-ancoragem-honestas.md. A decisão do contador é do Léo (03/12): o parecer só aponta a diferença.",
+  "pronto_quando": "Parecer em agencia/demandas/entregas/D-20261204-professor-1.md com aprovado/ajustado/vetado para os 3 pontos (contador, 'De', âncora de cada bump), com motivo e artigo, as alternativas da aula (§6) e uma pergunta sim/não ao Léo com recomendação.",
+  "prioridade": "P1",
+  "prazo": "2026-12-05T12:30:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-04T12:30:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-04T12:30:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 04/12)"
+    }
+  ]
+}

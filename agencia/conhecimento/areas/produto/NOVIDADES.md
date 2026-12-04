@@ -1,7 +1,30 @@
 # Produto: novidades (últimos 90 dias)
 
-Janela: 29/08/2026 a 27/11/2026. Pesquisado em 24/11/2026 e 27/11/2026 (treino do setor). Mais novo em cima.
+Janela: 29/08/2026 a 04/12/2026. Pesquisado em 24/11/2026, 27/11/2026 e 04/12/2026 (treino do setor). Mais novo em cima.
 Checado em 27/11/2026: Apple Developer News (último item 18/11, nada novo desde 24/11), App Review Guidelines (3.1.2 e 2.3.14 lidas), Apple HIG In-App Purchase (versão .md), página de assinaturas da Apple, Google Play (play-policies, política de assinaturas, blog Android Developers), RevenueCat blog (itens até 26/11), AppsFlyer (sem item datado relevante achado). Itens marcados "buraco da janela" são anteriores a 24/11 e faltavam aqui.
+
+## Rodada de 04/12/2026 (professor-chefe)
+Checado em 04/12/2026, de 27/11 a 04/12: Apple Developer News pelo RSS (`news/rss/news.rss`; a página normal não listou os itens novos), Play Console (anúncios de política e tabela de prazos), notas da Google Play Developer API, documentação de ciclo de vida de assinatura do Play (revisada 20/11), blog da RevenueCat (itens até 02/12), ajuda do App Store Connect (carência). **Não abriram nesta rodada:** a página do item da Apple de 17/11 e a do "Hello Developer" de 10/11 (bloqueio do ambiente; usei o resumo do RSS), o blog do Android Developers (RSS redireciona e foi barrado) e o changelog da RevenueCat (carrega em branco). **Expo não se aplica:** o app é Capacitor 8.5.2 + `@revenuecat/purchases-capacitor` 13.7.4 (package.json do branch `fix/codigo-amigo`); a fonte a vigiar é o changelog desses dois.
+
+## 03/12/2026 · Apple: preços mudam em 5 países (anunciado em 17/11) · buraco da janela
+- A Apple anunciou em 17/11 mudanças de imposto (Botswana, Camarões, Costa do Marfim, Ruanda; imposto sobre vendas na Califórnia a partir de 01/01/2027) e ajuste de preços valendo em 03/12/2026. Os países com preço mudando em 03/12 são Botswana, Colômbia, Egito, Ruanda e Turquia. **Brasil fora.**
+- **O que muda pra nós:** nada no R$19,90 nem na receita do Brasil. Registrado pra ninguém gastar tempo achando que o preço da loja mexeu.
+- Fonte: https://developer.apple.com/news/?id=4o5ie73a (resumo lido pelo RSS https://developer.apple.com/news/rss/news.rss) · lista dos países: https://www.ithinkdiff.com/?p=356855
+
+## 24/11/2026 · RevenueCat: CLI oficial (162 comandos) · buraco da janela
+- A RevenueCat lançou um CLI (`rc`) que faz pelo terminal o que se faz no painel: produtos, paywall, clientes, gráficos e o assistente "Rico", que responde sobre métricas **e pode mudar a configuração**. Vários comandos escrevem (conceder acesso, reembolsar, transferir cliente).
+- **O que muda pra nós:** é um caminho possível pra destravar a leitura de teste→pago que está parada (D-20261203-produto-1, sem acesso ao RevenueCat), mas só com credencial de **leitura** guardada fora dos repositórios e com OK do Léo. Nenhum agente roda comando que escreve no RevenueCat. Proposta, não pedido de chave.
+- Fonte: https://www.revenuecat.com/blog/company/introducing-the-revenuecat-cli
+
+## 19/11/2026 · Google Play Developer API: ofertas de retenção no cancelamento · buraco da janela
+- Notas da API: o Play pode mostrar oferta de retenção a quem tenta cancelar (regra de retenção na oferta, janela de início e fim, alvo por assinante), nova notificação `SUBSCRIPTION_PLAN_TRANSITION_UPDATED` (21) quando a pessoa aceita. Sai do "acesso antecipado" anunciado em 29/09 e vira recurso de API.
+- **O que muda pra nós:** junto com a mensagem de retenção da Apple (04/11), dá pra montar UMA proposta de retenção no cancelamento pros dois sistemas. Decisão do Léo/Davi (oferta mexe em preço). Não é prioridade antes de existir teste→pago medido: primeiro o involuntário (aula de 04/12).
+- Fonte: https://developer.android.com/google/play/billing/play-developer-apis-release-notes
+
+## Prazos de política do Play até 27/01/2027 (conferidos em 04/12) · nada nos afeta
+- Tabela de prazos do Play: em 27/01/2027 vencem regras de contatos, localização, SMS/registro de chamadas, serviço em primeiro plano e assinatura com desconto por elegibilidade (estudante etc.). Anúncio de 29/10/2026: permissão de rede local (declaração pra quem mira API 37, prazo 25/08/2027).
+- **O que muda pra nós:** nada hoje. O manifesto do app pede só INTERNET e AD_ID, `targetSdkVersion` 36, e não há plano com desconto por elegibilidade. Reconferir se o app ganhar localização ou contatos.
+- Fonte: https://support.google.com/googleplay/android-developer/table/12921780 · https://support.google.com/googleplay/android-developer/answer/18100766
 
 ## 26/11/2026 · RevenueCat: preço na App Store x na web (regras de mudar preço)
 - Artigo resume as regras das lojas pra mexer em preço de assinatura: na Apple, aumento acima de 50% **e** acima de US$5 por período (US$50/ano no anual) exige consentimento do assinante, e só 1 aumento a cada 12 meses (Áustria e Alemanha: consentimento sempre); no Google Play o aumento é opt-in por padrão, com 37 dias de aviso. Redução de preço passa todo mundo pro preço menor e não volta. Erro de cobrança responde por 15,2% (App Store) a 32,2% (Play) dos cancelamentos [ESP].

@@ -24,6 +24,7 @@ Instalação → abertura → cadastro → ativação (primeiro valor) → paywa
 ## 4. Retenção e cancelamento
 - **Churn** mensal e retenção por coorte (mês de assinatura) são os números de produto que mais mexem no LTV.
 - Cancelamento involuntário (cartão recusado) se recupera com período de carência e aviso de cobrança (Apple e Google têm grace period / billing retry).
+- **Atualizado em 04/12/2026:** teste→pago, carência (Apple 3/16/28 dias, "All Renewals" cobre o fim do teste; Google carência + suspensão de conta), mensagem da loja no app (hoje desligada no MinhaMoto) e a régua por coorte de 7 dias: ver `aulas/2026-12-04-teste-ao-pago-e-cobranca-recusada.md`.
 - Cancelamento voluntário: entender o motivo (pesquisa de saída), mensagem de retenção (Apple liberou em 04/11/2026), oferta de recuperação com cuidado pra não treinar o usuário a cancelar.
 - **Hábito:** app que avisa no momento certo (revisão chegando, documento vencendo) cria motivo de voltar. Aviso só do que o app realmente faz (hoje: selo na Garagem, sem push de documento).
 
@@ -49,9 +50,10 @@ Instalação → abertura → cadastro → ativação (primeiro valor) → paywa
 - Confere novidades da Apple, Google e RevenueCat (NOVIDADES).
 
 ---
-## Índice da biblioteca completa (atualizado em 27/11/2026)
+## Índice da biblioteca completa (atualizado em 04/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
 |---|---|---|
 | 27/11/2026 | `aulas/2026-11-27-paywall-pago-direto.md` | Paywall pago direto: o que mostrar antes de cobrar, desenho da tela que cobra, exigências da Apple (3.1.2, HIG) e do Google, números hard × freemium, regras da casa |
+| 04/12/2026 | `aulas/2026-12-04-teste-ao-pago-e-cobranca-recusada.md` | Do teste de 7 dias ao pago: as 4 saídas do teste, carência/nova tentativa/suspensão de conta na Apple e no Google, mensagem da loja no app, números com fonte, régua teste→pago por coorte de 7 dias, quem decide o quê |
