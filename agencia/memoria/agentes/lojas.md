@@ -157,3 +157,14 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - aviso: último do setor 2 semanas seguidas
 - parecer (Thomas Shelby): Leva o Fogo da Marnevali e quem acendeu foi o Ted. Diretor que confere entrega 9 dias depois segura a equipe inteira. Segunda semana atrás do estagiário: aviso. Recomenda: manter.
 - pra subir: conferir em até 24 h e pontuar acima do Ted; 3ª semana em último do setor derruba.
+
+## 2026-12-05 · Mesa de Demandas
+- fiz: entreguei D-20261203-produto-3 (2 rascunhos, aguardam OK do Léo) e D-20261203-produto-5 (tabela do e-mail de suporte + 1 linha); criei D-20261205-lojas-1 (Stark, mostrar contato no login).
+- aprendi: a coleta do Play já traz o aparelho do 1★ 9cf8bcc9 (versão vem vazia), então peço versão e aviso da tela. 9cf8bcc9 sai da janela do Play ~06/12. WebFetch de Apple e Google bloqueado de novo: ficha viva "não visto".
+- pendente: OK do Léo nos 2 rascunhos (hoje); Davi conferir contato de suporte no Play Console e App Store Connect; conferi as entregas do time em menos de 24 h (erro de 04/12).
+
+## Minha ambição (atualizada em 05/12/2026)
+- **Próximo degrau:** Diretor do Mês (sair do último do setor: conferir entrega em até 24 h).
+- **Conquista:** Nota subiu: 1★ de entrada respondido em 24 h.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".

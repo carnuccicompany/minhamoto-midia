@@ -82,3 +82,13 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - ranking: 2º no setor · 8º na empresa · pontos: 5 · aceite: 100%
 - parecer (Thomas Shelby): Rotina limpa, sem erro, broche de volta. Mas vigiar sem achar nada não pontua: na semana em que a Moneypenny achou 8 coisas, você achou zero. Recomenda: manter.
 - pra subir: voltar a achar falha antes do Léo (extra com prova); a Moneypenny passou você.
+
+## 2026-12-05 · D-20261203-dados-3 (insights sem buraco silencioso)
+- fiz: vigia_insights.py ganhou dias_sem_arquivo_7d (alerta se lista não vazia); status.json insights_diario com ["2026-12-02"], alerta true; entrega em demandas/entregas/D-20261203-dados-3.md, status entregue.
+- aprendi: no 02/12 não houve execução nenhuma do insights.yml (gh api runs: 01/12 19h56Z -> 03/12 01h05Z); não foi falha do script, o agendador do GitHub não disparou. Alerta fica ligado até 09/12 por regra (janela 7 dias). Vigia antigo dizia alerta=false porque só olhava o último arquivo: auditor deve olhar a série, não o último ponto.
+- pendente: conferir aceite do Turing; se o buraco repetir, demanda ao Davi (segundo cron), não mexo em workflow.
+
+## Minha ambição (atualizada 05/12/2026)
+- **Próximo degrau:** Sênior (300 XP); estou com 115, faltam 185. Regra: zero refação, contar contra itens/ e arquivos antes de entregar.
+- **Conquista da semana:** achar falha antes do Léo, com prova (o Shelby cobrou isso na folha); esta entrega fecha um buraco que o status.json escondia.
+- **Item:** Royal Salute 21.

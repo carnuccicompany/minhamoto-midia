@@ -24,10 +24,14 @@
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-05",
-  "alerta": false,
+  "alerta": true,
   "ultimo_arquivo": "dados/insights-2026-12-05.json",
   "erros": [],
-  "linha": "insights-2026-12-05 coletado 08h12 BRT; erros vazio"
+  "linha": "insights-2026-12-05 coletado 08h12 BRT; erros vazio; dias_sem_arquivo_7d: 2026-12-02 (alerta ate sair da janela em 09/12)",
+  "dias_sem_arquivo_7d": [
+   "2026-12-02"
+  ],
+  "causa_02_12": "nenhuma execucao do insights.yml (nem schedule nem manual) entre 2026-12-01T19:56Z (run 46731937983) e 2026-12-03T01:05Z (run 47008612301): o agendador do GitHub nao disparou; causa interna nao achada. Nenhuma execucao falhou."
  },
  "segredos": "vigia_segredos ok",
  "demandas": {

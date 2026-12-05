@@ -11,17 +11,25 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-produto-5.md com: (1) se o e-mail de suporte consta hoje na ficha do app no Google Play e na App Store e nos modelos de resposta aos 1★ (sim/não/não visto, com a fonte); (2) texto de 1 linha para incluir o contato nas respostas às avaliações de falha de entrada, para o Léo aprovar. Nada publicado.",
   "prioridade": "P3",
   "prazo": "2026-12-10T18:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-03T22:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-produto-5.md",
+    "resumo": "Contato de suporte: consta nos modelos do guia e nas respostas; ficha Play e App Store 'não visto' (fontes bloqueadas); 1 linha de texto pro Léo aprovar e proposta de mostrar o contato no login."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-03T22:00:00-03:00",
       "quem": "produto",
       "o_que": "criou (Conselho r2 03/12)"
+    },
+    {
+      "quando": "2026-12-05T10:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "entregou: Contato de suporte: consta nos modelos do guia e nas respostas; ficha Play e App Store 'não visto' (fontes bloqueadas); 1 linha de texto pro Léo aprovar e proposta de mostrar o contato no login."
     }
   ],
-  "atualizada_em": "2026-12-03T22:00:00-03:00"
+  "atualizada_em": "2026-12-05T10:00:00-03:00"
 }

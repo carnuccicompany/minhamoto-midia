@@ -37,3 +37,5 @@
 - Levar ao Léo os 2 sim/não: D-20261203-leo-3 (9 posts + manter o @ antigo; extra: identidade dos 5 anúncios) e D-20261204-professor-1 (contador/"De"/bumps; apoio: prova de preço anterior na Kavoo).
 - Resposta do Léo: registrar em decisoes.md; só então atualizar 07-canais, NUCLEO e LICOES com o @ novo.
 - Conferir 07/12 D-20261204-master-1 (patch do publicador). Sugerir ao mkt cancelar D-20261203-mkt-1 (superada).
+
+- 2026-12-05: D-20261203-mkt-1 entregue. Próximo: levar ao Léo o sim/não da D-20261204-professor-1 (+ dados do rodapé); conferir D-20261204-master-1 (07/12).

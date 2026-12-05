@@ -11,12 +11,12 @@
   "pronto_quando": "3 imagens-rascunho (png) em agencia/demandas/entregas/ com o id da demanda no nome, usando prints reais da versão nova, moto simulada, sem modelo, sem 'grátis'/'teste', sem estética nova (direção A/B não liberada); lista dos tamanhos exigidos por cada loja só se confirmada em fonte oficial, senão dito. Nada publicado nem subido em loja.",
   "prioridade": "P3",
   "prazo": "2026-11-30T21:00:00-03:00",
-  "status": "devolvida",
+  "status": "entregue",
   "criada_em": "2026-11-23T21:10:00-03:00",
   "fio": "F-002",
   "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261123-lojas-3-print1.png",
-    "resumo": "3 PNGs refeitos (1290x2796) com telas do visual novo v1.0.2 (26/11); print 1 virou a Manutenção (plano por km e por tempo), print 2 Saúde 89% com Dados 82%, print 3 Histórico; sem barra de abas cobrindo texto. Não recapturei após 26/11 (sem acesso ao app); tamanhos das lojas não confirmados. Detalhe em D-20261123-lojas-3.md."
+    "resumo": "3 PNGs refeitos (1290x2796, telas v1.0.2 sem barra de abas). Print 1: Lista para revisão com 'CG 160 Titan · 2022' e consumíveis do modelo, sem 'pendentes'. Print 2: Sistemas e Cuidados (1 Agora, 2 Atenção, 7 Em dia), sem medidor ambíguo. Print 3: histórico sem os cards Exportar/Importar. Não recapturei depois de 26/11; tamanhos das lojas não confirmados. Detalhe: D-20261123-lojas-3.md (REVISÃO 2)."
   },
   "cobrancas": 3,
   "historico": [
@@ -59,7 +59,12 @@
       "quando": "2026-12-04T11:00:00-03:00",
       "quem": "cria",
       "o_que": "devolvida: (1) print 3 mostra 'Exportar histórico: PDF para guardar ou mostrar na venda' e 'Importar histórico'; README de telas-app diz que Exportar PDF não está em nenhuma loja e 'nunca mostrar'. Recortar acima desses cards (começar em 'novembro 2026') ou trocar a tela, e provar com a versão da loja em que a função existe. (2) print 1: a tela mostra só 'Trocar 1 pendente ... Inspecionar 16 pendentes', sem nada do modelo; a legenda 'feita para o seu modelo' não se sustenta nem tem o 'em dia' (a própria entrega admite o risco). Usar a tela 27 (marco 30.000 km, lista do modelo) ou 10-lista-revisao, ou trocar a legenda por uma que a tela prove, sem mostrar '16 pendentes'. (3) print 2: 'Manutenção em dia' junto de 'Atenção' é ambíguo (item 4 da devolução anterior pedia estado claro); a Saúde rolada 02b ou outro recorte resolve. Aceitos: sem barra de abas, telas v1.0.2, tamanhos 'não confirmados'."
+    },
+    {
+      "quando": "2026-12-05T10:30:00-03:00",
+      "quem": "cria",
+      "o_que": "reentregue corrigindo a devolução de 04/12: (1) print 1 agora usa a Lista para revisão, onde o modelo (CG 160 Titan 2022) e os consumíveis dele estão escritos na tela, sem 'pendentes'; (2) print 2 sem o medidor 89%, com Sistemas da moto e Cuidados (1 Agora, 2 Atenção, 7 Em dia); (3) print 3 sem os cards Exportar/Importar histórico, vai do título direto a 'novembro 2026'. Ressalvas: não recapturei depois de 26/11 (1.0.4 é do Davi/Stark); tamanhos das lojas não confirmados; vela vencida aparece no print 2 (estado real da moto fictícia)."
     }
   ],
-  "atualizada_em": "2026-12-04T11:00:00-03:00"
+  "atualizada_em": "2026-12-05T10:30:00-03:00"
 }

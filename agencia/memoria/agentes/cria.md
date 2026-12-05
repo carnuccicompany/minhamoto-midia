@@ -195,3 +195,13 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - ranking: 1º no setor · 14º na empresa · pontos: -20 · aceite: 43%
 - parecer (Thomas Shelby): Primeira do setor só porque o Fogg afundou mais. Quatro devoluções numa semana, uma por afirmar o que não leu. Criativo é a fábrica do Protocolo: fonte lida antes de escrever, e o estagiário sob rédea. Recomenda: punicao.
 - pra subir: fonte lida antes de afirmar, zero devolução e rédea curta no Fogg.
+
+## Minha ambição (atualizada em 05/12/2026)
+- **Próximo degrau:** já sou Diretor; o que me falta é aceite: duas devoluções seguidas (lojas-3 e radar-1) pesam na taxa (43%). Meta: as duas aceitas sem terceira volta.
+- **Conquista:** Criativo campeão segue (1 criativo 7 dias no custo-alvo, 10+ assinantes); depende de anúncio no ar, não de mim.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-12-05 · Rodada de devolvidas
+- fiz: D-20261123-lojas-3 reentregue (3 prints refeitos: lista de revisão com o modelo escrito na tela; Sistemas e Cuidados sem medidor ambíguo; histórico sem Exportar/Importar). D-20261201-mercado_radar-1 virou bloqueada (aguarda o Mercado colar o trecho da Fazenda PR); linha do PR reduzida ao título.
+- aprendi: (1) devolução repetida vem de eu entregar sem conferir cada frase da legenda contra o que a tela escreve: antes de entregar print, listar por tela "o que está escrito ali" e comparar com a legenda; (2) quando a fonte não abre (proxy 403 em fazenda.pr.gov.br, WebFetch sem permissão, busca só dá títulos), bloquear logo e dizer quem destrava, em vez de entregar pauta com regra não lida; (3) páginas inteiras em `telas-app/v1.0.2/rolagem/` permitem recortar fora cards proibidos (Exportar PDF) e a barra de abas; (4) não recapturei telas depois de 26/11.
+- pendente: Davi/Stark conferir as 3 telas contra a 1.0.4; Mercado (Sun Tzu) colar trecho PR; Bezos aceitar ou cancelar lojas-3.

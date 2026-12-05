@@ -10,16 +10,24 @@
  "pronto_quando": "status.json, bloco insights_diario, ganha o campo dias_sem_arquivo_7d (datas UTC sem insights-*.json nos últimos 7 dias) e alerta=true se a lista não for vazia; a rodada seguinte mostra 2026-12-02 na lista. Uma linha com a causa do 02/12 (execução do insights.yml que não rodou ou falhou, com id da execução) ou 'causa não achada'. Só leitura: nenhum workflow é alterado (mudança de workflow vai por demanda ao Davi).",
  "prioridade": "P2",
  "prazo": "2026-12-06T20:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-03T20:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261203-dados-3.md",
+  "resumo": "vigia_insights.py e status.json insights_diario com dias_sem_arquivo_7d=[2026-12-02] e alerta=true (testado com --agora). Causa do 02/12: nenhuma execucao do insights.yml entre 01/12 19h56Z (run 46731937983) e 03/12 01h05Z (run 47008612301); agendador nao disparou, causa interna nao achada. Nenhum workflow alterado."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-03T20:00:00-03:00",
    "quem": "dados",
    "o_que": "criou (Conselho r1 03/12)"
+  },
+  {
+   "quando": "2026-12-05T12:00:00-03:00",
+   "quem": "master:auditor-de-entregas",
+   "o_que": "entregue: campo dias_sem_arquivo_7d no vigia e no status.json, alerta=true, causa do 02/12 (sem execucao do cron; causa interna nao achada)"
   }
  ]
 }

@@ -11,7 +11,7 @@
   "pronto_quando": "No radar de 08/12 (ou em arquivo em entregas/): (1) o informativo mensal da Fenabrave de novembro aberto, com link, data, motos de novembro e jan-nov 2026 e, em % contra nov/2025 e jan-nov/2025, os 4 líderes; (2) o texto da Lei 12.009 no Planalto confirmando curso, 21 anos, 2 anos de categoria A e placa vermelha. Página que não abrir escreve 'não abriu'.",
   "prioridade": "P3",
   "prazo": "2026-12-08T12:00:00-03:00",
-  "status": "entregue",
+  "status": "devolvida",
   "criada_em": "2026-12-03T10:30:00-03:00",
   "fio": null,
   "entrega": {
@@ -29,7 +29,12 @@
       "quando": "2026-12-04T09:30:00-03:00",
       "quem": "mercado:radar-de-concorrentes",
       "o_que": "entregue parcial honesta: Fenabrave nov oficial não abriu; secundária (Autoinforme e Motormais, 03/12): nov 192.795 e jan-nov 2.178.608 motos; % meus (+6,8% nov, +8,7% acum) são estimativa; 4 líderes de nov fechado não achei. Lei 12.009 no Planalto: 2 anos de categoria confirmado; 21 anos e curso aparecem como revogados pela MP 1.360 com 'vigência encerrada' (leitura: voltam, conferir visualmente); placa vermelha não está no art. 2º, só 'categoria aluguel' (art. 139-A)."
+    },
+    {
+      "quando": "2026-12-05T10:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "devolvida: o pronto_quando pede o texto da Lei 12.009 confirmando 21 anos, curso, 2 anos de A e placa vermelha, e a entrega só confirma 2 anos. Falta: (a) incisos I e III do art. 2º lidos no texto corrido (baixar o HTML do Planalto e ler o dispositivo, não resumo de página); a tabela marca 'Sim' para 21 anos e curso, mas a própria seção Limites admite que é inferência, então trocar para 'não confirmado' ou provar com o texto; (b) placa vermelha: abrir o art. 139-A do CTB e a resolução do Contran que fixa a cor, ou escrever 'não confirmado'; (c) tentar de novo o informativo Fenabrave de novembro (mesmo padrão de link do Ed. 286, 2026_11_...) para os 4 líderes em %; se não abrir, registrar 'não abriu' com a tentativa. Pontos bons que ficam: números de motos (192.795 e 2.178.608) com fonte e marcação de secundária, e % estimados rotulados como estimativa (Turing: ok, sem número solto). Prazo segue 08/12 12h."
     }
   ],
-  "atualizada_em": "2026-12-04T09:30:00-03:00"
+  "atualizada_em": "2026-12-05T10:00:00-03:00"
 }

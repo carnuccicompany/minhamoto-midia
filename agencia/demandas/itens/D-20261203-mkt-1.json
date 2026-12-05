@@ -10,16 +10,24 @@
   "pronto_quando": "Parecer em agencia/demandas/entregas/ sobre os textos propostos na entrega D-20261202-professor-1 (tabela, pontos 1, 2, 5 e 6): aprovado, ajustado ou vetado, com o motivo e o artigo; sem a palavra 'reembolso' enquanto a Kavoo não confirmar os termos.",
   "prioridade": "P2",
   "prazo": "2026-12-06T12:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-03T09:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-mkt-1.md",
+    "resumo": "Parecer: ponto 1 superado (plano único desde 03/12); contador que reinicia trocado por acesso imediato + garantia de 30 dias (aprovado); rodapé legal obrigatório (Decreto 7.962 arts. 2 e 5, CDC 49); vitalício só com confirmação da Kavoo; sem a palavra reembolso. De R$133,40 e riscados: ver D-20261204-professor-1."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-03T09:00:00-03:00",
       "quem": "mkt",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-05T09:00:00-03:00",
+      "quem": "master",
+      "o_que": "entregou parecer em entregas/D-20261203-mkt-1.md"
     }
   ]
 }

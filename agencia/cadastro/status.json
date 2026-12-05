@@ -1,5 +1,5 @@
 {
- "atualizado": "04/12/2026 09:01",
+ "atualizado": "05/12/2026 08:50",
  "pct": 96.6,
  "categorias": [
   {
@@ -199,7 +199,7 @@
     },
     {
      "id": "master:secretario-do-conselho",
-     "titulo": "Moneypenny — Estagiário · Direção-Geral",
+     "titulo": "Moneypenny — Analista · Direção-Geral",
      "valor": 1.0,
      "status": "feito",
      "falta": []
@@ -276,7 +276,7 @@
     },
     {
      "id": "lojas:respostas-as-avaliacoes",
-     "titulo": "Ted Lasso — Estagiário · Lojas",
+     "titulo": "Ted Lasso — Analista · Lojas",
      "valor": 1.0,
      "status": "feito",
      "falta": []
@@ -290,7 +290,7 @@
     },
     {
      "id": "mercado:radar-de-concorrentes",
-     "titulo": "Sun Tzu — Estagiário · Mercado",
+     "titulo": "Sun Tzu — Analista · Mercado",
      "valor": 1.0,
      "status": "feito",
      "falta": []
@@ -445,6 +445,10 @@
   },
   {
    "data": "04/12/2026",
+   "pct": 96.6
+  },
+  {
+   "data": "05/12/2026",
    "pct": 96.6
   }
  ]

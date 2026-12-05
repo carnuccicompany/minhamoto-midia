@@ -10,7 +10,7 @@
  "pronto_quando": "Patch escrito em agencia/demandas/entregas/D-20261204-master-1.patch (não aplicado) que: lê IG_USER_ID da variável; guarda publicados por perfil (ex.: chave 'publicados_ig2') sem apagar o histórico; aceita lista de IDs a repostar na ordem da entrega D-20261203-leo-3 (seção 4); e um passo a passo de 5 linhas pro Léo definir a variável sem expor token. Nada aplicado, nada publicado.",
  "prioridade": "P2",
  "prazo": "2026-12-07T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-04T09:45:00-03:00",
  "fio": null,
  "entrega": {
@@ -28,8 +28,13 @@
    "quando": "2026-12-04T09:20:00-03:00",
    "quem": "mkt:publicador",
    "o_que": "entregue: patch escrito e testado em cópia (SIMULAR=1 e mock), nada aplicado nem publicado; aplico só com OK do Léo"
+  },
+  {
+   "quando": "2026-12-05T09:00:00-03:00",
+   "quem": "master",
+   "o_que": "aceita: patch cobre o pronto_quando (IG_USER_ID da variável sem padrão no modo novo, publicados_ig2 sem tocar publicados, REPOST_IDS na ordem da seção 4 de D-20261203-leo-3, 5 linhas pro Léo, nada aplicado). Conferi: os 9 IDs existem na fila; contagens (65/53) vêm do estado de 03/12 e do plano, hoje o estado já mostra 69 publicados/49 inéditos, então a contagem do dia é recalculada na aplicação. Ressalva: o patch só aplica limpo depois do patch do slot (D-20261126-mkt_publicador-1, ainda bloqueada); aplicar nessa ordem, com OK do Léo."
   }
  ],
  "bloqueio": null,
- "atualizada_em": "2026-12-04T09:20:00-03:00"
+ "atualizada_em": "2026-12-05T09:00:00-03:00"
 }

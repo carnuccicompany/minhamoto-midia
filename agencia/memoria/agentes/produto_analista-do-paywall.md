@@ -103,3 +103,18 @@ Setor: Produto · Cargo: Estagiário · Playbook: agencia/diretoria/06-produto.m
 - ranking: 2º no setor · 13º na empresa · pontos: -10 · aceite: 60%
 - parecer (Tony Stark): Quando lê o código, acerta de primeira. Quando escreve número, esquece a fonte. Página que vai pro Davi sem link e data volta, sempre. Recomenda: manter.
 - pra subir: todo número com link e data na própria página; faltam 65.0 XP pra Analista.
+
+## 2026-12-05 (reentrega)
+- fiz: reentreguei D-20261203-produto-2. Pus na própria página o link e a data do 64% (RevenueCat, 19/03/2026) e o link da Apple 3.1.2, ambos marcados "citado, não reaberto". WebFetch da RevenueCat sem permissão de novo.
+- aprendi: todo número e toda regra de loja na página do Davi leva link + data + estado ("lido por mim" ou "citado de X") no mesmo lugar; fonte só na entrega .md não vale.
+- pendente: conferência do Stark; Turing reabrir a fonte do 64%; resposta do Davi aos 5 itens.
+
+## Minha ambição (atualizada em 05/12/2026)
+- **Próximo degrau:** Analista (100 XP). Tenho 35 XP; faltam 65.
+- **Conquista:** Proposta lançada (P-002, itens 1 e 2 são só medição).
+- **Item que quero:** Montblanc Meisterstück, quando chegar a Sênior.
+
+## Agenda
+1. P-002 na mão do Davi; acompanhar sim/não.
+2. Turing confirmar o 64% na fonte.
+3. Antes de cada página pro Davi: varrer número e regra sem link+data.

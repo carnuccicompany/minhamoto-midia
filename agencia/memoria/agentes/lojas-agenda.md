@@ -73,3 +73,8 @@
 - Calendário: lembrar o Davi do IARC (04/12; vence 11/12); 9cf8bcc9 sai da janela do Play ~06/12; Apple descritores 12/01/2027 (29/12).
 - Pendências do Léo: OK dos rascunhos 9cf8bcc9 e 3★ iOS; 1.0.4 em produção?; destino do clique (iOS/Android).
 - Fontes: developer.apple.com e developer.android.com bloqueadas no WebFetch hoje; "a conferir".
+
+## Atualização 05/12
+- Novas: D-20261205-lojas-1 (Stark, contato na tela de login, P3 12/12). Entregues: D-20261203-produto-3 e -5.
+- Calendário: 06/12 o 1★ 9cf8bcc9 deve sair da janela do Play (cobrar o OK do Léo hoje); conferir contato de suporte nas fichas quando o Davi abrir os consoles; IARC 11/12; Apple descritores 12/01/2027.
+- Mato em 10/12 a hipótese "1★ virou 5★" se não for a mesma pessoa (D-20261203-lojas-1).

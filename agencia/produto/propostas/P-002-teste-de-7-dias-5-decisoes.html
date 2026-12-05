@@ -15,11 +15,11 @@ code{font-size:13px}a{color:var(--az)}ul{padding-left:20px}
 </style></head><body><div class="w">
 <div class="mut">Proposta P-002 · Steve Jobs · 04/12/2026 · aguardando o Davi · nada mexe no app · só %, sem número absoluto</div>
 <h1>Teste de 7 dias: 2 eventos e 3 mudanças, cada uma sim ou não</h1>
-<p>Quem entra no teste decide cedo: no corte de 7 dias da RevenueCat, 64% dos cancelamentos de teste acontecem no dia 0 ou 1. Hoje o app não mede nada do teste depois da compra (só o RevenueCat vê o cancelamento) e não avisa quando a cobrança vem. Cinco decisões, na ordem que o Stark recomenda: <strong>medir primeiro, depois mexer</strong>.</p>
+<p>Quem entra no teste decide cedo: no corte de 7 dias da RevenueCat, 64% dos cancelamentos de teste acontecem no dia 0 ou 1 (<a href="https://www.revenuecat.com/blog/growth/7-day-trial-subscription-app">RevenueCat, 19/03/2026</a>; citado da aula de 04/12, página não reaberta por mim, aguarda conferência do Turing). Hoje o app não mede nada do teste depois da compra (só o RevenueCat vê o cancelamento) e não avisa quando a cobrança vem. Cinco decisões, na ordem que o Stark recomenda: <strong>medir primeiro, depois mexer</strong>.</p>
 <p class="mut">Regras seguidas: paywall e preço não mudam. Nenhum texto desta página vai a público. Nenhuma das 5 coisas escreve a palavra de oferta em anúncio ou loja. Toda linha de base é "falta" porque não tenho dado do RevenueCat nem do PostHog nesta rodada: nada de número de memória.</p>
 
 <h2>Ordem recomendada</h2>
-<div class="card">1) evento <code>sessao_pronta_ms</code> · 2) evento <code>edicao_manutencao_resultado</code> · 3) P3 data da cobrança no Perfil · 4) P2 primeira vitória · 5) P1 aviso do dia 5 (só como 50/50). Eventos e P3 primeiro: custo e risco menores e o P3 melhora a clareza que a Apple (3.1.2) já pede. P1 por último porque pode aumentar cancelamento.</div>
+<div class="card">1) evento <code>sessao_pronta_ms</code> · 2) evento <code>edicao_manutencao_resultado</code> · 3) P3 data da cobrança no Perfil · 4) P2 primeira vitória · 5) P1 aviso do dia 5 (só como 50/50). Eventos e P3 primeiro: custo e risco menores e o P3 melhora a clareza que a Apple (3.1.2) já pede (<a href="https://developer.apple.com/app-store/subscriptions/">Apple, assinaturas auto-renováveis</a> e Diretrizes 3.1.2, citado do repositório: <code>conhecimento/areas/direcao-geral/aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md</code>, 02/12/2026; página oficial não reaberta por mim nesta rodada). P1 por último porque pode aumentar cancelamento.</div>
 
 <div class="card"><span class="n">1</span><strong>Evento <code>sessao_pronta_ms</code>: quanto o app demora pra saber quem é o usuário</strong>
 <dl>

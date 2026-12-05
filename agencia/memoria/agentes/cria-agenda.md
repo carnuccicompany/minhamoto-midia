@@ -79,3 +79,8 @@
 ## Atualização 04/12 (rodada de demandas)
 - Entregues de novo: D-20261123-lojas-3 (3 prints v1.0.2) e D-20261201-mercado_radar-de-concorrentes-1 (pauta IPVA PR, com ressalva de fonte não aberta). Sem demanda nova.
 - Aguardando: Jeff e Sun Tzu (aceite); Davi/Stark (1.0.4 nas telas); Léo (trafego-2); Escobar (cria-1 de 03/12); Cardone (K7).
+
+## Atualização 05/12
+- Entregue: D-20261123-lojas-3 (reentrega 2, aguarda Bezos). Bloqueada: D-20261201-mercado_radar-de-concorrentes-1 (aguarda Mercado/Sun Tzu: trecho da página Fazenda PR).
+- Aposta: aceite alto nas duas sem terceira devolução; método novo = checar legenda contra texto da tela antes de entregar.
+- Aguardando: Bezos (aceite lojas-3), Davi/Stark (conferir telas na 1.0.4), Sun Tzu (PR).

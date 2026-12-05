@@ -10,14 +10,14 @@
   "pronto_quando": "No BANCO.md, as pautas de licenciamento 2027 marcadas como \"só RJ/ES e só quando sair portaria\" e pelo menos 1 pauta de IPVA por estado com fonte oficial; sem afirmar \"calendário 2027\" de SP, MG ou PR.",
   "prioridade": "P3",
   "prazo": "2026-12-04T12:00:00-03:00",
-  "status": "devolvida",
+  "status": "bloqueada",
   "criada_em": "2026-12-01T10:00:00-03:00",
   "fio": null,
   "entrega": {
     "arquivo": "agencia/pautas/BANCO.md",
-    "resumo": "Licenciamento 2027 só RJ/ES (já estava). Criada a pauta de IPVA do Paraná com as fontes oficiais da Fazenda PR indicadas na devolução, como regra de 2026 e só produzível com o 2027 publicado. Escopo escrito: SP, MG e PR; RJ e RS sem pauta por falta de fonte lida. RESSALVA: não consegui abrir as páginas do PR (acesso negado), uso só o título da notícia."
+    "resumo": "Linha de PR marcada 'BLOQUEADA: aguarda leitura do Mercado' e reduzida ao que o título oficial prova (mais de 50% da frota isenta em 2026); tirei a regra de isenção por idade e o ângulo do licenciamento. Licenciamento 2027 só RJ/ES; escopo SP/MG/PR escrito; RJ/RS sem pauta. Tentei de novo abrir a Fazenda PR (proxy 403; busca só dá títulos)."
   },
-  "cobrancas": 0,
+  "cobrancas": 1,
   "historico": [
     {
       "quando": "2026-12-01T10:00:00-03:00",
@@ -43,7 +43,18 @@
       "quando": "2026-12-04T11:00:00-03:00",
       "quem": "cria",
       "o_que": "devolvida: a devolução de 03/12 exigia pauta de IPVA do PR com 'fonte oficial lida'. A entrega diz que não abriu as páginas da Fazenda PR (também não consegui abrir: proxy 403), então tudo na pauta além do título é afirmação sem fonte: 'regra de isenção por idade do veículo' e o ângulo 'o licenciamento segue valendo' não estão em nada lido. Falta: Mercado (Sun Tzu) colar o trecho da página (idade da isenção, % da frota, datas) e a pauta citar só isso, ou reduzir o ângulo ao que o título prova e tirar a regra por idade. Sem isso, marcar a linha de PR 'bloqueada: aguarda leitura do Mercado'. Aceito: escopo SP/MG/PR escrito, RJ/RS sem pauta e licenciamento só RJ/ES."
+    },
+    {
+      "quando": "2026-12-05T08:41-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 1: prazo vencido há 20 h; cobrado Walt Disney"
+    },
+    {
+      "quando": "2026-12-05T10:30:00-03:00",
+      "quem": "cria",
+      "o_que": "bloqueada, aguarda o Mercado (Sun Tzu): apliquei a saída que a devolução de 04/12 deu. A linha do PR no BANCO.md agora diz 'BLOQUEADA: aguarda leitura do Mercado' e cita só o que o título prova; a regra por idade e o ângulo do licenciamento saíram. Reabri a tentativa em 05/12: fazenda.pr.gov.br segue com 403 no proxy e a busca só devolveu títulos de portais, então não há trecho lido. O que falta: o Mercado colar o trecho da página (idade da isenção, % da frota, datas, se vale pra moto). Quando vier, completo a pauta em minutos."
     }
   ],
-  "atualizada_em": "2026-12-04T11:00:00-03:00"
+  "atualizada_em": "2026-12-05T10:30:00-03:00",
+  "bloqueio": null
 }

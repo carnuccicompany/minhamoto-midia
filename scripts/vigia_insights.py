@@ -4,6 +4,7 @@ Uso: python3 scripts/vigia_insights.py [--agora 2026-11-25T09:30:00Z]
 Imprime JSON {"linha": ..., "alerta": bool, ...} pro Coordenador copiar em status.json ("insights_diario").
 Regra: o cron do insights.yml (02:41 UTC = 23h41 BRT) grava dados/insights-<data UTC>.json.
 Se o arquivo da data UTC de hoje não existir até 09:00 UTC (06h BRT), vira alerta. Arquivo com 'erros' não vazio também é alerta.
+D-20261203-dados-3: também lista dias_sem_arquivo_7d (datas UTC sem insights-*.json nos últimos 7 dias, hoje incluído só depois das 09h UTC); lista não vazia = alerta.
 Não imprime nenhum valor de métrica, só data, hora e nomes dos erros."""
 import datetime, glob, json, os, re, sys
 UTC = datetime.timezone.utc
@@ -32,6 +33,12 @@ if data != hoje:
         partes.append(f'aguardando o cron das 23h41 BRT (arquivo de {hoje} ainda não saiu; último: {data})')
 else:
     partes.append(f'arquivo de hoje ({hoje}) existe')
+existentes = {re.search(r'insights-(\d{4}-\d{2}-\d{2})', f).group(1) for f in arqs}
+janela = [(agora.date() - datetime.timedelta(days=i)).isoformat() for i in range(6, -1, -1)]
+faltam = [d for d in janela if d not in existentes and (d != hoje or agora.hour >= 9)]
+out['dias_sem_arquivo_7d'] = faltam
+if faltam:
+    out['alerta'] = True; partes.append('ALERTA: dias sem arquivo de insights nos últimos 7 dias (UTC): ' + ', '.join(faltam))
 if out['erros']:
     out['alerta'] = True; partes.append('ALERTA: erros na coleta: ' + ', '.join(out['erros']))
 elif ultimo:

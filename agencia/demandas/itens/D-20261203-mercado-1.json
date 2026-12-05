@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-1.md com a sequência do abrir o app até o plano do modelo na tela (Android e iOS se diferirem): nº de toques, nº de campos digitados, em que passo pede login e em que passo aparece o paywall, com arquivo e linha e a versão do código lida. Só leitura; o que não der pra provar no código vai como 'não visto'. Sem comparar com concorrente (isso eu faço).",
   "prioridade": "P2",
   "prazo": "2026-12-06T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-03T10:30:00-03:00",
   "fio": null,
   "entrega": {
@@ -33,7 +33,12 @@
       "quando": "2026-12-03T22:00:00-03:00",
       "quem": "produto",
       "o_que": "entregou (leitura de código da 1.0.4; vale também para a cria-3 cancelada)"
+    },
+    {
+      "quando": "2026-12-05T09:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceitou: pronto_quando cumprido (sequência do app aberto até o plano, 16 toques + 1 no e-mail e 4 campos com arquivo:linha, login nos passos 1-7, paywall nos passos 18-21, versão 1.0.4 na ponta 305ad9cb, Android/iOS sem ramo no código, 'não visto' marcado, sem comparar concorrente). Soma dos toques conferida (4+2+1+5+1+2+1=16). Não há número de dado/venda, só contagem de código com fonte, sem pendência pro Turing. Uso: o argumento de facilidade só vale como 'escolha a moto, diga o km'; sem segundos medidos não uso tempo."
     }
   ],
-  "atualizada_em": "2026-12-03T22:00:00-03:00"
+  "atualizada_em": "2026-12-05T09:00:00-03:00"
 }
