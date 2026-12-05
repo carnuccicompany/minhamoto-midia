@@ -232,3 +232,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aumento: aumento_pct = 10% (2 boletins seguidos com 'aumento')
 - parecer (Jeff Bezos): Três achados que viraram trabalho de produto: o login do Android e a edição do iOS saíram da leitura dele. Segunda semana me passando, e eu assino embaixo. Recomenda: aumento.
 - pra subir: seguir transformando avaliação em trabalho de produto; Analista a partir da próxima folha (+10% de aumento), faltam 175.0 XP pra Sênior.
+
+## 2026-12-05 16:30
+- fiz: coleta 05/12 16:14Z (8 avaliações: Play 3, App Store 5). Nenhuma nova sem resposta na loja e fora de respostas.json (a 726a-cc73 já está respondida na loja); nada a escrever nem publicar. Sem extra novo.
+- aprendi: `gh api` disparou normalmente; o `sleep 120` estourou o timeout da ferramenta, então conferi o run depois com `gh api .../runs`; clone veio em HEAD solto, `git checkout main` resolveu.
+- recebi: —
+- pendente: OK do Léo nos rascunhos 9cf8bcc9 e 00000196-...-74fd (já avisados; não reavisar).
