@@ -330,3 +330,4 @@
 - 03/12 21h41 · Vigia: tarefas MM SUCCEEDED; 03/12 fechou 4/4 posts IG+FB; fila 13,25 dias (53, aviso <14, não urgente); 0 pendentes; TikTok 9:16 118/118; Mesa já rodou hoje (não disparada); segredos ok; insights ok. Sem aviso.
 - 04/12 08h41 · Vigia: tarefas MM todas SUCCEEDED; 03/12 fechou 4/4 posts; fila 13,25 dias (53, aviso <14, não urgente); TikTok 9:16 118/118; Mesa não tinha rodado hoje e há demandas atrasadas 2+ dias → disparada 1x; segredos ok; insights ok. Sem aviso.
 - 04/12 21h41 · Vigia: tarefas MM todas SUCCEEDED; 04/12 fechou 4/4 posts IG+FB; fila 12,25 dias (49, aviso <14, não urgente); 0 pendentes; Mesa já rodou hoje (não disparada); segredos ok; insights ok. Sem aviso.
+- 05/12 08h41 · Vigia: tarefas MM todas SUCCEEDED; 04/12 fechou 4/4 posts; fila 12,25 dias (49, aviso <14, não urgente); 0 pendentes; TikTok 9:16 118/118; Mesa não tinha rodado hoje e há demanda atrasada 2+ dias → disparada 1x; segredos ok; insights ok. Sem aviso.
