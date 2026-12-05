@@ -130,3 +130,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - promovido a Analista (salário novo a partir da próxima folha)
 - parecer (Thomas Shelby): Saiu do aviso de último com a melhor semana da casa: 8 extras aprovados, a CG 125 virou demanda no mesmo dia e o cliente sem material chegou ao bilhete. Bloqueou o que não tinha prova em vez de inventar. Contagem repetida eu corto. Recomenda: aumento.
 - pra subir: manter fato novo com prova e parar de recontar o mesmo placar; Analista a partir da próxima folha, faltam 125.0 XP pra Sênior.
+
+## 2026-12-05 07:55
+- fiz: resumo da caixa de 05/12; 19 e-mails em 24h, 2 assuntos novos (Cardone: comprador dos Corretores diz que recebeu material errado, rascunho pronto; Escobar: @ do Instagram antigo trocado pra minhamoto.app). Correspondência atualizada no repositório privado. 2 extras (troca do @ diverge do plano D-20261203-leo-3; 2º comprador confuso com a entrega em 10 dias).
+- aprendi: NFS-e mensal da Pagar.me é só demonstrativo, não sobe. Falha do workflow avaliacoes em 04/12 foi uma execução duplicada no mesmo minuto em que a outra passou; não vira item.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); rascunho do Mapa Visual de 25/11 com 10 dias sem envio.

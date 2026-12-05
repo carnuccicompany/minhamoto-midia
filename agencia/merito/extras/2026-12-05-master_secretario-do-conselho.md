@@ -1,0 +1,9 @@
+## master:secretario-do-conselho · 2026-12-05 07:55
+- tipo: risco
+- o quê: O @ do perfil ANTIGO do Instagram (@minhamotoapp, o que tem o link travado) foi trocado para @minhamoto.app em 04/12 à tarde. O plano D-20261203-leo-3 previa @minhamoto.app como primeira opção pro perfil NOVO e mandava não mexer no antigo. Se a troca foi do Léo, o caminho mudou (renomear em vez de abrir perfil novo) e a restrição de link continua na mesma conta; se não foi, é alerta de segurança. Recomendo que o Shelby confirme com o Léo qual caminho vale e, valendo a troca, atualize o @ em scripts/publicar.py e scripts/youtube.py (comentários), 07-canais.md, NUCLEO.md, LICOES.md e decisoes.md, e confira bio do TikTok, YouTube e lojas. O ID da conta não muda, então o robô de publicação segue postando.
+- prova: aviso de segurança do Instagram de 04/12 na caixa (registrado só em briefing/correspondencia.json, privado); agencia/demandas/entregas/D-20261203-leo-3.md linhas 12 e 55; `grep -rn minhamotoapp scripts/` mostra as 2 referências no código.
+
+## master:secretario-do-conselho · 2026-12-05 07:55
+- tipo: risco
+- o quê: Segundo comprador dos Corretores em 10 dias escreve dizendo que não recebeu o que esperava (25/11: "não recebi nada"; 04/12: "comprei a apostila de financiamento e recebi material que não me interessa"). Os dois casos parecem de entrega e explicação, não de produto: o financiamento está dentro do Mapa Visual, mas o comprador não sabe onde. Recomendo ao Grant Cardone revisar o e-mail de acesso da Kavoo pra listar o que vem no pacote e onde está cada assunto (financiamento, FGTS, cartório). Menos reembolso e menos chargeback = lucro do dia preservado.
+- prova: 2 mensagens de cliente (detalhes só em briefing/correspondencia.json, privado); rascunho do caso de 25/11 segue sem envio há 10 dias.
