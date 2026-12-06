@@ -238,3 +238,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: `gh api` disparou normalmente; o `sleep 120` estourou o timeout da ferramenta, então conferi o run depois com `gh api .../runs`; clone veio em HEAD solto, `git checkout main` resolveu.
 - recebi: —
 - pendente: OK do Léo nos rascunhos 9cf8bcc9 e 00000196-...-74fd (já avisados; não reavisar).
+
+## 2026-12-06 16:30
+- fiz: coleta 06/12 16:14Z (Play 2, App Store 5). Nenhuma avaliação nova sem resposta na loja e fora de respostas.json; nada a escrever nem publicar. Sem extra novo.
+- aprendi: coleta pronta em ~90s; clone veio em HEAD solto, `git checkout main` resolveu.
+- recebi: —
+- pendente: OK do Léo nos rascunhos 9cf8bcc9 e 00000196-...-74fd (já avisados; não reavisar).
