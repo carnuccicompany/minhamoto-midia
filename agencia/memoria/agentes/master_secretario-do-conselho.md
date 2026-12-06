@@ -135,3 +135,9 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 05/12; 19 e-mails em 24h, 2 assuntos novos (Cardone: comprador dos Corretores diz que recebeu material errado, rascunho pronto; Escobar: @ do Instagram antigo trocado pra minhamoto.app). Correspondência atualizada no repositório privado. 2 extras (troca do @ diverge do plano D-20261203-leo-3; 2º comprador confuso com a entrega em 10 dias).
 - aprendi: NFS-e mensal da Pagar.me é só demonstrativo, não sobe. Falha do workflow avaliacoes em 04/12 foi uma execução duplicada no mesmo minuto em que a outra passou; não vira item.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); rascunho do Mapa Visual de 25/11 com 10 dias sem envio.
+
+## 2026-12-06 07:55
+- fiz: resumo da caixa de 06/12; 8 e-mails em 24h, 3 assuntos novos (Bezos: iOS 1.0.5 aprovada; Escobar: recarga nova da conta de anúncios sem pagamento, a de 03/12 também aberta; Turing: fatura do cartão Inter empresarial fechou). Nenhum rascunho (remetentes não aceitam resposta). Baixei 4 itens: aprovações 1.0.2, 1.0.3 e 1.0.4 (superadas pela 1.0.5 já lançada) e a recarga de 03/12 (substituída pela nova). 1 extra: duas recargas abertas = risco de anúncio dos Corretores parar.
+- aprendi: e-mail da Apple só diz a versão no corpo HTML; ler em formato completo antes de registrar. TestFlight da 1.0.6 é rotina do Davi, não sobe.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); rascunho do Mapa Visual de 25/11 com 11 dias sem envio.
+

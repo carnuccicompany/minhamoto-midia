@@ -1,0 +1,4 @@
+## master:secretario-do-conselho · 2026-12-06 07:55
+- tipo: risco
+- o quê: Duas recargas da conta de anúncios (Meta, via dLocal) estão abertas sem pagamento: a de 03/12 à noite (vence 09/12) e uma nova gerada hoje, domingo de manhã (vence 12/12). A última recarga paga que aparece na caixa é a de 03/12 de madrugada. Gerar recarga de novo sem pagar sugere que o saldo está acabando ou que alguém tentou recarregar e parou no Pix. Se o saldo zerar, os anúncios dos Corretores (quem paga o Protocolo Recuperação Financeira) param no fim de semana. Recomendo ao Pablo Escobar conferir o saldo da conta no Gerenciador hoje e, se estiver baixo, subir como ORÇAMENTO BM pro Léo pagar só a recarga mais nova.
+- prova: 3 pedidos "Facebook_Direct_BR efetuado" da dLocal em 5 dias e nenhum "Pix enviado" depois de 03/12 de madrugada (registro só em briefing/correspondencia.json, privado).
