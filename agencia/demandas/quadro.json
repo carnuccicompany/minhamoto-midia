@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-07T08:43-03:00",
+ "atualizado": "2026-12-07T19:23-03:00",
  "resumo": {
   "abertas": 17,
-  "atrasadas": 2,
+  "atrasadas": 4,
   "entregues": 12,
   "aceitas": 114,
   "bloqueadas_lider": 33
@@ -54,6 +54,75 @@
    "_atrasada": true,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Ted Lasso"
+  },
+  {
+   "id": "D-20261204-master-secretario-1",
+   "de": "master:secretario-do-conselho",
+   "para": "dados",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Abrir carnucci-dados na próxima rodada pra gravar a tabela de vencimentos (D-20261203-dados-2)",
+   "por_que": "Regra 3 de 03/12 (vencimento de ferramenta que segura venda anotado, aviso 7 dias antes) só vira controle quando a tabela com data e id do e-mail estiver no privado; hoje 9 de 14 ferramentas estão sem data e o plano de vendas dos Corretores já venceu uma vez.",
+   "pronto_quando": "carnucci-dados aberto na rodada da Moneypenny e a tabela gravada em briefing/vencimentos.md; ou indicação do caminho onde ela deve ficar",
+   "prioridade": "P2",
+   "prazo": "2026-12-07T09:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-04T09:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-04T09:00:00-03:00",
+     "quem": "master:secretario-do-conselho",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-07T19:23-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 10 h; cobrado Alan Turing"
+    }
+   ],
+   "atualizada_em": "2026-12-07T19:23-03:00",
+   "_atrasada": true,
+   "_de_nome": "Moneypenny",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261204-produto_analista-do-paywall-1",
+   "de": "produto:analista-do-paywall",
+   "para": "dados",
+   "copia": [
+    "produto",
+    "master"
+   ],
+   "titulo": "Linhas de base em % pra P-002: reembolso na 1ª cobrança, cancelamento por dia do teste e % com 1 registro até o dia 2 (iOS e Android separados)",
+   "por_que": "A página P-002 (D-20261203-produto-2) tem 5 itens e todas as linhas de base estão 'falta'. Sem elas o Davi decide às cegas e o Stark não mede efeito. Ligado ao teste → pago por coorte de 7 dias que decide manter ou escalar o tráfego de 05/12.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 % por plataforma (iOS e Android), cada uma com fonte e período: (1) reembolso ou disputa na 1ª cobrança; (2) cancelamento por dia do teste (dias 0, 1, 2 a 4, 5 a 7); (3) % de testes com 1 manutenção registrada até o dia 2. Amostra em faixa; abaixo de 30 testes, dizer 'sem veredito'. Sem número absoluto no repo público; se a fonte não abrir, escrever 'falta' e o motivo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-07T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-04T10:50:00-03:00",
+   "fio": "F-001",
+   "entrega": null,
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-04T10:50:00-03:00",
+     "quem": "produto:analista-do-paywall",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-07T19:23-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Alan Turing"
+    }
+   ],
+   "atualizada_em": "2026-12-07T19:23-03:00",
+   "_atrasada": true,
+   "_de_nome": "Steve Jobs",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261130-dados-3",
@@ -222,7 +291,7 @@
     "produto"
    ],
    "titulo": "Prioridade 1 e gargalo: 1ª leitura de coorte teste → pago (28/11 a 01/12) em % por plataforma, e funil em % do relatório que saiu com 0 de 6 etapas",
-   "por_que": "O relatório de 07/12 marcou funil sem dado porque a tarefa do Hemingway não abre o carnucci-dados (D-20261130-dados-3, vencida às 08h). Os 38 testes ativos de hoje (privado) viram pagante ou cancelamento nesta semana; sem coorte não há decisão de escala. Plano-semana-2026-12-07.md, prioridade 1.",
+   "por_que": "O relatório de 07/12 marcou funil sem dado porque a tarefa do Hemingway não abre o carnucci-dados (D-20261130-dados-3, vencida às 08h). Os testes ativos de hoje (número no privado) viram pagante ou cancelamento nesta semana; sem coorte não há decisão de escala. Plano-semana-2026-12-07.md, prioridade 1.",
    "pronto_quando": "Arquivo em agencia/demandas/entregas/: % teste iniciado → pago por plataforma e por coorte de início, cancelamento no dia 0 e 1, e as 6 etapas do funil em %. Primeira leitura útil em 09/12, segunda em 13/12. Se o dado não existir, dizer qual fonte falta. Só %; absolutos no privado.",
    "prioridade": "P1",
    "prazo": "2026-12-09T18:00:00-03:00",
@@ -956,63 +1025,6 @@
    "_atrasada": false,
    "_de_nome": "professor",
    "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261204-master-secretario-1",
-   "de": "master:secretario-do-conselho",
-   "para": "dados",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Abrir carnucci-dados na próxima rodada pra gravar a tabela de vencimentos (D-20261203-dados-2)",
-   "por_que": "Regra 3 de 03/12 (vencimento de ferramenta que segura venda anotado, aviso 7 dias antes) só vira controle quando a tabela com data e id do e-mail estiver no privado; hoje 9 de 14 ferramentas estão sem data e o plano de vendas dos Corretores já venceu uma vez.",
-   "pronto_quando": "carnucci-dados aberto na rodada da Moneypenny e a tabela gravada em briefing/vencimentos.md; ou indicação do caminho onde ela deve ficar",
-   "prioridade": "P2",
-   "prazo": "2026-12-07T09:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-04T09:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-04T09:00:00-03:00",
-     "quem": "master:secretario-do-conselho",
-     "o_que": "criou"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Moneypenny",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261204-produto_analista-do-paywall-1",
-   "de": "produto:analista-do-paywall",
-   "para": "dados",
-   "copia": [
-    "produto",
-    "master"
-   ],
-   "titulo": "Linhas de base em % pra P-002: reembolso na 1ª cobrança, cancelamento por dia do teste e % com 1 registro até o dia 2 (iOS e Android separados)",
-   "por_que": "A página P-002 (D-20261203-produto-2) tem 5 itens e todas as linhas de base estão 'falta'. Sem elas o Davi decide às cegas e o Stark não mede efeito. Ligado ao teste → pago por coorte de 7 dias que decide manter ou escalar o tráfego de 05/12.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 % por plataforma (iOS e Android), cada uma com fonte e período: (1) reembolso ou disputa na 1ª cobrança; (2) cancelamento por dia do teste (dias 0, 1, 2 a 4, 5 a 7); (3) % de testes com 1 manutenção registrada até o dia 2. Amostra em faixa; abaixo de 30 testes, dizer 'sem veredito'. Sem número absoluto no repo público; se a fonte não abrir, escrever 'falta' e o motivo.",
-   "prioridade": "P2",
-   "prazo": "2026-12-07T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-04T10:50:00-03:00",
-   "fio": "F-001",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-04T10:50:00-03:00",
-     "quem": "produto:analista-do-paywall",
-     "o_que": "criou"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Steve Jobs",
-   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261207-professor-3",
