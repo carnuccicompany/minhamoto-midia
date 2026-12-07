@@ -10,3 +10,4 @@ Data · decisões novas · resoluções
 - 02/12/2026 · 3 novas · 2026-12-029, 030, 031 (029 junta a opção tributária de 2027, a contabilidade pedida pelo Léo e a 028; 030 vem da lacuna da CG 125 apontada pela Moneypenny, dados já pedidos ao Stark em D-20261202-master-1; 031: aviso no WhatsApp parado, número não registrado na Meta)
 - 03/12/2026 · 2 novas · 2026-12-032, 033
 - 04/12/2026 · 1 nova · 2026-12-036 (carência de cobrança nas lojas antes da 1ª cobrança do teste; 016, 017, 019, 027 e 032 atualizadas com as decisões do Léo de 03/12 e a caixa de 04/12; DECISÕES 1 e 2 do Conselho de 03/12 já respondidas pelo Léo em decisoes.md, não viraram resolução)
+- 07/12/2026 · 2 novas · 2026-12-039, 040 (039 veio do Plano da semana de hoje e ainda não tinha ido aos sócios; 040: declaração de trader no Google Play até 01/02/2027, D-20261207-professor-2; Apple 12/01 segue na 023; D-20261204-professor-1 junta à 032; D-20261207-professor-1 e D-20261204-leo-1 juntam à 029)
