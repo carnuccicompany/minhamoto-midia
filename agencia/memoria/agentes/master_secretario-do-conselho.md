@@ -141,3 +141,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - aprendi: e-mail da Apple só diz a versão no corpo HTML; ler em formato completo antes de registrar. TestFlight da 1.0.6 é rotina do Davi, não sobe.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); rascunho do Mapa Visual de 25/11 com 11 dias sem envio.
 
+
+## 2026-12-07 07:55
+- fiz: resumo da caixa de 07/12; 26 conversas em 24h, 14 assuntos novos, todos pedidos de modelo pro Stark (17 e-mails, 14 pessoas), 14 rascunhos prontos. 1 item baixado (recarga de 06/12: o Léo pagou uma recarga nova menor às 5h de 07/12). Correspondência atualizada no repositório privado. 2 extras (CG 125 carburada com 7 pedidos numa noite e dados prontos desde 02/12; salto de volume dos pedidos + lacuna NXR 150 Bros).
+- aprendi: mesmo cliente manda o formulário 2 ou 3 vezes seguidas; respondo só a última mensagem e conto uma pessoa. Recarga paga da dLocal pode ser uma nova (o Pix sai antes do e-mail do pedido), não a que estava aberta.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); CG 125 carburada depende do OK do Davi (D-20261202-master-1).
