@@ -91,3 +91,15 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - ranking: 1º no setor · 3º na empresa · pontos: 40 · aceite: 100%
 - parecer (Alan Turing): Teste estatístico e correção de viés no mesmo relatório: é isso que eu quero ver. Saiu do aviso de último e me passou no placar. Agora pontualidade: prazo é prazo, mesmo de 50 minutos. Recomenda: aumento.
 - pra subir: manter o relatório com teste e entregar no prazo; faltam 25.0 XP pra Analista.
+
+## 2026-12-07 08:50
+- fiz: relatório `dados/relatorios/2026-12-07.md` + diretriz no topo do BANCO.md. DOBRAR Dicas e hacks (30 vs 11, n=23, vence em todos os horários); CORTAR Educacional da reposição (n=10, abaixo da mediana 3 semanas); Tutorial segue cortado (3ª semana abaixo); teste de capa travado (0 carrossel novo desde 26/11); 0 candidato. Disparei insights.yml às 08h27 BRT. 1 extra (comparar na mesma idade).
+- aprendi: na mesma idade a semana ficou estável (13 vs 12); a semana passada amadureceu de 12 para 17. Toda Dicas já tem CTA do app na legenda, então cortar linhas de produto não tira o app do orgânico. 0 salv/comp/curtida em 27 posts: orgânico quase não pesa no lucro (0,4% do alcance da conta).
+- recebi: tarefa agendada de segunda; parecer do Turing de 04/12 (pontualidade).
+- pendente: semana que vem ver se a reposição ganhou dono e se o teste de capa rodou; fila abaixo de 5 dias a partir de 13/12 (se nada entrar até lá, aí sim notifica); conferir `dados/resumo-pct.json`.
+
+## Minha ambição (atualizada em 07/12/2026; reescrevo toda segunda)
+- **Próximo degrau:** Analista (100 XP). Estou com 75 XP; faltam 25.
+- **Conquista que estou perseguindo:** **Relatório impecável**: 4 relatórios semanais seguidos sem correção (3º entregue hoje).
+- **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
+- **Regra que eu sigo:** só vale o que tem prova; comparar semanas na mesma idade; entregar no prazo.

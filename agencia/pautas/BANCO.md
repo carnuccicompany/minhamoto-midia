@@ -4,12 +4,12 @@
 > Formato: `- [ ] {LINHA} | {gancho} | ângulo: {diferencial} | prova no app: {tela, se linha produto}`
 
 ## Diretrizes da semana
-**30/11/2026 · Analista (relatório `dados/relatorios/2026-11-30.md`)** · substitui a de 23/11
-- DOBRAR: **Dicas e hacks (1 e 2)**. Mediana de 26,5 de alcance por post contra 11 do resto (14 posts, acima da mediana nas duas semanas, nos dois estilos). Reposição começa por essa linha, mantendo os dois estilos.
-- CORTAR: **Davi · Tutorial do app, só da reposição** (11 posts, mediana 9, abaixo da mediana nas duas semanas, zero salvamento). Não gerar pauta nova dessa linha. Os 19 prontos seguem na fila (sem eles a fila cai abaixo do mínimo). Volta se passar da mediana 2 semanas.
-- Em observação: Educacional (7 posts, mediana 8). Com mais 1 post abaixo da mediana, entra no corte.
-- TESTAR (segue): capa com pergunta contra capa com afirmação, só em Dicas e hacks. Dos 14 títulos publicados, nenhum foi feito como capa-pergunta (só "Quantos km por litro" lembra pergunta). Nas próximas Dicas, alternar os dois tipos. Única variável: a capa. Métrica: alcance por post.
-- Prioridade de reposição: Dicas e hacks, depois Curtos AIDA (resta 1, é a venda direta). Fila: 68 restantes, ~17 dias (até ~16/12); cruza o mínimo de 56 por volta de 03/12.
+**07/12/2026 · Analista (relatório `dados/relatorios/2026-12-07.md`)** · substitui a de 30/11
+- DOBRAR: **Dicas e hacks (1 e 2)**. Mediana de 30 de alcance por post contra 11 do resto (23 posts, p < 0,001), acima da mediana nas 3 semanas e em todos os horários. Toda reposição começa por essa linha, nos dois estilos (restam 17 na fila).
+- CORTAR (novo): **Educacional, da reposição** (10 posts, mediana 9,5, abaixo da mediana nas 3 semanas). Não gerar pauta nova; as pautas Educacional abaixo ficam paradas. Volta se 2 posts novos passarem da mediana.
+- CORTAR (mantido): **Davi · Tutorial do app, da reposição** (19 posts, mediana 11, abaixo 3 semanas). Os 11 prontos seguem na fila (sem eles a fila cai para ~7 dias).
+- TESTAR (segue, travado sem reposição): capa com pergunta contra capa com afirmação, só em Dicas e hacks. Nas próximas Dicas, alternar os dois tipos. Única variável: a capa. Métrica: alcance por post.
+- O app continua no orgânico: toda Dicas termina com "Baixe agora o MinhaMoto". Fila: 41 restantes, último post em 17/12; nenhum carrossel novo entrou na semana (reposição sem dono, ponta 10 do CEREBRO).
 
 ## Pautas prontas
 
