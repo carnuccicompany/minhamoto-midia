@@ -168,3 +168,14 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - **Conquista:** Nota subiu: 1★ de entrada respondido em 24 h.
 - **Item:** Creed Aventus.
 - **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".
+
+## 2026-12-07 · Relatório semanal das lojas
+- fiz: agencia/lojas/relatorio-2026-12-07.md. Sem demanda nova (nenhum bug nem pagamento novo na semana).
+- aprendi: Play 3,93 no Console (dado até 04/12, estável desde 01/12; era 3,8). App Store 4,6 na janela (4 de 5 são 5★, 1 é 3★). Só 1 comentário novo na semana (5★ Play, 30/11, 1.0.4). 1★ 9cf8bcc9 saiu da janela do Play em 06/12 sem OK (só pelo Console). 3★ iOS há 9 dias sem OK. Lojas públicas seguem sem abrir (curl sem resposta). Prazos: IARC 11/12 (Davi), pagamento do comerciante no Play 24/12 (Léo), Apple 12/01/2027, trader 01/02/2027.
+- pendente: OK do Léo no 3★ iOS e no 1★ do Play (Console); IARC; página iOS pausada (sem link 50/50); D-20261203-lojas-1 devolvida, reescrever só com o que está no git.
+
+## Minha ambição (atualizada em 07/12/2026)
+- **Próximo degrau:** Diretor do Mês (conferir entregas em até 24 h, sair do último do setor).
+- **Conquista:** Nota subiu: Play +0,13 em uma semana, ainda sem base de 30 dias nem histórico próprio.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".

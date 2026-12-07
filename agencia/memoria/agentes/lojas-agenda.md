@@ -78,3 +78,9 @@
 - Novas: D-20261205-lojas-1 (Stark, contato na tela de login, P3 12/12). Entregues: D-20261203-produto-3 e -5.
 - Calendário: 06/12 o 1★ 9cf8bcc9 deve sair da janela do Play (cobrar o OK do Léo hoje); conferir contato de suporte nas fichas quando o Davi abrir os consoles; IARC 11/12; Apple descritores 12/01/2027.
 - Mato em 10/12 a hipótese "1★ virou 5★" se não for a mesma pessoa (D-20261203-lojas-1).
+
+## Atualização 07/12 (relatório semanal)
+- Nota Play 3,93 (meta 4,7+), App Store 4,6 na janela. Sem bug novo na semana.
+- Página iOS personalizada pausada (sem link dividido 50/50); ASO sem texto vivo da ficha, nada pra OK do Léo; prints variação A precisam de tela da build publicada (1.0.5 iOS).
+- Calendário: IARC 11/12 (Davi); D-20261205-lojas-1 vence 12/12 (Stark); pagamento do comerciante no Play 24/12 (Léo); Apple 12/01/2027; trader 01/02/2027.
+- Pendências do Léo: OK do 3★ iOS (9 dias) e do 1★ do Play pelo Console.
