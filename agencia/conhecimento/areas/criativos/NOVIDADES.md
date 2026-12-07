@@ -1,6 +1,19 @@
 # Criativos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 02/12/2026. Pesquisado em 24/11, 25/11 e 02/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 07/12/2026. Pesquisado em 24/11, 25/11, 02/12 e 07/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 07/12/2026 (professor-chefe)
+> Janela 02/12 a 07/12: **nenhuma mudança oficial nova** em formato, especificação ou ferramenta de IA de criativo de anúncio na Meta ou no TikTok. Os dois itens abaixo são fiscalização e política (orgânico do Instagram e regulador europeu). Não abriram neste ambiente: about.fb.com/news, mudanças fora de ciclo 2026 da Marketing API, creators.instagram.com, help.instagram.com, facebook.com/business/help. Abriram: newsroom do TikTok (04/12 só retrospectiva), blog ads.tiktok.com, Geekout (última 27/11), Social Media Today, PPC Land, WERSM. Pista sem data e sem oficial, fora: anúncio de 5 s depois de Reels orgânico com mais de 60 s (eMarketer).
+
+### 02/12/2026 · Instagram aperta o rótulo de IA: conteúdo realista feito com IA e sem rótulo sai das recomendações; selo novo "Captured by Camera" [confirmar no oficial]
+- Quem não marcar imagem ou vídeo realista feito com IA perde a recomendação até rotular ou pedir revisão (o Instagram admite erro do sistema). Instagram e Edits avisam antes de publicar quando o arquivo tem sinal de IA. Não diz se vale pro pago.
+- **O que muda pra nós:** reforça "takes reais da Ana Paula, nunca IA". Risco novo de alcance no orgânico: B-roll de IA ou "melhoria automática" sem rótulo pode tirar o post das recomendações. Se alguma peça usar IA (só B-roll genérico, nunca o rosto dela), vai rotulada.
+- Fonte: https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/ (02/12) · https://wersm.com/instagram-tightens-enforcement-of-ai-content-labels/ (04/12) · oficiais citados, não abertos: https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content · https://help.instagram.com/1609515487247407
+
+### 03/12/2026 · Comissão Europeia: conclusão preliminar de que a Meta descumpriu a DSA por não proteger usuários de anúncios-golpe [confirmar no oficial]
+- Preliminar, sem multa ainda (teto 6% do faturamento mundial). Exemplos de medida: verificação de anunciante, detecção de golpe mais forte, mais revisão humana. Meta própria da Meta: 90% da receita de anúncios com anunciante verificado até o fim de 2026.
+- **O que muda pra nós:** nada formal no Brasil. Tendência de revisão mais dura e mais pedido de verificação; infoproduto barato com frase de promessa é o tipo que o filtro de golpe olha. Manter a régua de promessa (sem renda, "Garantia de 30 dias" sem "reembolso", preço igual ao da página) e ter a verificação da conta da Ana Paula completa (conferência só de leitura, pelo Escobar).
+- Fonte: https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/ · oficial citado, não aberto: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670
 
 ## Rodada de 02/12/2026 (professor-chefe)
 > Janela 25/11 a 02/12: **nenhuma mudança oficial nova** em formato, especificação, política de criativo ou IA de anúncio na Meta, TikTok ou Instagram (newsroom da Meta, mudanças fora de ciclo da Marketing API (última 22/10), newsroom e blog do TikTok, agregadores). developer.apple.com/news não abriu neste ambiente.

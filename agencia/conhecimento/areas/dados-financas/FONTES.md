@@ -21,3 +21,10 @@
 - Receita Federal, reforma tributária do consumo (manuais e comunicados): https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo
 - InvestNews e Jornal Contábil (cobertura da Receita sobre CBS; conferir no oficial): https://investnews.com.br/ · https://jornalcontabil.com.br/
 - Obs. (30/11): o State of Subscription Apps 2026 não abriu aqui (permissão); não citar benchmark dele de memória.
+
+## Acrescentadas em 07/12/2026 (professor-chefe)
+- Eightx (CFO de DTC), MER de equilíbrio = 1 ÷ margem de contribuição; MER blended x ROAS da plataforma (11/07/2026): https://eightx.co/blog/blended-roas-vs-breakeven-mer
+- Common Thread Collective, MER e margem de contribuição como régua diária: https://commonthreadco.com/blogs/coachs-corner/marketing-efficiency-rating-mer-ecommerce · https://commonthreadco.com/blogs/coachs-corner/the-complete-guide-to-ecommerce-contribution-margin
+- Senado Notícias, pauta da CAE (alíquota da CBS): https://www12.senado.leg.br/noticias/
+- Receita Federal, notícias (dez/2026, regulamento CBS/IBS): https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro
+- Pista: HeroSpark, taxas e prazos das plataformas de infoproduto (jul/2026): https://herospark.com/guias/taxas-e-margem

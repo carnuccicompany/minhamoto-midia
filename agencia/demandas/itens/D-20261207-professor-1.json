@@ -1,0 +1,26 @@
+{
+  "id": "D-20261207-professor-1",
+  "de": "professor",
+  "para": "dados",
+  "copia": [
+    "master",
+    "juridico"
+  ],
+  "titulo": "Lucro dos Corretores sem leitura desde 29/11: régua de contingência (MER Kavoo ÷ Meta com tributo) + 2 conferências com prazo (multiplicador do tributo da Meta; opção do Simples pela apuração regular de IBS/CBS até 20/12)",
+  "por_que": "Protocolo Recuperação Financeira: a UTMify está parada desde 29/11 (resolução 038) e o lucro diário dos Corretores está sem leitura há 8 dias; a Meta superestima venda (~1,4x). Contingência que não depende de atribuição: MER = receita aprovada da Kavoo ÷ (gasto Meta × multiplicador do tributo), contra o MER de equilíbrio = 1 ÷ margem de contribuição % (aula dados-financas/aulas/2026-12-07-lucro-diario-e-roas-de-equilibrio.md). Dependência: o PLANO-1000 diz que a planilha da Kavoo está vazia desde 24/11 (status.json marca kavoo 'ok'): sem Kavoo, nem a contingência funciona. Tributo: o multiplicador real pode ser ~1,138 e não 1,1215 (sea-ads, NOVIDADES 07/12), ~1,7 ponto no CPA de equilíbrio. Prazo legal: a Resolução CGSN 194/2026 permite cancelar a opção do Simples pela apuração regular de IBS/CBS só até 20/12/2026; a Carnucci é do Simples (D-20261204-leo-1) e a D-20261130-professor-2 (perguntas ao contador) segue bloqueada.",
+  "pronto_quando": "Entrega em agencia/demandas/entregas/ com: (1) a régua de contingência pronta no privado (carnucci-dados/desempenho/NOTAS.md): MER do dia e de 7 dias contra o equilíbrio, com as fórmulas e as fontes, e no público só razões; se a Kavoo estiver vazia, dizer 'sem dado + quem libera'; (2) pergunta sim/não pronta ao Léo: 'Adotar o MER Kavoo÷Meta como régua de lucro enquanto a UTMify estiver parada, e só escalar criativo pela compra da Meta corrigida com OK escrito seu?'; (3) a pergunta do Simples (opção pela apuração regular de IBS/CBS em 2027? cancelar até 20/12?) acrescentada à D-20261130-professor-2, que passa a P1 com prazo 15/12; (4) pedido a quem tem acesso à fatura da conta da Ana Paula: total cobrado ÷ gasto do Gerenciador. Nada de mexer em campanha ou dinheiro; precisando do Léo/Davi, bloqueada com bloqueio 'lider'.",
+  "prioridade": "P1",
+  "prazo": "2026-12-08T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T12:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T12:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 07/12)"
+    }
+  ]
+}

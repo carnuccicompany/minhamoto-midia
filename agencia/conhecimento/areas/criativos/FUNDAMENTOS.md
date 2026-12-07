@@ -45,10 +45,11 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Regras de marca 
 - Lê o radar de tendências e as NOVIDADES das plataformas.
 
 ---
-## Índice da biblioteca completa (atualizado em 02/12/2026)
+## Índice da biblioteca completa (atualizado em 07/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
 |---|---|---|
 | 2026-11-25 | `aulas/2026-11-25-retencao-de-video-hook-e-hold-rate.md` | Retenção de vídeo de anúncio: taxa de gancho, retenção e iteração de ganchos |
 | 2026-12-02 | `aulas/2026-12-02-criativo-modular-direcao-de-gravacao-da-expert.md` | Criativo modular com a expert: roteiro e direção de gravação em blocos (gancho × corpo × CTA), códigos G/B/C e leitura por parte |
+| 2026-12-07 | `aulas/2026-12-07-fadiga-e-refresh-de-criativo-vencedor.md` | Fadiga e refresh do vencedor: fadiga por vídeo contra o próprio passado, por que a frequência engana, cópia nova não herda veredito, publicação existente (ID do post), escada de refresh, teste justo de novatos e cadência |

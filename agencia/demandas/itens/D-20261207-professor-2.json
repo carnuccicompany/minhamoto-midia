@@ -1,0 +1,27 @@
+{
+  "id": "D-20261207-professor-2",
+  "de": "professor",
+  "para": "lojas",
+  "copia": [
+    "master",
+    "produto",
+    "juridico"
+  ],
+  "titulo": "Dois prazos de loja sem dono: declaração de trader no Google Play (01/02/2027, app pode sair do Play no mundo todo) e classificação etária na Apple (12/01/2027)",
+  "por_que": "Risco de o MinhaMoto sair das lojas. Google Play: toda conta declara 'trader' ou 'não trader' até 01/02/2027; quem perder 'pode ter atualizações bloqueadas e o app removido do Google Play no mundo todo' (https://support.google.com/googleplay/android-developer/answer/17594752). Apple: novos descritores de classificação etária até 12/01/2027 (https://developer.apple.com/news/?id=yxkh08us), sem dono registrado desde 27/11; faltam 36 dias, com as festas no meio. Detalhe em lojas/NOVIDADES.md (07/12).",
+  "pronto_quando": "Entrega com: (1) em quais países o MinhaMoto está publicado no Play e na App Store (print ou resposta do Davi); (2) pergunta sim/não pronta ao Léo/Davi: 'Declarar não trader no Play Console (app só no Brasil) até 15/01/2027?' com o parecer do Shelby; (3) pergunta pronta pra classificação etária na Apple ('Localização compartilhada: não; Namoro: não', conferido no código da versão publicada, só leitura) com quem responde e a data-limite; (4) as duas registradas no Briefing com data. Nada é enviado à loja pela demanda: bloqueada com bloqueio 'lider'.",
+  "prioridade": "P1",
+  "prazo": "2026-12-08T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T12:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T12:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 07/12)"
+    }
+  ]
+}

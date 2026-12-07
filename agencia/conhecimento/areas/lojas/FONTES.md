@@ -29,3 +29,9 @@
 - TikTok Ads, CPP em promoção de app: https://ads.tiktok.com/help/article/about-ios-custom-product-pages?lang=en
 - Benchmark Apple Ads com CPP (MobileAction 2026): https://www.mobileaction.co/report/apple-ads-2026-benchmark-report/ad-variations-using-custom-product-pages/
 - Guia de CPP (AppTweak, 01/02/2026): https://www.apptweak.com/en/aso-blog/guide-to-custom-product-pages-cpp
+
+## Acrescentadas em 07/12/2026 (professor-chefe)
+- Apple, avaliações, notas e respostas (3 pedidos em 365 dias, nota por país, reset, quem responde): https://developer.apple.com/app-store/responding-to-reviews/
+- Google, API de respostas às avaliações (só últimos 7 dias, só avaliação com texto, cotas, resposta até 350 caracteres): https://developers.google.com/android-publisher/reply-to-reviews · relatórios mensais no Cloud Storage (`reviews_<pacote>_AAAAMM.csv`): https://support.google.com/googleplay/android-developer/answer/6135870
+- Google Play, declaração de trader (prazo 01/02/2027): https://support.google.com/googleplay/android-developer/answer/17594752?hl=en
+- Play Age Signals, notas de versão: https://developer.android.com/google/play/age-signals/release-notes

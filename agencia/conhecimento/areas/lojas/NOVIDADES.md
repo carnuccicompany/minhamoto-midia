@@ -1,6 +1,29 @@
 # Lojas: novidades (últimos 90 dias)
 
-Janela: 29/08/2026 a 27/11/2026. Pesquisado em 27/11/2026 (antes: 24/11). Mais novo em cima.
+Janela: 29/08/2026 a 07/12/2026. Pesquisado em 07/12/2026 (antes: 24/11 e 27/11). Mais novo em cima.
+
+## 07/12/2026 · Conferência de prazos (professor-chefe)
+- **Apple, classificação etária:** 12/01/2027, **faltam 36 dias**, segue **sem dono registrado** (demanda aberta hoje: D-20261207-professor-2). No Brasil, "Localização compartilhada" vira A16 e "Namoro" vira A18 (notas de versão do App Store Connect de 19/11). Fonte: https://developer.apple.com/news/?id=yxkh08us
+- **Google Play, declaração de trader:** **01/02/2027, faltam 56 dias** (item abaixo). Sem dono; entra na mesma demanda.
+- **Google Play, políticas de 27/01/2027:** faltam 51 dias; não afetam o app.
+- **ECA Digital:** página da ANPD alterada em 26/11, cronograma igual (Etapa III jan/2027); regulamento de fiscalização e guia de aferição de idade ainda não saíram.
+- **Apple, SDK do iOS 27 (ITMS-90725):** o texto oficial diz "a partir de abril de 2027", **sem dia**. Fonte: https://developer.apple.com/news?id=k1mtkt1k
+- Sem novidade de 27/11 a 07/12: Apple Developer News (só App Store Awards, 03/12); App Review Guidelines (última revisão 16/10/2026); página de prazos do Play. Páginas oficiais lidas por cópias de 05 a 07/12 (WebFetch direto bloqueado).
+
+## ~26/11–01/12/2026 · Google Play: todo desenvolvedor declara "trader" ou "não trader" até 01/02/2027 [data de publicação a confirmar no oficial]
+- Todas as contas ativas do Play Console declaram se são "trader" (comerciante pelas leis da UE/EEE e do Reino Unido), "seja onde for que os apps são distribuídos". Prazo pra conta existente: **01/02/2027**. Quem perder "pode ter atualizações bloqueadas e o app removido do Google Play no mundo todo". Contato de trader fica público a partir de 01/03/2027. Quem não distribui na UE/EEE nem no Reino Unido pode se declarar não trader.
+- **O que muda pra nós:** o Davi declara no Play Console antes de 01/02/2027. Antes, conferir em quais países o MinhaMoto está publicado: se só Brasil, a opção provável é "não trader"; se tiver UE/Reino Unido, tirar esses países ou declarar trader (contato público). Decisão de Léo/Davi com o Shelby. Demanda D-20261207-professor-2.
+- Fontes: https://support.google.com/googleplay/android-developer/answer/17594752?hl=en · secundária: https://www.androidheadlines.com/2026/11/google-play-force-developers-publish-home-addresses.html
+
+## 11/2026 · Google Play: biblioteca Play Age Signals 0.0.6
+- Método novo `getApplicableAgeFeatures()` diz se a partilha de idade é obrigatória pra aquele usuário (`MANDATORY_SHARING`) antes de pedir acesso; erro novo `DEVICE_NOT_SUPPORTED`. Dia exato não aparece.
+- **O que muda pra nós:** é a peça do Android pra decisão do ECA Digital (ler ou não o sinal de idade). Nada a fazer sem a decisão de Léo/Davi.
+- Fonte: https://developer.android.com/google/play/age-signals/release-notes?hl=pt
+
+## 29/10/2026 (faltava) · Google Play: anúncio de política de outubro
+- Além das regras de 27/01/2027 já registradas, cita "fevereiro/2027: prazo pra novos requisitos de qualidade do app (memória e otimização de código)" e lembretes de Age Signals e da declaração de trader.
+- **O que muda pra nós:** a conferir; a página de prazos não lista esse item de fevereiro.
+- Fonte: https://support.google.com/googleplay/android-developer/answer/18100766
 
 ## 27/11/2026 · Conferência de prazos de loja (professor-chefe)
 - **Apple, classificação etária (novos descritores):** prazo **12/01/2027 = 46 dias** a partir de hoje; passa a menos de 45 dias amanhã (28/11). **Sem dono registrado:** nenhuma demanda nem linha em decisoes.md (grep em demandas/, memoria/, diretoria/). O código do app (minhamotooficial, só leitura) não pede localização no Android nem no iOS: a resposta provável a "localização compartilhada" e "namoro" é **não**, mas quem responde no App Store Connect é Léo/Davi.

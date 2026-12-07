@@ -51,9 +51,10 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Número absoluto
 - Lê NOVIDADES (tributos, Pix, preços das plataformas).
 
 ---
-## Índice da biblioteca completa (atualizado em 25/11/2026)
+## Índice da biblioteca completa (atualizado em 07/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
 |---|---|---|
 | 30/11/2026 | `aulas/2026-11-30-ltv-e-payback-com-pouca-base.md` | LTV realizado x previsto, ARPPU por janela, payback por coorte, limites com base pequena |
+| 07/12/2026 | `aulas/2026-12-07-lucro-diario-e-roas-de-equilibrio.md` | Lucro diário de infoproduto low ticket com atribuição imperfeita: margem de contribuição por venda, CPA/ROAS de equilíbrio com tributo da Meta, MER como contingência, conciliação Kavoo x UTMify x Meta, caixa x competência, painel de 7 números e alertas |

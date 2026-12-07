@@ -1,47 +1,45 @@
 # Lojas e clientes · NÚCLEO (ler em TODA tarefa)
 
-Para: Jeff Bezos e Ted Lasso. Reescrito em 27/11/2026 pelo professor-chefe (treino do rodízio). Curto de propósito: o resto está na biblioteca (índice no fim). Antes de propor, busque o tema: `grep -ril "<tema>" agencia/conhecimento/areas/lojas/`.
+Para: Jeff Bezos e Ted Lasso. Reescrito em 07/12/2026 pelo professor-chefe (treino do rodízio). Curto de propósito: o resto está na biblioteca (índice no fim). Antes de propor, busque o tema: `grep -ril "<tema>" agencia/conhecimento/areas/lojas/`.
 
 ## 1. Correções do Léo (nunca repetir)
-- App MinhaMoto **TEM teste de 7 dias com cartão** (Léo, 30/11; ~~sem teste grátis, 20/11~~). Em loja, anúncio, print ou resposta de avaliação, "grátis", "teste" e "X dias" só com OK do Léo (pergunta em D-20261130-trafego-2); até lá, nem afirmar nem negar.
-- Preço: pode "R$19,90", nunca "por mês"; imagens e vídeos dentro da App Store **sem preço** (Apple 2.3.14) (24/11). Nunca "vitalício". Sem Black Friday (19/11).
-- **Anúncio → landing → loja** (26/11): a loja é a última etapa; a promessa do anúncio tem que estar na página.
-- Nada vai à loja, gasta dinheiro ou mexe no app sem OK do Léo/Davi. Resposta de 1 a 3★ só com OK do Léo; 4–5★ o Ted responde pelo guia. Avaliações rodam 1x/dia (25/11).
-- Não perguntar de novo: Kavoo + UTMify; garantia de 30 dias; meta em degraus e custo máximo por assinante no privado (23/11). O que está em página pública não vira pergunta (22/11).
-- Repositório público: nada de R$ da empresa, número absoluto de assinantes/avaliações, chave, e-mail ou nome de cliente. Vazamento de chave é prioridade máxima (23/11).
+- App MinhaMoto **TEM teste de 7 dias com cartão** (30/11). Em loja, print ou resposta de avaliação, "grátis", "teste" e "X dias" só com OK do Léo (anúncio: só UM criativo, 03/12).
+- Preço: "R$19,90", nunca "por mês"; imagens e vídeos na App Store **sem preço** (Apple 2.3.14). Nunca "vitalício". Sem Black Friday.
+- **Anúncio → landing → loja** (26/11): a promessa do anúncio tem que estar na página.
+- Nada vai à loja, gasta dinheiro ou mexe no app sem OK do Léo/Davi. Resposta de 1 a 3★ só com OK do Léo; 4–5★ o Ted responde pelo guia. Avaliações 1x/dia.
+- Não perguntar de novo o que já foi respondido (Kavoo + UTMify; garantia de 30 dias; teto no privado).
+- Repositório público: nada de R$ da empresa, número absoluto de assinantes/avaliações, chave, e-mail ou nome de cliente.
 
 ## 2. As regras que mais mexem em venda
-1. **Promessa contínua:** o que o anúncio promete aparece no print 1 da página (padrão ou personalizada), com tela real da **versão publicada** (não do `main`).
-2. **Só prometer o que todos recebem:** nada de "seu modelo" até o Davi confirmar a cobertura (troca: "Plano de revisão por km e tempo").
-3. **3 primeiros prints com legenda de benefício** (até 6 palavras), testados pelo PPO (Apple) e pelo experimento de gráficos (Play); barra +10% relativo visita→download, com linha de base.
-4. **Nota:** pedido de avaliação só depois de vitória ("Registrar serviço"), nunca depois de erro; 1★ respondido rápido (com OK do Léo). Nota só se prova com histórico guardado + nota oficial do Console.
-5. **Régua é assinante pago**, não download. Base pequena: "1 de 3", nunca "33%".
+1. **Promessa contínua:** o que o anúncio promete aparece no print 1, com tela real da **versão publicada** (1.0.5 no iOS desde 05/12), não do `main`.
+2. **Só prometer o que todos recebem** ("Plano de revisão por km e tempo", nunca "seu modelo" sem o Davi confirmar).
+3. **3 primeiros prints com legenda de benefício** (até 6 palavras), testados pelo PPO/experimento do Play; barra +10% visita→download.
+4. **Nota (aula 07/12):** pedido só pela API oficial (Apple `requestReview`, 3x em 365 dias; Google In-App Review), logo depois de "Registrar serviço" concluído; nunca no 1º uso, onboarding, paywall ou depois de erro; proibido perguntar "gostou?" antes, dar prêmio ou botão que chama a API. Plugin `@capacitor-community/in-app-review`, só com OK do Davi.
+5. **Responder sobe nota:** o Google mede +0,7★ em média na avaliação negativa respondida. Prazos: 4–5★ em 48 h (Ted); 1–3★ rascunho em 24 h e pedido ao Léo pelo QG no mesmo dia, com data-limite; meta 72 h publicada. Nunca pedir nota maior; até 350 caracteres.
+6. **Relógio do Play:** a API mostra só 7 dias (oficial). 1–3★ com 4 dias sem OK = aviso "sai da janela em 3 dias". Fora da janela ainda se responde pelo Console (Léo/Davi).
+7. **1★ de bug vira demanda pro Stark no mesmo dia**; quando a correção sair, editar a resposta ("a versão X corrige") com OK do Léo.
+8. **Histórico é nosso:** API diária + relatório mensal do Play (`reviews_*.csv` no Cloud Storage) + `customerReviews` da Apple, no carnucci-dados. Nota se prova com histórico + nota oficial do Brasil no Console. Sem reset de nota na Apple com base pequena.
+9. **Régua é assinante pago**, não download. Base pequena: "1 de 3".
+10. **CPP (aula 27/11):** uma página por ângulo, no máximo 2 no começo; print 1 = promessa; não é teste A/B.
 
-## 3. Lições recentes da casa (detalhe e prova em LICOES.md)
-- 27/11: pergunta ao Léo com prazo vai pelo QG no mesmo dia, com a data-limite (o 1★ ec124592 espera OK desde 20/11).
-- 26/11: prova que depende de horário se agenda antes de sair da rodada.
-- 24/11: coleta boa = `status` ok **e** idade ≤ 48 h (o script regrava o arquivo mesmo com erro).
-- 24/11: a API do Play só mostra os últimos dias (provável ~7); guardar histórico.
-- 24/11: ficha/página personalizada só quando o canal que manda tráfego existe.
-- 23/11: fonte que não abriu = "a conferir" com link, nunca fato.
+## 3. Prazos e novidades (detalhe em NOVIDADES.md)
+- **🚨 Apple, classificação etária: 12/01/2027 (36 dias em 07/12), sem dono.** Brasil: "Localização compartilhada" A16, "Namoro" A18. Resposta provável "não"; quem responde é Léo/Davi (D-20261207-professor-2).
+- **🚨 Google Play, declaração de trader: 01/02/2027.** Sem ela, atualização bloqueada e app removido no mundo todo. Conferir países; se só Brasil, provável "não trader" (D-20261207-professor-2).
+- Play, políticas de 27/01/2027: não nos afetam. Fev/2027: requisitos de qualidade do app (a conferir).
+- ECA Digital: fiscalização jan/2027; Play Age Signals 0.0.6 é a peça do Android se Léo/Davi decidirem ler o sinal de idade.
+- Apple, SDK do iOS 27: "a partir de abril de 2027", sem dia.
+- Verificação de desenvolvedor Android (Brasil, 30/09/2026): conferir na Home do Play Console.
 
-## 4. Novidades que mudam o trabalho (detalhe em NOVIDADES.md)
-- **Prazo Apple 12/01/2027** (classificação etária, novos descritores): 46 dias em 27/11, **sem dono registrado**. Resposta provável "não" (o app não pede localização), mas quem responde é Léo/Davi.
-- **30/09/2026 · Verificação de desenvolvedor Android no Brasil:** app não registrado pode sair do Play. Davi confere na Home do Play Console.
-- **ECA Digital:** fiscalização da ANPD a partir de jan/2027; decidir se o app lê o sinal de idade da loja.
-- 29/09 Play e 04/11 Apple: mensagem/oferta de retenção no cancelamento (proposta pro Stark; desconto só com OK do Léo).
-- 16/10 Apple 2.3.14 (sem preço nos assets) e 2.5.19 (nada escondido na versão pública).
-- Target SDK: o `main` já está em 36; confirmar a build publicada.
+## 4. Lições recentes da casa (detalhe e prova em LICOES.md)
+- 07/12: prazo de loja tem dono e data no Briefing no mesmo dia em que aparece.
+- 06/12: o 1★ do Play ("não conecta após o login") saiu da janela sem resposta (reincidência de 27/11): relógio de janela + resposta pelo Console.
+- 05/12: dado de avaliação sem arquivo/commit volta (D-20261203-lojas-1); o que não está commitado não existe.
+- 05/12: reclamação repetida vira proposta com a tela onde o cliente trava (e-mail de suporte no login, D-20261205-lojas-1).
+- 03/12: texto de suporte conferido no código da versão publicada (aceita).
+- 24/11: coleta boa = `status` ok **e** idade ≤ 48 h.
 
-## 5. Regras da aula nova (CPP e fichas personalizadas)
-1. **Uma página por ângulo de anúncio**, no máximo 2 no começo; nunca uma por criativo. Ligar pelo OneLink da landing (`af_ios_store_cpp=<ppid>`), sem mexer na campanha.
-2. **Print 1 da página = promessa do anúncio** em até 6 palavras; prints e vídeos sem preço, "grátis", "teste", "X dias", "vitalício" ou "promoção"; por cautela, sem preço também no texto promocional.
-3. **CPP não é teste A/B:** pra saber se vence, dividir o link da landing (metade CPP, metade padrão) ou usar o PPO. Ler no App Analytics (depois de 5 primeiros downloads) e decidir por custo por assinante.
-4. **Android depois:** ficha personalizada do Play (`&listing=`) só com campanha Android com verba.
-5. **Toda página passa pela revisão da Apple** (sem precisar de versão nova) e é enviada por Léo/Davi; o setor entrega o pacote pronto e o parecer de regra.
-
-## 6. Índice da biblioteca
-- `FUNDAMENTOS.md`: §1 funil da loja · §2 ASO · §3 avaliações e respostas · §4 regras da Apple · §5 regras do Google Play · §6 voz do cliente · §7 rotina sênior · índice de aulas.
-- `aulas/2026-11-27-paginas-de-produto-personalizadas.md`: CPP (até 70) e fichas do Play (até 50), limites, revisão, OneLink, números, erros, regras da casa.
-- `NOVIDADES.md` (com fonte e data) · `LICOES.md` (acertos e erros, com prova) · `FONTES.md` (oficial primeiro).
-- Fora da pasta: `agencia/memoria/decisoes.md`, `agencia/DESIGN-MINHAMOTO.md`, `agencia/demandas/entregas/D-*lojas*`.
+## 5. Índice da biblioteca
+- `FUNDAMENTOS.md`: §1 funil · §2 ASO · §3 avaliações · §4 Apple · §5 Google Play · §6 voz do cliente · §7 rotina · índice de aulas.
+- `aulas/2026-11-27-paginas-de-produto-personalizadas.md`: CPP e fichas do Play, limites, OneLink, erros.
+- `aulas/2026-12-07-avaliacoes-que-viram-nota.md`: cálculo da nota, pedido no app, momento, respostas, 1★ de bug, histórico próprio, modelos por estrela.
+- `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: `agencia/memoria/decisoes.md`, `agencia/DESIGN-MINHAMOTO.md`, `agencia/demandas/entregas/D-*lojas*`.

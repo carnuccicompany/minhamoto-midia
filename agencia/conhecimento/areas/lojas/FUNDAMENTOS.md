@@ -47,9 +47,10 @@ Impressão na loja → visita à página → download → abertura → cadastro 
 - Confere mudanças de diretriz da Apple e do Google (NOVIDADES).
 
 ---
-## Índice da biblioteca completa (atualizado em 27/11/2026)
+## Índice da biblioteca completa (atualizado em 07/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
 |---|---|---|
 | 27/11/2026 | [`aulas/2026-11-27-paginas-de-produto-personalizadas.md`](aulas/2026-11-27-paginas-de-produto-personalizadas.md) | Páginas de produto personalizadas (Apple CPP, até 70) e fichas personalizadas do Play (até 50) pra tráfego pago: limites, revisão, ligação pelo OneLink, números de referência, erros, regras da casa |
+| 07/12/2026 | [`aulas/2026-12-07-avaliacoes-que-viram-nota.md`](aulas/2026-12-07-avaliacoes-que-viram-nota.md) | Avaliações que viram nota: cálculo da nota por loja, pedido dentro do app (requestReview e In-App Review, limites e proibições), momento certo, respostas que sobem a nota (+0,7★ em média, Google), 1★ de bug, histórico próprio (relatório mensal do Play, customerReviews da Apple) |

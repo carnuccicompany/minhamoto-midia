@@ -30,3 +30,9 @@
 - Kalungi, vídeo com fundador/expert em formato de entrevista (24/07/2026): https://www.kalungi.com/blog/founder-led-video-ad-strategy
 - MagicBrief, nomenclatura de anúncio pra análise por parte: https://magicbrief.com/post/naming-conventions-for-ad-creative-analysis
 - Geekout (Matt Navarra), agregador de novidades de Instagram/Threads (pista, confirmar no oficial): https://geekout.mattnavarra.com/
+
+## Acrescentadas em 07/12/2026 (professor-chefe)
+- Meta for Developers, webhook de fadiga de criativo (oficial: níveis LOW/MEDIUM/HIGH; sintoma CTR caindo com custo por ação subindo): https://developers.facebook.com/documentation/ads-commerce/marketing-api/ads-webhooks/creative-fatigue
+- Jon Loomer, fadiga ("Creative fatigue" ≈ custo 2× o passado do anúncio; "Creative limited") e por que a frequência engana (24/09/2025): https://www.jonloomer.com/creative-fatigue-meta-ads/ · https://pubcast.jonloomer.com/frequency-is-not-your-problem/
+- Segwise, por que criativo novo não bate o vencedor antigo (22/06/2026) e teste justo com cópia nova do vencedor como controle (02/12/2026): https://segwise.ai/blog/new-creatives-not-beating-old-winner · https://segwise.ai/blog/recover-stalled-mobile-game-acquisition-ads
+- Obs. (07/12): links da Motion (help.motionapp.com) agora redirecionam pra runneth.com, bloqueado aqui; conferir.

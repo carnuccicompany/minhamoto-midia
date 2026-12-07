@@ -3,6 +3,20 @@
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga. Mais novo em cima.
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 
+## Rodada de 07/12/2026 (professor-chefe) · lições de 01 a 07/12
+
+### Correções e decisões do Léo
+- **02/12 · Ranking de criativo e lucro sempre pela UTMify; a Meta superestima venda e serve só pra CPM/CTR/frequência.** **Prova:** decisoes.md 02/12 (revisão da estrutura Corretores).
+- **02/12 · Protocolo Recuperação Financeira:** lucro diário de 4 dígitos é a prioridade nº 1; todo relatório começa por "isso aproxima a gente da meta de lucro diário?". **Prova:** decisoes.md 02/12; carnucci-dados/metas/PLANO-1000.md.
+- **03/12 · Erro vira regra:** checkout caiu porque um plano de ferramenta venceu com o aviso sem ler. **Regra:** calendário de vencimentos das ferramentas que seguram venda, com aviso 7 dias antes. **Prova:** decisoes.md 03/12; D-20261203-dados-2 (bloqueada sem o privado).
+
+### Lições da equipe
+- **29/11 a 07/12 · Fonte da verdade parada sem régua reserva = lucro cego.** A UTMify parou em 29/11 (resolução 038) e o lucro dos Corretores ficou 8 dias sem leitura, enquanto a estrutura nova rodava. **Regra:** toda fonte da verdade tem uma régua de contingência escrita antes (para venda por anúncio: MER = Kavoo ÷ gasto Meta com tributo, contra 1 ÷ margem %); fonte parada há mais de 24 h é alerta no mesmo dia. **Prova:** CEREBRO.md 06/12; carnucci-dados/status.json (utmify "manual"); aula 2026-12-07; D-20261207-professor-1.
+- **07/12 · "ok" no status não prova que há dado.** O status.json marca a Kavoo "ok", mas o PLANO-1000 diz que a planilha está vazia desde 24/11. **Regra:** conferir o arquivo e a data da última linha antes de usar uma fonte como régua. **Prova:** carnucci-dados/status.json; metas/PLANO-1000.md.
+- **05/12 · Acerto: vigia avisa dia sem arquivo.** O dia 02/12 ficou sem insights sem ninguém ver; a D-20261203-dados-3 acrescentou `dias_sem_arquivo_7d` com alerta. **Regra:** buraco na série é alerta, não silêncio. **Prova:** demandas/itens/D-20261203-dados-3.json.
+- **04/12 · Devolução que pede estrutura se responde com a estrutura inteira** (linhas por plataforma, fonte e quem libera por célula), não com uma linha "sem dado". Conferência da equipe em até 24 h (o setor teve 3 conferências com mais de 48 h). **Prova:** memoria/agentes/dados.md (04/12, rodada e folha do Shelby).
+- **07/12 (treino) · Tributo da Meta pelo multiplicador da fatura.** O comunicado diz 12,15%, mas a cobrança pode sair ~13,8% sobre o gasto do Gerenciador (exemplo sea-ads). **Regra:** multiplicador = total cobrado ÷ gasto do Gerenciador; até conferir, usar o pior caso. **Prova:** NOVIDADES.md 07/12.
+
 ## Rodada de 30/11/2026 (primeiro treino completo do setor) · lições de 23 a 30/11
 
 ### Correções e decisões do Léo

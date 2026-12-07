@@ -1,0 +1,25 @@
+{
+  "id": "D-20261207-professor-3",
+  "de": "professor",
+  "para": "cria",
+  "copia": [
+    "trafego"
+  ],
+  "titulo": "Refresh do vencedor sem perder o histórico: AP-1 da ESCALA como publicação existente, teste justo do TESTE B e régua de fadiga por vídeo",
+  "por_que": "Versões antigas vendem (AP-4, AP-1 antigo, K2, DD10) e as cópias novas vão mal (AP-1 na ESCALA ~3x o custo médio, LC9 versão nova sem resultado); o TESTE B está ~3,7x acima, mas K7, K10 e K12 quase não gastaram, então não foram testados (CEREBRO 06/12, carnucci-dados/desempenho/CRIATIVOS.md). Cópia nova começa sem histórico e não herda o veredito; vencedor que se move vai como 'publicação existente' (ID do post). Aula criativos/aulas/2026-12-07-fadiga-e-refresh-de-criativo-vencedor.md.",
+  "pronto_quando": "Proposta em agencia/demandas/entregas/ com: (1) leitura de 7 dias pela UTMify (ou 'sem dado' enquanto parada) do AP-1 cópia x AP-1 antigo, separando o efeito verba; (2) se confirmar, pergunta sim/não ao Léo: 'trocar a cópia do AP-1 na ESCALA pelo post antigo (ID do post), numa mexida só junto com o resto da semana?'; (3) desenho de teste justo pros novatos sem gasto (verba parecida por peça, 7 dias, uma cópia nova do melhor vencedor como régua, critério escrito antes); (4) planilha de fadiga por vídeo (custo por compra 7 dias x 14–28 dias anteriores do mesmo vídeo, CTR, CPM). Só % no público. Nada vai ao ar sem o Léo.",
+  "prioridade": "P2",
+  "prazo": "2026-12-10T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T12:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T12:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 07/12)"
+    }
+  ]
+}

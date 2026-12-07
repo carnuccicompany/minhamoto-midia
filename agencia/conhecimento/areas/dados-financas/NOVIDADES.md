@@ -1,6 +1,36 @@
 # Dados e finanças: novidades (últimos 90 dias)
 
-Janela: 26/08/2026 a 30/11/2026. Pesquisado em 24/11/2026 e 30/11/2026 (nada novo de Pix ou Apple com data entre 25 e 30/11 nas fontes lidas). Mais novo em cima.
+Janela: 26/08/2026 a 07/12/2026. Pesquisado em 24/11, 30/11 e 07/12/2026. Em 07/12 não abriram: Apple Developer News, changelog da RevenueCat, PDF da Meta de 2025 (Apple e RevenueCat = "sem novidade confirmada"). Mais novo em cima.
+
+## 07/12/2026 · Google Ads fica 2,9% mais caro no Brasil em 2027; Meta ainda não publicou a regra de 2027 [confirmar no oficial]
+- Desde 01/01/2027 o Google cobra 2,9% de "ajuste local" sobre anúncio faturado no Brasil. A Meta repassa PIS/Cofins 9,25% + ISS 2,9% desde 01/01/2026 e não publicou o que muda com a CBS.
+- Pista: pela calculadora da sea-ads, R$1.000 de anúncio viram R$1.138,30 na cobrança (multiplicador ~1,138, não 1,1215). Conferir na fatura.
+- **O que muda pra nós:** a Carnucci é do Simples Nacional e não credita o tributo da Meta: ele inteiro é custo. Usar o multiplicador da fatura (total cobrado ÷ gasto do Gerenciador); até conferir, 1,138 (pior caso). Recalcular CPA e ROAS de equilíbrio na 1ª fatura de janeiro. Google não é usado hoje.
+- Fontes: Google (oficial citado, não aberto) https://support.google.com/google-ads/answer/18857390?hl=pt-BR · Agência Mestre (17/11) https://www.agenciamestre.com/trafego-pago/ajuste-local-google-ads/ · sea-ads (17/11) https://sea-ads.com.br/blog/impostos-anuncios-meta-google/ · Folha via Kiosk (07/12) https://kiosknews.app/article/995dd7dc0d3c9f2b
+
+## 04/12/2026 · Senado: alíquota de referência da CBS (11,3%) vai à CAE em 08/12; prazo 15/12
+- A CAE analisa em 08/12 o cálculo do TCU pra CBS de 2027: 11,3468%, arredondado pra 11,3% (AVS 1/2026, Acórdão TCU 2.933/2026). O Senado fixa a alíquota por resolução até 15/12. [confirmar no oficial] Se não votar até 22/12, os 11,3% valem provisoriamente em 01/01/2027; com redutor, CBS efetiva ~11,2% + 0,1% de IBS de teste.
+- **O que muda pra nós:** o ROAS de equilíbrio de janeiro só fecha depois de 15/12 e da conta do contador (o Simples tem regra própria).
+- Fontes: Senado Notícias (04/12) https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae · Mix Vale (02/12) https://www.mixvale.com.br/2026/12/02/senado-federal-define-ate-15-de-dezembro-aliquota-da-cbs-estimada-em-113-pelo-tcu-para-2027/
+
+## 02/12/2026 · Fazenda e CGIBS ajustam o regulamento da CBS e do IBS (Decreto 13.194 e Resolução CGIBS 23)
+- Muda quando a nota é obrigatória ou dispensada, substituição de nota com erro, pagamento antecipado, brinde e doação, regras setoriais. Não trata de prazo de recolhimento, NFS-e, serviço digital nem split payment.
+- **O que muda pra nós:** entra no pacote do contador (D-20261130-professor-2): nota de venda com pagamento antecipado e nota de bônus/brinde de order bump.
+- Fonte (oficial, Receita): https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria
+
+## 02 a 06/12/2026 · Split payment só no 2º semestre de 2027; 1º recolhimento da CBS em fevereiro segue sem lei [confirmar no oficial]
+- Split payment no 2º semestre de 2027, gradual, só entre empresas (vice-presidente do CGIBS). ADIn 8.053 no STF pede 2027 como ano de adaptação. Recolhimento em fevereiro segue só como anúncio da Receita (11/11), sem projeto citado.
+- **O que muda pra nós:** nada de split em janeiro (venda pra pessoa física). Contar com CBS em 01/01 e 1º pagamento em janeiro até sair lei dizendo o contrário.
+- Fontes: TV Sim (02/12) https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/02/reforma-tributaria-janeiro-sem-peca-principal · Contábeis https://www.contabeis.com.br/noticias/78723/split-payment-nao-comeca-em-janeiro-de-2027-entenda/ · Mix Vale (06/12) https://www.mixvale.com.br/2026/12/06/governo-propoe-adiar-pagamento-da-cbs-para-fevereiro-de-2027/
+
+## Prazo vigente · Simples Nacional: opção pela apuração regular de IBS/CBS pode ser cancelada até 20/12/2026 (Resolução CGSN 194/2026)
+- Janela de 03/11 a 20/12/2026. **O que muda pra nós:** o contador confirma se a Carnucci fez essa opção pra 2027 (se fez sem querer, cancelar só vai até 20/12) e dá o % do DAS em 2027. Vai na D-20261130-professor-2 (P1 a partir de hoje, ver D-20261207-professor-1).
+- Fonte (Prefeitura de SP, oficial): https://notadomilhao.sf.prefeitura.sp.gov.br/noticias/novos-prazos-para-opcao-pelo-simples-nacional-e-pela-forma-de-apuracao-do-ibs-e-da-cbs/
+
+## 26/11/2026 (faltava) · Fórum Pix: o que vem em 2027
+- BC anunciou pra 2027, sem data: melhorias no Pix Automático, devolução de Pix enviado por engano, indicador de fraude em tempo real, critérios mínimos de bloqueio cautelar. MED 2.0 é entrega de 2026. Pix parcelado não foi citado.
+- **O que muda pra nós:** sem ação; acompanhar a aprovação do Pix no painel.
+- Fonte (oficial): https://agenciagov.ebc.com.br/noticias/202611/forum-pix-projeta-avancos-para-2027
 
 ## 11/11/2026 · Reforma tributária: Receita mantém a CBS em 01/01/2027; 1º pagamento pode ir pra fevereiro (depende do Congresso)
 - Ministro da Fazenda (05/11) e secretário da Receita (11/11): CBS cobrada a partir de 01/01/2027, sem adiamento. Proposta: primeiro recolhimento em fevereiro (por estimativa), via lei complementar ainda não aprovada. Sem multa em 2027 pra erro de boa-fé sem omissão; split payment opcional em 2027; apuração assistida a partir de fev/2027. IBS teste 0,1% em 2027–2028. Alíquota de referência da CBS proposta pelo TCU: 11,3%.
