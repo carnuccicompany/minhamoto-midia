@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-07T11:27:50.433752Z",
+ "coletado_em": "2026-12-07T12:08:07.311353Z",
  "erros": {},
  "ig_conta": {
   "id": "17841478100957290",
@@ -19,7 +19,7 @@
       "end_time": "2026-12-06T08:00:00+0000"
      },
      {
-      "value": 53138,
+      "value": 53461,
       "end_time": "2026-12-07T08:00:00+0000"
      }
     ],
@@ -884,9 +884,9 @@
   "total": 50052,
   "por_formato": {
    "STORY": 34,
-   "AD": 49923,
    "POST": 66,
-   "CAROUSEL_CONTAINER": 233
+   "CAROUSEL_CONTAINER": 233,
+   "AD": 49923
   }
  }
 }
