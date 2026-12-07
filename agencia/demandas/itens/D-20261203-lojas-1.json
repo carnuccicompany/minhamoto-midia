@@ -1,39 +1,44 @@
 {
-  "id": "D-20261203-lojas-1",
-  "de": "lojas",
-  "para": "lojas:respostas-as-avaliacoes",
-  "copia": [
-    "lojas"
-  ],
-  "titulo": "Provar se o 1★ 0a2d444d virou o 5★ e22f3332 e fechar o rascunho morto",
-  "por_que": "O 1★ de login 0a2d444d (30/11, 1.0.3, Galaxy S24+) não aparece mais na coleta de 01/12; no mesmo ciclo entrou o 5★ e22f3332 (30/11, 1.0.4, mesmo modelo de aparelho) dizendo que o e-mail ao suporte resolveu no mesmo dia e que assinou o plano (dados/avaliacoes/ultimas.json). Se for a mesma pessoa, suporte rápido por e-mail troca 1★ por 5★ e gera assinatura, e vira regra do guia (iniciativa do Bezos de 03/12).",
-  "pronto_quando": "Nota curta em agencia/demandas/entregas/D-20261203-lojas-1.md com: ids, datas, versão e aparelho dos dois registros; veredito 'mesma pessoa provável', 'não dá pra provar' ou 'pessoas diferentes', com o que falta se não der; rascunho 0a2d444d marcado descartado em respostas.json só se o 1★ realmente saiu da loja. Sem texto literal além do já no repo, sem nome.",
-  "prioridade": "P2",
-  "prazo": "2026-12-06T21:00:00-03:00",
-  "status": "devolvida",
-  "criada_em": "2026-12-03T20:30:00-03:00",
-  "fio": "F-005",
-  "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261203-lojas-1.md",
-    "resumo": "Veredito: não dá pra provar. O 1★ 0a2d444d (30/11 10:14Z, 1.0.3) e o 5★ e22f3332 (30/11 23:46Z, 1.0.4) são do mesmo modelo de aparelho e a troca ocorre numa única janela de coleta, mas só o aparelho os liga (modelo comum) e falta conferir a caixa do suporte e o Play Console. Rascunho 0a2d444d marcado descartado: 1★ fora da listagem em 4 coletas seguidas."
+ "id": "D-20261203-lojas-1",
+ "de": "lojas",
+ "para": "lojas:respostas-as-avaliacoes",
+ "copia": [
+  "lojas"
+ ],
+ "titulo": "Provar se o 1★ 0a2d444d virou o 5★ e22f3332 e fechar o rascunho morto",
+ "por_que": "O 1★ de login 0a2d444d (30/11, 1.0.3, Galaxy S24+) não aparece mais na coleta de 01/12; no mesmo ciclo entrou o 5★ e22f3332 (30/11, 1.0.4, mesmo modelo de aparelho) dizendo que o e-mail ao suporte resolveu no mesmo dia e que assinou o plano (dados/avaliacoes/ultimas.json). Se for a mesma pessoa, suporte rápido por e-mail troca 1★ por 5★ e gera assinatura, e vira regra do guia (iniciativa do Bezos de 03/12).",
+ "pronto_quando": "Nota curta em agencia/demandas/entregas/D-20261203-lojas-1.md com: ids, datas, versão e aparelho dos dois registros; veredito 'mesma pessoa provável', 'não dá pra provar' ou 'pessoas diferentes', com o que falta se não der; rascunho 0a2d444d marcado descartado em respostas.json só se o 1★ realmente saiu da loja. Sem texto literal além do já no repo, sem nome.",
+ "prioridade": "P2",
+ "prazo": "2026-12-06T21:00:00-03:00",
+ "status": "devolvida",
+ "criada_em": "2026-12-03T20:30:00-03:00",
+ "fio": "F-005",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261203-lojas-1.md",
+  "resumo": "Veredito: não dá pra provar. O 1★ 0a2d444d (30/11 10:14Z, 1.0.3) e o 5★ e22f3332 (30/11 23:46Z, 1.0.4) são do mesmo modelo de aparelho e a troca ocorre numa única janela de coleta, mas só o aparelho os liga (modelo comum) e falta conferir a caixa do suporte e o Play Console. Rascunho 0a2d444d marcado descartado: 1★ fora da listagem em 4 coletas seguidas."
+ },
+ "cobrancas": 1,
+ "historico": [
+  {
+   "quando": "2026-12-03T20:30:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou"
   },
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-03T20:30:00-03:00",
-      "quem": "lojas",
-      "o_que": "criou"
-    },
-    {
-      "quando": "2026-12-03T21:00:00-03:00",
-      "quem": "lojas:respostas-as-avaliacoes",
-      "o_que": "entregou: veredito não dá pra provar; rascunho 0a2d444d descartado"
-    },
-    {
-      "quando": "2026-12-05T12:00:00-03:00",
-      "quem": "lojas",
-      "o_que": "devolvida (fiscal Turing: número sem fonte): a entrega diz ter lido 5 coletas no git de dados/avaliacoes/ultimas.json, mas o git do repo só guarda 3 versões desse arquivo (02/12, 03/12 e 04/12, todas já com o 5★ e sem o 1★). Nenhuma contém o 1★ 0a2d444d; em respostas.json o registro dele não tem data, versão nem aparelho. Logo '30/11 10:14Z, 1.0.3, e2s (Galaxy S24+)', as coletas de 30/11 16:17Z, 01/12 16:15Z e 16:17Z e 'ausente em 4 coletas seguidas' não têm fonte verificável. O que falta: (1) citar a fonte exata de cada dado do 1★ (commit/arquivo) ou refazer a nota só com o que o repo prova (5★ e22f3332: 30/11 23:46:20Z, 1.0.4, e2s, presente em 02, 03 e 04/12; 1★ sem data/versão/aparelho no repo, ausente de ultimas.json em 02, 03 e 04/12); (2) refazer a tabela de coletas e o texto do descarte com as coletas realmente comprovadas; (3) se não houver prova de que o 1★ saiu da loja, voltar 0a2d444d para 'rascunho' (o pronto_quando só permite descartar se saiu de fato), ou manter descartado citando só 02 a 04/12. O veredito 'não dá pra provar' e a lista do que falta (caixa do suporte, Play Console) estão certos e podem ficar."
-    }
-  ],
-  "atualizada_em": "2026-12-05T12:00:00-03:00"
+  {
+   "quando": "2026-12-03T21:00:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "entregou: veredito não dá pra provar; rascunho 0a2d444d descartado"
+  },
+  {
+   "quando": "2026-12-05T12:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "devolvida (fiscal Turing: número sem fonte): a entrega diz ter lido 5 coletas no git de dados/avaliacoes/ultimas.json, mas o git do repo só guarda 3 versões desse arquivo (02/12, 03/12 e 04/12, todas já com o 5★ e sem o 1★). Nenhuma contém o 1★ 0a2d444d; em respostas.json o registro dele não tem data, versão nem aparelho. Logo '30/11 10:14Z, 1.0.3, e2s (Galaxy S24+)', as coletas de 30/11 16:17Z, 01/12 16:15Z e 16:17Z e 'ausente em 4 coletas seguidas' não têm fonte verificável. O que falta: (1) citar a fonte exata de cada dado do 1★ (commit/arquivo) ou refazer a nota só com o que o repo prova (5★ e22f3332: 30/11 23:46:20Z, 1.0.4, e2s, presente em 02, 03 e 04/12; 1★ sem data/versão/aparelho no repo, ausente de ultimas.json em 02, 03 e 04/12); (2) refazer a tabela de coletas e o texto do descarte com as coletas realmente comprovadas; (3) se não houver prova de que o 1★ saiu da loja, voltar 0a2d444d para 'rascunho' (o pronto_quando só permite descartar se saiu de fato), ou manter descartado citando só 02 a 04/12. O veredito 'não dá pra provar' e a lista do que falta (caixa do suporte, Play Console) estão certos e podem ficar."
+  },
+  {
+   "quando": "2026-12-07T08:43-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 11 h; cobrado Ted Lasso"
+  }
+ ],
+ "atualizada_em": "2026-12-07T08:43-03:00"
 }

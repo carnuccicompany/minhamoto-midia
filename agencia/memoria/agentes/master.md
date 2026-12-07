@@ -154,3 +154,8 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - fiz: parecer em entregas/D-20261203-mkt-1.md, entregue. Ponto 1 (Essencial) superado pelo plano único de 03/12; aprovei contador→"acesso imediato + garantia de 30 dias", rodapé legal (Decreto 7.962 arts. 2 e 5), vitalício só com a Kavoo; "reembolso" segue fora. Não abri a página: só vale pro texto proposto.
 - aprendi: a D-20261204-professor-1 não cobriu rodapé e vitalício; ao dizer "superada" numa demanda, fechar os pontos que sobram em vez de deixar a demanda aberta até o prazo.
 - pendente: dados do rodapé (CNPJ, endereço, e-mail) vêm do Léo junto da resposta da professor-1; transporte do sim/não segue minha falha recorrente.
+
+## 2026-12-07 · Plano da semana
+- fiz: conselho/plano-semana-2026-12-07.md e edição 013 do Briefing (privado). Semana de 30/11 fechou em 3,0% do alvo (degrau 1). 3 prioridades: (1) coorte teste → pago e custo por pagante, Turing e Escobar, pelo menos 5% do alvo; (2) lucro dos Corretores com número do dia, Escobar; (3) página dos Corretores e Mapa Visual, Cardone, clique → checkout de 13% para 20%. Demandas D-20261207-master-1/2/3. Cancelei master-1 e master-3 antigas, aceitei master-7 e master-2. metas.json atualizado. Resolução nova 2026-12-039 (AP-1).
+- aprendi: nesta rodada o carnucci-dados abriu; resumo/semanal.json traz o fechamento do domingo, mais confiável que a leitura de sexta. A tarefa do Hemingway não abre o privado, então o funil em % dele sai vazio: a leitura fica com o Turing.
+- pendente: transportar 032 (página) e 026 (Mapa Visual) com relógio; 1ª leitura teste → pago com o Turing em 09/12; Folha de 11/12 (Fogg e Bezos na 3ª semana).

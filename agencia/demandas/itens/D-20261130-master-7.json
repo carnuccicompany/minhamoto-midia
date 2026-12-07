@@ -12,7 +12,7 @@
   "pronto_quando": "Em agencia/demandas/entregas/D-20261130-master-7.md até 05/12 18h: (1) o que o app e as lojas fazem hoje nos dias 0, 1, 3, 5, 6 e 7 do teste (lido no código, arquivo:linha; sem inventar o que não achar); (2) 3 propostas de sim/não pro Davi, cada uma com 1 variável e a métrica antes (ex.: lembrete no dia 5), sem a palavra 'grátis' em texto público; (3) o benchmark teste→pago por categoria com fonte oficial e data, marcado como referência e não como meta. Só proposta, nada mexe no app.",
   "prioridade": "P2",
   "prazo": "2026-12-05T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-30T19:45:00-03:00",
   "fio": null,
   "entrega": {
@@ -35,6 +35,11 @@
       "quando": "2026-12-03T22:00:00-03:00",
       "quem": "produto",
       "o_que": "entregue (Conselho r2 03/12): itens 1 a 3 completos; código relido: a branch fix/codigo-amigo segue em 305ad9cb, sem mudança na jornada; linha de base própria depende da Dados (produto-1), sem número inventado"
+    },
+    {
+      "quando": "2026-12-07T09:05-03:00",
+      "quem": "master",
+      "o_que": "aceita: jornada dos dias 0 a 7, 3 propostas sim/não e benchmark; linha de base própria vira a D-20261207-master-2"
     }
   ],
   "atualizada_em": "2026-12-03T22:00:00-03:00"

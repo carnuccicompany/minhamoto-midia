@@ -1,0 +1,26 @@
+{
+  "id": "D-20261207-master-1",
+  "de": "master",
+  "para": "trafego",
+  "copia": [
+    "dados",
+    "master"
+  ],
+  "titulo": "Prioridade 1: ler todo dia, com o privado aberto, custo por teste iniciado e (a partir de 05/12) por pagante do MinhaMoto, iOS e Android separados, e cortar ou manter pela régua de 03/12",
+  "por_que": "Meta de assinantes pagos fechou a semana em 3,0% do alvo; o app voltou a gastar em 06/12 e a regra é: teste só pausa, escalar exige teste → pago por coorte. Sem a leitura diária ninguém corta nem escala com critério (plano-semana-2026-12-07.md, prioridade 1). Substitui a D-20261130-master-1 (bloqueada por falta de acesso a dado).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 1 leitura por dia (08 a 13/12) em % do teto: custo por teste e por pagante por plataforma e por criativo, e a decisão (manter, pausar, propor corte). Só proposta: campanha não se edita sem OK do Léo. Sem R$ no arquivo público.",
+  "prioridade": "P1",
+  "prazo": "2026-12-08T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T09:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T09:00-03:00",
+      "quem": "master",
+      "o_que": "criou (plano da semana 07/12)"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "D-20261207-master-3",
+  "de": "master",
+  "para": "mkt",
+  "copia": [
+    "master",
+    "trafego"
+  ],
+  "titulo": "Prioridade 3: texto da página dos Corretores com plano único sem contador que reinicia e sem 'De R$ 133,40' sem origem, rodapé legal, e plano de atendimento ao cliente do Mapa Visual",
+  "por_que": "Clique → checkout é o gargalo dos Corretores (13%); subir pra 20% corta cerca de 35% do custo por venda. Parecer jurídico de 04 e 05/12 vetou o contador e a âncora sem origem. O cliente do Mapa Visual está sem material desde 25/11 (risco de estorno). Substitui a D-20261130-master-3. Plano-semana-2026-12-07.md, prioridade 3.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/: texto final da página (sem contador reiniciando, sem âncora sem origem, com 'acesso imediato + garantia de 30 dias' e rodapé legal), mensagem pronta pro cliente do Mapa Visual pro Léo enviar, e a leitura de clique → checkout em % antes e depois. Página não é editada por agente; Léo ou Ana Paula aplicam.",
+  "prioridade": "P1",
+  "prazo": "2026-12-09T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T09:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T09:00-03:00",
+      "quem": "master",
+      "o_que": "criou (plano da semana 07/12)"
+    }
+  ]
+}
