@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-06T08:41:00-03:00",
+ "rodada": "2026-12-06T21:41:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada a re-disparar",
@@ -9,25 +9,25 @@
   ]
  },
  "publicacao_hoje": {
-  "slots": "05/12 fechou 4/4 IG+FB; 06/12 ainda sem slot vencido (08h41 BRT)",
-  "proximo": "12h02 BRT 06/12"
+  "slots": "06/12 fechou 4/4 IG+FB (E10, B04, DV26, M11)",
+  "proximo": "12h02 BRT 07/12"
  },
- "dias_de_fila": 11.25,
- "nao_publicados": 45,
+ "dias_de_fila": 10.25,
+ "nao_publicados": 41,
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
   "nenhuma (sem P1 aberta, sem atrasadas; Mesa roda quarta)"
  ],
  "alertas": [
-  "fila 11.25 dias (<14): aviso de estoque, sem mudança desde 05/12, já avisado; abaixo de 7 dias vira urgente"
+  "fila 10.25 dias (<14): aviso de estoque, já avisado; abaixo de 7 dias vira urgente"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-06",
+  "data_utc_hoje": "2026-12-07",
   "alerta": true,
   "ultimo_arquivo": "dados/insights-2026-12-06.json",
   "erros": [],
-  "linha": "insights-2026-12-06 ok (07h54 BRT); único dia sem arquivo nos 7d: 2026-12-02 (agendador do GitHub não disparou)",
+  "linha": "insights-2026-12-06 ok; aguardando cron 23h41 BRT; único dia sem arquivo nos 7d: 2026-12-02",
   "dias_sem_arquivo_7d": [
    "2026-12-02"
   ]

@@ -334,3 +334,4 @@
 - 05/12 · Auditor (D-20261203-dados-3): vigia_insights.py agora lista dias_sem_arquivo_7d; status.json insights_diario com dias_sem_arquivo_7d=[2026-12-02] e alerta=true (regra: lista não vazia). Causa: nenhuma execução do insights.yml entre 01/12 19h56Z e 03/12 01h05Z (agendador do GitHub não disparou); causa interna não achada.
 - 05/12 21h41 · Vigia: tarefas MM todas SUCCEEDED; 05/12 fechou 4/4 posts IG+FB; fila 11.25 dias (45, aviso <14, não urgente); 0 pendentes; Mesa já rodou hoje (não disparada); segredos ok; insights ok. Sem aviso.
 - 06/12 08h41 · Vigia: tarefas MM todas ok, sem P1/atrasadas, fila 11,25 dias (45 não publicados), segredos ok, insights de hoje ok; nenhuma ação, sem aviso.
+- 06/12 21h41 · Vigia: tarefas MM todas ok, 06/12 fechou 4/4 posts IG+FB; fila 10,25 dias (41 não publicados, aviso <14, não urgente); 0 pendentes; sem P1/atrasadas (Mesa não disparada); segredos ok; insights ok. Sem aviso.
