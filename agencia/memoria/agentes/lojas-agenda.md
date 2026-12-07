@@ -84,3 +84,8 @@
 - Página iOS personalizada pausada (sem link dividido 50/50); ASO sem texto vivo da ficha, nada pra OK do Léo; prints variação A precisam de tela da build publicada (1.0.5 iOS).
 - Calendário: IARC 11/12 (Davi); D-20261205-lojas-1 vence 12/12 (Stark); pagamento do comerciante no Play 24/12 (Léo); Apple 12/01/2027; trader 01/02/2027.
 - Pendências do Léo: OK do 3★ iOS (9 dias) e do 1★ do Play pelo Console.
+
+## Atualização 07/12 (r1 do Conselho)
+- Iniciativa: "Loja de pé" (4 prazos com risco de remoção: IARC 11/12, comerciante Play 24/12, Apple 12/01/2027, trader 01/02/2027). Entregar D-20261207-professor-2 na Mesa de hoje.
+- Novas: D-20261207-lojas-1 (Shelby, OK permanente 1–3★, 09/12) e D-20261207-lojas-2 (cria, prints 1.0.5, 14/12).
+- Cobrar: Ted (D-20261203-lojas-1 devolvida), Davi (IARC 11/12), Stark (D-20261205-lojas-1, 12/12).

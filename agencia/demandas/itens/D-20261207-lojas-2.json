@@ -1,0 +1,26 @@
+{
+  "id": "D-20261207-lojas-2",
+  "de": "lojas",
+  "para": "cria",
+  "copia": [
+    "lojas",
+    "master"
+  ],
+  "titulo": "Refazer os 3 prints da variação A com tela da 1.0.5 (iOS), legenda sem 'grátis/teste/dias'",
+  "por_que": "O rascunho de 24/11 (D-20261123-lojas-3, aceita) usa telas de 18/11; o iOS publicado agora é a 1.0.5 (aprovada em 05/12). Print 1 = promessa do anúncio é a hipótese de conversão visita→download da página; sem rascunho atualizado não há o que levar ao OK do Léo. Regra de 03/12: só UM criativo de anúncio testa o teste de 7 dias.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 prints (arquivo, tela de origem com versão, legenda de até 8 palavras), no padrão agencia/DESIGN-MINHAMOTO.md, sem 'grátis', 'teste' nem 'dias', sem promessa de preço. Nada sobe na loja: vai pro OK do Léo.",
+  "prioridade": "P3",
+  "prazo": "2026-12-14T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T21:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T21:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (r1 do Conselho de 07/12)"
+    }
+  ]
+}

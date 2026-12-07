@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ dizendo se a chamada da seção 4 de D-20261123-dados-4.md retornou por_formato (AD/FEED/REELS/STORY) ou o erro exato da Meta e o ajuste (janela, parâmetro), testada sem gravar em dados/ e sem token no texto. Alterar o script só depois do aceite do Turing.",
   "prioridade": "P2",
   "prazo": "2026-11-26T21:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-23T23:35:00-03:00",
   "fio": null,
   "entrega": {
@@ -48,7 +48,12 @@
       "quando": "2026-11-26T10:20:00-03:00",
       "quem": "dados",
       "o_que": "entregue: conferi insights-2026-11-25.json e insights-2026-11-26.json (cron, erros vazio) com ig_alcance_28d_formato; secao 6 do arquivo de entrega traz a tabela em % e as ressalvas; fechada pelo diretor (subordinado na reserva)"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceita: por_formato conferido em insights de 25/11, 26/11 e 07/12, erros vazio, bate com a secao 6. REELS segue sem dado."
     }
   ],
-  "atualizada_em": "2026-11-26T10:20:00-03:00"
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
 }

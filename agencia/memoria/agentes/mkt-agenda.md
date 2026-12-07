@@ -68,3 +68,9 @@
 - Eu devo: conferir mkt-1 (Shelby) em 24h da entrega; conferir mkt-2/mkt-3 em 24h. Regra: nunca passar de 24h (estourei de novo hoje em 3 conferências).
 - Cobrar: Shelby (professor-1 e master-3 no Léo), QG (ponte resumo-pct.json), Escobar (professor-3 e D-20261120-mkt-2).
 - Black Friday: NÃO. Pix: cancelado, não propor.
+
+## Atualização 2026-12-07 (rodada 1)
+- Iniciativa: "Página sem mentira, com acesso entregue". Alvo: início de checkout ÷ clique de ~13% para 20% em 14 dias e 100 compras; compra ÷ início não cai mais que 5% relativo. Depende de: sim/não do Léo (resolução 032), dados do rodapé, página aplicada por Léo ou Ana Paula, linha de base do Turing. Texto vai na D-20261207-master-3 (09/12 12h).
+- Eu devo: D-20261207-master-3 (P1, 09/12 12h); conferir D-20261203-mkt-1 e -mkt-3 hoje (dentro de 24h). Demandas novas: D-20261207-mkt-1 (Escobar, 10/12), -2 (Bezos, 08/12), -3 (Disney, 14/12).
+- Cobrar: Léo/Shelby (professor-1 de 04/12, UTMify), Turing (mkt-2), Escobar (D-20261120-mkt-2, professor-3).
+- Black Friday: NÃO. Pix: cancelado. Mapa Visual lá fora: 2ª fila.

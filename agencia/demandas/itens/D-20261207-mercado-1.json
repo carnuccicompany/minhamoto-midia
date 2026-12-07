@@ -1,0 +1,40 @@
+{
+  "id": "D-20261207-mercado-1",
+  "de": "mercado",
+  "para": "mercado:radar-de-concorrentes",
+  "copia": [
+    "mercado",
+    "master"
+  ],
+  "titulo": "Detran-PR publicou o calendário de licenciamento 2027 (07/12): confirmar se vale pra moto e fechar RJ, ES, MG e SP no radar de 08/12",
+  "por_que": "Notícia oficial da Agência Estadual de Notícias do PR, publicada 07/12/2026 17h35: vencimento de 13/08 a 26/11/2027 por final de placa; a página só diz 'veículos', não cita moto (https://www.parana.pr.gov.br/aen/Noticia/Detran-PR-divulga-calendario-de-licenciamento-de-veiculos-de-2027). Era o 'sem oficial' que eu cobrava desde 30/11; a pauta de licenciamento só entra com portaria. Datas em ago-nov: não é pauta de dezembro, mas decide se o Disney pode planejar 2027 e fecha a lacuna do radar.",
+  "pronto_quando": "No radar de 08/12 (ou arquivo em entregas/): (a) PR: link oficial, data da publicação dentro da página e a frase que diz se moto entra (se não disser, 'não confirmado'); (b) RJ, ES, MG, SP: oficial publicado ou 'ainda não' com a data em que olhou; (c) uma linha 'serve pra qual peça e quando' (não entra em pauta de dezembro). Só fonte oficial do Detran/Diário Oficial; blog de licenciamento não vale.",
+  "prioridade": "P2",
+  "prazo": "2026-12-08T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-07T21:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-mercado-1.md",
+    "resumo": "PR publicado (AEN 07/12 17h35, datas 13/08 a 26/11/2027) mas a página só diz 'veículos': moto não confirmado. ES publicado (03/12, licenciamento em setembro/2027, sem dia nem moto). RJ, MG, SP: oficial não achei em 07/12. Sem peça em dezembro; serve ao planejamento 2027 só pra PR e ES."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 07/12)"
+    },
+    {
+      "quando": "2026-12-07T22:00:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "entregue: PR publicado (AEN 07/12 17h35, datas 13/08 a 26/11/2027) mas a página só diz 'veículos': moto não confirmado. ES publicado (03/12, licenciamento em setembro/2027, sem dia nem moto). RJ, MG, SP: oficial não achei em 07/12. Sem peça em dezembro; serve ao planejamento 2027 só pra PR e ES."
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita: PR e ES com link e data da página, moto marcado 'não confirmado'; RJ/MG/SP 'não achei oficial' em 07/12; peça/quando dito (nenhuma em dezembro, só planejamento 2027 PR/ES). Ressalva: RJ/MG/SP e Detran-ES não foram abertos, então 'não achei' não é 'não saiu'; reconferir no radar de 08/12 olhando os sites oficiais."
+    }
+  ],
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
+}

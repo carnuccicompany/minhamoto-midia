@@ -146,3 +146,7 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - promovido a Analista (salário novo a partir da próxima folha)
 - parecer (Salvatore Greco): Radar em dia e extras com link, 1º do setor de novo. Mas devolvi duas vezes: 'nenhum' sem abrir a fonte é o erro que eu mesmo cometi em novembro. Não repete. Recomenda: manter.
 - pra subir: abrir a fonte oficial antes de escrever 'nenhum'; Analista a partir da próxima folha, faltam 145.0 XP pra Sênior.
+
+## 2026-12-07 · mercado-1 entregue, mercado-2 bloqueada
+- fiz: PR (AEN 07/12 17h35, moto não citada) e ES (03/12, setembro/2027) abertos; RJ, MG, SP oficial não achei. Planalto e Fenabrave não abriram (permissão sem resposta): mercado-2 bloqueada e tabela da Lei 12.009 corrigida pra "não confirmado".
+- aprendi: não afirmar número de portaria vindo de artigo secundário.

@@ -91,3 +91,9 @@
 
 ## Atualização 04/12/2026 (tarde, Sun Tzu)
 - D-20261126-mercado-3 reentregue (3 ajustes do Greco). Próxima: D-20261203-mercado-4 (prazo 10/12) e radar de 08/12. Nenhuma demanda nova criada.
+
+## Atualização 07/12/2026 (rodada 1)
+- Iniciativa (passo 2 da corrida do cadastro rápido): o código prova só "escolha a moto sem digitar" (5 toques); 16 toques e 4 campos até o plano, login antes de tudo. Demandas: D-20261207-mercado-1 (Sun Tzu, calendário PR 2027 vale pra moto? + RJ/ES/MG/SP, radar 08/12), -2 (Disney, 3 ganchos com prova, P3 14/12), -3 (Turing, queda por etapa do funil PostHog, P3 14/12).
+- Fatos novos: Detran-PR publicou o calendário 2027 em 07/12 17h35 (ago-nov; "veículos", moto não citada); motos jan-nov +8,70%, carros +20,62%, carros passaram as motos em novembro (TVSim 07/12 citando Fenabrave; oficial a conferir).
+- Prova de que errei: se a queda do funil estiver no login/e-mail e não na escolha da moto, facilidade de cadastro é o argumento errado.
+- Pendente: Biblioteca de Anúncios e prints do MotorManage (Léo), radar 08/12, Friedman (10/12), mercado-2 devolvida (08/12 12h).

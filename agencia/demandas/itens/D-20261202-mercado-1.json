@@ -21,7 +21,12 @@
    "quando": "2026-12-02T10:10:00-03:00",
    "quem": "mercado",
    "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-07T15:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "aceito, prazo 09/12 18h mantido. Banco de frases com loja, nota, data, versão e texto literal sem nome; onde a coleta não traz data ou versão (ex.: 1★ do Play sem versão) escrevo 'vazio na API', não preencho."
   }
  ],
- "atualizada_em": "2026-12-02T10:10:00-03:00"
+ "atualizada_em": "2026-12-07T15:00:00-03:00"
 }

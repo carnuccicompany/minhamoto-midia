@@ -11,7 +11,7 @@
   "pronto_quando": "Em agencia/demandas/entregas/D-20261203-produto-3.md: 2 rascunhos curtos de resposta pública (sem 'grátis', sem preço, sem e-mail), cada um pedindo versão do app e modelo do aparelho pelo canal de suporte do app e dizendo o que foi corrigido só se estiver confirmado; marcados como 'aguarda OK do Léo'. Nada é publicado.",
   "prioridade": "P2",
   "prazo": "2026-12-06T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-03T09:30:00-03:00",
   "fio": "F-005",
   "entrega": {
@@ -29,7 +29,12 @@
       "quando": "2026-12-05T10:00:00-03:00",
       "quem": "lojas",
       "o_que": "entregou: 2 rascunhos de resposta (Play 1★ de 29/11 e App Store 3★ de 28/11) pedindo versão e aparelho pelo suporte; nada afirma correção; aguardam OK do Léo (Play sai da janela ~06/12)."
+    },
+    {
+      "quando": "2026-12-07T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: 2 rascunhos conferidos contra o pronto_quando (pedem versão e aparelho pelo suporte, sem 'grátis'/preço, nada afirma correção, marcados 'aguarda OK do Léo', nada publicado). Aviso: o 1★ do Play de 29/11 sai da janela da API por volta de 06/12; sem OK do Léo vira 'descartada'. O OK é do Léo, não bloqueia a aceitação."
     }
   ],
-  "atualizada_em": "2026-12-05T10:00:00-03:00"
+  "atualizada_em": "2026-12-07T22:00:00-03:00"
 }

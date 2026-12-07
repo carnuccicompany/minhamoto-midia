@@ -10,7 +10,7 @@
   "pronto_quando": "Checklist do pacote de religamento traz as duas linhas, para o Léo conferir na tela antes de ligar; caminho do checklist no campo entrega.",
   "prioridade": "P1",
   "prazo": "2026-12-05T12:30:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-04T12:30:00-03:00",
   "fio": null,
   "entrega": {
@@ -28,6 +28,11 @@
       "quando": "2026-12-04T13:30:00-03:00",
       "quem": "trafego",
       "o_que": "entregou o checklist (nenhum bloqueio ao líder: decisoes.md 03/12 já fixa ABO 1-1-1 e iOS+Android; só conferência de tela do Léo)"
+    },
+    {
+      "quando": "2026-12-07T09:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceitou: checklist traz as 2 linhas (compartilhar orçamento DESLIGADO; outros dispositivos conferido vs iOS+Android de 03/12), caminho no campo entrega, 3 respostas curtas pro Léo, fonte oficial citada; nomes exatos de menu e objetivo seguem marcados 'confirmar' e só viram 'conferido em tela' após o Léo responder"
     }
   ]
 }

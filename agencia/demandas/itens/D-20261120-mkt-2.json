@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261120-mkt-2.md com, por campanha dos Corretores, variação % de CTR, frequência, custo por compra e ROAS nos últimos 7 dias contra os 7 anteriores, com fonte, e a campanha que mais cansou; nenhuma campanha alterada.",
   "prioridade": "P2",
   "prazo": "2026-11-23T19:50:00-03:00",
-  "status": "bloqueada",
+  "status": "cancelada",
   "criada_em": "2026-11-20T19:50:00-03:00",
   "fio": null,
   "entrega": null,
@@ -35,9 +35,15 @@
       "quando": "2026-11-24T20:15:00-03:00",
       "quem": "master",
       "o_que": "reclassificada de lider para qg: Meta Ads das duas contas ligada pelo Leo em 23/11 (cadastro/itens.json). Falta a ponte de resumo em % do carnucci-dados (QG)."
+    },
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 07/12: leitura das campanhas ABO 121 de novembro: estrutura desfeita em 02/12; superada pela D-20261207-mkt-1 e pelo placar"
     }
   ],
-  "bloqueio": "qg",
+  "bloqueio": null,
   "motivo_bloqueio": "Meta Ads das duas contas ligada pelo Leo em 23/11 (cadastro/itens.json). Falta a ponte de resumo em % do carnucci-dados (QG). Nao e pergunta pro Leo.",
-  "atualizada_em": "2026-11-24T20:15:00-03:00"
+  "atualizada_em": "2026-12-07T21:30:00-03:00",
+  "cancelada_motivo": "leitura das campanhas ABO 121 de novembro: estrutura desfeita em 02/12; superada pela D-20261207-mkt-1 e pelo placar Cancelada pelo Shelby (ronda 07/12)."
 }

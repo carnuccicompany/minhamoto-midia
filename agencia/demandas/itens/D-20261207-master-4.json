@@ -1,0 +1,34 @@
+{
+  "id": "D-20261207-master-4",
+  "de": "master",
+  "para": "produto",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Conferir hoje as 5 entregas paradas: produto-1 (01/12), produto-2, produto-3 e produto-5 (03/12) e a D-20261127-produto-2: aceitar ou devolver dizendo o que falta",
+  "por_que": "Regra de 24 h de conferência (demandas/README). A r1 de 03/12 e a de 07/12 prometem 'confiro hoje' e as entregas seguem em 'entregue' (a produto-2 e a produto-3 desde 05/12 10h; a 1127-produto-2 já tem cobrança 1 de 03/12). Repetição: entra na Folha de 11/12. Entrega parada trava quem espera a resposta (Bezos, Turing).",
+  "pronto_quando": "Cada uma das 5 com status aceita ou devolvida e uma linha no historico dizendo o que passou ou o que falta, em agencia/demandas/itens/.",
+  "prioridade": "P2",
+  "prazo": "2026-12-08T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-07T21:30:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-master-4.md",
+    "resumo": "As 5 entregas paradas conferidas e aceitas (produto-3, produto-5, produto-2, produto-1 de 01/12 e 1127-produto-2), com motivo em cada historico; nenhuma devolvida."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, Conselho 07/12)"
+    },
+    {
+      "quando": "2026-12-07T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregou: 5 de 5 conferidas e aceitas, ver entrega"
+    }
+  ],
+  "atualizada_em": "2026-12-07T22:00:00-03:00"
+}

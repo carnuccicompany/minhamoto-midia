@@ -12,7 +12,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) o PostHog está acessível pelo carnucci-dados, sim ou não; (2) se sim, % de sessões com conexao_falhou por motivo (prova_recusada, sem_rede, sem_resposta, status_http) em Android e iOS, só em %; (3) se não, o que falta ligar. Se a 1.0.4 do Android ainda não estiver no Play, dizer \"aguardando\" e a data que o Davi informar.",
   "prioridade": "P2",
   "prazo": "2026-12-04T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-01T09:45:00-03:00",
   "fio": "F-008",
   "entrega": {
@@ -35,7 +35,12 @@
       "quando": "2026-12-03T21:00:00-03:00",
       "quem": "dados",
       "o_que": "entreguei 'aguardando' (sem número); molde por motivo e plataforma; pergunta ao Davi (data da 1.0.4) e ao Léo (leitura/print)"
+    },
+    {
+      "quando": "2026-12-07T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita como 'aguardando' honesto, que o pronto_quando permite: sem acesso ao PostHog/carnucci-dados, sem número inventado, molde por motivo e plataforma pronto, regra de 30 sessões. Atualização minha: a avaliação do Play de 30/11 já traz versao_app 1.0.4, então a 1.0.4 está no Play desde 30/11 no mais tardar; criei D-20261207-produto-2 pro Turing ler assim que o carnucci-dados abrir."
     }
   ],
-  "atualizada_em": "2026-12-03T21:00:00-03:00"
+  "atualizada_em": "2026-12-07T22:00:00-03:00"
 }

@@ -221,3 +221,15 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - ranking: 2º no setor · 7º na empresa · pontos: 20 · aceite: 83%
 - parecer (Thomas Shelby): Leva o Fogo da Marnevali pelo setor, e quem carregou foi o Hemingway. Entrega muito, mas duas devoluções e conferência de 5 dias não combinam com quem fiscaliza número da casa inteira. Recomenda: manter.
 - pra subir: zero devolução, conferência da equipe em até 24 h e passar o Hemingway no placar.
+
+## 2026-12-07 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-07/dados-r1.md; criei D-20261207-dados-1 (Shelby), -2 (Hemingway), -3 (Escobar). Pesquisa de benchmark RevenueCat 2026 repetida: nenhuma fonte primária nova; mantive 25,5% / 37,4% / 52,8% só como referência.
+- aprendi: o relatório de 07/12 do Hemingway saiu sem funil pelo mesmo motivo de acesso; sem ponte de % o Dados fica "sem dado" em 3 rodadas seguidas. Pedir a ponte ao Shelby com prazo é melhor do que repetir a pergunta ao Léo.
+- erro a evitar: aceitar relatório sem o bloco de funil; conferir a entrega do Ness (vigia de dia sem arquivo) no mesmo dia.
+- pendente: 09/12 coorte; devolver D-20261130-dados-3; conferir D-20261203-dados-3.
+
+## 2026-12-07 · Mesa de Demandas
+- fiz: D-20261207-trafego-1 (dia 0 + molde 08-13/12, bloqueada lider: sem export do Gerenciador), D-20261207-professor-1 (régua MER pronta, bloqueada lider: Kavoo/Gerenciador/fatura; professor-2 virou P1 prazo 15/12 com a pergunta do Simples), D-20261207-master-6 (aceitei D-20261203-dados-3 e D-20261123-dados_relatorio-semanal-1 após rodar o vigia e ler os insights).
+- aprendi: AD é 99,7% do alcance 28d (+405% vs 26/11); sem quebra por plataforma/criativo no público. Prazo CGSN de 20/12 não conferido na fonte oficial, só citado.
+- erro a evitar: conferência com 2 a 11 dias de atraso; olhar a lista de entregues no início de cada rodada.
+- pendente: dias 08-13/12 do placar (precisam do export do Léo), 09/12 coorte, texto da régua colado na NOTAS.md privada.

@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261123-trafego-2.md com, por semana de novembro e só em % ou índice (semana mais antiga = 100): CTR, CPM, custo por clique, cliques e instalações atribuídas, mais a % de cliques que viram instalação; diz quantas semanas e quantos dias de dado existem e se a campanha ainda está ativa. Sem acesso à Meta ou ao carnucci-dados, entregar 'bloqueada' dizendo o que falta e de quem. Nenhum R$ nem número absoluto no arquivo.",
   "prioridade": "P2",
   "prazo": "2026-11-26T20:00:00-03:00",
-  "status": "bloqueada",
+  "status": "cancelada",
   "criada_em": "2026-11-23T19:30:00-03:00",
   "fio": "F-001",
   "entrega": {
@@ -33,9 +33,15 @@
       "quando": "2026-11-24T19:40:00-03:00",
       "quem": "master",
       "o_que": "Shelby: reclassificada de lider para qg. Meta Ads (as duas contas) ja ligada pelo Leo em 23/11. Falta so a ponte de resumo em % (QG)."
+    },
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 07/12: linha de base de novembro da campanha antiga; substituída pelo placar diário D-20261207-trafego-1 e pela régua de 03/12 (BM e pixel novos)"
     }
   ],
-  "bloqueio": "qg",
-  "atualizada_em": "2026-11-24T19:40:00-03:00",
-  "motivo_bloqueio": "Meta Ads (as duas contas) ja ligada pelo Leo em 23/11. Falta so a ponte de resumo em % (QG). Nao e pergunta pro Leo (decisoes.md, revisao da ata de 23/11)."
+  "bloqueio": null,
+  "atualizada_em": "2026-12-07T21:30:00-03:00",
+  "motivo_bloqueio": "Meta Ads (as duas contas) ja ligada pelo Leo em 23/11. Falta so a ponte de resumo em % (QG). Nao e pergunta pro Leo (decisoes.md, revisao da ata de 23/11).",
+  "cancelada_motivo": "linha de base de novembro da campanha antiga; substituída pelo placar diário D-20261207-trafego-1 e pela régua de 03/12 (BM e pixel novos) Cancelada pelo Shelby (ronda 07/12)."
 }

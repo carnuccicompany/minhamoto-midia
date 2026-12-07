@@ -1,0 +1,30 @@
+{
+  "id": "D-20261207-cria-2",
+  "de": "cria",
+  "para": "dados",
+  "copia": [
+    "cria"
+  ],
+  "titulo": "Planilha de fadiga por vídeo dos Corretores: custo por compra 7 dias contra os 14 a 28 dias anteriores do mesmo vídeo",
+  "por_que": "Item 4 da D-20261207-professor-3: sem régua de fadiga eu decido refresh por palpite. Versões antigas vendem e as cópias novas vão mal (CEREBRO 06/12); preciso saber qual vídeo já cansou antes de gastar a fila de criação.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261207-cria-2.md com uma linha por vídeo no ar (código por partes): custo por compra 7 dias em % do mesmo vídeo nos 14 a 28 dias anteriores, CTR e CPM em variação %, frequência, e 'sem dado' com o motivo onde faltar (UTMify parada desde 29/11: dizer qual fonte substituiu). Só %, sem R$.",
+  "prioridade": "P2",
+  "prazo": "2026-12-09T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T13:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T13:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-07T19:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceitou (Conselho r2 07/12): fadiga por video com dado publico; por criativo 'sem dado' ate o codigo no link"
+    }
+  ]
+}

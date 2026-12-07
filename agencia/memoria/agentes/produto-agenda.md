@@ -97,3 +97,8 @@
 - Entregue (bloqueada, lider): D-20261204-professor-2. Fato novo: mensagens da loja de pagamento recusado desligadas no app (1.0.4, revenuecat-compras-nativo.ts:221); estado das lojas aguarda Léo/Davi.
 - Pendências: Davi (sim/não religar mensagens; estado da carência Apple e Play, ligar All Renewals); coorte de 05/12 cobrada ~12/12; master-7 até 05/12 18h; trafego-3 vencida.
 - Vigia: se 12/12 passar sem resposta das lojas, a coorte de 05/12 é lida sem carência confirmada; dizer isso na leitura.
+
+## Rodada 07/12 (Conselho, r1)
+- Fato novo do app: origin/fix/codigo-amigo dffec0a4 = 1.0.6 (05/12); 1.0.5 já lançada. 1.0.5 pede permissão de avisos ao entrar (viabiliza P1). sessao.ts mudou em a73f59ba: reler H1. Mensagem da loja ainda desligada (revenuecat-compras-nativo.ts:226).
+- Iniciativa "Dia 0 que não trava" mantida. Criada: D-20261207-produto-1 (Jobs, reler P-002 na 1.0.6, 10/12 18h).
+- Pendências: conferir produto-3 e produto-5 entregues (hoje); Turing (produto-1, analista-do-paywall-1); Davi (religar mensagens, eventos); leitura de coorte 09/12 (master-2) e 12/12 (coorte 05/12).

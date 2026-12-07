@@ -10,7 +10,7 @@
   "pronto_quando": "Parecer em agencia/demandas/entregas/ sobre os textos propostos na entrega D-20261202-professor-1 (tabela, pontos 1, 2, 5 e 6): aprovado, ajustado ou vetado, com o motivo e o artigo; sem a palavra 'reembolso' enquanto a Kavoo não confirmar os termos.",
   "prioridade": "P2",
   "prazo": "2026-12-06T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-03T09:00:00-03:00",
   "fio": null,
   "entrega": {
@@ -28,6 +28,12 @@
       "quando": "2026-12-05T09:00:00-03:00",
       "quem": "master",
       "o_que": "entregou parecer em entregas/D-20261203-mkt-1.md"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita. O parecer cobre o pedido: quadro por ponto com artigo (CDC 30, 35, 37, 49; Decreto 7.962 arts. 2 e 5), ponto 1 superado pelo plano único, sem a palavra reembolso, dados do rodapé pendentes do Léo (já na master-3). Conferida com 2 dias de atraso (parecer de 05/12), erro meu."
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
 }

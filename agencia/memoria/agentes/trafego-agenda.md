@@ -117,3 +117,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal: 1º custo por teste iniciado em % do teto até 72 h depois da religação, só com placar ou privado. Hoje: sem número.
 - Aposta: nada de leitura por criativo sem as 3 respostas do Léo na tela (compartilhar orçamento, aparelhos, outros dispositivos).
 - Pergunta pro Léo: responder as 3 linhas do checklist no rascunho antes de ligar.
+
+## Atualização 07/12/2026 (r1)
+- Em curso: D-20261207-master-1 (P1, 08/12 12h), leitura diária em % do teto; sem privado, entrego "sem dado" e peço a ponte. Criadas: D-20261207-trafego-1 (Turing, P1), -2 (Cardone, P2). Cancelada por superação: D-20261203-trafego-3.
+- Meta pessoal: 1ª leitura de custo por teste e por pagante em % do teto até 09/12 (coorte de 28/11 a 01/12). Hoje: sem número.
+- Aposta: Android pausa se razão instalação→teste < 50% da do iOS em 72 h.
+- Perguntas pro Léo: abrir o privado ao agendador; dataset novo recebe StartTrial; peça "teste de 7 dias" revisada.

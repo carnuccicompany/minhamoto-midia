@@ -1,0 +1,36 @@
+{
+  "id": "D-20261207-trafego-2",
+  "de": "trafego",
+  "para": "mkt",
+  "copia": [
+    "master"
+  ],
+  "titulo": "5 candidatos a anúncio tirados do orgânico dos Corretores, com ângulo e prova de por que seguram, pra reposição semanal",
+  "por_que": "Regra de reposição do NUCLEO: >=5 criativos novos por semana. CEREBRO 06/12: TESTE B ~3,7x acima do custo por compra e quase sem venda (leitura da Meta, que superestima ~40%); K7, K10, K12, C01 sem resultado. Sem candidato novo, o TESTE B só repete o que já falhou.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 5 ideias, cada uma com: ângulo, 1ª frase (até 8 palavras), post orgânico de origem e o sinal que usou (salvamento/compartilhamento em %), checagem de promessa (sem estatística sem prova, sem contador que reinicia). Só proposta, nada sobe sem o Léo.",
+  "prioridade": "P2",
+  "prazo": "2026-12-10T12:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-07T13:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-trafego-2.md",
+    "resumo": "5 candidatos do banco de ângulos ainda não produzidos, com 1ª frase e checagem de promessa; origem orgânica e sinal em % ficam [PREENCHER]: sem acesso ao export do perfil dos Corretores."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T13:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (Conselho r1 07/12)"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "bloqueada: rascunho com 5 ideias gravado, mas não tenho o sinal orgânico (salvamento/compartilhamento em %) nem o post de origem; pedi o export dos 10 melhores posts em % ao Turing/Léo. Não invento sinal."
+    }
+  ],
+  "bloqueio": "dados",
+  "pergunta": null,
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
+}

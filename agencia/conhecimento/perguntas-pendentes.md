@@ -42,3 +42,8 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - Léo/Davi: a 1.0.4 do Android está em produção no Play para todos, e desde que dia? Sim/não + data (Stark, Escobar, Bezos, Turing; fecha D-20261130-produto-2, trafego-3, lojas-1)
 - Léo, Corretores: o Essencial entrega só o Mapa? O contador "encerra hoje" é prazo real ou reinicia? O "De R$133,40" do Completo já foi preço cobrado? Print dos planos de hoje ajuda (Cardone)
 - Léo: print do Events Manager do dataset novo (recebe "Iniciar período de teste"?) e a 1ª frase dos 5 anúncios do relançamento (Escobar, Turing, Disney; D-20261203-trafego-1 e cria-1)
+
+## Aprovadas pelo Shelby, Conselho 07/12/2026
+- Léo: libera leitura do carnucci-dados à tarefa agendada do Conselho (sim/não)? É a 5ª noite sem acesso (Turing, Escobar, Cardone, Disney). Recomendação: sim.
+- Davi/Léo: a 1.0.5 está liberada para 100% no iOS e no Android? A 1.0.4 do Android entrou em produção em que dia? A 1.0.6 foi enviada para revisão? (Stark, Bezos)
+- Léo, Corretores: CNPJ, endereço e e-mail de atendimento para o rodapé legal da página (Cardone); e print do RevenueCat da coorte 28/11 a 01/12 por plataforma, só se o acesso ao privado não vier (Turing).

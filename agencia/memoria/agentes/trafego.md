@@ -218,3 +218,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - ranking: 1º no setor · 4º na empresa · pontos: 35 · aceite: 78%
 - parecer (Thomas Shelby): Sozinho no setor e o melhor diretor do placar: escreve a regra antes do dado e não diz 'entregue' sem prova. Falta o que só o número dá: custo por teste iniciado lido com a mão dele. Recomenda: manter.
 - pra subir: ler o custo por teste iniciado do relançamento com número e conferir no prazo.
+
+## 2026-12-07 · Rodada do Conselho (r1)
+- fiz: agencia/conselho/rodadas/2026-12-07/trafego-r1.md; criei D-20261207-trafego-1 (Turing) e -2 (Cardone); cancelei D-20261203-trafego-3 (iOS-only superado pela decisão do Léo de 03/12 noite); agenda atualizada.
+- aprendi: o plano da semana (07/12) me dá a leitura diária como P1 (master-1). A busca web só trouxe fontes secundárias (Adapty, RevenueCat), nada oficial da Meta; marcado como não confirmado. Alcance 28d +6,8% de 06 para 07/12.
+- pendente: sem número de campanha (13ª rodada); ponte de % ou acesso ao privado; UTMify parada desde 29/11.
+
+## Minha ambição (atualizada em 07/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 90. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": corte escrito antes da 1ª leitura de coorte (09/12).
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

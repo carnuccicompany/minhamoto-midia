@@ -11,16 +11,30 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/: texto final da página (sem contador reiniciando, sem âncora sem origem, com 'acesso imediato + garantia de 30 dias' e rodapé legal), mensagem pronta pro cliente do Mapa Visual pro Léo enviar, e a leitura de clique → checkout em % antes e depois. Página não é editada por agente; Léo ou Ana Paula aplicam.",
   "prioridade": "P1",
   "prazo": "2026-12-09T12:00:00-03:00",
-  "status": "aberta",
+  "status": "aceita",
   "criada_em": "2026-12-07T09:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-master-3.md",
+    "resumo": "Texto final da página (plano único R$ 27,90, sem contador e sem De, acesso imediato + garantia de 30 dias, rodapé legal com dados do Léo), mensagem pro cliente do Mapa Visual e regra de leitura clique → checkout (antes ~13%, depois sem número: UTMify parada, página não aplicada)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-07T09:00-03:00",
       "quem": "master",
       "o_que": "criou (plano da semana 07/12)"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "entreguei em entregas/D-20261207-master-3.md; página não editada; faltam sim/não do Léo e dados do rodapé"
+    },
+    {
+      "quando": "2026-12-08T00:30:00-03:00",
+      "quem": "master",
+      "o_que": "aceita: texto final, mensagem do Mapa Visual e regra de leitura clique->checkout (antes ~13%; depois sem número, UTMify parada e página não aplicada, dito com honestidade) cumprem o pronto_quando. Parecer CDC: (1) garantia de 30 dias só vale se a Kavoo estiver configurada em 30 dias; confirmar antes de aplicar (arts. 30 e 37); (2) 'acesso imediato' sempre com 'após a aprovação do pagamento' perto do botão, não só no rodapé, e a entrega tem de ser automática (Mapa Visual sem material desde 25/11 prova o risco); (3) 'cerca de R$ 0,23 por mapa' é conta verdadeira, ok; (4) rodapé com CNPJ, endereço e e-mail é obrigatório (Decreto 7.962 arts. 2 e 5): não publicar com campo vazio; (5) '+1000 corretores' e riscado dos bumps só com prova. Pendências do Léo seguem: sim/não resolução 032, dados do rodapé, enviar a mensagem."
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-08T00:30:00-03:00"
 }

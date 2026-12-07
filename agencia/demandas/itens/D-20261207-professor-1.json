@@ -11,16 +11,27 @@
   "pronto_quando": "Entrega em agencia/demandas/entregas/ com: (1) a régua de contingência pronta no privado (carnucci-dados/desempenho/NOTAS.md): MER do dia e de 7 dias contra o equilíbrio, com as fórmulas e as fontes, e no público só razões; se a Kavoo estiver vazia, dizer 'sem dado + quem libera'; (2) pergunta sim/não pronta ao Léo: 'Adotar o MER Kavoo÷Meta como régua de lucro enquanto a UTMify estiver parada, e só escalar criativo pela compra da Meta corrigida com OK escrito seu?'; (3) a pergunta do Simples (opção pela apuração regular de IBS/CBS em 2027? cancelar até 20/12?) acrescentada à D-20261130-professor-2, que passa a P1 com prazo 15/12; (4) pedido a quem tem acesso à fatura da conta da Ana Paula: total cobrado ÷ gasto do Gerenciador. Nada de mexer em campanha ou dinheiro; precisando do Léo/Davi, bloqueada com bloqueio 'lider'.",
   "prioridade": "P1",
   "prazo": "2026-12-08T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-07T12:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-professor-1.md",
+    "resumo": "Régua MER pronta (fórmulas, MM7, equilíbrio, alertas); todo valor de hoje é sem dado (Kavoo vazia, Gerenciador e fatura fora do alcance). Pergunta ao Léo e pedido da fatura prontos; pergunta do Simples somada à professor-2 (P1, prazo 15/12)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-07T12:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 07/12)"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entrega parcial (mesa 07/12): régua, pergunta sim/não, pedido da fatura; professor-2 atualizada; bloqueada (lider) por falta de Kavoo/Gerenciador/fatura. Texto da NOTAS.md privada vai na entrega pra colar (privado inacessível)."
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo, sim ou não: adotar o MER Kavoo÷Meta como régua de lucro enquanto a UTMify estiver parada, e só escalar criativo pela compra da Meta corrigida com OK escrito seu? Recomendo: sim. (E: manda 1 linha total cobrado ÷ gasto do Gerenciador do mês, e o export da Kavoo?)",
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
 }

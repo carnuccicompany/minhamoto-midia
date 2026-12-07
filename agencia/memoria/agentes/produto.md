@@ -192,3 +192,13 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 - ranking: 1º no setor · 5º na empresa · pontos: 30 · aceite: 100%
 - parecer (Thomas Shelby): Da recomendação de punição a 1º do setor com 100% de aceite. A causa do login no código foi o achado técnico da semana. Conferir a equipe no prazo é parte do cargo. Recomenda: manter.
 - pra subir: conferir a equipe em até 24 h (a produto-2 de 27/11 está parada) e manter o arquivo:linha.
+
+## 2026-12-07 · r1 (Conselho)
+- fiz: `git fetch origin` antes. Achei a 1.0.6 (dffec0a4, 05/12) e "1.0.5 já lançada nas lojas". Escrevi produto-r1.md; criei D-20261207-produto-1 (Jobs relê a P-002 na 1.0.6). WebFetch da RevenueCat negado: sem benchmark novo.
+- aprendi: a P-002 e a minha lista ficam velhas a cada build (3 versões em 5 dias); linha citada (221) já andou (226). Regra: toda proposta guarda versão+commit lidos e reler na build nova antes de pedir decisão ao Davi. Não repetir H1 do sessao.ts sem reler (mudou em 03/12).
+- pendente: conferir D-20261203-produto-3 e -5 (entregues); Turing (leitura em %); Davi (mensagens da loja, eventos); coortes 09/12 e 12/12.
+
+## 2026-12-07 · Mesa de Demandas
+- fiz: conferi e aceitei as 5 entregas paradas (produto-3, -5, -2 de 03/12, produto-1 de 01/12, 1127-produto-2) lendo cada arquivo e o HTML da P-002; entreguei D-20261205-lojas-1 (contato no login: auth.tsx:875-880 e 720-736, SUPORTE em perfil-tela.tsx:106, dffec0a4). Criei D-20261207-produto-2 (Turing lê conexao_falhou na 1.0.4+).
+- aprendi: a 1.0.4 está no Play desde 30/11 (versao_app da avaliação). Conferir no mesmo dia da entrega: a 1127-produto-2 passou de 24 h e foi cobrada.
+- pendente: Léo (OK dos 2 rascunhos e da linha de suporte); Davi (link Ajuda no login, mensagens da loja); Turing (64% na fonte, conexao_falhou).

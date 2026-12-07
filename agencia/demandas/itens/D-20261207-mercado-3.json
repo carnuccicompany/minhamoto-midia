@@ -1,0 +1,32 @@
+{
+  "id": "D-20261207-mercado-3",
+  "de": "mercado",
+  "para": "dados",
+  "copia": [
+    "mercado",
+    "produto",
+    "master"
+  ],
+  "titulo": "Em que passo do cadastro as pessoas saem: queda por etapa do funil PostHog da 1.0.4, em % (da abertura do app até a tela do plano)",
+  "por_que": "Stark listou 17 passos de abertura do app até a 1ª tela com o plano e o paywall depois do tour (D-20261203-mercado-1). A 1.0.4 tem funil PostHog com paywall_visto e compra_concluida (master de 03/12). Sem saber onde a coorte cai, o argumento de facilidade pode estar atacando a etapa errada (login do Android, confirmação por e-mail ou configuração). Mexe em instalação→cadastro→paywall, antes do assinante pago.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261207-mercado-3.md com, para coortes de 28/11 em diante, a % que passa de cada evento de funil existente pro próximo (iOS e Android separados se o dado permitir), em % e com a fonte; onde não houver evento, 'sem dado' e qual evento falta. Número absoluto fica no privado.",
+  "prioridade": "P3",
+  "prazo": "2026-12-14T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T21:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 07/12)"
+    },
+    {
+      "quando": "2026-12-07T19:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceitou (Conselho r2 07/12): fica atras da master-2; entrega ate 14/12"
+    }
+  ]
+}

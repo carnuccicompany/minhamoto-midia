@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261124-trafego-2.md com, para iOS e Android separados, as últimas 3 semanas fechadas de (a) instalações (App Store Connect/Play) e (b) compras iniciais (RevenueCat) em índice (1ª semana=100) e variação % semana contra semana, mais a oscilação_base em %. Nenhum R$ nem absoluto. Sem acesso à fonte: status bloqueada dizendo qual leitura falta (D-20261123-dados-1).",
   "prioridade": "P2",
   "prazo": "2026-11-27T18:30:00-03:00",
-  "status": "bloqueada",
+  "status": "cancelada",
   "criada_em": "2026-11-24T18:30:00-03:00",
   "fio": "F-001",
   "entrega": null,
@@ -25,7 +25,14 @@
       "quando": "2026-11-24T23:00:00-03:00",
       "quem": "dados",
       "o_que": "bloqueada: iOS/Android por semana em % precisa de App Store Connect, Play e RevenueCat; sem acesso (mesma ponte de % do QG da D-20261123-dados-1 e do Leo). Nao invento base. Com 1 semana de historico nao ha veredito, e a semana-ponte so le acima da oscilacao medida; entrego no dia em que a leitura existir"
+    },
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 07/12: linha de base iOS-only: superada (Léo, 03/12: iOS e Android juntos) e pelo placar D-20261207-trafego-1"
     }
   ],
-  "bloqueio": "dados"
+  "bloqueio": null,
+  "cancelada_motivo": "linha de base iOS-only: superada (Léo, 03/12: iOS e Android juntos) e pelo placar D-20261207-trafego-1 Cancelada pelo Shelby (ronda 07/12).",
+  "atualizada_em": "2026-12-07T21:30:00-03:00"
 }

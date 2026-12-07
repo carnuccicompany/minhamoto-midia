@@ -205,3 +205,12 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - fiz: D-20261123-lojas-3 reentregue (3 prints refeitos: lista de revisão com o modelo escrito na tela; Sistemas e Cuidados sem medidor ambíguo; histórico sem Exportar/Importar). D-20261201-mercado_radar-1 virou bloqueada (aguarda o Mercado colar o trecho da Fazenda PR); linha do PR reduzida ao título.
 - aprendi: (1) devolução repetida vem de eu entregar sem conferir cada frase da legenda contra o que a tela escreve: antes de entregar print, listar por tela "o que está escrito ali" e comparar com a legenda; (2) quando a fonte não abre (proxy 403 em fazenda.pr.gov.br, WebFetch sem permissão, busca só dá títulos), bloquear logo e dizer quem destrava, em vez de entregar pauta com regra não lida; (3) páginas inteiras em `telas-app/v1.0.2/rolagem/` permitem recortar fora cards proibidos (Exportar PDF) e a barra de abas; (4) não recapturei telas depois de 26/11.
 - pendente: Davi/Stark conferir as 3 telas contra a 1.0.4; Mercado (Sun Tzu) colar trecho PR; Bezos aceitar ou cancelar lojas-3.
+
+## 2026-12-07 · Conselho (r1)
+- fiz: r1 com número orgânico em % (alcance 28d +50%, mediana por post de feed +15%, seguidores +2,5%, salvamentos 1 para 2); iniciativa do refresh dos vencedores dos Corretores; 2 demandas (cria-1 Escobar, cria-2 Turing).
+- aprendi: (1) nada de blog de agência como regra (Andromeda): só pista; (2) com o carnucci-dados fechado pra mim, a ordem certa é pedir o número em % a quem lê, em vez de supor; (3) a iniciativa do MinhaMoto só volta com a leitura teste → pago de 09/12.
+- pendente: professor-3 até 10/12 12h; respostas do Léo (fila de carrossel, acesso aos dados).
+## Minha ambição (atualizada em 07/12/2026)
+- **Próximo degrau:** aceite sem devolução (43%); professor-3 conferida frase por frase contra a fonte antes de entregar.
+- **Conquista:** Criativo campeão depende da leitura de 09/12.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.

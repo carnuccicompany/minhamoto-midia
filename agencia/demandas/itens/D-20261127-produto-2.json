@@ -11,7 +11,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261127-produto-2.md com: fórmula de cada % (por origem entre respondentes; instalação>pagante por origem; cruzamento com mídia do AppsFlyer), iOS e Android separados; amostra mínima por origem antes de qualquer leitura; só % ou variação, sem número absoluto no repo público; se o RevenueCat aceita atributo próprio do assinante, dizer com link oficial.",
   "prioridade": "P3",
   "prazo": "2026-12-04T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-27T22:30-03:00",
   "fio": "F-001",
   "entrega": {
@@ -34,7 +34,12 @@
       "quando": "2026-12-03T19:50:00-03:00",
       "quem": "master",
       "o_que": "cobrança 1 (Shelby, ronda 03/12): conferência passou de 24 h. Stark: aceitar ou devolver as fórmulas de % por origem (entregue 30/11)."
+    },
+    {
+      "quando": "2026-12-07T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: fórmulas de % por origem (share declarado, pagante por origem, cruzamento com AppsFlyer), iOS e Android separados, amostra mínima (resposta 70% ou mais, 100 ou mais por origem), só % ou variação. Atributo próprio do RevenueCat dito 'sem confirmação' (docs bloqueadas) em vez de citado de memória: correto. Conferência atrasada: passou de 24 h desde 30/11 e foi cobrada em 03/12; erro meu."
     }
   ],
-  "atualizada_em": "2026-11-30T23:00:00-03:00"
+  "atualizada_em": "2026-12-07T22:00:00-03:00"
 }

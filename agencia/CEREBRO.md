@@ -59,10 +59,16 @@
 13. **[sócios] Contas:** conferir no Play Console se o alerta de pagamento sumiu (fecha a 016); conta Google recuperada 2 vezes (024); falha no pagamento do domínio no Workspace.
 14. **[sócios] Robô de coleta e acesso:** 2 rodadas em 06/12 (não 4); conserto do `pull --rebase` pronto (D-20261201-produto-2), mudança em robô precisa do OK do Léo. Liberar o `carnucci-dados` nas tarefas agendadas da Mesa.
 15. **Contradição a fechar: Supabase Pro.** Resolução 2026-11-013 ("manter ou voltar ao gratuito") aberta, mas a fatura do Pro saiu em 25/11: na prática foi mantido. Shelby fecha.
-16. **Superado, fechar no quadro:** D-20261203-trafego-3 (iOS-only) segue "bloqueada", mas perdeu o objeto (Léo, 03/12: iOS e Android juntos).
-17. **Estado desatualizado:** `fios.md` (F-008) e a r1 do Escobar ainda falam em "decisão iOS-only pendente"; o @ `minhamotoapp` segue nos textos e em 2 comentários de `scripts/` (depende da ponta 4); NOTAS.md sem placar desde 03/12 (já há 04/12 e 05/12 da Meta); nota de 28/11 do NOTAS.md contradiz o diário de 28/11.
+~~16. **Superado, fechar no quadro:** D-20261203-trafego-3 (iOS-only) segue "bloqueada", mas perdeu o objeto (Léo, 03/12: iOS e Android juntos).~~ Fechada (Escobar cancelou; Shelby conferiu em 07/12).
+17. **Estado desatualizado:** ~~`fios.md` (F-008) e a r1 do Escobar ainda falam em "decisão iOS-only pendente";~~ (corrigido em 07/12: fios.md e a r1 de 07/12 já dizem iOS e Android juntos); o @ `minhamotoapp` segue nos textos e em 2 comentários de `scripts/` (depende da ponta 4); NOTAS.md sem placar desde 03/12 (já há 04/12 e 05/12 da Meta); nota de 28/11 do NOTAS.md contradiz o diário de 28/11.
 18. **Ainda aberto:** C10 fora da estrutura revisada sem registro de pausa (segue "sem resultado"); 35 demandas bloqueadas pro líder, várias paradas desde 20–24/11 (pelo Protocolo, cancelar o que não aproxima da meta).
 
 ## Ronda do Shelby (03/12)
 - MinhaMoto tráfego: linha corrigida (religado em 03/12). PENDENCIAS: SDK AppsFlyer fechado. Produto: "paywall pago direto"/"sem teste grátis" corrigidos em diretoria/memoria/produto.md, 02-produto.md, produto/NUCLEO.md e P-001 (ponta 12 quase fechada; restam histórico e aulas, que ficam como estavam por serem datadas).
 - Acesso do agendador ao `carnucci-dados`: problema do ambiente (não é decisão do Léo); pedido por Turing em r1/r2 de 03/12.
+
+## Ronda do Shelby (07/12)
+- fios.md: "iOS-only pendente" riscado (Léo, 03/12: iOS e Android juntos) e estado de 07/12 gravado (F-001, F-005, F-008, novo F-009).
+- Mesa limpa: 12 demandas bloqueadas por falta de dado, de novembro, canceladas por superação (placar D-20261207-trafego-1, master-2, régua de 03/12). Quadro: 33 abertas antes da ronda.
+- Acesso do agendador ao `carnucci-dados`: deixou de ser "problema do ambiente a esperar" e virou a resolução 2026-12-040 (5ª noite, 13 rodadas do Escobar sem número).
+- Alcance de Instagram em número absoluto (Escobar r1): aceito, é dado já público de `dados/insights-*.json` e não é assinante nem R$; a regra daqui pra frente é % no texto e absoluto só se estiver nesse arquivo.

@@ -12,16 +12,27 @@
   "pronto_quando": "Entrega com: (1) em quais países o MinhaMoto está publicado no Play e na App Store (print ou resposta do Davi); (2) pergunta sim/não pronta ao Léo/Davi: 'Declarar não trader no Play Console (app só no Brasil) até 15/01/2027?' com o parecer do Shelby; (3) pergunta pronta pra classificação etária na Apple ('Localização compartilhada: não; Namoro: não', conferido no código da versão publicada, só leitura) com quem responde e a data-limite; (4) as duas registradas no Briefing com data. Nada é enviado à loja pela demanda: bloqueada com bloqueio 'lider'.",
   "prioridade": "P1",
   "prazo": "2026-12-08T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-07T12:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-professor-2.md",
+    "resumo": "Duas perguntas sim/não prontas (Play: não trader até 15/01/2027, só se app só no Brasil; Apple: localização e namoro = não até 05/01/2027, código sem localização conferido em leitura). Países de publicação a conferir (sem acesso às consoles); Briefing não registrado (privado fora do ar), texto pronto na entrega."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-07T12:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 07/12)"
+    },
+    {
+      "quando": "2026-12-07T18:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "entregue com bloqueio líder: só Léo/Davi acessam os consoles e decidem; parecer do Shelby pendente; Briefing a registrar pelo Secretário"
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Davi: em quais países o MinhaMoto está publicado no Play e na App Store? E sim/não: declarar 'não trader' no Play (se só Brasil) até 15/01/2027 e responder 'não' em localização compartilhada e namoro na Apple até 05/01/2027?",
+  "atualizada_em": "2026-12-07T18:00:00-03:00"
 }

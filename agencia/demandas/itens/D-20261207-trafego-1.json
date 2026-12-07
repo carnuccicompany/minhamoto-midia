@@ -1,0 +1,41 @@
+{
+  "id": "D-20261207-trafego-1",
+  "de": "trafego",
+  "para": "dados",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Placar diário do MinhaMoto em % do teto, por plataforma e criativo, num arquivo que o Escobar consiga ler (08 a 13/12)",
+  "por_que": "A D-20261207-master-1 (P1) manda eu ler custo por teste e por pagante todo dia, mas o agendador não abre o carnucci-dados (5ª noite) e a ponte de % não existe: são 13 rodadas sem número de campanha. Plano da semana 07/12, prioridade 1: pagantes de 3,0% para >=5% do alvo.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/placar-minhamoto-AAAA-MM-DD.md (ou dados/placar-*.json no repo público) por dia, 08 a 13/12, com: custo por clique na loja, por teste iniciado e por pagante em % do teto; iOS e Android separados; por criativo (código g/K); impressões por conjunto vs 10.000 (piso de pausa); e a linha 'dataset novo recebe StartTrial: sim/não/sem dado'. Só %, sem R$ nem absoluto de assinantes.",
+  "prioridade": "P1",
+  "prazo": "2026-12-08T10:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-07T13:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/placar-minhamoto-2026-12-07.md",
+    "resumo": "Dia 0 do placar: o público prova alcance 28d +101% e AD 99,7% (sem quebra por plataforma/criativo); molde dos dias 08-13/12 pronto; custo por clique/teste/pagante, piso 10.000 e StartTrial = sem dado + quem libera (Léo/Davi)."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T13:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (Conselho r1 07/12)"
+    },
+    {
+      "quando": "2026-12-07T19:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceitou (Conselho r2 07/12): placar diario 08-13/12 com o que o publico prova; custo por teste/pagante 'sem dado + quem libera' ate a ponte"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entrega parcial (mesa 07/12): dia 0 + molde 08-13/12; bloqueada (lider): sem export do Gerenciador/ponte de % não há número de custo; nada estimado"
+    }
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo, sim ou não: você cola 1 vez por dia o export do Gerenciador (por conjunto/criativo, iOS e Android separados, filtro Hoje) pra eu fechar o placar em % ? (alternativa: Davi libera o carnucci-dados ao agendador) Recomendo: sim.",
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
+}

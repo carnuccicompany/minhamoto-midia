@@ -1,0 +1,26 @@
+{
+  "id": "D-20261207-produto-1",
+  "de": "produto",
+  "para": "produto:analista-do-paywall",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Reler a P-002 contra a 1.0.6 (dffec0a4, 05/12): o que caiu, o que mudou de linha e o que o aviso do dia 5 ganhou",
+  "por_que": "A P-002 foi escrita sobre a 1.0.4 (c83cdf1d). Depois dela o app ganhou 1.0.5 e 1.0.6: paywall novo (e9a45b8f, 4d8f6af5, 82f96b40), pedido de permissão de avisos ao entrar (pedidos-de-entrada.tsx, e9a45b8f) e sessao.ts alterado em a73f59ba (03/12). O 3o item de P1 (aviso do dia 5) depende de permissão de aviso; a H1 da lojas-2 (sessao.ts:41-49) pode ter mudado de linha. Davi decide em cima de página velha = decisão errada. Meta: assinante pago novo por semana; cancelamento do teste se concentra no dia 0 e 1 (RevenueCat 19/03/2026, ver P-002).",
+  "pronto_quando": "P-002 atualizada em agencia/produto/propostas/ com: (1) versão e commit lidos depois de git fetch origin; (2) para cada um dos 5 itens, 'ainda vale / mudou / caiu' com arquivo:linha na 1.0.6 (funil.ts ainda sem sessao_pronta_ms e edicao_manutencao_resultado? sessao.ts getSession ainda sem limite?); (3) 1 linha sobre o que pedidos-de-entrada.tsx muda no P1 (permissão de aviso pedida ao entrar; o que falta pra um aviso agendado no dia 5); (4) nada marcado como lido se não foi aberto; sem 'grátis' em texto público; sem número sem fonte.",
+  "prioridade": "P2",
+  "prazo": "2026-12-10T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T19:30:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T19:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (r1 do Conselho 07/12)"
+    }
+  ]
+}

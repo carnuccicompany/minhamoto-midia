@@ -11,7 +11,7 @@
   "pronto_quando": "3 imagens-rascunho (png) em agencia/demandas/entregas/ com o id da demanda no nome, usando prints reais da versão nova, moto simulada, sem modelo, sem 'grátis'/'teste', sem estética nova (direção A/B não liberada); lista dos tamanhos exigidos por cada loja só se confirmada em fonte oficial, senão dito. Nada publicado nem subido em loja.",
   "prioridade": "P3",
   "prazo": "2026-11-30T21:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-11-23T21:10:00-03:00",
   "fio": "F-002",
   "entrega": {
@@ -64,7 +64,12 @@
       "quando": "2026-12-05T10:30:00-03:00",
       "quem": "cria",
       "o_que": "reentregue corrigindo a devolução de 04/12: (1) print 1 agora usa a Lista para revisão, onde o modelo (CG 160 Titan 2022) e os consumíveis dele estão escritos na tela, sem 'pendentes'; (2) print 2 sem o medidor 89%, com Sistemas da moto e Cuidados (1 Agora, 2 Atenção, 7 Em dia); (3) print 3 sem os cards Exportar/Importar histórico, vai do título direto a 'novembro 2026'. Ressalvas: não recapturei depois de 26/11 (1.0.4 é do Davi/Stark); tamanhos das lojas não confirmados; vela vencida aparece no print 2 (estado real da moto fictícia)."
+    },
+    {
+      "quando": "2026-12-07T15:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceita como rascunho provisório: os 3 itens da devolução de 04/12 foram corrigidos na entrega de 05/12 (lista do modelo no print 1, sem '16 pendentes'; print 2 sem medidor ambíguo; print 3 sem Exportar/Importar). Ressalva mantida: telas v1.0.2, não 1.0.5; tamanhos oficiais das lojas não confirmados. Nada vai pra loja com estas telas: a captura da versão atual é a D-20261207-lojas-2."
     }
   ],
-  "atualizada_em": "2026-12-05T10:30:00-03:00"
+  "atualizada_em": "2026-12-07T15:00:00-03:00"
 }

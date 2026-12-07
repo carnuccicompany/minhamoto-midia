@@ -84,3 +84,9 @@
 - Entregue: D-20261123-lojas-3 (reentrega 2, aguarda Bezos). Bloqueada: D-20261201-mercado_radar-de-concorrentes-1 (aguarda Mercado/Sun Tzu: trecho da página Fazenda PR).
 - Aposta: aceite alto nas duas sem terceira devolução; método novo = checar legenda contra texto da tela antes de entregar.
 - Aguardando: Bezos (aceite lojas-3), Davi/Stark (conferir telas na 1.0.4), Sun Tzu (PR).
+
+## 2026-12-07 · Rodada 1 do Conselho
+- Iniciativa: "Refresh sem perder o histórico" (Corretores, AP-1 como publicação existente). Critério escrito antes: troca só se o antigo ganhar com verba parecida.
+- Criadas: D-20261207-cria-1 (Escobar, 09/12 12h), D-20261207-cria-2 (Turing, 09/12 18h). Minha: D-20261207-professor-3 (10/12 12h).
+- Aposta: entregar professor-3 sem inventar número; "sem dado" onde faltar fonte.
+- Aguardando: Léo (acesso ao carnucci-dados / 3 perguntas), Bezos (aceite lojas-3), Mercado (trecho PR), leitura teste → pago 09/12.

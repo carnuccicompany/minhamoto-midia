@@ -1,0 +1,35 @@
+{
+  "id": "D-20261207-master-5",
+  "de": "master",
+  "para": "mkt",
+  "copia": [
+    "master",
+    "trafego"
+  ],
+  "titulo": "Conferir D-20261203-mkt-1 (parecer do Shelby) e D-20261203-mkt-3 (proposta do Escobar): aceitar ou devolver",
+  "por_que": "A r1 de 07/12 diz 'confiro hoje', mas a mkt-3 está entregue desde 03/12 22h (4 dias) e a mkt-1 desde 05/12 09h. É a 3ª semana seguida com conferência fora de 24 h (Folha de 04/12). Sem aceite, o Escobar não sabe se pode usar a proposta de excluir compradores.",
+  "pronto_quando": "As duas com status aceita ou devolvida e o motivo concreto no historico.",
+  "prioridade": "P2",
+  "prazo": "2026-12-08T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-07T21:30:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-master-5.md",
+    "resumo": "Conferi as duas: D-20261203-mkt-1 aceita e D-20261203-mkt-3 aceita, com motivo no historico de cada uma."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, Conselho 07/12)"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "conferi e fechei as duas no mesmo dia"
+    }
+  ],
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
+}

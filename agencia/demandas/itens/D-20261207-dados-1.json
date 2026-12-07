@@ -1,0 +1,34 @@
+{
+  "id": "D-20261207-dados-1",
+  "de": "dados",
+  "para": "master",
+  "copia": [],
+  "titulo": "Ponte de % pública (só razões) do carnucci-dados pra leitura da coorte teste → pago, ou acesso de leitura ao privado pra tarefa do Turing",
+  "por_que": "Terceira rodada seguida em que o Dados não lê o funil: o relatório de 07/12 saiu com 0 de 6 etapas (D-20261130-dados-3, vencida 07/12 08h) e 9 demandas minhas ou de outros pra mim estão em 'sem dado'. A 1ª coorte teste → pago (28/11 a 01/12) fecha 7 dias em 09/12 (D-20261207-master-2, plano-semana-2026-12-07.md, prioridade 1). Sem ponte, a leitura de 09/12 sai 'sem dado' e o corte/escala do Tráfego segue por proxy.",
+  "pronto_quando": "Uma das duas: (A) arquivo público agencia/merito/resumo-pct.json, regerado ao menos 1x/dia, com % por etapa do funil (instalação→cadastro, cadastro→teste, teste→cancelamento dia 0 e 1, teste→pago) por plataforma e por coorte de início, mais a faixa de amostra (<30, 30 a 99, 100+) e NUNCA número absoluto; ou (B) a tarefa do Turing e a do Hemingway com leitura do carnucci-dados. Em qualquer caso, o arquivo ou o acesso existe até 08/12 20h, para a leitura de 09/12. Se só o Léo/Davi resolvem, status bloqueada com bloqueio 'lider' e pergunta sim/não.",
+  "prioridade": "P1",
+  "prazo": "2026-12-08T20:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-07T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 07/12)"
+    },
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "bloqueada (lider) pelo Shelby: a ponte pública de % só existe com o privado aberto à tarefa; a falha de 13 dias é minha (Folha de 11/12). Vira a resolução 2026-12-040. Sem acesso, o Turing segue com 'sem dado + quem libera' e o que o repositório público prova."
+    }
+  ],
+  "atualizada_em": "2026-12-07T21:30:00-03:00",
+  "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Léo",
+    "pergunta": "O agendador do Conselho pode ganhar leitura do carnucci-dados (sim/não; recomendo sim)? Com isso a ponte de % sai na primeira rodada e libera 7 demandas do Turing e do Escobar."
+  }
+}

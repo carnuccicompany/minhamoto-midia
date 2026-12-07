@@ -1,0 +1,31 @@
+{
+  "id": "D-20261207-mkt-1",
+  "de": "mkt",
+  "para": "trafego",
+  "copia": [
+    "mkt",
+    "dados"
+  ],
+  "titulo": "Proposta por escrito: o que fazer com o TESTE B e o AP-1 da ESCALA dos Corretores (cortar, trocar ou manter), pela régua do ranking",
+  "por_que": "CEREBRO 06/12 (leitura da Meta, que superestima venda): TESTE B ~3,7x o custo médio por compra e quase sem venda; AP-1 na ESCALA ~3x. Teste com poucos eventos por conjunto aprende pior: a Meta diz que conjuntos com menos de 50 conversões na semana custam ~28% mais por compra (https://ppc.land/meta-says-ad-sets-under-50-weekly-conversions-cost-28-more-per-purchase/, fonte secundária). Cada dia de verba em quem não vende atrasa a meta de lucro diário.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: tabela em % do custo médio por compra (7 dias) de cada criativo do TESTE B, TESTE A e ESCALA; para cada um cortar, manter ou trocar, com a regra escrita antes (amostra mínima, janela de 7 dias, nada decidido por 1 dia); quantos criativos cabem por CBO pro volume de verba; o que muda se a UTMify voltar. Só proposta: nenhuma campanha tocada, o Léo aprova.",
+  "prioridade": "P2",
+  "prazo": "2026-12-10T12:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-12-07T10:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T10:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-07T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceita no Conselho (r2 07/12); em andamento, travada pelo acesso ao Gerenciador/dado"
+    }
+  ]
+}

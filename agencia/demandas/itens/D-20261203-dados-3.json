@@ -1,33 +1,39 @@
 {
- "id": "D-20261203-dados-3",
- "de": "dados",
- "para": "master:auditor-de-entregas",
- "copia": [
-  "master"
- ],
- "titulo": "insights_diario do status.json passar a avisar dia sem arquivo de insights (hoje falta 02/12)",
- "por_que": "dados/ tem insights de 23/11 a 01/12 e de 03/12, mas nenhum com data UTC 02/12: coleta de 01/12 às 19h56Z e a seguinte às 01h05Z de 03/12 (29 h sem coleta). O status.json de 03/12 diz alerta=false. Sem série diária contínua, a variação do alcance (99,85% anúncio no arquivo de 03/12) vira interpolação, e a leitura diária do pago que volta hoje precisa de série sem buraco.",
- "pronto_quando": "status.json, bloco insights_diario, ganha o campo dias_sem_arquivo_7d (datas UTC sem insights-*.json nos últimos 7 dias) e alerta=true se a lista não for vazia; a rodada seguinte mostra 2026-12-02 na lista. Uma linha com a causa do 02/12 (execução do insights.yml que não rodou ou falhou, com id da execução) ou 'causa não achada'. Só leitura: nenhum workflow é alterado (mudança de workflow vai por demanda ao Davi).",
- "prioridade": "P2",
- "prazo": "2026-12-06T20:00:00-03:00",
- "status": "entregue",
- "criada_em": "2026-12-03T20:00:00-03:00",
- "fio": null,
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261203-dados-3.md",
-  "resumo": "vigia_insights.py e status.json insights_diario com dias_sem_arquivo_7d=[2026-12-02] e alerta=true (testado com --agora). Causa do 02/12: nenhuma execucao do insights.yml entre 01/12 19h56Z (run 46731937983) e 03/12 01h05Z (run 47008612301); agendador nao disparou, causa interna nao achada. Nenhum workflow alterado."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-03T20:00:00-03:00",
-   "quem": "dados",
-   "o_que": "criou (Conselho r1 03/12)"
+  "id": "D-20261203-dados-3",
+  "de": "dados",
+  "para": "master:auditor-de-entregas",
+  "copia": [
+    "master"
+  ],
+  "titulo": "insights_diario do status.json passar a avisar dia sem arquivo de insights (hoje falta 02/12)",
+  "por_que": "dados/ tem insights de 23/11 a 01/12 e de 03/12, mas nenhum com data UTC 02/12: coleta de 01/12 às 19h56Z e a seguinte às 01h05Z de 03/12 (29 h sem coleta). O status.json de 03/12 diz alerta=false. Sem série diária contínua, a variação do alcance (99,85% anúncio no arquivo de 03/12) vira interpolação, e a leitura diária do pago que volta hoje precisa de série sem buraco.",
+  "pronto_quando": "status.json, bloco insights_diario, ganha o campo dias_sem_arquivo_7d (datas UTC sem insights-*.json nos últimos 7 dias) e alerta=true se a lista não for vazia; a rodada seguinte mostra 2026-12-02 na lista. Uma linha com a causa do 02/12 (execução do insights.yml que não rodou ou falhou, com id da execução) ou 'causa não achada'. Só leitura: nenhum workflow é alterado (mudança de workflow vai por demanda ao Davi).",
+  "prioridade": "P2",
+  "prazo": "2026-12-06T20:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-03T20:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-dados-3.md",
+    "resumo": "vigia_insights.py e status.json insights_diario com dias_sem_arquivo_7d=[2026-12-02] e alerta=true (testado com --agora). Causa do 02/12: nenhuma execucao do insights.yml entre 01/12 19h56Z (run 46731937983) e 03/12 01h05Z (run 47008612301); agendador nao disparou, causa interna nao achada. Nenhum workflow alterado."
   },
-  {
-   "quando": "2026-12-05T12:00:00-03:00",
-   "quem": "master:auditor-de-entregas",
-   "o_que": "entregue: campo dias_sem_arquivo_7d no vigia e no status.json, alerta=true, causa do 02/12 (sem execucao do cron; causa interna nao achada)"
-  }
- ]
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-03T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 03/12)"
+    },
+    {
+      "quando": "2026-12-05T12:00:00-03:00",
+      "quem": "master:auditor-de-entregas",
+      "o_que": "entregue: campo dias_sem_arquivo_7d no vigia e no status.json, alerta=true, causa do 02/12 (sem execucao do cron; causa interna nao achada)"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceita: vigia reexecutado em 07/12 devolve dias_sem_arquivo_7d=[2026-12-02] e alerta=true; status.json bate; causa dita sem inventar; workflow intacto. Conferencia 2 dias depois da entrega."
+    }
+  ],
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
 }

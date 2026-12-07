@@ -179,3 +179,13 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - **Conquista:** Nota subiu: Play +0,13 em uma semana, ainda sem base de 30 dias nem histórico próprio.
 - **Item:** Creed Aventus.
 - **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".
+
+## 2026-12-07 · r1 do Conselho
+- fiz: lojas-r1.md; criei D-20261207-lojas-1 e -2. carnucci-dados fora do ar na sessão: nenhum número de funil por loja.
+- aprendi: o gargalo da nota é resposta parada (9 dias) e não falta de reclamação nova; prazo de loja sem dono é o maior risco de zerar download.
+- pendente: OK do Léo no 3★ iOS; IARC 11/12; entregar D-20261207-professor-2 até 08/12 12h; conferir entregas em até 24 h.
+
+## 2026-12-07 · Mesa de Demandas
+- fiz: D-20261207-professor-2 (bloqueada, líder: 2 perguntas sim/não prontas, países a conferir) e D-20261207-mkt-2 (entregue: mensagem, 5 passos, rotina). Código do app sem localização/namoro (leitura).
+- aprendi: sem acesso a Play Console, App Store Connect, Kavoo nem carnucci-dados, tudo que depende de tela fica "a conferir".
+- pendente: Davi dizer os países; parecer do Shelby sobre não trader; Secretário registrar no Briefing; cobrar Davi em 28/12 e 02/01.

@@ -1,0 +1,30 @@
+{
+  "id": "D-20261207-cria-1",
+  "de": "cria",
+  "para": "trafego",
+  "copia": [
+    "mkt"
+  ],
+  "titulo": "AP-1 da ESCALA: ID do post antigo e da cópia nova, com custo por venda de 7 dias em % do custo médio",
+  "por_que": "D-20261207-professor-3 (minha, P2 10/12) pede comparar AP-1 cópia x AP-1 antigo; a cópia na ESCALA está ~3x o custo médio e o antigo vende (CEREBRO 06/12). Sem os dois IDs de post e o custo por 7 dias lado a lado eu não consigo separar efeito de cópia de efeito de verba. Meu agente não lê o carnucci-dados.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261207-cria-1.md com: ID do post (publicação existente) do AP-1 antigo e da cópia; para cada um, custo por compra de 7 dias em % do custo médio da campanha, CTR e CPM em variação %, e a verba de cada um em % da campanha (pra separar o efeito verba). Fonte marcada: UTMify se voltou, senão Meta com a etiqueta 'superestima venda'. Sem R$ nem número absoluto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-09T12:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-12-07T13:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T13:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-07T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceita no Conselho (r2 07/12); em andamento, travada pelo acesso ao Gerenciador/dado"
+    }
+  ]
+}

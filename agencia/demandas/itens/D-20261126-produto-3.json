@@ -1,42 +1,48 @@
 {
- "id": "D-20261126-produto-3",
- "de": "produto",
- "para": "dados",
- "copia": [
-  "dados"
- ],
- "titulo": "1ª leitura em % do funil instalação > cadastro > pagante, por plataforma, assim que a 1.0.2 estiver ao vivo",
- "por_que": "O código de 25/11 tem SDK e o evento af_complete_registration; o RevenueCat recebe o UID do AppsFlyer. É a primeira vez que existe sinal pra dividir o instalado em 'cadastrou' e 'pagou'. A meta é novos assinantes pagos por semana e, sem a etapa que perde mais gente, a P-001 e o tráfego novo andam no escuro. Sem baseline ninguém promete ganho (06-produto.md, Lapidado).",
- "pronto_quando": "Arquivo em agencia/demandas/entregas/ com instalação>cadastro e cadastro>pagante em %, iOS e Android separados, diz a data em que a 1.0.2 passou a valer nas lojas e o tamanho da amostra só em faixa (pequena/média/grande), sem número absoluto. Se a versão ainda não estiver ao vivo ou o evento não chegar, o arquivo diz isso e o que falta, em vez de número.",
- "prioridade": "P2",
- "prazo": "2026-11-29T14:00:00-03:00",
- "status": "bloqueada",
- "criada_em": "2026-11-26T14:00:00-03:00",
- "fio": "F-001",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261126-produto-3.md",
-  "resumo": "Sem leitura: nenhum arquivo confirma a 1.0.2 ao vivo nem o evento af_complete_registration chegando. Registrei o que falta, a coorte e a regra de leitura (iOS/Android separados, 7 dias após a versão). Nenhum número inventado."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-11-26T14:00:00-03:00",
-   "quem": "produto",
-   "o_que": "criou"
+  "id": "D-20261126-produto-3",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "dados"
+  ],
+  "titulo": "1ª leitura em % do funil instalação > cadastro > pagante, por plataforma, assim que a 1.0.2 estiver ao vivo",
+  "por_que": "O código de 25/11 tem SDK e o evento af_complete_registration; o RevenueCat recebe o UID do AppsFlyer. É a primeira vez que existe sinal pra dividir o instalado em 'cadastrou' e 'pagou'. A meta é novos assinantes pagos por semana e, sem a etapa que perde mais gente, a P-001 e o tráfego novo andam no escuro. Sem baseline ninguém promete ganho (06-produto.md, Lapidado).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com instalação>cadastro e cadastro>pagante em %, iOS e Android separados, diz a data em que a 1.0.2 passou a valer nas lojas e o tamanho da amostra só em faixa (pequena/média/grande), sem número absoluto. Se a versão ainda não estiver ao vivo ou o evento não chegar, o arquivo diz isso e o que falta, em vez de número.",
+  "prioridade": "P2",
+  "prazo": "2026-11-29T14:00:00-03:00",
+  "status": "cancelada",
+  "criada_em": "2026-11-26T14:00:00-03:00",
+  "fio": "F-001",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261126-produto-3.md",
+    "resumo": "Sem leitura: nenhum arquivo confirma a 1.0.2 ao vivo nem o evento af_complete_registration chegando. Registrei o que falta, a coorte e a regra de leitura (iOS/Android separados, 7 dias após a versão). Nenhum número inventado."
   },
-  {
-   "quando": "2026-11-26T21:00:00-03:00",
-   "quem": "dados",
-   "o_que": "aceitei; só entrego % depois da 1.0.2 confirmada nas lojas (Davi/Shelby) e do evento chegando; senão em 29/11 14h entrego arquivo 'sem dado' com o que falta; sobrepõe o bloco de funil da dados-1 e da master-2, uma base só"
-  },
-  {
-   "quando": "2026-11-27T22:10:00-03:00",
-   "quem": "dados",
-   "o_que": "bloqueada pro líder: versão ao vivo não confirmada em nenhum arquivo (pergunta A do Conselho 26/11 sem resposta); arquivo sem número registra o que falta"
-  }
- ],
- "atualizada_em": "2026-11-27T22:10:00-03:00",
- "bloqueio": "lider",
- "pergunta": "Léo ou Davi, sim ou não: a 1.0.2 (com o SDK do AppsFlyer) já está ao vivo nas duas lojas? Se sim, diga o dia de cada loja. Recomendação: responder hoje olhando as lojas; começa a contagem dos 7 dias da primeira leitura do funil.",
- "pergunta_lider": "Léo ou Davi, sim ou não: a 1.0.2 (com o SDK do AppsFlyer) já está ao vivo nas duas lojas? Se sim, diga o dia de cada loja. Recomendação: responder hoje olhando as lojas; começa a contagem dos 7 dias da primeira leitura do funil."
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-26T14:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-11-26T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceitei; só entrego % depois da 1.0.2 confirmada nas lojas (Davi/Shelby) e do evento chegando; senão em 29/11 14h entrego arquivo 'sem dado' com o que falta; sobrepõe o bloco de funil da dados-1 e da master-2, uma base só"
+    },
+    {
+      "quando": "2026-11-27T22:10:00-03:00",
+      "quem": "dados",
+      "o_que": "bloqueada pro líder: versão ao vivo não confirmada em nenhum arquivo (pergunta A do Conselho 26/11 sem resposta); arquivo sem número registra o que falta"
+    },
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 07/12: 1ª leitura do funil: superada pela D-20261207-master-2 (coorte teste→pago e funil em %, 09/12)"
+    }
+  ],
+  "atualizada_em": "2026-12-07T21:30:00-03:00",
+  "bloqueio": null,
+  "pergunta": "Léo ou Davi, sim ou não: a 1.0.2 (com o SDK do AppsFlyer) já está ao vivo nas duas lojas? Se sim, diga o dia de cada loja. Recomendação: responder hoje olhando as lojas; começa a contagem dos 7 dias da primeira leitura do funil.",
+  "pergunta_lider": "Léo ou Davi, sim ou não: a 1.0.2 (com o SDK do AppsFlyer) já está ao vivo nas duas lojas? Se sim, diga o dia de cada loja. Recomendação: responder hoje olhando as lojas; começa a contagem dos 7 dias da primeira leitura do funil.",
+  "cancelada_motivo": "1ª leitura do funil: superada pela D-20261207-master-2 (coorte teste→pago e funil em %, 09/12) Cancelada pelo Shelby (ronda 07/12)."
 }

@@ -1,0 +1,27 @@
+{
+  "id": "D-20261207-produto-2",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Ler % de conexao_falhou por motivo e plataforma na 1.0.4 em diante, assim que o carnucci-dados abrir",
+  "por_que": "A 1.0.4 está no Play desde 30/11 no mais tardar (avaliação do Play de 30/11 traz versao_app 1.0.4, dados/avaliacoes/ultimas.json), então a leitura que a D-20261201-produto-1 deixou 'aguardando' já tem janela. Sem ela o login Android (1★ de 29/11) segue sem prova de causa.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261207-produto-2.md com % de sessões com conexao_falhou por motivo (prova_recusada, sem_rede, sem_resposta, status_http) em Android e iOS, só em %, janela só na 1.0.4 ou mais nova, menos de 30 sessões = sem veredito; ou 'carnucci-dados inacessível' com o que falta.",
+  "prioridade": "P2",
+  "prazo": "2026-12-10T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T22:00:00-03:00",
+  "fio": "F-008",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Mesa de Demandas 07/12)"
+    }
+  ],
+  "atualizada_em": "2026-12-07T22:00:00-03:00"
+}

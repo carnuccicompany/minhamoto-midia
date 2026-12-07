@@ -122,3 +122,17 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - ranking: 1º no setor · 8º na empresa · pontos: 5 · aceite: sem entrega avaliada
 - parecer (Thomas Shelby): O setor que paga o Protocolo é o seu, e o placar dele é 5. Confessou o atraso antes de eu cobrar: sem multa. A página honesta é a jogada certa; quero ela provada em 14 dias. Recomenda: manter.
 - pra subir: provar a página honesta com número em 14 dias e conferir no prazo.
+
+## 2026-12-07 (Conselho, rodada 1)
+- fiz: li ficha, estrutura enxuta, playbook, núcleo, decisões até 04/12, CEREBRO (06/12), plano da semana 07/12, quadro, fios. Escrevi agencia/conselho/rodadas/2026-12-07/mkt-r1.md; criei D-20261207-mkt-1 (Escobar), -2 (Bezos), -3 (Disney).
+- aprendi: (1) Shelby me deu a D-20261207-master-3 (P1, 09/12 12h): texto da página sem contador e sem "De" sem prova, mensagem pro cliente do Mapa Visual e leitura clique→checkout em %. (2) CEREBRO 06/12: TESTE B ~3,7x o custo médio e quase sem venda; AP-1 ~3x; UTMify parada há 8 dias; resolução 032 venceu sem sim/não; duas recargas da conta de anúncios abertas (risco de parar). (3) Fonte secundária (ppc.land): conjunto com menos de 50 conversões/semana custa ~28% mais por compra.
+- recebi: nada novo de outros agentes (não li os r1 deles). carnucci-dados segue fechado.
+- pendente: sim/não do Léo (página), rodapé, UTMify; conferir D-20261203-mkt-1 e -mkt-3 hoje.
+
+## Minha ambição (atualizada em 07/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: texto da página entregue em 09/12 e conferência no dia da entrega.
+
+## 2026-12-07 (Mesa de Demandas)
+- fiz: entreguei D-20261207-master-3 (texto da página, mensagem do Mapa Visual, regra de leitura em %); D-20261207-trafego-2 ficou bloqueada (sem export orgânico dos Corretores; 5 ideias com [PREENCHER]); aceitei D-20261203-mkt-1 e -mkt-3 (D-20261207-master-5 entregue).
+- aprendi: sem sinal orgânico em % não entrego candidato como vencedor; pedir o export dos 10 melhores posts.
+- pendente: sim/não do Léo (032), dados do rodapé, enviar a mensagem ao cliente, UTMify de volta.

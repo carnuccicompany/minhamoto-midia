@@ -1,0 +1,25 @@
+{
+  "id": "D-20261207-mkt-3",
+  "de": "mkt",
+  "para": "cria",
+  "copia": [
+    "mkt"
+  ],
+  "titulo": "2 roteiros em texto, cada um nascido de um vencedor da UTMify, com UMA variável trocada (gancho ou CTA)",
+  "por_que": "TESTE B (novos) quase sem venda em 04 e 05/12 (CEREBRO 06/12); regra do Léo de 30/11: criativo novo nasce de criativo validado, nome por partes (ex.: K8 - Corretores - G03 B02 C01). Vencedores 7 dias: AP-4, K2, DD10 (CEREBRO). Variável isolada é a única forma de ler o que mexeu.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 2 roteiros de 15 a 30 s, cada um citando o criativo de origem, a variável trocada, o que NÃO muda, o nome por partes, voz só da Ana Paula, sem preço fora do liberado, sem promessa de renda, sem estatística sem fonte. Só texto: nada é produzido nem sobe sem OK do Léo.",
+  "prioridade": "P3",
+  "prazo": "2026-12-14T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T10:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T10:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "D-20261207-mkt-2",
+  "de": "mkt",
+  "para": "lojas",
+  "copia": [
+    "mkt"
+  ],
+  "titulo": "Atendimento dos Corretores: mensagem pronta pro comprador de 04/12 (material errado) e rotina de entrega em 1 dia útil com prova",
+  "por_que": "CEREBRO 06/12, ponta 7: comprador de 04/12 com material errado (rascunho pronto) e outro de 25/11 sem material há 11 dias; risco de estorno e de reclamação, que pesa na conta de anúncio e no custo por venda. Atendimento é funil (NUCLEO regra 8). O caso de 25/11 está na D-20261207-master-3; aqui é o de 04/12 e a rotina.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) mensagem curta pro comprador de 04/12 pro Léo enviar, sem dado pessoal no arquivo; (2) passo a passo de 5 linhas pra confirmar na Kavoo qual produto o pedido contém e reenviar; (3) rotina: toda compra sem acesso respondida em até 1 dia útil, com onde guardar a prova de entrega (print, sem dado de cliente no repositório público). Nada é enviado por agente.",
+  "prioridade": "P1",
+  "prazo": "2026-12-08T12:00:00-03:00",
+  "status": "devolvida",
+  "criada_em": "2026-12-07T10:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-mkt-2.md",
+    "resumo": "Mensagem pro comprador de 04/12 (Léo envia), passo a passo de 5 linhas na Kavoo (nomes de menu a conferir) e rotina de resposta em 1 dia útil com prova guardada no privado. Nada enviado por agente."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T10:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-07T15:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceito, P1 08/12 12h. Entrego na Mesa de hoje: mensagem pro comprador de 04/12, passo a passo de 5 linhas na Kavoo e rotina de 1 dia útil com prova sem dado de cliente. Nada enviado por agente. Não tenho acesso à Kavoo: passo a passo sai da documentação oficial, sem ela marco 'a conferir'."
+    },
+    {
+      "quando": "2026-12-07T18:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "entregue: mensagem, 5 passos e rotina; sem acesso à Kavoo, menus marcados a conferir"
+    },
+    {
+      "quando": "2026-12-07T19:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "devolvida, faltam 3 ajustes: (1) a mensagem do item 1 promete 'a gente cuida da devolução sem enrolação' e 'libero na hora', o que contradiz a regra do próprio arquivo (sem prometer reembolso/prazo até o Léo confirmar os termos da Kavoo): trocar por texto sem promessa de devolução (ex.: 'se algo não funcionar, me chama aqui que eu resolvo') e deixar a oferta de devolução só como opção do Léo, fora do texto padrão, e idem na rotina ('oferecer a devolução na hora' só se o Léo decidir); (2) os 5 passos usam menus da Kavoo 'a conferir' e o item 4 depende de botão de reenvio que pode não existir: o Léo deve conferir na tela e o arquivo trazer a marca 'conferir antes de enviar' no topo da mensagem, não só no passo 2; (3) a pasta de prova no carnucci-dados está 'a criar': dizer o caminho exato (ex.: provas-entrega/AAAA-MM/) e quem cria. O resto (5 linhas, rotina de 1 dia útil, sem dado pessoal, nada enviado por agente) está aceito."
+    }
+  ],
+  "atualizada_em": "2026-12-07T19:00:00-03:00"
+}

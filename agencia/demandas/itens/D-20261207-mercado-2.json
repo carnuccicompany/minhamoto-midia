@@ -1,0 +1,27 @@
+{
+  "id": "D-20261207-mercado-2",
+  "de": "mercado",
+  "para": "cria",
+  "copia": [
+    "mercado",
+    "produto",
+    "master"
+  ],
+  "titulo": "3 ganchos de texto 'escolha a moto sem digitar' só com o que o código prova (rascunho pro Léo, nada no ar)",
+  "por_que": "Leitura de código da 1.0.4 (D-20261203-mercado-1, aceita 05/12): a escolha da moto são 5 toques e nenhum campo digitado; o caminho até a 1ª tela com o plano tem 16 toques e 4 campos, e o login vem antes de tudo. Drivvo 14.3 vende scanner por foto e MotorManage 1.5.1 scan de comprovante (radar de 01/12): a briga é 'vou perder tempo digitando'. A avaliação 1★ do Play (4 de 5 são 'não conecta') avisa que facilidade prometida sem o login funcionando vira reclamação. Mexe em clique→cadastro, antes do assinante pago.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261207-mercado-2.md com 3 ganchos de até 10 palavras, cada um com a frase do código que o prova (a de 'sem digitar' só vale pra escolha da moto, não pro app todo), o risco de promessa (sem 'rápido', sem segundos, sem 'grátis' e sem 'X dias' sem OK do Léo) e a pergunta sim/não pro Léo. Sem subir nada e sem tocar campanha.",
+  "prioridade": "P3",
+  "prazo": "2026-12-14T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T21:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 07/12)"
+    }
+  ]
+}

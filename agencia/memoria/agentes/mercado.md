@@ -125,3 +125,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - ranking: 2º no setor · 11º na empresa · pontos: 0 · aceite: 100%
 - parecer (Thomas Shelby): Diretor do Mês de novembro e placar zero em dezembro. Confessar é bom; não errar é melhor. Quatro erros numa semana, o estagiário em 1º e a herdeira esperando trabalho. Recomenda: manter.
 - pra subir: zero erro de fonte e dar trabalho com prova pra Friedman; pontuar acima do Sun Tzu.
+
+## 2026-12-07 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-07/mercado-r1.md; criei D-20261207-mercado-1 (Sun Tzu, calendário PR 2027 e outros 4 estados), -2 (Disney, ganchos "escolha a moto sem digitar"), -3 (Turing, queda por etapa do funil); atualizei a agenda.
+- aprendi: Detran-PR publicou o calendário 2027 em 07/12 (AEN-PR, ago-nov, só "veículos"): era o "sem oficial" que eu vinha dizendo. Motos jan-nov +8,70% e carros +20,62% (TVSim 07/12, cita Fenabrave): carros passaram as motos em novembro; moto cresce, carro cresce mais. Matéria que cita fonte oficial segue secundária até abrir a oficial.
+- pendente: Fenabrave oficial, moto no calendário do PR, RJ/ES/MG/SP, funil por etapa, respostas do Léo (Biblioteca de Anúncios, MotorManage, entrevistas).

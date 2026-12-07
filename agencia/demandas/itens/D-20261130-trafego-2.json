@@ -1,37 +1,43 @@
 {
- "id": "D-20261130-trafego-2",
- "de": "trafego",
- "para": "master",
- "copia": [
-  "master",
-  "trafego"
- ],
- "titulo": "Levar ao Léo 2 sim/não: (1) pode escrever 'teste de 7 dias' em anúncio, landing e loja? (2) criar 2º conjunto otimizando teste iniciado quando a corrente fechar?",
- "por_que": "decisoes.md de 30/11 corrigiu: o app TEM teste de 7 dias com cartão e o 'grátis' só entra em comunicação com OK do Léo. Hoje os 2 conjuntos otimizam IC (clique na loja); a Meta (developers.facebook.com/documentation/app-ads/advantage-app-campaigns, aberto em 30/11) aceita otimizar por evento padrão de app, sem citar volume mínimo. Teste iniciado é evento mais perto da assinatura que IC e a régua do Léo agora é o teste; sem resposta, a copy segue sem a promessa e a otimização segue no IC.",
- "pronto_quando": "Os 2 sim/não escritos pro Léo (com a recomendação do Tráfego: 1 SIM só depois do Léo liberar a copia, 2 SIM como 2º conjunto pequeno, nada de trocar o conjunto que roda) e status 'bloqueada' com bloqueio 'lider' e a pergunta pronta. Nada vai ao ar.",
- "prioridade": "P2",
- "prazo": "2026-12-03T12:00:00-03:00",
- "status": "bloqueada",
- "criada_em": "2026-11-30T20:30:00-03:00",
- "fio": "F-008",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261130-trafego-2.md",
-  "resumo": "2 sim/não escritos pro Léo com recomendação (1 SIM com aviso da cobrança e OK por peça; 2 SIM como 2º conjunto pequeno após 03/12, sem trocar o que roda). Nada vai ao ar."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-11-30T20:30:00-03:00",
-   "quem": "trafego",
-   "o_que": "criou (Conselho 30/11, r1)"
+  "id": "D-20261130-trafego-2",
+  "de": "trafego",
+  "para": "master",
+  "copia": [
+    "master",
+    "trafego"
+  ],
+  "titulo": "Levar ao Léo 2 sim/não: (1) pode escrever 'teste de 7 dias' em anúncio, landing e loja? (2) criar 2º conjunto otimizando teste iniciado quando a corrente fechar?",
+  "por_que": "decisoes.md de 30/11 corrigiu: o app TEM teste de 7 dias com cartão e o 'grátis' só entra em comunicação com OK do Léo. Hoje os 2 conjuntos otimizam IC (clique na loja); a Meta (developers.facebook.com/documentation/app-ads/advantage-app-campaigns, aberto em 30/11) aceita otimizar por evento padrão de app, sem citar volume mínimo. Teste iniciado é evento mais perto da assinatura que IC e a régua do Léo agora é o teste; sem resposta, a copy segue sem a promessa e a otimização segue no IC.",
+  "pronto_quando": "Os 2 sim/não escritos pro Léo (com a recomendação do Tráfego: 1 SIM só depois do Léo liberar a copia, 2 SIM como 2º conjunto pequeno, nada de trocar o conjunto que roda) e status 'bloqueada' com bloqueio 'lider' e a pergunta pronta. Nada vai ao ar.",
+  "prioridade": "P2",
+  "prazo": "2026-12-03T12:00:00-03:00",
+  "status": "cancelada",
+  "criada_em": "2026-11-30T20:30:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261130-trafego-2.md",
+    "resumo": "2 sim/não escritos pro Léo com recomendação (1 SIM com aviso da cobrança e OK por peça; 2 SIM como 2º conjunto pequeno após 03/12, sem trocar o que roda). Nada vai ao ar."
   },
-  {
-   "quando": "2026-12-01T09:40-03:00",
-   "quem": "master",
-   "o_que": "bloqueada (lider): perguntas prontas na entrega; decisao 2026-11-021 sugerida no Conselho de 30/11"
-  }
- ],
- "bloqueio": "lider",
- "pergunta": "Léo, 2 sim/não: (1) posso escrever 'teste de 7 dias' em anúncio e roteiro, sempre avisando que o cartão é cobrado ao fim (sem 'grátis' sozinho; loja e prints seguem sem)? Recomendação: SIM, peça a peça com seu OK. (2) posso criar um 2º conjunto pequeno otimizando teste iniciado depois da leitura de 03/12, sem mexer no que roda, pausado pra você ligar? Recomendação: SIM.",
- "atualizada_em": "2026-12-01T09:40-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-11-30T20:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (Conselho 30/11, r1)"
+    },
+    {
+      "quando": "2026-12-01T09:40-03:00",
+      "quem": "master",
+      "o_que": "bloqueada (lider): perguntas prontas na entrega; decisao 2026-11-021 sugerida no Conselho de 30/11"
+    },
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 07/12: sim/não de 'teste de 7 dias' em anúncio: o Léo decidiu em 03/12 (decisoes.md: testar em um criativo, ele revisa a peça)"
+    }
+  ],
+  "bloqueio": null,
+  "pergunta": "Léo, 2 sim/não: (1) posso escrever 'teste de 7 dias' em anúncio e roteiro, sempre avisando que o cartão é cobrado ao fim (sem 'grátis' sozinho; loja e prints seguem sem)? Recomendação: SIM, peça a peça com seu OK. (2) posso criar um 2º conjunto pequeno otimizando teste iniciado depois da leitura de 03/12, sem mexer no que roda, pausado pra você ligar? Recomendação: SIM.",
+  "atualizada_em": "2026-12-07T21:30:00-03:00",
+  "cancelada_motivo": "sim/não de 'teste de 7 dias' em anúncio: o Léo decidiu em 03/12 (decisoes.md: testar em um criativo, ele revisa a peça) Cancelada pelo Shelby (ronda 07/12)."
 }

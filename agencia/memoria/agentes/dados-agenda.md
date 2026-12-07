@@ -99,3 +99,8 @@
 - Entregues hoje: D-20261130-cria-2 (r2, recorte por plataforma; aguardando conferência da Disney/Hemingway). Bloqueada (lider): D-20261203-produto-4 (PostHog; pergunta ao Léo).
 - Devo: D-20261203-produto-1 e -mkt-2 (06/12 12h), relatório de 07/12, Régua do teste 09/12 (coorte 28/11 a 01/12). 05/12: 1ª janela de teste→pago.
 - Esperar: Léo (print RevenueCat/AppsFlyer, acesso ao PostHog); Davi (1.0.4 ao vivo no Play).
+
+## Atualização 2026-12-07 (Conselho)
+- Iniciativa: "Régua do teste", 1ª leitura 09/12 (coorte 28/11 a 01/12), 2ª em 13/12. Trava: ponte de % ou print do RevenueCat.
+- Criei D-20261207-dados-1 (Shelby, ponte de %), -2 (Hemingway, relatório 14/12), -3 (Escobar, 1º clique pago).
+- Devo: master-2 (09/12), produto_analista-do-paywall-1 (vencida 07/12), professor-1 (08/12), dados-3 do Hemingway (devolver).

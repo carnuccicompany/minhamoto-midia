@@ -11,17 +11,30 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261205-lojas-1.md com: (1) onde na tela de login e na tela de erro de entrada caberia uma linha de contato (arquivo:linha da branch da 1.0.4), (2) risco e esforço em horas, (3) pergunta sim/não ao Davi. Nada é alterado no app.",
   "prioridade": "P3",
   "prazo": "2026-12-12T18:00:00-03:00",
-  "status": "aberta",
+  "status": "aceita",
   "criada_em": "2026-12-05T10:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261205-lojas-1.md",
+    "resumo": "Contato no login cabe no rodapé auth.tsx:875-880 e no aviso de erro auth.tsx:720-736; 1 a 2 h, risco baixo; pergunta sim/não ao Davi (recomendo sim)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-05T10:00:00-03:00",
       "quem": "lojas",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-07T22:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregou: proposta com arquivo:linha, esforço, risco e pergunta ao Davi; nada alterado no app"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceitou: arquivo:linha (auth.tsx:875-880 e 720-736) conferido, esforço 1 a 2 h e risco baixo presentes, pergunta sim/não ao Davi clara, nada alterado no app. Pergunta segue pro Davi (recomendo sim): incluir link 'Ajuda' com o e-mail de suporte no rodapé do login e no aviso de erro na próxima build?"
     }
   ],
-  "atualizada_em": "2026-12-05T10:00:00-03:00"
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
 }

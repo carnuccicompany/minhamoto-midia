@@ -10,7 +10,7 @@
   "pronto_quando": "Na 1ª leitura depois da build com SDK (Turing prevê 30/11), arquivo em agencia/demandas/entregas/D-20261123-trafego-3.md com, para onboarding_complete, paywall_view e compra inicial (RevenueCat): eventos da semana como % de 50 e a % de eventos com origem identificada; recomendação de qual é o evento mais perto da compra que passa de 50 por semana. Se o SDK não entrou na build, status 'bloqueada' dizendo isso e usando o Plano B de D-20261122-master-5. Só % e variação, nenhum absoluto.",
   "prioridade": "P3",
   "prazo": "2026-11-30T20:00:00-03:00",
-  "status": "bloqueada",
+  "status": "cancelada",
   "criada_em": "2026-11-23T19:30:00-03:00",
   "fio": "F-001",
   "entrega": {
@@ -28,8 +28,14 @@
       "quando": "2026-11-30T20:00:00-03:00",
       "quem": "dados",
       "o_que": "entregue a régua (agencia/demandas/entregas/D-20261123-trafego-3.md); leitura de eventos por semana sem dado: falta ponte de % com funil_app (QG) ou o Léo abrir o carnucci-dados"
+    },
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "cancelada pelo Shelby na ronda de 07/12: eventos por etapa do funil: superada pelo funil PostHog da 1.0.4 e pela régua de duas camadas (teste só pausa, escala com teste→pago)"
     }
   ],
-  "atualizada_em": "2026-11-30T20:00:00-03:00",
-  "bloqueio": "qg"
+  "atualizada_em": "2026-12-07T21:30:00-03:00",
+  "bloqueio": null,
+  "cancelada_motivo": "eventos por etapa do funil: superada pelo funil PostHog da 1.0.4 e pela régua de duas camadas (teste só pausa, escala com teste→pago) Cancelada pelo Shelby (ronda 07/12)."
 }

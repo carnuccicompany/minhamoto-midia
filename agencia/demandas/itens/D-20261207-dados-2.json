@@ -1,0 +1,25 @@
+{
+  "id": "D-20261207-dados-2",
+  "de": "dados",
+  "para": "dados:relatorio-semanal",
+  "copia": [
+    "dados"
+  ],
+  "titulo": "Relatório de 14/12: bloco 'Régua do teste' (coorte teste → pago em %, por plataforma) e funil completo em % no topo",
+  "por_que": "O relatório de 07/12 (dados/relatorios/2026-12-07.md) tem 0 de 6 etapas do funil e abre com mediana de alcance de post, que não vende: alcance 28d da conta dobrou (26.439 → 53.138) e 99,7% é anúncio; orgânico do MinhaMoto é 0,4% do alcance. A meta é assinante pago e a 1ª e a 2ª leitura de coorte saem em 09/12 e 13/12 (plano-semana-2026-12-07.md). Benchmark só de referência: RevenueCat 2026, teste → pago mediana 37,4% para teste de 5 a 9 dias (https://www.revenuecat.com/state-of-subscription-apps/).",
+  "pronto_quando": "dados/relatorios/2026-12-14.md abrindo com: (1) a linha 'isso aproxima do lucro diário?'; (2) 'Régua do teste' em % por plataforma (iOS e Android), com 'x de n' e faixa de amostra, contra 25,5% e 37,4% marcados como referência; (3) funil de 6 etapas em %, cada uma com fonte ou 'sem dado + quem libera'; (4) o bloco de orgânico reduzido a 5 linhas. Lê a ponte da D-20261207-dados-1 se existir; se não existir, escreve 'sem dado' e cita a demanda. Conferido por mim contra insights-*.json antes de entregar.",
+  "prioridade": "P2",
+  "prazo": "2026-12-14T08:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-07T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 07/12)"
+    }
+  ]
+}

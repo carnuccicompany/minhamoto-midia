@@ -1,0 +1,34 @@
+{
+  "id": "D-20261207-master-6",
+  "de": "master",
+  "para": "dados",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Conferir D-20261203-dados-3 (vigia de dia sem arquivo do Ness): aceitar ou devolver; e fechar a D-20261123-dados_relatorio-semanal-1 (entregue desde 26/11)",
+  "por_que": "A r1 de 07/12 diz 'falta eu conferir, faço hoje'; a dados-3 está entregue desde 05/12 12h e a outra desde 26/11 (11 dias). Entrega sem conferência não conta como aceite no mérito.",
+  "pronto_quando": "As duas com status aceita ou devolvida e o motivo no historico.",
+  "prioridade": "P2",
+  "prazo": "2026-12-08T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-07T21:30:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-master-6.md",
+    "resumo": "dados-3 aceita (vigia reexecutado: dias_sem_arquivo_7d=[02/12], alerta true); relatorio-semanal-1 aceita (por_formato presente em 25/11, 26/11 e 07/12)."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T21:30:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, Conselho 07/12)"
+    },
+    {
+      "quando": "2026-12-07T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entregue: as duas conferidas e aceitas (ver entrega)"
+    }
+  ],
+  "atualizada_em": "2026-12-07T23:00:00-03:00"
+}

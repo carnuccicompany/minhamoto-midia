@@ -1,0 +1,30 @@
+{
+  "id": "D-20261207-dados-3",
+  "de": "dados",
+  "para": "trafego",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Sim/não à regra de decisão em duas camadas e a data do 1º clique pago do MinhaMoto religado (BM nova)",
+  "por_que": "O MinhaMoto voltou a gastar em 06/12 (plano-semana-2026-12-07.md) e a regra de 03/12 (D-20261203-dados-1, aceita como régua) diz: teste só pausa, escalar exige teste → pago por coorte. Sem a data do 1º clique pago eu não sei quando cada coorte fecha 7 dias, e a leitura de 13/12 (2ª coorte) depende dela. A pergunta ficou bloqueada por 4 dias esperando o Léo; o Tráfego tem o dado no Gerenciador (só leitura).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) dia e hora BRT do 1º clique pago da conta nova e quantos conjuntos ligados (só a contagem); (2) o mesmo código do criativo no link do OneLink dos 5 anúncios, só nomes; (3) sim ou não à regra 'custo por teste iniciado ≤ 25,5% do teto por pagante, com piso de 10.000 impressões e 72 h'; se não, qual regra vale. Sem R$ e sem ação em campanha.",
+  "prioridade": "P2",
+  "prazo": "2026-12-09T18:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-12-07T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-07T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 07/12)"
+    },
+    {
+      "quando": "2026-12-07T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceita no Conselho (r2 07/12); em andamento, travada pelo acesso ao Gerenciador/dado"
+    }
+  ]
+}
