@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-06T21:41:00-03:00",
+ "rodada": "2026-12-07T08:41:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada a re-disparar",
@@ -9,7 +9,7 @@
   ]
  },
  "publicacao_hoje": {
-  "slots": "06/12 fechou 4/4 IG+FB (E10, B04, DV26, M11)",
+  "slots": "06/12 fechou 4/4 IG+FB; último M11 (21h BRT)",
   "proximo": "12h02 BRT 07/12"
  },
  "dias_de_fila": 10.25,
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "nenhuma (sem P1 aberta, sem atrasadas; Mesa roda quarta)"
+  "nenhuma (sem P1 aberta/devolvida, sem atrasadas 2d+; Mesa roda quarta)"
  ],
  "alertas": [
   "fila 10.25 dias (<14): aviso de estoque, já avisado; abaixo de 7 dias vira urgente"
@@ -25,18 +25,18 @@
  "insights_diario": {
   "data_utc_hoje": "2026-12-07",
   "alerta": true,
-  "ultimo_arquivo": "dados/insights-2026-12-06.json",
+  "ultimo_arquivo": "dados/insights-2026-12-07.json",
   "erros": [],
-  "linha": "insights-2026-12-06 ok; aguardando cron 23h41 BRT; único dia sem arquivo nos 7d: 2026-12-02",
   "dias_sem_arquivo_7d": [
    "2026-12-02"
-  ]
+  ],
+  "linha": "insights de hoje ok (coletado 08h27 BRT); único dia sem arquivo nos 7d: 2026-12-02 (histórico)"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": "nenhuma",
+  "P1_aberta": "nenhuma (P1 todas bloqueadas pro líder)",
   "atrasadas_2d+": [],
-  "mesa": "última 05/12 08h40"
+  "mesa": "última 05/12 08h40; não disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
