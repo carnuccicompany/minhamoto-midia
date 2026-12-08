@@ -336,3 +336,4 @@
 - 06/12 08h41 · Vigia: tarefas MM todas ok, sem P1/atrasadas, fila 11,25 dias (45 não publicados), segredos ok, insights de hoje ok; nenhuma ação, sem aviso.
 - 06/12 21h41 · Vigia: tarefas MM todas ok, 06/12 fechou 4/4 posts IG+FB; fila 10,25 dias (41 não publicados, aviso <14, não urgente); 0 pendentes; sem P1/atrasadas (Mesa não disparada); segredos ok; insights ok. Sem aviso.
 - 07/12 08h41 · Vigia: tarefas MM todas ok; 06/12 fechou 4/4 posts IG+FB; fila 10,25 dias (41 não publicados, aviso <14, não urgente); 0 pendentes; sem P1 aberta/atrasadas 2d+ (Mesa não disparada); segredos ok; insights de hoje ok. Sem aviso.
+- 07/12 21h41 · Vigia: tarefas MM todas ok; 07/12 fechou 4/4 posts IG+FB; fila 9,5 dias (38 não publicados, aviso <14, não urgente); 0 pendentes; Mesa já rodou hoje (não disparada; 3 P1 novas ficam pra próxima); segredos ok; insights ok. Sem aviso.
