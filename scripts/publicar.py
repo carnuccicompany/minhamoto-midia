@@ -74,6 +74,41 @@ def publicar_fb(post):
     return chamar("POST", f"{FB}/feed", dados)["id"]
 
 
+# Estilo VISUAL de cada linha (Léo, 08/12): nunca publicar dois posts do mesmo estilo seguidos.
+# "Dicas e hacks 1" (A) e "Dicas e hacks 2" (B) têm a mesma cara (foto + texto branco), então contam como um estilo só.
+ESTILOS = {"A": "foto-texto", "B": "foto-texto", "DV": "tutorial-app", "M": "marcas", "J": "junto-chave",
+           "E": "educacional", "G": "temas-gerais", "S": "curtos", "CM": "estudio", "AG": "agencia"}
+FILA_MINIMA = 12  # menos que isso (3 dias) = avisar o Léo pra produzir mais
+
+
+def estilo(post):
+    pid = post["id"]
+    for pref in sorted(ESTILOS, key=len, reverse=True):
+        if pid.startswith(pref):
+            return ESTILOS[pref]
+    return post.get("linha", pid)
+
+
+def escolher_proximo(fila, pub):
+    """Nunca o mesmo estilo do último publicado; entre os permitidos, o estilo com mais posts sobrando."""
+    pendentes = [p for p in fila if not all(r in pub.get(p["id"], {}) for r in REDES)]
+    if not pendentes:
+        return None, []
+    por_id = {p["id"]: p for p in fila}
+    feitos = sorted((v.get("ig", v.get("fb", {})).get("em", ""), k) for k, v in pub.items() if k in por_id)
+    ultimos = [estilo(por_id[k]) for _, k in feitos[-2:]]
+    contagem = {}
+    for p in pendentes:
+        contagem[estilo(p)] = contagem.get(estilo(p), 0) + 1
+    for evitar in (set(ultimos[-1:]),):
+        ok = [p for p in pendentes if estilo(p) not in evitar]
+        if ok:
+            # o estilo com mais posts sobrando vai primeiro, pra nenhum acabar antes e sobrar um estilo só no fim
+            maior = max(contagem[estilo(p)] for p in ok)
+            return next(p for p in ok if contagem[estilo(p)] == maior), pendentes
+    return pendentes[0], pendentes
+
+
 def token_da_pagina():
     """Com token de usuário do sistema, pede à Meta o token da Página (não grava, não imprime)."""
     global TOKEN
@@ -107,10 +142,15 @@ def main():
     if estado.get("pausado"):
         print("Fila pausada em fila/estado.json. Nada a fazer.")
         return
-    proximo = next((p for p in fila if not all(r in pub.get(p["id"], {}) for r in REDES)), None)
+    proximo, pendentes = escolher_proximo(fila, pub)
     if not proximo:
         print("Fila vazia: todos os carrosséis já foram publicados.")
+        estado["alerta_fila"] = "vazia"
+        json.dump(estado, open(caminho_estado, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         return
+    estado["fila_restante"] = len(pendentes) - 1
+    estado["alerta_fila"] = "baixa" if len(pendentes) - 1 < FILA_MINIMA else ""
+    print(f"Fila: {len(pendentes) - 1} restantes depois deste. Estilo: {estilo(proximo)}")
     print(f"Próximo: {proximo['id']} · {proximo['titulo']} ({len(proximo['cards'])} cards)")
     if SIMULAR:
         print("SIMULAR=1: nada publicado.")

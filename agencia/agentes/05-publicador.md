@@ -21,6 +21,8 @@ Na rotina diária e sempre que mexerem na fila.
 4. **Pausa:** respeita `"pausado": true` no estado.json se o Léo mandar parar.
 
 ## Regras
+- Nunca dois posts do mesmo estilo visual seguidos (A e B contam como um estilo só; mapa em `scripts/publicar.py` → ESTILOS). Linha nova = estilo novo no mapa.
+- Fila com menos de 12 posts (`fila/estado.json` → `alerta_fila`) = avisar o Léo na hora e pedir produção dos estilos que estão acabando.
 - NUNCA publicar nada que não passou pelo Revisor.
 - NUNCA alterar legenda na hora de publicar — legenda é do Roteirista, aprovada pelo Revisor.
 - Falha de publicação não pode ficar muda: sem conseguir corrigir em 2 tentativas → notificação pro Léo na hora.

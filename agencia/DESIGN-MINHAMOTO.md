@@ -242,3 +242,7 @@
 - ~~Sem UGC/criadores por enquanto.~~ → substituída em 23/11: UGC e estilo UGC liberados quando o Léo pedir (roteiro e direção pra ele, o Davi ou criador gravar, ou edição de material deles); nunca inventar depoimento nem usar pessoa real sem autorização.
 - **23/11: o Estúdio Audiovisual (`agencia/estudio/ESTUDIO.md`) produz todos os tipos de peça:** post único, carrossel, stories, Reels/TikTok/Shorts, motion, e criativo de venda com hook, body e CTA (motion, nativo TikTok, historinha da dor, UGC, estático, variações).
 - Toda correção do Léo vira regra aqui e é relida antes de cada lote, pra não repetir erro.
+
+## 10. Ordem do feed (Léo, 08/12)
+- **Nunca dois posts do mesmo estilo visual seguidos.** · ❌ 05/12: A14 → B12 → A18 saíram em sequência (Dicas e hacks 1 e 2 são o mesmo estilo: foto + texto branco + "5 coisas") e ninguém avisou · ✅ o publicador alterna estilos sozinho (`scripts/publicar.py`, ESTILOS) e prioriza o estilo com mais posts sobrando · 08/12
+- **A fila não pode acabar.** Com menos de 12 posts (3 dias) na fila, avisar o Léo na hora e produzir mais dos estilos que estão acabando. · 08/12
