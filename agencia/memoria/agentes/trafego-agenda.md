@@ -123,3 +123,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal: 1ª leitura de custo por teste e por pagante em % do teto até 09/12 (coorte de 28/11 a 01/12). Hoje: sem número.
 - Aposta: Android pausa se razão instalação→teste < 50% da do iOS em 72 h.
 - Perguntas pro Léo: abrir o privado ao agendador; dataset novo recebe StartTrial; peça "teste de 7 dias" revisada.
+
+## Atualização 08/12/2026
+- Entregue: D-20261207-mkt-1 (proposta TESTE B e AP-1). Bloqueadas (lider, Decisão 1 do Conselho: abrir carnucci-dados): D-20261207-master-1, -cria-1, -dados-3 (partes escritas, falta o dado).
+- Meta pessoal: 1ª leitura de custo por teste e por pagante em % até 09/12 (coorte 28/11 a 01/12) e a 2ª em 13/12 (coorte de 06/12). Hoje: sem número.
+- Aposta: AP-1 só sai da ESCALA se a UTMify não confirmar custo dentro do teto até 10/12 (039); C08 e C01 saem com 7 dias fechados acima de 119%.
+- Pergunta pro Léo (já aberta): liberar o carnucci-dados às tarefas agendadas.

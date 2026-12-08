@@ -11,10 +11,13 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 % por plataforma (iOS e Android), cada uma com fonte e período: (1) reembolso ou disputa na 1ª cobrança; (2) cancelamento por dia do teste (dias 0, 1, 2 a 4, 5 a 7); (3) % de testes com 1 manutenção registrada até o dia 2. Amostra em faixa; abaixo de 30 testes, dizer 'sem veredito'. Sem número absoluto no repo público; se a fonte não abrir, escrever 'falta' e o motivo.",
  "prioridade": "P2",
  "prazo": "2026-12-07T18:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-04T10:50:00-03:00",
  "fio": "F-001",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261204-produto_analista-do-paywall-1.md",
+  "resumo": "3 linhas de base x iOS/Android marcadas \"falta\" com fonte e motivo (RevenueCat/PostHog só no carnucci-dados, inacessível)."
+ },
  "cobrancas": 1,
  "historico": [
   {
@@ -26,7 +29,14 @@
    "quando": "2026-12-07T19:23-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-08T09:00-03:00",
+   "quem": "dados",
+   "o_que": "bloqueada (lider): sem acesso ao carnucci-dados; nada inventado"
   }
  ],
- "atualizada_em": "2026-12-07T19:23-03:00"
+ "atualizada_em": "2026-12-08T09:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Ver D-20261207-master-2: posso pedir a recriação da tarefa com carnucci-dados (leitura) aberto? Recomendação: sim."
 }

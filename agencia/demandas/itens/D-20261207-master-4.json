@@ -10,7 +10,7 @@
   "pronto_quando": "Cada uma das 5 com status aceita ou devolvida e uma linha no historico dizendo o que passou ou o que falta, em agencia/demandas/itens/.",
   "prioridade": "P2",
   "prazo": "2026-12-08T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-07T21:30:00-03:00",
   "fio": null,
   "entrega": {
@@ -28,7 +28,12 @@
       "quando": "2026-12-07T22:00:00-03:00",
       "quem": "produto",
       "o_que": "entregou: 5 de 5 conferidas e aceitas, ver entrega"
+    },
+    {
+      "quando": "2026-12-08T09:00:00-03:00",
+      "quem": "master",
+      "o_que": "aceita: conferi os 5 itens citados (produto-3, produto-5, produto-2, produto-1 de 01/12, 1127-produto-2): todos estao em status aceita, com linha de historico de 07/12 22h que bate com a tabela da entrega; D-20261207-produto-2 citada existe. pronto_quando cumprido. Entrega sem numero."
     }
   ],
-  "atualizada_em": "2026-12-07T22:00:00-03:00"
+  "atualizada_em": "2026-12-08T09:00:00-03:00"
 }

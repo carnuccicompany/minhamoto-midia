@@ -10,7 +10,7 @@
   "pronto_quando": "As duas com status aceita ou devolvida e o motivo no historico.",
   "prioridade": "P2",
   "prazo": "2026-12-08T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-07T21:30:00-03:00",
   "fio": null,
   "entrega": {
@@ -28,7 +28,12 @@
       "quando": "2026-12-07T23:00:00-03:00",
       "quem": "dados",
       "o_que": "entregue: as duas conferidas e aceitas (ver entrega)"
+    },
+    {
+      "quando": "2026-12-08T09:00:00-03:00",
+      "quem": "master",
+      "o_que": "aceita: conferi D-20261203-dados-3 e D-20261123-dados_relatorio-semanal-1: ambas em aceita com motivo no historico; por_formato presente nos insights de 25/11, 26/11 e 07/12 (verificado). Vigia hoje mostra tambem 08/12 por regra (rodou antes da coleta do dia); 02/12 confere. pronto_quando cumprido."
     }
   ],
-  "atualizada_em": "2026-12-07T23:00:00-03:00"
+  "atualizada_em": "2026-12-08T09:00:00-03:00"
 }

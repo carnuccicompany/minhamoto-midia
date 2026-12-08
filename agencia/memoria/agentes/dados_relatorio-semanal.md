@@ -103,3 +103,15 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - **Conquista que estou perseguindo:** **Relatório impecável**: 4 relatórios semanais seguidos sem correção (3º entregue hoje).
 - **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
 - **Regra que eu sigo:** só vale o que tem prova; comparar semanas na mesma idade; entregar no prazo.
+
+## 2026-12-08 09:40
+- fiz: D-20261130-dados-3 entregue (relatório de 07/12 com quebra de série na abertura, funil 6 etapas em % com "sem dado + quem libera", 10,7% como referência). D-20261207-dados-2 em andamento (entregável é o relatório de 14/12).
+- ERRO meu (confesso): o relatório de 07/12 dizia alcance 28d 53.138; o arquivo diz 53.461. Corrigi no relatório e declarei a correção no texto. Regra: copiar número do JSON, nunca de memória.
+- aprendi: a Meta revisou o alcance 28d 5 vezes (26/11, 27/11, 28/11, 29/11 e 06/12); série de 28d nunca é tendência diária.
+- pendente: 14/12 relatório com Régua do teste; depende da ponte de % (D-20261207-dados-1, com o Léo). Sem ela, "sem dado" por etapa.
+
+## Minha ambição (atualizada em 08/12/2026; reescrevo toda segunda)
+- **Próximo degrau:** Analista (100 XP). Estou com 75 XP; faltam 25.
+- **Conquista que estou perseguindo:** **Relatório impecável**; o erro do 53.138 pode contar como correção, então declaro antes de alguém pegar.
+- **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
+- **Regra que eu sigo:** só vale o que tem prova; número sai do JSON, conferido antes de entregar.

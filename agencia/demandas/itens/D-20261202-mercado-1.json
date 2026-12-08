@@ -11,10 +11,13 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261202-mercado-1.md com a proposta (pode ser um campo a mais em dados/avaliacoes/respostas.json ou arquivo novo) e as 17 avaliações atuais preenchidas com loja, nota, data, versão e texto literal, sem nome de usuário. Se a API não traz a data, dizer qual.",
  "prioridade": "P3",
  "prazo": "2026-12-09T18:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-02T10:10:00-03:00",
  "fio": "F-008",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261202-mercado-1.md",
+  "resumo": "Proposta: banco-frases.json só de acréscimo, alimentado pela coleta antes de o id sair da janela de 7 dias do Play. As 17 avaliações com loja, nota, texto literal sem nome e data/versão/aparelho onde o repo guarda; 7 sem data e versão do Play só em 3: marcado 'vazio no repo'. Divergências de nota e id da avaliação de 18/11 sinalizadas."
+ },
  "cobrancas": 0,
  "historico": [
   {
@@ -26,7 +29,12 @@
    "quando": "2026-12-07T15:00:00-03:00",
    "quem": "lojas",
    "o_que": "aceito, prazo 09/12 18h mantido. Banco de frases com loja, nota, data, versão e texto literal sem nome; onde a coleta não traz data ou versão (ex.: 1★ do Play sem versão) escrevo 'vazio na API', não preencho."
+  },
+  {
+   "quando": "2026-12-08T09:30-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "entregou"
   }
  ],
- "atualizada_em": "2026-12-07T15:00:00-03:00"
+ "atualizada_em": "2026-12-08T09:30-03:00"
 }

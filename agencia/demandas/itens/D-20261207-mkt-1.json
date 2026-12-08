@@ -11,10 +11,13 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: tabela em % do custo médio por compra (7 dias) de cada criativo do TESTE B, TESTE A e ESCALA; para cada um cortar, manter ou trocar, com a regra escrita antes (amostra mínima, janela de 7 dias, nada decidido por 1 dia); quantos criativos cabem por CBO pro volume de verba; o que muda se a UTMify voltar. Só proposta: nenhuma campanha tocada, o Léo aprova.",
   "prioridade": "P2",
   "prazo": "2026-12-10T12:00:00-03:00",
-  "status": "em_andamento",
+  "status": "aceita",
   "criada_em": "2026-12-07T10:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-mkt-1.md",
+    "resumo": "Regra escrita antes (7 dias, amostra, índice 100/119/200) e tabela por criativo com o que o CEREBRO dá: AP-1 manter até 10/12, C08 e C01 cortar se a UTMify confirmar, K7/K10/K12 'não testados'; 3 anúncios por CBO de teste (hipótese). Células sem dado marcadas."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -26,6 +29,17 @@
       "quando": "2026-12-07T21:00:00-03:00",
       "quem": "trafego",
       "o_que": "aceita no Conselho (r2 07/12); em andamento, travada pelo acesso ao Gerenciador/dado"
+    },
+    {
+      "quando": "2026-12-08T09:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei a proposta (só texto, Meta marcada 'superestima'); tabela parcial: faltam índices exatos do privado."
+    },
+    {
+      "quando": "2026-12-08T12:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita com lacuna declarada: regra escrita antes, tabela em % por criativo dos 3 grupos com números que batem com o CEREBRO (AP-1 ~1,3x, C08 ~2,2x, C01 ~1,6x), 'sem dado' onde falta (AP-4, DD10, K2, LC7, K5), quantidade por CBO marcada como hipótese, seção UTMify presente, nenhuma campanha tocada. Pendente fora desta demanda: refazer células quando o carnucci-dados abrir e a decisão 038/039 do Léo."
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-08T12:00:00-03:00"
 }

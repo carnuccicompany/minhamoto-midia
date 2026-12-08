@@ -10,10 +10,13 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) dia e hora BRT do 1º clique pago da conta nova e quantos conjuntos ligados (só a contagem); (2) o mesmo código do criativo no link do OneLink dos 5 anúncios, só nomes; (3) sim ou não à regra 'custo por teste iniciado ≤ 25,5% do teto por pagante, com piso de 10.000 impressões e 72 h'; se não, qual regra vale. Sem R$ e sem ação em campanha.",
   "prioridade": "P2",
   "prazo": "2026-12-09T18:00:00-03:00",
-  "status": "em_andamento",
+  "status": "bloqueada",
   "criada_em": "2026-12-07T20:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-dados-3.md",
+    "resumo": "1º gasto em 06/12 (hora sem dado), 5 conjuntos ABO 1-1-1 (pelo texto), código por criativo sem dado; regra de 25,5%: SIM como freio (só propõe pausa acima de 119% por 72 h, 10.000 impressões)."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -25,6 +28,13 @@
       "quando": "2026-12-07T21:00:00-03:00",
       "quem": "trafego",
       "o_que": "aceita no Conselho (r2 07/12); em andamento, travada pelo acesso ao Gerenciador/dado"
+    },
+    {
+      "quando": "2026-12-08T09:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei itens 1 (dia) e 3 (regra); hora e código no link sem dado; bloqueei (lider)."
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta_lider": "Léo, sim ou não: liberar o carnucci-dados às tarefas agendadas (Tráfego, Dados, Conselho)? Recomendo SIM: sem isso a leitura de coorte de 09/12 e 13/12 e o corte do AP-1 (039, 10/12) saem vazios."
 }

@@ -104,3 +104,7 @@
 - Iniciativa: "Régua do teste", 1ª leitura 09/12 (coorte 28/11 a 01/12), 2ª em 13/12. Trava: ponte de % ou print do RevenueCat.
 - Criei D-20261207-dados-1 (Shelby, ponte de %), -2 (Hemingway, relatório 14/12), -3 (Escobar, 1º clique pago).
 - Devo: master-2 (09/12), produto_analista-do-paywall-1 (vencida 07/12), professor-1 (08/12), dados-3 do Hemingway (devolver).
+
+- 09/12: coorte 28/11 a 01/12 (master-2), só com acesso ao carnucci-dados ou print do RevenueCat do Léo.
+- 13/12: 2ª leitura da coorte; preencher P-002 (3 linhas de base) no dia em que o acesso abrir.
+- Gravar briefing/vencimentos.md quando o repo privado abrir (secretario-1).

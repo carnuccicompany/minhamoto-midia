@@ -189,3 +189,8 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - fiz: D-20261207-professor-2 (bloqueada, líder: 2 perguntas sim/não prontas, países a conferir) e D-20261207-mkt-2 (entregue: mensagem, 5 passos, rotina). Código do app sem localização/namoro (leitura).
 - aprendi: sem acesso a Play Console, App Store Connect, Kavoo nem carnucci-dados, tudo que depende de tela fica "a conferir".
 - pendente: Davi dizer os países; parecer do Shelby sobre não trader; Secretário registrar no Briefing; cobrar Davi em 28/12 e 02/01.
+
+## 2026-12-08 · Mesa de Demandas
+- fiz: D-20261207-mkt-2 reescrita (v2) com os 3 ajustes do Cardone; status entregue. Demais demandas para lojas: bloqueadas no líder ou aceitas, nada novo a tratar.
+- aprendi: mensagem padrão ao cliente nunca promete devolução/prazo; devolução é decisão do Léo caso a caso. Marca "conferir antes de enviar" vai no topo, não só no passo.
+- pendente: Léo conferir o pedido na Kavoo e enviar; Turing criar provas-entrega/AAAA-MM/ no carnucci-dados.

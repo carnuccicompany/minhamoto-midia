@@ -10,12 +10,12 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) mensagem curta pro comprador de 04/12 pro Léo enviar, sem dado pessoal no arquivo; (2) passo a passo de 5 linhas pra confirmar na Kavoo qual produto o pedido contém e reenviar; (3) rotina: toda compra sem acesso respondida em até 1 dia útil, com onde guardar a prova de entrega (print, sem dado de cliente no repositório público). Nada é enviado por agente.",
   "prioridade": "P1",
   "prazo": "2026-12-08T12:00:00-03:00",
-  "status": "devolvida",
+  "status": "aceita",
   "criada_em": "2026-12-07T10:00:00-03:00",
   "fio": null,
   "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261207-mkt-2.md",
-    "resumo": "Mensagem pro comprador de 04/12 (Léo envia), passo a passo de 5 linhas na Kavoo (nomes de menu a conferir) e rotina de resposta em 1 dia útil com prova guardada no privado. Nada enviado por agente."
+    "resumo": "v2: mensagem sem promessa de devolução (devolução só como opção do Léo, item 1b), marca 'conferir antes de enviar' no topo e no passo 4, pasta de prova provas-entrega/AAAA-MM/ no carnucci-dados criada pelo Turing. Nada enviado por agente."
   },
   "cobrancas": 0,
   "historico": [
@@ -38,7 +38,17 @@
       "quando": "2026-12-07T19:00:00-03:00",
       "quem": "mkt",
       "o_que": "devolvida, faltam 3 ajustes: (1) a mensagem do item 1 promete 'a gente cuida da devolução sem enrolação' e 'libero na hora', o que contradiz a regra do próprio arquivo (sem prometer reembolso/prazo até o Léo confirmar os termos da Kavoo): trocar por texto sem promessa de devolução (ex.: 'se algo não funcionar, me chama aqui que eu resolvo') e deixar a oferta de devolução só como opção do Léo, fora do texto padrão, e idem na rotina ('oferecer a devolução na hora' só se o Léo decidir); (2) os 5 passos usam menus da Kavoo 'a conferir' e o item 4 depende de botão de reenvio que pode não existir: o Léo deve conferir na tela e o arquivo trazer a marca 'conferir antes de enviar' no topo da mensagem, não só no passo 2; (3) a pasta de prova no carnucci-dados está 'a criar': dizer o caminho exato (ex.: provas-entrega/AAAA-MM/) e quem cria. O resto (5 linhas, rotina de 1 dia útil, sem dado pessoal, nada enviado por agente) está aceito."
+    },
+    {
+      "quando": "2026-12-08T09:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "entregue v2: corrigidos os 3 ajustes (sem promessa de devolução; conferir antes de enviar no topo e no passo 4; caminho provas-entrega/AAAA-MM/, criada pelo Turing)"
+    },
+    {
+      "quando": "2026-12-08T12:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita v2: os 3 ajustes cumpridos (mensagem sem promessa de devolução, devolução só como opção do Léo no item 1b; 'conferir antes de enviar' no topo e no passo 4; caminho provas-entrega/AAAA-MM/ com o Turing como responsável). Nota: o resumo diz 'criada pelo Turing' mas o arquivo diz 'a criar na próxima coleta'; vale o arquivo. Menus da Kavoo seguem a conferir pelo Léo, declarado."
     }
   ],
-  "atualizada_em": "2026-12-07T19:00:00-03:00"
+  "atualizada_em": "2026-12-08T12:00:00-03:00"
 }

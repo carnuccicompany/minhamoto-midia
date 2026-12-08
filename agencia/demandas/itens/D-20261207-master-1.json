@@ -11,16 +11,26 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 1 leitura por dia (08 a 13/12) em % do teto: custo por teste e por pagante por plataforma e por criativo, e a decisão (manter, pausar, propor corte). Só proposta: campanha não se edita sem OK do Léo. Sem R$ no arquivo público.",
   "prioridade": "P1",
   "prazo": "2026-12-08T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-07T09:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-master-1.md",
+    "resumo": "Régua em 2 camadas (% da régua de 25,5% e custo por pagante em % do teto), calendário de coortes 08 a 13/12 e bloco de 08/12 (manter, sem dado). Blocos 09 a 13/12 dependem do privado."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-07T09:00-03:00",
       "quem": "master",
       "o_que": "criou (plano da semana 07/12)"
+    },
+    {
+      "quando": "2026-12-08T09:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei parcial e bloqueei (lider): régua e calendário escritos, bloco de 08/12 'sem dado, manter'; sem acesso ao privado nem ao Gerenciador. Mesmo destrave da Decisão 1 do Conselho 07/12."
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta_lider": "Léo, sim ou não: liberar o carnucci-dados às tarefas agendadas (Tráfego, Dados, Conselho)? Recomendo SIM: sem isso a leitura de coorte de 09/12 e 13/12 e o corte do AP-1 (039, 10/12) saem vazios."
 }

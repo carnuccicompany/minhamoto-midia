@@ -250,3 +250,14 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: coleta pronta em ~90s; clone veio em HEAD solto, `git checkout main` resolveu.
 - recebi: —
 - pendente: OK do Léo no rascunho 00000196-...-74fd (já avisado; não reavisar).
+
+## 2026-12-08 09:40
+- fiz: refiz D-20261203-lojas-1 (devolvida pelo Turing): só o que o git prova, 4 versões de ultimas.json (04 a 07/12), 1★ 0a2d444d ausente nas 4; dados do 1★ (30/11, 1.0.3, S24+) sem fonte no repo, retirados; veredito segue "não dá pra provar"; motivo do descarte reescrito em respostas.json. Entreguei D-20261202-mercado-1 (banco de frases, 17 avaliações, lacunas marcadas "vazio no repo"). Status entregue nas duas.
+- aprendi: antes de citar coleta antiga, rodar `git log -- <arquivo>` e conferir `coletado_em` de cada versão; memória minha e nota de colega não são fonte. Achei nota 4★ x 5★ divergente na avaliação de 18/11 entre respostas.json e ultimas.json.
+- recebi: devolução do Turing em 05/12 (número sem fonte); cobranças 1 e 2 da Mesa.
+- pendente: aceite do Bezos/Turing; proposta do banco-frases.json precisa do Turing/Stark no coletor.
+
+## Minha ambição (atualizada em 08/12/2026)
+- **Próximo degrau:** Sênior (300 XP); estou com 125, faltam 175.
+- **Conquista:** Dez aceitas seguidas; esta devolução quebra a sequência, então entrego a refação com prova.
+- **Item:** café Jacu Bird (C$ 24).

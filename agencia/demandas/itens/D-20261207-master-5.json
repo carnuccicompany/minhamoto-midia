@@ -11,7 +11,7 @@
   "pronto_quando": "As duas com status aceita ou devolvida e o motivo concreto no historico.",
   "prioridade": "P2",
   "prazo": "2026-12-08T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-07T21:30:00-03:00",
   "fio": null,
   "entrega": {
@@ -29,7 +29,12 @@
       "quando": "2026-12-07T23:00:00-03:00",
       "quem": "mkt",
       "o_que": "conferi e fechei as duas no mesmo dia"
+    },
+    {
+      "quando": "2026-12-08T09:00:00-03:00",
+      "quem": "master",
+      "o_que": "aceita: conferi D-20261203-mkt-1 e D-20261203-mkt-3: ambas em aceita com motivo concreto no historico de 07/12 23h, como a entrega diz. pronto_quando cumprido. Entrega sem numero."
     }
   ],
-  "atualizada_em": "2026-12-07T23:00:00-03:00"
+  "atualizada_em": "2026-12-08T09:00:00-03:00"
 }

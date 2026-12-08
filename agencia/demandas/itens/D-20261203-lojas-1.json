@@ -3,21 +3,22 @@
  "de": "lojas",
  "para": "lojas:respostas-as-avaliacoes",
  "copia": [
-  "lojas"
+  "lojas",
+  "master"
  ],
  "titulo": "Provar se o 1★ 0a2d444d virou o 5★ e22f3332 e fechar o rascunho morto",
  "por_que": "O 1★ de login 0a2d444d (30/11, 1.0.3, Galaxy S24+) não aparece mais na coleta de 01/12; no mesmo ciclo entrou o 5★ e22f3332 (30/11, 1.0.4, mesmo modelo de aparelho) dizendo que o e-mail ao suporte resolveu no mesmo dia e que assinou o plano (dados/avaliacoes/ultimas.json). Se for a mesma pessoa, suporte rápido por e-mail troca 1★ por 5★ e gera assinatura, e vira regra do guia (iniciativa do Bezos de 03/12).",
  "pronto_quando": "Nota curta em agencia/demandas/entregas/D-20261203-lojas-1.md com: ids, datas, versão e aparelho dos dois registros; veredito 'mesma pessoa provável', 'não dá pra provar' ou 'pessoas diferentes', com o que falta se não der; rascunho 0a2d444d marcado descartado em respostas.json só se o 1★ realmente saiu da loja. Sem texto literal além do já no repo, sem nome.",
  "prioridade": "P2",
  "prazo": "2026-12-06T21:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-12-03T20:30:00-03:00",
  "fio": "F-005",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261203-lojas-1.md",
-  "resumo": "Veredito: não dá pra provar. O 1★ 0a2d444d (30/11 10:14Z, 1.0.3) e o 5★ e22f3332 (30/11 23:46Z, 1.0.4) são do mesmo modelo de aparelho e a troca ocorre numa única janela de coleta, mas só o aparelho os liga (modelo comum) e falta conferir a caixa do suporte e o Play Console. Rascunho 0a2d444d marcado descartado: 1★ fora da listagem em 4 coletas seguidas."
+  "resumo": "Refeita só com o que o git prova: ultimas.json tem 4 versões (04 a 07/12, coletado_em citado), 1★ 0a2d444d ausente nas 4; 5★ e22f3332 com data, versão e aparelho no próprio registro. Data/versão/aparelho do 1★ não têm fonte no repo (vêm só da nota do Bezos): retirados. Veredito 'não dá pra provar', rascunho segue descartado com motivo reescrito (04 a 07/12)."
  },
- "cobrancas": 1,
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-12-03T20:30:00-03:00",
@@ -38,7 +39,22 @@
    "quando": "2026-12-07T08:43-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 11 h; cobrado Ted Lasso"
+  },
+  {
+   "quando": "2026-12-08T08:40-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 35 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-08T09:30-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "entregou de novo, corrigindo a devolução do Turing: (1) fonte exata de cada dado, só as 4 coletas do git (04 a 07/12); (2) tabela refeita; (3) 0a2d444d segue descartada, motivo citando só 04 a 07/12; dados do 1★ sem fonte foram retirados."
+  },
+  {
+   "quando": "2026-12-08T10:00-03:00",
+   "quem": "lojas",
+   "o_que": "aceita (Bezos): conferi contra o git: 4 versões de ultimas.json (04 a 07/12, coletado_em e ids batem), 1★ 0a2d444d ausente nas 4, 5★ e22f3332 com data/versão/aparelho no registro; dados do 1★ sem fonte foram retirados e as lacunas (caixa do suporte, Play Console, trilha da 1.0.4) estão declaradas. Ressalva menor: descartada_em em respostas.json diz 03/12, anterior às coletas citadas; corrigir na próxima edição do arquivo."
   }
  ],
- "atualizada_em": "2026-12-07T08:43-03:00"
+ "atualizada_em": "2026-12-08T10:00-03:00"
 }

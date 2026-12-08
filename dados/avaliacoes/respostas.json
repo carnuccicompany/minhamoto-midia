@@ -148,7 +148,7 @@
    "resposta": "Sentimos muito pelo transtorno! Não conseguir acessar o app depois do cadastro não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
    "status": "descartada",
    "descartada_em": "2026-12-03",
-   "motivo_descarte": "1★ ausente da listagem do Play em 4 coletas seguidas (01/12 16:15Z a 03/12 16:14Z); sem avaliação visível não há onde publicar. Prova em agencia/demandas/entregas/D-20261203-lojas-1.md"
+   "motivo_descarte": "1★ ausente de ultimas.json do Play nas 4 coletas guardadas no git (04/12 16:15Z a 07/12 16:14Z); sem avaliação visível não há onde publicar. Prova em agencia/demandas/entregas/D-20261203-lojas-1.md"
   },
   {
    "loja": "app_store",

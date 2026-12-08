@@ -1,27 +1,38 @@
 {
-  "id": "D-20261207-master-2",
-  "de": "master",
-  "para": "dados",
-  "copia": [
-    "master",
-    "trafego",
-    "produto"
-  ],
-  "titulo": "Prioridade 1 e gargalo: 1ª leitura de coorte teste → pago (28/11 a 01/12) em % por plataforma, e funil em % do relatório que saiu com 0 de 6 etapas",
-  "por_que": "O relatório de 07/12 marcou funil sem dado porque a tarefa do Hemingway não abre o carnucci-dados (D-20261130-dados-3, vencida às 08h). Os testes ativos de hoje (número no privado) viram pagante ou cancelamento nesta semana; sem coorte não há decisão de escala. Plano-semana-2026-12-07.md, prioridade 1.",
-  "pronto_quando": "Arquivo em agencia/demandas/entregas/: % teste iniciado → pago por plataforma e por coorte de início, cancelamento no dia 0 e 1, e as 6 etapas do funil em %. Primeira leitura útil em 09/12, segunda em 13/12. Se o dado não existir, dizer qual fonte falta. Só %; absolutos no privado.",
-  "prioridade": "P1",
-  "prazo": "2026-12-09T18:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-07T09:00-03:00",
-  "fio": null,
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-07T09:00-03:00",
-      "quem": "master",
-      "o_que": "criou (plano da semana 07/12)"
-    }
-  ]
+ "id": "D-20261207-master-2",
+ "de": "master",
+ "para": "dados",
+ "copia": [
+  "master",
+  "trafego",
+  "produto"
+ ],
+ "titulo": "Prioridade 1 e gargalo: 1ª leitura de coorte teste → pago (28/11 a 01/12) em % por plataforma, e funil em % do relatório que saiu com 0 de 6 etapas",
+ "por_que": "O relatório de 07/12 marcou funil sem dado porque a tarefa do Hemingway não abre o carnucci-dados (D-20261130-dados-3, vencida às 08h). Os testes ativos de hoje (número no privado) viram pagante ou cancelamento nesta semana; sem coorte não há decisão de escala. Plano-semana-2026-12-07.md, prioridade 1.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/: % teste iniciado → pago por plataforma e por coorte de início, cancelamento no dia 0 e 1, e as 6 etapas do funil em %. Primeira leitura útil em 09/12, segunda em 13/12. Se o dado não existir, dizer qual fonte falta. Só %; absolutos no privado.",
+ "prioridade": "P1",
+ "prazo": "2026-12-09T18:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-07T09:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261207-master-2.md",
+  "resumo": "Coorte e funil 6 etapas: sem dado; fonte que falta é carnucci-dados (RevenueCat, PostHog, AppsFlyer). Pergunta sim/não ao líder."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-07T09:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano da semana 07/12)"
+  },
+  {
+   "quando": "2026-12-08T09:00-03:00",
+   "quem": "dados",
+   "o_que": "bloqueada (lider): sem acesso ao carnucci-dados"
+  }
+ ],
+ "bloqueio": "lider",
+ "pergunta": "Posso pedir que a tarefa da Mesa de Demandas seja recriada em chat novo com carnucci-dados (somente leitura) junto com minhamoto-midia? Recomendação: sim; destrava coorte, funil, P-002, conexao_falhou e fadiga por vídeo.",
+ "atualizada_em": "2026-12-08T09:00-03:00"
 }

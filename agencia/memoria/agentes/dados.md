@@ -233,3 +233,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - aprendi: AD é 99,7% do alcance 28d (+405% vs 26/11); sem quebra por plataforma/criativo no público. Prazo CGSN de 20/12 não conferido na fonte oficial, só citado.
 - erro a evitar: conferência com 2 a 11 dias de atraso; olhar a lista de entregues no início de cada rodada.
 - pendente: dias 08-13/12 do placar (precisam do export do Léo), 09/12 coorte, texto da régua colado na NOTAS.md privada.
+
+## 2026-12-08 · Mesa de Demandas
+- fiz: D-20261204-master-secretario-1 (entregue: caminho briefing/vencimentos.md indicado), D-20261207-cria-2 e D-20261207-produto-2 (entregues como "sem dado" com motivo e fonte substituta), D-20261204-produto_analista-do-paywall-1 e D-20261207-master-2 (bloqueadas lider: pergunta sim/não sobre recriar a tarefa com carnucci-dados aberto, recomendação sim).
+- aprendi: tarefa agendada não adiciona repositório; o OK do Léo no cadastro não basta, a tarefa precisa ser recriada com o repo. Isso trava 5 demandas há 3+ rodadas.
+- erro a evitar: nenhum novo; régua de +30% da fadiga está marcada como hipótese, não fonte.
+- pendente: 09/12 coorte (só com acesso ou print do RevenueCat), 13/12 2ª leitura, conferir D-20261203-dados-3.
+
+## Minha ambição (atualizada em 08/12/2026)
+- **Próximo degrau:** seguir Diretor (XP 159 de 1500) e Conselheiro; zero devolução e conferência em até 24 h.
+- **Conquista da semana:** Previu o gargalo: depende do acesso ao carnucci-dados ou do print do RevenueCat.
+- **Item que quero:** Omega Speedmaster Moonwatch.

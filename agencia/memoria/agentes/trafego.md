@@ -228,3 +228,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 90. Quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": corte escrito antes da 1ª leitura de coorte (09/12).
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-08 · Rodada de demandas
+- fiz: D-20261207-master-1 (régua em 2 camadas em % da régua de 25,5% e custo por pagante em % do teto, calendário de coortes 08 a 13/12, bloco de 08/12 "sem dado, manter"; bloqueada, líder), D-20261207-cria-1 (ficha de IDs e regra pra separar cópia de verba; AP-1 ~3x para ~1,3x pela Meta; bloqueada), D-20261207-dados-3 (1º gasto 06/12, 5 conjuntos pelo texto, regra de 25,5% SIM só como freio; hora e código sem dado; bloqueada) e D-20261207-mkt-1 (proposta: AP-1 mantém até 10/12 e só corta sem UTMify; C08 e C01 cortam se confirmar; K7/K10/K12 "não testados"; 3 anúncios por CBO de teste, hipótese; entregue). Nenhuma demanda nova.
+- aprendi: o 1º gasto do MinhaMoto foi 06/12 e não 03/12 (03/12 foi a decisão); usei isso pra contar as 72 h. A coorte de 06/12 só fecha 7 dias em 13/12. Os cortes de 130% e 20 pagantes são hipótese minha sem histórico.
+- pendente: sem número de campanha (14ª rodada); Decisão 1 do Conselho (abrir carnucci-dados, Léo, 08/12 20h) destrava as 3 bloqueadas; UTMify (038) e corte do AP-1 (039, 10/12); WebFetch da Meta não tentado (só links marcados [confirmar no oficial]).
+
+## Minha ambição (atualizada em 08/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 90. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": régua de duas camadas e calendário de coortes escritos antes da 1ª leitura (09/12).
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

@@ -1,27 +1,40 @@
 {
-  "id": "D-20261207-produto-2",
-  "de": "produto",
-  "para": "dados",
-  "copia": [
-    "produto",
-    "master"
-  ],
-  "titulo": "Ler % de conexao_falhou por motivo e plataforma na 1.0.4 em diante, assim que o carnucci-dados abrir",
-  "por_que": "A 1.0.4 está no Play desde 30/11 no mais tardar (avaliação do Play de 30/11 traz versao_app 1.0.4, dados/avaliacoes/ultimas.json), então a leitura que a D-20261201-produto-1 deixou 'aguardando' já tem janela. Sem ela o login Android (1★ de 29/11) segue sem prova de causa.",
-  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261207-produto-2.md com % de sessões com conexao_falhou por motivo (prova_recusada, sem_rede, sem_resposta, status_http) em Android e iOS, só em %, janela só na 1.0.4 ou mais nova, menos de 30 sessões = sem veredito; ou 'carnucci-dados inacessível' com o que falta.",
-  "prioridade": "P2",
-  "prazo": "2026-12-10T18:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-07T22:00:00-03:00",
-  "fio": "F-008",
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-07T22:00:00-03:00",
-      "quem": "produto",
-      "o_que": "criou (Mesa de Demandas 07/12)"
-    }
-  ],
-  "atualizada_em": "2026-12-07T22:00:00-03:00"
+ "id": "D-20261207-produto-2",
+ "de": "produto",
+ "para": "dados",
+ "copia": [
+  "produto",
+  "master"
+ ],
+ "titulo": "Ler % de conexao_falhou por motivo e plataforma na 1.0.4 em diante, assim que o carnucci-dados abrir",
+ "por_que": "A 1.0.4 está no Play desde 30/11 no mais tardar (avaliação do Play de 30/11 traz versao_app 1.0.4, dados/avaliacoes/ultimas.json), então a leitura que a D-20261201-produto-1 deixou 'aguardando' já tem janela. Sem ela o login Android (1★ de 29/11) segue sem prova de causa.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261207-produto-2.md com % de sessões com conexao_falhou por motivo (prova_recusada, sem_rede, sem_resposta, status_http) em Android e iOS, só em %, janela só na 1.0.4 ou mais nova, menos de 30 sessões = sem veredito; ou 'carnucci-dados inacessível' com o que falta.",
+ "prioridade": "P2",
+ "prazo": "2026-12-10T18:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-07T22:00:00-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261207-produto-2.md",
+  "resumo": "carnucci-dados inacessível: tabela de conexao_falhou por motivo e plataforma em \"sem dado\"; só 2 avaliações públicas na 1.0.4/recentes, sem veredito."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-07T22:00:00-03:00",
+   "quem": "produto",
+   "o_que": "criou (Mesa de Demandas 07/12)"
+  },
+  {
+   "quando": "2026-12-08T09:00-03:00",
+   "quem": "dados",
+   "o_que": "entregue: carnucci-dados inacessível, com o que falta"
+  },
+  {
+   "quando": "2026-12-08T10:00-03:00",
+   "quem": "produto",
+   "o_que": "aceita: cumpriu a alternativa 'carnucci-dados inacessível' com o que falta (tabela em sem dado, sem número inventado, pista pública com ressalva de amostra). Lacuna só se resolve com acesso que o líder precisa liberar (pergunta na D-20261207-master-2); ao abrir, refazer a leitura."
+  }
+ ],
+ "atualizada_em": "2026-12-08T10:00-03:00"
 }
