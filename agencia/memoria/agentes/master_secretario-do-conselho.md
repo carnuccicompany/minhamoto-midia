@@ -146,3 +146,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 07/12; 26 conversas em 24h, 14 assuntos novos, todos pedidos de modelo pro Stark (17 e-mails, 14 pessoas), 14 rascunhos prontos. 1 item baixado (recarga de 06/12: o Léo pagou uma recarga nova menor às 5h de 07/12). Correspondência atualizada no repositório privado. 2 extras (CG 125 carburada com 7 pedidos numa noite e dados prontos desde 02/12; salto de volume dos pedidos + lacuna NXR 150 Bros).
 - aprendi: mesmo cliente manda o formulário 2 ou 3 vezes seguidas; respondo só a última mensagem e conto uma pessoa. Recarga paga da dLocal pode ser uma nova (o Pix sai antes do e-mail do pedido), não a que estava aberta.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); CG 125 carburada depende do OK do Davi (D-20261202-master-1).
+
+## 2026-12-08 07:55
+- fiz: resumo da caixa de 08/12; 49 conversas em 24h. O Léo respondeu os 28 pedidos de modelo abertos em 07/12 à tarde: baixei todos. 4 assuntos novos (Shelby: conta Google recuperada de novo; Escobar: duas recargas abertas; Stark: 2 pedidos de modelo, 2 rascunhos prontos). Correspondência atualizada no repositório privado. 2 extras (promessa de 48h aos clientes vence 09/12; duas recargas abertas).
+- aprendi: o Léo usa um texto padrão nos pedidos de modelo e promete "até 48 horas", inclusive para motos fora do catálogo; meus rascunhos de 07/12 ficaram sem uso. Prospecção em massa de banco (crédito) não sobe.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); prazo das 48h vence 09/12 por volta das 13h40.
