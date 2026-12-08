@@ -153,3 +153,10 @@ Formato: data · decisão · contexto. Mais recente em cima. Repositório públi
 - Nunca dois posts do mesmo estilo visual seguidos; a fila nunca acaba (aviso com menos de 12 posts).
 - Próximos passos: lapidar os carrosséis que já existem pra formato de feed que viraliza; produzir os Reels/vídeos motion (8 ideias de ângulos novos de 08/12).
 - Perfil antigo (@minhamoto.app) segue como o dos anúncios por enquanto (credibilidade dos seguidores); o novo (@minhamoto_app) é preenchido em segundo plano pela repostagem quando estiver ligado à Página.
+
+## 08/12 · Corretores: o que vai no material completo (suporte)
+- Quem compra o **material completo** recebe: os mapas + **3 materiais complementares** + **2 links de planilha**, com estes títulos exatos:
+  - Planilha de Controle de Fechamento — https://docs.google.com/spreadsheets/d/1s66qPi94MuO7bZpY2zyd47S0xkQ0vdIK8C1t3qw_tgY/copy
+  - Planilha de Controle Financeiro de Clientes — https://docs.google.com/spreadsheets/d/1tBSzxAJgPxBoEVB8x1oKI2ovpLAlXImvWGw9-JGseAo/copy
+- Quem compra **só os mapas** não recebe as planilhas.
+- Suporte de "não recebi": procurar a pessoa na Kavoo pelo nome (filtro de data aberto), ver o que comprou, pedir desculpa e mandar o material certo. Nunca pedir comprovante nem e-mail.
