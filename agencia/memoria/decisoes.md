@@ -162,3 +162,5 @@ Formato: data · decisão · contexto. Mais recente em cima. Repositório públi
 - Quem compra **só o principal** recebe só o PDF dos 125 mapas (nada de complementar nem planilha).
 - Links no e-mail sempre diretos (drive.google.com / docs.google.com), nunca o link de redirecionamento google.com/url copiado do Gmail.
 - Suporte de "não recebi": procurar a pessoa na Kavoo pelo nome (filtro de data aberto), ver o que comprou, pedir desculpa e mandar o material certo. Nunca pedir comprovante nem e-mail.
+- (08/12, Léo) Formato do e-mail de suporte Corretores: "Localizamos a sua compra do dia X" e lista os materiais, sem descrever o produto nem citar "Mapa Visual"; sem "se não for o que procurava". PDFs complementares vão ANEXADOS (ficam no PC em Área de Trabalho/7 FIGURES/Corretores/Materiais); o principal (22 MB) vai por link do Drive; planilhas sempre por link. Assinatura: "Bons fechamentos! / Equipe Carnucci Co."
+- Rascunho criado pelo conector do Gmail, quando aberto no Gmail, troca os links por google.com/url: conferir e limpar antes de entregar.
