@@ -174,7 +174,8 @@
 ## 6. Layout
 - **Botões App Store / Google Play mais pra baixo**, separados do bloco do CTA. · ❌ grudados no selo de preço · 18/11
 - Nunca vazio: sempre imagem, movimento ou elemento visual. · 17/11
-- Zona segura 9:16 (TikTok/Reels/Shorts/Stories): texto entre x 140–940 e y 150–1500. · 17/11
+- ~~Zona segura 9:16 (TikTok/Reels/Shorts/Stories): texto entre x 140–940 e y 150–1500.~~ → substituída em 08/12 (abaixo). · 17/11
+- **(08/12, Léo) Criativo de vídeo nasce 9:16 com o conteúdo no tamanho do feed (mesma regra dos Corretores).** O mesmo arquivo vai pra Reels, feed e Stories e não pode ter nada importante cortado em nenhum deles. Tela 1080×1920; o feed corta pro miolo 4:5 (1080×1350, y 285–1635) e o Reels/Stories cobrem o alto e o rodapé. Então **tudo o que importa (texto, celular/tela do app, botão de CTA, selos das lojas, logo) fica entre y 300 e 1500 e x 90–990 (texto x 140–940)**. Fora disso só fundo, B-roll, partículas e cor sangrando até a borda. Antes de entregar: folha com os 3 recortes (9:16 com a máscara do Reels/Stories, 4:5 do feed e 1:1) provando que nada some. · 08/12
 
 ## 7. Estilos ativos (os dois seguem)
 - **A · Nativo/Rua** ✅: foto real com blur no fundo, palavras popando na tela (aprovado). · 18/11
