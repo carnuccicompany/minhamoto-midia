@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-07T16:14:23.765427Z",
+ "coletado_em": "2026-12-08T16:14:12.116724Z",
  "status": {
   "google_play": "ok (1 avaliações)",
   "app_store": "ok (5 avaliações)"
@@ -7,14 +7,14 @@
  "avaliacoes": [
   {
    "loja": "google_play",
-   "id": "e22f3332-df36-4bd0-bb8f-97559be11061",
-   "nota": 5,
-   "texto": "App com interface moderna e de fácil uso! Tive um probleminha, enviei email e resolveram no mesmo dia. Realizei a assinatura do plano e a partir disso vou poder organizar melhor os cuidados com minha motooo. Desde ja obg pelo app e pelo atendimento.",
-   "data": "2026-11-30T23:46:20Z",
-   "versao_app": "1.0.4",
-   "aparelho": "e2s (Galaxy S24+)",
-   "respondida": true,
-   "resposta_atual": "Obrigado pela avaliação! Ficamos felizes que o atendimento resolveu o seu problema no mesmo dia e que o MinhaMoto vai ajudar você a organizar os cuidados com a sua moto. Conte com a gente em cada quilômetro! — Equipe MinhaMoto"
+   "id": "c27bc698-25a4-4295-adf8-0d1625d60f73",
+   "nota": 1,
+   "texto": "Porque tudo tem que ter assinatura hoje em dia? na minha vez de ser adulto tem essa safadeza, colocar uns anúncios e quem não quiser ver assina. oxi",
+   "data": "2026-12-08T02:19:55Z",
+   "versao_app": "1.0.5",
+   "aparelho": "OP5EEDL1 (A5x)",
+   "respondida": false,
+   "resposta_atual": null
   },
   {
    "loja": "app_store",
@@ -24,8 +24,8 @@
    "texto": "Mais está travando quando vou mudar as manutenção fica carregando infinitamente",
    "data": "2026-11-28T18:31:46-08:00",
    "pais": "BRA",
-   "respondida": false,
-   "resposta_atual": null
+   "respondida": true,
+   "resposta_atual": "Obrigado pela avaliação! Esse carregamento infinito ao editar a manutenção foi corrigido nas versões mais novas. Atualize o MinhaMoto na App Store e, se ainda acontecer, escreva para suporte@carnucci.com que resolvemos rapidinho. Conte com a gente em cada quilômetro! — Equipe MinhaMoto"
   },
   {
    "loja": "app_store",
