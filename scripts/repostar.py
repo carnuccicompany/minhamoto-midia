@@ -94,13 +94,21 @@ def listar():
         q = [(k, v) for k, v in urllib.parse.parse_qsl(u.query) if k != "access_token"]
         r = chamar("GET", "", url=urllib.parse.urlunsplit((u.scheme, u.netloc, u.path, urllib.parse.urlencode(q), "")))
     itens.sort(key=lambda m: m["timestamp"])
+    for m in itens:  # métricas de cada post (alcance, salvamentos, compartilhamentos) pra escolher o que vira Reels
+        try:
+            ins = chamar("GET", f"{m['id']}/insights", {"metric": "reach,saved,shares,total_interactions"})
+            for d in ins.get("data", []):
+                m["_" + d["name"]] = (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value"))
+        except Exception as e:
+            m["_erro_metricas"] = str(e)[:120]
     lista = []
     for n, m in enumerate(itens, 1):
         velho = marc.get(m["id"], {})
         lista.append({
             "ordem": n, "id": m["id"], "data": m["timestamp"][:10], "tipo": m.get("media_product_type") or m["media_type"],
             "formato": m["media_type"], "link": m.get("permalink"), "curtidas": m.get("like_count"),
-            "comentarios": m.get("comments_count"), "legenda": m.get("caption", ""),
+            "comentarios": m.get("comments_count"), "alcance": m.get("_reach"), "salvamentos": m.get("_saved"),
+            "compartilhamentos": m.get("_shares"), "interacoes": m.get("_total_interactions"), "legenda": m.get("caption", ""),
             "pular": velho.get("pular", False), "obs": velho.get("obs", ""),
         })
     gravar(LISTA, lista)
