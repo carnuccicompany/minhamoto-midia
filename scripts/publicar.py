@@ -23,7 +23,7 @@ FB = os.environ.get("FB_PAGE_ID") or "1319425834577827"
 REDES = [r.strip() for r in os.environ.get("REDES", "ig,fb").split(",") if r.strip()]
 SIMULAR = os.environ.get("SIMULAR") == "1"
 FORCAR = os.environ.get("FORCAR") == "1"  # execução manual: publica o próximo sem olhar horário
-HORARIOS = [12, 15, 18, 21]  # horário de Brasília
+HORARIOS = [12, 18, 21]  # horário de Brasília (Léo 08/12: 3 carrosséis por dia; 15h fica pro Reels diário quando entrar)
 JANELA_H = 2  # se o GitHub atrasar, ainda publica até 2h depois do horário
 
 

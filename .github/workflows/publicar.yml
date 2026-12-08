@@ -2,7 +2,7 @@ name: Publicar carrossel
 
 on:
   schedule:
-    # Confere a cada 15 min; o script só publica nos horários 12h, 15h, 18h e 21h
+    # Confere a cada 15 min; o script só publica nos horários 12h, 18h e 21h
     # de Brasília (até 2h de atraso), uma vez por horário.
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:

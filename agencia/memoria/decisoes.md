@@ -146,3 +146,10 @@ Formato: data · decisão · contexto. Mais recente em cima. Repositório públi
 - **03/12 (Léo, Corretores, nova oferta):** acaba o desenho Essencial x Completo. Passa a ser **um plano só, R$ 27,90**, e a pessoa só adiciona **order bumps**. O contador "encerra hoje" **reinicia todo dia** (resposta do Léo à pergunta 2 do Cardone). Pendente: o "De R$ 133,40" riscado perde o sentido com plano único; o Cardone/Shelby revisam a página nova (preço de referência só se já foi cobrado de verdade; contador que reinicia é urgência não real, risco de CDC arts. 30/35/37, parecer do Shelby). Quem edita a página: Léo ou Ana Paula.
 
 - **04/12 (registro do Shelby, fechamento da semana):** resoluções fechadas por fato e saídas do Briefing: **2026-11-019** (Android no anúncio do MinhaMoto: o Léo decidiu em 03/12 rodar iOS e Android juntos) e **2026-11-020** (Kavoo renovada e checkouts testados pelo Léo em 03/12). Nenhuma resolução tem dupla assinatura registrada no banco da página; as demais seguem abertas. Novas na edição 012: 2026-12-037 (Instagram novo do MinhaMoto) e 2026-12-038 (religar a leitura da UTMify, parada desde 29/11).
+
+## 08/12 — Instagram do MinhaMoto: foco em orgânico (Léo)
+- O Instagram tem que vender no orgânico; hoje o alcance só existe quando roda tráfego pago (orgânico perto de zero nos dias sem anúncio). Instagram que não vende no orgânico é inútil.
+- Ritmo novo: **3 carrosséis por dia (12h, 18h, 21h) + 1 Reels por dia** (15h, quando os Reels entrarem). Antes eram 4 carrosséis.
+- Nunca dois posts do mesmo estilo visual seguidos; a fila nunca acaba (aviso com menos de 12 posts).
+- Próximos passos: lapidar os carrosséis que já existem pra formato de feed que viraliza; produzir os Reels/vídeos motion (8 ideias de ângulos novos de 08/12).
+- Perfil antigo (@minhamoto.app) segue como o dos anúncios por enquanto (credibilidade dos seguidores); o novo (@minhamoto_app) é preenchido em segundo plano pela repostagem quando estiver ligado à Página.
