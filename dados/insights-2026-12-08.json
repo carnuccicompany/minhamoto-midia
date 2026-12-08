@@ -1,0 +1,892 @@
+{
+ "coletado_em": "2026-12-08T13:41:52.097190Z",
+ "erros": {},
+ "ig_conta": {
+  "id": "17841478100957290",
+  "followers_count": 1727,
+  "media_count": 111,
+  "username": "minhamoto.app"
+ },
+ "ig_alcance_28d": {
+  "data": [
+   {
+    "id": "17841478100957290/insights/reach/days_28",
+    "name": "reach",
+    "period": "days_28",
+    "values": [
+     {
+      "value": 61008,
+      "end_time": "2026-12-07T08:00:00+0000"
+     },
+     {
+      "value": 61008,
+      "end_time": "2026-12-08T08:00:00+0000"
+     }
+    ],
+    "title": "Alcance",
+    "description": "Número total de vezes que os objetos de mídia da conta comercial foram visualizados unicamente"
+   }
+  ]
+ },
+ "ig_midias": [
+  {
+   "id": "18119411912130835",
+   "caption": "No motoclube cada moto é de um jeito. O cuidado também.\n\nCada integrante cadastra seu modelo e acompanha o próprio plano",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-08T00:03:56+0000",
+   "insights": {
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17990885282886012",
+   "caption": "Toda moto deveria vir com esse app.\n\nRevisões, serviços e documentos da sua moto num lugar só. Arraste pra conhecer.\n\n📌 ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-07T21:03:56+0000",
+   "insights": {
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18225476761350883",
+   "caption": "Voltou de viagem longa? Não guarde a moto antes de conferir isso.\n\nFixações das bolsas, foto do painel na chegada e se a",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-07T18:04:12+0000",
+   "insights": {
+    "reach": 29,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18227483326345211",
+   "caption": "Tem Shineray na garagem?\n\nOs cuidados do seu modelo organizados por km e por tempo, no celular.\n\n📌 Salve pra não esquece",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-07T00:04:08+0000",
+   "insights": {
+    "reach": 21,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18107179751168307",
+   "caption": "Como saber se a bateria da sua moto tá pedindo atenção?\n\nTem item que se acompanha pela condição, não só por km. Você ab",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-06T21:04:00+0000",
+   "insights": {
+    "reach": 15,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18202529392390250",
+   "caption": "Vai lavar a moto em casa? Cuidado com esses 5 detalhes.\n\nMoto fria antes, um pano só pras partes com graxa e a orientaçã",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-06T18:04:05+0000",
+   "insights": {
+    "reach": 46,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17954713569055635",
+   "caption": "\"Revisão feita.\" Tá, mas o que foi feito exatamente?\n\nUm bom registro guarda muito mais que o nome do serviço. Arraste.\n",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-06T15:03:47+0000",
+   "insights": {
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17967299886255702",
+   "caption": "Tem coisa vencida na sua moto agora e você nem sabe.\n\nO que já foi feito, o que tá pendente e o que pede atenção, tudo s",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-06T00:04:28+0000",
+   "insights": {
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18426126241156675",
+   "caption": "Primeiro rolê em grupo? Combina isso antes de sair.\n\nEndereço e hora da saída, primeira parada definida e uma olhada no ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-05T21:04:18+0000",
+   "insights": {
+    "reach": 20,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18483769588114215",
+   "caption": "Vai trocar de mecânico? Leve isso na primeira visita.\n\nModelo, ano e km do dia, notas dos últimos serviços e a sequência",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-05T18:04:04+0000",
+   "insights": {
+    "reach": 16,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18351233884285429",
+   "caption": "Vai comprar peça pra moto? Confira isso antes de pagar.\n\nModelo, ano e versão, código da peça original e se o plano pede",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-05T15:04:08+0000",
+   "insights": {
+    "reach": 18,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18345897394258859",
+   "caption": "Moto cara pede cuidado registrado. Sem exceção.\n\nPlano do modelo, serviços com peças e valores, cópias de documentos org",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-05T00:04:11+0000",
+   "insights": {
+    "reach": 9,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17958713841277552",
+   "caption": "Vai pra oficina? Saiba exatamente o que pedir.\n\nDa lista de revisão ao serviço feito. Arraste.\n\n📌 Salve pra não esquecer",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-04T21:04:17+0000",
+   "insights": {
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18166568518451154",
+   "caption": "Sua moto é seu ganha-pão?\n\nCuidar dela é cuidar da sua renda. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem trabal",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-04T18:03:51+0000",
+   "insights": {
+    "reach": 10,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17941348596127632",
+   "caption": "Tem Haojue na garagem?\n\nOs cuidados previstos pro seu modelo, organizados por km e por tempo.\n\n📌 Salve pra não esquecer ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-04T15:04:17+0000",
+   "insights": {
+    "reach": 17,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18100465916451171",
+   "caption": "Abasteceu? Leva 15 segundos pra registrar e você vai agradecer depois.\n\nKm, litros, valor e se o tanque ficou cheio ou p",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-04T00:04:08+0000",
+   "insights": {
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18135940898505193",
+   "caption": "Lubrificou a corrente. E o ajuste, fez?\n\nLimpar, lubrificar e ajustar são três coisas diferentes. Arraste.\n\n📌 Salve pra ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-03T21:03:50+0000",
+   "insights": {
+    "reach": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18163565296510245",
+   "caption": "Trocou a moto com marcha por uma scooter? Atenção aqui.\n\nComandos diferentes, compartimento com limite e um plano de man",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-03T18:04:23+0000",
+   "insights": {
+    "reach": 17,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18122837335994866",
+   "caption": "Sua moto fica parada a semana toda? Não ignora isso.\n\nMesmo sem rodar, tem item que vence pelo tempo. Registre a data da",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-03T15:04:37+0000",
+   "insights": {
+    "reach": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17902539426394130",
+   "caption": "Quanto custa cuidar da sua moto? A resposta assusta.\n\nArraste e veja por que vale saber esse número.\n\n📌 Salve pra não es",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-03T00:04:18+0000",
+   "insights": {
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18038706974902522",
+   "caption": "Começou a fazer entregas de moto? Esses 5 hábitos pagam a conta.\n\nFoto do painel antes de sair, comprovante do abastecim",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-02T21:04:52+0000",
+   "insights": {
+    "reach": 36,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17935686021166382",
+   "caption": "A moto chegou. O que revisar primeiro?\n\nA resposta começa no painel. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-02T15:04:52+0000",
+   "insights": {
+    "reach": 10,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18100841777322791",
+   "caption": "Duas motos na garagem = o dobro de coisa pra lembrar.\n\nCada moto com seu plano, seu histórico, seus abastecimentos. Você",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-02T00:04:15+0000",
+   "insights": {
+    "reach": 7,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18123395219047297",
+   "caption": "Pediram os documentos da moto e você travou?\n\nNome no arquivo, atuais separados dos antigos e cópias junto da moto. 5 at",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-01T21:04:42+0000",
+   "insights": {
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18120030605029812",
+   "caption": "Vai viajar com garupa e bagagem? A moto muda.\n\nLimite de carga no manual, bagagem planejada e a ficha do seu modelo. 5 c",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-01T18:04:20+0000",
+   "insights": {
+    "reach": 38,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18111339452258356",
+   "caption": "Toda peça tem um km certo pra trocar? Não.\n\nTem peça que vence pelo prazo e peça que vence pela condição. Arraste e ente",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-01T15:04:27+0000",
+   "insights": {
+    "reach": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17991937968090638",
+   "caption": "Qual é a próxima revisão da sua moto? E falta quanto pra ela?\n\nAtualize a quilometragem e veja o marco em foco, o que tá",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-01T00:03:58+0000",
+   "insights": {
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18361069090175425",
+   "caption": "Vai trocar pneu? Preste atenção nisso antes de pagar.\n\nDianteiro, traseiro ou os dois? Qual pneu foi montado? A medida b",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-30T21:04:46+0000",
+   "insights": {
+    "reach": 35,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18130101406922289",
+   "caption": "Tem Harley-Davidson na garagem?\n\nDo manual do fabricante pra sua rotina: os cuidados da sua Harley organizados num lugar",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-30T18:05:45+0000",
+   "insights": {
+    "reach": 19,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18391563904228107",
+   "caption": "Quando foi a última troca de óleo da sua moto? Responda sem olhar a nota.\n\nSe você travou, não tá sozinho. Quem registra",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-30T15:06:06+0000",
+   "insights": {
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17932991928433849",
+   "caption": "A chuva chegou. Sua moto tá pronta pra ela?\n\n4 checagens antes de sair pro trampo:\nPneu: careca na chuva não segura.\nFre",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-30T00:04:43+0000",
+   "insights": {
+    "reach": 19,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18129648553914578",
+   "caption": "Vai começar a trabalhar de moto? Faça isso na primeira semana.\n\nTeste o caminho no horário real, descubra onde estaciona",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-29T21:04:45+0000",
+   "insights": {
+    "reach": 24,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18134160493877215",
+   "caption": "Sua moto roda pouco. O tempo, não.\n\nÓleo e outros itens vencem mesmo com a moto parada. Arraste.\n\n📌 Salve pra não esquec",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-29T18:04:40+0000",
+   "insights": {
+    "reach": 15,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18136660279848905",
+   "caption": "5 desculpas que todo motoboy já deu pra moto. A nº 3 é clássica.\n\n\"Tá barulhando, mas tá andando.\" \"Depois do corre eu t",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-29T15:04:54+0000",
+   "insights": {
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17993632593083622",
+   "caption": "O mecânico falou grego e você respondeu \"beleza\"?\n\nInspecionar, ajustar, CBS… 5 termos pra entender antes de aprovar qua",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-29T00:04:55+0000",
+   "insights": {
+    "reach": 56,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "17957739051282089",
+   "caption": "Antes de pegar estrada, confira isso aqui.\n\nAtualize o km, veja os próximos cuidados, confira as últimas manutenções e o",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-28T21:05:40+0000",
+   "insights": {
+    "reach": 15,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18106205480636936",
+   "caption": "Ninguém lê o manual da moto. Então a gente leu.\n\nNa CG 160 Titan, o manual da Honda diz:\nPneu: 25 psi na frente e 29 psi",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-28T18:04:21+0000",
+   "insights": {
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18131693833848640",
+   "caption": "O manual da sua moto diz muito mais que \"quando revisar\".\n\nEle explica o que fazer em cada componente. Arraste e aprenda",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-28T15:04:56+0000",
+   "insights": {
+    "reach": 9,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18135161486504346",
+   "caption": "O posto mais barato compensou mesmo?\n\nMesmo combustível, mesmo posto anotado, ciclos comparáveis. 5 coisas pra comparar ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-28T00:04:44+0000",
+   "insights": {
+    "reach": 40,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18135967273890748",
+   "caption": "Deixar a moto esquentando 5 minutos não protege o motor. E esse nem é o maior mito da garagem.\n\nSegundo um técnico da Ho",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-27T21:04:44+0000",
+   "insights": {
+    "reach": 21,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17919547506544009",
+   "caption": "Folga das válvulas: o cuidado que quase ninguém lembra.\n\nUma medida pequena que faz parte do funcionamento do motor. Arr",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-27T18:04:48+0000",
+   "insights": {
+    "reach": 15,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17915502828563657",
+   "caption": "Qual óleo sua moto usa? E a medida do pneu? Sem pesquisar no Google.\n\nViscosidade do óleo, capacidade, fluidos, medidas ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-27T15:05:01+0000",
+   "insights": {
+    "reach": 10,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17914558998306046",
+   "caption": "4 luzes no painel. Duas mandam parar na hora. Você sabe quais?\n\nÓleo e temperatura: encoste e desligue o motor. Injeção ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-27T00:46:37+0000",
+   "insights": {
+    "reach": 22,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18005823962995211",
+   "caption": "Quer vender a moto pelo preço que ela vale? Tenha isso em mãos.\n\nData de cada serviço, nome do que foi feito e tudo pron",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-26T18:04:12+0000",
+   "insights": {
+    "reach": 36,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18152856305672382",
+   "caption": "\"O que já fizeram nessa moto?\"\n\nNa hora de vender, \"acho que fiz\" derruba o preço. Arraste e veja o que muda com o histó",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-26T15:04:07+0000",
+   "insights": {
+    "reach": 33,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18106532765361948",
+   "caption": "Tem BMW na garagem?\n\nG 310, F 850, R 1250 GS e mais: os cuidados do seu modelo por km e por tempo, sem procurar no manua",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-26T00:04:20+0000",
+   "insights": {
+    "reach": 18,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18119567714033815",
+   "caption": "Quanto sua moto te custou esse mês? Se você não sabe, provavelmente é mais do que imagina.\n\nAnote o valor de cada manute",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-25T21:04:25+0000",
+   "insights": {
+    "reach": 17,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18147124969590485",
+   "caption": "Duas pessoas usam a mesma moto? Então já rolou o \"achei que você tinha feito\".\n\nOnde deixar os avisos, quando mandar o k",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-25T18:04:05+0000",
+   "insights": {
+    "reach": 51,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17905230537378774",
+   "caption": "Tem Royal Enfield na garagem?\n\nHimalayan, Hunter, Meteor, Classic: os cuidados do seu modelo organizados por km e por te",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-25T15:04:26+0000",
+   "insights": {
+    "reach": 22,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 2
+   }
+  },
+  {
+   "id": "18229428766340438",
+   "caption": "Moto parada também precisa de manutenção. E é aí que muita gente se ferra.\n\nTem cuidado que vence por tempo, não por km.",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-25T00:04:09+0000",
+   "insights": {
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18149137012597841",
+   "caption": "Passou do km da revisão? Respira.\n\nConfirme o painel, separe as últimas notas e abra o marco que ficou pra trás. 5 passo",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-24T18:04:06+0000",
+   "insights": {
+    "reach": 29,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18172284745468431",
+   "caption": "Nem toda revisão é troca de peça.\n\nInspecionar é conferir. Substituir é trocar. Entender a diferença muda como você lê o",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-24T15:04:03+0000",
+   "insights": {
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18427368103158093",
+   "caption": "\"Não lembro quando troquei.\" Normal. E agora?\n\nArraste pra ver por onde começar a organizar a manutenção a partir de hoj",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-24T00:03:51+0000",
+   "insights": {
+    "reach": 16,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18346178359261127",
+   "caption": "Comprou moto usada? O histórico dela começa hoje.\n\nVocê não sabe tudo o que o dono anterior fez, mas pode registrar o qu",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-23T21:04:11+0000",
+   "insights": {
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17874860331645998",
+   "caption": "Pegou chuva a semana inteira? Confira isso quando o sol voltar.\n\nEquipamento secando aberto, viseira olhada com boa luz ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-23T18:03:51+0000",
+   "insights": {
+    "reach": 34,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18095703194210064",
+   "caption": "Te pararam e pediram CRLV, CNH e nota. Você acha de primeira?\n\nArraste e veja como deixar os documentos da moto sempre à",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-23T15:04:39+0000",
+   "insights": {
+    "reach": 15,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18168848740489894",
+   "caption": "Sua moto rodou pouco. O óleo não sabe disso.\n\nAlguns cuidados vencem pelo calendário, não pelo km. Arraste e entenda por",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-22T22:25:00+0000",
+   "insights": {
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18073348811786513",
+   "caption": "Verde, amarelo ou vermelho: em que cor tá a sua moto hoje?\n\nNa tela Saúde, verde é em dia, amarelo pede atenção, vermelh",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-22T01:42:36+0000",
+   "insights": {
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18104100647399352",
+   "caption": "Nunca diga \"pode fazer\" na oficina antes dessas 5 perguntas.\n\nO que encontrou na peça? Quanto é peça e quanto é mão de o",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-21T21:50:30+0000",
+   "insights": {
+    "reach": 28,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "id": "18378881500241829",
+   "caption": "Tem Suzuki na garagem?\n\nYes, Intruder, V-Strom, GSX: o plano de manutenção do seu modelo, com tudo que precisa por km e ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-21T16:27:31+0000",
+   "insights": {
+    "reach": 18,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  }
+ ],
+ "fb_pagina": {
+  "fan_count": 49,
+  "followers_count": 49,
+  "name": "MinhaMoto",
+  "id": "1319425834577827"
+ },
+ "fb_impressoes": {
+  "data": []
+ },
+ "ig_alcance_28d_formato": {
+  "janela_dias": 28,
+  "total": 61008,
+  "por_formato": {
+   "POST": 69,
+   "AD": 60931,
+   "STORY": 36,
+   "CAROUSEL_CONTAINER": 253
+  }
+ }
+}
