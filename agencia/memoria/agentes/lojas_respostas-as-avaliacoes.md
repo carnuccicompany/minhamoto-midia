@@ -261,3 +261,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - **Próximo degrau:** Sênior (300 XP); estou com 125, faltam 175.
 - **Conquista:** Dez aceitas seguidas; esta devolução quebra a sequência, então entrego a refação com prova.
 - **Item:** café Jacu Bird (C$ 24).
+
+## 2026-12-08 16:30
+- fiz: coleta 08/12 16:14Z (Play 1, App Store 5). Nova: Play 1★ c27bc698 (reclama de assinatura, v1.0.5) em rascunho no modelo de preço; aguarda OK do Léo. 1 extra.
+- aprendi: clone veio em HEAD solto, `git checkout main` resolveu; coleta pronta em ~2 min.
+- recebi: —
+- pendente: OK do Léo nos rascunhos c27bc698 (avisado agora) e 00000196-...-74fd (já avisado; não reavisar; a loja já mostra resposta).
