@@ -150,3 +150,10 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 ## 2026-12-07 · mercado-1 entregue, mercado-2 bloqueada
 - fiz: PR (AEN 07/12 17h35, moto não citada) e ES (03/12, setembro/2027) abertos; RJ, MG, SP oficial não achei. Planalto e Fenabrave não abriram (permissão sem resposta): mercado-2 bloqueada e tabela da Lei 12.009 corrigida pra "não confirmado".
 - aprendi: não afirmar número de portaria vindo de artigo secundário.
+
+## 2026-12-08 · Radar de terça (agendado)
+- fiz: radar/2026-12-08.md, index.json, 5 pautas em BANCO.md ("Do radar (08/12)", 2 em Dicas e hacks, que é a linha que dobra), 3 extras, 3 achados na memória do setor.
+- achei: Fenabrave nov fechado (192.795, +6,7%; jan–nov 2.178.608, +8,7%); CG 160 jan–nov 495.546 > 2025 inteiro; Mottu −33% no mês; ES IPVA moto 1% em abril; PB isenção de app exige CNH B; SwingArm (tabela do fabricante) vs KyroTune/Strox (IA). Drivvo e MotorManage parados.
+- aprendi: o agente web-fetch abriu App Store, Play e portais em lote (cópias em cache, anotar a data da cópia). Minha base de nov/2025 (180.561) estava errada por misturar fontes; o fechado é 180.608. Manchete "entregadores" pode esconder exigência de CNH B: ler a regra antes do título.
+- sem acesso: carnucci-dados; gazetasp; decreto PB e Sefaz estaduais não abertos.
+- pendente: portaria do licenciamento 2027 do RJ (deve sair até meados de jan); Stark confirmar se o plano vem da tabela do fabricante (condição da pauta "fabricante ou palpite").
