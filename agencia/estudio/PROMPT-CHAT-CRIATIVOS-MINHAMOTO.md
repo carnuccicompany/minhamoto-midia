@@ -24,7 +24,7 @@ App de assinatura (App Store e Google Play), **por R$19,90**, que organiza a man
 - documentos com aviso de vencimento;
 - ficha técnica.
 
-Na dúvida se uma função existe, confira no código do app (`carnuccicompany/minhamotooficial`, **só leitura**). Visual que vale: **só o da versão 1.0.2 em diante** (telas em `agencia/designer/assets/telas-app/v1.0.2/`). Tela antiga é material proibido.
+Na dúvida se uma função existe, confira no código do app (`carnuccicompany/minhamotooficial`, **só leitura**). **Tela do app é sempre a MAIS ATUAL:** antes de cada peça, olhe no GitHub o último commit que mexe em tela no `main` (e nas branches recentes) e compare com a data das telas guardadas em `agencia/designer/assets/telas-app/v1.0.2/` (26/11). Se o app mudou depois, recapture do código atual (`telas-app/_gerador-real`) antes de produzir e pergunte ao Léo/Davi se existe versão nova ainda não enviada. Tela antiga é material proibido.
 
 **Público** (cada peça fala com UM): motoboy/entregador, quem vai trabalhar de moto, motociclista de rolê/fim de semana e iniciante. Moto do mundo dele: CG, Fan, Titan, Bros, Biz, Factor, Pop. Dores: gastar com manutenção esquecida, ser enganado na oficina, moto quebrar na hora errada (no meio da entrega, indo trabalhar), multa por documento vencido, não saber o que a luz do painel quer dizer.
 
