@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-08T21:42:00-03:00",
+ "rodada": "2026-12-09T08:41:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada a re-disparar",
@@ -9,18 +9,18 @@
   ]
  },
  "publicacao_hoje": {
-  "slots": "08/12 fechou 4/4 IG+FB; último A02 (21h BRT)",
-  "proximo": "12h02 BRT 09/12"
+  "slots": "08/12 fechou 4/4 IG+FB (último A02, 21h BRT)",
+  "proximo": "12h02 BRT 09/12 (ainda não passou)"
  },
  "dias_de_fila": 8.5,
  "nao_publicados": 34,
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "nenhuma: Mesa já rodou hoje (08h40); sem P1 aberta/devolvida (as P1 restantes estão bloqueadas pelo líder); sem atrasadas"
+  "nenhuma: sem P1 aberta/devolvida, sem atrasadas 2d+ (12 abertas, 0 atrasadas); Mesa roda hoje 10h37 pelo cron, não disparada"
  ],
  "alertas": [
-  "fila 8.5 dias (<14): aviso de estoque, já avisado; abaixo de 7 dias vira urgente (fila acaba <2 dias é o gatilho de notificação)"
+  "fila 8.5 dias (<14): aviso de estoque, já avisado; abaixo de 7 dias vira urgente"
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-09",
@@ -28,13 +28,13 @@
   "ultimo_arquivo": "dados/insights-2026-12-08.json",
   "erros": [],
   "dias_sem_arquivo_7d": [],
-  "linha": "insights-2026-12-08 ok; cron 23h41 BRT gera o de hoje"
+  "linha": "insights-2026-12-08 ok; workflow insights.yml roda por schedule ~10h41 BRT (13h41Z), o de 09/12 ainda não saiu às 08h41 (esperado, não é falha; última run 08/12 success)"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": "nenhuma aberta/devolvida (P1 só bloqueadas pelo líder)",
+  "P1_aberta": "nenhuma aberta/devolvida",
   "atrasadas_2d+": [],
-  "mesa": "08/12 08h40 (já rodou hoje)"
+  "mesa": "cron diário 10h37 BRT hoje; não disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
