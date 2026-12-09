@@ -208,5 +208,29 @@ def conferir():
     print(f"Perfil antigo: @{r.get('username')} · {r.get('media_count')} posts")
 
 
+def baixar():
+    """Baixa mídia e legenda de cada post (pro Claude publicar pelo Chrome do Léo). ATE=N limita aos N primeiros."""
+    lista = ler(LISTA, [])
+    ate = int(os.environ.get("ATE") or 0) or len(lista)
+    base = os.path.join(PASTA, "midia")
+    feitos = 0
+    for post in lista[:ate]:
+        if post.get("pular"):
+            continue
+        pasta = os.path.join(base, f"{post['ordem']:03d}")
+        if os.path.exists(os.path.join(pasta, "ok")):
+            continue
+        os.makedirs(pasta, exist_ok=True)
+        m = chamar("GET", post["id"], {"fields": "media_type,media_url,thumbnail_url,caption,children{media_type,media_url}"})
+        itens = m["children"]["data"] if m.get("media_type") == "CAROUSEL_ALBUM" else [m]
+        for i, it in enumerate(itens, 1):
+            ext = "mp4" if it.get("media_type") == "VIDEO" else "jpg"
+            urllib.request.urlretrieve(it["media_url"], os.path.join(pasta, f"{i:02d}.{ext}"))
+        open(os.path.join(pasta, "legenda.txt"), "w", encoding="utf-8").write(m.get("caption") or post.get("legenda") or "")
+        open(os.path.join(pasta, "ok"), "w").write(m.get("media_type", ""))
+        feitos += 1
+    print(f"baixados {feitos} posts")
+
+
 if __name__ == "__main__":
-    {"listar": listar, "publicar": publicar, "conferir": conferir}[sys.argv[1] if len(sys.argv) > 1 else "publicar"]()
+    {"listar": listar, "publicar": publicar, "conferir": conferir, "baixar": baixar}[sys.argv[1] if len(sys.argv) > 1 else "publicar"]()
