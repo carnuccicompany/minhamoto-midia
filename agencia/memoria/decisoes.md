@@ -149,7 +149,7 @@ Formato: data · decisão · contexto. Mais recente em cima. Repositório públi
 
 ## 08/12 — Instagram do MinhaMoto: foco em orgânico (Léo)
 - O Instagram tem que vender no orgânico; hoje o alcance só existe quando roda tráfego pago (orgânico perto de zero nos dias sem anúncio). Instagram que não vende no orgânico é inútil.
-- Ritmo novo: **3 carrosséis por dia (12h, 18h, 21h) + 1 Reels por dia** (15h, quando os Reels entrarem). Antes eram 4 carrosséis.
+- Ritmo novo: **3 carrosséis por dia + 1 Reels por dia**. ~~Carrosséis 12h, 18h, 21h e Reels 15h~~ → (09/12, Léo) carrosséis 12h, 15h e 21h; **Reels às 18h**. Antes eram 4 carrosséis.
 - Nunca dois posts do mesmo estilo visual seguidos; a fila nunca acaba (aviso com menos de 12 posts).
 - Próximos passos: lapidar os carrosséis que já existem pra formato de feed que viraliza; produzir os Reels/vídeos motion (8 ideias de ângulos novos de 08/12).
 - Perfil antigo (@minhamoto.app) segue como o dos anúncios por enquanto (credibilidade dos seguidores); o novo (@minhamoto_app) é preenchido em segundo plano pela repostagem quando estiver ligado à Página.
