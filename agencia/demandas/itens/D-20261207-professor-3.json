@@ -10,16 +10,24 @@
   "pronto_quando": "Proposta em agencia/demandas/entregas/ com: (1) leitura de 7 dias pela UTMify (ou 'sem dado' enquanto parada) do AP-1 cópia x AP-1 antigo, separando o efeito verba; (2) se confirmar, pergunta sim/não ao Léo: 'trocar a cópia do AP-1 na ESCALA pelo post antigo (ID do post), numa mexida só junto com o resto da semana?'; (3) desenho de teste justo pros novatos sem gasto (verba parecida por peça, 7 dias, uma cópia nova do melhor vencedor como régua, critério escrito antes); (4) planilha de fadiga por vídeo (custo por compra 7 dias x 14–28 dias anteriores do mesmo vídeo, CTR, CPM). Só % no público. Nada vai ao ar sem o Léo.",
   "prioridade": "P2",
   "prazo": "2026-12-10T12:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-07T12:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-professor-3.md",
+    "resumo": "Sem dado novo (privado fechado, UTMify parada). Pergunta do AP-1 na ESCALA perdeu o objeto com a volta ao ABO 1-2-1 (Léo, 07/12 23h): AP-1 volta pelo post antigo. Entrega: método de separar efeito verba, teste justo ABO (3 novatos + 1 régua, 7 dias, critério escrito antes), planilha de fadiga por vídeo com estados verde/amarelo/vermelho."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-07T12:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 07/12)"
+    },
+    {
+      "quando": "2026-12-09T12:00:00-03:00",
+      "quem": "cria",
+      "o_que": "entregou: método + teste ABO + planilha de fadiga; sem número novo; pergunta 2 dispensada (ESCALA CBO extinta)"
     }
   ]
 }

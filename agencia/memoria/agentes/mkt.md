@@ -136,3 +136,8 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - fiz: entreguei D-20261207-master-3 (texto da página, mensagem do Mapa Visual, regra de leitura em %); D-20261207-trafego-2 ficou bloqueada (sem export orgânico dos Corretores; 5 ideias com [PREENCHER]); aceitei D-20261203-mkt-1 e -mkt-3 (D-20261207-master-5 entregue).
 - aprendi: sem sinal orgânico em % não entrego candidato como vencedor; pedir o export dos 10 melhores posts.
 - pendente: sim/não do Léo (032), dados do rodapé, enviar a mensagem ao cliente, UTMify de volta.
+
+## 2026-12-09 · D-20261209-professor-2 (prova social)
+- fiz: li a aula de prova social, decisões 03/12 e 08/12 e a demanda. A página dos Corretores e o privado não abriram (proxy), então entreguei critério, perfil dos 3 da 1ª tela, desenho do teste e pergunta ao Léo; marquei bloqueada/lider. Não inventei depoimento.
+- aprendi: sem print do dia nem original, check de depoimento não fecha; peça o acesso ao privado já na criação da demanda. Depoimento antigo do "Completo" tende a sair (plano único desde 03/12).
+- pendente: sim/não do Léo e acesso aos prints; leitura só com UTMify religada (2026-12-038).

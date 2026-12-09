@@ -214,3 +214,13 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - **Próximo degrau:** aceite sem devolução (43%); professor-3 conferida frase por frase contra a fonte antes de entregar.
 - **Conquista:** Criativo campeão depende da leitura de 09/12.
 - **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-12-09 · Rodada de demandas
+- fiz: entreguei D-20261207-professor-3 (método de separar efeito verba do AP-1, teste justo em ABO com 3 novatos + régua, planilha de fadiga por vídeo). Sem dado novo (repositório privado fechado); não inventei número.
+- aprendi: a decisão do Léo de 07/12 23h (volta pro ABO 1-2-1) tornou a pergunta do AP-1 na ESCALA obsoleta; ler decisões antes de perguntar poupou uma pergunta ao Léo. Faixa de amarelo 1,3x é proposta minha, sem fonte.
+- pendente: aceite do Professor; religar das ABO e leitura de 08/12 em diante (Turing); P3 (mkt-3, lojas-2, mercado-2) não tocadas.
+
+## Minha ambição (atualizada em 09/12/2026)
+- **Próximo degrau:** subir o aceite (43%) com entrega conferida contra fonte e decisões.
+- **Conquista:** Criativo campeão, depende da leitura de 09/12 em diante.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.

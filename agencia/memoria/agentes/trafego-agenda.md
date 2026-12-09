@@ -129,3 +129,8 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal: 1ª leitura de custo por teste e por pagante em % até 09/12 (coorte 28/11 a 01/12) e a 2ª em 13/12 (coorte de 06/12). Hoje: sem número.
 - Aposta: AP-1 só sai da ESCALA se a UTMify não confirmar custo dentro do teto até 10/12 (039); C08 e C01 saem com 7 dias fechados acima de 119%.
 - Pergunta pro Léo (já aberta): liberar o carnucci-dados às tarefas agendadas.
+
+## Atualização 09/12/2026
+- Entregue (bloqueada, lider): D-20261209-professor-1. Pergunta pro Léo: VENCEDOR do CRIATIVOS.md só com >= 5 vendas (recomendo SIM).
+- Aposta: AP-4 candidato a escala se m <= 1,23 e 3 dias <= 85% do CPA_eq; AP-1 corta se m >= 0,87 pela UTMify. Sem mexer até fim dos 3 dias de 07/12.
+- Meta pessoal: 1º número de campanha em múltiplo de CPA_eq assim que o Turing abrir m e as vendas pós-religação.

@@ -1,26 +1,37 @@
 {
-  "id": "D-20261207-lojas-1",
-  "de": "lojas",
-  "para": "master",
-  "copia": [
-    "lojas",
-    "produto"
-  ],
-  "titulo": "Levar ao Léo 1 sim/não: OK permanente pra responder 1–3★ sem bug nem pagamento com o texto do guia, e OK hoje no 3★ iOS",
-  "por_que": "O 3★ iOS de 28/11 está há 9 dias sem OK e o 1★ do Play 9cf8bcc9 saiu da janela da API em 06/12 sem resposta (agencia/lojas/relatorio-2026-12-07.md); é a 2ª vez (ec124592 em 27/11). Nota do Play 3,93 contra meta 4,7+: resposta pública rápida e no tom do guia é a alavanca de nota que já está pronta (texto em D-20261203-produto-3).",
-  "pronto_quando": "Resolução registrada no Briefing (carnucci-dados/briefing/edicao.json) com a pergunta sim/não, a recomendação do Shelby, o custo (zero) e o risco (resposta pública errada) e o que muda: com 'sim', 1–3★ sem bug/pagamento saem em até 24 h com o texto do guia; bug e pagamento seguem pro Léo.",
-  "prioridade": "P2",
-  "prazo": "2026-12-09T12:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-07T21:00:00-03:00",
-  "fio": "F-005",
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-07T21:00:00-03:00",
-      "quem": "lojas",
-      "o_que": "criou (r1 do Conselho de 07/12)"
-    }
-  ]
+ "id": "D-20261207-lojas-1",
+ "de": "lojas",
+ "para": "master",
+ "copia": [
+  "lojas",
+  "produto"
+ ],
+ "titulo": "Levar ao Léo 1 sim/não: OK permanente pra responder 1–3★ sem bug nem pagamento com o texto do guia, e OK hoje no 3★ iOS",
+ "por_que": "O 3★ iOS de 28/11 está há 9 dias sem OK e o 1★ do Play 9cf8bcc9 saiu da janela da API em 06/12 sem resposta (agencia/lojas/relatorio-2026-12-07.md); é a 2ª vez (ec124592 em 27/11). Nota do Play 3,93 contra meta 4,7+: resposta pública rápida e no tom do guia é a alavanca de nota que já está pronta (texto em D-20261203-produto-3).",
+ "pronto_quando": "Resolução registrada no Briefing (carnucci-dados/briefing/edicao.json) com a pergunta sim/não, a recomendação do Shelby, o custo (zero) e o risco (resposta pública errada) e o que muda: com 'sim', 1–3★ sem bug/pagamento saem em até 24 h com o texto do guia; bug e pagamento seguem pro Léo.",
+ "prioridade": "P2",
+ "prazo": "2026-12-09T12:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-07T21:00:00-03:00",
+ "fio": "F-005",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261207-lojas-1.md",
+  "resumo": "Pergunta sim/não pronta com recomendação SIM, custo zero, risco e efeito; fica para o Bilhete de 11/12. Briefing não escrito: carnucci-dados indisponível."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-07T21:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou (r1 do Conselho de 07/12)"
+  },
+  {
+   "quando": "2026-12-09T11:30-03:00",
+   "quem": "master",
+   "o_que": "entregue: pergunta ao Léo gravada com bloqueio lider; Briefing não editado (carnucci-dados fechado)"
+  }
+ ],
+ "bloqueio": "lider",
+ "pergunta": "Você libera, de forma permanente, o robô responder 1–3★ sem bug nem pagamento com o texto do guia, e libera hoje o rascunho do 3★ da App Store? Recomendação: SIM (custo zero; risco: resposta pública errada, mitigado pelo guia).",
+ "atualizada_em": "2026-12-09T11:30-03:00"
 }

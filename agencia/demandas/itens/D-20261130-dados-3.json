@@ -11,7 +11,7 @@
  "pronto_quando": "Arquivo dados/relatorios/2026-12-07.md com: (1) abertura com 'quebra de série' quando a fonte revisou o passado; (2) bloco funil em % por plataforma, cada etapa com fonte ou 'sem dado + quem libera'; (3) comparação com a mediana de 10,7% marcada como referência, não como meta; (4) conferido por mim contra insights-*.json e resumo-pct.json antes de entregar.",
  "prioridade": "P3",
  "prazo": "2026-12-07T08:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-11-30T13:30:00-03:00",
  "fio": "F-001",
  "entrega": {
@@ -44,7 +44,12 @@
    "quando": "2026-12-08T09:30-03:00",
    "quem": "dados:relatorio-semanal",
    "o_que": "entregue: itens 1 e 3 do pronto_quando feitos; item 2 com 0 de 6 etapas 'sem dado + quem libera' por falta de acesso ao carnucci-dados (falha de acesso, não do agente, conforme nota do master em 07/12). Corrigido valor 53.138 -> 53.461."
+  },
+  {
+   "quando": "2026-12-09T09:00-03:00",
+   "quem": "dados",
+   "o_que": "aceita: conferi contra insights-2026-11-26 a 12-07.json: ig_alcance_28d 35.589 (06/12 no arquivo de 06/12) vs 50.052 (06/12 no de 07/12) = +40,6%; 53.461 em 07/12; 26.439 em 30/11; seguidores 1.639 -> 1.695 (+3,4%). Funil 0 de 6 com 'sem dado + quem libera' atende o pronto_quando (resumo-pct.json não existe; ponte em D-20261207-dados-1). Mediana 10,7% marcada como referência com fonte."
   }
  ],
- "atualizada_em": "2026-12-08T09:30-03:00"
+ "atualizada_em": "2026-12-09T09:00-03:00"
 }

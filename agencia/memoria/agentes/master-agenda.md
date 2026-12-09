@@ -39,3 +39,7 @@
 - Conferir 07/12 D-20261204-master-1 (patch do publicador). Sugerir ao mkt cancelar D-20261203-mkt-1 (superada).
 
 - 2026-12-05: D-20261203-mkt-1 entregue. Próximo: levar ao Léo o sim/não da D-20261204-professor-1 (+ dados do rodapé); conferir D-20261204-master-1 (07/12).
+
+## 09/12 · pendências
+- Após o commit, conferir `gh run list` de insights e Publicar carrossel e gravar os 2 ids em D-20261201-produto-2 (entrega); então fechar.
+- Bilhete de 11/12: D-20261207-lojas-1 (OK permanente 1–3★ sem bug/pagamento + 3★ iOS).

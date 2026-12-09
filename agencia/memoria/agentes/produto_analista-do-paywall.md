@@ -118,3 +118,17 @@ Setor: Produto · Cargo: Estagiário · Playbook: agencia/diretoria/06-produto.m
 1. P-002 na mão do Davi; acompanhar sim/não.
 2. Turing confirmar o 64% na fonte.
 3. Antes de cada página pro Davi: varrer número e regra sem link+data.
+
+## 2026-12-09 (entrega)
+- fiz: entreguei D-20261207-produto-1 (agencia/demandas/entregas/D-20261207-produto-1.md) e pus a seção "Releitura de 09/12" na página da P-002. 1.0.6 = dffec0a4 (05/12), só na branch fix/codigo-amigo (main está em 70341381). Itens 1, 2, 4, 5 valem; o 2 mudou pra manutencao-previa.tsx:552 e acoes.ts:118. O 3 eu tinha descrito incompleto: o Perfil já mostra "Acesso disponível até" (:111).
+- aprendi: a versão de uma build pode não estar na main; achar o commit com `git branch -a --contains`. Reler a própria página acha omissão minha.
+- pendente: origem do proAte no teste (não li); conferência do Stark; resposta do Davi aos 5 itens.
+
+## Minha ambição (atualizada em 09/12/2026)
+- **Próximo degrau:** Analista (100 XP). Tenho 35 XP; faltam 65.
+- **Conquista:** Proposta lançada (P-002, itens 1 e 2 só medem).
+- **Item que quero:** Montblanc Meisterstück, quando chegar a Sênior.
+
+## Agenda
+1. P-002 na mão do Davi; ler o proAte no teste se o Stark pedir.
+2. Turing confirmar o 64% na fonte.

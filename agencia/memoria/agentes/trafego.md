@@ -238,3 +238,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 90. Quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": régua de duas camadas e calendário de coortes escritos antes da 1ª leitura (09/12).
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-09 · Rodada de demandas
+- fiz: D-20261209-professor-1 (régua de poucas vendas nas ABO religadas): estrutura conferida até 07/12 23h; riscei meus grupos CBO e o corte >119 de 08/12; apontei que 130% e 20 pagantes eram do MinhaMoto (master-1) e troquei por (pagantes+2)x; AP-4 e AP-1 em condição de m = CPA médio/CPA_eq (AP-1 dispara se m >= 0,87; AP-4 candidato se m <= 1,23). Pergunta ao Léo: VENCEDOR só com >= 5 vendas (recomendo SIM). Status bloqueada (lider), sem dado do privado.
+- aprendi: com 7 vendas o CPA real vai de ~0,5x a ~2,5x o visto; minha regra de 119 vinha de um regime de ~100 vendas e não servia aqui. A janela 01-07/12 mistura ABO e CBO.
+- pendente: 15ª rodada sem número de campanha; Turing precisa de m e das vendas/gasto pós-religação; UTMify (038) para o corte do AP-1 em 10/12.
+
+## Minha ambição (atualizada em 09/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 90. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": a régua (vendas + 2) x CPA_eq escrita antes da leitura pós-religação.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

@@ -90,3 +90,7 @@
 - Criadas: D-20261207-cria-1 (Escobar, 09/12 12h), D-20261207-cria-2 (Turing, 09/12 18h). Minha: D-20261207-professor-3 (10/12 12h).
 - Aposta: entregar professor-3 sem inventar número; "sem dado" onde faltar fonte.
 - Aguardando: Léo (acesso ao carnucci-dados / 3 perguntas), Bezos (aceite lojas-3), Mercado (trecho PR), leitura teste → pago 09/12.
+
+## Atualização 09/12
+- Entregue professor-3 (teste ABO dos novatos K7/K10/K12 + régua, planilha de fadiga). Se o Léo liberar o teste, Escobar fixa verba e gasto mínimo no privado.
+- Próximas: P3 mkt-3, lojas-2, mercado-2 na próxima rodada; conferir se as ABO religaram (sem registro de 08/12).

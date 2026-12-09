@@ -26,4 +26,4 @@ jobs:
           git config user.email "bot@minhamoto.app"
           git add dados/
           git diff --cached --quiet || git commit -m "Insights da semana"
-          git push
+          git pull --rebase -q && git push

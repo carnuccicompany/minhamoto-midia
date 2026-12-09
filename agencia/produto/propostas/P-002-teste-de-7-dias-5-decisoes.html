@@ -13,27 +13,41 @@ button.s,button.nao{font:600 14px inherit;border-radius:999px;padding:9px 18px;b
 button.on.s{background:var(--ok);color:#06140c;border-color:var(--ok)}button.on.nao{background:var(--bad);color:#fff;border-color:var(--bad)}
 code{font-size:13px}a{color:var(--az)}ul{padding-left:20px}
 </style></head><body><div class="w">
-<div class="mut">Proposta P-002 · Steve Jobs · 04/12/2026 · aguardando o Davi · nada mexe no app · só %, sem número absoluto</div>
+<div class="mut">Proposta P-002 · Steve Jobs · 04/12/2026, relida em 09/12/2026 contra a 1.0.6 · aguardando o Davi · nada mexe no app · só %, sem número absoluto</div>
 <h1>Teste de 7 dias: 2 eventos e 3 mudanças, cada uma sim ou não</h1>
 <p>Quem entra no teste decide cedo: no corte de 7 dias da RevenueCat, 64% dos cancelamentos de teste acontecem no dia 0 ou 1 (<a href="https://www.revenuecat.com/blog/growth/7-day-trial-subscription-app">RevenueCat, 19/03/2026</a>; citado da aula de 04/12, página não reaberta por mim, aguarda conferência do Turing). Hoje o app não mede nada do teste depois da compra (só o RevenueCat vê o cancelamento) e não avisa quando a cobrança vem. Cinco decisões, na ordem que o Stark recomenda: <strong>medir primeiro, depois mexer</strong>.</p>
 <p class="mut">Regras seguidas: paywall e preço não mudam. Nenhum texto desta página vai a público. Nenhuma das 5 coisas escreve a palavra de oferta em anúncio ou loja. Toda linha de base é "falta" porque não tenho dado do RevenueCat nem do PostHog nesta rodada: nada de número de memória.</p>
+
+<h2>Releitura de 09/12 contra a 1.0.6 (dffec0a4, 05/12)</h2>
+<div class="card">
+<p class="mut">Lido por mim com <code>git fetch origin</code> e <code>git show</code>, só leitura. A P-002 foi escrita sobre a 1.0.4 (c83cdf1d, 04/12). A 1.0.6 (<code>versionName "1.0.6"</code> em <code>android/app/build.gradle:49</code>, <code>MARKETING_VERSION = 1.0.6</code> no projeto iOS) está na branch <code>fix/codigo-amigo</code>, que está à frente da <code>main</code> (70341381); os mesmos arquivos foram conferidos também na ponta da branch (61c136ad, 08/12, não lançada).</p>
+<ul>
+<li><strong>1 · sessao_pronta_ms: ainda vale.</strong> <code>sessao.ts:41-49</code> segue com <code>getSession()</code> sem limite de tempo; o arquivo é idêntico entre c83cdf1d e dffec0a4. <code>funil.ts:20-49</code> (1.0.6) não tem <code>sessao_pronta_ms</code>. Na ponta da branch, <code>funil.ts</code> ganhou 10 eventos da jornada (<code>jornada_etapa</code>, <code>quiz_respondido</code>, <code>paywall_jornada_visto</code>…), nenhum de tempo de sessão.</li>
+<li><strong>2 · edicao_manutencao_resultado: ainda vale, só mudou de linha.</strong> <code>funil.ts</code> não tem o evento. O único rastro de edição segue sendo <code>manutencao_registrada</code> só no sucesso: <code>manutencao-previa.tsx:552</code> (era 544) e <code>acoes.ts:118</code> (era 117).</li>
+<li><strong>3 · data da cobrança no Perfil: mudou a descrição, a decisão fica.</strong> <code>assinatura-perfil.tsx:21</code> segue igual, mas eu tinha omitido que o Perfil já mostra "Acesso disponível até {validade}" (<code>:111</code>, também existia na 1.0.4) e uma frase de renovação (<code>:114-118</code>). Isso não é a frase "Seu plano continua em {data}", e <strong>não abri</strong> se, durante o teste, essa data é a da primeira cobrança (o código de estado do Perfil usa <code>proAte</code>, <code>assinatura-perfil.ts:30</code>; a origem de <code>proAte</code> no teste não li). A mudança pode ser só texto de teste, não tela nova; vale confirmar antes de o Davi decidir.</li>
+<li><strong>4 · primeira vitória: ainda vale.</strong> Sem arquivo novo nesse tema entre a 1.0.4 e a 1.0.6. <code>manutencao_registrada</code> segue existindo (<code>funil.ts:39</code>). Não procurei convite de registro depois do teste: não afirmo que não exista.</li>
+<li><strong>5 · aviso do dia 5: ainda vale e piorou de contexto.</strong> <code>planejador.ts</code> (1.0.6) não tem noção de teste; busca por teste, trial e cobrança em <code>notificacoes/planejador.ts</code> e <code>textos.ts</code> não achou nada, nem na ponta da branch. Na ponta, o planejador foi reescrito (bc70e77c, 07/12: horários 7h30, 12h e 17h30, primeira semana com dicas) e o único "dia 5" em <code>textos.ts:381</code> é de combustível. Um aviso do dia 5 do teste teria de entrar nesse planejador novo.</li>
+</ul>
+<p><strong>O que o <code>pedidos-de-entrada.tsx</code> muda no item 5:</strong> o app agora pergunta a permissão de avisos uma vez por conta, logo ao entrar, depois do login e fora do paywall (<code>pedido-entrada.ts:71-106</code>, <code>pedidos-de-entrada.tsx:23-58</code>, <code>oficial.ts:143</code>), então a permissão já tende a existir quando o dia 5 chegar. Falta: (a) a permissão não vem garantida (quem recusa nunca é perguntado de novo, <code>pedido-entrada.ts:6-10</code>), então o aviso precisa de plano B dentro do app; (b) o app não guarda a data de início do teste; (c) nada agenda aviso ligado ao teste. Esse último ponto é o trabalho real do item 5.</p>
+<p class="mut">Não alterei nenhuma resposta do Davi nem a ordem recomendada. Detalhe: <code>agencia/demandas/entregas/D-20261207-produto-1.md</code>.</p>
+</div>
 
 <h2>Ordem recomendada</h2>
 <div class="card">1) evento <code>sessao_pronta_ms</code> · 2) evento <code>edicao_manutencao_resultado</code> · 3) P3 data da cobrança no Perfil · 4) P2 primeira vitória · 5) P1 aviso do dia 5 (só como 50/50). Eventos e P3 primeiro: custo e risco menores e o P3 melhora a clareza que a Apple (3.1.2) já pede (<a href="https://developer.apple.com/app-store/subscriptions/">Apple, assinaturas auto-renováveis</a> e Diretrizes 3.1.2, citado do repositório: <code>conhecimento/areas/direcao-geral/aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md</code>, 02/12/2026; página oficial não reaberta por mim nesta rodada). P1 por último porque pode aumentar cancelamento.</div>
 
 <div class="card"><span class="n">1</span><strong>Evento <code>sessao_pronta_ms</code>: quanto o app demora pra saber quem é o usuário</strong>
 <dl>
-<dt>Por quê</dt><dd>Em <code>sessao.ts:41-49</code> o app espera <code>getSession()</code> sem limite de tempo e <code>pronto</code> só vira verdadeiro quando ele responde. Uma avaliação de 3 estrelas no iOS (28/11) disse que editar manutenção "fica carregando infinitamente". Relato único, sem padrão provado.</dd>
+<dt>Por quê</dt><dd>Em <code>sessao.ts:41-49</code> (igual na 1.0.4 e na 1.0.6) o app espera <code>getSession()</code> sem limite de tempo e <code>pronto</code> só vira verdadeiro quando ele responde. Uma avaliação de 3 estrelas no iOS (28/11) disse que editar manutenção "fica carregando infinitamente". Relato único, sem padrão provado.</dd>
 <dt>1 variável</dt><dd>Passar a registrar o tempo entre abrir o app e a sessão ficar pronta. Não muda comportamento nenhum.</dd>
 <dt>Etapa</dt><dd>Dia 0 e 1 do teste (ativação), iOS e Android separados.</dd>
 <dt>Evento que mede</dt><dd><code>sessao_pronta_ms</code> no PostHog, com faixa de tempo, plataforma, versão e origem (leitura local ou evento de login). Nada de e-mail, nome ou id de moto.</dd>
-<dt>Linha de base</dt><dd class="falta">falta (o evento não existe; 1.0.4 não tem nenhum evento de tempo de sessão)</dd>
+<dt>Linha de base</dt><dd class="falta">falta (o evento não existe; a 1.0.6 e a ponta da branch fix/codigo-amigo (61c136ad, 08/12) não têm nenhum evento de tempo de sessão)</dd>
 </dl>
 <div class="q"><span>Registrar <code>sessao_pronta_ms</code> na próxima versão? <em class="mut">(recomendo: sim; só mede, risco quase zero)</em></span><span><button class="s" data-q="1" type="button">Sim</button> <button class="nao" data-q="1" type="button">Não</button></span></div></div>
 
 <div class="card"><span class="n">2</span><strong>Evento <code>edicao_manutencao_resultado</code>: editar manutenção deu certo, deu erro ou travou?</strong>
 <dl>
-<dt>Por quê</dt><dd>A edição de manutenção é o uso que segura quem já assinou. Hoje só existe <code>manutencao_registrada</code> quando grava com sucesso (<code>manutencao-previa.tsx:544</code>, <code>acoes.ts:117</code>, 1.0.4). Erro e espera não deixam rastro.</dd>
+<dt>Por quê</dt><dd>A edição de manutenção é o uso que segura quem já assinou. Hoje só existe <code>manutencao_registrada</code> quando grava com sucesso (<code>manutencao-previa.tsx:552</code>, <code>acoes.ts:118</code>, 1.0.6; na 1.0.4 eram :544 e :117). Erro e espera não deixam rastro.</dd>
 <dt>1 variável</dt><dd>Registrar o resultado da edição (ok, erro, passou do limite de espera) e o tempo. Não muda a tela.</dd>
 <dt>Etapa</dt><dd>Dia 0 a 7 do teste e depois (retenção).</dd>
 <dt>Evento que mede</dt><dd><code>edicao_manutencao_resultado</code> com <code>resultado</code>, <code>ms</code>, plataforma e versão.</dd>

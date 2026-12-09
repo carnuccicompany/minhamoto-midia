@@ -11,16 +11,24 @@
   "pronto_quando": "P-002 atualizada em agencia/produto/propostas/ com: (1) versão e commit lidos depois de git fetch origin; (2) para cada um dos 5 itens, 'ainda vale / mudou / caiu' com arquivo:linha na 1.0.6 (funil.ts ainda sem sessao_pronta_ms e edicao_manutencao_resultado? sessao.ts getSession ainda sem limite?); (3) 1 linha sobre o que pedidos-de-entrada.tsx muda no P1 (permissão de aviso pedida ao entrar; o que falta pra um aviso agendado no dia 5); (4) nada marcado como lido se não foi aberto; sem 'grátis' em texto público; sem número sem fonte.",
   "prioridade": "P2",
   "prazo": "2026-12-10T18:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-07T19:30:00-03:00",
   "fio": "F-001",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-produto-1.md",
+    "resumo": "P-002 relida contra a 1.0.6 (dffec0a4, branch fix/codigo-amigo): itens 1, 2, 4 e 5 ainda valem (2 mudou de linha); item 3 corrigido (Perfil já mostra 'Acesso disponível até', origem do proAte no teste não lida). Pedido de aviso ao entrar existe; falta agendar aviso ligado ao teste. Seção nova na página da P-002."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-07T19:30:00-03:00",
       "quem": "produto",
       "o_que": "criou (r1 do Conselho 07/12)"
+    },
+    {
+      "quando": "2026-12-09T12:00:00-03:00",
+      "quem": "produto:analista-do-paywall",
+      "o_que": "entregou: P-002 relida contra a 1.0.6, página atualizada"
     }
   ]
 }

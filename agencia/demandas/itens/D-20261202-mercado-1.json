@@ -11,7 +11,7 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261202-mercado-1.md com a proposta (pode ser um campo a mais em dados/avaliacoes/respostas.json ou arquivo novo) e as 17 avaliações atuais preenchidas com loja, nota, data, versão e texto literal, sem nome de usuário. Se a API não traz a data, dizer qual.",
  "prioridade": "P3",
  "prazo": "2026-12-09T18:00:00-03:00",
- "status": "entregue",
+ "status": "devolvida",
  "criada_em": "2026-12-02T10:10:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -34,7 +34,12 @@
    "quando": "2026-12-08T09:30-03:00",
    "quem": "lojas:respostas-as-avaliacoes",
    "o_que": "entregou"
+  },
+  {
+   "quando": "2026-12-09T10:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "devolvida: Devolvida pelo Salvatore. Falta: (1) respostas.json tem 18 avaliações e a tabela tem 17: falta c27bc698 (Play, 1★, rascunho, 'Porque tudo tem que ter a...'); incluir com texto literal ou explicar a exclusão. (2) Lacunas citam ids que não estão na tabela: '74be' e '74be-be2a', '70cb-781d', '...7127-8c2e', '...726a-cc73'; o repo tem 7127, 70cb, 7074, 74fd. Conferir id a id contra respostas.json/ultimas.json e corrigir. (3) Contagem '7 de 17 sem data' não bate com a lista (tabela mostra 7 'vazio no repo', mas o texto lista 5 Play + 2 App Store com ids errados). (4) Nota divergente 4★ vs 5★ (7127) e id divergente: sem fonte guardada; mostrar a linha de ultimas.json (versão do git) que prova, ou marcar 'não verificado' e pedir conferência do Turing (fiscal de número). (5) 'Data de 30/11' do 0a2d444d e 'hipótese confirmada 3→2→1→0' sem fonte reproduzível: citar arquivo/commit. Depois de corrigir, reenviar."
   }
  ],
- "atualizada_em": "2026-12-08T09:30-03:00"
+ "atualizada_em": "2026-12-09T10:00:00-03:00"
 }

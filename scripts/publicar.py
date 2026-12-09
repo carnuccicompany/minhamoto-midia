@@ -60,7 +60,14 @@ def publicar_ig(post):
         if st == "ERROR":
             raise RuntimeError("Instagram recusou o carrossel (status ERROR)")
         time.sleep(10)
-    return chamar("POST", f"{IG}/media_publish", {"creation_id": cont})["id"]
+    # Instagram às vezes devolve FINISHED e recusa o publish por instantes (9007/2207027): repete 15 s, 30 s, 60 s.
+    for espera in (15, 30, 60, None):
+        try:
+            return chamar("POST", f"{IG}/media_publish", {"creation_id": cont})["id"]
+        except RuntimeError as e:
+            if espera is None or not ("9007" in str(e) or "2207027" in str(e)):
+                raise
+            time.sleep(espera)
 
 
 def publicar_fb(post):
