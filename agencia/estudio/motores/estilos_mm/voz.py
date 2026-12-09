@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Roteiros APROVADOS pelo Léo (BRIEFING ESTILOS-MM-R1, 08/12) + narração com tempo de cada palavra.
+
+- ROTEIROS[n] = {"nome", "G1", "G2", "corpo": [falas], "cta": fala}. As falas não mudam de sentido.
+- tempos(n, g): se já existe a narração do ElevenLabs (pecas/ESTILOS-MM-R1/voz/R1-<n>-<g>.json), usa o tempo real de cada
+  palavra; senão devolve uma ESTIMATIVA (pra montar e revisar o vídeo antes da voz chegar).
+- gerar(n, g): chama o ElevenLabs (text-to-speech com timestamps). A chave vem SÓ da variável de ambiente
+  ELEVENLABS_API_KEY (ou da variável de usuário do Windows); nunca fica em arquivo, commit ou chat.
+"""
+import os, json, re, base64, sys, subprocess, urllib.request
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+PECAS = os.path.normpath(os.path.join(AQUI, "..", "..", "pecas", "ESTILOS-MM-R1"))
+VOZ = os.path.join(PECAS, "voz")
+
+ROTEIROS = {
+    1: dict(nome="Antes x depois", estilo="desenho 2D cartoon, tela dividida",
+            G1="Quando foi a última vez que você trocou o fluido de freio da sua moto? Responde rápido.",
+            G2="Seu mecânico vai perguntar quando você trocou a vela. Você vai saber responder?",
+            corpo=["Se você travou pra responder… sua moto tá rodando no chute.",
+                   "E chute em moto vira freio borrachudo na hora de parar, corrente estourada, moto parada no meio da semana.",
+                   "Agora olha o outro lado.",
+                   "No MinhaMoto, cada troca fica salva, com data, km e valor. Você nunca mais esquece.",
+                   "E na hora de vender a moto, você mostra o histórico inteiro, e ela vale mais."],
+            cta="Baixe agora o MinhaMoto."),
+    2: dict(nome="Acendeu no painel", estilo="3D low-poly",
+            G1="Se essa luz acender agora, você sabe o que fazer?",
+            G2="Essa luz acendeu. Você tem 3 segundos: para ou segue?",
+            corpo=["Parar no meio da avenida? Seguir e torcer? Ligar pro cunhado?",
+                   "Errar essa decisão pode transformar uma luz acesa em conserta-motor.",
+                   "Com o MinhaMoto, você abre o app e em segundos sabe o que a luz significa e o que fazer agora.",
+                   "Sem achismo. Sem pânico. Explicado do jeito que você entende."],
+            cta="Baixe agora e nunca mais fique na dúvida."),
+    5: dict(nome="Quiz do km", estilo="programa de auditório",
+            G1="Valendo! Se você acertar essa, você entende de moto.",
+            G2="Tem 3 segundos. Sua moto depende disso.",
+            corpo=["Uma CG 160 com 15 mil km. O que já devia ter sido trocado? Pausa o vídeo e escolhe.",
+                   "3… 2… 1…",
+                   "Se você escolheu a A… sua moto agradece pouco. Escolheu a B? Faltou coisa.",
+                   "A resposta certa tem coisa que quase ninguém lembra.",
+                   "O MinhaMoto monta esse plano pro seu modelo e seu km, e avisa antes de vencer."],
+            cta="Comenta a letra que você chutou. E baixa o app pra não chutar mais."),
+    6: dict(nome="Quanto custa cada km", estilo="desenho à mão em caderno",
+            G1="Motoboy: você sabe quanto paga pra rodar 1 km?",
+            G2="Você pode estar trabalhando de graça e nem sabe.",
+            corpo=["Se você não sabe quanto custa cada km, você não sabe quanto sobra no fim do dia.",
+                   "No MinhaMoto, você lança o abastecimento e ele mostra na hora quanto custa cada km rodado.",
+                   "E compara os postos: qual rende mais e sai mais barato. Abastecer certo é dinheiro no seu bolso."],
+            cta="Baixe agora e descubra quanto sua moto custa por km."),
+    7: dict(nome="Leve isso pra oficina", estilo="HQ / gibi",
+            G1="A pergunta que custa caro na oficina.",
+            G2="Nunca chegue na oficina falando: dá uma olhada geral.",
+            corpo=["Quando você não sabe o que pedir, você paga pelo que não precisava, ou esquece o que precisava.",
+                   "Com o MinhaMoto, você chega com a lista pronta: o que trocar, qual fluido, qual vela, direto do manual do seu modelo.",
+                   "Você no controle, sem passar vergonha."],
+            cta="Baixe agora e leve a lista na próxima revisão."),
+    8: dict(nome="Carteirinha", estilo="produto premium em estúdio, sem voz",
+            G1="Sua moto tem RG?", G2="Isso é a sua moto.",
+            corpo=["Apelido. Placa. Km. Situação.", "Tudo que ela já fez. Tudo que ela vai precisar.", "Moto bem cuidada vale mais."],
+            cta="Baixe agora o MinhaMoto."),
+}
+# Quiz (peça 5): opções tiradas do plano real do app pra CG 160 Titan 2022 aos 15.000 km
+# (minhamotooficial, src/data/models/honda-cg-160.ts, cronograma 2022–2024: óleo aos 1.000/6.000/12.000; vela e filtro de
+# combustível aos 12.000; filtro de ar só aos 18.000).
+QUIZ = dict(A="Só o óleo", B="Óleo e vela", C="Óleo, vela e filtro de combustível", certa="C")
+
+
+def falas(n, g="G1"):
+    r = ROTEIROS[n]; return [r[g]] + list(r["corpo"]) + [r["cta"]]
+
+def _estima(lista, ritmo=0.066, base=0.10):
+    """Estimativa de tempo por palavra (só enquanto a narração real não existe)."""
+    t = 0.25; pal = []; fl = []
+    for i, f in enumerate(lista):
+        t0 = t
+        for w in f.split():
+            d = base + ritmo * len(re.sub(r"[^\wÀ-ÿ]", "", w)); pal.append(dict(w=w, t0=round(t, 3), t1=round(t + d, 3), fala=i)); t += d + 0.03
+            if w[-1] in ",;": t += 0.16
+            elif w[-1] in ".!?…:": t += 0.34
+        fl.append(dict(texto=f, t0=round(t0, 3), t1=round(pal[-1]["t1"], 3))); t += 0.18
+    return dict(palavras=pal, falas=fl, dur=round(pal[-1]["t1"] + 0.3, 3), audio=None, real=False)
+
+def tempos(n, g="G1"):
+    j = os.path.join(VOZ, f"R1-{n}-{g}.json")
+    if os.path.exists(j):
+        d = json.load(open(j, encoding="utf-8")); d["audio"] = os.path.join(VOZ, f"R1-{n}-{g}.mp3"); d["real"] = True; return d
+    return _estima(falas(n, g))
+
+def fala_t(tp, i):
+    """(t0, t1) da fala i."""
+    f = tp["falas"][i]; return f["t0"], f["t1"]
+
+def palavra_t(tp, trecho, fala=None, ocorrencia=0):
+    """Tempo em que a palavra/expressão começa a ser dita (pra sincronizar a tela com a fala)."""
+    alvo = [re.sub(r"[^\wÀ-ÿ]", "", w).lower() for w in trecho.split()]
+    pal = tp["palavras"]; n = 0
+    for i in range(len(pal) - len(alvo) + 1):
+        if fala is not None and pal[i]["fala"] != fala: continue
+        if all(re.sub(r"[^\wÀ-ÿ]", "", pal[i + k]["w"]).lower() == alvo[k] for k in range(len(alvo))):
+            if n == ocorrencia: return pal[i]["t0"]
+            n += 1
+    raise KeyError(f"trecho não encontrado: {trecho!r}")
+
+
+# ---------- ElevenLabs ----------
+def _chave():
+    k = os.environ.get("ELEVENLABS_API_KEY")
+    if not k and sys.platform == "win32":
+        import winreg
+        try:
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as h: k = winreg.QueryValueEx(h, "ELEVENLABS_API_KEY")[0]
+        except OSError: k = None
+    return k
+
+def tem_chave(): return bool(_chave())
+
+def _api(caminho, corpo=None):
+    req = urllib.request.Request("https://api.elevenlabs.io" + caminho, data=json.dumps(corpo).encode() if corpo else None,
+                                 headers={"xi-api-key": _chave(), "Content-Type": "application/json"})
+    return json.load(urllib.request.urlopen(req, timeout=180))
+
+def vozes():
+    return [(v["voice_id"], v["name"], v.get("labels", {})) for v in _api("/v1/voices")["voices"]]
+
+def gerar(n, g, voice_id, modelo="eleven_multilingual_v2", estabilidade=0.45, semelhanca=0.8, estilo=0.35, velocidade=1.06):
+    """Gera a narração inteira da peça de uma vez (prosódia contínua) e salva MP3 + tempo de cada palavra."""
+    os.makedirs(VOZ, exist_ok=True); lista = falas(n, g); txt = " ".join(lista)
+    r = _api(f"/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_192",
+             dict(text=txt, model_id=modelo, language_code=None,
+                  voice_settings=dict(stability=estabilidade, similarity_boost=semelhanca, style=estilo, use_speaker_boost=True, speed=velocidade)))
+    open(os.path.join(VOZ, f"R1-{n}-{g}.mp3"), "wb").write(base64.b64decode(r["audio_base64"]))
+    al = r["alignment"]; ch, ini, fim = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+    pal, cur, t0 = [], "", None
+    for c, a, b in zip(ch, ini, fim):
+        if c.isspace():
+            if cur: pal.append(dict(w=cur, t0=round(t0, 3), t1=round(ult, 3))); cur = ""
+        else:
+            if not cur: t0 = a
+            cur += c; ult = b
+    if cur: pal.append(dict(w=cur, t0=round(t0, 3), t1=round(ult, 3)))
+    fl, i = [], 0
+    for k, f in enumerate(lista):
+        q = len(f.split())
+        for p in pal[i:i + q]: p["fala"] = k
+        fl.append(dict(texto=f, t0=pal[i]["t0"], t1=pal[i + q - 1]["t1"])); i += q
+    assert i == len(pal), "alinhamento não bate com o texto"
+    d = dict(palavras=pal, falas=fl, dur=round(pal[-1]["t1"] + 0.35, 3), voice_id=voice_id, modelo=modelo)
+    json.dump(d, open(os.path.join(VOZ, f"R1-{n}-{g}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return d
+
+if __name__ == "__main__":
+    print("chave do ElevenLabs:", "ok" if tem_chave() else "NÃO definida (usando estimativa de tempo)")
+    for n in ROTEIROS:
+        for g in ("G1", "G2"):
+            tp = tempos(n, g); print(f"R1-{n}-{g}: {tp['dur']:.1f} s {'(voz real)' if tp['real'] else '(estimado)'}")
