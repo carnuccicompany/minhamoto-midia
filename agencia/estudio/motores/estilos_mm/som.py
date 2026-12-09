@@ -181,7 +181,7 @@ def mixar(saida, dur, voz=None, trilha_=None, sfx=(), alvo=-14.0, trilha_db=-17.
     if trilha_ is not None:
         t = np.zeros(n); t[:min(n, len(trilha_))] = trilha_[:n]
         if voz:
-            e = np.sqrt(lp(v ** 2, 6)); e = e / (e.max() + 1e-9); duck = 1 - np.clip(e * 6, 0, 1) * 0.5
+            e = np.sqrt(np.maximum(lp(v ** 2, 6), 0)); e = e / (e.max() + 1e-9); duck = 1 - np.clip(e * 6, 0, 1) * 0.5
             m = t * duck * 10 ** (trilha_db / 20) * 2.2
         else:
             m = t * 10 ** (trilha_sem_voz_db / 20)

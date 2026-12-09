@@ -370,9 +370,9 @@ def cta(img, t, oferta=True, fundo=True, frase=None):
         # mão: chega, toca e sai (só o símbolo, sem círculo)
         td = t - 1.45
         if 0 <= td < 1.3:
-            if td < 0.5: q = ease(td / 0.5); dx, dy, ad = lerp(240, 60, q), lerp(300, 30, q), clamp(td / 0.15)
+            if td < 0.5: q = ease(td / 0.5); dx, dy, ad = lerp(330, 60, q), lerp(95, 30, q), clamp(td / 0.15)   # entra e sai pela direita, sem passar nos selos
             elif td < 0.8: dx, dy, ad = 60, 30 - 8 * math.sin((td - 0.5) / 0.3 * math.pi), 1.0
-            else: q = ease((td - 0.8) / 0.5); dx, dy, ad = lerp(60, 250, q), lerp(30, 320, q), 1 - q
+            else: q = ease((td - 0.8) / 0.5); dx, dy, ad = lerp(60, 330, q), lerp(30, 95, q), (1 - q) ** 2
             cola(img, _dedo(120), W / 2 + dx - 30, y_btn + dy - 10, ad)
     # selos das lojas: mais embaixo e separados do bloco
     a5 = ease(prog(t, 1.3, 0.35))
