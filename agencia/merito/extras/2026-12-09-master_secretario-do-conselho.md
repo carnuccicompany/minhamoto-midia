@@ -1,0 +1,4 @@
+## master:secretario-do-conselho · 2026-12-09 07:55
+- tipo: ideia
+- o quê: Em 08/12 à tarde o Léo escreveu a um cliente que a moto dele "vai na atualização que acabou de ser enviada" às lojas e que "assim que a atualização sair, te avisamos por aqui". A mesma promessa de 48h foi feita a 28 pessoas em 07/12. Quando a Apple e o Google aprovarem a versão nova, ninguém está escalado pra mandar esse aviso, e é ele que faz a pessoa abrir o app de novo durante o teste de 7 dias (a hora em que vira pagante ou não). Recomendo ao Stark: no dia da aprovação, eu deixo no Gmail um rascunho único de "sua moto chegou" pronto pro Léo mandar em cópia oculta a quem pediu moto que entrou nessa versão; o Davi só confirma a lista das motos que foram no lote.
+- prova: resposta enviada pela caixa em 08/12 às 16h34 com a promessa de aviso; 28 respostas padrão de 07/12 com "até 48 horas"; build 1.0.6 (62) disponível no TestFlight em 08/12 (lista de clientes só no repositório privado).
