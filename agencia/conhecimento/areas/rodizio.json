@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-07",
-  "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados. Em 30/11 (teste ainda 'planejado'): dados-financas e mercado (nunca treinados) + trafego (prioridade e treino mais antigo, empatado com criativos e infoprodutos). Em 02/12 (teste de 6 criativos dos Corretores subindo em ABO 1-2-1; Corretores único no pago): criativos e infoprodutos (prioridade e treino mais antigo, 25/11) + direcao-geral (empatado em 27/11 com produto e lojas; escolhido por tocar a venda dos Corretores: CDC, garantia e atendimento). Em 04/12 (teste dos Corretores rodando na estrutura CBO nova desde 03/12; Protocolo Recuperação Financeira): trafego (prioridade e treino mais antigo entre os 3, 30/11; hipótese nº 1 do diagnóstico é estrutura/verba) + infoprodutos (prioridade; alavanca 2 do Protocolo, oferta nova de 03/12) + produto (mais antigo, 27/11, empatado com lojas; religamento do MinhaMoto ~05/12 com teste→pago). Lojas fica para a próxima rodada (mais antigo). Em 07/12 (teste dos Corretores rodando; TESTE B quase sem venda; UTMify parada desde 29/11): criativos (prioridade e treino mais antigo entre os 3, 02/12) + lojas (mais antigo, 27/11, prometido em 04/12) + dados-financas (30/11, empatado com mercado; escolhido pelo Protocolo: lucro diário sem leitura).",
+  "atualizado": "2026-12-09",
+  "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados. Em 30/11 (teste ainda 'planejado'): dados-financas e mercado (nunca treinados) + trafego (prioridade e treino mais antigo, empatado com criativos e infoprodutos). Em 02/12 (teste de 6 criativos dos Corretores subindo em ABO 1-2-1; Corretores único no pago): criativos e infoprodutos (prioridade e treino mais antigo, 25/11) + direcao-geral (empatado em 27/11 com produto e lojas; escolhido por tocar a venda dos Corretores: CDC, garantia e atendimento). Em 04/12 (teste dos Corretores rodando na estrutura CBO nova desde 03/12; Protocolo Recuperação Financeira): trafego (prioridade e treino mais antigo entre os 3, 30/11; hipótese nº 1 do diagnóstico é estrutura/verba) + infoprodutos (prioridade; alavanca 2 do Protocolo, oferta nova de 03/12) + produto (mais antigo, 27/11, empatado com lojas; religamento do MinhaMoto ~05/12 com teste→pago). Lojas fica para a próxima rodada (mais antigo). Em 07/12 (teste dos Corretores rodando; TESTE B quase sem venda; UTMify parada desde 29/11): criativos (prioridade e treino mais antigo entre os 3, 02/12) + lojas (mais antigo, 27/11, prometido em 04/12) + dados-financas (30/11, empatado com mercado; escolhido pelo Protocolo: lucro diário sem leitura). Em 09/12 (teste dos Corretores de volta ao ABO 1-2-1; Protocolo): trafego e infoprodutos (prioridade e treino mais antigo entre os 3, 04/12) + mercado (mais antigo, 30/11; aula voltada aos Corretores). Direcao-geral (02/12) fica para a próxima rodada.",
   "prioridade_enquanto_teste_de_criativo": [
     "trafego",
     "criativos",
@@ -11,11 +11,12 @@
       "quem": [
         "trafego"
       ],
-      "ultimo_treino": "2026-12-04",
+      "ultimo_treino": "2026-12-09",
       "temas": [
         "2026-11-25 teste de criativo na Meta pós-Andromeda",
         "2026-11-30 funil web-to-app pago: landing → loja → compra no app (placar, remetente único, troca IC→compra)",
-        "2026-12-04 estrutura e verba que saem do aprendizado: consolidação CBO, verba mínima (~7x custo por evento), escala sem resetar e contingência sem evasão"
+        "2026-12-04 estrutura e verba que saem do aprendizado: consolidação CBO, verba mínima (~7x custo por evento), escala sem resetar e contingência sem evasão",
+        "2026-12-09 decidir com poucas vendas: regra de três/Poisson, corte em (vendas+2)× CPA de equilíbrio, escala com ≥5 vendas/7 dias, efeito de detalhamento e caixa curto"
       ]
     },
     "criativos": {
@@ -34,11 +35,12 @@
       "quem": [
         "mkt"
       ],
-      "ultimo_treino": "2026-12-04",
+      "ultimo_treino": "2026-12-09",
       "temas": [
         "2026-11-25 valor médio do pedido: order bump, upsell 1 clique, downsell, funil autoliquidável",
         "2026-12-02 página de vendas low ticket no celular: estrutura, prova e velocidade",
-        "2026-12-04 urgência, escassez e ancoragem honestas em oferta única low ticket (contador, 'De/Por', bônus com prazo)"
+        "2026-12-04 urgência, escassez e ancoragem honestas em oferta única low ticket (contador, 'De/Por', bônus com prazo)",
+        "2026-12-09 prova social honesta: depoimentos, prints e números com prova (CDC, Conar, Meta, LGPD)"
       ]
     },
     "direcao-geral": {
@@ -91,9 +93,10 @@
         "mercado",
         "mercado:radar-de-concorrentes"
       ],
-      "ultimo_treino": "2026-11-30",
+      "ultimo_treino": "2026-12-09",
       "temas": [
-        "2026-11-30 Jobs to be Done do motoqueiro com entrevistas e avaliações"
+        "2026-11-30 Jobs to be Done do motoqueiro com entrevistas e avaliações",
+        "2026-12-09 inteligência de concorrência do infoproduto low ticket pra corretor: Biblioteca de Anúncios, sinais de vencedor, ficha de oferta, mapa de ângulos"
       ]
     }
   },
@@ -109,7 +112,6 @@
     ],
     "infoprodutos": [
       "order bumps para oferta única: quais, preço, ordem e texto para recuperar o ticket",
-      "prova social honesta: depoimentos e números com prova (CDC, Conar, Meta)",
       "oferta pós-compra sem novo Pix: upsell no cartão, área de membros e e-mail (com a Kavoo)"
     ],
     "direcao-geral": [
@@ -131,7 +133,8 @@
     ],
     "mercado": [
       "dossiê de expansão pra EUA/Europa: mercado de moto e apps de manutenção (norte de 25/11)",
-      "preço e disposição a pagar: Van Westendorp com pouca base"
+      "preço e disposição a pagar: Van Westendorp com pouca base",
+      "tamanho e perfil do público de corretores (Cofeci/Creci) e sazonalidade do crédito imobiliário"
     ]
   }
 }

@@ -19,6 +19,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Concorrentes e f
 - **Como aplicamos aqui:** radar semanal (terça) do Sun Tzu; dossiê de preços com 5 apps.
 
 ## 4. Tamanho e momento do mercado
+- **Corretores (09/12):** concorrência pela atenção do corretor = todo infoproduto de corretor que anuncia no feed. Varredura semanal na Biblioteca de Anúncios (vencedor = 30+ dias ativo ou várias versões), ficha de oferta, mapa de ângulos e tamanho/perfil do público (Cofeci, Abecip). Ver `aulas/2026-12-09-inteligencia-de-concorrencia-infoproduto-corretor.md`.
 - Frota e emplacamentos (Fenabrave, Abraciclo), modelos mais vendidos (definem quais planos de revisão importam), sazonalidade (IPVA e licenciamento no começo do ano, viagens no fim do ano).
 - Modelos dominantes no Brasil: Honda CG 160, Pop 110i, Biz e Bros 160 lideram com folga; a Mottu (aluguel para entregadores) aparece entre as mais emplacadas, sinal do peso do motoqueiro profissional.
 - **Como aplicamos aqui:** cobertura de plano de revisão começa pelas líderes; pauta sazonal (IPVA de janeiro) entra no calendário com antecedência.
@@ -36,9 +37,10 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Concorrentes e f
 - Lê NOVIDADES (mercado de motos, regras de documento, concorrentes).
 
 ---
-## Índice da biblioteca completa (atualizado em 25/11/2026)
+## Índice da biblioteca completa (atualizado em 09/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
 |---|---|---|
 | 30/11/2026 | `aulas/2026-11-30-jtbd-do-motoqueiro-com-avaliacoes.md` | Jobs to be Done: 4 forças, entrevista de troca, mineração de avaliações com etiquetas, histórias de trabalho do motoqueiro |
+| 09/12/2026 | `aulas/2026-12-09-inteligencia-de-concorrencia-infoproduto-corretor.md` | Inteligência de concorrência pra infoproduto low ticket de corretor: Biblioteca de Anúncios (sinais de vencedor), ficha de oferta, mapa de ângulos, tamanho e perfil do público |

@@ -40,7 +40,7 @@ Anúncio → página → checkout → compra → bumps → entrega → (reembols
 - Lê NOVIDADES (Meta, pagamentos, WhatsApp).
 
 ---
-## Índice da biblioteca completa (atualizado em 04/12/2026)
+## Índice da biblioteca completa (atualizado em 09/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -48,3 +48,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 2026-11-25 | `aulas/2026-11-25-valor-medio-do-pedido-bump-upsell.md` | Valor médio do pedido em low ticket: order bump, upsell 1 clique, downsell e funil autoliquidável |
 | 2026-12-02 | `aulas/2026-12-02-pagina-de-vendas-low-ticket-estrutura-e-velocidade.md` | Página de vendas de ticket baixo no celular: 1ª dobra, prova, planos honestos, velocidade (LCP/INP/CLS) e auditoria da página dos Corretores |
 | 2026-12-04 | `aulas/2026-12-04-urgencia-escassez-e-ancoragem-honestas.md` | Urgência, escassez e ancoragem honestas em oferta única low ticket: contador que reinicia, "De/Por", bônus com prazo, CDC/Conar/Procon/Meta, alternativas que convertem sem risco e ticket médio com plano único |
+| 2026-12-09 | `aulas/2026-12-09-prova-social-honesta-depoimentos-e-numeros-com-prova.md` | Prova social honesta em low ticket: depoimentos, prints e números com prova (CDC arts. 36-38, Conar Anexo Q, Meta resultados irreais e atributos pessoais, LGPD), prova colada na objeção, 2-3 provas na 1ª tela, coleta e arquivo de prova, teste nº 1 da página |

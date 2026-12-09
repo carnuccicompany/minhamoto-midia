@@ -1,0 +1,26 @@
+{
+  "id": "D-20261209-professor-3",
+  "de": "professor",
+  "para": "mercado",
+  "copia": [
+    "mercado:radar-de-concorrentes",
+    "mkt"
+  ],
+  "titulo": "Começar a varredura semanal de concorrentes dos Corretores na Biblioteca de Anúncios (no radar de terça) e tirar o 'ainda não mapeados' do 04-concorrentes",
+  "por_que": "Quem paga as contas hoje são os Corretores (Protocolo; caixa curto em 07/12) e o diagnóstico de 02/12 põe o ângulo como hipótese nº 4 (perder comissão), com 10–15 criativos novos por semana no plano (carnucci-dados/metas/PLANO-1000.md). O setor só monitora concorrentes do MinhaMoto; conhecimento/04-concorrentes.md diz 'Corretores: ainda não mapeados'. Anúncio de concorrente ativo há 30+ dias ou com várias versões é o melhor indício público de ângulo que vende. Método em agencia/conhecimento/areas/mercado/aulas/2026-12-09-inteligencia-de-concorrencia-infoproduto-corretor.md.",
+  "pronto_quando": "Radar de 15/12 com uma seção 'Corretores': (1) tabela de pelo menos 8 anúncios ativos no Brasil de infoproduto pra corretor com link/ID da Biblioteca, data de início, nº de versões, gancho literal, ângulo, formato e destino; (2) ficha de oferta (preço, bumps, garantia, promessa literal) de pelo menos 3 anunciantes; (3) 3 ângulos priorizados pro próximo lote de criativos dos Corretores, cada um dizendo se é saturado ou vazio e em que parte (G/B/C) entra; (4) seção Corretores do 04-concorrentes.md atualizada com os 5 primeiros anunciantes e link. Só indício, nunca 'vende X'; nada de dado pessoal de anunciante.",
+  "prioridade": "P2",
+  "prazo": "2026-12-15T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-09T09:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-09T09:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino do setor mercado, 09/12)"
+    }
+  ]
+}

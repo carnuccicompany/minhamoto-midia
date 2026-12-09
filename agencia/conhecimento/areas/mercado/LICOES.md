@@ -3,6 +3,23 @@
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga. Mais novo em cima.
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 
+## Rodada de 09/12/2026 (professor-chefe) · lições de 02 a 09/12
+
+### Correções e decisões do Léo
+- **09/12 · "7 dias grátis" liberado nos criativos de venda do MinhaMoto.** Supera a regra "grátis/teste/X dias ao público só com OK do Léo" **para criativo de venda do MinhaMoto**; o resto (preço "R$19,90" sem "por mês", sem estatística sem prova) segue. **Regra:** ângulo "teste grátis de 7 dias" pode entrar em gancho/pauta de anúncio do MinhaMoto. **Prova:** decisoes.md, bloco de 07/12 (registro de 09/12, Léo).
+- **08/12 · Instagram do MinhaMoto tem que vender no orgânico** (3 carrosséis + 1 Reels por dia; nunca dois estilos iguais seguidos). **Regra:** o radar de terça entrega pautas prontas pro orgânico, priorizando "Dicas e hacks" (linha que performa). **Prova:** decisoes.md 08/12; radar 08/12 (5 pautas, 2 em Dicas e hacks).
+- **07/12 · Caixa curto: quem paga as contas agora são os Corretores.** **Regra:** pesquisa do setor que ajuda o Corretores (ângulo, concorrente, oferta) passa na frente de pesquisa do MinhaMoto e da expansão. **Prova:** decisoes.md 07/12 (registro do Arquivista); PLANO-1000 (privado).
+
+### Lições da equipe
+- **03/12 · Número de fonte secundária entra com a frase copiada, nunca de memória.** O mapa da gringa dizia Portugal +14,8%, mas o link citado dizia 14,2% (eram duas e três rodas; 14,8% era só motos, de outra matéria). **Regra:** colar a frase exata e o escopo (motos x duas e três rodas) junto do número. **Prova:** D-20261203-master-1 (aceita 04/12).
+- **04/12 · "Cálculo meu" juntando duas fontes é estimativa e é trocado quando sai o fechamento.** O radar estimou nov +6,8% (base 180.561); o certo era +6,7% (base 180.608). **Regra:** % calculado vai marcado "cálculo meu" e é substituído e registrado quando o número fechado sair. **Prova:** radar 08/12 item 1; D-20261203-mercado-2.
+- **07/12 · "Não achei" não é "não existe".** O setor repetia "nenhum calendário oficial de licenciamento 2027" desde 30/11; o Detran-PR publicou em 07/12 (e o ES em 03/12). **Regra:** escrever "não achei até <data>, nas fontes X" e rechecar toda semana. **Prova:** D-20261207-mercado-1; memória mercado.md 07/12.
+- **07–08/12 · A fonte manda no escopo:** a página do PR diz só "veículos" (moto não confirmada) e a isenção da PB exige CNH B (benefício de carro, não de motoboy). **Regra:** antes de virar pauta de moto, achar a palavra "moto/motocicleta" ou o requisito na fonte. **Prova:** D-20261207-mercado-1; radar 08/12 item 4.
+- **05/12 · Gancho do produto só com o que o código prova.** A leitura do código da 1.0.4 provou "escolha a moto sem digitar" (5 toques), mas também 16 toques e 4 campos até o plano, com login antes. **Regra:** gancho de "rápido" fala só da escolha da moto, nunca "plano em segundos". **Prova:** D-20261203-mercado-1 (aceita 05/12); D-20261207-mercado-2.
+- **04/12 · Folha do Shelby: 4 erros na semana** (link que não confere, prazo marcado antes do radar, erro do MotorManage, conferências com mais de 48 h). **Regra:** prazo da demanda depois do dia do radar; conferência em até 24 h. **Prova:** memória mercado.md (Folha 04/12).
+- **03–07/12 · Leitura de página caiu e travou demandas** (mercado-2 bloqueada, mercado-4 adiada). **Acerto:** o radar entregou parcial honesta com o que abriu e marcou o resto "não confirmado". **Regra:** sem página aberta, entrega parcial com o grau de certeza escrito, nunca número de memória. **Prova:** D-20261203-mercado-2; memória mercado_radar-de-concorrentes.md 07/12.
+- **09/12 · Corretores sem mapa de concorrência** ("ainda não mapeados" em 04-concorrentes.md, enquanto o ângulo é hipótese nº 4 do diagnóstico de 02/12). **Regra:** varredura semanal da Biblioteca de Anúncios dos Corretores junto do radar. **Prova:** aulas/2026-12-09-inteligencia-de-concorrencia-infoproduto-corretor.md.
+
 ## Rodada de 30/11/2026 (primeiro treino completo do setor) · lições de 23 a 30/11
 
 ### Correções e decisões do Léo

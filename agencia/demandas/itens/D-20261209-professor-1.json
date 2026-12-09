@@ -1,0 +1,19 @@
+{
+  "id": "D-20261209-professor-1",
+  "de": "professor",
+  "para": "trafego",
+  "copia": ["master", "dados"],
+  "titulo": "Leitura das ABO religadas dos Corretores (10/12) pela régua de poucas vendas e na estrutura ABO 1-2-1 de 07/12",
+  "por_que": "Protocolo: o Corretores paga as contas com caixa curto. A volta pro ABO 1-2-1 (Léo, 07/12 23h) só chegou ao decisoes.md público em 08/12 22h51 e a proposta de 08/12 (D-20261207-mkt-1) ainda falava em CBO. O corte do AP-1 está marcado pra 10/12 e os cortes escritos (130%, 20 pagantes) são hipótese sem conta. Com < 5 vendas por anúncio o CPA visto pode estar até ~8x errado; a aula de 09/12 dá a régua calculada: corte quando gasto >= (vendas + 2) x CPA de equilíbrio (risco de matar vencedor <= 2%), escala com >= 5 vendas/7 dias a <= 75% do CPA de equilíbrio + 3 dias confirmando. Fonte: trafego/aulas/2026-12-09-decidir-com-poucas-vendas.md e LICOES.md (rodada 09/12).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261209-professor-1.md com: (1) 'estrutura conferida até <data>' citando a entrada de 07/12 23h; (2) por anúncio religado (AP-4, DD10, AP-1 e os que estiverem no ar), vendas e gasto em múltiplo do CPA de equilíbrio (só %/múltiplo, UTMify, produto filtrado) e o veredito da régua (corta / mantém / candidato a escala) com o grau provado/provável/pista; (3) os cortes de 130% e 20 pagantes riscados ou justificados contra a régua; (4) uma pergunta sim/não pro Léo: 'mudar o veredito automático VENCEDOR do CRIATIVOS.md para exigir >= 5 vendas?' (mudança de robô só com OK dele). Respeitar os 3 dias sem mexer de 07/12; nada sobe nem muda verba por esta demanda.",
+  "prioridade": "P1",
+  "prazo": "2026-12-10T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-09T09:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {"quando": "2026-12-09T09:00:00-03:00", "quem": "professor", "o_que": "criou (treino de 09/12)"}
+  ]
+}

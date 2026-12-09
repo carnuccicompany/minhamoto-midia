@@ -1,0 +1,25 @@
+{
+  "id": "D-20261209-professor-2",
+  "de": "professor",
+  "para": "mkt",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Check de prova dos depoimentos da página dos Corretores e proposta de teste: 2–3 depoimentos reais na 1ª tela",
+  "por_que": "O gargalo do lucro diário é a página: só ~13% dos cliques iniciam checkout (carnucci-dados/desempenho/NOTAS.md 02/12); subir pra 20% corta ~35% do custo por venda. Os 10 prints de depoimento aparecem só depois do preço (carnucci-dados/metas/AUDITORIA-OFERTA-CORRETORES.md item 3), onde quase ninguém chega. Regra nova da aula infoprodutos/aulas/2026-12-09-prova-social-honesta-depoimentos-e-numeros-com-prova.md: depoimento só real, com autorização guardada, sem renda ou nº de vendas (Meta, resultados irreais) e sem citar item que o comprador do plano de R$ 27,90 não recebe (CDC art. 30; entrega definida em decisoes.md 08/12); número só com relatório (CDC arts. 36 e 38; '+1000 corretores' já vetado em D-20261207-master-3).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261209-professor-2.md com: (1) tabela dos depoimentos que a página mostra hoje (com print do dia, ou [LIDO dd/mm] se não abrir), cada um marcado ok / tirar / borrar, pelo check da aula §6 (autorização, renda, item fora do plano); (2) os 3 escolhidos pra 1ª tela (iniciante, uso no celular/atendimento, valor pelo preço) com o motivo; (3) pergunta sim/não ao Léo: 'subir esses 3 depoimentos pra logo abaixo da 1ª tela, sem mexer em mais nada, e ler clique → início de checkout em 14 dias e 100 compras pela UTMify?'; (4) sem nome nem dado de cliente no público (originais e autorizações só no privado). Nada vai ao ar sem o Léo; página só Léo ou Ana Paula editam.",
+  "prioridade": "P1",
+  "prazo": "2026-12-10T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-09T12:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-09T12:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 09/12)"
+    }
+  ]
+}

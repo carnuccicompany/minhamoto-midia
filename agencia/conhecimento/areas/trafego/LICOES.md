@@ -2,6 +2,22 @@
 
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
 
+## Rodada de 09/12/2026 (professor-chefe) · lições de 05 a 09/12
+> Números absolutos ficam no privado (`carnucci-dados/desempenho/NOTAS.md`); aqui só % e texto.
+
+### Correções e decisões do Léo
+- **07/12 23h · Corretores volta pro ABO 1-2-1; a estrutura CBO de 02/12 sai.** Em 4 dias (04–07/12) a CBO deu prejuízo e travou a entrega: no último dia gastou ~30% do orçamento, CPM subiu e vários anúncios (DD10, AP-4, LC9, K5) ficaram sem entrega. **Regra:** ~~ESCALA CBO 1-1-3 · TESTE A/B CBO 1-1-5~~ → **ABO 1-2-1**; religar as ABO antigas pausadas há menos de 7 dias (mantêm histórico e engajamento), **sem ressubir e sem mexer no orçamento**; pausar as CBO pra não duplicar anúncio no leilão; checkout testado antes; **3 dias sem mexer**. Lição de fundo: trocar a estrutura inteira com 4 dias de dado custa aprendizado; a régua de poucas vendas (aula 09/12) existe pra não decidir no acaso. **Prova:** decisoes.md (registro de 07/12 feito pelo Arquivista em 08/12); NOTAS 07/12 23h (privado).
+- **07/12 23h40 · Caixa curto: o Corretores paga as contas agora; MinhaMoto pausado ou no mínimo até recompor** (as lojas só repassam em jan/fev). **Regra:** proposta de verba começa pelo caixa: só as ABO mais lucrativas dos Corretores; criativo novo só se couber (verba de teste ÷ 2× CPA de equilíbrio, aula 09/12 §4.5). Plano **proposto**, sem confirmação registrada: tratar como pendente. **Prova:** decisoes.md (07/12, Arquivista); NOTAS 07/12 23h40.
+- **09/12 · "7 dias grátis" liberado nos criativos de venda do MinhaMoto** (~~só em UM criativo, peça revisada pelo Léo~~, 03/12). **Regra:** a oferta pode entrar em todos os criativos de venda do MinhaMoto; ler o efeito em teste iniciado e teste→pago por coorte. **Prova:** decisoes.md (09/12).
+
+### Lições da equipe
+- **08/12 · Proposta do Tráfego saiu em cima de estrutura já desfeita.** A entrega da D-20261207-mkt-1 (08/12, 08h44) propôs "3 anúncios por CBO de teste"; a volta ao ABO tinha sido decidida em 07/12 23h, mas só chegou ao decisoes.md público em 08/12 22h51. **Regra:** antes de propor estrutura, ler a última entrada de `carnucci-dados/desempenho/NOTAS.md` (privado) além do decisoes.md; sem acesso ao privado, a proposta diz "estrutura conferida até <data>" e fica condicionada. **Prova:** git log da entrega (7a1d06d) x registro do Arquivista (56a52a5).
+- **04–07/12 · Na CBO, anúncio sem entrega foi lido como problema de criativo.** K7, K10, K12 quase não gastaram. **Regra (reforça a de 25/11):** sem gasto = "não testado"; em ABO 1-2-1 cada criativo tem verba própria e a leitura fica limpa. **Prova:** NOTAS 06/12 e 07/12; entrega D-20261207-mkt-1 (K7/K10/K12 "não testados").
+- **06/12 e 08/12 · Placar do dia não saiu de novo** (Chrome do Léo sem navegador escolhido; depois sem resposta) e o robô da UTMify de 08/12 **somou o MinhaMoto ao Corretores** (gasto e "IC" misturados, alerta de checkout quebrado provavelmente falso). **Regra:** todo número de placar traz a campanha/produto filtrado; alerta de "checkout quebrado" só vale depois de conferir o filtro; sem placar, não se mexe. **Prova:** NOTAS 06/12 e 08/12 (privado).
+- **08/12 · 14ª rodada do Escobar sem número de campanha**, travado no acesso ao privado (Decisão 1 do Conselho: abrir carnucci-dados às tarefas agendadas, com o Léo). **Regra:** enquanto não abre, a leitura vem em % pelo professor/dados ou o bloqueio fica com dono e data; o corte de 130%/20 pagantes que o Escobar escreveu é hipótese, e a régua da aula 09/12 substitui hipótese por conta. **Prova:** memória trafego.md 08/12.
+- **01–07/12 · "VENCEDOR" do ranking automático com 2 vendas.** O CRIATIVOS.md (privado) marca VENCEDOR com 2+ vendas abaixo da média; com 2 vendas o CPA real pode ser até ~8× o visto. **Regra:** ranking escolhe o que observar; verba só pela régua (vendas + 2) × CPA de equilíbrio para cortar e ≥ 5 vendas a ≤ 75% para escalar. **Prova:** aulas/2026-12-09-decidir-com-poucas-vendas.md §1 e §4.
+- **09/12 · Aula do dia (professor):** decidir com poucas vendas (Poisson, regra de três, efeito de detalhamento, régua de corte e escala, caixa curto). **Prova:** aulas/2026-12-09-decidir-com-poucas-vendas.md.
+
 ## Rodada de 04/12/2026 (professor-chefe) · lições de 30/11 a 04/12
 > Números absolutos ficam no privado (`carnucci-dados/desempenho/NOTAS.md`); aqui só % e texto.
 

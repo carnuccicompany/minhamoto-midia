@@ -20,7 +20,7 @@ Atualizado em 24/11/2026. Novidades da área ficam em `NOVIDADES.md` (sempre lei
 - **CBO vs ABO:** CBO (orçamento na campanha) para escalar; ABO (orçamento no conjunto) para testar criativo com verba garantida.
 - **Não mexer toda hora:** edição significativa (orçamento grande, público, criativo, evento) reinicia o aprendizado. Ajuste de verba em degraus de 20 a 30%.
 - **Como aplicamos aqui:** teste em ABO com regra de corte escrita antes; vencedor sobe pra campanha de escala. Nunca editar campanha dos Corretores sem OK do Léo.
-- **Aprofundado em 04/12/2026:** ver `aulas/2026-12-04-estrutura-e-verba-que-saem-do-aprendizado.md` (conta de 50 por conjunto, CBO 1-1-3/1-1-5 dos Corretores, ABO 1-1-1 do MinhaMoto). ~~Teste em ABO, vencedor sobe pra campanha de escala~~ → desde 02/12 (Léo): Corretores testam em CBO 1-1-5 e o vencedor escala onde está.
+- **Aprofundado em 04/12/2026:** ver `aulas/2026-12-04-estrutura-e-verba-que-saem-do-aprendizado.md` (conta de 50 por conjunto, CBO 1-1-3/1-1-5 dos Corretores, ABO 1-1-1 do MinhaMoto). ~~Teste em ABO, vencedor sobe pra campanha de escala~~ → ~~desde 02/12 (Léo): Corretores testam em CBO 1-1-5 e o vencedor escala onde está~~ → **desde 07/12 23h (Léo): Corretores voltam pro ABO 1-2-1** (CBO deu prejuízo e travou a entrega em 04–07/12); religar ABO antigas sem ressubir nem mexer no orçamento; 3 dias sem mexer.
 
 ## 4. Sinal de conversão (sem sinal, não existe otimização)
 - **Pixel + API de Conversões (CAPI):** o pixel no navegador perde eventos (bloqueador, iOS). A CAPI manda o evento do servidor. O ideal é os dois, com deduplicação por `event_id`.
@@ -48,6 +48,7 @@ Atualizado em 24/11/2026. Novidades da área ficam em `NOVIDADES.md` (sempre lei
 - Escala: vencedor estável por alguns dias no custo alvo ganha +20 a 30% de verba por vez, ou é duplicado na campanha de escala.
 - Fadiga: frequência subindo + CTR caindo + custo subindo = trocar ângulo. Reposição semanal de criativo, não mensal (novembro mostrou o custo de esperar).
 - **Aprofundado em 04/12/2026:** degrau, teto que o Gerenciador sugere, freio de −20% e quando duplicar: aula `aulas/2026-12-04-estrutura-e-verba-que-saem-do-aprendizado.md` §4–§5.
+- **Aprofundado em 09/12/2026:** quanto gastar antes de cortar e quantas vendas antes de escalar, com o acaso calculado: aula `aulas/2026-12-09-decidir-com-poucas-vendas.md` §4 (corte quando gasto ≥ (vendas + 2) × CPA de equilíbrio; escala com ≥ 5 vendas/7 dias a ≤ 75% e 3 dias confirmando).
 
 ## 8. TikTok Ads
 - **Smart+** é a automação de campanha (equivalente ao Advantage+). Para app, campanha de instalação/evento no app; para site, conversão no site com Pixel + Events API.
@@ -67,7 +68,7 @@ Atualizado em 24/11/2026. Novidades da área ficam em `NOVIDADES.md` (sempre lei
 - Lê `NOVIDADES.md` e as fontes oficiais; mudança de política ou produto vira demanda.
 
 ---
-## Índice da biblioteca completa (atualizado em 04/12/2026)
+## Índice da biblioteca completa (atualizado em 09/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -75,3 +76,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 2026-11-25 | `aulas/2026-11-25-teste-de-criativo-meta-pos-andromeda.md` | Teste de criativo na Meta depois do Andromeda |
 | 2026-11-30 | `aulas/2026-11-30-funil-web-to-app-landing-loja.md` | Funil web-to-app pago (anúncio → landing → loja → compra no app): placar por etapa, um remetente de compra, quando trocar IC por compra |
 | 2026-12-04 | `aulas/2026-12-04-estrutura-e-verba-que-saem-do-aprendizado.md` | Estrutura e verba que saem do aprendizado: CBO x ABO, verba ≥ 7× o custo por evento, conta de 50, escala vertical/horizontal sem resetar, contingência em 2ª conta/BM sem cair em evasão |
+| 2026-12-09 | `aulas/2026-12-09-decidir-com-poucas-vendas.md` | Decidir com poucas vendas: intervalo do CPA por nº de vendas (Poisson), regra de três, efeito de detalhamento, corte (vendas + 2) × CPA de equilíbrio, escala com ≥ 5 vendas a ≤ 75%, comparar anúncios, caixa curto |

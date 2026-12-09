@@ -40,3 +40,13 @@
 - Agência Gov (EBC), notícias oficiais do Pix e do Fórum Pix: https://agenciagov.ebc.com.br/noticias/202611/forum-pix-projeta-avancos-para-2027
 - Comissão Europeia, sala de imprensa (DSA × Meta; abrir pelo navegador, o WebFetch foi negado em 04/12): https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670
 - Aviso de 04/12: as páginas de política em transparency.meta.com não mostram o texto sem JavaScript (WebFetch volta vazio). Para citar política da Meta, abrir no navegador ou pedir print ao Léo.
+
+## Acrescentadas em 09/12/2026 (professor-chefe)
+- Meta, Resultados irreais (promessa de renda/resultado, vale pra depoimento no anúncio): https://transparency.meta.com/policies/ad-standards/deceptive-content/unrealistic-outcomes
+- Meta, Violação de privacidade e atributos pessoais (não insinuar a situação financeira da pessoa): https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/
+- FTC, regra final contra avaliação e depoimento falsos (inclui IA; régua de boa prática, lei dos EUA): https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials · texto: https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials
+- Spiegel Research Center (Northwestern), efeito das avaliações na compra: https://spiegel.medill.northwestern.edu/How-Online-Reviews-Influence-Sales
+- Mercado Pago, regras do Pix 2026 pra conta de empresa (MED 2.0, bloqueio cautelar; é onde cai o dinheiro da Kavoo): https://www.mercadopago.com.br/blog/novas-regras-pix-contas-juridicas
+- Banco Central, Guia do MED (versão futura 4.1): https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/Guia_MED-versao-4-1.pdf
+- Conar, guia de influenciadores 2026 (resumos; achar o PDF oficial em conar.org.br): https://www.meioemensagem.com.br/midia/conar-atualiza-guia-para-influenciadores-digitais
+- Observação de 09/12: o proxy desta rotina bloqueia abertura de páginas; quando acontecer, a rodada marca tudo [confirmar] e a próxima confere.

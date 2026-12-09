@@ -1,6 +1,20 @@
 # Tráfego: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 04/12/2026. Pesquisado em 24/11, 25/11, 30/11 e 04/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+Janela coberta: 26/08/2026 a 09/12/2026. Pesquisado em 24/11, 25/11, 30/11, 04/12 e 09/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+
+## Rodada de 09/12/2026 (professor-chefe) · 05/12 a 09/12
+> Nesta rodada o ambiente só tinha a busca na web (título e link), sem leitura das páginas: nenhuma página oficial nem de imprensa foi aberta. **Nenhum item novo virou regra.** Abaixo, só o que os títulos confirmam e as pistas pra próxima rodada abrir.
+
+### Sem novidade oficial confirmada de 05/12 a 09/12 (Meta e TikTok)
+- A busca não trouxe anúncio oficial novo da Meta ou do TikTok para anunciante de app ou de infoproduto nesta janela. TikTok: o preview do 4º tri (já registrado em 30/10) segue como a página de produto mais nova (https://ads.tiktok.com/business/en-US/blog/tiktok-product-preview-4q26).
+
+### Corroborado por título (já registrado, sem mudança de regra)
+- Janela de 28 dias na otimização por valor de app (02/12) e termos comerciais em espera (18/11) aparecem juntos num resumo de dezembro: https://digitalmarketingclues.com/meta-ads-december-2026-28-day-value-window-terms-on-hold/ [confirmar no oficial]. Nada muda: MinhaMoto pausado/no mínimo (caixa, 07/12) e sem campanha de app por valor.
+
+### Pistas a abrir na próxima rodada (não viram regra)
+- Resumo semanal Google + Meta de 01 a 07/12 (JXT; costuma citar o Newsroom): https://www.jxtgroup.com/this-week-google-meta-ads-dec-7-2026/
+- Changelog de dezembro para media buyers: https://admakeai.com/blog/meta-ads-updates-december-2026 · rastreador atualizado em 01/12: https://adsuploader.com/blog/meta-ads-updates · changelog do Advantage+ com datas: https://adadvisor.ai/blog/meta-advantage-plus-changelog
+- Mercado: projeção de que Meta, TikTok e YouTube terão 72% da publicidade em vídeo até 2031 (08/12/2026): https://broadbandtvnews.com/2026/12/08/meta-tiktok-and-youtube-to-take-72-of-video-advertising-by-2031 (contexto, sem efeito operacional).
 
 ## Rodada de 04/12/2026 (professor-chefe) · 30/11 a 04/12 (+ registros tardios de orçamento)
 > Lido direto nesta rodada: documentação oficial da Marketing API (Advantage campaign budget, compartilhamento de orçamento entre conjuntos, orçamentos, compartilhamento de pixel) e o blog oficial de produto do TikTok. Não abriram aqui (permissão): business.meta.com/news e a Central de Ajuda da Meta. O que veio por imprensa especializada que cita o oficial fica **[confirmar no oficial]**. TikTok: nada novo de 30/11 a 04/12 nas fontes lidas (o preview do 4º tri já está registrado em 30/10).

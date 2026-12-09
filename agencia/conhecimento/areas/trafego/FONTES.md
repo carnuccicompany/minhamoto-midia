@@ -50,3 +50,10 @@ Fonte oficial primeiro. Blog de agência só como pista, nunca como regra.
 - TheOptimizer, escala vertical x horizontal (regras práticas com números; sem citação oficial): https://theoptimizer.io/blog/vertical-vs-horizontal-scaling-on-meta-ads-when-to-use-each-and-how-to-automate-both (pista)
 - Comissário de Privacidade do Canadá (compromissos da Meta sobre recurso de conta): https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261203/
 - Obs. (04/12): a Central de Ajuda da Meta e business.meta.com seguem negadas aqui; a documentação de developers.facebook.com/documentation abre (preferir ela pra regra de orçamento e lance).
+
+## Acrescentadas em 09/12/2026 (professor-chefe)
+- JXT Group, resumo semanal Google + Meta (edição de 01–07/12): https://www.jxtgroup.com/this-week-google-meta-ads-dec-7-2026/ (pista; padrão de URL semanal)
+- AdAdvisor, changelog do Advantage+ com datas: https://adadvisor.ai/blog/meta-advantage-plus-changelog (pista)
+- Jon Loomer sobre amostra pequena e acaso (base da aula de 09/12): https://www.jonloomer.com/qvt/problem-with-small-sample-size-results/ · https://www.jonloomer.com/results-identical-ad-sets/ · efeito de detalhamento: https://www.jonloomer.com/breakdown-effect/
+- Estatística de eventos raros (regra de três): Hanley e Lippman-Hand, JAMA, 1983, "If nothing goes wrong, is everything all right?"
+- Obs. (09/12): rodada só com busca (sem leitura de página); abrir as pistas acima na próxima.

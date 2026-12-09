@@ -1,45 +1,47 @@
 # Infoprodutos · NÚCLEO (ler em TODA tarefa)
 
-Para: Grant Cardone (id `mkt`, Corretores e fábrica de infoprodutos). Reescrito em 04/12/2026 pelo professor-chefe. Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/infoprodutos/`. Oferta: `agencia/estudio/produtos/corretores.md`. Números: `carnucci-dados/desempenho/` (só % no público). Primeira pergunta: isso aproxima a gente da meta de lucro diário?
+Para: Grant Cardone (id `mkt`, Corretores e fábrica de infoprodutos). Reescrito em 09/12/2026 pelo professor-chefe. Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/infoprodutos/`. Oferta: `agencia/estudio/produtos/corretores.md`. Números: `carnucci-dados/desempenho/` (só % no público). Primeira pergunta: isso aproxima a gente do lucro diário? **Caixa muito baixo (07/12): os Corretores pagam as contas até jan/fev.**
 
 ## 1. Correções do Léo (nunca repetir)
-- **03/12 · Nova oferta: um plano só (R$ 27,90) + order bumps; contador "encerra hoje" reinicia todo dia.** ~~Essencial x Completo~~. "De R$ 133,40" perde o sentido; contador que reinicia aguarda parecer do Shelby (D-20261203-mkt-1). Até lá, nenhum texto novo reforça o contador. Página: só Léo ou Ana Paula editam.
-- **03/12 · Checkout testado antes de ligar campanha.** Plano da Kavoo vencido derrubou o checkout o dia todo. Roteiro de teste ponta a ponta (links, produto, preço, Pix) pronto pelo Cardone, teste pelo Léo/Ana Paula; vencimento de ferramenta que segura venda com aviso 7 dias antes (D-20261203-dados-2).
-- **02/12 · UTMify é a verdade** de venda, ranking e lucro; a Meta contou ~40% mais compras. Meta só pra CPM/CTR/frequência. Estrutura: ESCALA AP-4, DD10, AP-1; TESTE A e B (CEREBRO). Vencedor escala onde está.
-- **01/12 · Corretores é o ÚNICO produto no pago** e é UM produto (30/11). C02 não sobe; C10 "Menos de 30 reais" é teste com preço. Nas 2 primeiras semanas toda verba e criativo passa pelo OK do Léo.
-- Recuperação de Pix CANCELADA (25/11). Sem Black Friday. Não perguntar de novo: Kavoo, UTMify, garantia de 30 dias.
+- **07/12 · Volta pro ABO 1-2-1** (~~CBO 1-1-3/1-1-5 de 02/12~~: prejuízo e entrega travada). Religar ABO antigas sem ressubir nem mexer no orçamento; não mexer por 3 dias; checkout testado antes de ligar. Toda proposta cabe no caixa do dia.
+- **03/12 · Um plano só (R$ 27,90) + order bumps.** Contador que reinicia e "De R$ 133,40" sem prova: vetados no parecer (sim/não 032 do Léo pendente); texto novo sem contador, com "Acesso imediato (após a aprovação do pagamento)" + "Garantia de 30 dias" (D-20261207-master-3, aceita). Página: só Léo ou Ana Paula editam.
+- **08/12 · Entrega:** completo = PDF + 3 complementares + 2 planilhas; só o principal = só o PDF; bump comprado = PDF do bump junto. Suporte acha a compra na Kavoo pelo nome, nunca pede comprovante; links diretos; envio automático **não liberado**.
+- **08–09/12 · Kavoo** paga (não alertar vencido); dinheiro cai no **Mercado Pago**, sem saque na Kavoo.
+- **03/12 · Checkout testado ponta a ponta antes de ligar/escalar.**
+- **02/12 · UTMify é a verdade** de venda, ranking e lucro (Meta contou ~40% a mais). Meta só CPM/CTR/frequência.
+- Corretores é o ÚNICO produto no pago e é UM produto. Recuperação de Pix CANCELADA (25/11). Sem Black Friday. Não perguntar de novo: Kavoo, UTMify, garantia de 30 dias.
 - Criativo: preço só onde liberado; voz só da Ana Paula; 15–30 s; "Clique em Saiba Mais". Campanha não se edita sem OK.
 
 ## 2. As regras que mais mexem em venda
-1. **O gargalo é a página:** só ~13% dos cliques iniciam checkout (CTR ~2,2% é bom). De 13% pra 20% corta ~35% do custo por venda. Página antes de pedir mais verba.
-2. **Lucro está no pedido médio (alavanca 2):** com plano único o valor da frente cai ~23% (antes ~85% levavam o Completo). Toda mudança de oferta traz a conta do pedido médio líquido antes/depois; perguntar se os complementares viraram bump.
-3. **Urgência e âncora só se verdadeiras (aula 04/12):** prazo que acaba, "De" com prova do preço anterior (Conar art. 27 §3º), escassez com limite. Trocas seguras: "Acesso imediato" + "Garantia de 30 dias", bônus da semana com prazo real, urgência do problema, pilha de valor, ≈ R$ 0,23 por mapa.
-4. **1ª tela repete o anúncio:** promessa, visual e preço; "para corretores" + resultado + Mapa real + garantia + botão.
-5. **Velocidade no celular:** LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1.
-6. **Três números da página, em %:** visualização ÷ clique, início ÷ visualização, compra ÷ início (~48% em nov). Linha de base já está em `carnucci-dados/desempenho/NOTAS.md` (02/12).
-7. **Ranking por 7 e 14 dias + mês, pela UTMify;** 1 dia é pista.
-8. **Atendimento é funil:** sem acesso, resposta em 1 dia útil; guardar prova de entrega.
-9. **Garantia:** "Garantia de 30 dias", sem "reembolso" até a Kavoo confirmar.
-10. **Proibido:** bump pré-marcado, "de/por" sem prova, urgência falsa em texto novo, promessa de renda, IA de voz/rosto, afirmar o que a página mostra sem print do dia.
-11. **Um teste por vez,** hipótese e regra escritas antes; listar tudo que muda além da variável.
+1. **O gargalo é a página:** só ~13% dos cliques iniciam checkout. De 13% pra 20% corta ~35% do custo por venda. Página antes de pedir verba.
+2. **Prova social honesta (aula 09/12):** 2–3 depoimentos reais e específicos **na 1ª tela**, colados na objeção (iniciante, celular, valor pelo preço); hoje estão só depois do preço. Número só com relatório salvo (CDC arts. 36/38); nada de renda ou nº de vendas em depoimento (Meta); autorização e original só no privado; nada de depoimento citando item que o comprador não recebe.
+3. **Check de texto (página, anúncio, e-mail, suporte):** promessa, prova de cada número, garantia conforme Kavoo, "após a aprovação do pagamento" perto do botão, rodapé sem campo vazio, sem prometer devolução/prazo.
+4. **Lucro está no pedido médio:** toda mudança de oferta traz a conta do pedido médio líquido antes/depois e diz o que virou bump.
+5. **Urgência e âncora só se verdadeiras (aula 04/12):** bônus com prazo real, urgência do problema, pilha de valor, ≈ R$ 0,23 por mapa.
+6. **1ª tela repete o anúncio** e mostra um mapa real legível; velocidade LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1.
+7. **Três números da página, em %:** visualização ÷ clique, início ÷ visualização, compra ÷ início (~48%). Teste de página lido em 14 dias e 100 compras pela UTMify; um teste por vez, tudo que muda listado.
+8. **Atendimento é funil:** sem material, resposta em 1 dia útil com prova guardada; lista diária ao Léo até registro de envio.
+9. **Alarme só com número limpo:** conferir que o dado é só dos Corretores (robô da UTMify já somou o MinhaMoto).
+10. **Proibido:** bump pré-marcado, "de/por" sem prova, urgência falsa, promessa de renda, IA de voz/rosto, insinuar a situação financeira da pessoa, afirmar o que a página mostra sem print do dia.
 
 ## 3. Novidades que mudam a forma de trabalhar (NOVIDADES.md)
-- 03/12: Comissão Europeia diz (preliminar) que a Meta falha contra anúncio fraudulento; pressão por verificação de anunciante → página sem sinal de golpe e verificação da conta em dia.
-- 26/11 [contexto]: Pix 2027 com indicador de fraude e critérios pra rejeitar transação.
-- 17/11: Procon-SP: só ~6% compram rápido por medo de perder; 69,85% já se sentiram enganados na Black Friday.
-- 06/11 [confirmar]: Meta pode pôr no anúncio desconto detectado no site (D-20261202-professor-3).
-- 12/11: Meta mede conversão no aparelho; vale a UTMify.
+- 09/12 [confirmar]: MED 2.0 e bloqueio cautelar do Pix em conta de empresa (guia do Mercado Pago, onde cai o dinheiro): defesa = prova de entrega.
+- 04/12 [confirmar]: recorde do Pix (330,5 mi num dia): dezembro/13º/sextas são janela de dinheiro; sem promoção falsa.
+- 01/12 e 03/12: governo × bets na Meta e UE × anúncios-golpe: revisão mais dura; nada que pareça golpe.
+- 26/11: Pix 2027 com indicador de fraude. 17/11: Procon-SP: ~70% já se sentiram enganados.
 
 ## 4. Lições recentes da casa (LICOES.md)
-- 03/12: checkout fora o dia todo por ferramenta vencida e e-mail não lido.
-- 03/12: linha de base pedida já existia no privado; procurar em `desempenho/` antes de abrir demanda.
-- 03/12: sem print do dia, marcar [LIDO dd/mm]; conferir entrega no mesmo dia (3ª vez atrasada).
-- 03/12: mudança de público começa pelos conjuntos novos; lista de clientes só no Drive do Léo.
-- 02/12: K-2/K-3 ~61–62% do custo médio em 7 dias, K-6 ~113%.
+- 07/12: conferência atrasada pela 4ª vez → abrir o dia pela fila de entregas.
+- 07/12: acerto: devolveu texto de suporte que prometia devolução.
+- 07/12: acerto: sem sinal orgânico em %, não chamou ideia de vencedora.
+- 08/12: parecer CDC (5 pontos) entra no check de todo texto.
+- 08/12: alarme falso de checkout por dado misturado.
+- 03/12: checkout fora o dia todo por ferramenta vencida.
 
 ## 5. Índice da biblioteca
 - `FUNDAMENTOS.md` §1 oferta · §2 funil · §3 criativo · §4 recuperação · §5 regras · §6 escala · §7 rotina.
 - `aulas/2026-11-25-valor-medio-do-pedido-bump-upsell.md` · bump, upsell, downsell, Pix.
-- `aulas/2026-12-02-pagina-de-vendas-low-ticket-estrutura-e-velocidade.md` · 1ª dobra, prova, velocidade, auditoria.
-- `aulas/2026-12-04-urgencia-escassez-e-ancoragem-honestas.md` · contador, "De/Por", bônus com prazo, CDC/Conar/Meta, ticket com plano único.
-- `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: `corretores.md`, `DESIGN-CORRETORES.md`, aula de direcao-geral 2026-12-02 (CDC).
+- `aulas/2026-12-02-pagina-de-vendas-low-ticket-estrutura-e-velocidade.md` · 1ª dobra, velocidade, auditoria.
+- `aulas/2026-12-04-urgencia-escassez-e-ancoragem-honestas.md` · contador, "De/Por", bônus com prazo.
+- `aulas/2026-12-09-prova-social-honesta-depoimentos-e-numeros-com-prova.md` · depoimento, número com prova, CDC/Conar/Meta/LGPD, teste nº 1 da página.
+- `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: `corretores.md`, `DESIGN-CORRETORES.md`, aula de direcao-geral 2026-12-02 (CDC, MED).

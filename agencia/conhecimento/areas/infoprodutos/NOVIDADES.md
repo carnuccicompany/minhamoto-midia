@@ -1,6 +1,29 @@
 # Infoprodutos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 04/12/2026. Pesquisado em 24/11, 25/11, 02/12 e 04/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 09/12/2026. Pesquisado em 24/11, 25/11, 02/12, 04/12 e 09/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 09/12/2026 (professor-chefe)
+> Janela 05/12 a 09/12: **0 item oficial lido**; 2 itens novos da janela por imprensa (Pix e Meta × bets no Brasil) e 2 que faltavam (Pix MED 2.0/bloqueio cautelar no Mercado Pago, guia Conar 2026). **Limitação desta rodada:** o proxy bloqueou a abertura de páginas; só deu pra ler título e endereço dos resultados de busca. Tudo abaixo está [confirmar] até alguém abrir a página. Nada novo achado em Kavoo, Hotmart, Kiwify, Eduzz, Senacon e Procon.
+
+### 04/12/2026 · Pix bate recorde diário: 330,5 milhões de transações numa sexta-feira [SEC][confirmar]
+- O que é: recorde de transações em um dia (sexta, 04/12), noticiado com dado do Banco Central. Início de mês e 13º salário concentram pagamento.
+- **O que muda pra nós:** ~85–93% dos pedidos dos Corretores são Pix. Dezembro (13º, início de mês, sextas) é janela de dinheiro na mão: verba e criativo prontos nesses dias valem mais; Pix gerado tem que funcionar sem atrito (teste ponta a ponta antes, regra de 03/12). Não é razão pra "promoção de fim de ano" (sem Black Friday, decisão do Léo).
+- Fontes: https://www.jornaldocomercio.com/economia/2026/12/1273075-pix-bateu-recorde-diario-com-3305-milhoes-de-transacoes-registradas-na-sexta-feira-dia-4.html · https://sbtnews.sbt.com.br/noticia/economia/pix-bate-recorde-com-330-5-milhoes-de-transacoes-em-um-dia · oficial a conferir: https://www.bcb.gov.br/estabilidadefinanceira/pix
+
+### 01/12/2026 · Governo identifica mais de mil anúncios de bets ilegais na Meta após a proibição [SEC][confirmar]
+- O que é: levantamento do governo brasileiro aponta mais de mil anúncios de apostas ilegais rodando na Meta. Soma-se à acusação preliminar da UE de 03/12 (rodada de 04/12).
+- **O que muda pra nós:** pressão no Brasil também pra a Meta apertar a revisão de anúncio. Página e criativo dos Corretores sem nada que pareça golpe: promessa de renda, depoimento "bom demais", número sem prova, preço riscado sem origem (aula 09/12). Verificação da conta da Ana Paula em dia.
+- Fonte: https://www.yogonet.com/brasil/noticias/2026/12/01/11002-governo-identifica-mais-de-mil-anuncios-de-bets-ilegais-na-meta-apos-proibicao-das-apostas
+
+### [data a confirmar, 2026] · Mercado Pago explica as regras do Pix 2026 para contas de empresa: MED 2.0, Pix Automático e bloqueio cautelar [SEC de instituição][item que faltava][confirmar]
+- O que é: guia do Mercado Pago sobre o MED 2.0 (devolução em caso de golpe que segue o dinheiro por várias contas), Pix Automático e bloqueio cautelar em contas jurídicas.
+- **O que muda pra nós:** o dinheiro da Kavoo cai direto no Mercado Pago (Léo, 09/12). Um cliente que alegar golpe pode gerar bloqueio cautelar ou devolução na conta que recebe. MED não cabe em "não gostei" nem em "não recebi" (aula de direcao-geral 2026-12-02), mas a defesa é a mesma: **prova de entrega guardada** e atendimento em 1 dia útil. Ler a página quando abrir e conferir no Guia do MED do BC.
+- Fontes: https://www.mercadopago.com.br/blog/novas-regras-pix-contas-juridicas · oficial: https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/Guia_MED-versao-4-1.pdf
+
+### 01/06/2026 (fora da janela, vigente) · Conar: guia de publicidade por influenciadores atualizado, com regras novas e IA a partir de 1º de junho [SEC][item que faltava][confirmar]
+- O que é: atualização do guia do Conar para publicidade com influenciadores, incluindo uso de inteligência artificial; quem ganha comissão/afiliado e fala do produto faz publicidade e tem de identificar.
+- **O que muda pra nós:** se um dia houver parceiro/afiliado falando do Mapa, é publicidade identificada. IA de voz/rosto segue proibida na casa. Depoimento só real (aula 09/12).
+- Fontes: https://www.contabeis.com.br/artigos/77061/conar-novas-regras-para-influenciadores-e-ia-a-partir-de-1o-de-junho · https://www.meioemensagem.com.br/midia/conar-atualiza-guia-para-influenciadores-digitais
 
 ## Rodada de 04/12/2026 (professor-chefe)
 > Janela 03/12 a 04/12: **1 item novo** (Comissão Europeia × Meta, anúncios fraudulentos). Nada novo em Kavoo, Hotmart, Kiwify, Eduzz, Banco Central (normativos do Pix), Senacon e Procon nos dois dias. A página de políticas da Meta (transparency.meta.com) não mostra o texto sem JavaScript e não pôde ser relida. Entram **2 itens anteriores que faltavam** (17/11 e 26/11).

@@ -22,3 +22,18 @@
 - RevenueCat, mineração de avaliações pra app de assinatura: https://www.revenuecat.com/blog/growth/review-mining-for-subscription-apps
 - Detrans estaduais (portaria do licenciamento): só o site do Detran/Diário Oficial vale; sites que vendem licenciamento mostram "previsão".
 - Cuidado: AutoPapo tem URL "novembro-2026" com conteúdo de 2025.
+
+## Acrescentadas em 09/12/2026 (professor-chefe)
+### Corretores (mercado imobiliário e concorrência de infoproduto)
+- Cofeci (oficial, nº de corretores inscritos e fiscalização): https://www.cofeci.gov.br/ · Crecis estaduais (ex.: Creci-SP https://crecisp.gov.br/, Creci-ES https://crecies.gov.br/).
+- Abecip (crédito imobiliário SBPE, mensal; coletivas em PDF): https://www.abecip.org.br/
+- Portas (notícias do setor imobiliário, cita Abecip/Cofeci; secundária): https://portas.com.br/
+- Hotmart Marketplace (concorrentes de infoproduto pra corretor: nome, preço, promessa, garantia): https://hotmart.com/pt-br/marketplace — busca "corretor de imóveis".
+- Biblioteca de Anúncios da Meta, ferramentas e API (oficial): https://transparency.meta.com/researchtools/ad-library-tools
+### Motos
+- Governo do ES (calendário de licenciamento e IPVA, oficial): https://www.es.gov.br/
+- Agência Estadual de Notícias do PR (Detran-PR, oficial): https://www.aen.pr.gov.br/
+- Despachante Dok (Fenabrave mês fechado por modelo e fatia de marca; secundária boa): https://www.despachantedok.com.br/blog/
+- Motonline (mapa de isenção de IPVA por estado; secundária, conferir na Sefaz): https://motonline.com.br/
+- Abraciclo, PDF "Fechamento do mês" (oficial, produção e vendas): https://abraciclo.com.br/ (ex.: https://abraciclo.com.br/wp-content/uploads/2025/12/Fechamento_do_mes_-_Novembro_de_2025-Motocicleta.pdf)
+- Cuidado: títulos de notícia sobre Abecip divergem (R$ 15,1 bi x R$ 14,8 bi em out/2026): sempre abrir a coletiva da Abecip.
