@@ -1,0 +1,3 @@
+Pequenos componentes também merecem grandes cuidados!
+
+No MinhaMoto, você consulta as especificações do seu modelo, versão e ano, acompanha os prazos de manutenção por tempo e quilometragem e mantém o histórico dos cuidados organizado.
