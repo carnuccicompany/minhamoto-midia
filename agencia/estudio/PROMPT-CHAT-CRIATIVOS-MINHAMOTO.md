@@ -88,7 +88,7 @@ O mesmo vídeo vai pra **Reels, feed e Stories** (e TikTok). Nada importante pod
 - **Linguagem:** português com "você" (nunca "tu", nunca "te" misturado). Gíria de moto à vontade; palavrão nunca.
 - **Ganchos proibidos (clichê):** "Ninguém te conta…", "vale mais que…", "como ela merece", "em boas mãos".
 - **Ângulos:** "quanto custa a revisão" foi reprovado. Nunca citar outro app; comparar só com caderninho, planilha ou "lembrar de cabeça". Número em R$ só com fonte séria guardada.
-- **Preço:** só "por R$19,90", nunca "/mês". "Grátis", "teste" e "7 dias" só com OK explícito do Léo.
+- **Oferta (liberada pelo Léo em 09/12):** no final, "7 dias grátis" em destaque + "Depois, apenas R$19,90 por mês pra deixar sua moto sempre em dia", como nos vencedores do Davi.
 - **Corte de fala:** nunca no meio da fala; a palavra e a frase terminam antes do corte.
 
 ## 7. Jeito de trabalhar com o Léo (inegociável)
