@@ -175,3 +175,4 @@ Formato: data · decisão · contexto. Mais recente em cima. Repositório públi
 - (07/12, Léo) Placar de trials do MinhaMoto por coorte diária de 06 a 13/12, conversão lida de 13 a 20/12 (`carnucci-dados/produto/MINHAMOTO-TRIALS.md`); OK pro robô guardar o histórico das coortes e atualizar a planilha de caixa 4x/dia.
 
 - (09/12, Léo) "7 dias grátis" liberado nos criativos de venda do MinhaMoto. Corretores: o dinheiro da Kavoo cai direto no Mercado Pago; não existe saque na Kavoo.
+- (09/12, Léo) Erro do Claude: voltou a pôr "recuperação de Pix" e um "OK do preço fixo" (sem base nenhuma) na lista de pendências. Recuperação de Pix segue CANCELADA (custa dinheiro que o Léo não quer gastar agora); não propor nem listar sem ele pedir. Regra: pendência só entra na lista se tiver origem clara (pedido do Léo/Davi ou decisão escrita); conferir decisoes.md antes de montar qualquer lista.
