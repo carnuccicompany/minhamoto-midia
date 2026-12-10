@@ -74,6 +74,7 @@
 - **(10/12, Léo) Mostrar os dois lados do app:** o que PRECISA ser feito (o que trocar e quando, antes de dar problema) e o que JÁ foi feito (histórico com data, km e valor). Só histórico deixa o criativo fraco. "Vale mais" só junto do motivo: você prova tudo e vende mais rápido. · 10/12
 - **(10/12, Léo) Telas do app sempre as oficiais mais novas:** antes de montar, conferir no repositório do app se houve mudança visual depois da última captura; o mockup do celular tem que ficar perfeito. · 10/12
 - **(10/12, Léo) Criativo aprovado vira família:** nome F<família>-<variação> (o 1º aprovado é F1-1). As variações saem da família (F1-2, F1-3…). Índice em `estudio/pecas/ESTILOS-MM-Leo/FAMILIAS.md`. · 10/12
+- **(10/12, Léo) Quiz do MinhaMoto é Reels/TikTok, não anúncio:** a peça 5 (quiz) vai pro orgânico e vira série (20 a 30 episódios), com a marca MinhaMoto clara no topo. Fatos de cada pergunta conferidos no plano de manutenção do app. · 10/12
 - **(10/12, Léo) "MinhaMoto" na legenda sempre em azul** (azul claro oficial), nunca em limão. Limão segue para as outras palavras-chave. · 10/12
 - **(10/12, Léo) Balão de fala sem bolinhas:** bolinhas só no balão de pensamento, saindo da cabeça. Caixa de texto/balão de fala limpo, com rabicho. · ❌ 10/12: R1-2 com bolinhas nos balões
 - **(10/12, Léo) Todo criativo de dor mostra 3 coisas:** o problema, como o app resolve na hora e como o app ajuda a EVITAR que aconteça (trocas, lubrificação, revisão no tempo certo). Vídeo curto demais não convence. · 10/12

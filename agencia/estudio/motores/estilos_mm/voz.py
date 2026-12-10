@@ -34,7 +34,7 @@ ROTEIROS = {
                    "Sem achismo. Sem pânico. Explicado do jeito que você entende."],
             cta="Baixe agora e fique por dentro de tudo sobre a sua moto."),
     5: dict(nome="Quiz do km", estilo="programa de auditório",
-            G1="Valendo! Se você acertar essa, você entende de moto.",
+            G1="Quiz do MinhaMoto! Valendo: se você acertar essa, você entende de moto.",
             G2="Tem 3 segundos. Sua moto depende disso.",
             corpo=["Uma CG 160 com 15 mil km. O que já devia ter sido trocado? Pausa o vídeo e escolhe.",
                    "3… 2… 1…",
