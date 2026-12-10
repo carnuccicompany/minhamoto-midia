@@ -142,7 +142,8 @@
 
 ## 1. Marca e cor
 - **Só os azuis oficiais do MinhaMoto** (tirados do tema do app: azul claro e azul escuro). Não inventar cor. · ❌ amarelo #FFD400 da direção A, "tom de amarelo não tá legal" · ✅ azul da marca · 18/11
-- **Verde-limão só em detalhe pequeno** (palavra-chave, selo, ícone, sublinhado) pra dar o toque de marca. Nunca fundo. · 18/11
+- **(09/12) Verde-limão agora é a COR SECUNDÁRIA oficial: `#C9F03D`** (medido nas telas da Google Play). Azul de fundo das peças da loja: `#1F6FEA`. Referência visual = as 8 capturas da página da Google Play (play.google.com/store/apps/details?id=com.carnuccicompany.minhamoto): fundo azul, título branco com a parte-chave em limão, arco/traço limão atrás do celular, telas do app no modo escuro. · 09/12
+- ~~**Verde-limão só em detalhe pequeno** (palavra-chave, selo, ícone, sublinhado) pra dar o toque de marca. Nunca fundo. · 18/11~~ (substituído em 09/12: limão virou cor secundária; continua sem ser fundo de peça inteira até o Léo dizer o contrário)
 - **Logo com o guidão pra DIREITA.** Só `agencia/designer/assets/icon.png` / `simbolo-branco.svg`. · ❌ logo espelhada · 17/11
 
 ## 2. Tipografia
@@ -172,6 +173,7 @@
 - ✅ Uma moto simulada real (ex.: Honda CG 160 Titan 2022), com as 5 situações aparecendo — em dia, vencido, atenção, acompanhamento e sem histórico — mas a maioria em dia; mostrar o máximo do app (saúde, plano, histórico, notificações, marcos). · 18/11
 - Nunca "Moto de demonstração". · 18/11
 - Só telas do código mais novo do app (nunca gravação/print antigo). · 17/11
+- **(09/12) Posts antigos com tela velha vão ser refeitos:** o Léo vai listar quais posts publicados (perfil antigo e repostes no @minhamoto_app) têm telas antigas; eles serão arquivados/apagados e repostados com as telas novas (as da Google Play) e o limão `#C9F03D`. Telas antigas e novas misturadas no feed = incoerência. · 09/12
 - Encaixe perfeito na tela do mockup, sem cortar nada. · 18/11
 
 ## 6. Layout
