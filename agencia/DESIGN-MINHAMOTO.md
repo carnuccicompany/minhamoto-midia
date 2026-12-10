@@ -270,6 +270,8 @@
 
 - **(10/12 12h40) Telas dos posts = as oficiais do GitHub** (`agencia/designer/assets/telas-app/v1.0.2/`, moto "Minha Titan"; telas extras só do mesmo gerador, mesma moto e mesma data). Texto do card sempre batendo com a tela. **Zero bug de mockup:** tela 100% dentro do celular, nada vazando, torto, esticado, preto vazio ou barra cortada. **Evitar tela repetida:** nunca a mesma tela duas vezes no carrossel; no feed, cada tela no máximo 2x (variar rolagem, item aberto, outra tela do assunto). Exceção: posts de marca mostram a moto da própria marca. · 10/12
 
+- **(10/12) Checklist de mockup aprendido na revisão:** recorte nunca termina em linha cortada com o indicador de início por cima (cortar em espaço vazio); nada de texto fantasma atrás do cabeçalho em recorte composto; telas do mesmo tipo (dois históricos, dois "Registrar abastecimento", dois Por tempo abertos) no mesmo carrossel contam como repetição, e carrosséis vizinhos não repetem recorte; formulário vazio (0 km, 0,00) só se o texto falar em preencher; card que manda "abrir/ver" algo mostra essa tela; lista de versões destaca a moto dos posts. · 10/12
+
 ## 10. Ordem do feed (Léo, 08/12)
 - **Nunca dois posts do mesmo estilo visual seguidos.** · ❌ 05/12: A14 → B12 → A18 saíram em sequência (Dicas e hacks 1 e 2 são o mesmo estilo: foto + texto branco + "5 coisas") e ninguém avisou · ✅ o publicador alterna estilos sozinho (`scripts/publicar.py`, ESTILOS) e prioriza o estilo com mais posts sobrando · 08/12
 - **A fila não pode acabar.** Com menos de 12 posts (3 dias) na fila, avisar o Léo na hora e produzir mais dos estilos que estão acabando. · 08/12
