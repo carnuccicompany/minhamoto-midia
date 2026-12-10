@@ -177,3 +177,9 @@ Formato: data · decisão · contexto. Mais recente em cima. Repositório públi
 - (09/12, Léo) "7 dias grátis" liberado nos criativos de venda do MinhaMoto. Corretores: o dinheiro da Kavoo cai direto no Mercado Pago; não existe saque na Kavoo.
 - (09/12, Léo) Erro do Claude: voltou a pôr "recuperação de Pix" e um "OK do preço fixo" (sem base nenhuma) na lista de pendências. Recuperação de Pix segue CANCELADA (custa dinheiro que o Léo não quer gastar agora); não propor nem listar sem ele pedir. Regra: pendência só entra na lista se tiver origem clara (pedido do Léo/Davi ou decisão escrita); conferir decisoes.md antes de montar qualquer lista.
 - (09/12, Léo) Instagram: o @minhamoto.app (antigo, mais seguidores) continua ligado à Página do MinhaMoto e é o do tráfego pago. O @minhamoto_app (novo) roda por fora por enquanto; NÃO desligar o antigo da Página. Pra o robô de repostagem funcionar sem mexer no antigo: o novo precisa virar conta profissional e ser ligado a OUTRA Página do Facebook (nova). Pendências do chat de criativos do Claude Code não entram nas listas desta conversa (o Léo trata direto lá).
+
+## 09/12 (noite) · Léo: refação do feed do MinhaMoto
+- Carrosséis com tela antiga serão refeitos com as telas reais atuais (Google Play), verde-limão `#C9F03D` como cor secundária e azuis unificados, pra o feed inteiro conversar. Um piloto por família, OK do Léo, depois replica. Estúdio lote 1 fica como está.
+- **Família "Dicas com foto" (A e B, "5 coisas pra…") vira vídeo (Reels + TikTok), não carrossel.** Pendente: cobrar o Léo quando os carrosséis estiverem refeitos.
+- Ordem de trabalho: primeiro os posts, depois os Reels (incluindo como vai ser o Reels diário das 18h).
+

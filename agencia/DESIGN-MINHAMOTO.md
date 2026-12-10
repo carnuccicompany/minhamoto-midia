@@ -249,6 +249,14 @@
 - **23/11: o Estúdio Audiovisual (`agencia/estudio/ESTUDIO.md`) produz todos os tipos de peça:** post único, carrossel, stories, Reels/TikTok/Shorts, motion, e criativo de venda com hook, body e CTA (motion, nativo TikTok, historinha da dor, UGC, estático, variações).
 - Toda correção do Léo vira regra aqui e é relida antes de cada lote, pra não repetir erro.
 
+## 11. Refação dos carrosséis com telas novas (Léo, 09/12) — vale acima das regras antigas de cor por família
+- **Objetivo:** o feed inteiro tem que "se conversar": famílias diferentes, mesma estética (azul do app + branco + verde-limão `#C9F03D`). Hoje está bonito post a post mas solto. · 09/12
+- **Trocar TODAS as telas antigas pelas telas reais atuais do app** (as da Google Play). Nunca inventar tela. Antes de produzir, conferir lado a lado com as capturas da Play Store. · 09/12
+- **Mudanças por família:** manter texto e estrutura; acrescentar um toque ("splash") de verde-limão; aproximar os tons de azul entre as famílias; melhorar o que der pra melhorar. Vale pra Marcas, Tutorial do app, Educacional, Junto com a chave, Curtos AIDA e Temas gerais. **Estúdio lote 1 fica como está.** · 09/12
+- **Tutorial do app:** acabar com fundos roxo/laranja/amarelo/verde-água/rosa. Alternar só azul, branco e limão: fundo limão com título azul, fundo azul com título limão, fundo branco com azul + limão. · 09/12
+- **Dicas com foto ("5 coisas pra…") deixa de ser carrossel:** todas viram vídeo (Reels + TikTok). Não refazer como carrossel. · 09/12
+- **Processo:** 1 piloto por família → OK do Léo → replicar nos outros da família. · 09/12
+
 ## 10. Ordem do feed (Léo, 08/12)
 - **Nunca dois posts do mesmo estilo visual seguidos.** · ❌ 05/12: A14 → B12 → A18 saíram em sequência (Dicas e hacks 1 e 2 são o mesmo estilo: foto + texto branco + "5 coisas") e ninguém avisou · ✅ o publicador alterna estilos sozinho (`scripts/publicar.py`, ESTILOS) e prioriza o estilo com mais posts sobrando · 08/12
 - **A fila não pode acabar.** Com menos de 12 posts (3 dias) na fila, avisar o Léo na hora e produzir mais dos estilos que estão acabando. · 08/12
