@@ -273,3 +273,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: coleta pronta em ~2,5 min; clone já tinha main, só `git checkout main`.
 - recebi: —
 - pendente: OK do Léo nos rascunhos c27bc698 e 00000196-...-74fd (já avisados; não reavisar).
+
+## 2026-12-10 16:30
+- fiz: coleta 10/12 16:16Z (Play 1, App Store 6). Nova: App Store 3★ 7784-313e (app trava carregando + pede intervalos da NC750X conforme manual) em rascunho; aguarda OK do Léo (avisado agora). Nada aprovado, sem publicação.
+- aprendi: 3º relato de travamento/carregamento infinito no iPhone em 3 dias (74fd e 7784); vale o time olhar.
+- recebi: —
+- pendente: OK do Léo nos rascunhos 7784-313e (avisado agora), c27bc698 e 74fd (já avisados; não reavisar).

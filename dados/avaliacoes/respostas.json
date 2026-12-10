@@ -1,179 +1,187 @@
 {
- "_como_funciona": "status: rascunho (espera o Léo) | aprovada (o robô publica) | publicada | descartada. 4-5★ entram como aprovada depois que o Léo liberar o modo automático; até lá tudo é rascunho.",
- "modo_automatico_4_5": true,
- "respostas": [
-  {
-   "loja": "google_play",
-   "id": "c28f1858-a4fd-44ed-85c4-b73acf4c74dd",
-   "nota": 5,
-   "avaliacao": "App sensacional! Muito funcional e útil! E os desenvolvedores são super atenciosos, dando sempre o suporte necessário. Vale muito à pena! Super recomendo!",
-   "resposta": "Obrigado pela avaliação! Ficamos muito felizes em saber que o app está sendo útil e que o nosso suporte fez diferença para você. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "Léo (chat 17/11)",
-   "publicada_em": "2026-11-17T17:55:52.018368Z"
-  },
-  {
-   "loja": "google_play",
-   "id": "8fdb9c98-de81-44a2-9978-bf60e1e3fc0d",
-   "nota": 5,
-   "avaliacao": "Muito bom o app, estou acompanhando o desenvolvimento, tende a ser um dos melhores app para controle gastos e consumos da moto",
-   "resposta": "Obrigado por acompanhar o MinhaMoto desde o início! Seguimos evoluindo o app para deixar o controle de gastos e consumo da sua moto cada vez mais completo. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "Léo (chat 17/11)",
-   "publicada_em": "2026-11-17T17:55:53.134501Z"
-  },
-  {
-   "loja": "google_play",
-   "id": "1e827411-c5a7-4973-8fbd-4646b8207677",
-   "nota": 5,
-   "avaliacao": "estou usando des do modo de test, paguei por ele e valeu mto apena, mto bom, o modo beta estava funcionando mto bem",
-   "resposta": "Obrigado por estar com a gente desde a fase de testes e pela confiança na assinatura! Ficamos felizes em saber que valeu a pena. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "Léo (chat 17/11)",
-   "publicada_em": "2026-11-17T17:55:54.672287Z"
-  },
-  {
-   "loja": "google_play",
-   "id": "a99845f6-0581-4990-b19d-3a2d9b127bd7",
-   "nota": 1,
-   "avaliacao": "não abre",
-   "resposta": "Sentimos muito pelo transtorno! O app não deveria travar na abertura. Escreva para suporte@carnucci.com com o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "Léo (chat 17/11)",
-   "publicada_em": "2026-11-17T17:55:56.181866Z"
-  },
-  {
-   "loja": "google_play",
-   "id": "7a7fae0c-c50a-4e95-900f-d7d586396218",
-   "nota": 1,
-   "avaliacao": "eu baixei mas n funciona!",
-   "resposta": "Sentimos muito pelo transtorno! Queremos entender o que aconteceu. Escreva para suporte@carnucci.com com o modelo do seu celular e o que aparece na tela, para resolvermos o quanto antes. — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "Léo (chat 17/11)",
-   "publicada_em": "2026-11-17T17:55:57.597959Z"
-  },
-  {
-   "loja": "app_store",
-   "id": "00000196-3b7b-1103-7127-8c2e00000000",
-   "nota": 4,
-   "avaliacao": "Sou mulher tenho moto, mas não entendo muito, esse app tá me facilitando demais.",
-   "resposta": "Obrigado pela avaliação! Ficamos muito felizes em saber que o MinhaMoto está facilitando o cuidado com a sua moto, mesmo sem você precisar entender de mecânica. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
-   "publicada_em": "2026-11-18T12:19:01.070945Z"
-  },
-  {
-   "loja": "app_store",
-   "id": "00000196-3b7b-1103-70cb-781d00000000",
-   "nota": 5,
-   "avaliacao": "Gostei bastante e já indiquei pros amigos. Tipo de app que vale cada centavo.",
-   "resposta": "Obrigado pela avaliação e por indicar o MinhaMoto para os seus amigos! Ficamos felizes em saber que o app vale cada centavo para você. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
-   "publicada_em": "2026-11-18T12:19:01.495238Z"
-  },
-  {
-   "loja": "app_store",
-   "id": "00000196-3b7b-1103-70a7-7e6300000000",
-   "nota": 5,
-   "avaliacao": "Rápido, fácil e prático. Parabéns a equipe",
-   "resposta": "Obrigado pelos parabéns! Trabalhamos para que o MinhaMoto seja rápido, fácil e prático no dia a dia, e é ótimo saber que você percebeu isso. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
-   "publicada_em": "2026-11-18T12:19:01.847077Z"
-  },
-  {
-   "loja": "app_store",
-   "id": "00000196-3b7b-1103-7094-64a700000000",
-   "nota": 5,
-   "avaliacao": "O mais confiavel, finalmente algum app que eu consigo ver tudo que eu preciso! ❤️🏍️",
-   "resposta": "Obrigado pela confiança! Ficamos muito felizes em saber que, no MinhaMoto, você consegue ver tudo o que precisa sobre a sua moto em um só lugar. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
-   "publicada_em": "2026-11-18T12:19:03.651802Z"
-  },
-  {
-   "loja": "app_store",
-   "id": "00000196-3b7b-1103-7075-067800000000",
-   "nota": 5,
-   "avaliacao": "Meu marido adorou !",
-   "resposta": "Obrigado pela avaliação! Ficamos muito felizes em saber que o seu marido adorou o MinhaMoto. Desejamos muitos quilômetros tranquilos para vocês. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
-   "publicada_em": "2026-11-18T12:19:03.999024Z"
-  },
-  {
-   "loja": "app_store",
-   "id": "00000196-3b7b-1103-7074-be2a00000000",
-   "nota": 5,
-   "avaliacao": "Aplicativo totalmente custo benefício, pro que entrega ta barato, top demais, recomendo",
-   "resposta": "Obrigado pela avaliação e pela recomendação! Ficamos felizes em saber que você considera o MinhaMoto um ótimo custo-benefício pelo que ele entrega. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
-   "publicada_em": "2026-11-18T12:19:04.384906Z"
-  },
-  {
-   "loja": "google_play",
-   "id": "ec124592-a2a3-4200-a44c-49852d1ef791",
-   "nota": 1,
-   "avaliacao": "app não funciona, baixei, consegui logar e da falha ao sincronizar.",
-   "resposta": "Sentimos muito pelo transtorno! Você conseguiu entrar, mas a sincronização falhou, e isso não deveria acontecer. Escreva para suporte@carnucci.com com o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "Léo (chat 30/11 15h42)",
-   "publicada_em": "2026-12-01T16:17:54.907701Z"
-  },
-  {
-   "loja": "google_play",
-   "id": "9cf8bcc9-6483-466e-a3ac-1d0e7ab1f5b0",
-   "nota": 1,
-   "avaliacao": "Não conecta após o login",
-   "resposta": "Sentimos muito pelo transtorno! O app não conectar depois do login não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
-   "status": "rascunho"
-  },
-  {
-   "loja": "google_play",
-   "id": "f99c85f9-f057-498e-8ff5-b65f55ccf99c",
-   "nota": 5,
-   "avaliacao": "O app é bem bacana, tem muitas funcionalidades legais e te dá uma noção legal de quando trocar e fazer ajustes nos componentes da moto. eu acho que você deveria ter pelo menos uma opção de comprar o APP em vez de apenas fazer uma assinatura. mas em geral é um app bom e prático",
-   "resposta": "Obrigado pela avaliação! Ficamos felizes em saber que o MinhaMoto ajuda você a saber a hora de trocar e ajustar os componentes da moto. Sua sugestão de compra única foi encaminhada ao nosso time e entrou na lista de melhorias. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "aprovada_por": "modo automático 4–5★ (rotina 30/11)",
-   "publicada_em": "2026-11-30T16:17:57.759127Z"
-  },
-  {
-   "loja": "google_play",
-   "id": "0a2d444d-0637-4c11-a0df-6f4e572d429e",
-   "nota": 1,
-   "avaliacao": "Não esta acessando após o cadastro. Lamento informar, o app após o cadastro simplesmente não consegue acessar.",
-   "resposta": "Sentimos muito pelo transtorno! Não conseguir acessar o app depois do cadastro não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
-   "status": "descartada",
-   "descartada_em": "2026-12-03",
-   "motivo_descarte": "1★ ausente de ultimas.json do Play nas 4 coletas guardadas no git (04/12 16:15Z a 07/12 16:14Z); sem avaliação visível não há onde publicar. Prova em agencia/demandas/entregas/D-20261203-lojas-1.md"
-  },
-  {
-   "loja": "app_store",
-   "id": "00000196-3b7b-1103-74fd-7fc000000000",
-   "nota": 3,
-   "avaliacao": "Mais está travando quando vou mudar as manutenção fica carregando infinitamente",
-   "resposta": "Obrigado pelo retorno! Sentimos muito que a edição das manutenções fique carregando sem parar, isso não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu iPhone para ajudarmos você. — Equipe MinhaMoto",
-   "status": "rascunho"
-  },
-  {
-   "loja": "google_play",
-   "id": "e22f3332-df36-4bd0-bb8f-97559be11061",
-   "nota": 5,
-   "avaliacao": "App com interface moderna e de fácil uso! Tive um probleminha, enviei email e resolveram no mesmo dia. Realizei a assinatura do plano e a partir disso vou poder organizar melhor os cuidados com minha motooo. Desde ja obg pelo app e pelo atendimento.",
-   "resposta": "Obrigado pela avaliação! Ficamos felizes que o atendimento resolveu o seu problema no mesmo dia e que o MinhaMoto vai ajudar você a organizar os cuidados com a sua moto. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
-   "status": "publicada",
-   "publicada_em": "2026-12-01T16:17:56.020328Z"
-  },
-  {
-   "loja": "google_play",
-   "id": "c27bc698-25a4-4295-adf8-0d1625d60f73",
-   "nota": 1,
-   "avaliacao": "Porque tudo tem que ter assinatura hoje em dia? na minha vez de ser adulto tem essa safadeza, colocar uns anúncios e quem não quiser ver assina. oxi",
-   "resposta": "Entendemos a sua opinião! A assinatura é o que nos permite manter e melhorar o MinhaMoto. Os planos trimestral, semestral e anual saem mais em conta que o mensal. Se precisar de ajuda, fale com o nosso suporte em suporte@carnucci.com. — Equipe MinhaMoto",
-   "status": "rascunho"
-  }
- ]
+  "_como_funciona": "status: rascunho (espera o Léo) | aprovada (o robô publica) | publicada | descartada. 4-5★ entram como aprovada depois que o Léo liberar o modo automático; até lá tudo é rascunho.",
+  "modo_automatico_4_5": true,
+  "respostas": [
+    {
+      "loja": "google_play",
+      "id": "c28f1858-a4fd-44ed-85c4-b73acf4c74dd",
+      "nota": 5,
+      "avaliacao": "App sensacional! Muito funcional e útil! E os desenvolvedores são super atenciosos, dando sempre o suporte necessário. Vale muito à pena! Super recomendo!",
+      "resposta": "Obrigado pela avaliação! Ficamos muito felizes em saber que o app está sendo útil e que o nosso suporte fez diferença para você. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "Léo (chat 17/11)",
+      "publicada_em": "2026-11-17T17:55:52.018368Z"
+    },
+    {
+      "loja": "google_play",
+      "id": "8fdb9c98-de81-44a2-9978-bf60e1e3fc0d",
+      "nota": 5,
+      "avaliacao": "Muito bom o app, estou acompanhando o desenvolvimento, tende a ser um dos melhores app para controle gastos e consumos da moto",
+      "resposta": "Obrigado por acompanhar o MinhaMoto desde o início! Seguimos evoluindo o app para deixar o controle de gastos e consumo da sua moto cada vez mais completo. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "Léo (chat 17/11)",
+      "publicada_em": "2026-11-17T17:55:53.134501Z"
+    },
+    {
+      "loja": "google_play",
+      "id": "1e827411-c5a7-4973-8fbd-4646b8207677",
+      "nota": 5,
+      "avaliacao": "estou usando des do modo de test, paguei por ele e valeu mto apena, mto bom, o modo beta estava funcionando mto bem",
+      "resposta": "Obrigado por estar com a gente desde a fase de testes e pela confiança na assinatura! Ficamos felizes em saber que valeu a pena. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "Léo (chat 17/11)",
+      "publicada_em": "2026-11-17T17:55:54.672287Z"
+    },
+    {
+      "loja": "google_play",
+      "id": "a99845f6-0581-4990-b19d-3a2d9b127bd7",
+      "nota": 1,
+      "avaliacao": "não abre",
+      "resposta": "Sentimos muito pelo transtorno! O app não deveria travar na abertura. Escreva para suporte@carnucci.com com o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "Léo (chat 17/11)",
+      "publicada_em": "2026-11-17T17:55:56.181866Z"
+    },
+    {
+      "loja": "google_play",
+      "id": "7a7fae0c-c50a-4e95-900f-d7d586396218",
+      "nota": 1,
+      "avaliacao": "eu baixei mas n funciona!",
+      "resposta": "Sentimos muito pelo transtorno! Queremos entender o que aconteceu. Escreva para suporte@carnucci.com com o modelo do seu celular e o que aparece na tela, para resolvermos o quanto antes. — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "Léo (chat 17/11)",
+      "publicada_em": "2026-11-17T17:55:57.597959Z"
+    },
+    {
+      "loja": "app_store",
+      "id": "00000196-3b7b-1103-7127-8c2e00000000",
+      "nota": 4,
+      "avaliacao": "Sou mulher tenho moto, mas não entendo muito, esse app tá me facilitando demais.",
+      "resposta": "Obrigado pela avaliação! Ficamos muito felizes em saber que o MinhaMoto está facilitando o cuidado com a sua moto, mesmo sem você precisar entender de mecânica. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
+      "publicada_em": "2026-11-18T12:19:01.070945Z"
+    },
+    {
+      "loja": "app_store",
+      "id": "00000196-3b7b-1103-70cb-781d00000000",
+      "nota": 5,
+      "avaliacao": "Gostei bastante e já indiquei pros amigos. Tipo de app que vale cada centavo.",
+      "resposta": "Obrigado pela avaliação e por indicar o MinhaMoto para os seus amigos! Ficamos felizes em saber que o app vale cada centavo para você. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
+      "publicada_em": "2026-11-18T12:19:01.495238Z"
+    },
+    {
+      "loja": "app_store",
+      "id": "00000196-3b7b-1103-70a7-7e6300000000",
+      "nota": 5,
+      "avaliacao": "Rápido, fácil e prático. Parabéns a equipe",
+      "resposta": "Obrigado pelos parabéns! Trabalhamos para que o MinhaMoto seja rápido, fácil e prático no dia a dia, e é ótimo saber que você percebeu isso. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
+      "publicada_em": "2026-11-18T12:19:01.847077Z"
+    },
+    {
+      "loja": "app_store",
+      "id": "00000196-3b7b-1103-7094-64a700000000",
+      "nota": 5,
+      "avaliacao": "O mais confiavel, finalmente algum app que eu consigo ver tudo que eu preciso! ❤️🏍️",
+      "resposta": "Obrigado pela confiança! Ficamos muito felizes em saber que, no MinhaMoto, você consegue ver tudo o que precisa sobre a sua moto em um só lugar. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
+      "publicada_em": "2026-11-18T12:19:03.651802Z"
+    },
+    {
+      "loja": "app_store",
+      "id": "00000196-3b7b-1103-7075-067800000000",
+      "nota": 5,
+      "avaliacao": "Meu marido adorou !",
+      "resposta": "Obrigado pela avaliação! Ficamos muito felizes em saber que o seu marido adorou o MinhaMoto. Desejamos muitos quilômetros tranquilos para vocês. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
+      "publicada_em": "2026-11-18T12:19:03.999024Z"
+    },
+    {
+      "loja": "app_store",
+      "id": "00000196-3b7b-1103-7074-be2a00000000",
+      "nota": 5,
+      "avaliacao": "Aplicativo totalmente custo benefício, pro que entrega ta barato, top demais, recomendo",
+      "resposta": "Obrigado pela avaliação e pela recomendação! Ficamos felizes em saber que você considera o MinhaMoto um ótimo custo-benefício pelo que ele entrega. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "modo automático 4–5★ (rotina 18/11)",
+      "publicada_em": "2026-11-18T12:19:04.384906Z"
+    },
+    {
+      "loja": "google_play",
+      "id": "ec124592-a2a3-4200-a44c-49852d1ef791",
+      "nota": 1,
+      "avaliacao": "app não funciona, baixei, consegui logar e da falha ao sincronizar.",
+      "resposta": "Sentimos muito pelo transtorno! Você conseguiu entrar, mas a sincronização falhou, e isso não deveria acontecer. Escreva para suporte@carnucci.com com o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "Léo (chat 30/11 15h42)",
+      "publicada_em": "2026-12-01T16:17:54.907701Z"
+    },
+    {
+      "loja": "google_play",
+      "id": "9cf8bcc9-6483-466e-a3ac-1d0e7ab1f5b0",
+      "nota": 1,
+      "avaliacao": "Não conecta após o login",
+      "resposta": "Sentimos muito pelo transtorno! O app não conectar depois do login não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
+      "status": "rascunho"
+    },
+    {
+      "loja": "google_play",
+      "id": "f99c85f9-f057-498e-8ff5-b65f55ccf99c",
+      "nota": 5,
+      "avaliacao": "O app é bem bacana, tem muitas funcionalidades legais e te dá uma noção legal de quando trocar e fazer ajustes nos componentes da moto. eu acho que você deveria ter pelo menos uma opção de comprar o APP em vez de apenas fazer uma assinatura. mas em geral é um app bom e prático",
+      "resposta": "Obrigado pela avaliação! Ficamos felizes em saber que o MinhaMoto ajuda você a saber a hora de trocar e ajustar os componentes da moto. Sua sugestão de compra única foi encaminhada ao nosso time e entrou na lista de melhorias. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "aprovada_por": "modo automático 4–5★ (rotina 30/11)",
+      "publicada_em": "2026-11-30T16:17:57.759127Z"
+    },
+    {
+      "loja": "google_play",
+      "id": "0a2d444d-0637-4c11-a0df-6f4e572d429e",
+      "nota": 1,
+      "avaliacao": "Não esta acessando após o cadastro. Lamento informar, o app após o cadastro simplesmente não consegue acessar.",
+      "resposta": "Sentimos muito pelo transtorno! Não conseguir acessar o app depois do cadastro não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu celular para resolvermos o quanto antes. — Equipe MinhaMoto",
+      "status": "descartada",
+      "descartada_em": "2026-12-03",
+      "motivo_descarte": "1★ ausente de ultimas.json do Play nas 4 coletas guardadas no git (04/12 16:15Z a 07/12 16:14Z); sem avaliação visível não há onde publicar. Prova em agencia/demandas/entregas/D-20261203-lojas-1.md"
+    },
+    {
+      "loja": "app_store",
+      "id": "00000196-3b7b-1103-74fd-7fc000000000",
+      "nota": 3,
+      "avaliacao": "Mais está travando quando vou mudar as manutenção fica carregando infinitamente",
+      "resposta": "Obrigado pelo retorno! Sentimos muito que a edição das manutenções fique carregando sem parar, isso não deveria acontecer. Escreva para suporte@carnucci.com informando o modelo do seu iPhone para ajudarmos você. — Equipe MinhaMoto",
+      "status": "rascunho"
+    },
+    {
+      "loja": "google_play",
+      "id": "e22f3332-df36-4bd0-bb8f-97559be11061",
+      "nota": 5,
+      "avaliacao": "App com interface moderna e de fácil uso! Tive um probleminha, enviei email e resolveram no mesmo dia. Realizei a assinatura do plano e a partir disso vou poder organizar melhor os cuidados com minha motooo. Desde ja obg pelo app e pelo atendimento.",
+      "resposta": "Obrigado pela avaliação! Ficamos felizes que o atendimento resolveu o seu problema no mesmo dia e que o MinhaMoto vai ajudar você a organizar os cuidados com a sua moto. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "publicada",
+      "publicada_em": "2026-12-01T16:17:56.020328Z"
+    },
+    {
+      "loja": "google_play",
+      "id": "c27bc698-25a4-4295-adf8-0d1625d60f73",
+      "nota": 1,
+      "avaliacao": "Porque tudo tem que ter assinatura hoje em dia? na minha vez de ser adulto tem essa safadeza, colocar uns anúncios e quem não quiser ver assina. oxi",
+      "resposta": "Entendemos a sua opinião! A assinatura é o que nos permite manter e melhorar o MinhaMoto. Os planos trimestral, semestral e anual saem mais em conta que o mensal. Se precisar de ajuda, fale com o nosso suporte em suporte@carnucci.com. — Equipe MinhaMoto",
+      "status": "rascunho"
+    },
+    {
+      "loja": "app_store",
+      "id": "00000196-3b7b-1103-7784-313e00000000",
+      "nota": 3,
+      "avaliacao": "O app trava e fica somente como se estivesse carregando... Também é necessário atualizar as trocas de óleo e demais manutenções para que fique de acordo com o manual do fabricante. Minha moto é uma nc750x",
+      "resposta": "Obrigado pelo retorno! Sentimos muito que o app trave no carregamento. Escreva para suporte@carnucci.com informando o modelo do seu iPhone para ajudarmos você. Sua sugestão sobre os intervalos da NC750X foi encaminhada ao nosso time. — Equipe MinhaMoto",
+      "status": "rascunho"
+    }
+  ]
 }
