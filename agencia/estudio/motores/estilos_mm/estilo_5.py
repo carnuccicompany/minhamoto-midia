@@ -12,9 +12,11 @@ COMO FAZER UM EPISÓDIO NOVO (série de 20 a 30 quizzes)
      explicação, telas do app e as palavras da fala que disparam cada entrada). Confira os fatos no plano de manutenção do app.
   3. Rode `--quadros`, depois o render. Os asserts travam se a legenda não bater com a fala, se texto vazar da área etc.
 
-Cenário: placa fixa "Quiz do MinhaMoto" (logo MM + "#1") no alto, telão com moldura de lâmpadas (a pergunta e as opções),
-painel do programa à esquerda (luzes A B C e relógio da contagem), apresentador de capacete à direita (sem rosto, sem pele),
-refletores varrendo, plateia de costas. O app aparece só como tela REAL dentro do celular do mm.py.
+Estética FIXA da série (regra do Léo, 10/12; fica fora do EP): vinheta "Quiz do MinhaMoto" no alto (moto do logo em cima,
+título embaixo, vidro escuro com borda azul, brilho que passa), telão com borda de LED (a pergunta, as opções e a contagem
+3-2-1), embaixo dele um palco de verdade (piso brilhante com reflexo, plataforma redonda iluminada, luz de chão, refletores,
+plateia de costas) e o apresentador no centro: capacete de viseira fechada, jaqueta com o logo MinhaMoto no peito, luvas,
+manga comprida (sem rosto, sem pele), luz de recorte dos refletores e reflexo no piso. O app aparece só como tela REAL dentro do celular do mm.py.
 Regra de texto: um texto por vez. Quando o telão carrega a fala (pergunta, pausa, vereditos, "Comenta a letra"), a legenda
 falada sai; a legenda volta no gancho e na prova com o app. "MinhaMoto" sempre em azul claro; limão nas palavras-chave.
 """
@@ -33,7 +35,7 @@ NOME = voz.ROTEIROS[N]["nome"]
 # "gatilho" = palavra (ou trecho) da fala que dispara a entrada na tela; (trecho, ocorrência) quando a palavra se repete.
 # =====================================================================================================================
 EP = dict(
-    numero=1,                                                     # selo "#1" ao lado do título do programa
+    numero=1,                                                     # número do episódio (não aparece na tela)
     # fala 0 (gancho): palavras que viram o título da abertura e o carimbo; o resto vira legenda (blocos à mão, "|")
     abertura="Quiz do MinhaMoto!", carimbo="Valendo:",
     legenda_gancho="se você acertar essa,|você entende de moto.", destaque_gancho="moto",
@@ -59,7 +61,7 @@ EP = dict(
     ponto_modelo=(501, 548),                                      # fim de "CG 160 Titan · 2022" (seta em "modelo")
     ponto_toque=(606, 1247),                                      # ampulheta "chegando a hora" (toque em "km")
     caixa_aviso=(248, 762, 932, 1186),                            # balão "Chegando a hora" (anel por fora em "avisa")
-    gat_app=dict(modelo="modelo", toque="km", anel="avisa"),
+    gat_app=dict(modelo="modelo", toque=("e", 0), anel="avisa"),  # toque cedo: o aviso fica ≥ 2,4 s pra ler
     legenda_app="O MinhaMoto|monta esse plano|pro seu modelo|e seu km,|e avisa|antes de vencer.",
     destaque_app="plano|antes|vencer",
     # fala 6: a 1ª frase vai pro telão; o CTA (mm.cta) entra no gatilho
@@ -75,17 +77,23 @@ MARCA = "minhamoto"
 
 # ---------- geometria do palco (tudo que importa entre y 300–1500, x 90–990; o quiz inteiro em y 432–1500 = vive no 1:1) ----------
 CX = W // 2
-PLACA = (150, 306, 930, 414)        # placa do programa (some no 1:1, aceito)
-TE = (96, 432, 984, 1088)           # telão: moldura
+PLACA = (250, 306, 830, 440)        # vinheta do programa no alto (moto em cima, título embaixo; some no 1:1, aceito)
+# O telão é desenhado nas coordenadas "de projeto" abaixo (TE/TI, LIN_Y, FAIXA_Y…) numa camada própria e depois reduzido
+# (K_T) e encaixado logo abaixo da vinheta: sobra palco embaixo para o apresentador.
+TE = (96, 432, 984, 1088)           # telão: moldura (coordenadas de projeto)
 TI = (120, 456, 960, 1064)          # telão: tela
-LEG_Y = 474                         # legenda no gancho (no alto do telão) e no app (acima do celular)
+K_T, TE_Y = 0.92, 454               # escala do telão e topo da moldura no quadro
+def tq(x, y): return CX + (x - CX) * K_T, TE_Y + (y - TE[1]) * K_T          # projeto -> quadro
+TEQ = (*tq(TE[0], TE[1]), *tq(TE[2], TE[3]))                                # moldura no quadro (≈ 132, 454, 948, 1058)
+CANV = (0, 250, W, 1190)            # trecho do projeto que vai pra camada do telão
+LEG_Y, LEG_Y_GANCHO = 474, 488      # legenda no app (acima do celular) e no gancho (no alto do telão), no quadro
 LIN_X0, LIN_W, LIN_H = 160, 760, 108
 LIN_Y = (628, 744, 860)             # topo de cada opção
 TOPO_C = 486                        # topo da certa quando vira cabeçalho da resposta
-FAIXA_Y = 1016                      # faixa de recado do telão (pausa, vereditos)
-PAINEL = (128, 1170, 600, 1446)     # painel do programa (luzes A B C + relógio)
-PAREDE, PISO = 1300, 1500           # fundo do palco / borda da frente
-AP_X, AP_Y, AP_X_APP = 786, 1492, 826
+FAIXA_Y = 1016                      # faixa de recado do telão (pausa, vereditos, contagem)
+PAREDE, PISO = 1168, 1536           # fundo do palco (rodapé de LED) / borda da frente (ribalta, fora da área)
+PLAT = (540, 1484, 252, 34)         # plataforma redonda iluminada: centro e raios (o apresentador pisa no centro)
+AP_X, AP_Y, AP_X_APP = 540, 1482, 822
 AP_ESC = 1.08                       # escala do boneco no quadro (pés em AP_Y; AP_X_APP = ao lado do celular)
 REFLETORES = (120, 215, 445, 635, 865, 960)
 PH_W, PH_TOP, PH_BIG, PH_CX0 = 440, 566, 924, 385
@@ -151,30 +159,45 @@ def _perimetro(x0, y0, x1, y1, nh, nv):
     pts += [(x0, lerp(y1, y0, (i + 1) / (nv + 1))) for i in range(nv)]
     return pts
 
-LAMP_TELAO = _perimetro(TE[0] + 13, TE[1] + 12, TE[2] - 13, TE[3] - 12, 18, 12)
-LAMP_PLACA = _perimetro(PLACA[0] + 12, PLACA[1] + 11, PLACA[2] - 12, PLACA[3] - 11, 20, 2)
-LAMP_RIBALTA = [(60 + i * 64, 1514) for i in range(16)]
+LAMP_TELAO = _perimetro(TE[0] + 12, TE[1] + 12, TE[2] - 12, TE[3] - 12, 30, 20)     # LEDs da borda do telão (projeto)
+LAMP_RIBALTA = [(60 + i * 64, PISO + 12) for i in range(16)]                      # ribalta (quadro, fora da área)
+LAMP_PLAT = [(PLAT[0] + PLAT[2] * 0.985 * math.cos(a), PLAT[1] + 12 + PLAT[3] * math.sin(a))
+             for a in np.linspace(math.radians(8), math.radians(172), 19)]        # LEDs da frente da plataforma
+
+def _cilindro(d, S, cx, cy, rx, ry, h, topo, face, aro=None, esp=2):
+    d.ellipse(((cx - rx) * S, (cy + h - ry) * S, (cx + rx) * S, (cy + h + ry) * S), fill=face)
+    d.rectangle(((cx - rx) * S, cy * S, (cx + rx) * S, (cy + h) * S), fill=face)
+    d.ellipse(((cx - rx) * S, (cy - ry) * S, (cx + rx) * S, (cy + ry) * S), fill=topo)
+    if aro: d.arc(((cx - rx) * S, (cy - ry) * S, (cx + rx) * S, (cy + ry) * S), 0, 180, fill=aro, width=esp * S)
 
 @functools.lru_cache(maxsize=1)
 def fundo():
     yy = np.arange(H, dtype=float)[:, None, None]; xx = np.arange(W, dtype=float)[None, :]
     c_topo, c_meio, c_base = np.array([2, 8, 22.]), np.array([8, 40, 92.]), np.array([5, 24, 56.])
-    k1 = np.clip(yy / 900, 0, 1); k2 = np.clip((yy - 900) / 400, 0, 1)
+    k1 = np.clip(yy / 900, 0, 1); k2 = np.clip((yy - 900) / 300, 0, 1)
     arr = c_topo * (1 - k1) + c_meio * k1; arr = arr * (1 - k2) + c_base * k2
     arr = np.repeat(arr, W, axis=1)
     arr *= (1 + 0.13 * np.sin(xx / 41.0) + 0.06 * np.sin(xx / 15.0 + 1.3))[:, :, None]          # dobras da cortina
     Y, X = np.mgrid[0:H, 0:W]
-    g = np.clip(1 - np.sqrt(((X - CX) / 720.) ** 2 + ((Y - 760) / 860.) ** 2), 0, 1)[:, :, None] ** 2
+    g = np.clip(1 - np.sqrt(((X - CX) / 720.) ** 2 + ((Y - 760) / 820.) ** 2), 0, 1)[:, :, None] ** 2
     arr += g * np.array([14, 62, 150.]) * 0.75                                                    # clarão atrás do telão
-    kp = np.clip((yy - PAREDE) / (PISO - PAREDE), 0, 1)                                           # piso do palco (brilhante)
-    piso = np.repeat(np.array([10, 34, 76.]) * (1 - kp) + np.array([6, 22, 54.]) * kp, W, axis=1)
-    for i in range(-8, 9):                                                                        # tábuas em perspectiva
-        x0 = CX + i * 70; x1 = CX + i * 150
+    # piso do palco: escuro e brilhante, tábuas em perspectiva, reflexo do telão e poça de luz da plataforma
+    kp = np.clip((yy - PAREDE) / (PISO - PAREDE), 0, 1)
+    piso = np.repeat(np.array([12, 40, 88.]) * (1 - kp) + np.array([4, 14, 38.]) * kp, W, axis=1)
+    for i in range(-10, 11):
+        x0 = CX + i * 56; x1 = CX + i * 132
         xa = x0 + (x1 - x0) * kp[:, 0, 0]
-        m = (np.abs(X - xa[:, None]) < 1.2) & (Y >= PAREDE) & (Y < PISO)
-        piso[m] *= 0.78
-    gp = np.clip(1 - np.sqrt(((X - CX) / 560.) ** 2 + ((Y - 1330) / 140.) ** 2), 0, 1)[:, :, None] ** 2
-    piso += gp * np.array([20, 84, 190.]) * 0.5                                                   # reflexo do telão no piso
+        m = (np.abs(X - xa[:, None]) < 1.1) & (Y >= PAREDE) & (Y < PISO)
+        piso[m] *= 0.72
+    for yl in (1206, 1262, 1336, 1428):                                                           # juntas horizontais
+        piso[yl:yl + 2] *= 0.8
+    rt = np.clip(1 - np.sqrt(((X - CX) / 470.) ** 2 + ((Y - PAREDE - 40) / 120.) ** 2), 0, 1)[:, :, None] ** 1.6
+    piso += rt * np.array([26, 92, 200.]) * 0.55                                                  # reflexo do telão
+    for xr in (TEQ[0] + 40, TEQ[2] - 40):                                                         # reflexo das bordas de LED
+        st = np.clip(1 - np.abs(X - xr) / 16., 0, 1) * np.clip(1 - (Y - PAREDE) / 230., 0, 1)
+        piso += (st * (Y >= PAREDE))[:, :, None] * np.array([60, 120, 220.]) * 0.35
+    gp = np.clip(1 - np.sqrt(((X - PLAT[0]) / 430.) ** 2 + ((Y - PLAT[1]) / 120.) ** 2), 0, 1)[:, :, None] ** 2
+    piso += gp * np.array([30, 90, 190.]) * 0.45                                                  # poça de luz da plataforma
     fosso = np.repeat(np.array([3, 10, 26.]) * (1 - np.clip((yy - PISO) / 400, 0, 1)) + np.array([1, 4, 12.]) * np.clip((yy - PISO) / 400, 0, 1), W, axis=1)
     arr[PAREDE:PISO] = piso[PAREDE:PISO]; arr[PISO:] = fosso[PISO:]
     img = Image.fromarray(arr.clip(0, 255).astype(np.uint8), "RGB").convert("RGBA")
@@ -183,7 +206,7 @@ def fundo():
         for i in range(24):
             a0 = math.radians(i * 15 - 3.2); a1 = math.radians(i * 15 + 3.2); R = 1500
             d.polygon([(CX * S, 760 * S), ((CX + math.cos(a0) * R) * S, (760 + math.sin(a0) * R) * S),
-                       ((CX + math.cos(a1) * R) * S, (760 + math.sin(a1) * R) * S)], fill=(120, 175, 255, 20))
+                       ((CX + math.cos(a1) * R) * S, (760 + math.sin(a1) * R) * S)], fill=(120, 175, 255, 18))
     img.alpha_composite(aa(W, PAREDE, raios, 1).filter(ImageFilter.GaussianBlur(5)))
 
     def estrutura(d, S):
@@ -199,19 +222,44 @@ def fundo():
             d.line((x * S, 138 * S, x * S, 156 * S), fill=esc, width=8 * S)
             d.polygon([((x - 22) * S, 152 * S), ((x + 22) * S, 152 * S), ((x + 33) * S, 204 * S), ((x - 33) * S, 204 * S)], fill=(20, 30, 52, 255))
             d.line(((x - 31) * S, 203 * S, (x + 31) * S, 203 * S), fill=cl, width=3 * S)
-        d.line((0, PAREDE * S, W * S, PAREDE * S), fill=(82, 169, 254, 70), width=2 * S)            # rodapé da parede
-        d.line((0, PISO * S, W * S, PISO * S), fill=(82, 169, 254, 150), width=3 * S)               # borda do palco
+        # rodapé do fundo do palco: degrau escuro com fita de LED
+        d.rectangle((0, (PAREDE - 26) * S, W * S, PAREDE * S), fill=(5, 14, 34, 255))
+        d.line((0, (PAREDE - 26) * S, W * S, (PAREDE - 26) * S), fill=(60, 110, 190, 160), width=2 * S)
+        d.line((0, PAREDE * S, W * S, PAREDE * S), fill=(110, 185, 255, 230), width=3 * S)
+        # luz de chão nas duas pontas da frente (de onde saem os fachos azuis)
+        for x, s in ((70, 1), (1010, -1)):
+            d.polygon([((x - 30) * S, (PISO - 6) * S), ((x + 30) * S, (PISO - 6) * S), ((x + 20 + 10 * s) * S, (PISO - 46) * S),
+                       ((x - 20 + 10 * s) * S, (PISO - 46) * S)], fill=(18, 26, 44, 255), outline=(70, 96, 140, 255))
+        # borda da frente e plataforma redonda (degrau largo + plataforma)
+        d.line((0, PISO * S, W * S, PISO * S), fill=(82, 169, 254, 140), width=3 * S)
         d.rectangle((0, (PISO + 2) * S, W * S, (PISO + 26) * S), fill=(4, 12, 30, 255))
+        cx, cy, rx, ry = PLAT
+        _cilindro(d, S, cx, cy + 26, rx + 54, ry + 8, 22, (10, 30, 70, 255), (4, 12, 30, 255), (70, 130, 220, 200), 2)
+        _cilindro(d, S, cx, cy, rx, ry, 24, (16, 48, 104, 255), (6, 18, 44, 255), (150, 210, 255, 255), 3)
         for (x, y) in LAMP_RIBALTA:
-            d.ellipse(((x - 6) * S, (y - 6) * S, (x + 6) * S, (y + 6) * S), fill=(96, 76, 46, 255), outline=(20, 20, 24, 255), width=S)
+            d.ellipse(((x - 6) * S, (y - 6) * S, (x + 6) * S, (y + 6) * S), fill=(40, 70, 120, 255), outline=(20, 20, 24, 255), width=S)
     img.alpha_composite(aa(W, H, estrutura))
+    # tampo da plataforma: brilho no centro (polido) e anel interno
+    cx, cy, rx, ry = PLAT
+    tampo = aa(2 * rx, 2 * ry, lambda d, S: (d.ellipse((0, 0, 2 * rx * S - 1, 2 * ry * S - 1), fill=(60, 130, 230, 70)),
+                                             d.ellipse((rx * 0.18 * S, ry * 0.18 * S, rx * 1.82 * S, ry * 1.82 * S), outline=(120, 190, 255, 90), width=2 * S)))
+    img.alpha_composite(tampo.filter(ImageFilter.GaussianBlur(2)), (cx - rx, cy - ry))
     return img
 
 @functools.lru_cache(maxsize=1)
+def brilho_plataforma():
+    """Fita de LED da frente da plataforma, borrada (camada que pulsa por cima do cenário)."""
+    cx, cy, rx, ry = PLAT; pad = 30
+    lay = aa(2 * (rx + pad), 2 * (ry + pad) + 30, lambda d, S: d.arc((pad * S, (pad + 4) * S, (pad + 2 * rx) * S, (pad + 4 + 2 * ry) * S), 0, 180,
+                                                                   fill=(120, 200, 255, 255), width=8 * S))
+    return lay.filter(ImageFilter.GaussianBlur(9)), cx - rx - pad, cy - ry - pad
+
+@functools.lru_cache(maxsize=1)
 def telao_base():
+    """Telão (coordenadas de projeto): moldura de metal escuro fina, fio azul por dentro, tela de LED. Sem lâmpadas."""
     w, h = TE[2] - TE[0], TE[3] - TE[1]
-    lay = grad_ret(w, h, 46, (20, 44, 92), (8, 20, 46), borda=(58, 106, 186), esp=3)
-    sh, pad, dy = mm.sombra_de(lay, 26, 0.6, 18)
+    lay = grad_ret(w, h, 46, (34, 48, 76), (8, 14, 30), borda=(70, 110, 180), esp=2)
+    sh, pad, dy = mm.sombra_de(lay, 26, 0.65, 18)
     out = novo(tam=(w + 2 * pad, h + 2 * pad)); out.alpha_composite(sh, (0, dy)); out.alpha_composite(lay, (pad, pad))
     tw, th = TI[2] - TI[0], TI[3] - TI[1]
     yy = np.linspace(0, 1, th)[:, None, None]
@@ -224,12 +272,10 @@ def telao_base():
     tela = Image.fromarray(arr.clip(0, 255).astype(np.uint8), "RGB").convert("RGBA")
     m = Image.new("L", (tw * 2, th * 2), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, tw * 2 - 1, th * 2 - 1), 44, fill=255)
     tela.putalpha(m.resize((tw, th), Image.LANCZOS))
-    out.alpha_composite(tela, (pad + TI[0] - TE[0], pad + TI[1] - TE[1]))
-    def soquetes(d, S):
-        for (x, y) in LAMP_TELAO:
-            x, y = x - TE[0] + pad, y - TE[1] + pad
-            d.ellipse(((x - 8) * S, (y - 8) * S, (x + 8) * S, (y + 8) * S), fill=(104, 82, 50, 255), outline=(22, 22, 26, 255), width=2 * S)
-    out.alpha_composite(aa(out.width, out.height, soquetes))
+    ox, oy = pad + TI[0] - TE[0], pad + TI[1] - TE[1]
+    out.alpha_composite(tela, (ox, oy))
+    out.alpha_composite(aa(tw + 8, th + 8, lambda d, S: d.rounded_rectangle((S, S, (tw + 7) * S, (th + 7) * S), 26 * S, outline=(120, 190, 255, 210), width=2 * S)),
+                        (ox - 4, oy - 4))
     return out, pad
 
 @functools.lru_cache(maxsize=1)
@@ -246,27 +292,48 @@ def telao_vidro():
     lay = aa(tw, th, f, 1); lay.putalpha(ImageChops.multiply(lay.getchannel("A"), mascara_ti())); return lay
 
 @functools.lru_cache(maxsize=8)
-def lampada(r, forca):
+def lampada(r, forca, cor=(150, 205, 255)):
+    """Ponto de LED: núcleo branco, brilho azul (nada de lâmpada amarela)."""
     n = 2 * r; y, x = np.ogrid[-r:r, -r:r]; d = np.sqrt(x * x + y * y) / r
-    a = np.clip(1 - d, 0, 1) ** 2 * 190 * forca; nucleo = np.clip((0.34 - d) / 0.08, 0, 1)
-    rgb = np.zeros((n, n, 3)); rgb[:] = QUENTE; rgb = rgb * (1 - nucleo[:, :, None]) + np.array([255, 250, 236.]) * nucleo[:, :, None]
+    a = np.clip(1 - d, 0, 1) ** 2.2 * 200 * forca; nucleo = np.clip((0.26 - d) / 0.08, 0, 1)
+    rgb = np.zeros((n, n, 3)); rgb[:] = cor; rgb = rgb * (1 - nucleo[:, :, None]) + np.array([240, 248, 255.]) * nucleo[:, :, None]
     al = np.maximum(a, nucleo * 255 * min(1, forca + 0.2))
     return Image.fromarray(np.dstack([rgb, al]).clip(0, 255).astype(np.uint8), "RGBA")
 
 def acende(img, pts, forcas, r):
     for (x, y), f in zip(pts, forcas):
         if f > 0.05:
-            sp = lampada(r, 1.0 if f > 0.75 else 0.5); img.alpha_composite(sp, (int(x - r), int(y - r)))
+            sp = lampada(r, 1.0 if f > 0.75 else 0.45); img.alpha_composite(sp, (int(x - r), int(y - r)))
 
 
-# ---------- placa do programa: logo MM + "Quiz do MinhaMoto" + selo do episódio ----------
+# ---------- vinheta do programa: moto do logo em cima, "Quiz do MinhaMoto" embaixo (sem número de episódio) ----------
+def _espacado(s, peso, tam, cor_por_letra, esp):
+    """Linha com espaçamento entre letras (tracking), medida letra a letra na Poppins."""
+    f = fonte(peso, tam); asc, desc = f.getmetrics()
+    w = int(sum(larg(c, peso, tam) for c in s) + esp * (len(s) - 1)) + 8
+    lay = novo(tam=(w, asc + desc + 8)); d = ImageDraw.Draw(lay); x = 4
+    for i, c in enumerate(s):
+        d.text((x, 4), c, font=f, fill=tuple(cor_por_letra(i)) + (255,)); x += larg(c, peso, tam) + esp
+    b = lay.getbbox(); return lay.crop((b[0], b[1], b[2], b[3]))
+
+TITULO = "Quiz do MinhaMoto"; _I_MARCA = TITULO.index("MinhaMoto")
+def _cor_titulo(i): return AZUL_CLARO if i >= _I_MARCA else BRANCO
+
 @functools.lru_cache(maxsize=1)
 def titulo_placa():
-    s = simbolo(78); t = linha("Quiz do MinhaMoto", 800, 50, BRANCO, "MinhaMoto", AZUL_CLARO)
-    p = mm._pilula(f"#{EP['numero']}", 800, 32, LIMAO, NAVY, (16, 4), None, "", AZUL, None)
-    gap = 18; w = s.width + gap + t.width + gap + p.width; h = max(s.height, t.height, p.height)
-    lay = novo(tam=(w, h)); lay.alpha_composite(s, (0, (h - s.height) // 2)); lay.alpha_composite(t, (s.width + gap, (h - t.height) // 2 - 2))
-    lay.alpha_composite(p, (w - p.width, (h - p.height) // 2)); return lay
+    """Conteúdo da vinheta: moto do logo + filetes que somem nas pontas, título espaçado embaixo."""
+    s = simbolo(92); t = _espacado(TITULO, 700, 40, _cor_titulo, 2.2)
+    gap = 16; w = max(t.width, s.width + 2 * 120); h = s.height + gap + t.height
+    lay = novo(tam=(w, h)); lay.alpha_composite(s, ((w - s.width) // 2, 0))
+    fil = s.height // 2 + 2
+    for lado in (-1, 1):
+        n = 110; ln = np.zeros((3, n, 4), np.uint8); ln[..., :3] = AZUL_CLARO
+        a = np.linspace(1, 0, n) if lado > 0 else np.linspace(0, 1, n); ln[..., 3] = (a * 210).astype(np.uint8)[None, :]
+        im = Image.fromarray(ln, "RGBA"); x = (w + s.width) // 2 + 12 if lado > 0 else (w - s.width) // 2 - 12 - n
+        lay.alpha_composite(im, (x, fil - 1))
+        disco_ = aa(8, 8, lambda d, S: d.ellipse((0, 0, 8 * S - 1, 8 * S - 1), fill=AZUL_CLARO + (255,)))
+        lay.alpha_composite(disco_, ((w + s.width) // 2 + 2 if lado > 0 else (w - s.width) // 2 - 10, fil - 4))
+    lay.alpha_composite(t, ((w - t.width) // 2, s.height + gap)); return lay
 
 @functools.lru_cache(maxsize=1)
 def titulo_grande():
@@ -278,27 +345,49 @@ def titulo_grande():
 
 @functools.lru_cache(maxsize=1)
 def placa_base():
+    """Vidro escuro com gradiente, fio de luz no alto, borda fina azul que acende em cima e apaga embaixo, halo suave."""
+    w, h = PLACA[2] - PLACA[0], PLACA[3] - PLACA[1]; r = 34; pad = 26
+    out = novo(tam=(w + 2 * pad, h + 2 * pad))
+    halo = aa(w + 2 * pad, h + 2 * pad, lambda d, S: d.rounded_rectangle((pad * S, pad * S, (pad + w) * S, (pad + h) * S), r * S, outline=AZUL_CLARO + (255,), width=6 * S))
+    halo = halo.filter(ImageFilter.GaussianBlur(11)); halo.putalpha(halo.getchannel("A").point(lambda v: int(v * 0.55)))
+    out.alpha_composite(halo)
+    vid = grad_ret(w, h, r, (22, 54, 118), (4, 12, 34)); vid.putalpha(vid.getchannel("A").point(lambda v: int(v * 0.94)))
+    out.alpha_composite(vid, (pad, pad))
+    borda = aa(w, h, lambda d, S: d.rounded_rectangle((S, S, (w - 1) * S, (h - 1) * S), r * S, outline=(140, 200, 255, 255), width=2 * S))
+    ga = np.linspace(1.0, 0.35, h)[:, None]; ba = np.asarray(borda.getchannel("A"), float) * ga
+    borda.putalpha(Image.fromarray(ba.astype(np.uint8))); out.alpha_composite(borda, (pad, pad))
+    fio = aa(w, 6, lambda d, S: d.line((r * S, 3 * S, (w - r) * S, 3 * S), fill=(255, 255, 255, 70), width=S))
+    out.alpha_composite(fio, (pad, pad + 4))
+    return out, pad
+
+@functools.lru_cache(maxsize=1)
+def mascara_placa():
     w, h = PLACA[2] - PLACA[0], PLACA[3] - PLACA[1]
-    lay = grad_ret(w, h, 34, (14, 40, 92), (4, 14, 38), borda=AZUL_CLARO, esp=3)
-    def soq(d, S):
-        for (x, y) in LAMP_PLACA:
-            x, y = x - PLACA[0], y - PLACA[1]; d.ellipse(((x - 5) * S, (y - 5) * S, (x + 5) * S, (y + 5) * S), fill=(104, 82, 50, 255))
-    lay.alpha_composite(aa(w, h, soq)); return lay
+    return aa(w, h, lambda d, S: d.rounded_rectangle((0, 0, w * S - 1, h * S - 1), 34 * S, fill=(255, 255, 255, 255))).getchannel("A")
+
+def reflexo_placa(img, q, forca):
+    """Faixa de brilho diagonal que atravessa o vidro da vinheta (q de 0 a 1)."""
+    w, h = PLACA[2] - PLACA[0], PLACA[3] - PLACA[1]; x = lerp(-140, w + 140, q)
+    lay = aa(w, h, lambda d, S: d.polygon([((x - 30) * S, 0), ((x + 40) * S, 0), ((x - 20) * S, h * S), ((x - 90) * S, h * S)],
+                                          fill=(255, 255, 255, int(70 * forca))), 1).filter(ImageFilter.GaussianBlur(6))
+    lay.putalpha(ImageChops.multiply(lay.getchannel("A"), mascara_placa())); img.alpha_composite(lay, (PLACA[0], PLACA[1]))
 
 def placa(img, t):
-    """Placa fixa no alto durante o programa. Nasce em T.t_voa (o título grande voa do telão até ela)."""
+    """Vinheta fixa no alto durante o programa. Nasce em T.t_voa (o título grande voa do telão até ela)."""
     if t >= T.t_cta: return
-    p = prog(t, T.t_voa + 0.18, 0.3)
+    t0 = T.t_voa + 0.18 if T.g == "G1" else 0.0
+    p = prog(t, t0, 0.35) if T.g == "G1" else 1.0
     if p <= 0: return
-    k = 0.86 + 0.14 * mola(p); a = clamp(p * 3)
-    cy = (PLACA[1] + PLACA[3]) / 2
-    cola_centro(img, placa_base(), CX, cy, a, k, sombra=(16, 0.5, 8))
-    tl = titulo_placa(); assert tl.width <= mm.TX1 - mm.TX0 - 20
-    cola_centro(img, tl, CX, cy, a, k)
-    if 0 <= t - T.t_voa - 0.18 < 0.5:                                               # brilho que passa pela placa
-        q = (t - T.t_voa - 0.18) / 0.5; mm.brilho(img, lerp(PLACA[0], PLACA[2], q), cy, 120, BRANCO, 0.5 * math.sin(q * math.pi))
-    acende(img, LAMP_PLACA, [f * a for f in lamp_forcas(t + 0.15, len(LAMP_PLACA), 2, 6.0)], 14)
-
+    k = 0.9 + 0.1 * mola(p); a = clamp(p * 3)
+    cy = (PLACA[1] + PLACA[3]) / 2; base, pad = placa_base()
+    halo = 0.85 + 0.15 * math.sin(t * 1.9)                                          # o halo azul respira devagar
+    cola_centro(img, base, CX, cy, a * halo, k)
+    tl = titulo_placa(); assert tl.width <= PLACA[2] - PLACA[0] - 40 and tl.height <= PLACA[3] - PLACA[1] - 16
+    cola_centro(img, tl, CX, cy + 1, a, k)
+    # reflexo que passa: logo que a vinheta nasce e depois a cada 4,5 s
+    for c0 in [t0 + 0.1] + [t0 + 4.5 * i for i in range(1, 9)]:
+        if 0 <= t - c0 < 0.8 and p >= 1: reflexo_placa(img, ease_io((t - c0) / 0.8), math.sin((t - c0) / 0.8 * math.pi))
+        elif 0 <= t - c0 < 0.8: reflexo_placa(img, ease_io((t - c0) / 0.8), a * math.sin((t - c0) / 0.8 * math.pi))
 
 # ---------- luz em movimento (1/4 da resolução, somada por cima) ----------
 QW, QH = W // 4, H // 4
@@ -310,8 +399,7 @@ def _mascaras_luz():
     def rgb(v):
         l = Image.fromarray((np.repeat(v[:, None], QW, 1) * 255).astype(np.uint8), "L"); return Image.merge("RGB", (l, l, l))
     m = Image.new("L", (QW, QH), 255); d = ImageDraw.Draw(m)
-    d.rectangle((TE[0] / 4, TE[1] / 4, TE[2] / 4, TE[3] / 4), fill=56); d.rectangle((PLACA[0] / 4, PLACA[1] / 4, PLACA[2] / 4, PLACA[3] / 4), fill=70)
-    d.rectangle((PAINEL[0] / 4, PAINEL[1] / 4, PAINEL[2] / 4, PAINEL[3] / 4), fill=110)
+    d.rectangle(tuple(v / 4 for v in TEQ), fill=56); d.rectangle((PLACA[0] / 4, PLACA[1] / 4, PLACA[2] / 4, PLACA[3] / 4), fill=60)
     m = m.filter(ImageFilter.GaussianBlur(2))
     return rgb(topo), rgb(base), Image.merge("RGB", (m, m, m))
 
@@ -341,9 +429,9 @@ def luzes(img, t, forca=1.0):
         f = liga(t, i)
         if f > 0: _feixe(d, x, 206, a, 1750, 0.085, QUENTE, int((74 if i not in (2, 3) else 52) * forca * f))
     base = Image.new("RGB", (QW, QH), (0, 0, 0)); d = ImageDraw.Draw(base, "RGBA")
-    for i, (x, s) in enumerate(((30, 1), (1050, -1))):
+    for i, (x, s) in enumerate(((76, 1), (1004, -1))):                             # luz de chão (fachos azuis subindo)
         a = math.pi - s * (0.50 + 0.26 * math.sin(t * 0.9 + i * 2.4))
-        _feixe(d, x, 1500, a, 1500, 0.07, AZUL_CLARO, int(66 * forca * liga(t, 2 + i)))
+        _feixe(d, x, PISO - 40, a, 1500, 0.07, AZUL_CLARO, int(66 * forca * liga(t, 2 + i)))
     m_topo, m_base, m_telao = _mascaras_luz()
     luz = ImageChops.add(ImageChops.multiply(topo, m_topo), ImageChops.multiply(base, m_base))
     luz = ImageChops.multiply(luz.filter(ImageFilter.GaussianBlur(2.2)), m_telao).resize((W, H), Image.BICUBIC)
@@ -384,66 +472,99 @@ def poe_plateia(img, t, palmas=0.0, afunda=0.0):
 
 
 # =====================================================================================================================
-# APRESENTADOR: capacete com viseira escura fechada (sem rosto), luvas, manga comprida, paletó azul da marca, microfone.
-# Desenhado por quadro a partir de uma pose (ângulos dos braços, forma das mãos, cabeça, pulo), em 2× e reduzido.
+# APRESENTADOR: capacete com viseira escura fechada (sem rosto), luvas, manga comprida, jaqueta azul com o logo MinhaMoto
+# no peito, tênis, microfone. Desenhado por quadro a partir de uma pose, em 2× e reduzido; depois leva luz de recorte
+# (fria à esquerda, quente à direita), sombra lateral, sombra no chão e reflexo no piso.
 # Ângulos dos braços: 0 = pendurado pra baixo; 90 = horizontal pra fora; 180 = pra cima (cada braço pro seu lado da tela).
 # =====================================================================================================================
-CASCO, CASCO_SOMBRA, VISOR = (238, 243, 250), (186, 202, 228), (6, 10, 24)
-CALCA, SAPATO, LUVA, LUVA_LUZ = (12, 32, 72), (16, 18, 26), (30, 34, 46), (84, 92, 114)
-L1, L2, GROSS, OMB_X, OMB_Y, CAB_Y = 62, 58, 30, 50, -254, -318
-AP_LW, AP_LH, AP_OX, AP_OY = 400, 560, 200, 520          # camada (1×) e origem (pés) dentro dela
+CASCO, CASCO_SOMBRA = (242, 246, 252), (176, 192, 220)
+CALCA, CALCA_LUZ, SAPATO = (20, 42, 90), (64, 100, 168), (22, 24, 34)
+LUVA, LUVA_LUZ = (38, 42, 56), (104, 114, 140)
+JAQ, JAQ_SOMBRA, JAQ_LUZ = AZUL, AZUL_ESC, (120, 182, 255)
+HIP_Y, SH_Y, OMB_X, CAB_Y = -152, -286, 62, -352
+L1, L2, GROSS = 64, 60, 32
+AP_LW, AP_LH, AP_OX, AP_OY = 540, 620, 270, 580          # camada (1×) e origem (pés) dentro dela
 
 @functools.lru_cache(maxsize=1)
 def capacete():
-    """Capacete fechado: casco claro com faixa azul, viseira escura com reflexo (nenhum rosto). Camada 2×."""
-    S = 2; w, h = 140, 146; lay = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    casco = (6 * S, 4 * S, (w - 6) * S, (h - 4) * S)
+    """Capacete fechado: casco claro com sombra, faixa azul, viseira escura em degradê (nenhum rosto). Camada 2× + máscara da viseira."""
+    S = 2; w, h = 128, 134; lay = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0))
+    casco = (5 * S, 4 * S, (w - 5) * S, (h - 3) * S)
     m = Image.new("L", lay.size, 0); ImageDraw.Draw(m).ellipse(casco, fill=255)
     pint = Image.new("RGBA", lay.size, (0, 0, 0, 0)); dp = ImageDraw.Draw(pint)
     dp.ellipse(casco, fill=CASCO + (255,))
-    dp.ellipse((-20 * S, 70 * S, (w + 20) * S, (h + 70) * S), fill=CASCO_SOMBRA + (255,))          # sombra embaixo
-    dp.ellipse((-10 * S, 88 * S, (w + 10) * S, (h + 90) * S), fill=CASCO + (255,))
-    dp.rectangle((60 * S, 0, 80 * S, 60 * S), fill=AZUL + (255,))                                  # faixa azul
-    dp.rectangle((54 * S, 0, 57 * S, 60 * S), fill=AZUL_CLARO + (255,)); dp.rectangle((83 * S, 0, 86 * S, 60 * S), fill=AZUL_CLARO + (255,))
+    dp.ellipse((50 * S, 6 * S, (w + 60) * S, (h + 40) * S), fill=CASCO_SOMBRA + (255,))            # lado na sombra
+    dp.ellipse((42 * S, 0, (w + 40) * S, (h - 10) * S), fill=CASCO + (255,))
+    dp.ellipse((-30 * S, 96 * S, (w + 30) * S, (h + 80) * S), fill=CASCO_SOMBRA + (255,))          # queixo
+    dp.rectangle((57 * S, 0, 71 * S, 54 * S), fill=AZUL + (255,))                                  # faixa azul
+    dp.rectangle((51 * S, 0, 54 * S, 54 * S), fill=AZUL_CLARO + (255,)); dp.rectangle((74 * S, 0, 77 * S, 54 * S), fill=AZUL_CLARO + (255,))
+    dp.ellipse((20 * S, 14 * S, 46 * S, 30 * S), fill=(255, 255, 255, 255))                        # brilho do casco
     pint.putalpha(ImageChops.multiply(pint.getchannel("A"), m)); lay.alpha_composite(pint)
-    d.ellipse(casco, outline=CONT + (255,), width=3 * S)
-    vis = (14 * S, 50 * S, (w - 14) * S, 94 * S)
-    d.rounded_rectangle(vis, 21 * S, fill=VISOR + (255,), outline=CONT + (255,), width=3 * S)
+    d = ImageDraw.Draw(lay); d.ellipse(casco, outline=CONT + (255,), width=3 * S)
+    vis = (12 * S, 50 * S, (w - 12) * S, 96 * S)
+    d.rounded_rectangle(vis, 22 * S, fill=CONT + (255,))
+    mv = Image.new("L", lay.size, 0); ImageDraw.Draw(mv).rounded_rectangle((15 * S, 53 * S, (w - 15) * S, 93 * S), 19 * S, fill=255)
+    gy = np.linspace(0, 1, h * S)[:, None, None]
+    grad = (np.array([28, 44, 84.]) * (1 - gy) + np.array([4, 6, 16.]) * gy).repeat(w * S, axis=1)
+    gimg = Image.fromarray(grad.astype(np.uint8), "RGB").convert("RGBA"); gimg.putalpha(mv); lay.alpha_composite(gimg)
     gl = Image.new("RGBA", lay.size, (0, 0, 0, 0)); dg = ImageDraw.Draw(gl)
-    dg.polygon([(32 * S, 54 * S), (58 * S, 54 * S), (42 * S, 90 * S), (18 * S, 90 * S)], fill=(255, 255, 255, 62))
-    dg.polygon([(64 * S, 54 * S), (72 * S, 54 * S), (56 * S, 90 * S), (48 * S, 90 * S)], fill=(255, 255, 255, 30))
-    dg.line((30 * S, 86 * S, 110 * S, 86 * S), fill=AZUL_CLARO + (130,), width=2 * S)
-    mv = Image.new("L", lay.size, 0); ImageDraw.Draw(mv).rounded_rectangle((17 * S, 53 * S, (w - 17) * S, 91 * S), 18 * S, fill=255)
+    dg.polygon([(28 * S, 55 * S), (52 * S, 55 * S), (38 * S, 92 * S), (16 * S, 92 * S)], fill=(255, 255, 255, 54))
+    dg.line((26 * S, 88 * S, 104 * S, 88 * S), fill=AZUL_CLARO + (150,), width=2 * S)
     gl.putalpha(ImageChops.multiply(gl.getchannel("A"), mv)); lay.alpha_composite(gl)
+    d.rounded_rectangle((12 * S, 50 * S, (w - 12) * S, 96 * S), 22 * S, outline=CONT + (255,), width=3 * S)
     for i in range(3):                                                                              # respiro do queixo
-        x = 58 + i * 12; d.rounded_rectangle((x * S, 110 * S, (x + 6) * S, 124 * S), 3 * S, fill=(120, 132, 156, 255))
+        x = 54 + i * 8; d.rounded_rectangle((x * S, 108 * S, (x + 4) * S, 120 * S), 2 * S, fill=(120, 134, 160, 255))
+    return lay, mv
+
+def capacete_vivo(t):
+    """Capacete + reflexo dos refletores correndo pela viseira."""
+    base, mv = capacete(); lay = base.copy(); S = 2
+    q = (t * 0.45) % 1.0; x = lerp(-10, 140, q)
+    gl = Image.new("RGBA", lay.size, (0, 0, 0, 0)); dg = ImageDraw.Draw(gl)
+    dg.polygon([(x * S, 53 * S), ((x + 9) * S, 53 * S), ((x - 6) * S, 93 * S), ((x - 15) * S, 93 * S)], fill=(255, 255, 255, 70))
+    for k, (dx, dy) in enumerate(((84, 64), (96, 68))):                                            # dois pontinhos de luz quente
+        f = 0.6 + 0.4 * math.sin(t * 3 + k)
+        dg.ellipse(((dx - 3) * S, (dy - 2) * S, (dx + 3) * S, (dy + 2) * S), fill=QUENTE + (int(200 * f),))
+    gl.putalpha(ImageChops.multiply(gl.getchannel("A"), mv)); lay.alpha_composite(gl)
     return lay
 
 @functools.lru_cache(maxsize=1)
-def logo_peito(): return simbolo(26)
+def logo_peito(): return simbolo(66)
 
 def _mao(d, S, P, wr, u, ts, forma, esc):
-    """Luva no pulso wr, dedos em leque na direção u (separados, pra contagem ler). ts = lado do polegar (+1/-1)."""
+    """Luva no pulso wr, dedos na direção u. ts = lado do polegar (+1/-1).
+    Os dedos nascem lado a lado (indicador junto do polegar, na borda da mão): com um dedo só esticado ele fica na borda,
+    com o polegar aparecendo — lê como "1"/apontar, nunca como dedo do meio. Dedos dobrados viram nós visíveis."""
     v = (-u[1], u[0])
     def Q(a, b): return (wr[0] + (u[0] * a + v[0] * b) * esc, wr[1] + (u[1] * a + v[1] * b) * esc)
     def rot(f):
         c, s_ = math.cos(math.radians(f)), math.sin(math.radians(f)); return (u[0] * c + v[0] * s_, u[1] * c + v[1] * s_)
-    c0 = Q(15, 0); pecas = [("c", c0, 16)]
-    leque = (ts * 21, ts * 7, -ts * 7, -ts * 21); comp = (24, 26, 24, 19)
+    pecas = [("c", Q(15, 0), 16)]
+    lado = (ts * 9.5, ts * 3.2, -ts * 3.2, -ts * 9.5); leque = (ts * 12, ts * 4, -ts * 4, -ts * 12); comp = (25, 27, 25, 20)
     ext = dict(aberta=(1, 1, 1, 1), relax=(1, 1, 1, 1), aponta=(1, 0, 0, 0), n1=(1, 0, 0, 0), n2=(1, 1, 0, 0), n3=(1, 1, 1, 0),
                pinca=(1, 0, 0, 0)).get(forma, (0, 0, 0, 0))
-    abre = 1.5 if forma == "aberta" else (0.45 if forma == "relax" else 1.0)
-    for f, cp, e in zip(leque, comp, ext):
-        if forma == "aponta" and e: f, cp = 0, 30
-        if forma == "pinca" and e: f = ts * 35
-        dv = rot(f * abre); b0 = (c0[0] + dv[0] * 11 * esc, c0[1] + dv[1] * 11 * esc)
-        L = (cp if e else 6) * esc
-        pecas.append(("l", b0, (b0[0] + dv[0] * L, b0[1] + dv[1] * L), 8.5))
-    if forma in ("aberta", "pinca"):
-        dv = rot(ts * (62 if forma == "aberta" else 60)); b0 = Q(9, ts * 11); L = 19 * esc
+    abre = 1.9 if forma == "aberta" else (0.5 if forma == "relax" else 1.0)
+    for i, (b, f, cp, e) in enumerate(zip(lado, leque, comp, ext)):
+        if forma in ("aponta", "n1") and e: f, cp = ts * 3, 31
+        b0 = Q(25, b)
+        if forma == "pinca" and e:                                                  # indicador em gancho, ponta quase no polegar
+            m1, m2 = Q(41, ts * 11), Q(47, ts * 23)
+            pecas += [("l", b0, m1, 8.6), ("l", m1, m2, 8.2)]
+        elif e:
+            dv = rot(f * abre); L = cp * esc
+            pecas.append(("l", b0, (b0[0] + dv[0] * L, b0[1] + dv[1] * L), 8.6))
+        else:
+            pecas.append(("c", Q(27, b * 0.95), 5.6))                                   # nó do dedo dobrado
+    if forma == "pinca":                                                                # polegar subindo até quase tocar (o "quase")
+        pecas.append(("l", Q(11, ts * 14), Q(26, ts * 26), 9)); pecas.append(("l", Q(26, ts * 26), Q(37, ts * 28), 8.6))
+    elif forma in ("aberta", "relax"):
+        dv = rot(ts * (62 if forma == "aberta" else 40)); b0 = Q(10, ts * 12); L = 19 * esc
         pecas.append(("l", b0, (b0[0] + dv[0] * L, b0[1] + dv[1] * L), 9))
-    else: pecas.append(("l", Q(10, ts * 12), Q(19, ts * 3), 9))
-    for passo, cor, extra in ((0, CONT, 2.4), (1, LUVA, 0)):
+    elif forma == "aponta":                                                             # polegar curto pro lado (na contagem ele fica dobrado)
+        dv = rot(ts * 30); b0 = Q(12, ts * 12); L = 8 * esc
+        pecas.append(("l", b0, (b0[0] + dv[0] * L, b0[1] + dv[1] * L), 9))
+    else: pecas.append(("l", Q(10, ts * 12), Q(21, ts * 5), 9))
+    for passo, cor, extra in ((0, CONT, 2.6), (1, LUVA, 0)):
         for p in pecas:
             if p[0] == "c":
                 (x, y), r = p[1], (p[2] * esc + extra)
@@ -452,153 +573,219 @@ def _mao(d, S, P, wr, u, ts, forma, esc):
                 (x0, y0), (x1, y1), w_ = p[1], p[2], p[3] * esc + 2 * extra
                 d.line((x0 * S, y0 * S, x1 * S, y1 * S), fill=cor + (255,), width=max(1, int(w_ * S)))
                 for (x, y) in ((x0, y0), (x1, y1)): d.ellipse(((x - w_ / 2) * S, (y - w_ / 2) * S, (x + w_ / 2) * S, (y + w_ / 2) * S), fill=cor + (255,))
-    (x, y) = Q(12, -ts * 5); d.arc(((x - 8 * esc) * S, (y - 8 * esc) * S, (x + 8 * esc) * S, (y + 8 * esc) * S), 200, 320, fill=LUVA_LUZ + (255,), width=2 * S)
+    for p in pecas[1:]:                                                             # luz nos dedos (legível no escuro)
+        if p[0] == "c":
+            (x, y), r = p[1], p[2] * esc
+            d.arc(((x - r * 0.7) * S, (y - r * 0.7) * S, (x + r * 0.7) * S, (y + r * 0.7) * S), 200, 300, fill=LUVA_LUZ + (255,), width=max(1, int(1.2 * esc * S)))
+            continue
+        (x0, y0), (x1, y1) = p[1], p[2]; ln = math.hypot(x1 - x0, y1 - y0)
+        if ln > 9 * esc:
+            nx, ny = -(y1 - y0) / ln, (x1 - x0) / ln; o = 2.2 * esc * (1 if nx < 0 else -1)
+            d.line(((x0 + nx * o) * S, (y0 + ny * o) * S, (x1 + nx * o) * S, (y1 + ny * o) * S), fill=LUVA_LUZ + (255,), width=max(1, int(1.6 * esc * S)))
 
 def _microfone(d, S, centro, ang, esc=1.0):
     m = (math.sin(math.radians(ang)), -math.cos(math.radians(ang)))
     def at(k): return (centro[0] + m[0] * k * esc, centro[1] + m[1] * k * esc)
-    a, b = at(-12), at(28)
-    for cor, w_ in ((CONT, 15), ((48, 52, 64), 10)): d.line((a[0] * S, a[1] * S, b[0] * S, b[1] * S), fill=cor + (255,), width=int(w_ * esc * S))
-    c0, c1 = at(22), at(30)
+    a, b = at(-14), at(26)
+    for cor, w_ in ((CONT, 16), ((30, 32, 40), 11)): d.line((a[0] * S, a[1] * S, b[0] * S, b[1] * S), fill=cor + (255,), width=int(w_ * esc * S))
+    nx, ny = -m[1], m[0]; a2, b2 = (a[0] - nx * 2.5 * esc, a[1] - ny * 2.5 * esc), (b[0] - nx * 2.5 * esc, b[1] - ny * 2.5 * esc)
+    d.line((a2[0] * S, a2[1] * S, b2[0] * S, b2[1] * S), fill=(96, 102, 120, 255), width=max(1, int(2 * esc * S)))     # brilho do cabo
+    c0, c1 = at(16), at(22)
     for cor, w_ in ((CONT, 19), (AZUL, 14)): d.line((c0[0] * S, c0[1] * S, c1[0] * S, c1[1] * S), fill=cor + (255,), width=int(w_ * esc * S))
-    return at(41)
+    c0, c1 = at(26), at(31)
+    for cor, w_ in ((CONT, 21), ((196, 204, 220), 16)): d.line((c0[0] * S, c0[1] * S, c1[0] * S, c1[1] * S), fill=cor + (255,), width=int(w_ * esc * S))
+    return at(43)
 
 def _bola_mic(d, S, c, esc=1.0):
     r = 14 * esc; x, y = c
     d.ellipse(((x - r - 2.5) * S, (y - r - 2.5) * S, (x + r + 2.5) * S, (y + r + 2.5) * S), fill=CONT + (255,))
-    d.ellipse(((x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S), fill=(156, 164, 180, 255))
+    d.ellipse(((x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S), fill=(146, 154, 172, 255))
+    d.ellipse(((x - r * 0.85) * S, (y - r * 0.95) * S, (x + r * 0.7) * S, (y + r * 0.6) * S), fill=(176, 184, 200, 255))
     for k in (-0.5, 0, 0.5):
-        d.line(((x - r * 0.9) * S, (y + k * r) * S, (x + r * 0.9) * S, (y + k * r) * S), fill=(108, 116, 134, 255), width=S)
-        d.line(((x + k * r) * S, (y - r * 0.9) * S, (x + k * r) * S, (y + r * 0.9) * S), fill=(108, 116, 134, 255), width=S)
-    d.ellipse(((x - r * 0.55) * S, (y - r * 0.7) * S, (x - r * 0.1) * S, (y - r * 0.25) * S), fill=(230, 236, 246, 255))
+        d.line(((x - r * 0.9) * S, (y + k * r) * S, (x + r * 0.9) * S, (y + k * r) * S), fill=(104, 112, 132, 255), width=S)
+        d.line(((x + k * r) * S, (y - r * 0.9) * S, (x + k * r) * S, (y + r * 0.9) * S), fill=(104, 112, 132, 255), width=S)
+    d.ellipse(((x - r * 0.6) * S, (y - r * 0.72) * S, (x - r * 0.12) * S, (y - r * 0.3) * S), fill=(240, 244, 252, 255))
 
-def desenha_apresentador(p):
+@functools.lru_cache(maxsize=1)
+def _luz_lateral():
+    """Fator de sombra (luz principal vinda da esquerda) e deslocamentos das luzes de recorte, na camada 2×."""
+    S = 2; xs = (np.arange(AP_LW * S) - AP_OX * S) / S
+    f = 1 - 0.30 * np.clip((xs + 6) / 90.0, 0, 1) ** 1.3
+    return f.astype(np.float32)[None, :, None]
+
+def _recorte(lay):
+    """Luz de recorte dos refletores: borda fria à esquerda/em cima, quente à direita; o lado direito do corpo fica na sombra."""
+    arr = np.asarray(lay).astype(np.float32); A = arr[..., 3] / 255.0
+    rgb = arr[..., :3] * _luz_lateral()
+    fria = A * (1 - np.roll(np.roll(A, 9, axis=1), 6, axis=0))
+    quente = A * (1 - np.roll(np.roll(A, -8, axis=1), 5, axis=0))
+    rgb += (np.array([186, 226, 255], np.float32) - rgb) * (fria * 0.9)[..., None]
+    rgb += (np.array(QUENTE, np.float32) - rgb) * (quente * 0.6)[..., None]
+    arr[..., :3] = rgb.clip(0, 255); return Image.fromarray(arr.astype(np.uint8), "RGBA")
+
+def desenha_apresentador(p, t=0.0):
     """Camada RGBA (AP_LW×AP_LH, pés em AP_OX/AP_OY) da pose p."""
     S = 2; lay = Image.new("RGBA", (AP_LW * S, AP_LH * S), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    oy = -p["pula"]; resp = p.get("resp", 0.0); ag = p.get("agacha", 0.0)
+    oy = -p["pula"]; resp = p.get("resp", 0.0); ag = p.get("agacha", 0.0) * 16
     def P(x, y): return (AP_OX + x, AP_OY + y + oy)
     def pp(pts): return [(P(x, y)[0] * S, P(x, y)[1] * S) for x, y in pts]
-    def lin(a, b, w_, cor, out=True):
+    def lin(a, b, w_, cor, out=True, luz=None):
         (x0, y0), (x1, y1) = P(*a), P(*b)
         for c, ww in (((CONT, w_ + 6),) if out else ()) + ((cor, w_),):
             d.line((x0 * S, y0 * S, x1 * S, y1 * S), fill=c + (255,), width=int(ww * S))
             for (x, y) in ((x0, y0), (x1, y1)): d.ellipse(((x - ww / 2) * S, (y - ww / 2) * S, (x + ww / 2) * S, (y + ww / 2) * S), fill=c + (255,))
-    # pernas e sapatos
-    yq = -150 + ag * 16; fx = 21 + 16 * p.get("abre", 0.0)
+        if luz:                                                                     # fio de luz no lado de cima/esquerda
+            ln = math.hypot(x1 - x0, y1 - y0) or 1; nx, ny = -(y1 - y0) / ln, (x1 - x0) / ln
+            if nx + ny > 0: nx, ny = -nx, -ny
+            o = w_ * 0.28; k0, k1 = 0.12, 0.88
+            d.line(((x0 + (x1 - x0) * k0 + nx * o) * S, (y0 + (y1 - y0) * k0 + ny * o) * S,
+                    (x0 + (x1 - x0) * k1 + nx * o) * S, (y0 + (y1 - y0) * k1 + ny * o) * S), fill=luz + (255,), width=int(w_ * 0.18 * S))
+    # pernas e tênis
+    yq = HIP_Y + ag; fx = 27 + 18 * p.get("abre", 0.0)
     for s in (-1, 1):
-        lin((s * 20, yq), (s * fx, -20), 36, CALCA)
-        (x, y) = P(s * (fx + 7), -10)
-        d.ellipse(((x - 27) * S, (y - 13) * S, (x + 27) * S, (y + 13) * S), fill=CONT + (255,))
-        d.ellipse(((x - 24) * S, (y - 10) * S, (x + 24) * S, (y + 10) * S), fill=SAPATO + (255,))
-        d.line(((x - 20) * S, (y + 6) * S, (x + 20) * S, (y + 6) * S), fill=(120, 130, 150, 255), width=2 * S)
-    # tronco (paletó azul, lapela escura, camisa branca, gravata-borboleta limão, logo MM no peito)
-    by = -resp + ag * 16
-    tronco = [(-60, -248 + by), (-52, -258 + by), (52, -258 + by), (60, -248 + by), (47, -150 + ag * 16), (-47, -150 + ag * 16)]
-    d.polygon(pp(tronco), fill=AZUL + (255,))
-    d.polygon(pp([(26, -258 + by), (52, -258 + by), (60, -248 + by), (47, -150 + ag * 16), (24, -150 + ag * 16)]), fill=AZUL_ESC + (255,))
-    for s in (-1, 1): d.polygon(pp([(s * 20, -258 + by), (s * 3, -196 + by), (s * 33, -244 + by)]), fill=NAVY2 + (255,))
-    d.polygon(pp([(-15, -258 + by), (15, -258 + by), (0, -204 + by)]), fill=(240, 244, 250, 255))
-    d.polygon(pp([(-18, -258 + by), (-18, -240 + by), (0, -249 + by)]), fill=LIMAO + (255,))
-    d.polygon(pp([(18, -258 + by), (18, -240 + by), (0, -249 + by)]), fill=LIMAO + (255,))
-    (x, y) = P(0, -249 + by); d.ellipse(((x - 4.5) * S, (y - 4.5) * S, (x + 4.5) * S, (y + 4.5) * S), fill=(150, 196, 0, 255))
-    for yb in (-184, -166):
-        (x, y) = P(0, yb + by); d.ellipse(((x - 3.5) * S, (y - 3.5) * S, (x + 3.5) * S, (y + 3.5) * S), fill=NAVY + (255,))
-    d.rectangle(tuple(pp([(-47, -158 + ag * 16), (47, -149 + ag * 16)])[0] + pp([(47, -149 + ag * 16)])[0]), fill=NAVY + (255,))
+        lin((s * 25, yq), (s * (fx - 1), -24), 44, CALCA, luz=CALCA_LUZ if s < 0 else None)
+        (kx, ky) = P(s * (fx + 24) / 2, (yq - 24) / 2 + 6)                           # vinco do joelho
+        d.arc(((kx - 9) * S, (ky - 4) * S, (kx + 9) * S, (ky + 4) * S), 200, 340, fill=(8, 22, 54, 255), width=2 * S)
+        (x, y) = P(s * (fx + 6), -11)
+        x += s * 4
+        d.rounded_rectangle(((x - 33) * S, (y - 15) * S, (x + 33) * S, (y + 12) * S), 13 * S, fill=CONT + (255,))
+        d.rounded_rectangle(((x - 30) * S, (y - 12) * S, (x + 30) * S, (y + 7) * S), 11 * S, fill=SAPATO + (255,))
+        d.rounded_rectangle(((x - 31) * S, (y + 4) * S, (x + 31) * S, (y + 10) * S), 3 * S, fill=(214, 222, 236, 255))
+        d.line(((x - 8 * s - 6) * S, (y - 6) * S, (x - 8 * s + 6) * S, (y - 6) * S), fill=AZUL_CLARO + (255,), width=2 * S)
+    # tronco: jaqueta azul (gola canelada com fio limão, barra escura, costuras), logo MinhaMoto grande no peito
+    by = -resp + ag
+    tronco = [(-55, HIP_Y + ag), (-58, -214 + by), (-66, -262 + by), (-60, -289 + by), (-34, -303 + by), (34, -303 + by),
+              (60, -289 + by), (66, -262 + by), (58, -214 + by), (55, HIP_Y + ag)]
+    d.polygon(pp(tronco), fill=JAQ + (255,), outline=CONT + (255,), width=3 * S)
+    d.polygon(pp([(-55, HIP_Y + ag), (55, HIP_Y + ag), (57, HIP_Y - 16 + ag), (-57, HIP_Y - 16 + ag)]), fill=JAQ_SOMBRA + (255,))
+    for xr in range(-48, 50, 8):
+        d.line(tuple(pp([(xr, HIP_Y - 14 + ag)])[0] + pp([(xr, HIP_Y - 2 + ag)])[0]), fill=(0, 70, 170, 255), width=S)
+    for s in (-1, 1):
+        d.line(tuple(pp([(s * 30, -300 + by)])[0] + pp([(s * 50, -232 + by)])[0]), fill=(18, 96, 210, 255), width=2 * S)
     d.polygon(pp(tronco), outline=CONT + (255,), width=3 * S)
-    lg = logo_peito(); (x, y) = P(31, -224 + by)
-    lay_lg = lg.resize((lg.width * S, lg.height * S), Image.LANCZOS); lay.alpha_composite(lay_lg, (int((x - lg.width / 2) * S), int((y - lg.height / 2) * S)))
-    (x, y) = P(0, -262 + by); d.ellipse(((x - 31) * S, (y - 10) * S, (x + 31) * S, (y + 10) * S), fill=NAVY + (255,), outline=CONT + (255,), width=2 * S)
+    lg = logo_peito(); (x, y) = P(0, -236 + by)
+    lay.alpha_composite(lg.resize((lg.width * S, lg.height * S), Image.LANCZOS), (int((x - lg.width / 2) * S), int((y - lg.height / 2) * S)))
+    (x, y) = P(0, -301 + by)
+    d.ellipse(((x - 33) * S, (y - 11) * S, (x + 33) * S, (y + 11) * S), fill=NAVY + (255,), outline=CONT + (255,), width=2 * S)
+    d.arc(((x - 29) * S, (y - 8) * S, (x + 29) * S, (y + 8) * S), 10, 170, fill=LIMAO + (255,), width=2 * S)
     # capacete
-    cap = capacete(); g = p.get("cab", 0.0)
+    cap = capacete_vivo(t); g = p.get("cab", 0.0)
     if abs(g) > 0.2: cap = cap.rotate(g, resample=Image.BICUBIC, expand=True)
     (x, y) = P(p.get("cab_dx", 0.0), CAB_Y + by + p.get("aceno_cab", 0.0))
     lay.alpha_composite(cap, (int(x * S - cap.width / 2), int(y * S - cap.height / 2)))
-    # braços (por cima do corpo), mãos e microfone
+    # braços (por cima do corpo): ombro, braço, cotovelo, antebraço, punho com faixa azul clara, luva e microfone
     for lado, sgn, ts in (("e", -1, 1), ("d", 1, -1)):
         t1, t2 = math.radians(p[lado + "1"]), math.radians(p[lado + "2"])
-        sh = (sgn * OMB_X, OMB_Y + by); el = (sh[0] + sgn * math.sin(t1) * L1, sh[1] + math.cos(t1) * L1)
+        sh = (sgn * OMB_X, SH_Y + by); el = (sh[0] + sgn * math.sin(t1) * L1, sh[1] + math.cos(t1) * L1)
         u = (sgn * math.sin(t2), math.cos(t2)); wr = (el[0] + u[0] * L2, el[1] + u[1] * L2)
-        lin(sh, el, GROSS, AZUL); lin(el, wr, GROSS - 2, AZUL)
-        lin((wr[0] - u[0] * 9, wr[1] - u[1] * 9), (wr[0] - u[0] * 3, wr[1] - u[1] * 3), GROSS, AZUL_ESC, out=False)
-        forma = p["m" + lado]; esc = p.get("esc_" + lado, 1.0) * (1.2 if forma == "mic" else 1.42); wrp = P(*wr)
+        lin(sh, el, GROSS + 2, JAQ, luz=JAQ_LUZ); lin(el, wr, GROSS - 2, JAQ, luz=JAQ_LUZ)
+        lin((wr[0] - u[0] * 12, wr[1] - u[1] * 12), (wr[0] - u[0] * 2, wr[1] - u[1] * 2), GROSS, JAQ_SOMBRA, out=False)
+        a0, a1 = (wr[0] - u[0] * 9, wr[1] - u[1] * 9), (wr[0] - u[0] * 6, wr[1] - u[1] * 6)
+        vx, vy = -u[1], u[0]; (xa, ya), (xb, yb) = P(a0[0] + vx * 13, a0[1] + vy * 13), P(a0[0] - vx * 13, a0[1] - vy * 13)
+        d.line((xa * S, ya * S, xb * S, yb * S), fill=AZUL_CLARO + (255,), width=3 * S)
+        forma = p["m" + lado]; esc = p.get("esc_" + lado, 1.0) * (1.25 if forma == "mic" else 1.5); wrp = P(*wr)
         if forma == "mic":
             centro = (wrp[0] + u[0] * 14 * esc, wrp[1] + u[1] * 14 * esc)
             bola = _microfone(d, S, centro, p.get("mic_ang", 0.0))
             _mao(d, S, P, wrp, u, ts, "mic", esc); _bola_mic(d, S, bola)
         else:
             _mao(d, S, P, wrp, u, ts, forma, esc)
-    return lay.resize((AP_LW, AP_LH), Image.LANCZOS)
+    return _recorte(lay).resize((AP_LW, AP_LH), Image.LANCZOS)
 
 # --- poses (cada uma é função do tempo local u desde o seu início) ---
-BASE = dict(e1=16, e2=8, me="relax", d1=12, d2=-125, md="mic", mic_ang=-6, cab=0.0, cab_dx=0.0, pula=0.0, abre=0.0, agacha=0.0,
+BASE = dict(e1=14, e2=6, me="relax", d1=14, d2=-128, md="mic", mic_ang=-6, cab=0.0, cab_dx=0.0, pula=0.0, abre=0.0, agacha=0.0,
             esc_e=1.0, esc_d=1.0, aceno_cab=0.0)
 
 def _pose(nome, u, kw):
     p = dict(BASE)
-    if nome == "acena":    p.update(e1=138, e2=162 + 22 * math.sin(u * 11), me="aberta", cab=-6)
-    elif nome == "apresenta": p.update(e1=112, e2=124, me="aberta", cab=-4)
-    elif nome == "fala":   p.update(e1=46 + 8 * math.sin(u * 3.2), e2=104 + 10 * math.sin(u * 3.2 + 1), me="aberta")
-    elif nome == "aponta": a = kw.get("ang", 140); p.update(e1=a - 8, e2=a + 4, me="aponta", cab=-5)
-    elif nome == "pensa":  p.update(e1=34, e2=-148, me="punho", cab=9)
-    elif nome == "pausa":  p.update(e1=64, e2=156, me="aberta", cab=-4)
-    elif nome == "conta":  p.update(e1=128, e2=172, me=kw["mao"], cab=-6, esc_e=1.12 + 0.35 * (1 - ease(clamp(u / 0.25))))
-    elif nome == "nao":    p.update(e1=58, e2=160 + 18 * math.sin(u * 15), me="aponta", cab_dx=7 * math.sin(u * 13), cab=7 * math.sin(u * 13))
-    elif nome == "quase":  p.update(e1=80, e2=146 + 7 * math.sin(u * 8), me="pinca", cab=11, esc_e=1.15)
+    if nome == "acena":    p.update(e1=130, e2=164 + 20 * math.sin(u * 10), me="aberta", cab=-6, esc_e=1.1)
+    elif nome == "apresenta": p.update(e1=104, e2=118, me="aberta", cab=-4, esc_e=1.1)
+    elif nome == "fala":   p.update(e1=44 + 8 * math.sin(u * 3.2), e2=100 + 10 * math.sin(u * 3.2 + 1), me="aberta")
+    elif nome == "aponta": a = kw.get("ang", 140); p.update(e1=a - 8, e2=a + 4, me="aponta", cab=-6, esc_e=1.12)
+    elif nome == "pensa":  p.update(e1=34, e2=-150, me="punho", cab=10, cab_dx=-3)
+    elif nome == "pausa":  p.update(e1=66, e2=158, me="aberta", cab=-4, esc_e=1.15)
+    elif nome == "conta":  p.update(e1=100, e2=172, me=kw["mao"], cab=-7, esc_e=1.18 + 0.3 * (1 - ease(clamp(u / 0.25))))
+    elif nome == "nao":    p.update(e1=58, e2=160 + 18 * math.sin(u * 15), me="aponta", cab_dx=8 * math.sin(u * 13), cab=8 * math.sin(u * 13), esc_e=1.12)
+    elif nome == "quase":  # "quase!": pinça grande perto do capacete, mão balançando (mais ou menos), corpo inclinado
+        p.update(e1=64, e2=138 + 10 * math.sin(u * 9), me="pinca", cab=13, cab_dx=-6, esc_e=1.32, agacha=0.35)
     elif nome == "comemora":
-        pulos = 30 * abs(math.sin(math.pi * u / 0.5)) if u < 1.0 else 0.0
-        p.update(e1=146 + 6 * math.sin(u * 14), e2=172, me="punho", d1=140 - 6 * math.sin(u * 14), d2=-174, md="mic", mic_ang=-4,
-                 pula=pulos, abre=1.0 if u < 1.0 else 0.4, agacha=0.4 * max(0, math.cos(math.pi * u / 0.5)) if u < 1.0 else 0.0)
-    elif nome == "aponta_cel": p.update(e1=100, e2=110, me="aponta", cab=-8)
+        pulos = 17 * abs(math.sin(math.pi * u / 0.5)) if u < 1.0 else 0.0
+        p.update(e1=144 + 5 * math.sin(u * 14), e2=170, me="punho", d1=138 - 6 * math.sin(u * 14), d2=-174, md="mic", mic_ang=-4,
+                 pula=pulos, abre=1.0 if u < 1.0 else 0.4, agacha=0.5 * max(0, math.cos(math.pi * u / 0.5)) if u < 1.0 else 0.0)
+    elif nome == "aponta_cel": p.update(e1=96, e2=104, me="aponta", cab=-8, esc_e=1.1)
     if nome not in ("comemora",):
         p["d2"] += 3 * math.sin(u * 2.1)                         # microfone vivo
     return p
 
+TRANS = 0.3                                                       # duração da troca de pose (com easing)
 def pose_ap(t):
     ks = T.poses; i = max(0, sum(1 for k in ks if k[0] <= t) - 1)
     t0, nome, kw = ks[i]; cur = _pose(nome, t - t0, kw)
-    if i > 0 and t - t0 < 0.2:
-        tp, np_, kp = ks[i - 1]; prev = _pose(np_, t - tp, kp); k = ease_io((t - t0) / 0.2)
+    if i > 0 and t - t0 < TRANS:
+        tp, np_, kp = ks[i - 1]; prev = _pose(np_, t - tp, kp); k = ease_io(ease_io((t - t0) / TRANS))
         out = {}
         for key, v in cur.items():
             if isinstance(v, str): out[key] = v if k > 0.5 else prev[key]
             else: out[key] = lerp(prev[key], v, k)
         cur = out
-    # vivo: respira, e a cabeça acompanha a fala
-    cur["resp"] = 2 * math.sin(t * 2.6)
+    # vivo: respira, transfere o peso e a cabeça acompanha a fala
+    cur["resp"] = 2.4 * math.sin(t * 2.4)
+    cur["agacha"] = cur.get("agacha", 0.0) + 0.12 * (0.5 + 0.5 * math.sin(t * 2.4 + 1.2))
     falando = any(w["t0"] <= t < w["t1"] for w in T.tp["palavras"])
-    cur["aceno_cab"] = (2.5 * math.sin(t * 19) if falando else 0.0)
+    cur["aceno_cab"] = (2.2 * math.sin(t * 17) if falando else 0.0)
     return cur
+
+def balanco(t):
+    """Balanço contínuo do corpo (peso de um pé pro outro): deslocamento x e inclinação em graus."""
+    return 3.0 * math.sin(t * 1.25), 1.1 * math.sin(t * 1.25 + 0.6)
 
 def ap_estado(t):
     """(x dos pés, alpha, escala) do apresentador; None = fora de cena. No app ele fica nítido sobre o palco desfocado."""
     if t >= T.t_cta: return None
     if T.tp0 - 0.12 <= t < T.k0:
         if t >= T.t_ap_sai + 0.3: return None
-        q = ease_io(prog(t, T.tp0 - 0.12, 0.35)); s = ease_io(prog(t, T.t_ap_sai, 0.3))
+        q = ease_io(prog(t, T.tp0 - 0.12, 0.45)); s = ease_io(prog(t, T.t_ap_sai, 0.3))
         return lerp(AP_X, AP_X_APP, q), 1 - s, 1.0 - 0.15 * s
     if t >= T.k0:
         p = prog(t, T.k0, 0.4); return AP_X, clamp(p * 4), 0.7 + 0.3 * mola(p)
     p = prog(t, 0.0, 0.45) if T.g == "G1" else 1.0
     return AP_X, clamp(p * 4 + 0.6), 0.8 + 0.2 * mola(p)
 
-def apresentador(img, t):
-    e = ap_estado(t)
-    if not e or e[1] <= 0.01: return
-    x, a, k = e; k *= AP_ESC
-    mm.brilho(img, x, AP_Y - 190, 260, AZUL_CLARO, 0.22 * a)                       # luz de acompanhamento
-    ImageDraw.Draw(img, "RGBA").ellipse((x - 110, AP_Y - 16, x + 110, AP_Y + 12), fill=(0, 0, 0, int(90 * a)))
-    lay = desenha_apresentador(pose_ap(t))
-    if abs(k - 1) > 0.003: lay = mm.escala(lay, k)
-    cola(img, lay, x - AP_OX * k, AP_Y - AP_OY * k, a)
-
-def caixa_apresentador(t):
-    """Caixa real (pixels opacos) do apresentador no quadro, pra provar que ele fica inteiro na área."""
+def camada_ap(t):
+    """(camada final, x, y do canto) do apresentador no quadro, ou None."""
     e = ap_estado(t)
     if not e or e[1] <= 0.01: return None
-    x, a, k = e; k *= AP_ESC; b = desenha_apresentador(pose_ap(t)).getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()
-    if not b: return None
-    return (x - AP_OX * k + b[0] * k, AP_Y - AP_OY * k + b[1] * k, x - AP_OX * k + b[2] * k, AP_Y - AP_OY * k + b[3] * k)
+    x, a, k = e; k *= AP_ESC; bx, ang = balanco(t)
+    lay = desenha_apresentador(pose_ap(t), t)
+    if abs(ang) > 0.05: lay = lay.rotate(ang, resample=Image.BICUBIC, center=(AP_OX, AP_OY))
+    if abs(k - 1) > 0.003: lay = mm.escala(lay, k)
+    return lay, x + bx - AP_OX * k, AP_Y - AP_OY * k, a, x + bx
 
+@functools.lru_cache(maxsize=1)
+def _sombra_pes():
+    return aa(300, 60, lambda d, S: d.ellipse((30 * S, 18 * S, 270 * S, 44 * S), fill=(0, 4, 14, 200)), 1).filter(ImageFilter.GaussianBlur(7))
+
+def apresentador(img, t, ja=None):
+    c = ja or camada_ap(t)
+    if not c: return
+    lay, x0, y0, a, xp = c
+    mm.brilho(img, xp, AP_Y - 220, 300, AZUL_CLARO, 0.2 * a)                       # luz de acompanhamento atrás dele
+    cola(img, _sombra_pes(), xp - 150, AP_Y - 32, a)
+    # reflexo no piso polido (invertido, achatado, some pra baixo)
+    rf = lay.transpose(Image.FLIP_TOP_BOTTOM); hh = max(1, int(rf.height * 0.5)); rf = rf.resize((rf.width, hh), Image.BILINEAR)
+    pe = int(AP_Y - y0); topo_rf = max(0, int((rf.height * 2 - pe) * 0.5))
+    rf = rf.crop((0, topo_rf, rf.width, rf.height))
+    fade = np.clip(1 - np.arange(rf.height) / 150.0, 0, 1) ** 1.5 * 0.2 * a
+    al = (np.asarray(rf.getchannel("A"), np.float32) * fade[:, None]).astype(np.uint8); rf.putalpha(Image.fromarray(al))
+    cola(img, rf, x0, AP_Y + 2)
+    cola(img, lay, x0, y0, a)
+
+def mascara_apresentador(t):
+    """Máscara (pixels opacos) e canto do apresentador no quadro, pra provar que ele fica inteiro na área e não cobre texto."""
+    c = camada_ap(t)
+    if not c: return None
+    lay, x0, y0, a, _ = c
+    return lay.getchannel("A").point(lambda v: 255 if v > 40 else 0), x0, y0
 
 # ---------- peças do telão ----------
 @functools.lru_cache(maxsize=None)
@@ -759,7 +946,7 @@ def linha_do_tempo(g):
         T.leg_gancho = _blocos_mao(f0, "Tem 3 segundos.|Sua moto|depende disso.", "gancho G2")
     T.dest_gancho = set(EP["destaque_gancho"].split("|")) if g == "G1" else {"3", "segundos"}
     T.t_sai_gancho = T.q0 - 0.08
-    T.t_od0, T.t_od1 = pt(EP["gat_km"][0], 1) - 0.1, pt(EP["gat_km"][1], 1) + 0.25
+    T.t_od0, T.t_od1 = T.t_sai_gancho + 0.2, pt(EP["gat_km"][1], 1) + 0.25       # o hodômetro já entra girando
     T.t_q, T.t_q2 = pt(EP["gat_pergunta"][0], 1) - 0.06, pt(EP["gat_pergunta"][1], 1) - 0.04
     T.t_op = [pt(EP["gat_opcoes"], 1) + 0.3 * i for i in range(3)]
     T.t_pausa = max(pt(EP["gat_pausa"], 1), T.t_op[2] + 0.15)
@@ -775,13 +962,15 @@ def linha_do_tempo(g):
     T.t_selo = max(pt(EP["gat_selo"], 4) - 0.06, T.t_it[2] + 0.3)
     T.p0, T.p1 = voz.fala_t(tp, 5); T.tp0 = max(pt("MinhaMoto", 5), T.t_it[2] + 2.4)   # celular entra
     ga = EP["gat_app"]
-    T.t_zB = pt(ga["modelo"], 5) - 0.3                                    # celular inteiro (≥ 1,3 s) e depois o zoom
+    def pg(g, f): return pt(g[0], f, g[1]) if isinstance(g, tuple) else pt(g, f)
+    tm = pg(ga["modelo"], 5)
+    T.t_zB = min(tm - 0.3, max(T.tp0 + 1.25, tm - 0.6))                 # celular inteiro (≥ 1,25 s) e depois o zoom
     T.t_ap_sai = T.t_zB - 0.1
-    T.t_seta = max(pt(ga["modelo"], 5), T.t_zB + 0.45)
-    T.t_toque = max(pt(ga["toque"], 5), T.t_seta + 0.45); T.t_troca = T.t_toque + 0.14
-    T.t_anel = max(pt(ga["anel"], 5), T.t_troca + 0.5)
+    T.t_seta = max(tm, T.t_zB + 0.45)
+    T.t_toque = max(pg(ga["toque"], 5), T.t_seta + 0.45); T.t_troca = T.t_toque + 0.14
+    T.t_anel = max(pg(ga["anel"], 5), T.t_troca + 0.5)
     T.k0 = voz.fala_t(tp, 6)[0]                                           # "Comenta a letra…" no telão
-    T.t_cel_sai = T.k0 - 0.05
+    T.t_cel_sai = T.k0 + 0.25                                             # o aviso fica mais tempo pra ler
     T.t_cta = pt(EP["gat_cta"], 6) - 0.1                                  # mm.cta entra em "E baixa o app…"
     T.dur = round(max(tp["dur"], T.t_cta + mm.CTA_DUR + 0.1, voz.fala_t(tp, 6)[1] + 1.0), 2)
     T.leg_app = _blocos_mao([p for p in pal if p["fala"] == 5], EP["legenda_app"], "app")
@@ -789,7 +978,7 @@ def linha_do_tempo(g):
     T.leg_tam = 74                                                        # um corpo só pra todos os blocos
     while max(larg(" ".join(p["w"] for p in b), 800, T.leg_tam) for b in T.leg_gancho + T.leg_app) > mm.TX1 - mm.TX0 - 10: T.leg_tam -= 1
     # apresentador: (início, pose, parâmetros)
-    ang_op = (150, 143, 136)
+    ang_op = (150, 140, 118)                                             # a C (mais baixa) já com o braço baixo: a faixa da pausa entra logo depois
     ps = [(0.0, "acena", {})] if g == "G1" else [(0.0, "pausa", {})]
     if g == "G1":
         ps += [(T.t_voa, "apresenta", {}), (T.leg_gancho[0][0]["t0"], "fala", {}), (T.leg_gancho[-1][0]["t0"], "aponta", dict(ang=146))]
@@ -800,16 +989,16 @@ def linha_do_tempo(g):
     lin_i = {l: i for i, l in enumerate("ABC")}
     for letra in ERRADAS:
         cit, off, _, reacao = T.ver[letra]
-        ps += [(cit - 0.1, "aponta", dict(ang=(128, 124, 120)[lin_i[letra]])), (off, reacao, {})]   # baixo: a faixa do veredito está no ar
+        ps += [(cit - 0.1, "aponta", dict(ang=(114, 110, 106)[lin_i[letra]])), (off, reacao, {})]   # baixo: a faixa do veredito está no ar
     ps += [(T.r0, "comemora", {}), (T.r0 + 1.25, "aponta", dict(ang=146)), (T.t_selo - 0.1, "aponta", dict(ang=134)),
            (T.tp0 - 0.12, "aponta_cel", {}), (T.k0, "aponta", dict(ang=142)), (pt("chutou", 6) + 0.1, "acena", {})]
     T.poses = sorted(ps, key=lambda x: x[0])
     ordem = [0, T.t_voa if g == "G1" else 0, T.t_sai_gancho, T.t_od0, T.t_q, T.t_q2, T.t_op[0], T.t_op[2], T.t_pausa, T.t_rel0, T.n[0], T.t_buz,
              a_c, a_o, b_c, b_o, T.r0, T.t_m, T.t_it[0], T.t_it[2], T.t_selo, T.tp0, T.t_ap_sai, T.t_zB, T.t_seta, T.t_toque, T.t_troca,
-             T.t_anel, T.t_cel_sai, T.k0, T.t_cta, T.dur]
+             T.t_anel, T.k0, T.t_cel_sai, T.t_cta, T.dur]
     assert all(a <= b for a, b in zip(ordem, ordem[1:])), ordem
     assert T.t_zB - T.tp0 >= 1.2, "o celular tem que aparecer inteiro antes do zoom"
-    assert T.t_cel_sai - T.t_troca >= 1.5, "a tela do aviso tem que ficar limpa ≥ 1,5 s"
+    assert T.t_cel_sai - T.t_troca >= 2.3, "a tela do aviso tem que ficar limpa ≥ 2,3 s (tempo de ler o \"faltam\")"
     assert T.dur - T.t_cta >= 3.5 and T.dur <= 36.5, (T.t_cta, T.dur)
     return T
 
@@ -853,8 +1042,8 @@ def abertura(img, t):
             mm.brilho(img, CX + math.cos(a) * rx, cy0 + math.sin(a) * ry, 26 + 18 * f, BRANCO, 0.75 * f)
         mm.particulas(img, CX, cy0, t - 0.34, n=22, raio=420, seed=3, dur=0.7, tam=11)
     else:
-        q = ease_io(prog(t, T.t_voa, 0.4)); cy1 = (PLACA[1] + PLACA[3]) / 2
-        k = lerp(1.0, titulo_placa().height / tg.height * 1.6, q)
+        q = ease_io(prog(t, T.t_voa, 0.4)); cy1 = TE[1] + ((PLACA[1] + PLACA[3]) / 2 - TE_Y) / K_T   # centro da vinheta (projeto)
+        k = lerp(1.0, simbolo(92).width / simbolo(210).width / K_T, q)
         cola_centro(img, tg, CX, lerp(cy0, cy1, q), 1 - clamp((q - 0.55) / 0.45), k)
 
 def carimbo(img, t):
@@ -965,71 +1154,43 @@ def telao(img, t):
         if i == DEST and 0 <= t - T.t_selo < 0.6: mm.particulas(img, LIN_X0 + 200, ITEM_Y[i] + 34, t - T.t_selo, n=14, raio=150, seed=9, dur=0.6)
     # "Comenta a letra que você chutou": a fala do CTA vira texto de cena no telão, com as letras
     if T.k0 <= t < T.t_cta:
-        for s, y, t0 in ((EP["comenta"][0], 486, T.k0 + 0.05), (EP["comenta"][1], 560, T.k0 + 0.22)):
+        for s, y, t0 in ((EP["comenta"][0], 486, T.t_cel_sai + 0.2), (EP["comenta"][1], 560, T.t_cel_sai + 0.36)):
             e = ease(prog(t, t0, 0.22))
             if e > 0: texto(img, s, CX, y + (1 - e) * 18, 700, 62, BRANCO, e, EP["destaque_comenta"], LIMAO, sombra=False)
-        pecas_abc(img, t, T.k0 + 0.15, 850, ordem=(0, 1, 2), vel=0.3)
-    varredura(img, t, T.t_sai_gancho - 0.12); varredura(img, t, T.k0 - 0.05)
+        pecas_abc(img, t, T.t_cel_sai + 0.3, 850, ordem=(0, 1, 2), vel=0.3)
+    contagem(img, t)
+    varredura(img, t, T.t_sai_gancho - 0.12); varredura(img, t, T.k0 + 0.22)
     img.alpha_composite(telao_vidro(), (TI[0], TI[1]))
-    acende(img, LAMP_TELAO, lamp_forcas(t, len(LAMP_TELAO)), 24)
-    acende(img, LAMP_RIBALTA, lamp_forcas(t + 0.3, len(LAMP_RIBALTA), 2, 4.0), 18)
+    acende(img, LAMP_TELAO, lamp_forcas(t, len(LAMP_TELAO)), 11)
 
-
-# ---------- painel do programa (à esquerda do apresentador): luzes A B C, relógio; na contagem, relógio grande ----------
-@functools.lru_cache(maxsize=1)
-def painel_base():
-    w, h = PAINEL[2] - PAINEL[0], PAINEL[3] - PAINEL[1]
-    lay = novo(tam=(w, h + 50))
-    lay.alpha_composite(aa(w, 50, lambda d, S: d.polygon([(w * 0.3 * S, 0), (w * 0.7 * S, 0), (w * 0.78 * S, 48 * S), (w * 0.22 * S, 48 * S)],
-                                                         fill=(10, 24, 54, 255), outline=(52, 100, 182, 255))), (0, h))
-    lay.alpha_composite(grad_ret(w, h, 34, (16, 42, 92), (5, 16, 40), borda=(70, 130, 220), esp=3), (0, 0))
-    lay.alpha_composite(aa(w, 6, lambda d, S: d.rounded_rectangle((40 * S, 0, (w - 40) * S, 4 * S), 2 * S, fill=AZUL_CLARO + (150,))), (0, 18))
-    return lay
-
-@functools.lru_cache(maxsize=None)
-def painel_luz(letra, estado):
-    c, ct = {"neutra": ((22, 80, 176), BRANCO), "apagada": (ALERTA, BRANCO), "certa": (LIMAO, NAVY), "espera": ((16, 40, 84), (120, 140, 176))}[estado]
-    n = 84; lay = aa(n, n, lambda d, S: d.ellipse((0, 0, n * S - 1, n * S - 1), fill=tuple(c) + (255,), outline=(150, 190, 250, 255), width=3 * S))
-    g = glifo(letra, 800, 46, ct); lay.alpha_composite(g, ((n - g.width) // 2, (n - g.height) // 2)); return lay
 
 @functools.lru_cache(maxsize=1)
-def _visor_painel():
-    return grad_ret(300, 104, 22, (2, 10, 28), (6, 24, 58), borda=(58, 106, 186), esp=3)
+def _disco_conta():
+    return aa(380, 380, lambda d, S: d.ellipse((0, 0, 380 * S - 1, 380 * S - 1), fill=(4, 18, 50, 215), outline=AZUL_CLARO + (255,), width=6 * S))
 
-def painel(img, t):
-    x0, y0, x1, y1 = PAINEL; cxp = (x0 + x1) / 2; cola(img, painel_base(), x0, y0)
-    conta = T.t_rel0 <= t < T.t_rel1
+# ---------- contagem 3-2-1 no telão (sem pódio): o número salta grande no meio e encolhe pro relógio da faixa de baixo ----------
+def contagem(img, t):
+    """Coordenadas de projeto (dentro da camada do telão)."""
+    if not (T.t_rel0 <= t < T.t_rel1): return
     kc = ease(prog(t, T.t_rel0, 0.25)) * (1 - ease(prog(t, T.t_rel1 - 0.2, 0.2)))
-    if kc < 0.98:
-        a = 1 - kc
-        for i, l in enumerate("ABC"):
-            if t < T.t_op[i] or t >= T.t_cta: e = "espera"
-            elif l in T.ver and t >= T.ver[l][1]: e = "apagada"
-            elif l == CERTA and t >= T.r0: e = "certa"
-            else: e = "neutra"
-            k = 1.0
-            for x in (T.t_op[i], T.ver[l][1] if l in T.ver else T.r0):
-                if 0 <= t - x < 0.3: k = 1 + 0.3 * math.sin((t - x) / 0.3 * math.pi)
-            if e == "espera" and T.g == "G1" and t < T.t_sai_gancho:                # abertura: as luzes correm
-                if int(t * 6) % 3 == i: e = "neutra"
-            if e == "certa": mm.brilho(img, cxp - 120 + i * 120, 1234, 90, LIMAO, 0.5 + 0.2 * math.sin(t * 8))
-            cola_centro(img, painel_luz(l, e), cxp - 120 + i * 120, 1234, a, k)
-        cola_centro(img, _visor_painel(), cxp, 1356, a)
-        if T.g == "G2" and t < T.t_sai_gancho: seg = min(3, int(3.0 * (1 - t / T.t_sai_gancho)) + 1)
-        elif T.t_pausa <= t < T.t_buz: seg = 3
-        else: seg = None
-        if seg: cola_centro(img, glifo(f"0:0{seg}", 700, 60, BRANCO), cxp, 1356, a)
-        else:
-            for j in range(7):
-                f = (int(t * 6) - j) % 7; mm.disco(img, cxp - 90 + j * 30, 1356, 6, AZUL_CLARO, a * (0.9 if f == 0 else 0.45 if f == 1 else 0.16))
-    if kc > 0.02:                                                                   # contagem: relógio grande no painel
-        if t < T.t_buz:
-            i = max(0, sum(1 for x in T.n if t >= x) - 1); fr = clamp(1 - (t - T.n[0]) / max(0.01, T.t_buz - T.n[0]))
-            relogio(img, cxp, 1306, 116, 3 - i, fr, (t - T.n[i]) / 0.28 if t >= T.n[0] else 1.0, kc, 0.7 + 0.3 * kc)
-        else:
-            q = (t - T.t_buz) / (T.t_rel1 - T.t_buz); tr = 10 * math.sin((t - T.t_buz) * 70) * (1 - q)
-            relogio(img, cxp + tr, 1306, 116, 1, 0.0, 1.0, kc, 0.7 + 0.3 * kc)
-
+    cy = FAIXA_Y - 6                                                               # relógio um pouco acima: o capacete fica livre
+    if t < T.t_buz:
+        i = max(0, sum(1 for x in T.n if t >= x) - 1); fr = clamp(1 - (t - T.n[0]) / max(0.01, T.t_buz - T.n[0]))
+        dig = 3 - i if t >= T.n[0] else 3
+        relogio(img, CX, cy, 38, dig, fr, (t - T.n[i]) / 0.28 if t >= T.n[0] else 1.0, kc, 0.7 + 0.3 * kc)
+        # número grande: salta no centro do telão a cada tique e desce encolhendo até o relógio
+        if t >= T.n[0]:
+            dt = t - T.n[i]
+            if dt < 0.5:
+                q = ease_io(clamp((dt - 0.22) / 0.28)); a = clamp(dt / 0.06) * (1 - q)
+                k = (0.6 + 0.4 * mola(clamp(dt / 0.22))) * lerp(1.0, 0.25, q)
+                y = lerp(800, cy, q)
+                mm.brilho(img, CX, y, int(260 * k) + 20, AZUL, 0.55 * a)
+                cola_centro(img, _disco_conta(), CX, y, a, k)
+                cola_centro(img, glifo(str(dig), 800, 250, BRANCO), CX, y + 4 * k, a, k)
+    else:
+        q = (t - T.t_buz) / (T.t_rel1 - T.t_buz); tr = 10 * math.sin((t - T.t_buz) * 70) * (1 - q)
+        relogio(img, CX + tr, cy, 38, 1, 0.0, 1.0, kc, 0.7 + 0.3 * kc)
 
 # ---------- confete e brilho (a certa acende) ----------
 def confete(img, t):
@@ -1041,7 +1202,7 @@ def confete(img, t):
         lado = -1 if i % 2 else 1; x0 = CX + lado * rng.uniform(380, 470); vx = -lado * rng.uniform(40, 260); vy = -rng.uniform(900, 1500)
         ph = rng.uniform(0, 6.28); w = rng.uniform(7, 13); tt = dt - rng.uniform(0, 0.25)
         if tt < 0: continue
-        x = x0 + vx * tt + 26 * math.sin(tt * 4 + ph); y = PISO - 30 + vy * tt + 1100 * tt * tt
+        x = x0 + vx * tt + 26 * math.sin(tt * 4 + ph); y = AP_Y + vy * tt + 1100 * tt * tt
         if y > H: continue
         ang = ph + tt * 7; c = cores[i % 5]
         dx, dy = math.cos(ang) * w, math.sin(ang) * w; ex, ey = -math.sin(ang) * w * 0.42 * math.cos(tt * 9 + ph), math.cos(ang) * w * 0.42
@@ -1062,11 +1223,24 @@ def afunda_forca(t):
         o = T.ver[l][1]; f = max(f, ease(prog(t, o, 0.2)) * (1 - ease_io(prog(t, o + 0.9, 0.5))))
     return f
 
+def poe_telao(img, t):
+    """Telão desenhado em coordenadas de projeto numa camada do tamanho do quadro, reduzido (K_T) e encaixado sob a vinheta."""
+    cv = novo(); telao(cv, t)
+    cv = cv.crop(CANV); w, h = cv.size
+    cv = cv.resize((round(w * K_T), round(h * K_T)), Image.BICUBIC)
+    x0, y0 = tq(CANV[0], CANV[1]); cola(img, cv, x0, y0)
+
 def palco(t, com_apresentador=True):
     img = fundo().copy()
     for i, x in enumerate(REFLETORES):
         f = liga(t, i); mm.brilho(img, x, 207, 58, QUENTE, 0.95 * f); mm.disco(img, x, 205, 9, (255, 248, 230), 0.25 + 0.7 * f)
-    placa(img, t); telao(img, t); painel(img, t)
+    gl, gx, gy = brilho_plataforma()                                                # fita de LED da plataforma respira
+    festa = palmas_forca(t)
+    cola(img, gl, gx, gy, 0.55 + 0.25 * math.sin(t * 2.2) + 0.2 * festa)
+    mm.brilho(img, PLAT[0], PLAT[1] - 6, 260, AZUL_CLARO, 0.16 + 0.1 * festa)       # poça de luz em cima da plataforma
+    acende(img, LAMP_PLAT, lamp_forcas(t + 0.6, len(LAMP_PLAT), 3, 5.0), 11)
+    acende(img, LAMP_RIBALTA, lamp_forcas(t + 0.3, len(LAMP_RIBALTA), 2, 4.0), 16)
+    placa(img, t); poe_telao(img, t)
     if com_apresentador: apresentador(img, t)
     poe_plateia(img, t, palmas_forca(t), afunda_forca(t))
     confete(img, t)
@@ -1182,7 +1356,7 @@ def cortina(img, t):
 
 
 # ---------- legenda falada (blocos à mão; "MinhaMoto" azul claro, palavras-chave em limão) ----------
-def legenda(img, t, blocos, dest, fim_fase):
+def legenda(img, t, blocos, dest, fim_fase, y_leg=LEG_Y):
     for i, b in enumerate(blocos):
         fim = min(blocos[i + 1][0]["t0"] - 0.04 if i + 1 < len(blocos) else 1e9, b[-1]["t1"] + 0.45, fim_fase)
         if not (b[0]["t0"] - 0.04 <= t < fim): continue
@@ -1192,7 +1366,7 @@ def legenda(img, t, blocos, dest, fim_fase):
             if dt >= 0:
                 lp = _limpa(p["w"]); cor = AZUL_CLARO if lp == MARCA else (LIMAO if lp in dest else BRANCO)
                 k = 0.86 + 0.14 * mola(clamp(dt / 0.22))
-                texto(img, p["w"], x + lw / 2, LEG_Y + (1 - k) * tam * 0.5, 800, tam, cor, clamp(dt / 0.07), "", LIMAO, "m", True, k, 5)
+                texto(img, p["w"], x + lw / 2, y_leg + (1 - k) * tam * 0.5, 800, tam, cor, clamp(dt / 0.07), "", LIMAO, "m", True, k, 5)
             x += larg(p["w"] + " ", 800, tam)
         return
 
@@ -1211,7 +1385,7 @@ def desenha(t):
         img = desfoca(img, k_app); img.alpha_composite(novo((1, 6, 18, int(118 * k_app))))
         placa(img, t)                                                              # a placa do programa segue nítida no alto
     if no_app: apresentador(img, t)
-    if T.tp0 <= t < T.k0 + 0.3: cena_celular(img, t)
+    if T.tp0 <= t < T.t_cel_sai + 0.3: cena_celular(img, t)
     cortina(img, t)
     if t >= T.t_cta:
         # "MinhaMoto" em azul claro também no título do CTA (regra de 10/12): o mm.py pinta esse destaque com mm.LIMAO,
@@ -1227,7 +1401,7 @@ def desenha(t):
         finally:
             mm.LIMAO = limao
     if t < T.t_sai_gancho:
-        legenda(img, t, T.leg_gancho, T.dest_gancho, T.t_sai_gancho)
+        legenda(img, t, T.leg_gancho, T.dest_gancho, T.t_sai_gancho, LEG_Y_GANCHO)
     elif T.tp0 <= t < T.k0:
         legenda(img, t, T.leg_app, T.dest_app, T.t_cel_sai)
     return img
@@ -1321,25 +1495,43 @@ def audio(saida):
 
 
 # ---------- provas ----------
+def caixas_texto_telao(t):
+    """Caixas (no quadro) do texto do telão que o apresentador não pode cobrir no tempo t."""
+    cx = [(*tq(LIN_X0, TI[1]), *tq(LIN_X0 + LIN_W, 972))]                          # pergunta, opções, itens, "Comenta"
+    faixa = (T.t_pausa <= t < T.t_rel0) or any(T.ver[l][1] <= t < T.r0 for l in ERRADAS)
+    if faixa: cx.append((*tq(CX - 360, FAIXA_Y - 34), *tq(CX + 360, FAIXA_Y + 33)))   # caixa da letra (corpo 46)
+    if T.t_rel0 <= t < T.t_rel1: cx.append((*tq(CX - 46, FAIXA_Y - 52), *tq(CX + 46, FAIXA_Y + 40)))
+    return cx
+
 def confere_area():
-    """Apresentador inteiro dentro de x 90–990 / y 300–1500 em todos os quadros (passo de 0,1 s)."""
+    """Apresentador inteiro dentro de x 90–990 / y 300–1500 (e fora da coluna do Reels, x ≤ 928) em todos os quadros
+    (passo de 1/15 s) e sem cobrir texto do telão (pixel a pixel)."""
     pior = None
-    for i in range(int(T.dur * 10)):
-        t = i / 10; b = caixa_apresentador(t)
-        if b and (mm.fora_da_area(b) or b[2] > 928): pior = (t, b); break          # 928: fora da coluna de ícones do Reels
-        recado = (T.t_pausa <= t < T.t_rel0) or any(T.ver[l][1] <= t < T.r0 for l in ERRADAS)
-        if b and b[1] < (FAIXA_Y + 44 if recado else ITEM_Y[-1] + ITEM_H[-1] + 6) and b[0] < LIN_X0 + LIN_W: pior = (t, b, "cobre texto do telão"); break
+    for i in range(int(T.dur * 15)):
+        t = i / 15; r = mascara_apresentador(t)
+        if not r: continue
+        m, x0, y0 = r; b = m.getbbox()
+        if not b: continue
+        bb = (x0 + b[0], y0 + b[1], x0 + b[2], y0 + b[3])
+        if mm.fora_da_area(bb) or bb[2] > 928: pior = (round(t, 2), bb); break
+        if T.tp0 - 0.12 <= t < T.k0: continue                                         # no app o telão está desfocado atrás
+        for c in caixas_texto_telao(t):
+            sx0, sy0 = max(0, int(c[0] - x0)), max(0, int(c[1] - y0)); sx1, sy1 = min(m.width, int(c[2] - x0)), min(m.height, int(c[3] - y0))
+            if sx1 > sx0 and sy1 > sy0 and m.crop((sx0, sy0, sx1, sy1)).getbbox():
+                pior = (round(t, 2), bb, "cobre texto do telão", c); break
+        if pior: break
     assert pior is None, f"apresentador fora da área: {pior}"
     assert _confere_32() < 6, f"emenda da tela 32 com a rolagem/ diferente demais ({_confere_32():.1f})"
 
 def momentos():
     v0, v1 = ERRADAS
     return [("1o quadro", 0.0), ("abertura", 0.4), ("titulo", 1.0), ("valendo", T.t_voa + 0.35), ("gancho", T.h0 + 3.6),
-            ("moto do quiz", T.t_od1 + 0.2), ("pergunta", T.t_q2 + 0.3), ("pausa", T.t_pausa + 0.6),
+            ("hodometro gira", T.t_od0 + 1.0), ("moto do quiz", T.t_od1 + 0.2), ("pergunta", T.t_q2 + 0.3), ("pausa", T.t_pausa + 0.6), ("conta pop", T.n[0] + 0.1),
             ("conta 3", T.n[0] + 0.15), ("conta 2", T.n[1] + 0.15), ("conta 1", T.n[2] + 0.15), ("buzina", T.t_buz + 0.1),
             ("A nao", T.ver[v0][1] + 0.5), ("B quase", T.ver[v1][1] + 0.45), ("C comemora", T.r0 + 0.3), ("C pulo", T.r0 + 0.75),
             ("itens", T.t_it[2] + 0.6), ("selo", T.t_selo + 0.5), ("celular entra", T.tp0 + 0.3), ("celular inteiro", T.tp0 + 0.9),
-            ("app modelo", T.t_seta + 0.3), ("app aviso", T.t_troca + 0.4), ("app anel", T.t_anel + 0.4),
+            ("app zoom", T.t_zB + 0.3), ("app modelo", T.t_seta + 0.3), ("app aviso", T.t_troca + 0.4), ("app anel", T.t_anel + 0.4),
+            ("celular sai", T.t_cel_sai + 0.12),
             ("comenta", T.k0 + 1.0), ("tchau", T.t_cta - 0.15), ("cta entra", T.t_cta + 0.2), ("cta", T.t_cta + 3.2)]
 
 
