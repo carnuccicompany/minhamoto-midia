@@ -141,3 +141,15 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - fiz: li a aula de prova social, decisões 03/12 e 08/12 e a demanda. A página dos Corretores e o privado não abriram (proxy), então entreguei critério, perfil dos 3 da 1ª tela, desenho do teste e pergunta ao Léo; marquei bloqueada/lider. Não inventei depoimento.
 - aprendi: sem print do dia nem original, check de depoimento não fecha; peça o acesso ao privado já na criação da demanda. Depoimento antigo do "Completo" tende a sair (plano único desde 03/12).
 - pendente: sim/não do Léo e acesso aos prints; leitura só com UTMify religada (2026-12-038).
+
+## 2026-12-10 (Conselho, rodada 1)
+- fiz: li ficha, estrutura enxuta, playbook, NUCLEO, memória, agenda, base, decisões até 10/12, CEREBRO, fios, quadro, boletim, metas, coordenador. Escrevi agencia/conselho/rodadas/2026-12-10/mkt-r1.md; criei D-20261210-mkt-1 (Shelby, pacote único sim/não da página) e D-20261210-mkt-2 (Disney, anúncio x headline da página).
+- aprendi: (1) Léo voltou o Corretores pro ABO 1-2-1 em 07/12 23h e 08/12 fechou no lucro pela UTMify; 3 dias sem mexer até 11/12. (2) Quatro demandas travadas pela mesma página (032, professor-1 de 02 e 04/12, professor-2) = o gargalo é eu entregar UMA pergunta ao Léo, não mais análise. (3) Busca na web: só blogs de terceiros sobre a Meta; nada oficial aberto.
+- recebi: nada novo de outros agentes (não li os r1). carnucci-dados segue fechado (6ª noite).
+- pendente: sim/não do Léo; rodapé; autorizações dos depoimentos; UTMify/export em %; entrega parcial da professor-2 vence hoje 18h.
+
+## Minha ambição (atualizada em 10/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: levar a página ao Léo em um pacote só e conferir toda entrega no dia.
+
+## 2026-12-10 · Ronda do Shelby
+- fiz/recebi: o bloco único da página (D-20261210-mkt-1) está em entregas/D-20261210-mkt-1.md e vai na resolução 032 do Bilhete de 11/12. Cancelei D-20261125-professor-1 (CBO extinta). Os "13% → 16–20%" e "~35%" seguem marcados como hipótese do Turing, sem linha de base.

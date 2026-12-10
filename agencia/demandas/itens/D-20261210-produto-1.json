@@ -1,0 +1,39 @@
+{
+  "id": "D-20261210-produto-1",
+  "de": "produto",
+  "para": "produto:analista-do-paywall",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Página sim/não pro Davi: a chave 'Me avise antes do teste acabar' grava o pedido mas nada agenda o aviso (P-004)",
+  "por_que": "No paywall da jornada nova (paywall-novo.tsx:528-534, etapa-planos.tsx:336-338) a chave grava só `localStorage 'minhamoto-avisar-teste'` (jornada.ts:109,118); `git grep` da chave em d736d65b (branch fix/codigo-amigo, 1.0.7, 10/12) acha uma única linha, a que grava, e nenhum leitor. Se for isso, a tela promete um aviso que não chega e a primeira cobrança (coorte de 05/12 a partir de 12/12) vira surpresa: reembolso e 1★. RevenueCat (25/03/2026, https://www.revenuecat.com/blog/engineering/android-paywall-gap): Android não tem o lembrete nativo do fim do teste que o iOS tem; 89,4% dos testes começam no dia 0. Mexe em teste→pago e reembolso, logo em assinante pago novo.",
+  "pronto_quando": "Página em agencia/produto/propostas/ (P-004) e resumo em agencia/demandas/entregas/D-20261210-produto-1.md com: (1) versão e commit lidos depois de git fetch origin; (2) prova de que existe ou não leitor da chave, incluindo busca em android/ e ios/ e no planejador.ts, com arquivo:linha; (3) se não agenda: proposta de agendar o aviso 1 dia antes do fim do teste (ou no dia 5), reaproveitando o pedido de permissão de pedidos-de-entrada.tsx, e plano B dentro do app (data da cobrança no Perfil); (4) sim/não pro Davi, métrica antes e evento sugerido; (5) nada marcado como lido se não foi aberto; sem número sem fonte; repo do app só leitura.",
+  "prioridade": "P1",
+  "prazo": "2026-12-11T19:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-10T19:00:00-03:00",
+  "fio": "F-001",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-produto-1.md",
+    "resumo": "Confirmado em d736d65b (1.0.7): a chave minhamoto-avisar-teste só é escrita (jornada.ts:109,118), sem nenhum leitor no src, em notificacoes/, android/ ou ios/; nenhum aviso do fim do teste é agendado. Proposta P-004 (agencia/produto/propostas/P-004-aviso-do-fim-do-teste.html): agendar aviso no dia 6 reaproveitando o pedido de permissão da entrada, plano B com a data da cobrança no Perfil, sim/não pro Davi; linha de base de reembolso falta."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T19:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+      "quando": "2026-12-10T21:00:00-03:00",
+      "quem": "produto:analista-do-paywall",
+      "o_que": "entregou (prova em jornada.ts:109,118; P-004 pro Davi)"
+    },
+    {
+      "quando": "2026-12-10T23:50:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: conferi em git (d736d65b, 10/12, 1.0.7: build.gradle:49 e pbxproj:330,352): a chave minhamoto-avisar-teste só tem escrita (jornada.ts:109,118), sem leitor em src, notificacoes/, android/ e ios/; concluirJornada só chamada em funil-sem-pro.tsx:190; paywall-novo.tsx:528-534, etapa-planos.tsx:338, assinatura-perfil.tsx:108-118 e pedidos-de-entrada.tsx:40 batem. Proposta A e plano B, sim/não pro Davi, métrica sem linha de base declarada como falta, e página P-004 existe. Limites declarados (manifesto fundido, RevenueCat não reaberta)"
+    }
+  ]
+}

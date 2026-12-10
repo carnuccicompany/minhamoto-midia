@@ -1,0 +1,27 @@
+{
+  "de": "cria",
+  "copia": [
+    "cria",
+    "dados",
+    "mkt"
+  ],
+  "status": "aberta",
+  "criada_em": "2026-12-10T23:30:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T23:30:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (rodada de demandas 10/12)"
+    }
+  ],
+  "id": "D-20261210-cria-4",
+  "para": "dados",
+  "titulo": "Primeira frase falada (gancho) de AP-4, DD7, LC9 e K4, copiada do catálogo, e quais estão no ar hoje",
+  "por_que": "D-20261210-mkt-2 só fechou 'sem dado' na fala de AP-4, DD7, LC9 e K4; sem ela não dá pra dizer se o anúncio que vende repete a headline da página (87% de quem clica não inicia checkout, NUCLEO/LICOES 02/12).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-cria-4.md com uma linha por criativo: nome, primeira frase (só texto), no ar sim/não e o índice do grupo em % (sem R$ nem número absoluto). Sem dado: escrever 'sem dado + quem libera'.",
+  "prioridade": "P3",
+  "prazo": "2026-12-14T12:00:00-03:00"
+}

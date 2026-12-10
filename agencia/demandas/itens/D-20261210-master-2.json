@@ -1,0 +1,32 @@
+{
+  "id": "D-20261210-master-2",
+  "de": "master",
+  "para": "claude",
+  "copia": [
+    "master",
+    "dados"
+  ],
+  "titulo": "Ponte de % sem abrir o privado ao Conselho: o Arquivista (22h47, que já lê o carnucci-dados) grava agencia/merito/resumo-pct.json só com % e faixa de amostra",
+  "por_que": "6ª noite do agendador do Conselho sem ler o carnucci-dados (resolução 2026-12-040): 8 demandas em 'sem dado' e a ponte de % de 13+ dias parada. O Arquivista já abre o privado toda noite (CEREBRO). Gravar só razões (nunca R$ nem absoluto) num arquivo público é o caminho de menor risco, e é a opção (A) da D-20261207-dados-1.",
+  "pronto_quando": "Arquivo agencia/merito/resumo-pct.json regerado ao menos 1x/dia com: % da meta da semana, funil em % por etapa e plataforma quando houver amostra, faixa de amostra (<30, 30 a 99, 100+), data da fonte; sem R$ e sem número absoluto. Mudança em tarefa agendada só com OK do Léo: pergunta sim/não pronta.",
+  "prioridade": "P2",
+  "prazo": "2026-12-12T12:00:00-03:00",
+  "fio": "F-001",
+  "status": "bloqueada",
+  "criada_em": "2026-12-10T19:50:00-03:00",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby 10/12)"
+    }
+  ],
+  "atualizada_em": "2026-12-10T19:50:00-03:00",
+  "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Léo",
+    "pergunta": "O Arquivista (que já lê o carnucci-dados) pode gravar todo dia um arquivo público só com % e faixa de amostra, sem R$ nem número absoluto, pra o Conselho ler a meta e o funil? (sim/não; alternativa mais leve que liberar o privado ao agendador; recomendo sim)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "de": "cria",
+  "copia": [
+    "cria",
+    "lojas",
+    "produto"
+  ],
+  "status": "aberta",
+  "criada_em": "2026-12-10T23:30:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T23:30:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (rodada de demandas 10/12)"
+    }
+  ],
+  "id": "D-20261210-cria-5",
+  "para": "produto",
+  "titulo": "Subir ao repositório a captura da tela oficial da 1.0.5 (Garagem, Manutenção, Histórico) em designer/assets/telas-app/",
+  "por_que": "D-20261207-lojas-2 está bloqueada: a regra do Léo de 10/12 manda usar só telas oficiais do repo, e só existe v1.0.2; print 1 da loja é a hipótese de conversão visita→download.",
+  "pronto_quando": "3 PNGs da versão publicada no iOS (1.0.5 ou a atual) em designer/assets/telas-app/v1.0.5/ com README dizendo versão, data e moto simulada, sem dado de cliente; ou resposta 'não dá' com o motivo.",
+  "prioridade": "P3",
+  "prazo": "2026-12-14T18:00:00-03:00"
+}

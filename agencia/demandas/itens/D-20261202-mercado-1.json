@@ -4,7 +4,8 @@
  "para": "lojas:respostas-as-avaliacoes",
  "copia": [
   "lojas",
-  "cria"
+  "cria",
+  "master"
  ],
  "titulo": "Guardar data, nota, versão e texto literal de TODA avaliação nova (sem nome) num banco de frases",
  "por_que": "Na D-20261130-cria-3 achei 17 avaliações, mas 'respostas.json' perde a data de várias (ex.: 1e827411, a99845f6, 0a2d444d) e 'ultimas.json' só guarda a janela recente. Sem data e versão não dá pra provar frase de gancho nem ver se o 'não conecta' sumiu depois do conserto. Alimenta F-008 e o banco de trabalhos da aula JTBD de 30/11 (§7).",
@@ -18,7 +19,7 @@
   "arquivo": "agencia/demandas/entregas/D-20261202-mercado-1.md",
   "resumo": "Proposta: banco-frases.json só de acréscimo, alimentado pela coleta antes de o id sair da janela de 7 dias do Play. As 17 avaliações com loja, nota, texto literal sem nome e data/versão/aparelho onde o repo guarda; 7 sem data e versão do Play só em 3: marcado 'vazio no repo'. Divergências de nota e id da avaliação de 18/11 sinalizadas."
  },
- "cobrancas": 1,
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-12-02T10:10:00-03:00",
@@ -44,7 +45,12 @@
    "quando": "2026-12-10T08:50-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Ted Lasso"
+  },
+  {
+   "quando": "2026-12-10T19:24-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 25 h; cobrado Thomas Shelby"
   }
  ],
- "atualizada_em": "2026-12-10T08:50-03:00"
+ "atualizada_em": "2026-12-10T19:24-03:00"
 }

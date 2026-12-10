@@ -1,0 +1,23 @@
+{
+  "id": "D-20261210-dados-2",
+  "de": "dados",
+  "para": "dados:relatorio-semanal",
+  "copia": [],
+  "titulo": "Separar Reels do feed no relatório (primeira leitura de Reels do MinhaMoto)",
+  "por_que": "Léo mandou em 08/12 3 carrosséis + 1 Reels por dia (Reels às 18h, decisão de 09/12). dados/insights-2026-12-10.json só tem FEED e o alcance 28d por formato não mostra REELS (AD 99,9%, carrossel 0,4%); sem leitura própria de Reels não se sabe se o formato novo alcança mais que o feed (mediana de ~15 por post, 60 mídias). Alcance por post é o único placar de orgânico que o público prova hoje; a Meta anunciou em 03/12/2025 métricas novas de Reels e repost (https://developers.facebook.com/blog/post/2025/12/03/instragram-api-updates/).",
+  "pronto_quando": "Arquivo dados/relatorios/2026-12-17-reels.md (ou bloco no relatório de 14/12 se já houver 3 Reels medidos) com: mediana de alcance dos Reels contra a mediana do feed da mesma semana, 'x de n' e faixa de amostra (menos de 8 = sem veredito); se o coletor não trouxer Reels, dizer 'sem dado' com o campo que falta no insights.py e quem libera (Davi/Produto). Só %, sem número absoluto de assinante.",
+  "prioridade": "P3",
+  "prazo": "2026-12-17T20:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-10T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T20:00:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 10/12)"
+    }
+  ]
+}

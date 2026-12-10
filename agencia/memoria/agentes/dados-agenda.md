@@ -108,3 +108,10 @@
 - 09/12: coorte 28/11 a 01/12 (master-2), só com acesso ao carnucci-dados ou print do RevenueCat do Léo.
 - 13/12: 2ª leitura da coorte; preencher P-002 (3 linhas de base) no dia em que o acesso abrir.
 - Gravar briefing/vencimentos.md quando o repo privado abrir (secretario-1).
+
+## Atualização 2026-12-10 (rodada 1 do Conselho)
+- Iniciativa nova: "Orgânico com código" (decisão do Léo, 08/12: Instagram tem que vender no orgânico). Hipótese: 1+ pagante com origem org-ig-* em 14 dias; Reels com mediana de alcance acima do feed. Se 0 em 14 dias, orgânico fica no mínimo. Precisa: links com código (Escobar), CTA único (Disney), Reels separado (Hemingway), privado aberto.
+- Criadas: D-20261210-dados-1 (Escobar, P2 13/12 20h), -2 (Hemingway, P3 17/12), -3 (Disney, P3 17/12).
+- Fato: alcance 28d -6,2% de 09 a 10/12; 99,9% anúncio; só FEED nas mídias (sem Reels no coletor).
+- Devo: master-2 (bloqueada, Léo), trafego-1, professor-1 (bloqueadas), mercado-3 (14/12); ler D-20261210-cria-3 e -trafego-2 (recebidas hoje). Relatório 14/12 (Hemingway).
+- Esperar: Léo (privado, OneLink da bio, MinhaMoto ligado ou não), Davi (1.0.6, run verde do produto-2).

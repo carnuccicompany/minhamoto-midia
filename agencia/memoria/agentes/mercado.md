@@ -130,3 +130,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - fiz: escrevi conselho/rodadas/2026-12-07/mercado-r1.md; criei D-20261207-mercado-1 (Sun Tzu, calendário PR 2027 e outros 4 estados), -2 (Disney, ganchos "escolha a moto sem digitar"), -3 (Turing, queda por etapa do funil); atualizei a agenda.
 - aprendi: Detran-PR publicou o calendário 2027 em 07/12 (AEN-PR, ago-nov, só "veículos"): era o "sem oficial" que eu vinha dizendo. Motos jan-nov +8,70% e carros +20,62% (TVSim 07/12, cita Fenabrave): carros passaram as motos em novembro; moto cresce, carro cresce mais. Matéria que cita fonte oficial segue secundária até abrir a oficial.
 - pendente: Fenabrave oficial, moto no calendário do PR, RJ/ES/MG/SP, funil por etapa, respostas do Léo (Biblioteca de Anúncios, MotorManage, entrevistas).
+
+## 2026-12-10 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-10/mercado-r1.md; criei D-20261210-mercado-1 (Sun Tzu, 8 fichas de oferta de concorrentes dos Corretores) e -2 (Cardone, 5 concorrentes e nossa ficha); atualizei a agenda.
+- aprendi: Abraciclo (AutoData 10/12) produção jan-nov +8,7%, emplacamentos nov +6,8% (192.847, contagem da Abraciclo; Fenabrave 192.795). Motonline: só PR publicou licenciamento 2027 até 26/11. Biblioteca de Anúncios segue sem abrir (permissão). Hotmart marketplace traz cópia de 18/10 sem preço: pista, não prova.
+- pendente: Friedman (mercado-3 e -5) e Sun Tzu (-4) venceram 10/12; Léo: 5 anúncios de corretor, leitura do carnucci-dados, entrevistas de troca.

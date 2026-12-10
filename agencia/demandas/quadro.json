@@ -1,61 +1,67 @@
 {
- "atualizado": "2026-12-10T08:50-03:00",
+ "atualizado": "2026-12-10T19:46-03:00",
  "resumo": {
-  "abertas": 12,
-  "atrasadas": 2,
+  "abertas": 19,
+  "atrasadas": 4,
   "entregues": 4,
-  "aceitas": 138,
+  "aceitas": 144,
   "bloqueadas_lider": 37
  },
  "demandas": [
   {
-   "id": "D-20261201-produto-2",
-   "de": "produto",
+   "id": "D-20261207-lojas-1",
+   "de": "lojas",
    "para": "master",
    "copia": [
+    "lojas",
     "produto",
-    "dados",
-    "mkt:publicador",
     "master"
    ],
-   "titulo": "Aplicar 2 consertos de poucas linhas nos workflows: pull --rebase antes do push (insights e publicar) e nova tentativa do media_publish quando o Instagram devolver 9007/2207027",
-   "por_que": "Duas falhas reais em 8 dias (25/11 e 27/11) tiveram a mesma classe de causa: corrida de push e contêiner do Instagram ainda não pronto. Os dois consertos estão descritos em agencia/demandas/entregas/D-20261130-master-4.md; a publicação do carrossel é a vitrine do MinhaMoto e uma falha atrasa um post (43 min na de 27/11).",
-   "pronto_quando": "Commit no minhamoto-midia com: insights.yml e publicar.yml usando git pull --rebase -q && git push; publicar.py repetindo media_publish até 4 vezes (15 s, 30 s, 60 s) só nos códigos 9007 ou 2207027; uma execução verde de cada depois do commit (id do run no texto da entrega).",
-   "prioridade": "P3",
-   "prazo": "2026-12-08T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-01T09:45:00-03:00",
-   "fio": null,
+   "titulo": "Levar ao Léo 1 sim/não: OK permanente pra responder 1–3★ sem bug nem pagamento com o texto do guia, e OK hoje no 3★ iOS",
+   "por_que": "O 3★ iOS de 28/11 está há 9 dias sem OK e o 1★ do Play 9cf8bcc9 saiu da janela da API em 06/12 sem resposta (agencia/lojas/relatorio-2026-12-07.md); é a 2ª vez (ec124592 em 27/11). Nota do Play 3,93 contra meta 4,7+: resposta pública rápida e no tom do guia é a alavanca de nota que já está pronta (texto em D-20261203-produto-3).",
+   "pronto_quando": "Resolução registrada no Briefing (carnucci-dados/briefing/edicao.json) com a pergunta sim/não, a recomendação do Shelby, o custo (zero) e o risco (resposta pública errada) e o que muda: com 'sim', 1–3★ sem bug/pagamento saem em até 24 h com o texto do guia; bug e pagamento seguem pro Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-09T12:00:00-03:00",
+   "status": "devolvida",
+   "criada_em": "2026-12-07T21:00:00-03:00",
+   "fio": "F-005",
    "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261201-produto-2.md",
-    "resumo": "3 consertos aplicados no arquivo (pull --rebase em insights e publicar; retry de media_publish em 9007/2207027); falta commit e 1 run verde de cada."
+    "arquivo": "agencia/demandas/entregas/D-20261207-lojas-1.md",
+    "resumo": "Pergunta sim/não pronta com recomendação SIM, custo zero, risco e efeito; fica para o Bilhete de 11/12. Briefing não escrito: carnucci-dados indisponível."
    },
    "cobrancas": 2,
    "historico": [
     {
-     "quando": "2026-12-01T09:45:00-03:00",
-     "quem": "produto",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-12-09T10:38-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 22 h; cobrado Thomas Shelby"
+     "quando": "2026-12-07T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (r1 do Conselho de 07/12)"
     },
     {
      "quando": "2026-12-09T11:30-03:00",
      "quem": "master",
-     "o_que": "aplicou os consertos sem commit; aguarda commit do coordenador e ids dos runs verdes"
+     "o_que": "entregue: pergunta ao Léo gravada com bloqueio lider; Briefing não editado (carnucci-dados fechado)"
     },
     {
-     "quando": "2026-12-10T08:50-03:00",
+     "quando": "2026-12-10T08:55-03:00",
+     "quem": "master",
+     "o_que": "registrada no Briefing (carnucci-dados) juntando à resolução 2026-11-005, ampliada para 1 a 3 estrelas sem bug nem pagamento + o 3★ da App Store hoje; prazo 11/12. Aguarda as duas assinaturas."
+    },
+    {
+     "quando": "2026-12-10T20:10:00-03:00",
+     "quem": "lojas",
+     "o_que": "devolvida (conferência Bezos): pronto_quando exige a resolução registrada no Briefing (carnucci-dados/briefing/edicao.json). A entrega .md diz 'Briefing não escrito', o histórico de 10/12 08:55 diz 'registrada', e não consegui conferir o arquivo (repo fechado nesta rodada). Falta: id/commit da entrada no edicao.json com pergunta sim/não, recomendação, custo zero, risco e efeito, e corrigir o .md para bater com isso. Conteúdo da pergunta em si está ok."
+    },
+    {
+     "quando": "2026-12-10T19:46-03:00",
      "quem": "mesa-de-demandas",
-     "o_que": "cobrança 2: prazo vencido há 44 h; cobrado Thomas Shelby"
+     "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Thomas Shelby"
     }
    ],
-   "atualizada_em": "2026-12-10T08:50-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Você libera, de forma permanente, o robô responder 1–3★ sem bug nem pagamento com o texto do guia, e libera hoje o rascunho do 3★ da App Store? Recomendação: SIM (custo zero; risco: resposta pública errada, mitigado pelo guia).",
+   "atualizada_em": "2026-12-10T19:46-03:00",
    "_atrasada": true,
-   "_de_nome": "Tony Stark",
+   "_de_nome": "Jeff Bezos",
    "_para_nome": "Thomas Shelby"
   },
   {
@@ -64,7 +70,8 @@
    "para": "lojas:respostas-as-avaliacoes",
    "copia": [
     "lojas",
-    "cria"
+    "cria",
+    "master"
    ],
    "titulo": "Guardar data, nota, versão e texto literal de TODA avaliação nova (sem nome) num banco de frases",
    "por_que": "Na D-20261130-cria-3 achei 17 avaliações, mas 'respostas.json' perde a data de várias (ex.: 1e827411, a99845f6, 0a2d444d) e 'ultimas.json' só guarda a janela recente. Sem data e versão não dá pra provar frase de gancho nem ver se o 'não conecta' sumiu depois do conserto. Alimenta F-008 e o banco de trabalhos da aula JTBD de 30/11 (§7).",
@@ -78,7 +85,7 @@
     "arquivo": "agencia/demandas/entregas/D-20261202-mercado-1.md",
     "resumo": "Proposta: banco-frases.json só de acréscimo, alimentado pela coleta antes de o id sair da janela de 7 dias do Play. As 17 avaliações com loja, nota, texto literal sem nome e data/versão/aparelho onde o repo guarda; 7 sem data e versão do Play só em 3: marcado 'vazio no repo'. Divergências de nota e id da avaliação de 18/11 sinalizadas."
    },
-   "cobrancas": 1,
+   "cobrancas": 2,
    "historico": [
     {
      "quando": "2026-12-02T10:10:00-03:00",
@@ -104,55 +111,86 @@
      "quando": "2026-12-10T08:50-03:00",
      "quem": "mesa-de-demandas",
      "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Ted Lasso"
+    },
+    {
+     "quando": "2026-12-10T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 25 h; cobrado Thomas Shelby"
     }
    ],
-   "atualizada_em": "2026-12-10T08:50-03:00",
+   "atualizada_em": "2026-12-10T19:24-03:00",
    "_atrasada": true,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Ted Lasso"
   },
   {
-   "id": "D-20261209-professor-2",
-   "de": "professor",
-   "para": "mkt",
+   "id": "D-20261203-mercado-3",
+   "de": "mercado",
+   "para": "mercado:decifradora-de-sinais",
    "copia": [
+    "mercado",
     "master"
    ],
-   "titulo": "Check de prova dos depoimentos da página dos Corretores e proposta de teste: 2–3 depoimentos reais na 1ª tela",
-   "por_que": "O gargalo do lucro diário é a página: só ~13% dos cliques iniciam checkout (carnucci-dados/desempenho/NOTAS.md 02/12); subir pra 20% corta ~35% do custo por venda. Os 10 prints de depoimento aparecem só depois do preço (carnucci-dados/metas/AUDITORIA-OFERTA-CORRETORES.md item 3), onde quase ninguém chega. Regra nova da aula infoprodutos/aulas/2026-12-09-prova-social-honesta-depoimentos-e-numeros-com-prova.md: depoimento só real, com autorização guardada, sem renda ou nº de vendas (Meta, resultados irreais) e sem citar item que o comprador do plano de R$ 27,90 não recebe (CDC art. 30; entrega definida em decisoes.md 08/12); número só com relatório (CDC arts. 36 e 38; '+1000 corretores' já vetado em D-20261207-master-3).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261209-professor-2.md com: (1) tabela dos depoimentos que a página mostra hoje (com print do dia, ou [LIDO dd/mm] se não abrir), cada um marcado ok / tirar / borrar, pelo check da aula §6 (autorização, renda, item fora do plano); (2) os 3 escolhidos pra 1ª tela (iniciante, uso no celular/atendimento, valor pelo preço) com o motivo; (3) pergunta sim/não ao Léo: 'subir esses 3 depoimentos pra logo abaixo da 1ª tela, sem mexer em mais nada, e ler clique → início de checkout em 14 dias e 100 compras pela UTMify?'; (4) sem nome nem dado de cliente no público (originais e autorizações só no privado). Nada vai ao ar sem o Léo; página só Léo ou Ana Paula editam.",
-   "prioridade": "P1",
-   "prazo": "2026-12-10T18:00:00-03:00",
+   "titulo": "Linha do tempo de 60 dias das versões de Drivvo, MotorManage, MotoMainte e KyroTune, contando o que cada uma mexeu",
+   "por_que": "Primeiro trabalho com prova da Friedman (pedido do Shelby em 01/12). O radar acha 'o que mudou na semana'; ninguém contou o padrão. Se 3 de 4 concorrentes mexem no cadastro e nenhum mexe em plano por modelo, nosso diferencial segue de pé e o anúncio pode dizer isso com data. Mexe no ângulo de venda, não em número que eu invente.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-3.md: tabela por concorrente com cada versão dos últimos 60 dias (nº, data, o que as notas dizem, link da loja), uma coluna de tema (cadastro, IA, preço, plano por modelo, outro) e a contagem final por tema. Só o que as notas escrevem; página que não abrir fica 'não abriu', sem preencher de memória.",
+   "prioridade": "P3",
+   "prazo": "2026-12-10T12:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-09T12:00:00-03:00",
+   "criada_em": "2026-12-03T10:30:00-03:00",
    "fio": null,
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261209-professor-2.md",
-    "resumo": "Entrega parcial: critério de check (ok/tirar/borrar), perfil dos 3 da 1ª tela, desenho do teste (clique→início de checkout ~13%, 14 dias e 100 compras) e pergunta sim/não. Página e prints originais não abriram nesta rodada (proxy; privado fechado), então a tabela dos 10 prints fica pendente, sem inventar."
-   },
-   "cobrancas": 0,
+   "entrega": null,
+   "cobrancas": 1,
    "historico": [
     {
-     "quando": "2026-12-09T12:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 09/12)"
+     "quando": "2026-12-03T10:30:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou"
     },
     {
-     "quando": "2026-12-09T20:00:00-03:00",
-     "quem": "mkt",
-     "o_que": "entrega parcial gravada; bloqueada pelo líder: página e prints não abriram nesta rodada, não invento depoimento"
-    },
-    {
-     "quando": "2026-12-10T08:55-03:00",
-     "quem": "master",
-     "o_que": "Shelby devolve sem levar aos sócios: pergunta ainda não está pronta (faltam a tabela dos depoimentos e os 3 escolhidos). Cardone fecha a tabela pela página pública de hoje (print ou [LIDO 10/12]) e, se a sessão tiver o carnucci-dados, pelos originais; com a tabela pronta, a pergunta vai no próximo Bilhete. Sem inventar depoimento."
+     "quando": "2026-12-10T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Elizebeth Friedman"
     }
    ],
-   "pergunta": "Léo, posso te mandar a lista dos 10 depoimentos com marca ok/tirar/borrar (libere prints originais e autorizações do privado, ou o print da página de hoje) e, com os 3 melhores, você sobe esses 3 logo abaixo da 1ª tela, sem mexer em mais nada, lendo clique → início de checkout em 14 dias e 100 compras pela UTMify? Recomendação: SIM.",
-   "atualizada_em": "2026-12-10T08:55-03:00",
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Grant Cardone"
+   "atualizada_em": "2026-12-10T19:24-03:00",
+   "_atrasada": true,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Elizebeth Friedman"
+  },
+  {
+   "id": "D-20261203-mercado-5",
+   "de": "mercado",
+   "para": "mercado:decifradora-de-sinais",
+   "copia": [
+    "mercado"
+   ],
+   "titulo": "Frota circulante de motos em Portugal e documentos obrigatórios (matrícula, imposto, inspeção) com fonte oficial",
+   "por_que": "O mapa recomenda Portugal primeiro, mas só tem vendas novas, não a frota que precisaria do app, nem os documentos de moto lá (o app hoje cobre Renavam, IPVA, licenciamento). Sem isso a lista de mudanças no app fica incompleta.",
+   "pronto_quando": "Em arquivo em entregas/: frota de motociclos em circulação em Portugal (instituto oficial ou ACAP, link e data) ou \"sem dado\"; e, de fonte oficial portuguesa (IMT, Portal das Finanças, Autoridade Tributária), quais documentos e prazos valem pra moto (inspeção periódica, imposto de circulação), com link. Texto que não abrir: \"não abriu\".",
+   "prioridade": "P3",
+   "prazo": "2026-12-10T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-03T20:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-03T20:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (mapa da gringa 03/12)"
+    },
+    {
+     "quando": "2026-12-10T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Elizebeth Friedman"
+    }
+   ],
+   "atualizada_em": "2026-12-10T19:24-03:00",
+   "_atrasada": true,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Elizebeth Friedman"
   },
   {
    "id": "D-20261123-mkt-1",
@@ -202,64 +240,6 @@
    "_atrasada": false,
    "_de_nome": "Grant Cardone",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261125-professor-1",
-   "de": "professor",
-   "para": "trafego",
-   "copia": [
-    "mkt",
-    "cria",
-    "trafego",
-    "master"
-   ],
-   "titulo": "Rever a estrutura do teste dos 3 estilos dos Corretores (1 CBO por estilo) com a regra de ~50 conversões/semana por conjunto e a leitura por Criativo → Mídia",
-   "por_que": "A regra aceita em D-20261123-mkt-3 prevê um CBO por estilo. A Meta recomenda ~50 conversões por semana por conjunto e relata CPA ~28% maior abaixo disso (guia oficial de 21/10/2026, registrado em areas/trafego/NOVIDADES.md, rodada de 25/11). Com vendas/dia -43% em novembro (conhecimento/09-numeros.md), 3 campanhas separadas podem ficar todas abaixo do volume e encarecer a venda justo no teste que deve baixar o custo (+19%). A ferramenta oficial de teste de criativo dentro do conjunto que já vende é a alternativa (aula areas/trafego/aulas/2026-11-25-teste-de-criativo-meta-pos-andromeda.md, regra 2). Além disso, desde 12/11 a Meta mede conversões também no aparelho (padrão ligado): a contagem de compras na Meta pode subir sem venda nova, então a leitura do teste tem que ser pela UTMify.",
-   "pronto_quando": "Adendo no fim de agencia/demandas/entregas/D-20261123-mkt-3.md com: (1) a conta verba semanal ÷ (custo por venda alvo × 50) feita com o número do privado, publicando só o resultado em nº de conjuntos; (2) a estrutura escolhida (3 CBOs, ABO com verba igual ou teste de criativo dentro do conjunto que já vende) e o porquê; (3) como o teste será lido (detalhamento Criativo → Mídia + UTMify por utm_content) e a nota da quebra de série de 12/11; (4) a lista do que precisa do OK do Léo. Nenhuma campanha criada, pausada ou editada.",
-   "prioridade": "P1",
-   "prazo": "2026-11-26T12:00:00-03:00",
-   "status": "bloqueada",
-   "criada_em": "2026-11-25T12:00:00-03:00",
-   "fio": null,
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261123-mkt-3.md",
-    "resumo": "Fechamento de 01/12 no fim de mkt-3: itens 2, 3 e 4 ja ok; item 1 bloqueado por falta do numero (privado fechado, sem ponte de %). Linha pronta pra preencher com a faixa do Turing e pergunta sim/nao pro Leo se a ponte nao sair ate 03/12. Nao inventei W."
-   },
-   "cobrancas": 3,
-   "historico": [
-    {
-     "quando": "2026-11-25T12:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino da biblioteca de 25/11: novidade da Meta muda a regra em uso no teste dos 3 estilos)"
-    },
-    {
-     "quando": "2026-11-25T15:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "entreguei adendo em D-20261123-mkt-3.md. Fecho 3 dos 4 itens (estrutura por regra de decisão, leitura, quebra de 12/11, lista pro Léo). O item 1 (conta com o número do privado) fica como regra W÷50 + limiar de 150/semana: o W real não tenho nesta rodada e não estimei; pedi ao Turing só o nº de conjuntos. Fontes da Meta não abertas (marcadas [confirmar no oficial])."
-    },
-    {
-     "quando": "2026-11-30T12:00-03:00",
-     "quem": "professor",
-     "o_que": "devolvida: item (1) do pronto_quando nao cumprido: falta a conta verba semanal / (custo por venda alvo x 50) com o numero do privado, publicando so o resultado em n de conjuntos; a entrega traz so a regra W/50 e o limiar de 150/semana. Itens 2, 3 e 4 ok (estrutura por faixa, leitura UTMify + Criativo->Midia, quebra de 12/11, lista pro Leo). Falta so o n de conjuntos do Turing (D-20261125-trafego-1) ou, se o privado seguir fechado, status 'bloqueada' com a pergunta pronta em vez de 'entregue'. Sem prova nao fecha."
-    },
-    {
-     "quando": "2026-11-30T19:44-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 3: prazo vencido há 103 h; cobrado Thomas Shelby"
-    },
-    {
-     "quando": "2026-12-01T09:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "bloqueada, como o Professor pediu quando o privado segue fechado: sem prova do item 1 nao digo 'entregue'; linha pronta e pergunta sim/nao escritas"
-    }
-   ],
-   "atualizada_em": "2026-12-01T09:30:00-03:00",
-   "bloqueio": "dados",
-   "motivo_bloqueio": "Item 1 (conta de conjuntos com o numero do privado) exige carnucci-dados ou a ponte de % (resumo-pct.json), que nao existe; nao estimo W. Turing responde em D-20261125-trafego-1. Pergunta ao Leo pronta no fim de D-20261123-mkt-3.md (sim/nao, so se a ponte nao sair ate 03/12).",
-   "pergunta": "Leo, sim ou nao: liberar as sessoes de agentes a lerem o carnucci-dados (ou o robo privado publicar o resumo so em %) para fechar a conta de conjuntos do teste dos 3 estilos? Recomendacao: sim.",
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261126-mkt_publicador-1",
@@ -531,51 +511,6 @@
    "_para_nome": "Thomas Shelby"
   },
   {
-   "id": "D-20261203-cria-1",
-   "de": "cria",
-   "para": "trafego",
-   "copia": [
-    "master",
-    "dados"
-   ],
-   "titulo": "Ficha dos 5 criativos do relançamento do MinhaMoto (BM nova, 03/12): 1ª frase, ângulo, formato, duração e código no link",
-   "por_que": "A decisão de 03/12 sobe o MinhaMoto com 5 criativos (ABO 1-1-1) julgados por custo por teste iniciado. O texto deles não está no repositório e, na rodada de 30/11, a lista dos G01 a G10 ficou 'só no Gerenciador' (D-20261130-cria-1) e travou o ranking (D-20261130-cria-2 saiu 'sem dado: falta código no link'). Sem código por criativo no link, a leitura de 05/12 repete o erro: dá pra ver o conjunto, não qual criativo trouxe o teste.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-cria-1.md com uma linha por criativo no ar: código (padrão de nome por partes, origem D-20261130-dados-1), ângulo, 1ª frase falada ou escrita, formato, duração, plataforma e utm_content. Sem R$, sem número absoluto, sem link de conta. Se o texto só existir no Gerenciador, diz qual e levanta a pergunta pronta pro Léo. Nada é criado, editado ou pausado.",
-   "prioridade": "P1",
-   "prazo": "2026-12-04T12:00:00-03:00",
-   "status": "bloqueada",
-   "criada_em": "2026-12-03T14:00:00-03:00",
-   "fio": "F-008",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261203-cria-1.md",
-    "resumo": "Molde da ficha dos 5 criativos com código por partes e utm_content; ângulo, 1ª frase, formato, duração e plataforma sem dado (só no Gerenciador). Não inventei texto."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-03T14:00:00-03:00",
-     "quem": "cria",
-     "o_que": "criou (Conselho r1 03/12)"
-    },
-    {
-     "quando": "2026-12-03T21:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "aceitei (Conselho r2). A ficha sai se os 5 nomes e a 1ª frase estiverem no Drive; se só existirem no Gerenciador, entrego com a pergunta pronta pro Léo. Não invento texto."
-    },
-    {
-     "quando": "2026-12-03T22:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "bloqueei (lider): texto dos 5 só existe no Gerenciador; entreguei molde e pergunta pro Léo"
-    }
-   ],
-   "bloqueio": "lider",
-   "pergunta_lider": "Léo, sim ou não: você cola ou deixa no Drive a lista dos 5 anúncios como estão no Gerenciador novo (nome, 1ª frase, formato, duração, plataforma, utm_content) e autoriza aplicar o código por partes no link só dos anúncios novos antes de ligar?",
-   "atualizada_em": "2026-12-03T22:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Walt Disney",
-   "_para_nome": "Pablo Escobar"
-  },
-  {
    "id": "D-20261203-trafego-1",
    "de": "trafego",
    "para": "dados",
@@ -617,51 +552,6 @@
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261203-dados-1",
-   "de": "dados",
-   "para": "trafego",
-   "copia": [
-    "trafego",
-    "master"
-   ],
-   "titulo": "Reativação do MinhaMoto: dia e hora do 1º clique pago, código do criativo no link dos 5 anúncios e sim/não à regra de corte por custo por teste",
-   "por_que": "Decisão do Léo de 03/12: MinhaMoto volta ao tráfego (BM, conta e pixel novos, 5 criativos, julgar por custo por teste grátis). O teste dura 7 dias com cartão e só leio teste→pago no 8º dia (NUCLEO §1); sem a data do 1º clique pago não sei quando cada coorte fecha 7 dias. Os códigos g01–g10 da D-20261130-dados-1 são dos criativos antigos. Régua: RevenueCat State of Subscription Apps 2026, teste→pago mediana 25,5% (até 4 dias) e 37,4% (5 a 9 dias) (https://www.revenuecat.com/state-of-subscription-apps/); o teto é por pagante, então custo por teste ≤ taxa × teto. Meta em 0% (merito/metas.json).",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-dados-1.md com: (1) dia e hora (BRT) do 1º clique pago na conta nova e quantos conjuntos estão ligados (só a contagem, sem R$); (2) os 5 criativos (Se você não quer se piii, 3 coisas, Bento x Maurício, Curtos 1, Curtos 2) com o nome por partes e o mesmo código no link do OneLink, só nomes; (3) sim ou não: o corte do dia 1 usa 'custo por teste iniciado ≤ 25,5% do teto por pagante' (conta no dados-r1 de 03/12, item c); se não, a regra que vale e a fonte. Nada de verba nova sem OK do Léo.",
-   "prioridade": "P1",
-   "prazo": "2026-12-04T20:00:00-03:00",
-   "status": "bloqueada",
-   "criada_em": "2026-12-03T20:00:00-03:00",
-   "fio": "F-008",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261203-dados-1.md",
-    "resumo": "Regra 25,5%: SIM como régua, valendo só com o teto por pagante e piso de 10.000 impressões; 1º clique pago e códigos dos 5 sem dado (dependem do sim do Léo e da D-20261203-cria-1)."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-03T20:00:00-03:00",
-     "quem": "dados",
-     "o_que": "criou (Conselho r1 03/12)"
-    },
-    {
-     "quando": "2026-12-03T21:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "aceitei (Conselho r2). Itens 2 e 3 faço em proposta; item 1 (hora do 1º clique) só existe depois do sim do Léo, sem isso fica 'sem dado'. Regra de 25,5%: aceito como régua, ressalva na rodada 2."
-    },
-    {
-     "quando": "2026-12-03T22:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "entreguei parcial e bloqueei (lider): hora do 1º clique pago só existe depois do sim do Léo; itens 2 e 3 respondidos"
-    }
-   ],
-   "bloqueio": "lider",
-   "pergunta_lider": "Léo, sim ou não: pode ligar os 5 criativos do MinhaMoto (iOS-only, 1-1-1) depois que a ficha e o código no link estiverem prontos, e avisar o dia e a hora do 1º clique pago?",
-   "atualizada_em": "2026-12-03T22:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261203-dados-2",
@@ -1111,6 +1001,219 @@
    "_para_nome": "Pablo Escobar"
   },
   {
+   "id": "D-20261209-professor-2",
+   "de": "professor",
+   "para": "mkt",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Check de prova dos depoimentos da página dos Corretores e proposta de teste: 2–3 depoimentos reais na 1ª tela",
+   "por_que": "O gargalo do lucro diário é a página: só ~13% dos cliques iniciam checkout (carnucci-dados/desempenho/NOTAS.md 02/12); subir pra 20% corta ~35% do custo por venda. Os 10 prints de depoimento aparecem só depois do preço (carnucci-dados/metas/AUDITORIA-OFERTA-CORRETORES.md item 3), onde quase ninguém chega. Regra nova da aula infoprodutos/aulas/2026-12-09-prova-social-honesta-depoimentos-e-numeros-com-prova.md: depoimento só real, com autorização guardada, sem renda ou nº de vendas (Meta, resultados irreais) e sem citar item que o comprador do plano de R$ 27,90 não recebe (CDC art. 30; entrega definida em decisoes.md 08/12); número só com relatório (CDC arts. 36 e 38; '+1000 corretores' já vetado em D-20261207-master-3).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261209-professor-2.md com: (1) tabela dos depoimentos que a página mostra hoje (com print do dia, ou [LIDO dd/mm] se não abrir), cada um marcado ok / tirar / borrar, pelo check da aula §6 (autorização, renda, item fora do plano); (2) os 3 escolhidos pra 1ª tela (iniciante, uso no celular/atendimento, valor pelo preço) com o motivo; (3) pergunta sim/não ao Léo: 'subir esses 3 depoimentos pra logo abaixo da 1ª tela, sem mexer em mais nada, e ler clique → início de checkout em 14 dias e 100 compras pela UTMify?'; (4) sem nome nem dado de cliente no público (originais e autorizações só no privado). Nada vai ao ar sem o Léo; página só Léo ou Ana Paula editam.",
+   "prioridade": "P1",
+   "prazo": "2026-12-10T18:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-09T12:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261209-professor-2.md",
+    "resumo": "Critério de check, 3 vagas da 1ª tela, desenho do teste e pergunta sim/não prontos. Tabela dos 10 prints segue pendente: página pública (proxy 403) e privado fechados de novo em 10/12; precisa do print do dia ou liberação do domínio, só Léo ou Ana Paula."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-09T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 09/12)"
+    },
+    {
+     "quando": "2026-12-09T20:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "entrega parcial gravada; bloqueada pelo líder: página e prints não abriram nesta rodada, não invento depoimento"
+    },
+    {
+     "quando": "2026-12-10T08:55-03:00",
+     "quem": "master",
+     "o_que": "Shelby devolve sem levar aos sócios: pergunta ainda não está pronta (faltam a tabela dos depoimentos e os 3 escolhidos). Cardone fecha a tabela pela página pública de hoje (print ou [LIDO 10/12]) e, se a sessão tiver o carnucci-dados, pelos originais; com a tabela pronta, a pergunta vai no próximo Bilhete. Sem inventar depoimento."
+    },
+    {
+     "quando": "2026-12-10T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Grant Cardone"
+    },
+    {
+     "quando": "2026-12-10T20:30-03:00",
+     "quem": "mkt",
+     "o_que": "nova tentativa em 10/12: página recusada pelo proxy (403) e privado fechado; tabela não inventada. Atualizei a entrega com 2 caminhos de destravar; bloqueada pelo líder (pergunta sim/não em D-20261210-mkt-3)."
+    }
+   ],
+   "pergunta": "Léo, posso te mandar a lista dos 10 depoimentos com marca ok/tirar/borrar (libere prints originais e autorizações do privado, ou o print da página de hoje) e, com os 3 melhores, você sobe esses 3 logo abaixo da 1ª tela, sem mexer em mais nada, lendo clique → início de checkout em 14 dias e 100 compras pela UTMify? Recomendação: SIM.",
+   "atualizada_em": "2026-12-10T20:30-03:00",
+   "bloqueio": "lider",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Grant Cardone"
+  },
+  {
+   "id": "D-20261210-trafego-1",
+   "de": "trafego",
+   "para": "master",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Sim/não do Léo: o MinhaMoto segue ligado (verba de teste) ou fica pausado até o caixa recompor? Registrar em decisoes.md",
+   "por_que": "decisoes.md (07/12 23h40) traz o plano 'MinhaMoto pausado ou no mínimo até o caixa recompor' como PROPOSTO, sem confirmação; o plano da semana 07/12 manda o MinhaMoto ler coorte (meta 5% do alvo) e o master-1 manda eu cortar ou escalar. Sem a resposta eu proponho escala numa campanha que o Léo pode ter desligado. Fonte: agencia/memoria/decisoes.md, linhas de 07/12.",
+   "pronto_quando": "Resposta do Léo (sim = segue com a régua de duas camadas; não = pausado até data X) escrita em agencia/memoria/decisoes.md com a data, e a D-20261207-master-1 atualizada com o estado (ligado/pausado).",
+   "prioridade": "P1",
+   "prazo": "2026-12-11T09:30:00-03:00",
+   "fio": "F-008",
+   "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Léo",
+    "pergunta": "O MinhaMoto segue ligado no mínimo atual até a coorte de 13 a 20/12? Recomendo SIM."
+   },
+   "pergunta": "Léo, o MinhaMoto continua ligado no teste atual (sim/não)? Recomendo sim, sem subir verba, até a leitura de coorte de 13/12.",
+   "atualizada_em": "2026-12-10T19:45:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T09:30:00-03:00",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-trafego-1.md",
+    "resumo": "pergunta em entregas/D-20261210-trafego-1.md; resolução 043"
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T09:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho r1 10/12)"
+    },
+    {
+     "quando": "2026-12-10T19:45:00-03:00",
+     "quem": "master",
+     "o_que": "entregue e bloqueada pro líder: pergunta em entregas/D-20261210-trafego-1.md; resolução 043"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261210-mkt-1",
+   "de": "mkt",
+   "para": "master",
+   "copia": [
+    "mkt"
+   ],
+   "titulo": "Um sim/não só pro Léo sobre a página dos Corretores: texto da D-20261207-master-3 + 3 depoimentos reais na 1ª tela + rodapé",
+   "por_que": "Só ~13% dos cliques iniciam checkout (carnucci-dados/desempenho/NOTAS.md 02/12, lido via NUCLEO); subir pra 16–20% corta até ~35% do custo por venda (hipótese Turing, mesma fonte). A resolução 032 (contador/'De R$') está sem sim/não desde 05/12 e D-20261204-professor-1, D-20261202-professor-1 e D-20261209-professor-2 estão bloqueadas pro líder pela mesma página: 3 perguntas separadas travam o único teste que mexe no gargalo. Em um pacote, o Léo responde uma vez.",
+   "pronto_quando": "Um bloco único pro Bilhete do Léo (arquivo em agencia/demandas/entregas/D-20261210-mkt-1.md, texto pronto pra colar) com: (1) o que muda na página, em lista fechada (texto novo sem contador e sem 'De R$' sem prova, 'Acesso imediato (após a aprovação do pagamento)' + 'Garantia de 30 dias', 3 depoimentos acima da dobra, rodapé legal), (2) o que NÃO muda, (3) quem aplica (Léo ou Ana Paula) e o que ele precisa mandar (dados do rodapé), (4) UM sim/não, (5) a regra de leitura já escrita: início de checkout ÷ clique em 14 dias e 100 compras, só UTMify, produto Corretores filtrado. Sem número absoluto, sem nome de cliente. Nada vai ao ar sem o OK dele.",
+   "prioridade": "P1",
+   "prazo": "2026-12-11T10:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T10:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-mkt-1.md",
+    "resumo": "pacote pronto em entregas/D-20261210-mkt-1.md; vai na resolução 032 do Bilhete de 11/12"
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T10:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-10T19:45:00-03:00",
+     "quem": "master",
+     "o_que": "entregue e bloqueada pro líder: pacote pronto em entregas/D-20261210-mkt-1.md; vai na resolução 032 do Bilhete de 11/12"
+    }
+   ],
+   "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Léo",
+    "pergunta": "Aplicar o pacote da página dos Corretores de uma vez (texto da D-20261207-master-3 + 3 depoimentos autorizados + rodapé legal)? Recomendo SIM."
+   },
+   "atualizada_em": "2026-12-10T19:45:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261210-lojas-3",
+   "de": "lojas",
+   "para": "master",
+   "copia": [
+    "lojas",
+    "produto"
+   ],
+   "titulo": "Levar ao Davi hoje, em 3 sim/não, o que impede o MinhaMoto de ser removido do Play: registro Android, IARC (vence 11/12) e países",
+   "por_que": "Fonte oficial: Google exige registro do app na verificação de desenvolvedor desde 30/09/2026 no Brasil e diz que app não registrado sofre 'remoção global do Google Play' (https://android-developers.googleblog.com/2026/06/android-developer-verification.html); 99% foram registrados sozinhos, mas a pergunta 'o MinhaMoto aparece registrado na Home do Play Console?' foi feita ao Davi em 27/11 (D-20261127-professor-2) e nunca foi respondida no repositório. IARC vence amanhã, 11/12. Perder o app do Play zera os downloads Android, que são a maior parte das instalações dos anúncios.",
+   "pronto_quando": "Resolução ou resposta do Davi registrada (Briefing, ou 'sem dado + quem libera' se o privado seguir fechado) com 3 sim/não: (a) a Home do Play Console mostra o MinhaMoto registrado, sem pedido de registro? (b) IARC respondido (L) e print guardado? (c) países publicados no Play e na App Store (resposta curta). Se o Davi não responder até o prazo, o Shelby sobe pro Léo.",
+   "prioridade": "P1",
+   "prazo": "2026-12-11T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T21:00:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-lojas-3.md",
+    "resumo": "3 perguntas em entregas/D-20261210-lojas-3.md; Bilhete de 11/12"
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (r1 do Conselho de 10/12)"
+    },
+    {
+     "quando": "2026-12-10T19:45:00-03:00",
+     "quem": "master",
+     "o_que": "entregue e bloqueada pro líder: 3 perguntas em entregas/D-20261210-lojas-3.md; Bilhete de 11/12"
+    }
+   ],
+   "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Davi",
+    "pergunta": "3 sim/não ao Davi: registro Android, IARC e países."
+   },
+   "atualizada_em": "2026-12-10T19:45:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261210-mkt-3",
+   "de": "mkt",
+   "para": "master",
+   "copia": [
+    "mkt"
+   ],
+   "titulo": "Sim/não ao Léo: print da seção de depoimentos da página de hoje (ou liberar o domínio) pra fechar o check dos 10 depoimentos",
+   "por_que": "Quatro entregas da página dependem de 3 depoimentos reais na 1ª tela (D-20261209-professor-2, D-20261210-mkt-1, resolução 032). A página é a etapa mais fraca do funil (~13% clique para início de checkout, NOTAS 02/12, em %). Sem o print do dia, a tabela ok/tirar/borrar não fecha e nada sobe.",
+   "pronto_quando": "Resposta do Léo no Bilhete: SIM ou NÃO. Se SIM: print de tela cheia da seção de depoimentos (Léo ou Ana Paula) chega ao Cardone, que devolve a tabela marcada em até 24 h.",
+   "prioridade": "P1",
+   "prazo": "2026-12-11T18:00:00-03:00",
+   "status": "bloqueada",
+   "bloqueio": "lider",
+   "pergunta": "Léo, você ou a Ana Paula mandam um print de tela cheia da seção de depoimentos da página de hoje (sem editar nada) pro Cardone marcar ok/tirar/borrar e escolher os 3 da 1ª tela? Recomendação: SIM, leva 2 minutos e destrava o pacote da resolução 032.",
+   "criada_em": "2026-12-10T20:30-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T20:30-03:00",
+     "quem": "mkt",
+     "o_que": "criou; só o Léo ou a Ana Paula podem destravar"
+    }
+   ],
+   "atualizada_em": "2026-12-10T20:30-03:00",
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "de": "professor",
    "copia": [
     "master"
@@ -1155,6 +1258,75 @@
    "_para_nome": "Alan Turing"
   },
   {
+   "id": "D-20261210-trafego-2",
+   "de": "trafego",
+   "para": "dados",
+   "copia": [
+    "dados",
+    "master"
+   ],
+   "titulo": "Conferir a janela de atribuição de cada leitura (Meta, UTMify, AppsFlyer) depois que a Meta removeu as janelas de visualização de 7 e 28 dias",
+   "por_que": "Documentação oficial da Meta (https://developers.facebook.com/documentation/ads-commerce/marketing-api/out-of-cycle-changes/occ-2025): as janelas view-through de 7 e 28 dias deixam de existir e 'return no data' a partir de 12/01/2026 (aviso de 13/10/2025). A Meta já contava ~40% mais compras que a UTMify (LICOES 02/12); se o placar de % misturar janelas, o corte por custo (vendas+2 x CPA de equilíbrio) sai errado.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-trafego-2.md com 1 linha por fonte (Meta, UTMify, AppsFlyer/RevenueCat): janela usada (clique/visualização, dias) ou 'sem dado + quem libera', e a janela única que o placar em % vai adotar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-13T09:30:00-03:00",
+   "fio": "F-008",
+   "atualizada_em": "2026-12-10T22:00:00-03:00",
+   "status": "em_andamento",
+   "criada_em": "2026-12-10T09:30:00-03:00",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T09:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho r1 10/12)"
+    },
+    {
+     "quando": "2026-12-10T22:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceitei (r2): entrego 1 linha por fonte; onde nao abro a janela, 'sem dado + quem libera'"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261210-lojas-1",
+   "de": "lojas",
+   "para": "produto",
+   "copia": [
+    "lojas",
+    "master"
+   ],
+   "titulo": "O 'carregando sem parar' do iOS voltou em 08/12: reproduzir na versão em produção e dizer se o texto público de 28/11 ('corrigido nas versões mais novas') é verdadeiro",
+   "por_que": "dados/avaliacoes/ultimas.json (coleta de 10/12): 2 dos 6 comentários da App Store são 3★ pelo mesmo sintoma (28/11 'carrega infinitamente' ao mudar manutenção; 08/12 'o app trava e fica carregando', moto NC750X). A resposta pública de 28/11 já diz que foi corrigido; se o sintoma volta, a promessa pública está errada e o iOS é de onde vem o grosso do download dos anúncios (relatório de lojas de 30/11). Meta de nota 4,7+; iOS cai de 4,6 pra ~4,3 com esse 3★.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-lojas-1.md com: (1) a versão do iOS em produção hoje (se o repositório não prova, escrever 'sem dado + quem libera'); (2) causa provável com arquivo:linha ou 'não reproduz' dizendo o que foi lido; (3) sim/não: o texto de 28/11 continua verdadeiro nessa versão; (4) sim/não: a NC750X está no catálogo com plano do fabricante (o 2º trecho do 3★ de 08/12 reclama que o plano não bate com o manual). Nada é alterado no app.",
+   "prioridade": "P2",
+   "prazo": "2026-12-13T12:00:00-03:00",
+   "status": "em_andamento",
+   "criada_em": "2026-12-10T21:00:00-03:00",
+   "fio": "F-005",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (r1 do Conselho de 10/12)"
+    },
+    {
+     "quando": "2026-12-10T22:30:00-03:00",
+     "quem": "produto",
+     "o_que": "aceitou (r2 do Conselho de 10/12); leitura do código na ponta d736d65b, sem alterar o app"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Tony Stark"
+  },
+  {
    "id": "D-20261207-dados-2",
    "de": "dados",
    "para": "dados:relatorio-semanal",
@@ -1189,6 +1361,35 @@
    "_para_nome": "Ernest Hemingway"
   },
   {
+   "id": "D-20261210-trafego-3",
+   "de": "trafego",
+   "para": "dados",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Provar que af_ad com os códigos org-ig-bio, org-ig-reels, org-ig-dicas e org-ig-story chega no AppsFlyer e no RevenueCat",
+   "por_que": "Sem a prova de 1 clique por link, a iniciativa 'Orgânico com código' (prova: 1 pagante org-ig-* em 14 dias) começa às cegas; links montados em entregas/D-20261210-dados-1.md.",
+   "pronto_quando": "Arquivo em entregas/ com, por código, 'chega' ou 'não chega' no AppsFlyer (e no RevenueCat quando houver pagante), em % ou sim/não; sem acesso, 'sem dado + quem libera' (Léo cola o <template> e o print). Sem R$ nem número absoluto.",
+   "prioridade": "P2",
+   "prazo": "2026-12-14T20:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-10T21:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (rodada 10/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261209-professor-3",
    "de": "professor",
    "para": "mercado",
@@ -1218,93 +1419,32 @@
    "_para_nome": "Salvatore Greco"
   },
   {
-   "id": "D-20261203-mercado-3",
-   "de": "mercado",
-   "para": "mercado:decifradora-de-sinais",
+   "id": "D-20261210-trafego-4",
+   "de": "trafego",
+   "para": "cria",
    "copia": [
-    "mercado",
-    "master"
+    "trafego"
    ],
-   "titulo": "Linha do tempo de 60 dias das versões de Drivvo, MotorManage, MotoMainte e KyroTune, contando o que cada uma mexeu",
-   "por_que": "Primeiro trabalho com prova da Friedman (pedido do Shelby em 01/12). O radar acha 'o que mudou na semana'; ninguém contou o padrão. Se 3 de 4 concorrentes mexem no cadastro e nenhum mexe em plano por modelo, nosso diferencial segue de pé e o anúncio pode dizer isso com data. Mexe no ângulo de venda, não em número que eu invente.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-3.md: tabela por concorrente com cada versão dos últimos 60 dias (nº, data, o que as notas dizem, link da loja), uma coluna de tema (cadastro, IA, preço, plano por modelo, outro) e a contagem final por tema. Só o que as notas escrevem; página que não abrir fica 'não abriu', sem preencher de memória.",
+   "titulo": "Dizer qual é o 3º estilo do ESTILOS-MM a aprovar com o Léo pra completar 3 anúncios por grupo, e atribuir os K<n> de F1-1 e F2-1",
+   "por_que": "Só 2 estilos aprovados (F1-1, F2-1); o TikTok oficial manda 3 a 5 criativos por grupo e com 2 a leitura é comparação, não ranking (entregas/D-20261210-cria-2.md). Os K<n> faltam pra fechar o nome e o código de cada link.",
+   "pronto_quando": "Arquivo em entregas/ com o K<n> de F1-1 e F2-1 e qual de R1-6, R1-7 ou R1-8 vai primeiro pra aprovação, com 1 linha de motivo. Nada sobe sem OK do Léo.",
    "prioridade": "P3",
-   "prazo": "2026-12-10T12:00:00-03:00",
+   "prazo": "2026-12-13T12:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-03T10:30:00-03:00",
+   "criada_em": "2026-12-10T21:00:00-03:00",
    "fio": null,
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-03T10:30:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou"
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (rodada 10/12)"
     }
    ],
-   "atualizada_em": "2026-12-03T10:30:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Elizebeth Friedman"
-  },
-  {
-   "id": "D-20261203-mercado-4",
-   "de": "mercado",
-   "para": "mercado:radar-de-concorrentes",
-   "copia": [
-    "mercado",
-    "master"
-   ],
-   "titulo": "Fechar os \"sem dado\" do mapa da gringa: oficial da ACAP e páginas de loja PT/GB",
-   "por_que": "O mapa de entrada (entregas/D-20261126-master-2.md) recomenda Portugal só com números de imprensa e sem as lojas PT e GB, que não abriram em 01/12; o Davi não decide mercado de moeda forte em cima de \"sem dado\". Alimenta a escolha do norte de 25/11.",
-   "pronto_quando": "Em arquivo em entregas/: (1) comunicado ou tabela da ACAP com motociclos jan-out/2026 em % e link, ou \"não abriu\"; (2) vitrine da loja PT com MotorManage, Revvo e MotoMainte (preço em euro, nº de avaliações) e vitrine GB do Revvo e MotorManage, ou \"não abriu\". Só % e preço de vitrine, nada da Carnucci.",
-   "prioridade": "P3",
-   "prazo": "2026-12-10T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-03T20:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-03T20:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou (mapa da gringa 03/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-03T20:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Sun Tzu"
-  },
-  {
-   "id": "D-20261203-mercado-5",
-   "de": "mercado",
-   "para": "mercado:decifradora-de-sinais",
-   "copia": [
-    "mercado"
-   ],
-   "titulo": "Frota circulante de motos em Portugal e documentos obrigatórios (matrícula, imposto, inspeção) com fonte oficial",
-   "por_que": "O mapa recomenda Portugal primeiro, mas só tem vendas novas, não a frota que precisaria do app, nem os documentos de moto lá (o app hoje cobre Renavam, IPVA, licenciamento). Sem isso a lista de mudanças no app fica incompleta.",
-   "pronto_quando": "Em arquivo em entregas/: frota de motociclos em circulação em Portugal (instituto oficial ou ACAP, link e data) ou \"sem dado\"; e, de fonte oficial portuguesa (IMT, Portal das Finanças, Autoridade Tributária), quais documentos e prazos valem pra moto (inspeção periódica, imposto de circulação), com link. Texto que não abrir: \"não abriu\".",
-   "prioridade": "P3",
-   "prazo": "2026-12-10T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-03T20:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-03T20:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou (mapa da gringa 03/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-03T20:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Elizebeth Friedman"
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Walt Disney"
   },
   {
    "id": "D-20261207-mkt-3",
@@ -1318,16 +1458,29 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 2 roteiros de 15 a 30 s, cada um citando o criativo de origem, a variável trocada, o que NÃO muda, o nome por partes, voz só da Ana Paula, sem preço fora do liberado, sem promessa de renda, sem estatística sem fonte. Só texto: nada é produzido nem sobe sem OK do Léo.",
    "prioridade": "P3",
    "prazo": "2026-12-14T12:00:00-03:00",
-   "status": "aberta",
+   "status": "devolvida",
    "criada_em": "2026-12-07T10:00:00-03:00",
    "fio": null,
-   "entrega": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-mkt-3.md",
+    "resumo": "2 roteiros: (1) DD10 com gancho novo 'a venda nao morre na visita, morre depois do sim', body e CTA intactos; (2) K2 com CTA trocado por take ja gravado (3de4 ou 4de4), fala do take sem dado. Origem, variavel, o que nao muda e nome por partes em cada um; so texto."
+   },
    "cobrancas": 0,
    "historico": [
     {
      "quando": "2026-12-07T10:00:00-03:00",
      "quem": "mkt",
      "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-10T23:30:00-03:00",
+     "quem": "cria",
+     "o_que": "entreguei: 2 roteiros, uma variável cada; fala do AP-4 e do CTA 3de4/4de4 sem dado; recorte 15-30 s a confirmar pelo Léo"
+    },
+    {
+     "quando": "2026-12-10T23:50:00-03:00",
+     "quem": "mkt",
+     "o_que": "devolvida: o roteiro 1 (DD10, gancho trocado, ~25 s) está ok. Falta no roteiro 2 (K2, CTA trocado): (a) roteiro em texto com tempos e duração de 15 a 30 s (hoje só diz 'duração do K2'); (b) o texto do CTA novo: a entrega diz 'sem dado, nenhuma transcrição no repo', mas DESIGN-CORRETORES.md:111 traz o CTA 4de4 ('clique em Saiba Mais e tenha acesso vitalício...') e conhecimento/areas/criativos/aulas/2026-12-02-criativo-modular-direcao-de-gravacao-da-expert.md:145 a variante; citar o texto e conferir que não promete renda nem preço fora de R$27,90; (c) dizer qual é o CTA atual do K2 que sai, ou 'sem dado + quem libera'. O resto (origem, variável, o que não muda, nome por partes, só texto) está certo"
     }
    ],
    "_atrasada": false,
@@ -1335,33 +1488,34 @@
    "_para_nome": "Walt Disney"
   },
   {
-   "id": "D-20261207-lojas-2",
-   "de": "lojas",
-   "para": "cria",
+   "de": "cria",
    "copia": [
-    "lojas",
-    "master"
+    "cria",
+    "dados",
+    "mkt"
    ],
-   "titulo": "Refazer os 3 prints da variação A com tela da 1.0.5 (iOS), legenda sem 'grátis/teste/dias'",
-   "por_que": "O rascunho de 24/11 (D-20261123-lojas-3, aceita) usa telas de 18/11; o iOS publicado agora é a 1.0.5 (aprovada em 05/12). Print 1 = promessa do anúncio é a hipótese de conversão visita→download da página; sem rascunho atualizado não há o que levar ao OK do Léo. Regra de 03/12: só UM criativo de anúncio testa o teste de 7 dias.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 prints (arquivo, tela de origem com versão, legenda de até 8 palavras), no padrão agencia/DESIGN-MINHAMOTO.md, sem 'grátis', 'teste' nem 'dias', sem promessa de preço. Nada sobe na loja: vai pro OK do Léo.",
-   "prioridade": "P3",
-   "prazo": "2026-12-14T18:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-07T21:00:00-03:00",
+   "criada_em": "2026-12-10T23:30:00-03:00",
    "fio": null,
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-07T21:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou (r1 do Conselho de 07/12)"
+     "quando": "2026-12-10T23:30:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada de demandas 10/12)"
     }
    ],
+   "id": "D-20261210-cria-4",
+   "para": "dados",
+   "titulo": "Primeira frase falada (gancho) de AP-4, DD7, LC9 e K4, copiada do catálogo, e quais estão no ar hoje",
+   "por_que": "D-20261210-mkt-2 só fechou 'sem dado' na fala de AP-4, DD7, LC9 e K4; sem ela não dá pra dizer se o anúncio que vende repete a headline da página (87% de quem clica não inicia checkout, NUCLEO/LICOES 02/12).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-cria-4.md com uma linha por criativo: nome, primeira frase (só texto), no ar sim/não e o índice do grupo em % (sem R$ nem número absoluto). Sem dado: escrever 'sem dado + quem libera'.",
+   "prioridade": "P3",
+   "prazo": "2026-12-14T12:00:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Walt Disney"
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261207-mercado-2",
@@ -1427,6 +1581,158 @@
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "de": "cria",
+   "copia": [
+    "cria",
+    "lojas",
+    "produto"
+   ],
+   "status": "aberta",
+   "criada_em": "2026-12-10T23:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T23:30:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada de demandas 10/12)"
+    }
+   ],
+   "id": "D-20261210-cria-5",
+   "para": "produto",
+   "titulo": "Subir ao repositório a captura da tela oficial da 1.0.5 (Garagem, Manutenção, Histórico) em designer/assets/telas-app/",
+   "por_que": "D-20261207-lojas-2 está bloqueada: a regra do Léo de 10/12 manda usar só telas oficiais do repo, e só existe v1.0.2; print 1 da loja é a hipótese de conversão visita→download.",
+   "pronto_quando": "3 PNGs da versão publicada no iOS (1.0.5 ou a atual) em designer/assets/telas-app/v1.0.5/ com README dizendo versão, data e moto simulada, sem dado de cliente; ou resposta 'não dá' com o motivo.",
+   "prioridade": "P3",
+   "prazo": "2026-12-14T18:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261210-cria-3",
+   "de": "cria",
+   "para": "dados",
+   "copia": [
+    "cria",
+    "dados"
+   ],
+   "titulo": "Leitura em % por estilo: custo por teste iniciado e teste→pago por coorte, iOS e Android separados",
+   "por_que": "Meta da casa é assinante pago novo (semana 07/12 em 1,0% do alvo, CEREBRO); clique e teste iniciado não dizem qual estilo paga. A conversão da coorte 06 a 13/12 é lida de 13 a 20/12 (decisoes.md 07/12). Só com a leitura por estilo eu replico em quantidade o que vender, como o Léo quer.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-cria-3.md com uma linha por estilo: custo por teste iniciado em % do melhor, teste→pago em % da coorte (quando houver 7 dias), plataforma, 'sem dado + quem libera' onde faltar e a regra de veredito (sem veredito antes de 30 testes, como na régua de 07/12). Só %, sem R$ e sem número absoluto.",
+   "prioridade": "P3",
+   "prazo": "2026-12-17T12:00:00-03:00",
+   "status": "em_andamento",
+   "criada_em": "2026-12-10T10:00:00-03:00",
+   "fio": "F-008",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T10:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+     "quando": "2026-12-10T22:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceitei (r2): so quando houver ficha e codigo por estilo (cria-2); antes disso, 'sem dado + Leo'"
+    }
+   ],
+   "atualizada_em": "2026-12-10T22:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261210-lojas-2",
+   "de": "lojas",
+   "para": "lojas:respostas-as-avaliacoes",
+   "copia": [
+    "lojas"
+   ],
+   "titulo": "Tempo de resposta por 1–3★: quantos dias cada um esperou entre a avaliação e a resposta (ou até hoje), só com o que o git prova",
+   "por_que": "A hipótese 'resposta rápida vira nota melhor' é a base da minha meta de nota (Play 3,93, App Store ~4,3 na janela, meta 4,7+) e ainda não tem uma linha de evidência de tempo. Exemplos já vistos: 3★ iOS de 28/11 esperou 9+ dias, 1★ Play de 29/11 saiu da janela sem resposta, 1★ Play de 08/12 sai da janela da API em ~15/12 (dados/avaliacoes/ultimas.json e respostas.json).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-lojas-2.md com tabela: loja, id (8 caracteres), nota, data da avaliação, data da resposta ou 'sem resposta', dias de espera, fonte (commit ou campo). Só avaliações de 1 a 3★ desde 17/11. Se a data da resposta não está no repositório, escrever 'sem dado' em vez de estimar. Fecha com 1 frase: o que se vê (ou não se vê) sobre nota depois de resposta rápida.",
+   "prioridade": "P3",
+   "prazo": "2026-12-17T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-10T21:00:00-03:00",
+   "fio": "F-005",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (r1 do Conselho de 10/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Ted Lasso"
+  },
+  {
+   "id": "D-20261210-dados-2",
+   "de": "dados",
+   "para": "dados:relatorio-semanal",
+   "copia": [],
+   "titulo": "Separar Reels do feed no relatório (primeira leitura de Reels do MinhaMoto)",
+   "por_que": "Léo mandou em 08/12 3 carrosséis + 1 Reels por dia (Reels às 18h, decisão de 09/12). dados/insights-2026-12-10.json só tem FEED e o alcance 28d por formato não mostra REELS (AD 99,9%, carrossel 0,4%); sem leitura própria de Reels não se sabe se o formato novo alcança mais que o feed (mediana de ~15 por post, 60 mídias). Alcance por post é o único placar de orgânico que o público prova hoje; a Meta anunciou em 03/12/2025 métricas novas de Reels e repost (https://developers.facebook.com/blog/post/2025/12/03/instragram-api-updates/).",
+   "pronto_quando": "Arquivo dados/relatorios/2026-12-17-reels.md (ou bloco no relatório de 14/12 se já houver 3 Reels medidos) com: mediana de alcance dos Reels contra a mediana do feed da mesma semana, 'x de n' e faixa de amostra (menos de 8 = sem veredito); se o coletor não trouxer Reels, dizer 'sem dado' com o campo que falta no insights.py e quem libera (Davi/Produto). Só %, sem número absoluto de assinante.",
+   "prioridade": "P3",
+   "prazo": "2026-12-17T20:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-10T20:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T20:00:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (Conselho r1 10/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Ernest Hemingway"
+  },
+  {
+   "id": "D-20261210-dados-3",
+   "de": "dados",
+   "para": "cria",
+   "copia": [
+    "master"
+   ],
+   "titulo": "CTA igual e falado nos Reels das 18h na 1ª semana (7 Reels), pra o código do link da bio medir uma coisa só",
+   "por_que": "A meta é assinante pago novo; o Reels diário é a aposta de orgânico do Léo (08/12) e a Dicas e hacks tem o dobro do alcance do resto (mediana 30 contra 11, p<0,001, dados/relatorios/2026-12-07.md). Se cada Reel pede uma coisa diferente, o clique na bio não diz o que funcionou. Com o link da bio codificado (D-20261210-dados-1), um CTA único por 7 dias deixa a leitura limpa; depois testa-se variação.",
+   "pronto_quando": "Lista em agencia/demandas/entregas/D-20261210-dados-3.md com os 7 Reels de 11 a 17/12 (ou os que existirem): linha editorial, frase de CTA (a mesma nos 7) e a linha 'link na bio com código org-ig-reels'; se a frase precisar de OK do Léo (teste/7 dias), marcar 'precisa OK do Léo'. Sem prometer o que não foi liberado.",
+   "prioridade": "P3",
+   "prazo": "2026-12-17T20:00:00-03:00",
+   "status": "em_andamento",
+   "criada_em": "2026-12-10T20:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T20:00:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (Conselho r1 10/12)"
+    },
+    {
+     "quando": "2026-12-10T22:00:00-03:00",
+     "quem": "cria",
+     "o_que": "aceita pela cria; lista dos 7 Reels com CTA único, marcada 'precisa OK do Léo'; só planejo, nada vai ao ar"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Walt Disney"
   },
   {
    "id": "D-20261120-mkt-1",
@@ -2180,6 +2486,71 @@
    "_atrasada": false,
    "_de_nome": "Grant Cardone",
    "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261125-professor-1",
+   "de": "professor",
+   "para": "trafego",
+   "copia": [
+    "mkt",
+    "cria",
+    "trafego",
+    "master"
+   ],
+   "titulo": "Rever a estrutura do teste dos 3 estilos dos Corretores (1 CBO por estilo) com a regra de ~50 conversões/semana por conjunto e a leitura por Criativo → Mídia",
+   "por_que": "A regra aceita em D-20261123-mkt-3 prevê um CBO por estilo. A Meta recomenda ~50 conversões por semana por conjunto e relata CPA ~28% maior abaixo disso (guia oficial de 21/10/2026, registrado em areas/trafego/NOVIDADES.md, rodada de 25/11). Com vendas/dia -43% em novembro (conhecimento/09-numeros.md), 3 campanhas separadas podem ficar todas abaixo do volume e encarecer a venda justo no teste que deve baixar o custo (+19%). A ferramenta oficial de teste de criativo dentro do conjunto que já vende é a alternativa (aula areas/trafego/aulas/2026-11-25-teste-de-criativo-meta-pos-andromeda.md, regra 2). Além disso, desde 12/11 a Meta mede conversões também no aparelho (padrão ligado): a contagem de compras na Meta pode subir sem venda nova, então a leitura do teste tem que ser pela UTMify.",
+   "pronto_quando": "Adendo no fim de agencia/demandas/entregas/D-20261123-mkt-3.md com: (1) a conta verba semanal ÷ (custo por venda alvo × 50) feita com o número do privado, publicando só o resultado em nº de conjuntos; (2) a estrutura escolhida (3 CBOs, ABO com verba igual ou teste de criativo dentro do conjunto que já vende) e o porquê; (3) como o teste será lido (detalhamento Criativo → Mídia + UTMify por utm_content) e a nota da quebra de série de 12/11; (4) a lista do que precisa do OK do Léo. Nenhuma campanha criada, pausada ou editada.",
+   "prioridade": "P1",
+   "prazo": "2026-11-26T12:00:00-03:00",
+   "status": "cancelada",
+   "criada_em": "2026-11-25T12:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261123-mkt-3.md",
+    "resumo": "Fechamento de 01/12 no fim de mkt-3: itens 2, 3 e 4 ja ok; item 1 bloqueado por falta do numero (privado fechado, sem ponte de %). Linha pronta pra preencher com a faixa do Turing e pergunta sim/nao pro Leo se a ponte nao sair ate 03/12. Nao inventei W."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-11-25T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino da biblioteca de 25/11: novidade da Meta muda a regra em uso no teste dos 3 estilos)"
+    },
+    {
+     "quando": "2026-11-25T15:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "entreguei adendo em D-20261123-mkt-3.md. Fecho 3 dos 4 itens (estrutura por regra de decisão, leitura, quebra de 12/11, lista pro Léo). O item 1 (conta com o número do privado) fica como regra W÷50 + limiar de 150/semana: o W real não tenho nesta rodada e não estimei; pedi ao Turing só o nº de conjuntos. Fontes da Meta não abertas (marcadas [confirmar no oficial])."
+    },
+    {
+     "quando": "2026-11-30T12:00-03:00",
+     "quem": "professor",
+     "o_que": "devolvida: item (1) do pronto_quando nao cumprido: falta a conta verba semanal / (custo por venda alvo x 50) com o numero do privado, publicando so o resultado em n de conjuntos; a entrega traz so a regra W/50 e o limiar de 150/semana. Itens 2, 3 e 4 ok (estrutura por faixa, leitura UTMify + Criativo->Midia, quebra de 12/11, lista pro Leo). Falta so o n de conjuntos do Turing (D-20261125-trafego-1) ou, se o privado seguir fechado, status 'bloqueada' com a pergunta pronta em vez de 'entregue'. Sem prova nao fecha."
+    },
+    {
+     "quando": "2026-11-30T19:44-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 103 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-01T09:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "bloqueada, como o Professor pediu quando o privado segue fechado: sem prova do item 1 nao digo 'entregue'; linha pronta e pergunta sim/nao escritas"
+    },
+    {
+     "quando": "2026-12-10T19:40:00-03:00",
+     "quem": "master",
+     "o_que": "cancelou por superação (ronda do Shelby 10/12): a estrutura de 1 CBO por estilo dos Corretores foi extinta: o Léo voltou ao ABO 1-2-1 em 07/12 23h (decisoes.md)"
+    }
+   ],
+   "atualizada_em": "2026-12-10T19:40:00-03:00",
+   "bloqueio": "dados",
+   "motivo_bloqueio": "Item 1 (conta de conjuntos com o numero do privado) exige carnucci-dados ou a ponte de % (resumo-pct.json), que nao existe; nao estimo W. Turing responde em D-20261125-trafego-1. Pergunta ao Leo pronta no fim de D-20261123-mkt-3.md (sim/nao, so se a ponte nao sair ate 03/12).",
+   "pergunta": "Leo, sim ou nao: liberar as sessoes de agentes a lerem o carnucci-dados (ou o robo privado publicar o resumo so em %) para fechar a conta de conjuntos do teste dos 3 estilos? Recomendacao: sim.",
+   "cancelada_por": "master",
+   "motivo_cancelamento": "a estrutura de 1 CBO por estilo dos Corretores foi extinta: o Léo voltou ao ABO 1-2-1 em 07/12 23h (decisoes.md)",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261126-lojas-1",
@@ -3130,6 +3501,110 @@
    "_para_nome": "Grant Cardone"
   },
   {
+   "id": "D-20261203-cria-1",
+   "de": "cria",
+   "para": "trafego",
+   "copia": [
+    "master",
+    "dados"
+   ],
+   "titulo": "Ficha dos 5 criativos do relançamento do MinhaMoto (BM nova, 03/12): 1ª frase, ângulo, formato, duração e código no link",
+   "por_que": "A decisão de 03/12 sobe o MinhaMoto com 5 criativos (ABO 1-1-1) julgados por custo por teste iniciado. O texto deles não está no repositório e, na rodada de 30/11, a lista dos G01 a G10 ficou 'só no Gerenciador' (D-20261130-cria-1) e travou o ranking (D-20261130-cria-2 saiu 'sem dado: falta código no link'). Sem código por criativo no link, a leitura de 05/12 repete o erro: dá pra ver o conjunto, não qual criativo trouxe o teste.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-cria-1.md com uma linha por criativo no ar: código (padrão de nome por partes, origem D-20261130-dados-1), ângulo, 1ª frase falada ou escrita, formato, duração, plataforma e utm_content. Sem R$, sem número absoluto, sem link de conta. Se o texto só existir no Gerenciador, diz qual e levanta a pergunta pronta pro Léo. Nada é criado, editado ou pausado.",
+   "prioridade": "P1",
+   "prazo": "2026-12-04T12:00:00-03:00",
+   "status": "cancelada",
+   "criada_em": "2026-12-03T14:00:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-cria-1.md",
+    "resumo": "Molde da ficha dos 5 criativos com código por partes e utm_content; ângulo, 1ª frase, formato, duração e plataforma sem dado (só no Gerenciador). Não inventei texto."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-03T14:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (Conselho r1 03/12)"
+    },
+    {
+     "quando": "2026-12-03T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceitei (Conselho r2). A ficha sai se os 5 nomes e a 1ª frase estiverem no Drive; se só existirem no Gerenciador, entrego com a pergunta pronta pro Léo. Não invento texto."
+    },
+    {
+     "quando": "2026-12-03T22:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "bloqueei (lider): texto dos 5 só existe no Gerenciador; entreguei molde e pergunta pro Léo"
+    },
+    {
+     "quando": "2026-12-10T19:40:00-03:00",
+     "quem": "master",
+     "o_que": "cancelou por superação (ronda do Shelby 10/12): substituída por D-20261210-cria-2 (ficha dos estilos); o relançamento de 03/12 já foi trocado pelo teste de estilos pedido pelo Léo em 08/12, e o Disney pediu o cancelamento na r1 de 10/12"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta_lider": "Léo, sim ou não: você cola ou deixa no Drive a lista dos 5 anúncios como estão no Gerenciador novo (nome, 1ª frase, formato, duração, plataforma, utm_content) e autoriza aplicar o código por partes no link só dos anúncios novos antes de ligar?",
+   "atualizada_em": "2026-12-10T19:40:00-03:00",
+   "cancelada_por": "master",
+   "motivo_cancelamento": "substituída por D-20261210-cria-2 (ficha dos estilos); o relançamento de 03/12 já foi trocado pelo teste de estilos pedido pelo Léo em 08/12, e o Disney pediu o cancelamento na r1 de 10/12",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261203-dados-1",
+   "de": "dados",
+   "para": "trafego",
+   "copia": [
+    "trafego",
+    "master"
+   ],
+   "titulo": "Reativação do MinhaMoto: dia e hora do 1º clique pago, código do criativo no link dos 5 anúncios e sim/não à regra de corte por custo por teste",
+   "por_que": "Decisão do Léo de 03/12: MinhaMoto volta ao tráfego (BM, conta e pixel novos, 5 criativos, julgar por custo por teste grátis). O teste dura 7 dias com cartão e só leio teste→pago no 8º dia (NUCLEO §1); sem a data do 1º clique pago não sei quando cada coorte fecha 7 dias. Os códigos g01–g10 da D-20261130-dados-1 são dos criativos antigos. Régua: RevenueCat State of Subscription Apps 2026, teste→pago mediana 25,5% (até 4 dias) e 37,4% (5 a 9 dias) (https://www.revenuecat.com/state-of-subscription-apps/); o teto é por pagante, então custo por teste ≤ taxa × teto. Meta em 0% (merito/metas.json).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-dados-1.md com: (1) dia e hora (BRT) do 1º clique pago na conta nova e quantos conjuntos estão ligados (só a contagem, sem R$); (2) os 5 criativos (Se você não quer se piii, 3 coisas, Bento x Maurício, Curtos 1, Curtos 2) com o nome por partes e o mesmo código no link do OneLink, só nomes; (3) sim ou não: o corte do dia 1 usa 'custo por teste iniciado ≤ 25,5% do teto por pagante' (conta no dados-r1 de 03/12, item c); se não, a regra que vale e a fonte. Nada de verba nova sem OK do Léo.",
+   "prioridade": "P1",
+   "prazo": "2026-12-04T20:00:00-03:00",
+   "status": "cancelada",
+   "criada_em": "2026-12-03T20:00:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-dados-1.md",
+    "resumo": "Regra 25,5%: SIM como régua, valendo só com o teto por pagante e piso de 10.000 impressões; 1º clique pago e códigos dos 5 sem dado (dependem do sim do Léo e da D-20261203-cria-1)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-03T20:00:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (Conselho r1 03/12)"
+    },
+    {
+     "quando": "2026-12-03T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceitei (Conselho r2). Itens 2 e 3 faço em proposta; item 1 (hora do 1º clique) só existe depois do sim do Léo, sem isso fica 'sem dado'. Regra de 25,5%: aceito como régua, ressalva na rodada 2."
+    },
+    {
+     "quando": "2026-12-03T22:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "entreguei parcial e bloqueei (lider): hora do 1º clique pago só existe depois do sim do Léo; itens 2 e 3 respondidos"
+    },
+    {
+     "quando": "2026-12-10T19:40:00-03:00",
+     "quem": "master",
+     "o_que": "cancelou por superação (ronda do Shelby 10/12): a data do 1º clique pago e o sim/não do corte seguem na D-20261207-dados-3 e na régua de duas camadas; duplicada"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta_lider": "Léo, sim ou não: pode ligar os 5 criativos do MinhaMoto (iOS-only, 1-1-1) depois que a ficha e o código no link estiverem prontos, e avisar o dia e a hora do 1º clique pago?",
+   "atualizada_em": "2026-12-10T19:40:00-03:00",
+   "cancelada_por": "master",
+   "motivo_cancelamento": "a data do 1º clique pago e o sim/não do corte seguem na D-20261207-dados-3 e na régua de duas camadas; duplicada",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
    "id": "D-20261203-master-1",
    "de": "master",
    "para": "mercado",
@@ -3350,6 +3825,48 @@
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Grant Cardone"
+  },
+  {
+   "id": "D-20261210-produto-1",
+   "de": "produto",
+   "para": "produto:analista-do-paywall",
+   "copia": [
+    "produto",
+    "master"
+   ],
+   "titulo": "Página sim/não pro Davi: a chave 'Me avise antes do teste acabar' grava o pedido mas nada agenda o aviso (P-004)",
+   "por_que": "No paywall da jornada nova (paywall-novo.tsx:528-534, etapa-planos.tsx:336-338) a chave grava só `localStorage 'minhamoto-avisar-teste'` (jornada.ts:109,118); `git grep` da chave em d736d65b (branch fix/codigo-amigo, 1.0.7, 10/12) acha uma única linha, a que grava, e nenhum leitor. Se for isso, a tela promete um aviso que não chega e a primeira cobrança (coorte de 05/12 a partir de 12/12) vira surpresa: reembolso e 1★. RevenueCat (25/03/2026, https://www.revenuecat.com/blog/engineering/android-paywall-gap): Android não tem o lembrete nativo do fim do teste que o iOS tem; 89,4% dos testes começam no dia 0. Mexe em teste→pago e reembolso, logo em assinante pago novo.",
+   "pronto_quando": "Página em agencia/produto/propostas/ (P-004) e resumo em agencia/demandas/entregas/D-20261210-produto-1.md com: (1) versão e commit lidos depois de git fetch origin; (2) prova de que existe ou não leitor da chave, incluindo busca em android/ e ios/ e no planejador.ts, com arquivo:linha; (3) se não agenda: proposta de agendar o aviso 1 dia antes do fim do teste (ou no dia 5), reaproveitando o pedido de permissão de pedidos-de-entrada.tsx, e plano B dentro do app (data da cobrança no Perfil); (4) sim/não pro Davi, métrica antes e evento sugerido; (5) nada marcado como lido se não foi aberto; sem número sem fonte; repo do app só leitura.",
+   "prioridade": "P1",
+   "prazo": "2026-12-11T19:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-10T19:00:00-03:00",
+   "fio": "F-001",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-produto-1.md",
+    "resumo": "Confirmado em d736d65b (1.0.7): a chave minhamoto-avisar-teste só é escrita (jornada.ts:109,118), sem nenhum leitor no src, em notificacoes/, android/ ou ios/; nenhum aviso do fim do teste é agendado. Proposta P-004 (agencia/produto/propostas/P-004-aviso-do-fim-do-teste.html): agendar aviso no dia 6 reaproveitando o pedido de permissão da entrada, plano B com a data da cobrança no Perfil, sim/não pro Davi; linha de base de reembolso falta."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T19:00:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "produto:analista-do-paywall",
+     "o_que": "entregou (prova em jornada.ts:109,118; P-004 pro Davi)"
+    },
+    {
+     "quando": "2026-12-10T23:50:00-03:00",
+     "quem": "produto",
+     "o_que": "aceita: conferi em git (d736d65b, 10/12, 1.0.7: build.gradle:49 e pbxproj:330,352): a chave minhamoto-avisar-teste só tem escrita (jornada.ts:109,118), sem leitor em src, notificacoes/, android/ e ios/; concluirJornada só chamada em funil-sem-pro.tsx:190; paywall-novo.tsx:528-534, etapa-planos.tsx:338, assinatura-perfil.tsx:108-118 e pedidos-de-entrada.tsx:40 batem. Proposta A e plano B, sim/não pro Davi, métrica sem linha de base declarada como falta, e página P-004 existe. Limites declarados (manifesto fundido, RevenueCat não reaberta)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Steve Jobs"
   },
   {
    "id": "D-20261201-leo-2",
@@ -6805,7 +7322,7 @@
    "pronto_quando": "Arquivo ou adendo no fim de D-20261125-trafego-2.md com, para cada [confirmar no oficial]: confirmado, corrigido ou nao existe, com o link oficial aberto. Sem inventar o que nao abriu.",
    "prioridade": "P2",
    "prazo": "2026-11-28T18:00:00-03:00",
-   "status": "bloqueada",
+   "status": "cancelada",
    "criada_em": "2026-11-26T12:00:00-03:00",
    "fio": null,
    "entrega": null,
@@ -6820,10 +7337,17 @@
      "quando": "2026-11-26T21:50:00-03:00",
      "quem": "master",
      "o_que": "bloqueada: a leitura de paginas externas (developers.facebook.com) foi negada tambem na sessao do Shelby em 26/11 (permissao nao respondida). Passos de menu seguem [confirmar no oficial]; o Leo so age no que ele ve na propria tela da Meta. Nao inventei confirmacao."
+    },
+    {
+     "quando": "2026-12-10T19:40:00-03:00",
+     "quem": "master",
+     "o_que": "cancelou por superação (ronda do Shelby 10/12): as páginas oficiais da Meta foram lidas pelo Escobar em 10/12 (developers.facebook.com, r1 de 10/12); o que sobrar de [confirmar] vai na D-20261210-trafego-2"
     }
    ],
    "bloqueio": "qg",
-   "atualizada_em": "2026-11-26T21:50:00-03:00",
+   "atualizada_em": "2026-12-10T19:40:00-03:00",
+   "cancelada_por": "master",
+   "motivo_cancelamento": "as páginas oficiais da Meta foram lidas pelo Escobar em 10/12 (developers.facebook.com, r1 de 10/12); o que sobrar de [confirmar] vai na D-20261210-trafego-2",
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
    "_para_nome": "Thomas Shelby"
@@ -8636,7 +9160,7 @@
    "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-cria-2.md com: tabela por criativo (código da D-20261203-cria-1) em % do melhor criativo, teste iniciado por instalação, Android e iOS separados, ou 'sem dado' com o motivo; quais criativos passaram do corte de volume que o Turing definir (sugestão a confirmar: 10.000 impressões); pagante só quando o teste de 7 dias vencer (05/12 em diante). Só %, sem R$ nem número absoluto. Sem veredito de ângulo abaixo do corte.",
    "prioridade": "P2",
    "prazo": "2026-12-06T12:00:00-03:00",
-   "status": "bloqueada",
+   "status": "cancelada",
    "criada_em": "2026-12-03T14:00:00-03:00",
    "fio": "F-008",
    "entrega": {
@@ -8659,6 +9183,11 @@
      "quando": "2026-12-03T21:00:00-03:00",
      "quem": "dados",
      "o_que": "bloqueada: lider; molde entregue, sem dado"
+    },
+    {
+     "quando": "2026-12-10T19:40:00-03:00",
+     "quem": "master",
+     "o_que": "cancelou por superação (ronda do Shelby 10/12): substituída por D-20261210-cria-3 (leitura em % por estilo); mesmo motivo da D-20261203-cria-1"
     }
    ],
    "bloqueio": {
@@ -8666,7 +9195,9 @@
     "de_quem": "Léo",
     "pergunta": "O agendador pode ganhar leitura do carnucci-dados, ou o Léo cola o print? (sim/não)"
    },
-   "atualizada_em": "2026-12-03T21:00:00-03:00",
+   "atualizada_em": "2026-12-10T19:40:00-03:00",
+   "cancelada_por": "master",
+   "motivo_cancelamento": "substituída por D-20261210-cria-3 (leitura em % por estilo); mesmo motivo da D-20261203-cria-1",
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Alan Turing"
@@ -8949,7 +9480,7 @@
    "pronto_quando": "Modelo de tabela + a 1ª leitura (ou 'sem veiculação') em agencia/demandas/entregas/D-20261203-trafego-2.md, só %/variação: por criativo e Android x iOS, clique→IC, IC→instalação, instalação→teste iniciado, e teste→pago marcado 'só a partir do dia 7'. Custo só em % do teto do privado.",
    "prioridade": "P2",
    "prazo": "2026-12-06T16:00:00-03:00",
-   "status": "bloqueada",
+   "status": "cancelada",
    "criada_em": "2026-12-03T16:00:00-03:00",
    "fio": "F-008",
    "entrega": {
@@ -8972,6 +9503,11 @@
      "quando": "2026-12-03T21:00:00-03:00",
      "quem": "dados",
      "o_que": "bloqueada: lider; molde entregue, sem veiculação/dado"
+    },
+    {
+     "quando": "2026-12-10T19:40:00-03:00",
+     "quem": "master",
+     "o_que": "cancelou por superação (ronda do Shelby 10/12): substituída pelo placar diário D-20261207-trafego-1 (mesmo pedido, mesma trava de acesso)"
     }
    ],
    "bloqueio": {
@@ -8979,7 +9515,9 @@
     "de_quem": "Léo",
     "pergunta": "O agendador pode ganhar leitura do carnucci-dados, ou o Léo cola o print? (sim/não)"
    },
-   "atualizada_em": "2026-12-03T21:00:00-03:00",
+   "atualizada_em": "2026-12-10T19:40:00-03:00",
+   "cancelada_por": "master",
+   "motivo_cancelamento": "substituída pelo placar diário D-20261207-trafego-1 (mesmo pedido, mesma trava de acesso)",
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
    "_para_nome": "Alan Turing"
@@ -9247,7 +9785,7 @@
    "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-produto-4.md, só com percentuais (repo público), para as etapas nao_iniciado, em_andamento, moto_cadastrada, configuracao_em_andamento, diagnostico_visto, tour_concluido: % da etapa anterior que chega na seguinte, por plataforma e por versão do app (1.0.3 e 1.0.4 separadas), com a janela de datas e a fonte (PostHog). Etapa sem evento ou sem leitura: 'não visto'. Sem número absoluto.",
    "prioridade": "P2",
    "prazo": "2026-12-06T21:00:00-03:00",
-   "status": "bloqueada",
+   "status": "cancelada",
    "criada_em": "2026-12-03T22:00:00-03:00",
    "fio": null,
    "entrega": {
@@ -9265,6 +9803,11 @@
      "quando": "2026-12-04T09:00:00-03:00",
      "quem": "dados",
      "o_que": "bloqueada: não li PostHog; repositório de dados não liberado à Mesa nesta rodada. Entrega traz a tabela e o método; destrava com acesso ou print do Léo."
+    },
+    {
+     "quando": "2026-12-10T19:00:00-03:00",
+     "quem": "produto",
+     "o_que": "cancelou por superação: o cadastro mudou na jornada nova (1.0.5+); substituída por D-20261210-produto-2"
     }
    ],
    "atualizada_em": "2026-12-04T09:00:00-03:00",
@@ -9591,7 +10134,7 @@
    "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261207-cria-1.md com: ID do post (publicação existente) do AP-1 antigo e da cópia; para cada um, custo por compra de 7 dias em % do custo médio da campanha, CTR e CPM em variação %, e a verba de cada um em % da campanha (pra separar o efeito verba). Fonte marcada: UTMify se voltou, senão Meta com a etiqueta 'superestima venda'. Sem R$ nem número absoluto.",
    "prioridade": "P2",
    "prazo": "2026-12-09T12:00:00-03:00",
-   "status": "bloqueada",
+   "status": "cancelada",
    "criada_em": "2026-12-07T13:00:00-03:00",
    "fio": null,
    "entrega": {
@@ -9614,6 +10157,11 @@
      "quando": "2026-12-08T09:00:00-03:00",
      "quem": "trafego",
      "o_que": "entreguei a ficha e a regra e bloqueei (lider): IDs de post e custo de 7 dias só no Gerenciador/privado."
+    },
+    {
+     "quando": "2026-12-10T10:00:00-03:00",
+     "quem": "cria",
+     "o_que": "cancelei por superação: superada: ESCALA CBO deixou de existir pela decisão do Léo de 07/12 23h (ABO 1-2-1); ver entrega D-20261207-professor-3 §0"
     }
    ],
    "bloqueio": "lider",
@@ -9621,51 +10169,6 @@
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Pablo Escobar"
-  },
-  {
-   "id": "D-20261207-lojas-1",
-   "de": "lojas",
-   "para": "master",
-   "copia": [
-    "lojas",
-    "produto"
-   ],
-   "titulo": "Levar ao Léo 1 sim/não: OK permanente pra responder 1–3★ sem bug nem pagamento com o texto do guia, e OK hoje no 3★ iOS",
-   "por_que": "O 3★ iOS de 28/11 está há 9 dias sem OK e o 1★ do Play 9cf8bcc9 saiu da janela da API em 06/12 sem resposta (agencia/lojas/relatorio-2026-12-07.md); é a 2ª vez (ec124592 em 27/11). Nota do Play 3,93 contra meta 4,7+: resposta pública rápida e no tom do guia é a alavanca de nota que já está pronta (texto em D-20261203-produto-3).",
-   "pronto_quando": "Resolução registrada no Briefing (carnucci-dados/briefing/edicao.json) com a pergunta sim/não, a recomendação do Shelby, o custo (zero) e o risco (resposta pública errada) e o que muda: com 'sim', 1–3★ sem bug/pagamento saem em até 24 h com o texto do guia; bug e pagamento seguem pro Léo.",
-   "prioridade": "P2",
-   "prazo": "2026-12-09T12:00:00-03:00",
-   "status": "entregue",
-   "criada_em": "2026-12-07T21:00:00-03:00",
-   "fio": "F-005",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261207-lojas-1.md",
-    "resumo": "Pergunta sim/não pronta com recomendação SIM, custo zero, risco e efeito; fica para o Bilhete de 11/12. Briefing não escrito: carnucci-dados indisponível."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-07T21:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou (r1 do Conselho de 07/12)"
-    },
-    {
-     "quando": "2026-12-09T11:30-03:00",
-     "quem": "master",
-     "o_que": "entregue: pergunta ao Léo gravada com bloqueio lider; Briefing não editado (carnucci-dados fechado)"
-    },
-    {
-     "quando": "2026-12-10T08:55-03:00",
-     "quem": "master",
-     "o_que": "registrada no Briefing (carnucci-dados) juntando à resolução 2026-11-005, ampliada para 1 a 3 estrelas sem bug nem pagamento + o 3★ da App Store hoje; prazo 11/12. Aguarda as duas assinaturas."
-    }
-   ],
-   "bloqueio": "lider",
-   "pergunta": "Você libera, de forma permanente, o robô responder 1–3★ sem bug nem pagamento com o texto do guia, e libera hoje o rascunho do 3★ da App Store? Recomendação: SIM (custo zero; risco: resposta pública errada, mitigado pelo guia).",
-   "atualizada_em": "2026-12-10T08:55-03:00",
-   "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261207-cria-2",
@@ -9893,7 +10396,7 @@
    "pronto_quando": "P-002 atualizada em agencia/produto/propostas/ com: (1) versão e commit lidos depois de git fetch origin; (2) para cada um dos 5 itens, 'ainda vale / mudou / caiu' com arquivo:linha na 1.0.6 (funil.ts ainda sem sessao_pronta_ms e edicao_manutencao_resultado? sessao.ts getSession ainda sem limite?); (3) 1 linha sobre o que pedidos-de-entrada.tsx muda no P1 (permissão de aviso pedida ao entrar; o que falta pra um aviso agendado no dia 5); (4) nada marcado como lido se não foi aberto; sem 'grátis' em texto público; sem número sem fonte.",
    "prioridade": "P2",
    "prazo": "2026-12-10T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-07T19:30:00-03:00",
    "fio": "F-001",
    "entrega": {
@@ -9911,6 +10414,11 @@
      "quando": "2026-12-09T12:00:00-03:00",
      "quem": "produto:analista-do-paywall",
      "o_que": "entregou: P-002 relida contra a 1.0.6, página atualizada"
+    },
+    {
+     "quando": "2026-12-10T19:00:00-03:00",
+     "quem": "produto",
+     "o_que": "aceitou: conferi sessao.ts (getSession sem limite) e funil.ts (sem sessao_pronta_ms/edicao_manutencao_resultado) na ponta d736d65b; bate com a entrega"
     }
    ],
    "_atrasada": false,
@@ -9959,6 +10467,283 @@
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261210-cria-1",
+   "de": "cria",
+   "para": "master",
+   "copia": [
+    "cria",
+    "trafego"
+   ],
+   "titulo": "Teto do MinhaMoto (043) no Bilhete de 11/12: o teste de estilos roda no mínimo atual ou com verba fixa?",
+   "por_que": "Sem teto escrito, a ABO 1-1-1 do MinhaMoto ficou quase sem gasto em 08/12 (CEREBRO, linha de tráfego) e os trials de 09/12 despencaram; sem amostra o teste de estilos pedido pelo Léo em 08/12 (decisoes.md) não lê nada. O teste não pede verba nova: usa os 5 slots que já existem.",
+   "pronto_quando": "Pergunta de sim/não incluída no Bilhete de 11/12 (agencia/canal/bilhetes.md) com as duas opções (mínimo atual até o caixa recompor / verba fixa só pros 5 estilos, valor dito pelo Léo no privado) OU registro em decisoes.md de que o teste espera; id da decisão citado na entrega.",
+   "prioridade": "P2",
+   "prazo": "2026-12-11T12:00:00-03:00",
+   "status": "cancelada",
+   "criada_em": "2026-12-10T10:00:00-03:00",
+   "fio": "F-008",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T10:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+     "quando": "2026-12-10T19:45:00-03:00",
+     "quem": "master",
+     "o_que": "cancelou por duplicata da D-20261210-trafego-1; o Disney acompanha a resolução 043"
+    }
+   ],
+   "motivo_cancelamento": "duplicata da D-20261210-trafego-1 (mesma pergunta do teto, resolução 043)",
+   "atualizada_em": "2026-12-10T19:45:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261210-cria-2",
+   "de": "cria",
+   "para": "trafego",
+   "copia": [
+    "cria",
+    "trafego"
+   ],
+   "titulo": "Ficha dos estilos ESTILOS-MM no MinhaMoto: 1 estilo por anúncio, código no link, corte escrito antes",
+   "por_que": "Léo (decisoes.md, 08/12): testar ESTILOS, um por criativo, e replicar o que vender; TikTok oficial manda 3 a 5 criativos por grupo e adicionar ao grupo existente (https://ads.tiktok.com/help/article/creative-best-practices?lang=en). Sem código no link e sem corte escrito antes, a leitura de 7 dias não separa estilo de acaso (lição de 03/12).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-cria-2.md com tabela estilo × código por partes (K<n> - MinhaMoto - <estilo>) × plataforma (iOS e Android separados) × utm_content, regra de corte escrita antes (pausa se ficar 20% acima da linha por 2 dias com 10.000 impressões; fonte RevenueCat 03/07/2025), verba mínima por anúncio em % do teto e o CTA exato sem 'por mês' (DESIGN-MINHAMOTO §68-69, 08/12); 'sem dado + quem libera' onde faltar. Nada sobe sem OK do Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-12T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-10T10:00:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-cria-2.md",
+    "resumo": "Ficha: 1 estilo por anúncio, iOS e Android separados, códigos cr-f1-1 e cr-f2-1 no link, corte 20% acima da régua por 2 dias com 10.000 impressões e CTA sem 'por mês'. Verba mínima em % e K<n> ficam 'sem dado' (privado fechado; Léo/Cria)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T10:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-10T23:50:00-03:00",
+     "quem": "cria",
+     "o_que": "aceita: tabela estilo x código x plataforma (iOS e Android) x utm_content; corte de 20% por 2 dias com 10.000 impressões escrito antes (divergência de 72 h declarada); CTA sem 'por mês' bate com DESIGN-MINHAMOTO §68 (08/12); F1-1 e F2-1 batem com FAMILIAS.md; verba mínima em % e K<n> como 'sem dado + quem libera' com critério de cálculo. Nada sobe sem OK do Léo"
+    }
+   ],
+   "atualizada_em": "2026-12-10T23:50:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261210-master-2",
+   "de": "master",
+   "para": "claude",
+   "copia": [
+    "master",
+    "dados"
+   ],
+   "titulo": "Ponte de % sem abrir o privado ao Conselho: o Arquivista (22h47, que já lê o carnucci-dados) grava agencia/merito/resumo-pct.json só com % e faixa de amostra",
+   "por_que": "6ª noite do agendador do Conselho sem ler o carnucci-dados (resolução 2026-12-040): 8 demandas em 'sem dado' e a ponte de % de 13+ dias parada. O Arquivista já abre o privado toda noite (CEREBRO). Gravar só razões (nunca R$ nem absoluto) num arquivo público é o caminho de menor risco, e é a opção (A) da D-20261207-dados-1.",
+   "pronto_quando": "Arquivo agencia/merito/resumo-pct.json regerado ao menos 1x/dia com: % da meta da semana, funil em % por etapa e plataforma quando houver amostra, faixa de amostra (<30, 30 a 99, 100+), data da fonte; sem R$ e sem número absoluto. Mudança em tarefa agendada só com OK do Léo: pergunta sim/não pronta.",
+   "prioridade": "P2",
+   "prazo": "2026-12-12T12:00:00-03:00",
+   "fio": "F-001",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T19:50:00-03:00",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T19:50:00-03:00",
+     "quem": "master",
+     "o_que": "criou (ronda do Shelby 10/12)"
+    }
+   ],
+   "atualizada_em": "2026-12-10T19:50:00-03:00",
+   "bloqueio": {
+    "bloqueio": "lider",
+    "de_quem": "Léo",
+    "pergunta": "O Arquivista (que já lê o carnucci-dados) pode gravar todo dia um arquivo público só com % e faixa de amostra, sem R$ nem número absoluto, pra o Conselho ler a meta e o funil? (sim/não; alternativa mais leve que liberar o privado ao agendador; recomendo sim)"
+   },
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "claude"
+  },
+  {
+   "id": "D-20261210-mkt-2",
+   "de": "mkt",
+   "para": "cria",
+   "copia": [
+    "master",
+    "mkt"
+   ],
+   "titulo": "Tabela só de texto: gancho de cada criativo dos Corretores x headline da 1ª tela da página (a página repete o anúncio?)",
+   "por_que": "Regra da biblioteca (NUCLEO §2.6): a 1ª tela repete o anúncio. Hoje a headline da página é '+120 mapas visuais para você entender de vez as diferentes formas de aquisição...' (entregas/D-20261207-master-3.md), e os estáticos descritos em estudio/produtos/corretores.md abrem com pergunta em caixa-alta e botão 'Conheça o material'. Se o anúncio promete uma coisa e a página abre com outra, parte dos ~87% que não iniciam checkout sai ali (fonte: NOTAS.md 02/12 via NUCLEO). Custa só leitura de arquivos do repositório.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-mkt-2.md com uma tabela: criativo (nome por partes), gancho/headline do anúncio como está em corretores.md ou no acervo (corretores-acervo.md), headline da página [LIDO dd/mm no texto da master-3, sem print do dia], promessa que bate ou não bate (ok / diverge), e a mudança mínima sugerida de UM lado (anúncio OU página), em texto. Onde a fonte não está no repositório, escrever 'sem dado + quem libera'. Nada é produzido, publicado ou editado; página só Léo ou Ana Paula.",
+   "prioridade": "P2",
+   "prazo": "2026-12-13T10:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-10T10:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-mkt-2.md",
+    "resumo": "Tabela gancho x headline para DD10, DD5, DD3, DD2/K1, K2, K4/K6, estaticos e preco. Padrao: anuncios falam de 'depois do sim'; a pagina abre com 'formas de aquisicao'; menor mudanca e do lado da pagina (linha de apoio) e checar se o preco da pagina e o plano unico R$27,90. Fala do AP-4 e lista no ar: sem dado + Leo/Davi/Turing."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T10:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-10T22:00:00-03:00",
+     "quem": "cria",
+     "o_que": "aceita pela cria; só leitura de corretores.md e master-3, entrego antes da mkt-3 (14/12 12h)"
+    },
+    {
+     "quando": "2026-12-10T23:30:00-03:00",
+     "quem": "cria",
+     "o_que": "entreguei: tabela só de texto, headline lida de 23/11 (sem print do dia), sem dado onde a fonte não está no repo"
+    },
+    {
+     "quando": "2026-12-10T23:50:00-03:00",
+     "quem": "mkt",
+     "o_que": "aceita: tabela com criativo, gancho com fonte, headline da página [LIDO 23/11, sem print do dia], promessa ok/diverge e mudança mínima de um lado só; células sem fonte marcadas 'sem dado + quem libera'; conflito DD2/DD5 entre fontes declarado; nada editado. Pendência fora desta demanda: Léo ou Ana Paula checarem o preço da página"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261210-mercado-2",
+   "de": "mercado",
+   "para": "mkt",
+   "copia": [
+    "mercado",
+    "master"
+   ],
+   "titulo": "5 concorrentes dos Corretores que você já viu e a nossa ficha de oferta pra comparar",
+   "por_que": "Sem a Biblioteca da Meta, o mapa de ângulos dos Corretores parte do que o Cardone já conhece. 04-concorrentes.md ainda diz 'não mapeados' e o ângulo 'perder comissão' é a hipótese nº 4 do diagnóstico de 02/12 (decisoes e NUCLEO do mercado). Sem a nossa ficha (promessa, garantia, bumps, mecanismo) não há como dizer onde o concorrente é igual ou diferente.",
+   "pronto_quando": "Arquivo em entregas/D-20261210-mercado-2.md com: (1) 5 concorrentes (nome do produto e link de página ou anúncio), ou 'não conheço' escrito; (2) a ficha da nossa oferta em 6 linhas (promessa, garantia, bumps, mecanismo, prova, ângulo principal), sem preço em R$ de faturamento nem dado de cliente (repositório público).",
+   "prioridade": "P2",
+   "prazo": "2026-12-13T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-10T20:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-mercado-2.md",
+    "resumo": "5 concorrentes com link (radar de 20/11, preços podem ter mudado) e o que não conheço escrito; ficha da oferta em 6 linhas sem dado financeiro e comparação igual/diferente. Lacuna: sem Biblioteca da Meta, ângulo dos anúncios deles segue não lido."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T20:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (Conselho 10/12)"
+    },
+    {
+     "quando": "2026-12-10T20:30-03:00",
+     "quem": "mkt",
+     "o_que": "entregou"
+    }
+   ],
+   "atualizada_em": "2026-12-10T20:30-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Grant Cardone"
+  },
+  {
+   "id": "D-20261210-produto-2",
+   "de": "produto",
+   "para": "dados",
+   "copia": [
+    "produto",
+    "master"
+   ],
+   "titulo": "Funil da jornada nova em %, por plataforma: conhecer > quiz > moto > planos > paywall visto > compra iniciada > concluída",
+   "por_que": "A jornada mudou (1.0.5+, funil.ts em 8e5994cc/d736d65b: jornada_etapa, quiz_respondido, paywall_jornada_visto, paywall_comecar_tocado, conta_metodo_escolhido, compra_iniciada, compra_concluida). Paywall agora vem antes da conta e só mensal e anual existem (61c136ad, 08/12). A demanda D-20261203-produto-4 mede o cadastro do fluxo velho e fica superada por esta. Sem a queda por etapa em % ninguém sabe onde a jornada perde gente; meta: assinante pago novo por semana. Régua do Léo (07/12): placar de trials por coorte diária de 06 a 13/12.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-produto-2.md com % de quem chega a cada etapa citada (iOS e Android separados, versão do app junto), a etapa que mais perde, faixa de amostra (menos de 30 = sem veredito) e sem número absoluto; se o PostHog/RevenueCat não estiverem legíveis daqui, status bloqueada com 'sem dado + quem libera' e a pergunta pronta.",
+   "prioridade": "P2",
+   "prazo": "2026-12-13T19:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T19:00:00-03:00",
+   "fio": "F-001",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T19:00:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+     "quando": "2026-12-10T22:00:00-03:00",
+     "quem": "dados",
+     "o_que": "bloqueada (r2): PostHog/RevenueCat ilegiveis daqui; pergunta pro Leo: posso ler o carnucci-dados e o PostHog na tarefa do Conselho (sim/nao)?"
+    }
+   ],
+   "atualizada_em": "2026-12-10T22:00:00-03:00",
+   "bloqueio": "lider",
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261210-dados-1",
+   "de": "dados",
+   "para": "trafego",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Link da bio e das legendas do Instagram com código por linha (OneLink, mesmo padrão de UTM já fechado em D-20261120-dados-3), pra o orgânico ter atribuição",
+   "por_que": "Decisão do Léo de 08/12: o Instagram tem que vender no orgânico. Hoje não dá pra saber se vende: 99,9% do alcance 28d da conta é anúncio e o orgânico por post tem mediana de ~0,8% dos seguidores (dados/insights-2026-12-10.json); sem código no link, um pagante vindo do orgânico aparece como 'orgânico' sem origem e a decisão vira opinião. Move a meta (assinante pago novo por semana) só se algum vier por aí; este pedido é o que permite saber.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-dados-1.md com: (1) os códigos, só nomes, no padrão de D-20261120-dados-3 (ex.: org-ig-dicas, org-ig-reels, org-ig-bio) e o link de cada um; (2) confirmação de que 1 clique de teste de cada link aparece no AppsFlyer com o código (print do Léo ou 'sem dado + quem libera'); (3) onde cada link entra (bio, legenda, comentário fixado). Sem R$, sem número absoluto, sem mexer em campanha.",
+   "prioridade": "P2",
+   "prazo": "2026-12-13T20:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-10T20:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-dados-1.md",
+    "resumo": "4 códigos org-ig-bio/reels/dicas/story com link OneLink (pid=instagram, c=organico) e onde cada um entra. Teste de 1 clique no AppsFlyer: sem dado, quem libera é o Léo; pergunta sim/não sobre trocar a bio."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T20:00:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (Conselho r1 10/12)"
+    },
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-10T23:50:00-03:00",
+     "quem": "dados",
+     "o_que": "aceita: 4 códigos org-ig-bio/reels/dicas/story no padrão de D-20261120-dados-3 (pid, c, af_adset, af_ad conferem), link e onde cada um entra (l/ig.html e l/ig-story.html existem; D-20261210-dados-3 existe); teste de 1 clique no AppsFlyer marcado 'sem dado' com quem libera (Léo); sem R$ nem número absoluto; sim/não sobre a bio. Os links ficam 'montados, não provados' até o print"
+    }
+   ],
+   "atualizada_em": "2026-12-10T23:50:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261122-master-4",
@@ -10014,7 +10799,7 @@
    "pronto_quando": "Pasta com 5 telas ou gravações curtas 9:16 da versão nova (plano de revisão por modelo, histórico, saúde da moto, combustível, documentos), sem dado real de cliente, com o caminho informado em entrega.arquivo. Se precisar do Davi, marcar bloqueada com a pergunta pronta.",
    "prioridade": "P3",
    "prazo": "2026-11-27T18:00:00-03:00",
-   "status": "bloqueada",
+   "status": "cancelada",
    "criada_em": "2026-11-20T20:00:00-03:00",
    "fio": null,
    "entrega": null,
@@ -10034,6 +10819,11 @@
      "quando": "2026-11-20T22:00:00-03:00",
      "quem": "produto",
      "o_que": "aceita: gravação só da versão nova, depois da build de 23/11; segue bloqueada pela liberação do Davi"
+    },
+    {
+     "quando": "2026-12-10T10:00:00-03:00",
+     "quem": "cria",
+     "o_que": "cancelei por superação: superada: regra do Léo de 10/12 12h56 manda usar as telas oficiais do repo (agencia/designer/assets/telas-app/, v1.0.2); não depende mais de gravação nova do Stark/Davi"
     }
    ],
    "bloqueio": "lider",
@@ -10425,7 +11215,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261122-trafego-2.md com: 1) prints/descrição das 3 primeiras imagens e do texto da loja iOS hoje, com o que cada uma promete; 2) sim/não e link oficial da Apple sobre páginas de produto personalizadas por anúncio; 3) lista do que não pode ser dito no anúncio por não estar na loja. Só leitura e proposta, nada publicado.",
    "prioridade": "P3",
    "prazo": "2026-11-29T20:00:00-03:00",
-   "status": "bloqueada",
+   "status": "cancelada",
    "criada_em": "2026-11-22T20:00:00-03:00",
    "fio": null,
    "entrega": {
@@ -10443,11 +11233,18 @@
      "quando": "2026-11-23T20:30:00-03:00",
      "quem": "lojas",
      "o_que": "bloqueada: lojas fora do alcance do ambiente (apps.apple.com e play.google.com recusados pelo proxy); entrega parcial gravada"
+    },
+    {
+     "quando": "2026-12-10T19:40:00-03:00",
+     "quem": "master",
+     "o_que": "cancelou por superação (ronda do Shelby 10/12): anúncio rodando nas duas lojas desde 28/11 (decisoes.md 27/11 e 03/12); a pergunta virou ASO e página de loja (Bezos, D-20261210-lojas-1)"
     }
    ],
    "bloqueio": "lider",
    "pergunta_lider": "Léo: libera apps.apple.com, play.google.com, developer.apple.com e support.google.com na lista de domínios permitidos do ambiente dos agentes (ou cola título, subtítulo e lista dos 3 primeiros prints das duas lojas)? (sim/não)",
-   "atualizada_em": "2026-11-23T20:30:00-03:00",
+   "atualizada_em": "2026-12-10T19:40:00-03:00",
+   "cancelada_por": "master",
+   "motivo_cancelamento": "anúncio rodando nas duas lojas desde 28/11 (decisoes.md 27/11 e 03/12); a pergunta virou ASO e página de loja (Bezos, D-20261210-lojas-1)",
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
    "_para_nome": "Jeff Bezos"
@@ -11524,6 +12321,71 @@
    "_para_nome": "Pablo Escobar"
   },
   {
+   "id": "D-20261201-produto-2",
+   "de": "produto",
+   "para": "master",
+   "copia": [
+    "produto",
+    "dados",
+    "mkt:publicador",
+    "master"
+   ],
+   "titulo": "Aplicar 2 consertos de poucas linhas nos workflows: pull --rebase antes do push (insights e publicar) e nova tentativa do media_publish quando o Instagram devolver 9007/2207027",
+   "por_que": "Duas falhas reais em 8 dias (25/11 e 27/11) tiveram a mesma classe de causa: corrida de push e contêiner do Instagram ainda não pronto. Os dois consertos estão descritos em agencia/demandas/entregas/D-20261130-master-4.md; a publicação do carrossel é a vitrine do MinhaMoto e uma falha atrasa um post (43 min na de 27/11).",
+   "pronto_quando": "Commit no minhamoto-midia com: insights.yml e publicar.yml usando git pull --rebase -q && git push; publicar.py repetindo media_publish até 4 vezes (15 s, 30 s, 60 s) só nos códigos 9007 ou 2207027; uma execução verde de cada depois do commit (id do run no texto da entrega).",
+   "prioridade": "P3",
+   "prazo": "2026-12-08T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-01T09:45:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261201-produto-2.md",
+    "resumo": "3 consertos commitados em f7c1da6 (09/12 15h31 UTC); runs verdes depois: insights 48602383913 (10/12) e Publicar carrossel 48525440247 (agendado, 10/12) e 48611659892 (10/12)."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-12-01T09:45:00-03:00",
+     "quem": "produto",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-09T10:38-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 22 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-09T11:30-03:00",
+     "quem": "master",
+     "o_que": "aplicou os consertos sem commit; aguarda commit do coordenador e ids dos runs verdes"
+    },
+    {
+     "quando": "2026-12-10T08:50-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 44 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-10T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 55 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-10T19:40:00-03:00",
+     "quem": "master",
+     "o_que": "entregue: commit f7c1da6 e runs verdes anotados na entrega (gh run list); Stark confere"
+    },
+    {
+     "quando": "2026-12-10T20:10:00-03:00",
+     "quem": "produto",
+     "o_que": "aceita (conferência Stark): commit f7c1da6 contém pull --rebase em insights.yml e publicar.yml e retry de media_publish só em 9007/2207027 em publicar.py; runs verdes pós-commit confirmados no gh: insights 48602383913, Publicar carrossel 48525440247 e 48611659892"
+    }
+   ],
+   "atualizada_em": "2026-12-10T20:10:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "id": "D-20261203-mercado-2",
    "de": "mercado",
    "para": "mercado:radar-de-concorrentes",
@@ -11568,6 +12430,51 @@
    ],
    "atualizada_em": "2026-12-07T22:00:00-03:00",
    "bloqueio": "fonte oficial não abriu (Planalto e Fenabrave); precisa de alguém com navegador",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Sun Tzu"
+  },
+  {
+   "id": "D-20261203-mercado-4",
+   "de": "mercado",
+   "para": "mercado:radar-de-concorrentes",
+   "copia": [
+    "mercado",
+    "master"
+   ],
+   "titulo": "Fechar os \"sem dado\" do mapa da gringa: oficial da ACAP e páginas de loja PT/GB",
+   "por_que": "O mapa de entrada (entregas/D-20261126-master-2.md) recomenda Portugal só com números de imprensa e sem as lojas PT e GB, que não abriram em 01/12; o Davi não decide mercado de moeda forte em cima de \"sem dado\". Alimenta a escolha do norte de 25/11.",
+   "pronto_quando": "Em arquivo em entregas/: (1) comunicado ou tabela da ACAP com motociclos jan-out/2026 em % e link, ou \"não abriu\"; (2) vitrine da loja PT com MotorManage, Revvo e MotoMainte (preço em euro, nº de avaliações) e vitrine GB do Revvo e MotorManage, ou \"não abriu\". Só % e preço de vitrine, nada da Carnucci.",
+   "prioridade": "P3",
+   "prazo": "2026-12-10T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-03T20:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-mercado-4.md",
+    "resumo": "Parcial: ACAP e vitrines PT/GB nao abriram (leitura sem permissao); 0 de 5 itens fechados, marcado 'nao abriu' com link."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-03T20:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (mapa da gringa 03/12)"
+    },
+    {
+     "quando": "2026-12-10T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Sun Tzu"
+    },
+    {
+     "quando": "2026-12-10T20:30:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entrega parcial e bloqueada: Parcial: ACAP e vitrines PT/GB nao abriram (leitura sem permissao); 0 de 5 itens fechados, marcado 'nao abriu' com link."
+    }
+   ],
+   "atualizada_em": "2026-12-10T20:30:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Posso liberar a leitura de paginas externas (acap.pt, apps.apple.com PT/GB, getrevvo.app) pro Sun Tzu? Sim/nao.",
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Sun Tzu"
@@ -11705,6 +12612,122 @@
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261210-master-1",
+   "de": "master",
+   "para": "trafego",
+   "copia": [
+    "trafego",
+    "dados",
+    "master"
+   ],
+   "titulo": "Corrigir a base do alcance de 28 dias: -1,9% na r1 de 10/12 usa o total por formato, que vem com 1 dia de atraso; a leitura do dia é o último valor de ig_alcance_28d",
+   "por_que": "Em dados/insights-2026-12-10.json o total de ig_alcance_28d_formato (59.842) é o valor de 09/12; o valor de 10/12 é o último de ig_alcance_28d.values (56.117). A r1 do Escobar escreveu -1,9% (61.008 para 59.842, dia 08 para 09); Turing e Disney, pela base certa, escreveram -6,2% de 09 para 10/12 e +5,0% contra 07/12. Três números diferentes pro mesmo dia confundem quem lê.",
+   "pronto_quando": "Linha em entregas/D-20261210-master-1.md com a regra '% de alcance = último valor de ig_alcance_28d.values do arquivo do dia contra o último do dia anterior; o total por formato só serve pra repartição por formato' e a r1 de 10/12 refeita em 1 linha com -6,2% (conferido contra o arquivo). Próximas rodadas usam a regra.",
+   "prioridade": "P3",
+   "prazo": "2026-12-13T12:00:00-03:00",
+   "fio": "F-007",
+   "status": "entregue",
+   "criada_em": "2026-12-10T19:50:00-03:00",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-master-1.md",
+    "resumo": "Regra: % de alcance = último valor de ig_alcance_28d.values do dia contra o do dia anterior; total por formato só reparte por formato. r1 refeita: -6,2% de 09 para 10/12 (59.842 para 56.117), linha corrigida no trafego-r1."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T19:50:00-03:00",
+     "quem": "master",
+     "o_que": "criou (ronda do Shelby 10/12)"
+    },
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "entregou"
+    }
+   ],
+   "atualizada_em": "2026-12-10T21:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261207-lojas-2",
+   "de": "lojas",
+   "para": "cria",
+   "copia": [
+    "lojas",
+    "master"
+   ],
+   "titulo": "Refazer os 3 prints da variação A com tela da 1.0.5 (iOS), legenda sem 'grátis/teste/dias'",
+   "por_que": "O rascunho de 24/11 (D-20261123-lojas-3, aceita) usa telas de 18/11; o iOS publicado agora é a 1.0.5 (aprovada em 05/12). Print 1 = promessa do anúncio é a hipótese de conversão visita→download da página; sem rascunho atualizado não há o que levar ao OK do Léo. Regra de 03/12: só UM criativo de anúncio testa o teste de 7 dias.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 prints (arquivo, tela de origem com versão, legenda de até 8 palavras), no padrão agencia/DESIGN-MINHAMOTO.md, sem 'grátis', 'teste' nem 'dias', sem promessa de preço. Nada sobe na loja: vai pro OK do Léo.",
+   "prioridade": "P3",
+   "prazo": "2026-12-14T18:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-07T21:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-07T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (r1 do Conselho de 07/12)"
+    },
+    {
+     "quando": "2026-12-10T23:30:00-03:00",
+     "quem": "cria",
+     "o_que": "bloqueada: não há telas da 1.0.5 no repositório (só designer/assets/telas-app/v1.0.2) e a regra do Léo de 10/12 12h56 manda usar só as telas oficiais do repo; sem captura nova, os 3 prints de 1.0.5 seriam inventados. Pergunta ao Léo abaixo; ou Davi/Stark sobem a captura da 1.0.5."
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Léo: sim ou não, posso refazer os 3 prints da variação A (legenda sem 'grátis/teste/dias') com as telas oficiais do repo v1.0.2 e marcar no arquivo que a tela de origem é v1.0.2, não 1.0.5, até o Davi/Stark subirem a captura da 1.0.5?",
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261210-mercado-1",
+   "de": "mercado",
+   "para": "mercado:radar-de-concorrentes",
+   "copia": [
+    "mercado",
+    "mkt",
+    "master"
+   ],
+   "titulo": "8 fichas de oferta de infoproduto pra corretor, por páginas públicas de venda (sem esperar a Biblioteca da Meta)",
+   "por_que": "Corretores pagam as contas (decisoes.md 07/12) e o 04-concorrentes.md diz 'ainda não mapeados'. A Biblioteca de Anúncios não abre pra agente (D-20261122-cria-3 bloqueada desde 29/11; permissão sem resposta em 10/12). A D-20261209-professor-3 pede a varredura da Biblioteca; esta é o caminho que roda hoje. Pista: a página Hotmart 'Corretor Expert em Vendas' abriu de cópia de 18/10, sem preço e com 3 avaliações (hotmart.com/pt-br/marketplace/produtos/curso-corretor-bem-pago/L37175160I). Meta do Cardone: clique → checkout 13% → 20% (fio F-009).",
+   "pronto_quando": "Radar de 15/12 (seção 'Corretores') ou arquivo em entregas/ com 8 fichas, cada uma com: link da página aberta, data da página (ou 'cópia de <data>'), preço (ou 'não consta'), promessa literal entre aspas, garantia, bumps, nº de avaliações. Fecha com 3 ângulos que ninguém ocupa, em 'indício' e nunca 'vende X'. O que não abrir vai escrito 'não abriu' com o link.",
+   "prioridade": "P3",
+   "prazo": "2026-12-16T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T20:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-mercado-1.md",
+    "resumo": "Parcial: 1 de 8 fichas (Hotmart Corretor Expert, sem preco/garantia/bump, 3 avaliacoes); 7 fichas e os 3 angulos nao feitos por falta de acesso."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T20:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (Conselho 10/12)"
+    },
+    {
+     "quando": "2026-12-10T20:30:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entrega parcial e bloqueada: Parcial: 1 de 8 fichas (Hotmart Corretor Expert, sem preco/garantia/bump, 3 avaliacoes); 7 fichas e os 3 angulos nao feitos por falta de acesso."
+    }
+   ],
+   "atualizada_em": "2026-12-10T20:30:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Posso liberar a leitura de paginas publicas de venda (Hotmart, Kiwify, Eduzz etc.) pro Sun Tzu? Sim/nao.",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Sun Tzu"
   }
  ]
 }

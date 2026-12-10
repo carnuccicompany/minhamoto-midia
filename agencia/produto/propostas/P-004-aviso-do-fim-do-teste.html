@@ -1,0 +1,48 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>P-004 Aviso do fim do teste</title>
+<style>
+:root{--bg:#07070a;--card:#121217;--line:#26262f;--gold:#d8b46a;--txt:#f2efe8;--mut:#9a968c;--az:#5b8cff;--ok:#3ccf7a;--bad:#ff5b5b;--warn:#e0a53a}
+@media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--card:#fff;--line:#d9e0ef;--gold:#8a6a1f;--txt:#0b1b3a;--mut:#5b6784;--az:#1456f0;--ok:#157a45;--bad:#c0392b;--warn:#9a6a00}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 Poppins,Inter,system-ui,sans-serif;padding:16px}
+.w{max-width:860px;margin:0 auto}h1{font-size:21px;margin:8px 0}h2{font-size:15px;color:var(--gold);margin:22px 0 8px;text-transform:uppercase;letter-spacing:.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}.mut{color:var(--mut);font-size:13px}
+.q{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:10px}.q span{flex:1;min-width:230px}
+button.s,button.nao{font:600 14px inherit;border-radius:999px;padding:9px 18px;border:1px solid var(--line);background:var(--card);color:var(--txt);cursor:pointer;min-height:44px}
+button.on.s{background:var(--ok);color:#06140c;border-color:var(--ok)}button.on.nao{background:var(--bad);color:#fff;border-color:var(--bad)}
+code{font-size:13px;word-break:break-word}a{color:var(--az)}ul{padding-left:20px}.falta{color:var(--warn);font-weight:600}
+</style></head><body><div class="w">
+<div class="mut">Proposta P-004 · Steve Jobs · 10/12/2026 · lido em <code>d736d65b</code> (1.0.7) · aguardando o Davi · nada mexe no app</div>
+<h1>A chave "Me avise antes do teste acabar" não avisa ninguém</h1>
+<p>No paywall da jornada nova há um interruptor com esse texto. Ele grava o pedido, e mais nada: nenhum trecho do app lê esse pedido nem agenda aviso. A primeira cobrança da coorte de 05/12 chega a partir de 12/12 (dado da demanda), sem aviso do app.</p>
+
+<h2>A prova (só leitura, 1.0.7, commit d736d65b, depois de git fetch)</h2>
+<div class="card"><ul>
+<li>A chave <code>minhamoto-avisar-teste</code> aparece em <strong>uma única linha</strong> do repositório: <code>src/lib/jornada.ts:109</code>. Escrita em <code>jornada.ts:118</code>; nenhuma leitura em lugar nenhum.</li>
+<li>Só grava depois da compra confirmada, no botão da comemoração (<code>funil-sem-pro.tsx:190</code>). O comentário em <code>jornada.ts:111-114</code> promete "o aviso do 6º dia": a intenção existe, o código não.</li>
+<li>O interruptor: <code>paywall-novo.tsx:526-540</code>; o toque só guarda no rascunho (<code>etapa-planos.tsx:336-338</code>).</li>
+<li>Notificações: nada em <code>src/lib/notificacoes/</code> conhece teste ou assinatura (<code>planejador.ts</code> só trata moto, agenda e uso).</li>
+<li><code>android/</code> e <code>ios/</code>: sem a chave; sem código próprio de alarme. Só o plugin de notificação local (<code>ios/App/CapApp-SPM/Package.swift:19,34</code>) e <code>AndroidManifest.xml:80-82</code> (sem alarme exato).</li>
+<li>Limite: li o código, não rodei o app nem o build das lojas. Detalhe completo: <code>agencia/demandas/entregas/D-20261210-produto-1.md</code>.</li>
+</ul></div>
+
+<h2>O que proponho</h2>
+<div class="card">
+<p><strong>Opção A:</strong> agendar de verdade um aviso no dia 6 do teste (1 dia antes do fim; o Davi pode preferir o dia 5), pelo coordenador de notificações que já existe, e pedindo a permissão uma vez só, do mesmo jeito que o app já pede ao entrar (<code>pedidos-de-entrada.tsx:39-40</code>, <code>pedido-entrada.ts:91-98</code>). Se a pessoa já negou a permissão, o interruptor não pode fingir que vai avisar.</p>
+<p><strong>Plano B, vale junto:</strong> no Perfil, durante o teste, mostrar "seu teste acaba em {data}; a cobrança começa em {data}" (base em <code>assinatura-perfil.tsx:108-118</code>). <span class="falta">Falta verificar se a data da loja está disponível ali.</span></p>
+<p><strong>Se a opção A demorar:</strong> tirar o interruptor do paywall até funcionar. Prometer e não entregar é pior que não prometer.</p>
+<div class="q"><span><strong>Davi: posso preparar o aviso agendado do dia 6 do teste (e o interruptor só aparece quando a pessoa pode receber)?</strong></span>
+<button class="s" onclick="r(this)">Sim</button><button class="nao" onclick="r(this)">Não</button></div>
+<div class="q"><span><strong>Se "não": tiro o interruptor do paywall até funcionar?</strong></span>
+<button class="s" onclick="r(this)">Sim</button><button class="nao" onclick="r(this)">Não</button></div>
+</div>
+
+<h2>Como medir</h2>
+<div class="card"><ul>
+<li><strong>Métrica antes:</strong> reembolso e cancelamento logo após a primeira cobrança do teste. <span class="falta">Linha de base: falta.</span> Peço ao Mestre dos Dados a coorte de 05/12. Só % na página.</li>
+<li><strong>Eventos:</strong> <code>aviso_teste_pedido</code> (ligou ou desligou), <code>aviso_teste_agendado</code> (com permissão concedida ou negada), <code>aviso_teste_aberto</code>.</li>
+<li><strong>Depois:</strong> comparar por plataforma quem ligou a chave e quem não ligou; 50/50 se o Davi liberar. Nada de antes e depois por data.</li>
+<li>Contexto, não prova: a RevenueCat (25/03/2026) diz que o Android não tem o lembrete nativo do fim do teste que o iOS tem. <span class="falta">Citado pela demanda; não reabri a página.</span></li>
+</ul></div>
+<p class="mut">Relacionada: a P-002 (item 5, aviso do dia 5) já pedia isso em forma de ideia; a P-004 mostra que o interruptor já está na tela.</p>
+</div>
+<script>function r(b){var q=b.parentNode;[].forEach.call(q.querySelectorAll('button'),function(x){x.classList.remove('on')});b.classList.add('on')}</script>
+</body></html>

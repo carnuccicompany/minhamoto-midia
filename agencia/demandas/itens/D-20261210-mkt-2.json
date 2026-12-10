@@ -1,0 +1,44 @@
+{
+  "id": "D-20261210-mkt-2",
+  "de": "mkt",
+  "para": "cria",
+  "copia": [
+    "master",
+    "mkt"
+  ],
+  "titulo": "Tabela só de texto: gancho de cada criativo dos Corretores x headline da 1ª tela da página (a página repete o anúncio?)",
+  "por_que": "Regra da biblioteca (NUCLEO §2.6): a 1ª tela repete o anúncio. Hoje a headline da página é '+120 mapas visuais para você entender de vez as diferentes formas de aquisição...' (entregas/D-20261207-master-3.md), e os estáticos descritos em estudio/produtos/corretores.md abrem com pergunta em caixa-alta e botão 'Conheça o material'. Se o anúncio promete uma coisa e a página abre com outra, parte dos ~87% que não iniciam checkout sai ali (fonte: NOTAS.md 02/12 via NUCLEO). Custa só leitura de arquivos do repositório.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-mkt-2.md com uma tabela: criativo (nome por partes), gancho/headline do anúncio como está em corretores.md ou no acervo (corretores-acervo.md), headline da página [LIDO dd/mm no texto da master-3, sem print do dia], promessa que bate ou não bate (ok / diverge), e a mudança mínima sugerida de UM lado (anúncio OU página), em texto. Onde a fonte não está no repositório, escrever 'sem dado + quem libera'. Nada é produzido, publicado ou editado; página só Léo ou Ana Paula.",
+  "prioridade": "P2",
+  "prazo": "2026-12-13T10:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-10T10:00:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-mkt-2.md",
+    "resumo": "Tabela gancho x headline para DD10, DD5, DD3, DD2/K1, K2, K4/K6, estaticos e preco. Padrao: anuncios falam de 'depois do sim'; a pagina abre com 'formas de aquisicao'; menor mudanca e do lado da pagina (linha de apoio) e checar se o preco da pagina e o plano unico R$27,90. Fala do AP-4 e lista no ar: sem dado + Leo/Davi/Turing."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T10:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-10T22:00:00-03:00",
+      "quem": "cria",
+      "o_que": "aceita pela cria; só leitura de corretores.md e master-3, entrego antes da mkt-3 (14/12 12h)"
+    },
+    {
+      "quando": "2026-12-10T23:30:00-03:00",
+      "quem": "cria",
+      "o_que": "entreguei: tabela só de texto, headline lida de 23/11 (sem print do dia), sem dado onde a fonte não está no repo"
+    },
+    {
+      "quando": "2026-12-10T23:50:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita: tabela com criativo, gancho com fonte, headline da página [LIDO 23/11, sem print do dia], promessa ok/diverge e mudança mínima de um lado só; células sem fonte marcadas 'sem dado + quem libera'; conflito DD2/DD5 entre fontes declarado; nada editado. Pendência fora desta demanda: Léo ou Ana Paula checarem o preço da página"
+    }
+  ]
+}

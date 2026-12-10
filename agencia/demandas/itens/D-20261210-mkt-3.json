@@ -1,0 +1,28 @@
+{
+  "id": "D-20261210-mkt-3",
+  "de": "mkt",
+  "para": "master",
+  "copia": [
+    "mkt"
+  ],
+  "titulo": "Sim/não ao Léo: print da seção de depoimentos da página de hoje (ou liberar o domínio) pra fechar o check dos 10 depoimentos",
+  "por_que": "Quatro entregas da página dependem de 3 depoimentos reais na 1ª tela (D-20261209-professor-2, D-20261210-mkt-1, resolução 032). A página é a etapa mais fraca do funil (~13% clique para início de checkout, NOTAS 02/12, em %). Sem o print do dia, a tabela ok/tirar/borrar não fecha e nada sobe.",
+  "pronto_quando": "Resposta do Léo no Bilhete: SIM ou NÃO. Se SIM: print de tela cheia da seção de depoimentos (Léo ou Ana Paula) chega ao Cardone, que devolve a tabela marcada em até 24 h.",
+  "prioridade": "P1",
+  "prazo": "2026-12-11T18:00:00-03:00",
+  "status": "bloqueada",
+  "bloqueio": "lider",
+  "pergunta": "Léo, você ou a Ana Paula mandam um print de tela cheia da seção de depoimentos da página de hoje (sem editar nada) pro Cardone marcar ok/tirar/borrar e escolher os 3 da 1ª tela? Recomendação: SIM, leva 2 minutos e destrava o pacote da resolução 032.",
+  "criada_em": "2026-12-10T20:30-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T20:30-03:00",
+      "quem": "mkt",
+      "o_que": "criou; só o Léo ou a Ana Paula podem destravar"
+    }
+  ],
+  "atualizada_em": "2026-12-10T20:30-03:00"
+}

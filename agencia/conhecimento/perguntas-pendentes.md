@@ -47,3 +47,8 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - Léo: libera leitura do carnucci-dados à tarefa agendada do Conselho (sim/não)? É a 5ª noite sem acesso (Turing, Escobar, Cardone, Disney). Recomendação: sim.
 - Davi/Léo: a 1.0.5 está liberada para 100% no iOS e no Android? A 1.0.4 do Android entrou em produção em que dia? A 1.0.6 foi enviada para revisão? (Stark, Bezos)
 - Léo, Corretores: CNPJ, endereço e e-mail de atendimento para o rodapé legal da página (Cardone); e print do RevenueCat da coorte 28/11 a 01/12 por plataforma, só se o acesso ao privado não vier (Turing).
+
+## Aprovadas pelo Shelby, Conselho 10/12/2026
+- Léo: o agendador pode ler o carnucci-dados (resolução 2026-12-040, 6ª noite), ou o Arquivista grava `merito/resumo-pct.json` só com % (D-20261210-master-2)? Sim/não, recomendação sim.
+- Léo/Davi: qual versão está em produção no iOS e no Android hoje? Foi o Léo quem respondeu o 3★ do iOS de 28/11 ("corrigido nas versões mais novas")? (Stark, Bezos)
+- Léo: cola 5 anúncios antigos de corretor da Biblioteca da Meta (Greco, Cardone).

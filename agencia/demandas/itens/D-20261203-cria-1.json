@@ -11,7 +11,7 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-cria-1.md com uma linha por criativo no ar: código (padrão de nome por partes, origem D-20261130-dados-1), ângulo, 1ª frase falada ou escrita, formato, duração, plataforma e utm_content. Sem R$, sem número absoluto, sem link de conta. Se o texto só existir no Gerenciador, diz qual e levanta a pergunta pronta pro Léo. Nada é criado, editado ou pausado.",
  "prioridade": "P1",
  "prazo": "2026-12-04T12:00:00-03:00",
- "status": "bloqueada",
+ "status": "cancelada",
  "criada_em": "2026-12-03T14:00:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -34,9 +34,16 @@
    "quando": "2026-12-03T22:00:00-03:00",
    "quem": "trafego",
    "o_que": "bloqueei (lider): texto dos 5 só existe no Gerenciador; entreguei molde e pergunta pro Léo"
+  },
+  {
+   "quando": "2026-12-10T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "cancelou por superação (ronda do Shelby 10/12): substituída por D-20261210-cria-2 (ficha dos estilos); o relançamento de 03/12 já foi trocado pelo teste de estilos pedido pelo Léo em 08/12, e o Disney pediu o cancelamento na r1 de 10/12"
   }
  ],
  "bloqueio": "lider",
  "pergunta_lider": "Léo, sim ou não: você cola ou deixa no Drive a lista dos 5 anúncios como estão no Gerenciador novo (nome, 1ª frase, formato, duração, plataforma, utm_content) e autoriza aplicar o código por partes no link só dos anúncios novos antes de ligar?",
- "atualizada_em": "2026-12-03T22:00:00-03:00"
+ "atualizada_em": "2026-12-10T19:40:00-03:00",
+ "cancelada_por": "master",
+ "motivo_cancelamento": "substituída por D-20261210-cria-2 (ficha dos estilos); o relançamento de 03/12 já foi trocado pelo teste de estilos pedido pelo Léo em 08/12, e o Disney pediu o cancelamento na r1 de 10/12"
 }

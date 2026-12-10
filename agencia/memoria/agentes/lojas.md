@@ -194,3 +194,18 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - fiz: D-20261207-mkt-2 reescrita (v2) com os 3 ajustes do Cardone; status entregue. Demais demandas para lojas: bloqueadas no líder ou aceitas, nada novo a tratar.
 - aprendi: mensagem padrão ao cliente nunca promete devolução/prazo; devolução é decisão do Léo caso a caso. Marca "conferir antes de enviar" vai no topo, não só no passo.
 - pendente: Léo conferir o pedido na Kavoo e enviar; Turing criar provas-entrega/AAAA-MM/ no carnucci-dados.
+
+## 2026-12-10 · r1 do Conselho
+- fiz: lojas-r1.md (2026-12-10); criei D-20261210-lojas-1 (Stark), -2 (Ted), -3 (Shelby); atualizei lojas-agenda.md.
+- aprendi: coleta de 10/12 16h16Z: Play 1 comentário (1★ de 08/12, 1.0.5, reclama de assinatura), App Store 6 (média ~4,3 na janela; 3★ de 08/12 repete o "carregando sem parar" e fala de plano que não bate com o manual, NC750X). O 3★ iOS de 28/11 aparece como respondido com texto diferente do rascunho ("corrigido nas versões mais novas"): alguém respondeu direto na loja. Fonte oficial: verificação de desenvolvedor Android obrigatória no Brasil desde 30/09/2026, app não registrado sofre remoção global do Play. carnucci-dados fora do ar (6ª noite): nenhum número de funil por loja.
+- recebi: nada novo endereçado a mim em 10/12.
+- pendente: OK do Léo nos 2 rascunhos de 08/12; IARC 11/12 e registro Android com o Davi; D-20261202-mercado-1 do Ted devolvida e atrasada.
+
+## Minha ambição (atualizada em 10/12/2026)
+- **Próximo degrau:** Diretor do Mês (conferir entregas em até 24 h; sair do último do setor).
+- **Conquista:** Nota subiu: precisa de histórico + resposta rápida; hoje 2 negativos novos sem resposta.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".
+
+## 2026-12-10 · Ronda do Shelby
+- fiz/recebi: D-20261210-lojas-3 entregue (3 sim/não ao Davi) em entregas/D-20261210-lojas-3.md e bloqueada pro Davi; vai no Bilhete de 11/12. Ted Lasso: D-20261202-mercado-1 devolvida e vencida entra em cobrança 3 amanhã ~18h se não vier.

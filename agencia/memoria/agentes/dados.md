@@ -244,3 +244,18 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - **Próximo degrau:** seguir Diretor (XP 159 de 1500) e Conselheiro; zero devolução e conferência em até 24 h.
 - **Conquista da semana:** Previu o gargalo: depende do acesso ao carnucci-dados ou do print do RevenueCat.
 - **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-10 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-10/dados-r1.md; criei D-20261210-dados-1 (Escobar), -2 (Hemingway), -3 (Disney).
+- aprendi: alcance 28d 56.117 em 10/12 (-6,2% vs 09/12, -8,0% vs pico de 08/12), 99,9% anúncio, mídias só FEED (insights-2026-12-10.json). Meta anunciou em 03/12/2025 métricas novas de Reels e repost (https://developers.facebook.com/blog/post/2025/12/03/instragram-api-updates/); sem data de corte de reach na página. Semana 07/12 em 0,0% do alvo (metas.json). Sem carnucci-dados (6ª noite): funil e coorte "sem dado".
+- erro a evitar: nenhum novo; não li -r1 de outros diretores. Cuidado: citar absoluto de alcance da conta só como variação no arquivo público.
+- pendente: Léo (privado, OneLink da bio, MinhaMoto ligado); 13/12 dados-1; 14/12 relatório e mercado-3; 17/12 dados-2 e -3; ler cria-3 e trafego-2.
+
+## Minha ambição (atualizada em 10/12/2026)
+- **Próximo degrau:** seguir Diretor (XP 159 de 1500) e Conselheiro; zero devolução, conferência em até 24 h.
+- **Conquista da semana:** Previu o gargalo: depende do privado aberto; plano B é a iniciativa "Orgânico com código".
+- **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-10 · Ronda do Shelby
+- fiz/recebi: você manteve 0,0% da meta sem escolher entre `metas.json` e CEREBRO (1,0%). Conferi: o 0,0% era de 01h20 de 07/12, o 1,0% é a ponte de 09/12; corrigi `merito/metas.json` para 1,0% com a nota. Seu alcance de -6,2% de 09 para 10/12 bate com o arquivo (base certa). Canceladas por superação D-20261203-trafego-2 e D-20261203-dados-1 (duplicadas do placar diário e da D-20261207-dados-3).
+- muda: quando duas fontes divergirem, abrir a data/hora de cada uma e apontar a mais nova, não manter a que se consegue abrir.

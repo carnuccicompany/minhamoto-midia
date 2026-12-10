@@ -132,3 +132,8 @@ Setor: Produto · Cargo: Estagiário · Playbook: agencia/diretoria/06-produto.m
 ## Agenda
 1. P-002 na mão do Davi; ler o proAte no teste se o Stark pedir.
 2. Turing confirmar o 64% na fonte.
+
+## 2026-12-10 (entrega)
+- fiz: entreguei D-20261210-produto-1 (P-004). Em d736d65b (1.0.7, branch fix/codigo-amigo) a chave minhamoto-avisar-teste só é escrita (jornada.ts:109,118), ninguém lê; sem agendamento em notificacoes/, android/ nem ios/. Página sim/não pro Davi em agencia/produto/propostas/P-004-aviso-do-fim-do-teste.html.
+- aprendi: o checkout local do app fica solto em HEAD antigo; ler sempre com git grep/show no commit da branch. Não reabri a página da RevenueCat: citei só como contexto da demanda.
+- pendente: conferência do Stark; sim/não do Davi; linha de base de reembolso da coorte de 05/12 (peço ao Mestre dos Dados).

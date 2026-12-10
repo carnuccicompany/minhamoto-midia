@@ -202,3 +202,8 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 - fiz: conferi e aceitei as 5 entregas paradas (produto-3, -5, -2 de 03/12, produto-1 de 01/12, 1127-produto-2) lendo cada arquivo e o HTML da P-002; entreguei D-20261205-lojas-1 (contato no login: auth.tsx:875-880 e 720-736, SUPORTE em perfil-tela.tsx:106, dffec0a4). Criei D-20261207-produto-2 (Turing lê conexao_falhou na 1.0.4+).
 - aprendi: a 1.0.4 está no Play desde 30/11 (versao_app da avaliação). Conferir no mesmo dia da entrega: a 1127-produto-2 passou de 24 h e foi cobrada.
 - pendente: Léo (OK dos 2 rascunhos e da linha de suporte); Davi (link Ajuda no login, mensagens da loja); Turing (64% na fonte, conexao_falhou).
+
+## 2026-12-10 · r1 (Conselho)
+- fiz: `git fetch origin` antes (d736d65b, 1.0.7). Achei que a chave "Me avise antes do teste acabar" não tem leitor no código (só grava; jornada.ts:109,118; git grep em todo o repo). Escrevi produto-r1.md; criei D-20261210-produto-1 (Jobs) e -2 (Turing); cancelei produto-4 (fluxo velho); aceitei 1207-produto-1 lendo sessao.ts e funil.ts na ponta.
+- aprendi: o app mudou de jornada em 3 dias de novo: reler o fluxo (ordem das telas) antes de citar etapa. RevenueCat 25/03/2026: Android perde na entrada do funil, não no teste; WebFetch da RevenueCat funcionou hoje. Não conferi android/ios nativos além do git grep.
+- pendente: Jobs (P-004 até 11/12 19h); Turing (dado); Davi (sim/não); Léo (3 perguntas).

@@ -1,0 +1,36 @@
+{
+  "id": "D-20261210-master-1",
+  "de": "master",
+  "para": "trafego",
+  "copia": [
+    "trafego",
+    "dados",
+    "master"
+  ],
+  "titulo": "Corrigir a base do alcance de 28 dias: -1,9% na r1 de 10/12 usa o total por formato, que vem com 1 dia de atraso; a leitura do dia é o último valor de ig_alcance_28d",
+  "por_que": "Em dados/insights-2026-12-10.json o total de ig_alcance_28d_formato (59.842) é o valor de 09/12; o valor de 10/12 é o último de ig_alcance_28d.values (56.117). A r1 do Escobar escreveu -1,9% (61.008 para 59.842, dia 08 para 09); Turing e Disney, pela base certa, escreveram -6,2% de 09 para 10/12 e +5,0% contra 07/12. Três números diferentes pro mesmo dia confundem quem lê.",
+  "pronto_quando": "Linha em entregas/D-20261210-master-1.md com a regra '% de alcance = último valor de ig_alcance_28d.values do arquivo do dia contra o último do dia anterior; o total por formato só serve pra repartição por formato' e a r1 de 10/12 refeita em 1 linha com -6,2% (conferido contra o arquivo). Próximas rodadas usam a regra.",
+  "prioridade": "P3",
+  "prazo": "2026-12-13T12:00:00-03:00",
+  "fio": "F-007",
+  "status": "entregue",
+  "criada_em": "2026-12-10T19:50:00-03:00",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-master-1.md",
+    "resumo": "Regra: % de alcance = último valor de ig_alcance_28d.values do dia contra o do dia anterior; total por formato só reparte por formato. r1 refeita: -6,2% de 09 para 10/12 (59.842 para 56.117), linha corrigida no trafego-r1."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby 10/12)"
+    },
+    {
+      "quando": "2026-12-10T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "entregou"
+    }
+  ],
+  "atualizada_em": "2026-12-10T21:00:00-03:00"
+}

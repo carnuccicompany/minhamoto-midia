@@ -1,45 +1,52 @@
 {
-  "id": "D-20261203-cria-2",
-  "de": "cria",
-  "para": "dados",
-  "copia": [
-    "trafego",
-    "master"
-  ],
-  "titulo": "Leitura por criativo dos 5 do relançamento em % (custo por teste iniciado relativo ao melhor = 100), Android e iOS separados",
-  "por_que": "Régua da casa: veredito de 1 dia é pista (K-6 foi de melhor do dia a ~113% do custo médio em 7 dias, NUCLEO regra 2) e criativo só vence com volume. A referência de mercado para apps de assinatura é decidir por custo por trial depois de 10.000 impressões e pausar quem fica 20% acima da linha por 2 dias (RevenueCat, 03/07/2025, https://www.revenuecat.com/blog/growth/high-velocity-creative-testing-framework-apps-meta). Sem esse molde escrito antes, o primeiro número do relançamento vira palpite.",
-  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-cria-2.md com: tabela por criativo (código da D-20261203-cria-1) em % do melhor criativo, teste iniciado por instalação, Android e iOS separados, ou 'sem dado' com o motivo; quais criativos passaram do corte de volume que o Turing definir (sugestão a confirmar: 10.000 impressões); pagante só quando o teste de 7 dias vencer (05/12 em diante). Só %, sem R$ nem número absoluto. Sem veredito de ângulo abaixo do corte.",
-  "prioridade": "P2",
-  "prazo": "2026-12-06T12:00:00-03:00",
-  "status": "bloqueada",
-  "criada_em": "2026-12-03T14:00:00-03:00",
-  "fio": "F-008",
-  "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261203-cria-2.md",
-    "resumo": "Molde pronto (melhor=100, corte 10.000 impressões, Android e iOS separados); todas as células 'sem dado' até haver veiculação e leitura."
+ "id": "D-20261203-cria-2",
+ "de": "cria",
+ "para": "dados",
+ "copia": [
+  "trafego",
+  "master"
+ ],
+ "titulo": "Leitura por criativo dos 5 do relançamento em % (custo por teste iniciado relativo ao melhor = 100), Android e iOS separados",
+ "por_que": "Régua da casa: veredito de 1 dia é pista (K-6 foi de melhor do dia a ~113% do custo médio em 7 dias, NUCLEO regra 2) e criativo só vence com volume. A referência de mercado para apps de assinatura é decidir por custo por trial depois de 10.000 impressões e pausar quem fica 20% acima da linha por 2 dias (RevenueCat, 03/07/2025, https://www.revenuecat.com/blog/growth/high-velocity-creative-testing-framework-apps-meta). Sem esse molde escrito antes, o primeiro número do relançamento vira palpite.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-cria-2.md com: tabela por criativo (código da D-20261203-cria-1) em % do melhor criativo, teste iniciado por instalação, Android e iOS separados, ou 'sem dado' com o motivo; quais criativos passaram do corte de volume que o Turing definir (sugestão a confirmar: 10.000 impressões); pagante só quando o teste de 7 dias vencer (05/12 em diante). Só %, sem R$ nem número absoluto. Sem veredito de ângulo abaixo do corte.",
+ "prioridade": "P2",
+ "prazo": "2026-12-06T12:00:00-03:00",
+ "status": "cancelada",
+ "criada_em": "2026-12-03T14:00:00-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261203-cria-2.md",
+  "resumo": "Molde pronto (melhor=100, corte 10.000 impressões, Android e iOS separados); todas as células 'sem dado' até haver veiculação e leitura."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-03T14:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (Conselho r1 03/12)"
   },
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-03T14:00:00-03:00",
-      "quem": "cria",
-      "o_que": "criou (Conselho r1 03/12)"
-    },
-    {
-      "quando": "2026-12-03T19:00:00-03:00",
-      "quem": "dados",
-      "o_que": "aceitei; entrego junto com D-20261203-trafego-2 na mesma tabela (custo por teste relativo ao melhor = 100). Corte de volume confirmado: 10.000 impressões (Conselho r2)"
-    },
-    {
-      "quando": "2026-12-03T21:00:00-03:00",
-      "quem": "dados",
-      "o_que": "bloqueada: lider; molde entregue, sem dado"
-    }
-  ],
-  "bloqueio": {
-    "bloqueio": "lider",
-    "de_quem": "Léo",
-    "pergunta": "O agendador pode ganhar leitura do carnucci-dados, ou o Léo cola o print? (sim/não)"
+  {
+   "quando": "2026-12-03T19:00:00-03:00",
+   "quem": "dados",
+   "o_que": "aceitei; entrego junto com D-20261203-trafego-2 na mesma tabela (custo por teste relativo ao melhor = 100). Corte de volume confirmado: 10.000 impressões (Conselho r2)"
   },
-  "atualizada_em": "2026-12-03T21:00:00-03:00"
+  {
+   "quando": "2026-12-03T21:00:00-03:00",
+   "quem": "dados",
+   "o_que": "bloqueada: lider; molde entregue, sem dado"
+  },
+  {
+   "quando": "2026-12-10T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "cancelou por superação (ronda do Shelby 10/12): substituída por D-20261210-cria-3 (leitura em % por estilo); mesmo motivo da D-20261203-cria-1"
+  }
+ ],
+ "bloqueio": {
+  "bloqueio": "lider",
+  "de_quem": "Léo",
+  "pergunta": "O agendador pode ganhar leitura do carnucci-dados, ou o Léo cola o print? (sim/não)"
+ },
+ "atualizada_em": "2026-12-10T19:40:00-03:00",
+ "cancelada_por": "master",
+ "motivo_cancelamento": "substituída por D-20261210-cria-3 (leitura em % por estilo); mesmo motivo da D-20261203-cria-1"
 }

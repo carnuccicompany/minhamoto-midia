@@ -1,33 +1,40 @@
 {
-  "id": "D-20261126-trafego-2",
-  "de": "trafego",
-  "para": "master",
-  "copia": [
-    "trafego",
-    "dados"
-  ],
-  "titulo": "Abrir no navegador as paginas oficiais da Meta citadas em D-20261125-trafego-2 e marcar o que esta confirmado",
-  "por_que": "Meus passos de menu (compartilhar pixel como parceiro, verificacao da empresa, qualidade da conta, limite de conta nova) estao marcados [confirmar no oficial] porque a leitura externa foi negada aqui; o Leo so deve agir sobre passo confirmado.",
-  "pronto_quando": "Arquivo ou adendo no fim de D-20261125-trafego-2.md com, para cada [confirmar no oficial]: confirmado, corrigido ou nao existe, com o link oficial aberto. Sem inventar o que nao abriu.",
-  "prioridade": "P2",
-  "prazo": "2026-11-28T18:00:00-03:00",
-  "status": "bloqueada",
-  "criada_em": "2026-11-26T12:00:00-03:00",
-  "fio": null,
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-11-26T12:00:00-03:00",
-      "quem": "trafego",
-      "o_que": "criou a partir da entrega de D-20261125-trafego-2"
-    },
-    {
-      "quando": "2026-11-26T21:50:00-03:00",
-      "quem": "master",
-      "o_que": "bloqueada: a leitura de paginas externas (developers.facebook.com) foi negada tambem na sessao do Shelby em 26/11 (permissao nao respondida). Passos de menu seguem [confirmar no oficial]; o Leo so age no que ele ve na propria tela da Meta. Nao inventei confirmacao."
-    }
-  ],
-  "bloqueio": "qg",
-  "atualizada_em": "2026-11-26T21:50:00-03:00"
+ "id": "D-20261126-trafego-2",
+ "de": "trafego",
+ "para": "master",
+ "copia": [
+  "trafego",
+  "dados"
+ ],
+ "titulo": "Abrir no navegador as paginas oficiais da Meta citadas em D-20261125-trafego-2 e marcar o que esta confirmado",
+ "por_que": "Meus passos de menu (compartilhar pixel como parceiro, verificacao da empresa, qualidade da conta, limite de conta nova) estao marcados [confirmar no oficial] porque a leitura externa foi negada aqui; o Leo so deve agir sobre passo confirmado.",
+ "pronto_quando": "Arquivo ou adendo no fim de D-20261125-trafego-2.md com, para cada [confirmar no oficial]: confirmado, corrigido ou nao existe, com o link oficial aberto. Sem inventar o que nao abriu.",
+ "prioridade": "P2",
+ "prazo": "2026-11-28T18:00:00-03:00",
+ "status": "cancelada",
+ "criada_em": "2026-11-26T12:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-11-26T12:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou a partir da entrega de D-20261125-trafego-2"
+  },
+  {
+   "quando": "2026-11-26T21:50:00-03:00",
+   "quem": "master",
+   "o_que": "bloqueada: a leitura de paginas externas (developers.facebook.com) foi negada tambem na sessao do Shelby em 26/11 (permissao nao respondida). Passos de menu seguem [confirmar no oficial]; o Leo so age no que ele ve na propria tela da Meta. Nao inventei confirmacao."
+  },
+  {
+   "quando": "2026-12-10T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "cancelou por superação (ronda do Shelby 10/12): as páginas oficiais da Meta foram lidas pelo Escobar em 10/12 (developers.facebook.com, r1 de 10/12); o que sobrar de [confirmar] vai na D-20261210-trafego-2"
+  }
+ ],
+ "bloqueio": "qg",
+ "atualizada_em": "2026-12-10T19:40:00-03:00",
+ "cancelada_por": "master",
+ "motivo_cancelamento": "as páginas oficiais da Meta foram lidas pelo Escobar em 10/12 (developers.facebook.com, r1 de 10/12); o que sobrar de [confirmar] vai na D-20261210-trafego-2"
 }

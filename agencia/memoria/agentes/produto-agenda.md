@@ -102,3 +102,8 @@
 - Fato novo do app: origin/fix/codigo-amigo dffec0a4 = 1.0.6 (05/12); 1.0.5 já lançada. 1.0.5 pede permissão de avisos ao entrar (viabiliza P1). sessao.ts mudou em a73f59ba: reler H1. Mensagem da loja ainda desligada (revenuecat-compras-nativo.ts:226).
 - Iniciativa "Dia 0 que não trava" mantida. Criada: D-20261207-produto-1 (Jobs, reler P-002 na 1.0.6, 10/12 18h).
 - Pendências: conferir produto-3 e produto-5 entregues (hoje); Turing (produto-1, analista-do-paywall-1); Davi (religar mensagens, eventos); leitura de coorte 09/12 (master-2) e 12/12 (coorte 05/12).
+
+## Rodada 10/12 (Conselho, r1)
+- Fato novo do app: origin/fix/codigo-amigo d736d65b = 1.0.7 (10/12, mesmo código da 1.0.6). Jornada nova (paywall antes da conta), só mensal/anual (61c136ad). A chave "Me avise antes do teste acabar" só grava minhamoto-avisar-teste (jornada.ts:118); nenhum leitor achado em src.
+- Iniciativa nova: "O aviso do teste que cumpre o que a tela promete" (P-004, Jobs). "Dia 0 que não trava" em vigia. Criadas: D-20261210-produto-1 (Jobs, P1 11/12 19h), -2 (Turing, 13/12). Canceladas/aceitas: produto-4 (superada), 1207-produto-1 (aceita).
+- Pendências: Turing (dado), Davi (sim/não do aviso, mensagens da loja), coorte 05/12 cobra em 12/12; Léo (3 perguntas).

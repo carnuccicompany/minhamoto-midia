@@ -11,7 +11,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 prints (arquivo, tela de origem com versão, legenda de até 8 palavras), no padrão agencia/DESIGN-MINHAMOTO.md, sem 'grátis', 'teste' nem 'dias', sem promessa de preço. Nada sobe na loja: vai pro OK do Léo.",
   "prioridade": "P3",
   "prazo": "2026-12-14T18:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-07T21:00:00-03:00",
   "fio": null,
   "entrega": null,
@@ -21,6 +21,13 @@
       "quando": "2026-12-07T21:00:00-03:00",
       "quem": "lojas",
       "o_que": "criou (r1 do Conselho de 07/12)"
+    },
+    {
+      "quando": "2026-12-10T23:30:00-03:00",
+      "quem": "cria",
+      "o_que": "bloqueada: não há telas da 1.0.5 no repositório (só designer/assets/telas-app/v1.0.2) e a regra do Léo de 10/12 12h56 manda usar só as telas oficiais do repo; sem captura nova, os 3 prints de 1.0.5 seriam inventados. Pergunta ao Léo abaixo; ou Davi/Stark sobem a captura da 1.0.5."
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo: sim ou não, posso refazer os 3 prints da variação A (legenda sem 'grátis/teste/dias') com as telas oficiais do repo v1.0.2 e marcar no arquivo que a tela de origem é v1.0.2, não 1.0.5, até o Davi/Stark subirem a captura da 1.0.5?"
 }

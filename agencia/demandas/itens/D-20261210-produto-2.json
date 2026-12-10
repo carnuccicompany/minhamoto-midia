@@ -1,0 +1,33 @@
+{
+  "id": "D-20261210-produto-2",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Funil da jornada nova em %, por plataforma: conhecer > quiz > moto > planos > paywall visto > compra iniciada > concluída",
+  "por_que": "A jornada mudou (1.0.5+, funil.ts em 8e5994cc/d736d65b: jornada_etapa, quiz_respondido, paywall_jornada_visto, paywall_comecar_tocado, conta_metodo_escolhido, compra_iniciada, compra_concluida). Paywall agora vem antes da conta e só mensal e anual existem (61c136ad, 08/12). A demanda D-20261203-produto-4 mede o cadastro do fluxo velho e fica superada por esta. Sem a queda por etapa em % ninguém sabe onde a jornada perde gente; meta: assinante pago novo por semana. Régua do Léo (07/12): placar de trials por coorte diária de 06 a 13/12.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-produto-2.md com % de quem chega a cada etapa citada (iOS e Android separados, versão do app junto), a etapa que mais perde, faixa de amostra (menos de 30 = sem veredito) e sem número absoluto; se o PostHog/RevenueCat não estiverem legíveis daqui, status bloqueada com 'sem dado + quem libera' e a pergunta pronta.",
+  "prioridade": "P2",
+  "prazo": "2026-12-13T19:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-10T19:00:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T19:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+      "quando": "2026-12-10T22:00:00-03:00",
+      "quem": "dados",
+      "o_que": "bloqueada (r2): PostHog/RevenueCat ilegiveis daqui; pergunta pro Leo: posso ler o carnucci-dados e o PostHog na tarefa do Conselho (sim/nao)?"
+    }
+  ],
+  "atualizada_em": "2026-12-10T22:00:00-03:00",
+  "bloqueio": "lider"
+}

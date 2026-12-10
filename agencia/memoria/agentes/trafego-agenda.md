@@ -134,3 +134,13 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Entregue (bloqueada, lider): D-20261209-professor-1. Pergunta pro Léo: VENCEDOR do CRIATIVOS.md só com >= 5 vendas (recomendo SIM).
 - Aposta: AP-4 candidato a escala se m <= 1,23 e 3 dias <= 85% do CPA_eq; AP-1 corta se m >= 0,87 pela UTMify. Sem mexer até fim dos 3 dias de 07/12.
 - Meta pessoal: 1º número de campanha em múltiplo de CPA_eq assim que o Turing abrir m e as vendas pós-religação.
+
+## Atualização 10/12/2026 (r1)
+- Criadas: D-20261210-trafego-1 (Shelby, P1, 11/12: MinhaMoto ligado ou pausado, sim/não do Léo) e -2 (Turing, P2, 13/12: janela de atribuição Meta/UTMify/AppsFlyer). Vence hoje: D-20261209-professor-1 (18h, regra + "sem dado").
+- Meta pessoal: 1ª leitura de custo por teste e por pagante em % do teto até 13/12 (coorte de 06/12); hoje: sem número.
+- Aposta: Meta x UTMify cai de ~40% para <15% de diferença com janela única (hipótese minha).
+- Perguntas pro Léo: MinhaMoto ligado?; liberar carnucci-dados ou colar export; UTMify voltou?
+
+## Atualização 10/12/2026 (noite)
+- Entregues: D-20261210-master-1, -cria-2, -dados-1. Criadas: D-20261210-trafego-3 (Turing, P2 14/12) e -4 (Cria, P3 13/12).
+- Aposta: org-ig-* dá 1 pagante em 14 dias (hipótese do Turing). Pergunta pro Léo: colar o <template> do OneLink e trocar a bio (sim/não, recomendo sim).

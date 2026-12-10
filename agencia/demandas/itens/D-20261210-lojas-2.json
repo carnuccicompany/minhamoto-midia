@@ -1,0 +1,25 @@
+{
+ "id": "D-20261210-lojas-2",
+ "de": "lojas",
+ "para": "lojas:respostas-as-avaliacoes",
+ "copia": [
+  "lojas"
+ ],
+ "titulo": "Tempo de resposta por 1–3★: quantos dias cada um esperou entre a avaliação e a resposta (ou até hoje), só com o que o git prova",
+ "por_que": "A hipótese 'resposta rápida vira nota melhor' é a base da minha meta de nota (Play 3,93, App Store ~4,3 na janela, meta 4,7+) e ainda não tem uma linha de evidência de tempo. Exemplos já vistos: 3★ iOS de 28/11 esperou 9+ dias, 1★ Play de 29/11 saiu da janela sem resposta, 1★ Play de 08/12 sai da janela da API em ~15/12 (dados/avaliacoes/ultimas.json e respostas.json).",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-lojas-2.md com tabela: loja, id (8 caracteres), nota, data da avaliação, data da resposta ou 'sem resposta', dias de espera, fonte (commit ou campo). Só avaliações de 1 a 3★ desde 17/11. Se a data da resposta não está no repositório, escrever 'sem dado' em vez de estimar. Fecha com 1 frase: o que se vê (ou não se vê) sobre nota depois de resposta rápida.",
+ "prioridade": "P3",
+ "prazo": "2026-12-17T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-10T21:00:00-03:00",
+ "fio": "F-005",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-10T21:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou (r1 do Conselho de 10/12)"
+  }
+ ]
+}

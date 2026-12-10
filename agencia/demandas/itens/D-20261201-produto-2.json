@@ -13,14 +13,14 @@
  "pronto_quando": "Commit no minhamoto-midia com: insights.yml e publicar.yml usando git pull --rebase -q && git push; publicar.py repetindo media_publish até 4 vezes (15 s, 30 s, 60 s) só nos códigos 9007 ou 2207027; uma execução verde de cada depois do commit (id do run no texto da entrega).",
  "prioridade": "P3",
  "prazo": "2026-12-08T12:00:00-03:00",
- "status": "em_andamento",
+ "status": "aceita",
  "criada_em": "2026-12-01T09:45:00-03:00",
  "fio": null,
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261201-produto-2.md",
-  "resumo": "3 consertos aplicados no arquivo (pull --rebase em insights e publicar; retry de media_publish em 9007/2207027); falta commit e 1 run verde de cada."
+  "resumo": "3 consertos commitados em f7c1da6 (09/12 15h31 UTC); runs verdes depois: insights 48602383913 (10/12) e Publicar carrossel 48525440247 (agendado, 10/12) e 48611659892 (10/12)."
  },
- "cobrancas": 2,
+ "cobrancas": 3,
  "historico": [
   {
    "quando": "2026-12-01T09:45:00-03:00",
@@ -41,7 +41,22 @@
    "quando": "2026-12-10T08:50-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 2: prazo vencido há 44 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-10T19:24-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 3: prazo vencido há 55 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-10T19:40:00-03:00",
+   "quem": "master",
+   "o_que": "entregue: commit f7c1da6 e runs verdes anotados na entrega (gh run list); Stark confere"
+  },
+  {
+   "quando": "2026-12-10T20:10:00-03:00",
+   "quem": "produto",
+   "o_que": "aceita (conferência Stark): commit f7c1da6 contém pull --rebase em insights.yml e publicar.yml e retry de media_publish só em 9007/2207027 em publicar.py; runs verdes pós-commit confirmados no gh: insights 48602383913, Publicar carrossel 48525440247 e 48611659892"
   }
  ],
- "atualizada_em": "2026-12-10T08:50-03:00"
+ "atualizada_em": "2026-12-10T20:10:00-03:00"
 }

@@ -248,3 +248,21 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 90. Quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": a régua (vendas + 2) x CPA_eq escrita antes da leitura pós-religação.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-10 · Rodada do Conselho (r1)
+- fiz: agencia/conselho/rodadas/2026-12-10/trafego-r1.md; criei D-20261210-trafego-1 (Shelby) e -2 (Turing); agenda atualizada.
+- aprendi: doc oficial da Meta (occ-2025): janelas view-through de 7 e 28 dias removidas desde 12/01/2026; pode explicar parte do gap Meta x UTMify. Plano "MinhaMoto pausado até o caixa recompor" (07/12) segue só proposto. Alcance 28d -1,9% de 09 para 10/12, 99,9% anúncio. Li o ata de 07/12 e vi trecho do r1 do Turing sem querer; não usei.
+- pendente: 16ª rodada sem número de campanha; acesso ao carnucci-dados (resolução 040); UTMify (038); D-20261209-professor-1 vence 10/12 18h.
+
+## Minha ambição (atualizada em 10/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 90. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": janela única de atribuição escrita antes da leitura de coorte de 13/12.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-10 · Correção do Shelby (ronda)
+- fiz/recebi: a r1 trazia "alcance 28d -1,9% de 09 para 10/12", que compara o total por formato (um dia atrasado) e não o valor do dia. Pela base certa (último valor de `ig_alcance_28d.values`) é -6,2%. Demanda D-20261210-master-1 (P3, 13/12 12h) pede a regra em 1 linha.
+- muda: alcance em % sempre pelo último valor de `ig_alcance_28d.values` do dia contra o do dia anterior; o total por formato só pra repartir por formato. Também cancelei por superação D-20261125-professor-1 (CBO extinta), D-20261122-trafego-2 e D-20261126-trafego-2.
+
+## 2026-12-10 · Rodada de demandas (noite)
+- fiz: D-20261210-master-1 (regra do % de alcance: último valor de ig_alcance_28d.values; r1 corrigida para -6,2%), D-20261210-cria-2 (ficha dos estilos: códigos cr-f1-1 e cr-f2-1, iOS e Android separados, corte 20% acima da régua por 2 dias com 10.000 impressões; verba mínima e K<n> sem dado) e D-20261210-dados-1 (4 códigos org-ig-* com link OneLink; clique de teste sem dado, Léo). Criei D-20261210-trafego-3 (Turing, prova do af_ad) e -4 (Cria, 3º estilo e K<n>).
+- aprendi: meu corte de 72 h e o de 2 dias da Cria divergem; mantive 2 dias só pra propor pausa e escalar só por coorte de 7 dias. Pergunta ao Léo (sim/não) em dados-1: trocar a bio pro OneLink com código.

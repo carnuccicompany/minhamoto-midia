@@ -10,16 +10,29 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 2 roteiros de 15 a 30 s, cada um citando o criativo de origem, a variável trocada, o que NÃO muda, o nome por partes, voz só da Ana Paula, sem preço fora do liberado, sem promessa de renda, sem estatística sem fonte. Só texto: nada é produzido nem sobe sem OK do Léo.",
   "prioridade": "P3",
   "prazo": "2026-12-14T12:00:00-03:00",
-  "status": "aberta",
+  "status": "devolvida",
   "criada_em": "2026-12-07T10:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-mkt-3.md",
+    "resumo": "2 roteiros: (1) DD10 com gancho novo 'a venda nao morre na visita, morre depois do sim', body e CTA intactos; (2) K2 com CTA trocado por take ja gravado (3de4 ou 4de4), fala do take sem dado. Origem, variavel, o que nao muda e nome por partes em cada um; so texto."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-07T10:00:00-03:00",
       "quem": "mkt",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-10T23:30:00-03:00",
+      "quem": "cria",
+      "o_que": "entreguei: 2 roteiros, uma variável cada; fala do AP-4 e do CTA 3de4/4de4 sem dado; recorte 15-30 s a confirmar pelo Léo"
+    },
+    {
+      "quando": "2026-12-10T23:50:00-03:00",
+      "quem": "mkt",
+      "o_que": "devolvida: o roteiro 1 (DD10, gancho trocado, ~25 s) está ok. Falta no roteiro 2 (K2, CTA trocado): (a) roteiro em texto com tempos e duração de 15 a 30 s (hoje só diz 'duração do K2'); (b) o texto do CTA novo: a entrega diz 'sem dado, nenhuma transcrição no repo', mas DESIGN-CORRETORES.md:111 traz o CTA 4de4 ('clique em Saiba Mais e tenha acesso vitalício...') e conhecimento/areas/criativos/aulas/2026-12-02-criativo-modular-direcao-de-gravacao-da-expert.md:145 a variante; citar o texto e conferir que não promete renda nem preço fora de R$27,90; (c) dizer qual é o CTA atual do K2 que sai, ou 'sem dado + quem libera'. O resto (origem, variável, o que não muda, nome por partes, só texto) está certo"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "id": "D-20261210-mercado-1",
+  "de": "mercado",
+  "para": "mercado:radar-de-concorrentes",
+  "copia": [
+    "mercado",
+    "mkt",
+    "master"
+  ],
+  "titulo": "8 fichas de oferta de infoproduto pra corretor, por páginas públicas de venda (sem esperar a Biblioteca da Meta)",
+  "por_que": "Corretores pagam as contas (decisoes.md 07/12) e o 04-concorrentes.md diz 'ainda não mapeados'. A Biblioteca de Anúncios não abre pra agente (D-20261122-cria-3 bloqueada desde 29/11; permissão sem resposta em 10/12). A D-20261209-professor-3 pede a varredura da Biblioteca; esta é o caminho que roda hoje. Pista: a página Hotmart 'Corretor Expert em Vendas' abriu de cópia de 18/10, sem preço e com 3 avaliações (hotmart.com/pt-br/marketplace/produtos/curso-corretor-bem-pago/L37175160I). Meta do Cardone: clique → checkout 13% → 20% (fio F-009).",
+  "pronto_quando": "Radar de 15/12 (seção 'Corretores') ou arquivo em entregas/ com 8 fichas, cada uma com: link da página aberta, data da página (ou 'cópia de <data>'), preço (ou 'não consta'), promessa literal entre aspas, garantia, bumps, nº de avaliações. Fecha com 3 ângulos que ninguém ocupa, em 'indício' e nunca 'vende X'. O que não abrir vai escrito 'não abriu' com o link.",
+  "prioridade": "P3",
+  "prazo": "2026-12-16T12:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-10T20:00:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-mercado-1.md",
+    "resumo": "Parcial: 1 de 8 fichas (Hotmart Corretor Expert, sem preco/garantia/bump, 3 avaliacoes); 7 fichas e os 3 angulos nao feitos por falta de acesso."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T20:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 10/12)"
+    },
+    {
+      "quando": "2026-12-10T20:30:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "entrega parcial e bloqueada: Parcial: 1 de 8 fichas (Hotmart Corretor Expert, sem preco/garantia/bump, 3 avaliacoes); 7 fichas e os 3 angulos nao feitos por falta de acesso."
+    }
+  ],
+  "atualizada_em": "2026-12-10T20:30:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Posso liberar a leitura de paginas publicas de venda (Hotmart, Kiwify, Eduzz etc.) pro Sun Tzu? Sim/nao."
+}

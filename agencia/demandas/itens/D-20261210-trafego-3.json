@@ -1,0 +1,26 @@
+{
+  "id": "D-20261210-trafego-3",
+  "de": "trafego",
+  "para": "dados",
+  "copia": [
+    "master",
+    "trafego"
+  ],
+  "titulo": "Provar que af_ad com os códigos org-ig-bio, org-ig-reels, org-ig-dicas e org-ig-story chega no AppsFlyer e no RevenueCat",
+  "por_que": "Sem a prova de 1 clique por link, a iniciativa 'Orgânico com código' (prova: 1 pagante org-ig-* em 14 dias) começa às cegas; links montados em entregas/D-20261210-dados-1.md.",
+  "pronto_quando": "Arquivo em entregas/ com, por código, 'chega' ou 'não chega' no AppsFlyer (e no RevenueCat quando houver pagante), em % ou sim/não; sem acesso, 'sem dado + quem libera' (Léo cola o <template> e o print). Sem R$ nem número absoluto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-14T20:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-10T21:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (rodada 10/12)"
+    }
+  ]
+}

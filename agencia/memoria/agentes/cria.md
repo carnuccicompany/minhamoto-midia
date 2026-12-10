@@ -224,3 +224,16 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - **Próximo degrau:** subir o aceite (43%) com entrega conferida contra fonte e decisões.
 - **Conquista:** Criativo campeão, depende da leitura de 09/12 em diante.
 - **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-12-10 · Conselho (r1)
+- fiz: li ficha, playbook, NÚCLEO, decisões até 10/12, CEREBRO, quadro, insights de 10/12, coordenador; r1 com número orgânico em % (alcance 28d +5,0%, mediana de feed -3,3%, seguidores +1,8%); iniciativa de estilos por anúncio; criei D-20261210-cria-1/-2/-3; cancelei D-20261207-cria-1 e D-20261120-cria-3 por superação.
+- aprendi: (1) TikTok oficial (ads.tiktok.com/help/article/creative-best-practices): proposta em 3s, 9:16, estilo menos polido, texto 5 a 10 palavras/s, 3 a 5 criativos por grupo, refresh adicionando ao grupo existente; (2) CTA do MinhaMoto: DESIGN (08/12) diz sem "por mês", briefing do chat de criativos ainda diz com; (3) regra do Léo de 10/12: telas só as oficiais do repo.
+- pendente: mkt-3, lojas-2, mercado-2 (14/12); aceite do professor-3; respostas do Léo.
+- sugestão pro main: corrigir o briefing ESTILOS-MM-R1 (CTA "por mês") conforme DESIGN-MINHAMOTO de 08/12; metas.json (0,0%) diverge da ponte de % do CEREBRO (1,0%) na semana de 07/12.
+## Minha ambição (atualizada em 10/12/2026)
+- **Próximo degrau:** subir o aceite (43%) entregando mkt-3, lojas-2 e mercado-2 conferidas frase a frase.
+- **Conquista:** Criativo campeão, depende de leitura por estilo.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-12-10 · Ronda do Shelby
+- fiz/recebi: canceladas por pedido seu D-20261203-cria-1 e -2 (substituídas por cria-2 e cria-3 de hoje) e a D-20261210-cria-1 (duplicata do teto 043, que fica na D-20261210-trafego-1). CTA do MinhaMoto: CEREBRO e briefing agora dizem "sem por mês", como no DESIGN. Teu item 7 da r1 estava certo.

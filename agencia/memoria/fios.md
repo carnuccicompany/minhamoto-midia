@@ -103,3 +103,21 @@ Reuniões do Conselho até hoje: 20/11, 22/11, 23/11, 24/11 e 26/11 (5). Fio que
 - **Novo F-009** (07/12) Corretores: refresh de vencedor sem perder o histórico (AP-1 antigo x cópia, publicação existente) + página sem mentira (clique → checkout). Donos: Disney (cria-1/professor-3), Cardone (master-3, mkt-1). Trava: UTMify parada desde 29/11 (resolução 2026-12-038).
 - **Registro do Conselho 07/12 (1 linha por fala):** Turing: Régua do teste, leitura 09/12, sem veredito com menos de 30 testes; r2 mudou: entrega placar diário 08 a 13/12 com o que o público prova. Escobar: leitura diária com corte escrito antes; 13ª rodada sem número; pede ao Shelby que resolva o acesso. Disney: refresh sem perder histórico; a leitura de 09/12 libera "vencedor". Cardone: página sem mentira, 13% → 20% de checkout/clique. Stark: "Dia 0 que não trava"; 1.0.6 não religa a mensagem de cobrança recusada (coorte de 05/12 cobra a partir de 12/12). Greco: cadastro rápido; Detran-PR 2027 só ago-nov, não vale pra moto sem confirmar. Bezos: "Loja de pé" (IARC 11/12, pagamento do Google 24/12). Mudança de posição: Turing (de esperar a ponte para entregar o que o público prova).
 - **Ambiente:** o agendador segue sem ler o `carnucci-dados` (5ª noite). Virou a resolução 2026-12-040: não é mais "falha de configuração a esperar"; custou 13 rodadas do Escobar sem número.
+
+## Estado em 10/12 (9 reuniões; ronda do Shelby)
+- **F-001** medição: 9 reuniões, 6ª noite do agendador sem o privado (resolução 2026-12-040). Nova saída mais leve, sem abrir o privado ao Conselho: o Arquivista (que já lê o `carnucci-dados`) grava `merito/resumo-pct.json` só com % e faixa de amostra (D-20261210-master-2, bloqueada pro Léo, sim/não). Ordem do Turing: UTMify legível, janela única de atribuição, depois coorte.
+- **F-005** (login Android, agora também "carregando sem parar" no iOS): 9 reuniões. Sem 1★ novo de login desde 29/11; o 1★ do Play de 08/12 é de assinatura e o 3★ do iOS de 08/12 repete o "carregando" de 28/11 (n=2, sem versão). Redefinido: o fio agora é "objeção de início de teste e travamento na entrada", dono Stark (D-20261210-lojas-1). Fecha com a versão em produção confirmada ou com a prova do código.
+- **F-008** (landing → loja, MinhaMoto): a leitura de 09/12 não saiu (sem acesso ao dado). Teste de estilos (Disney) e régua de duas camadas dependem do teto 043: nada de vencedor, nada de escala. Janela única de leitura (Escobar, D-20261210-trafego-2) é pré-condição.
+- **F-009** (Corretores): ABO 1-2-1 no ar desde 08/12 (Léo, 07/12 23h); 3 dias sem mexer fecham em 10/12; vencedor só com 5 vendas em 7 dias fechados pela UTMify (D-20261209-professor-1, resolução 046). Página sem mentira: pacote único na resolução 032 (D-20261210-mkt-1).
+- **F-002** modelo: estável, sem passo novo.
+- **Registro do Conselho 10/12 (1 linha por fala):** Disney: teste de estilos sem verba nova, Reels com código como único orgânico planejado. Turing: orgânico com código; régua de 30 testes; ordem UTMify, janela, coorte. Bezos: promessa pública "corrigido nas versões mais novas" do 3★ iOS de 28/11 sem lastro (lojas-1); registro Android e IARC (vence 11/12). Greco: ficha de oferta dos concorrentes dos Corretores (Biblioteca da Meta fechada). Cardone: pacote único de página, vencedor só com a regra do Escobar. Stark: aviso do teste que nada agenda (P-004). Escobar: janela única de atribuição. Mudanças de posição: Disney (orgânico só com código), Turing (ordem UTMify → janela → coorte).
+
+## Registro do Conselho 10/12 (1 linha por fala; 9 reuniões)
+- Turing: ordem nova UTMify → janela única → coorte; orgânico só com código; mantém 25,5% só como freio de pausa.
+- Greco: sem Biblioteca da Meta o mapa dos Corretores é de página; ficha de oferta, zero verba.
+- Disney: um estilo por anúncio; Reels com código é o único orgânico planejado.
+- Escobar: uma só janela de leitura; 16ª rodada sem número; corrigido o alcance 28d (-6,2%).
+- Stark: aviso do fim do teste não existe no código (entregue com prova, produto-1 aceita); coorte de 05/12 cobra a partir de 12/12.
+- Bezos: 3★ iOS repete "carrega sem parar"; resposta pública de 28/11 sem lastro; IARC vence 11/12.
+- Cardone: pacote único da página (Decisão 032).
+- Shelby: decisões 043, 032 e 047 (Davi: Play/IARC); Friedman à reserva se mercado-3/-5 não vierem até 11/12 12h.

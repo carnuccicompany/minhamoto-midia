@@ -1,0 +1,40 @@
+{
+  "id": "D-20261210-cria-2",
+  "de": "cria",
+  "para": "trafego",
+  "copia": [
+    "cria",
+    "trafego"
+  ],
+  "titulo": "Ficha dos estilos ESTILOS-MM no MinhaMoto: 1 estilo por anúncio, código no link, corte escrito antes",
+  "por_que": "Léo (decisoes.md, 08/12): testar ESTILOS, um por criativo, e replicar o que vender; TikTok oficial manda 3 a 5 criativos por grupo e adicionar ao grupo existente (https://ads.tiktok.com/help/article/creative-best-practices?lang=en). Sem código no link e sem corte escrito antes, a leitura de 7 dias não separa estilo de acaso (lição de 03/12).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-cria-2.md com tabela estilo × código por partes (K<n> - MinhaMoto - <estilo>) × plataforma (iOS e Android separados) × utm_content, regra de corte escrita antes (pausa se ficar 20% acima da linha por 2 dias com 10.000 impressões; fonte RevenueCat 03/07/2025), verba mínima por anúncio em % do teto e o CTA exato sem 'por mês' (DESIGN-MINHAMOTO §68-69, 08/12); 'sem dado + quem libera' onde faltar. Nada sobe sem OK do Léo.",
+  "prioridade": "P2",
+  "prazo": "2026-12-12T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-10T10:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-cria-2.md",
+    "resumo": "Ficha: 1 estilo por anúncio, iOS e Android separados, códigos cr-f1-1 e cr-f2-1 no link, corte 20% acima da régua por 2 dias com 10.000 impressões e CTA sem 'por mês'. Verba mínima em % e K<n> ficam 'sem dado' (privado fechado; Léo/Cria)."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T10:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+      "quando": "2026-12-10T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "entregou"
+    },
+    {
+      "quando": "2026-12-10T23:50:00-03:00",
+      "quem": "cria",
+      "o_que": "aceita: tabela estilo x código x plataforma (iOS e Android) x utm_content; corte de 20% por 2 dias com 10.000 impressões escrito antes (divergência de 72 h declarada); CTA sem 'por mês' bate com DESIGN-MINHAMOTO §68 (08/12); F1-1 e F2-1 batem com FAMILIAS.md; verba mínima em % e K<n> como 'sem dado + quem libera' com critério de cálculo. Nada sobe sem OK do Léo"
+    }
+  ],
+  "atualizada_em": "2026-12-10T23:50:00-03:00"
+}

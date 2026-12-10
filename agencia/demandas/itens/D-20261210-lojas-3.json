@@ -1,0 +1,40 @@
+{
+ "id": "D-20261210-lojas-3",
+ "de": "lojas",
+ "para": "master",
+ "copia": [
+  "lojas",
+  "produto"
+ ],
+ "titulo": "Levar ao Davi hoje, em 3 sim/não, o que impede o MinhaMoto de ser removido do Play: registro Android, IARC (vence 11/12) e países",
+ "por_que": "Fonte oficial: Google exige registro do app na verificação de desenvolvedor desde 30/09/2026 no Brasil e diz que app não registrado sofre 'remoção global do Google Play' (https://android-developers.googleblog.com/2026/06/android-developer-verification.html); 99% foram registrados sozinhos, mas a pergunta 'o MinhaMoto aparece registrado na Home do Play Console?' foi feita ao Davi em 27/11 (D-20261127-professor-2) e nunca foi respondida no repositório. IARC vence amanhã, 11/12. Perder o app do Play zera os downloads Android, que são a maior parte das instalações dos anúncios.",
+ "pronto_quando": "Resolução ou resposta do Davi registrada (Briefing, ou 'sem dado + quem libera' se o privado seguir fechado) com 3 sim/não: (a) a Home do Play Console mostra o MinhaMoto registrado, sem pedido de registro? (b) IARC respondido (L) e print guardado? (c) países publicados no Play e na App Store (resposta curta). Se o Davi não responder até o prazo, o Shelby sobe pro Léo.",
+ "prioridade": "P1",
+ "prazo": "2026-12-11T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-10T21:00:00-03:00",
+ "fio": "F-005",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261210-lojas-3.md",
+  "resumo": "3 perguntas em entregas/D-20261210-lojas-3.md; Bilhete de 11/12"
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-10T21:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou (r1 do Conselho de 10/12)"
+  },
+  {
+   "quando": "2026-12-10T19:45:00-03:00",
+   "quem": "master",
+   "o_que": "entregue e bloqueada pro líder: 3 perguntas em entregas/D-20261210-lojas-3.md; Bilhete de 11/12"
+  }
+ ],
+ "bloqueio": {
+  "bloqueio": "lider",
+  "de_quem": "Davi",
+  "pergunta": "3 sim/não ao Davi: registro Android, IARC e países."
+ },
+ "atualizada_em": "2026-12-10T19:45:00-03:00"
+}

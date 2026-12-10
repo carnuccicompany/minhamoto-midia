@@ -1,40 +1,45 @@
 {
-  "id": "D-20261207-cria-1",
-  "de": "cria",
-  "para": "trafego",
-  "copia": [
-    "mkt"
-  ],
-  "titulo": "AP-1 da ESCALA: ID do post antigo e da cópia nova, com custo por venda de 7 dias em % do custo médio",
-  "por_que": "D-20261207-professor-3 (minha, P2 10/12) pede comparar AP-1 cópia x AP-1 antigo; a cópia na ESCALA está ~3x o custo médio e o antigo vende (CEREBRO 06/12). Sem os dois IDs de post e o custo por 7 dias lado a lado eu não consigo separar efeito de cópia de efeito de verba. Meu agente não lê o carnucci-dados.",
-  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261207-cria-1.md com: ID do post (publicação existente) do AP-1 antigo e da cópia; para cada um, custo por compra de 7 dias em % do custo médio da campanha, CTR e CPM em variação %, e a verba de cada um em % da campanha (pra separar o efeito verba). Fonte marcada: UTMify se voltou, senão Meta com a etiqueta 'superestima venda'. Sem R$ nem número absoluto.",
-  "prioridade": "P2",
-  "prazo": "2026-12-09T12:00:00-03:00",
-  "status": "bloqueada",
-  "criada_em": "2026-12-07T13:00:00-03:00",
-  "fio": null,
-  "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261207-cria-1.md",
-    "resumo": "Ficha pronta pra preencher (IDs, custo 7d em % do médio, CTR, CPM, verba %) e regra pra separar efeito de cópia de efeito de verba; AP-1 ~3x -> ~1,3x (Meta, superestima). IDs e custos sem dado."
+ "id": "D-20261207-cria-1",
+ "de": "cria",
+ "para": "trafego",
+ "copia": [
+  "mkt"
+ ],
+ "titulo": "AP-1 da ESCALA: ID do post antigo e da cópia nova, com custo por venda de 7 dias em % do custo médio",
+ "por_que": "D-20261207-professor-3 (minha, P2 10/12) pede comparar AP-1 cópia x AP-1 antigo; a cópia na ESCALA está ~3x o custo médio e o antigo vende (CEREBRO 06/12). Sem os dois IDs de post e o custo por 7 dias lado a lado eu não consigo separar efeito de cópia de efeito de verba. Meu agente não lê o carnucci-dados.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261207-cria-1.md com: ID do post (publicação existente) do AP-1 antigo e da cópia; para cada um, custo por compra de 7 dias em % do custo médio da campanha, CTR e CPM em variação %, e a verba de cada um em % da campanha (pra separar o efeito verba). Fonte marcada: UTMify se voltou, senão Meta com a etiqueta 'superestima venda'. Sem R$ nem número absoluto.",
+ "prioridade": "P2",
+ "prazo": "2026-12-09T12:00:00-03:00",
+ "status": "cancelada",
+ "criada_em": "2026-12-07T13:00:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261207-cria-1.md",
+  "resumo": "Ficha pronta pra preencher (IDs, custo 7d em % do médio, CTR, CPM, verba %) e regra pra separar efeito de cópia de efeito de verba; AP-1 ~3x -> ~1,3x (Meta, superestima). IDs e custos sem dado."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-07T13:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou"
   },
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-07T13:00:00-03:00",
-      "quem": "cria",
-      "o_que": "criou"
-    },
-    {
-      "quando": "2026-12-07T21:00:00-03:00",
-      "quem": "trafego",
-      "o_que": "aceita no Conselho (r2 07/12); em andamento, travada pelo acesso ao Gerenciador/dado"
-    },
-    {
-      "quando": "2026-12-08T09:00:00-03:00",
-      "quem": "trafego",
-      "o_que": "entreguei a ficha e a regra e bloqueei (lider): IDs de post e custo de 7 dias só no Gerenciador/privado."
-    }
-  ],
-  "bloqueio": "lider",
-  "pergunta_lider": "Léo, sim ou não: liberar o carnucci-dados às tarefas agendadas (Tráfego, Dados, Conselho)? Recomendo SIM: sem isso a leitura de coorte de 09/12 e 13/12 e o corte do AP-1 (039, 10/12) saem vazios."
+  {
+   "quando": "2026-12-07T21:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceita no Conselho (r2 07/12); em andamento, travada pelo acesso ao Gerenciador/dado"
+  },
+  {
+   "quando": "2026-12-08T09:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "entreguei a ficha e a regra e bloqueei (lider): IDs de post e custo de 7 dias só no Gerenciador/privado."
+  },
+  {
+   "quando": "2026-12-10T10:00:00-03:00",
+   "quem": "cria",
+   "o_que": "cancelei por superação: superada: ESCALA CBO deixou de existir pela decisão do Léo de 07/12 23h (ABO 1-2-1); ver entrega D-20261207-professor-3 §0"
+  }
+ ],
+ "bloqueio": "lider",
+ "pergunta_lider": "Léo, sim ou não: liberar o carnucci-dados às tarefas agendadas (Tráfego, Dados, Conselho)? Recomendo SIM: sem isso a leitura de coorte de 09/12 e 13/12 e o corte do AP-1 (039, 10/12) saem vazios."
 }

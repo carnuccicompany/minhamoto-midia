@@ -1,0 +1,39 @@
+{
+ "id": "D-20261210-mkt-1",
+ "de": "mkt",
+ "para": "master",
+ "copia": [
+  "mkt"
+ ],
+ "titulo": "Um sim/não só pro Léo sobre a página dos Corretores: texto da D-20261207-master-3 + 3 depoimentos reais na 1ª tela + rodapé",
+ "por_que": "Só ~13% dos cliques iniciam checkout (carnucci-dados/desempenho/NOTAS.md 02/12, lido via NUCLEO); subir pra 16–20% corta até ~35% do custo por venda (hipótese Turing, mesma fonte). A resolução 032 (contador/'De R$') está sem sim/não desde 05/12 e D-20261204-professor-1, D-20261202-professor-1 e D-20261209-professor-2 estão bloqueadas pro líder pela mesma página: 3 perguntas separadas travam o único teste que mexe no gargalo. Em um pacote, o Léo responde uma vez.",
+ "pronto_quando": "Um bloco único pro Bilhete do Léo (arquivo em agencia/demandas/entregas/D-20261210-mkt-1.md, texto pronto pra colar) com: (1) o que muda na página, em lista fechada (texto novo sem contador e sem 'De R$' sem prova, 'Acesso imediato (após a aprovação do pagamento)' + 'Garantia de 30 dias', 3 depoimentos acima da dobra, rodapé legal), (2) o que NÃO muda, (3) quem aplica (Léo ou Ana Paula) e o que ele precisa mandar (dados do rodapé), (4) UM sim/não, (5) a regra de leitura já escrita: início de checkout ÷ clique em 14 dias e 100 compras, só UTMify, produto Corretores filtrado. Sem número absoluto, sem nome de cliente. Nada vai ao ar sem o OK dele.",
+ "prioridade": "P1",
+ "prazo": "2026-12-11T10:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-10T10:00:00-03:00",
+ "fio": "F-009",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261210-mkt-1.md",
+  "resumo": "pacote pronto em entregas/D-20261210-mkt-1.md; vai na resolução 032 do Bilhete de 11/12"
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-10T10:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-10T19:45:00-03:00",
+   "quem": "master",
+   "o_que": "entregue e bloqueada pro líder: pacote pronto em entregas/D-20261210-mkt-1.md; vai na resolução 032 do Bilhete de 11/12"
+  }
+ ],
+ "bloqueio": {
+  "bloqueio": "lider",
+  "de_quem": "Léo",
+  "pergunta": "Aplicar o pacote da página dos Corretores de uma vez (texto da D-20261207-master-3 + 3 depoimentos autorizados + rodapé legal)? Recomendo SIM."
+ },
+ "atualizada_em": "2026-12-10T19:45:00-03:00"
+}

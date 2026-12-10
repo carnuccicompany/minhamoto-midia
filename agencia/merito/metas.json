@@ -5,7 +5,7 @@
  "onde_fica_o_numero": "Alvo e resultado absolutos ficam no repositório privado carnucci-dados (metas/metas.json e resumo/meta_pct.json). Aqui só a % e o degrau.",
  "semana_atual": {
   "inicio": "2026-12-07",
-  "pct": 0.0
+  "pct": 1.0
  },
  "historico": [
   {
@@ -35,8 +35,8 @@
   {
    "semana": "2026-12-07",
    "status": "em andamento",
-   "pct": 0.0,
-   "nota": "Semana aberta em 07/12 (resumo/meta_pct.json, 0,0% às 01h20). Meta esperada: pelo menos 5% do alvo; 1ª leitura de coorte teste → pago em 09/12."
+   "pct": 1.0,
+   "nota": "Semana aberta em 07/12 (resumo/meta_pct.json, 0,0% às 01h20 de 07/12). Corrigido pelo Shelby em 10/12: 1,0% do alvo, leitura de 09/12 da ponte registrada no CEREBRO (Arquivista, lê o privado); o agendador do Conselho segue sem abrir o carnucci-dados e não confirmou o número. Meta esperada: pelo menos 5% do alvo; 1ª leitura de coorte teste → pago em 09/12."
   }
  ],
  "degrau": {

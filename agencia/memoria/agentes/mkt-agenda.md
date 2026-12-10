@@ -78,3 +78,10 @@
 ## Atualização 2026-12-09
 - Iniciativa: 3 depoimentos reais abaixo da 1ª tela (D-20261209-professor-2). Alvo: início de checkout ÷ clique de ~13% para 16–20% em 14 dias e 100 compras; compra ÷ início não cai mais que 5% relativo. Depende de: sim/não do Léo, prints e autorizações do privado, UTMify religada, página aplicada por Léo ou Ana Paula.
 - Eu devo: refazer a tabela dos 10 prints assim que o acesso abrir.
+
+## Atualização 2026-12-10 (rodada 1)
+- Iniciativa: "Um pacote de página, um sim/não" (texto sem contador/'De R$' + 3 depoimentos reais + rodapé, aplicado de uma vez; D-20261210-mkt-1 ao Shelby, P1 11/12 10h). Alvo: início de checkout ÷ clique de ~13% para 16–20% em 14 dias e 100 compras; compra ÷ início não cai mais que 5% relativo; reembolso não sobe. Depende de: sim/não do Léo, rodapé, autorizações, UTMify lendo, quem aplica.
+- Nova: D-20261210-mkt-2 (Disney, gancho do anúncio x headline da página, só texto, P2 13/12 10h).
+- Eu devo: D-20261209-professor-2 (P1 hoje 18h, parcial entregue) e D-20261207-trafego-2 (bloqueada, falta export em %).
+- Cobrar: Turing (D-20261203-mkt-2), Escobar (D-20261202-professor-3), Shelby/Léo (032 e professor-1 de 02/12 e 04/12). Conferir mkt-1 e mkt-2 de hoje no dia da entrega.
+- Regra: ABO 1-2-1 até 11/12 sem proposta de verba nova. Black Friday: NÃO. Pix: cancelado. Mapa Visual lá fora: 2ª fila.

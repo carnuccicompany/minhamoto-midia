@@ -1,27 +1,32 @@
 {
-  "id": "D-20261203-mercado-3",
-  "de": "mercado",
-  "para": "mercado:decifradora-de-sinais",
-  "copia": [
-    "mercado",
-    "master"
-  ],
-  "titulo": "Linha do tempo de 60 dias das versões de Drivvo, MotorManage, MotoMainte e KyroTune, contando o que cada uma mexeu",
-  "por_que": "Primeiro trabalho com prova da Friedman (pedido do Shelby em 01/12). O radar acha 'o que mudou na semana'; ninguém contou o padrão. Se 3 de 4 concorrentes mexem no cadastro e nenhum mexe em plano por modelo, nosso diferencial segue de pé e o anúncio pode dizer isso com data. Mexe no ângulo de venda, não em número que eu invente.",
-  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-3.md: tabela por concorrente com cada versão dos últimos 60 dias (nº, data, o que as notas dizem, link da loja), uma coluna de tema (cadastro, IA, preço, plano por modelo, outro) e a contagem final por tema. Só o que as notas escrevem; página que não abrir fica 'não abriu', sem preencher de memória.",
-  "prioridade": "P3",
-  "prazo": "2026-12-10T12:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-03T10:30:00-03:00",
-  "fio": null,
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-03T10:30:00-03:00",
-      "quem": "mercado",
-      "o_que": "criou"
-    }
-  ],
-  "atualizada_em": "2026-12-03T10:30:00-03:00"
+ "id": "D-20261203-mercado-3",
+ "de": "mercado",
+ "para": "mercado:decifradora-de-sinais",
+ "copia": [
+  "mercado",
+  "master"
+ ],
+ "titulo": "Linha do tempo de 60 dias das versões de Drivvo, MotorManage, MotoMainte e KyroTune, contando o que cada uma mexeu",
+ "por_que": "Primeiro trabalho com prova da Friedman (pedido do Shelby em 01/12). O radar acha 'o que mudou na semana'; ninguém contou o padrão. Se 3 de 4 concorrentes mexem no cadastro e nenhum mexe em plano por modelo, nosso diferencial segue de pé e o anúncio pode dizer isso com data. Mexe no ângulo de venda, não em número que eu invente.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-3.md: tabela por concorrente com cada versão dos últimos 60 dias (nº, data, o que as notas dizem, link da loja), uma coluna de tema (cadastro, IA, preço, plano por modelo, outro) e a contagem final por tema. Só o que as notas escrevem; página que não abrir fica 'não abriu', sem preencher de memória.",
+ "prioridade": "P3",
+ "prazo": "2026-12-10T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-03T10:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 1,
+ "historico": [
+  {
+   "quando": "2026-12-03T10:30:00-03:00",
+   "quem": "mercado",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-10T19:24-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Elizebeth Friedman"
+  }
+ ],
+ "atualizada_em": "2026-12-10T19:24-03:00"
 }

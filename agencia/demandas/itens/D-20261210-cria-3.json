@@ -1,0 +1,32 @@
+{
+  "id": "D-20261210-cria-3",
+  "de": "cria",
+  "para": "dados",
+  "copia": [
+    "cria",
+    "dados"
+  ],
+  "titulo": "Leitura em % por estilo: custo por teste iniciado e teste→pago por coorte, iOS e Android separados",
+  "por_que": "Meta da casa é assinante pago novo (semana 07/12 em 1,0% do alvo, CEREBRO); clique e teste iniciado não dizem qual estilo paga. A conversão da coorte 06 a 13/12 é lida de 13 a 20/12 (decisoes.md 07/12). Só com a leitura por estilo eu replico em quantidade o que vender, como o Léo quer.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-cria-3.md com uma linha por estilo: custo por teste iniciado em % do melhor, teste→pago em % da coorte (quando houver 7 dias), plataforma, 'sem dado + quem libera' onde faltar e a regra de veredito (sem veredito antes de 30 testes, como na régua de 07/12). Só %, sem R$ e sem número absoluto.",
+  "prioridade": "P3",
+  "prazo": "2026-12-17T12:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-12-10T10:00:00-03:00",
+  "fio": "F-008",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T10:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+      "quando": "2026-12-10T22:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceitei (r2): so quando houver ficha e codigo por estilo (cria-2); antes disso, 'sem dado + Leo'"
+    }
+  ],
+  "atualizada_em": "2026-12-10T22:00:00-03:00"
+}

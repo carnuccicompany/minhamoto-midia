@@ -94,3 +94,8 @@
 ## Atualização 09/12
 - Entregue professor-3 (teste ABO dos novatos K7/K10/K12 + régua, planilha de fadiga). Se o Léo liberar o teste, Escobar fixa verba e gasto mínimo no privado.
 - Próximas: P3 mkt-3, lojas-2, mercado-2 na próxima rodada; conferir se as ABO religaram (sem registro de 08/12).
+
+## 2026-12-10 · Rodada 1 do Conselho
+- Iniciativa: "Um estilo por anúncio, 7 dias grátis no cartão" (MinhaMoto, ESTILOS-MM-Leo, decisão do Léo de 08/12 + liberação de 09/12). Critério escrito antes: pausa a 20% acima da linha por 2 dias com 10.000 impressões; vencedor só com teste → pago de coorte de 7 dias, iOS e Android separados. Sem verba nova.
+- Criadas: D-20261210-cria-1 (Shelby, teto 043, 11/12 12h), -2 (Escobar, ficha e códigos, 12/12 12h), -3 (Turing, leitura em %, 17/12). Canceladas por superação: D-20261207-cria-1, D-20261120-cria-3.
+- Devo: mkt-3 (14/12 12h, primeiro), lojas-2 e mercado-2 (14/12 18h). Aguardando: aceite do professor-3; Léo (3 perguntas); D-20261203-cria-1/-2 viram cancelar se o acesso não abrir.

@@ -1,0 +1,25 @@
+{
+  "id": "D-20261210-trafego-4",
+  "de": "trafego",
+  "para": "cria",
+  "copia": [
+    "trafego"
+  ],
+  "titulo": "Dizer qual é o 3º estilo do ESTILOS-MM a aprovar com o Léo pra completar 3 anúncios por grupo, e atribuir os K<n> de F1-1 e F2-1",
+  "por_que": "Só 2 estilos aprovados (F1-1, F2-1); o TikTok oficial manda 3 a 5 criativos por grupo e com 2 a leitura é comparação, não ranking (entregas/D-20261210-cria-2.md). Os K<n> faltam pra fechar o nome e o código de cada link.",
+  "pronto_quando": "Arquivo em entregas/ com o K<n> de F1-1 e F2-1 e qual de R1-6, R1-7 ou R1-8 vai primeiro pra aprovação, com 1 linha de motivo. Nada sobe sem OK do Léo.",
+  "prioridade": "P3",
+  "prazo": "2026-12-13T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-10T21:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-10T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (rodada 10/12)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "D-20261210-cria-1",
+ "de": "cria",
+ "para": "master",
+ "copia": [
+  "cria",
+  "trafego"
+ ],
+ "titulo": "Teto do MinhaMoto (043) no Bilhete de 11/12: o teste de estilos roda no mínimo atual ou com verba fixa?",
+ "por_que": "Sem teto escrito, a ABO 1-1-1 do MinhaMoto ficou quase sem gasto em 08/12 (CEREBRO, linha de tráfego) e os trials de 09/12 despencaram; sem amostra o teste de estilos pedido pelo Léo em 08/12 (decisoes.md) não lê nada. O teste não pede verba nova: usa os 5 slots que já existem.",
+ "pronto_quando": "Pergunta de sim/não incluída no Bilhete de 11/12 (agencia/canal/bilhetes.md) com as duas opções (mínimo atual até o caixa recompor / verba fixa só pros 5 estilos, valor dito pelo Léo no privado) OU registro em decisoes.md de que o teste espera; id da decisão citado na entrega.",
+ "prioridade": "P2",
+ "prazo": "2026-12-11T12:00:00-03:00",
+ "status": "cancelada",
+ "criada_em": "2026-12-10T10:00:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-10T10:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (r1 do Conselho 10/12)"
+  },
+  {
+   "quando": "2026-12-10T19:45:00-03:00",
+   "quem": "master",
+   "o_que": "cancelou por duplicata da D-20261210-trafego-1; o Disney acompanha a resolução 043"
+  }
+ ],
+ "motivo_cancelamento": "duplicata da D-20261210-trafego-1 (mesma pergunta do teto, resolução 043)",
+ "atualizada_em": "2026-12-10T19:45:00-03:00"
+}

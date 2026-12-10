@@ -89,3 +89,11 @@
 - Iniciativa: "Loja de pé" (4 prazos com risco de remoção: IARC 11/12, comerciante Play 24/12, Apple 12/01/2027, trader 01/02/2027). Entregar D-20261207-professor-2 na Mesa de hoje.
 - Novas: D-20261207-lojas-1 (Shelby, OK permanente 1–3★, 09/12) e D-20261207-lojas-2 (cria, prints 1.0.5, 14/12).
 - Cobrar: Ted (D-20261203-lojas-1 devolvida), Davi (IARC 11/12), Stark (D-20261205-lojas-1, 12/12).
+
+## Atualização 10/12 (r1)
+- Iniciativa nova: "Loja sem promessa quebrada". O 3★ iOS de 08/12 repete o "carregando sem parar" do 3★ de 28/11, e a resposta pública de 28/11 diz "corrigido nas versões mais novas". Prova: Stark reproduz/lê o código e diz a versão em produção (D-20261210-lojas-1, 13/12). Barra: iOS ao menos 4,6 na janela e 0 relato novo em 14 dias. Mato em 24/12 sem reprodução e sem relato novo.
+- Hipótese "1★ virou 5★" encerrada: o git não liga os dois (D-20261203-lojas-1).
+- Novas: D-20261210-lojas-2 (Ted, dias de espera por 1–3★, 17/12) e -3 (Shelby, 3 sim/não ao Davi: registro Android, IARC, países; P1 11/12 12h).
+- Fato novo (oficial): app Android não registrado na verificação de desenvolvedor (obrigatória no Brasil desde 30/09/2026) sofre remoção global do Play ([Google](https://android-developers.googleblog.com/2026/06/android-developer-verification.html)). Pergunta ao Davi aberta desde 27/11.
+- Calendário: IARC 11/12 (Davi); 1★ Play c27bc698 (08/12) sai da janela da API ~15/12; pagamento do comerciante no Play 24/12; Apple descritores 12/01/2027 (lembrar 29/12); trader 01/02/2027.
+- Pendências do Léo: OK nos rascunhos 1★ Play e 3★ iOS de 08/12; confirmar quem respondeu o 3★ iOS de 28/11; versão em produção iOS e Android. apps.apple.com e developer.apple.com seguem bloqueados no WebFetch hoje.

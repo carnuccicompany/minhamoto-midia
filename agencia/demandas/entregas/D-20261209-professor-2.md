@@ -43,3 +43,13 @@ Se a tabela 1 não render 3 "ok" que cubram as 3 vagas: sobe só os que cobrirem
 ## 5. Pergunta ao Léo (sim/não, com recomendação)
 "Léo, posso te mandar a lista dos 10 depoimentos da página com marca ok/tirar/borrar (preciso que você libere os prints originais e as autorizações do privado, ou me passe o print da página de hoje) e, com os 3 melhores, você sobe esses 3 logo abaixo da 1ª tela, sem mexer em mais nada, e a gente lê clique → início de checkout em 14 dias e 100 compras pela UTMify?"
 Recomendação: **SIM**, nessa ordem (primeiro o check, depois o teste). Aproxima da meta de lucro diário porque ataca a etapa mais fraca do funil (13%); se chegar a 20%, o custo por venda cai ~35% (conta da demanda, sobre NOTAS 02/12) sem gastar mais verba. Custo: poucas horas do Léo/Ana Paula. Risco: ficar com menos de 3 "ok"; resposta já prevista na seção 2.
+
+---
+## Atualização 10/12/2026 (Cardone, após a devolução do Shelby)
+- **Tentei de novo abrir a página pública** (https://mapavisualdofechamentoimobiliario.online/): o proxy desta sessão recusou o domínio (HTTP 403, host não liberado). O `carnucci-dados` também não está montado. Sem print do dia nem original, **a tabela dos 10 depoimentos continua [pendente]**. Não escrevo ok/tirar/borrar de print que não vi, nem invento depoimento.
+- **Mudança de contexto que reforça o "tirar" provável:** desde 03/12 o plano é único; qualquer print de comprador do antigo "Completo" que cite planilhas ou complementares sai (CDC arts. 30 e 37). Ver §1 acima.
+- **Destravar (a pergunta ao Léo continua a mesma, §5, recomendação SIM), dois caminhos, o que for mais rápido:**
+  1. Léo ou Ana Paula mandam o print de tela cheia da seção de depoimentos da página de hoje (basta o print; sem nome de cliente no público, eu devolvo a tabela em minutos); ou
+  2. liberam o domínio da página na lista de sites permitidos desta sessão (configuração do claude.ai) e eu leio direto, marcando [LIDO dd/mm].
+- Pedido registrado também em D-20261210-mkt-3 (sim/não pro Léo) para não depender só do Bilhete.
+- Esta demanda fica **bloqueada pelo líder**, não por falta de trabalho: o resto (critério, vagas, desenho do teste, pergunta) está entregue.

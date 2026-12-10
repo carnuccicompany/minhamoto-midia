@@ -97,3 +97,10 @@
 - Fatos novos: Detran-PR publicou o calendário 2027 em 07/12 17h35 (ago-nov; "veículos", moto não citada); motos jan-nov +8,70%, carros +20,62%, carros passaram as motos em novembro (TVSim 07/12 citando Fenabrave; oficial a conferir).
 - Prova de que errei: se a queda do funil estiver no login/e-mail e não na escolha da moto, facilidade de cadastro é o argumento errado.
 - Pendente: Biblioteca de Anúncios e prints do MotorManage (Léo), radar 08/12, Friedman (10/12), mercado-2 devolvida (08/12 12h).
+
+## Atualização 10/12/2026 (rodada 1)
+- Iniciativa nova que escolhi: **ficha de oferta dos concorrentes dos Corretores** (o caixa vem de lá; `04-concorrentes.md` diz "não mapeados"; Biblioteca da Meta segue fechada). Demandas: D-20261210-mercado-1 (Sun Tzu, 8 fichas por páginas públicas, radar de 15/12, P3 16/12) e -2 (Cardone, 5 concorrentes que ele conhece + nossa ficha, P2 13/12). A corrida do cadastro rápido segue (mercado-2 e -3 de 07/12 abertas, vencem 14/12).
+- Fatos novos: Abraciclo (AutoData 10/12) produção jan-nov +8,7%, nov +9,1%; emplacamentos nov +6,8% (192.847 Abraciclo x 192.795 Fenabrave: duas contagens). Licenciamento 2027: só PR e ES; SP/RJ/MG oficial não achei até 10/12.
+- Vencidas hoje, cobrança 1: D-20261203-mercado-3 e -5 (Friedman), -4 (Sun Tzu). Se Friedman não entregar até 11/12 12h, levo ao Shelby.
+- Prova de que errei: concorrente de corretor não anunciar em Meta (mapa vira de página, não de anúncio) ou o ângulo "perder comissão" já estar ocupado.
+- Pendente: Biblioteca de Anúncios e prints do MotorManage (Léo), leitura do carnucci-dados (6ª noite), professor-3 (15/12).
