@@ -256,6 +256,7 @@
 - **Tutorial do app:** acabar com fundos roxo/laranja/amarelo/verde-água/rosa. Alternar só azul, branco e limão: fundo limão com título azul, fundo azul com título limão, fundo branco com azul + limão. · 09/12
 - **Dicas com foto ("5 coisas pra…") deixa de ser carrossel:** todas viram vídeo (Reels + TikTok). Não refazer como carrossel. · 09/12
 - **Processo:** 1 piloto por família → OK do Léo → replicar nos outros da família. · 09/12
+- **(10/12) AZUL É A COR PRIMÁRIA e tem que predominar. Limão é secundária, só um toque (traço, ícone, anel, detalhe, palavra pequena). Nunca deixar o limão predominar** (nem título inteiro em limão em toda peça, nem vários fundos limão seguidos). No Tutorial do app, fundo limão no máximo 1 card por carrossel. · 10/12
 
 ## 10. Ordem do feed (Léo, 08/12)
 - **Nunca dois posts do mesmo estilo visual seguidos.** · ❌ 05/12: A14 → B12 → A18 saíram em sequência (Dicas e hacks 1 e 2 são o mesmo estilo: foto + texto branco + "5 coisas") e ninguém avisou · ✅ o publicador alterna estilos sozinho (`scripts/publicar.py`, ESTILOS) e prioriza o estilo com mais posts sobrando · 08/12
