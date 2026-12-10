@@ -183,3 +183,5 @@ Formato: data · decisão · contexto. Mais recente em cima. Repositório públi
 - **Família "Dicas com foto" (A e B, "5 coisas pra…") vira vídeo (Reels + TikTok), não carrossel.** Pendente: cobrar o Léo quando os carrosséis estiverem refeitos.
 - Ordem de trabalho: primeiro os posts, depois os Reels (incluindo como vai ser o Reels diário das 18h).
 
+
+- **10/12 03h45 (Léo):** todos os pilotos da refação aprovados (Marcas, Tutorial, Educacional, Junto com a chave, Curtos AIDA, Temas gerais). Replicar pra todos os carrosséis de cada família agora; as telas do app vão ser corrigidas depois (Léo manda o que mudar) e entram rodando os scripts de novo. Robô de postagem do perfil antigo: **continua rodando, não desligar**; Léo quer conversar sobre isso (provável repostagem de tudo).
