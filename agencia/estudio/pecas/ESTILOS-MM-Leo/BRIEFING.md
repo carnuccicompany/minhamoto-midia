@@ -1,4 +1,4 @@
-# ESTILOS-MM-R1 · 6 criativos de venda do MinhaMoto em 6 estilos diferentes (briefing aprovado pelo Léo em 08/12)
+# ESTILOS-MM-Leo · 6 criativos de venda do MinhaMoto em 6 estilos diferentes (briefing aprovado pelo Léo em 08/12)
 
 > Para o chat de criativos do MinhaMoto no Claude Code. Leia antes o `agencia/estudio/PROMPT-CHAT-CRIATIVOS-MINHAMOTO.md` e tudo o que ele manda ler. **Os roteiros abaixo estão APROVADOS pelo Léo**: produza exatamente estas falas (pode ajustar uma palavra para caber no tempo, nunca o sentido).
 
@@ -110,7 +110,7 @@ Trilha original feita por você (`trilha.py`), diferente das outras peças, com 
 ---
 
 ## Entrega
-Pasta: `agencia/estudio/pecas/ESTILOS-MM-R1/`. Por criativo, entregue:
+Pasta: `agencia/estudio/pecas/ESTILOS-MM-Leo/`. Por criativo, entregue:
 - os 2 MP4 (G1 e G2);
 - a folha quadro a quadro;
 - a folha dos 3 recortes;

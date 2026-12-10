@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Som do lote ESTILOS-MM-R1: efeitos sutis + trilha ORIGINAL sintetizada (sem sample de terceiros), variada por peça,
+"""Som do lote ESTILOS-MM-Leo: efeitos sutis + trilha ORIGINAL sintetizada (sem sample de terceiros), variada por peça,
 e mixagem com a narração (a trilha abaixa quando a voz entra). Baseado no trilha.py aprovado no K6.
 
 trilha(dur, estilo=..., secoes=...) -> array mono 48 kHz

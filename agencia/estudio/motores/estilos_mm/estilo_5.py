@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""ESTILOS-MM-R1 · peça 5 · "Quiz do km" · programa de auditório desenhado do zero em 2D.
+"""ESTILOS-MM-Leo · peça 5 · "Quiz do km" · programa de auditório desenhado do zero em 2D.
 
-    python estilo_5.py G1            -> pecas/ESTILOS-MM-R1/R1-5 - Quiz do km - G1.mp4 (+ folha.jpg e recortes.jpg)
+    python estilo_5.py G1            -> pecas/ESTILOS-MM-Leo/R1-5 - Quiz do km - G1.mp4 (+ folha.jpg e recortes.jpg)
     python estilo_5.py G2
     python estilo_5.py G1 --quadros  -> só quadros-chave em PNG (C:/Users/repal/estudio-mm/_tmp/estilo5/G1/)
 

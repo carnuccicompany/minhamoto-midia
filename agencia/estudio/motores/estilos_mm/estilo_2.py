@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ESTILOS-MM-R1 · peça 2 "Acendeu no painel" · 3D low-poly feito do zero (numpy + PIL).
+"""ESTILOS-MM-Leo · peça 2 "Acendeu no painel" · 3D low-poly feito do zero (numpy + PIL).
 
     python estilo_2.py G1            -> MP4 + folha + recortes
     python estilo_2.py G2

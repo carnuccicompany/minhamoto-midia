@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Base comum do lote ESTILOS-MM-R1 (criativos de venda do MinhaMoto, 08/12/2026).
+"""Base comum do lote ESTILOS-MM-Leo (criativos de venda do MinhaMoto, 08/12/2026).
 
 Segue a régua do DESIGN-MINHAMOTO.md:
 - 1080x1920, 30 fps; tudo o que importa entre y 300-1500 e x 90-990; texto entre x 140-940 (regra de 08/12);

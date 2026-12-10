@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Roteiros APROVADOS pelo Léo (BRIEFING ESTILOS-MM-R1, 08/12) + narração com tempo de cada palavra.
+"""Roteiros APROVADOS pelo Léo (BRIEFING ESTILOS-MM-Leo, 08/12) + narração com tempo de cada palavra.
 
 - ROTEIROS[n] = {"nome", "G1", "G2", "corpo": [falas], "cta": fala}. As falas não mudam de sentido.
-- tempos(n, g): se já existe a narração do ElevenLabs (pecas/ESTILOS-MM-R1/voz/R1-<n>-<g>.json), usa o tempo real de cada
+- tempos(n, g): se já existe a narração do ElevenLabs (pecas/ESTILOS-MM-Leo/voz/R1-<n>-<g>.json), usa o tempo real de cada
   palavra; senão devolve uma ESTIMATIVA (pra montar e revisar o vídeo antes da voz chegar).
 - gerar(n, g): chama o ElevenLabs (text-to-speech com timestamps). A chave vem SÓ da variável de ambiente
   ELEVENLABS_API_KEY (ou da variável de usuário do Windows); nunca fica em arquivo, commit ou chat.
@@ -10,7 +10,7 @@
 import os, json, re, base64, sys, subprocess, urllib.request
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-PECAS = os.path.normpath(os.path.join(AQUI, "..", "..", "pecas", "ESTILOS-MM-R1"))
+PECAS = os.path.normpath(os.path.join(AQUI, "..", "..", "pecas", "ESTILOS-MM-Leo"))
 VOZ = os.path.join(PECAS, "voz")
 
 ROTEIROS = {

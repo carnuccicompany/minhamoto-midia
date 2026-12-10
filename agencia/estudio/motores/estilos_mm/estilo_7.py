@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""R1-7 · "Leve isso pra oficina" · estilo HQ / gibi (lote ESTILOS-MM-R1).
+"""R1-7 · "Leve isso pra oficina" · estilo HQ / gibi (lote ESTILOS-MM-Leo).
 
-    python estilo_7.py G1            -> MP4 + folha + recortes em agencia/estudio/pecas/ESTILOS-MM-R1/
+    python estilo_7.py G1            -> MP4 + folha + recortes em agencia/estudio/pecas/ESTILOS-MM-Leo/
     python estilo_7.py G2
     python estilo_7.py G1 --quadros  -> só quadros-chave em PNG (C:/Users/repal/estudio-mm/_tmp/p7/quadros_G1)
     python estilo_7.py --pecas       -> salva os desenhos soltos (conferência do traço)

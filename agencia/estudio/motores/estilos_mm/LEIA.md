@@ -1,4 +1,4 @@
-# ESTILOS-MM-R1 · como produzir uma peça (leia inteiro antes de escrever código)
+# ESTILOS-MM-Leo · como produzir uma peça (leia inteiro antes de escrever código)
 
 Lote de 6 criativos de VENDA do app MinhaMoto (tráfego pago), um estilo visual por peça, cada um com 2 ganchos (G1 e G2).
 Dono: Léo. Ele não tolera erro de execução. A régua completa está em `agencia/DESIGN-MINHAMOTO.md` e
@@ -22,7 +22,7 @@ Dono: Léo. Ele não tolera erro de execução. A régua completa está em `agen
 
 ## O que entregar
 `estilo_<n>.py` nesta pasta, com:
-- `python estilo_<n>.py G1` e `G2` → `agencia/estudio/pecas/ESTILOS-MM-R1/R1-<n> - <nome> - G1.mp4` (e G2), 1080×1920, 30 fps,
+- `python estilo_<n>.py G1` e `G2` → `agencia/estudio/pecas/ESTILOS-MM-Leo/R1-<n> - <nome> - G1.mp4` (e G2), 1080×1920, 30 fps,
   com áudio (trilha original + efeitos; a voz entra sozinha quando `tempos()` trouxer `audio`);
 - junto de cada MP4: `... - folha.jpg` (`folha_quadros`, 2 a 4 fps) e `... - recortes.jpg` (`folha_recortes` do 1º quadro,
   do gancho, da prova com o app e do CTA);

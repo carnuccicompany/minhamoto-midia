@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""ESTILOS-MM-R1 · peça 6 · "Quanto custa cada km" · desenho à mão em caderno (motoboy/entregador).
+"""ESTILOS-MM-Leo · peça 6 · "Quanto custa cada km" · desenho à mão em caderno (motoboy/entregador).
 
-python estilo_6.py G1            -> MP4 + folha + recortes em agencia/estudio/pecas/ESTILOS-MM-R1/
+python estilo_6.py G1            -> MP4 + folha + recortes em agencia/estudio/pecas/ESTILOS-MM-Leo/
 python estilo_6.py G2
 python estilo_6.py G1 --quadros  -> só quadros-chave em PNG (_tmp/p6/quadros_G1/)
 python estilo_6.py --rabiscos    -> folha com todos os rabiscos (conferência do desenho)

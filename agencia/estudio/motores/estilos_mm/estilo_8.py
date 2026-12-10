@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""ESTILOS-MM-R1 · peça 8 "Carteirinha": produto premium em estúdio, SEM VOZ (texto + trilha original + efeitos).
+"""ESTILOS-MM-Leo · peça 8 "Carteirinha": produto premium em estúdio, SEM VOZ (texto + trilha original + efeitos).
 
-    python estilo_8.py G1            -> MP4 + folha + recortes em agencia/estudio/pecas/ESTILOS-MM-R1/
+    python estilo_8.py G1            -> MP4 + folha + recortes em agencia/estudio/pecas/ESTILOS-MM-Leo/
     python estilo_8.py G2
     python estilo_8.py G1 --quadros  -> só quadros-chave em PNG (C:/Users/repal/estudio-mm/_tmp/p8/quadros_G1/)
 
