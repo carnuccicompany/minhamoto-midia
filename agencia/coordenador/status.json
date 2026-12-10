@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-09T21:41:00-03:00",
+ "rodada": "2026-12-10T08:41:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada); nada a re-disparar",
@@ -9,7 +9,7 @@
   ]
  },
  "publicacao_hoje": {
-  "slots": "09/12 fechou 3/3 IG+FB (12h DV06, 15h B03, 21h DV23); horários de carrossel agora 12h/15h/21h (Léo 09/12), 18h é do Reels",
+  "slots": "09/12 fechou 3/3 IG+FB (12h DV06, 15h B03, 21h DV23); 10/12 ainda sem slot vencido às 8h41",
   "proximo": "12h BRT 10/12"
  },
  "dias_de_fila": 10.3,
@@ -17,24 +17,25 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "publicar.yml disparado 1x às 21h40 por conferência do slot 18h; log confirmou 18h não é mais horário de carrossel (HORARIOS=12,15,21), sem publicação extra",
-  "Mesa não disparada: nenhuma P1 aberta/devolvida; 1 atrasada (D-20261201-produto-2, P3, 1 dia, Mesa já cobrou hoje 10h38)"
+  "Nenhuma ação: sem tarefa falha, sem slot atrasado",
+  "Mesa não disparada: nenhuma P1 aberta/devolvida; D-20261201-produto-2 (P3) atrasada há ~1d20h (completa 2d às 12h de hoje), Mesa já cobrou 09/12"
  ],
  "alertas": [
-  "fila 10,3 dias (31 carrosséis ÷ 3/dia, <14): aviso de estoque, já avisado; <7 vira urgente"
+  "fila 10,3 dias (31 carrosséis ÷ 3/dia, <14): aviso de estoque, já avisado; <7 vira urgente",
+  "D-20261201-produto-2: consertos de publicar.yml/insights.yml/publicar.py já estão no repo (pull --rebase e retry 9007/2207027); falta só 1 run verde de cada p/ fechar a demanda"
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-10",
   "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-12-09.json",
   "erros": [],
-  "linha": "insights-2026-12-09 ok; aguardando cron 23h41 BRT"
+  "linha": "insights-2026-12-09 ok; arquivo de 10/12 ainda não esperado (coleta do dia sai ~10h41 BRT; vigia_insights acusa por ser <10h41, sem falha)"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": "nenhuma aberta/devolvida",
   "atrasadas_2d+": [],
-  "mesa": "rodou hoje 10h37 (Mesa já rodou), não disparada"
+  "mesa": "última 09/12 10h37; não disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
