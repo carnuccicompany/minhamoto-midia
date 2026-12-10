@@ -8,7 +8,7 @@
 Tudo amarrado ao tempo da fala (voz.fala_t / voz.palavra_t). Em cima fica o "antes" (cinza), embaixo o "depois" (cor):
 a linha que divide a tela sobe quando a fala manda olhar o outro lado.
 """
-import os, sys, re, math, functools, time
+import os, sys, re, copy, math, functools, time
 from PIL import Image, ImageDraw, ImageFilter, ImageChops, ImageOps
 import mm, voz, som
 from mm import W, H, clamp, ease, ease_io, mola, lerp, prog
@@ -37,6 +37,7 @@ LEG_CORPO = ["Se você travou|pra responder…|sua moto tá|rodando no chute.",
              "Agora olha|o outro lado.",
              "No MinhaMoto,|cada troca|fica salva,|com data,|km e valor.|Você nunca mais esquece.",
              "E na hora|de vender a moto,|você mostra|o histórico inteiro,|e ela vale mais."]
+PAUSA = 3.0                            # segundos de silêncio com contagem depois do gancho (G1)
 DEST = "freio|rápido|vela|travou|chute|borrachudo|estourada|parada|outro|MinhaMoto|salva|data|km|valor|esquece|histórico|vale|mais"
 
 
@@ -392,6 +393,27 @@ def crono_lay():
     return p.fim()
 
 @functools.lru_cache(maxsize=None)
+def crono_g_lay():
+    """Cronômetro grande da contagem 3, 2, 1 (o anel e o número entram por cima, quadro a quadro)."""
+    p = Pena(520, 600, 260, 330, esp=7)
+    p.rret(-28, -292, 28, -190, 10, MET)
+    p.traco([(158, -186), (186, -214)], MET, 32); p.traco([(-158, -186), (-186, -214)], MET, 32)
+    p.circ(0, 0, 205, AZ); p.circ(0, 0, 172, BR, esp=5)
+    return p.fim()
+
+@functools.lru_cache(maxsize=None)
+def numero_lay(n):
+    p = Pena(260, 260, 130, 130); p.txt(str(n), 0, 0, 180, CONT, esp=0); return p.fim()
+
+def anel_contagem(frac):
+    """Anel que esvazia (frac 1 -> 0), desenhado em 2x: trilho claro + arco azul a partir do alto, sentido horário."""
+    n = 448; L = Image.new("RGBA", (n * 2, n * 2), (0, 0, 0, 0)); d = ImageDraw.Draw(L); c = n
+    d.ellipse((c - 416, c - 416, c + 416, c + 416), fill=(208, 220, 240, 255))
+    if frac > 0.002: d.pieslice((c - 416, c - 416, c + 416, c + 416), -90, -90 + 360 * frac, fill=AZ + (255,) if len(AZ) == 3 else AZ)
+    d.ellipse((c - 330, c - 330, c + 330, c + 330), fill=(250, 252, 255, 255))
+    return L.resize((n, n), Image.LANCZOS)
+
+@functools.lru_cache(maxsize=None)
 def ponteiro_lay():
     p = Pena(190, 190, 95, 95, esp=3.5)
     p.traco([(0, 14), (0, -62)], AZe, 9); p.circ(0, 0, 11, CONT, esp=0); p.circ(0, 0, 4, BR, esp=0)
@@ -507,51 +529,6 @@ def _raios(base, cx, cy, cor, n=18, fase=0.0):
 @functools.lru_cache(maxsize=None)
 def fundo_acorda():
     return _raios(mm.fundo_grad((0, 80, 204), (44, 126, 246)), W / 2, 1000, (255, 255, 255, 17), fase=0.09)
-
-@functools.lru_cache(maxsize=None)
-def _dorme_pecas():
-    """Peças do 'outro lado' esperando: listras azul-marinho médio (andam), silhueta da moto com o piloto, celular trancado com brilho."""
-    big = Image.new("RGBA", ((W + 130) * 2, H * 2), (13, 40, 96, 255)); d = ImageDraw.Draw(big)
-    for i in range(-20, 44): d.polygon([(i * 260, 0), (i * 260 + 130, 0), (i * 260 + 130 - 3840, 3840), (i * 260 - 3840, 3840)], fill=(19, 54, 122, 255))
-    listras = big.resize((W + 130, H), Image.LANCZOS)
-    cor = (58, 116, 214); sl = Image.new("RGBA", (int(720 * E), int(680 * E)), (0, 0, 0, 0)); x, y = 360 * E, 660 * E
-    r = silhueta(roda_lay(), cor)
-    for wx in (-215, 215): poe_c(sl, r, x + wx * E, y - 92 * E, E)
-    poe(sl, silhueta(moto_lay(), cor), ANC_MOTO, x, y, E); poe(sl, silhueta(boneco_lay(pose("parado")), cor), ANC_BON, x, y, E)
-    p = Pena(260, 420, 130, 210, esc=1.0, esp=0); p.rret(-92, -178, 92, 178, 34, (70, 132, 232)); p.rret(-80, -166, 80, 166, 24, (10, 30, 72))
-    p.rret(-26, -156, 26, -146, 5, (70, 132, 232))
-    cel = p.fim()
-    gl = Image.new("RGBA", (380, 540), (0, 0, 0, 0)); ImageDraw.Draw(gl).rounded_rectangle((70, 72, 310, 468), 50, fill=(80, 160, 255, 255))
-    brilho = gl.filter(ImageFilter.GaussianBlur(26))
-    p = Pena(150, 170, 75, 95, esc=1.0, esp=5)
-    arco = [(30 * math.cos(math.radians(a)), -22 - 34 * math.sin(math.radians(a))) for a in range(0, 181, 12)]
-    p.traco([(30, 0)] + arco + [(-30, 0)], (150, 196, 255), 15)
-    p.rret(-46, -8, 46, 58, 12, (206, 226, 255)); p.circ(0, 18, 9, (16, 42, 96), esp=0); p.rret(-4, 20, 4, 40, 3, (16, 42, 96), esp=0)
-    cadeado = p.fim()
-    p = Pena(80, 80, 40, 40, esc=1.0); p.txt("z", 0, -4, 66, (150, 196, 255)); z = p.fim()
-    return listras, sl, cel, brilho, cadeado, z
-
-def fundo_dorme(t):
-    """O 'outro lado' esperando: listras andando, a silhueta respira e ronca, o celular trancado pulsa e o cadeado balança."""
-    listras, sl, cel, brilho, cadeado, z = _dorme_pecas()
-    off = int(t * 44) % 130; im = listras.crop((off, 0, off + W, H))
-    resp = math.sin(t * 2.6); k = 0.545 * (1 + 0.022 * resp); x, y = 376, 1516
-    ImageDraw.Draw(im).ellipse((x - 212, y - 11, x + 212, y + 13), fill=(7, 24, 60, 255))
-    kq = round(k * 250) / 250; lay = reduz(sl, kq / E); mm.cola(im, lay, x - lay.width / 2, y - lay.height * 660 / 680)
-    hx, hy = x - 16, y - 500 * k
-    for i in range(3):
-        f = (t * 0.55 + i / 3) % 1.0
-        poe_c(im, z, hx + 56 + 140 * f, hy + 40 - 30 * f + 6 * math.sin(f * 7), 0.5 + 0.6 * f, -12 + 10 * math.sin(f * 5), math.sin(math.pi * f) * 0.95, esc=1.0)
-    cx, cy = 772, 1372 + 5 * math.sin(t * 1.9); g = 3.0 * math.sin(t * 1.3)
-    pul = 0.5 + 0.5 * math.sin(t * 3.6)
-    poe_c(im, brilho, cx, cy, 0.84 + 0.05 * pul, g, 0.35 + 0.6 * pul, esc=1.0)
-    poe_c(im, cel, cx, cy, 0.84, g, esc=1.0)
-    u = (t * 0.8) % 1.0; trem = 13 * math.sin(u * 38) * (1 - u / 0.3) if u < 0.3 else 0          # o cadeado dá uma sacudida de vez em quando
-    poe_c(im, cadeado, cx, cy + 8, 0.9 + 0.05 * pul, g + trem, esc=1.0)
-    for i in range(9):                                  # poeirinha subindo na parte de baixo (só fundo)
-        f = (t * (0.10 + 0.03 * (i % 3)) + i * 0.137) % 1.0
-        mm.disco(im, 90 + (i * 263) % 900 + 22 * math.sin(t * 1.1 + i), 1905 - 360 * f, 6 + (i % 3) * 3, (70, 130, 226), 0.8 * math.sin(math.pi * f))
-    return im
 
 @functools.lru_cache(maxsize=None)
 def brilho_botao():
@@ -712,7 +689,15 @@ PAINEIS = (painel_freio, painel_corrente, painel_parada)
 # linha do tempo (tudo sai do tempo das falas)
 # =====================================================================================================================
 def tempos_da_peca(g):
-    tp = voz.tempos(N, g); F = [voz.fala_t(tp, i) for i in range(7)]
+    tp = voz.tempos(N, g); fim_g = None
+    if g == "G1":                      # pausa com contagem 3, 2, 1 depois de "Responde rápido."
+        tp = copy.deepcopy(tp); fim_g = max(p["t1"] for p in tp["palavras"] if p["fala"] == 0)
+        prox = min(p["t0"] for p in tp["palavras"] if p["fala"] == 1)
+        tp["pausa"] = (fim_g + min(0.12, (prox - fim_g) / 2), PAUSA)          # (ponto de corte no áudio original, silêncio inserido)
+        for p in tp["palavras"]:
+            if p["fala"] >= 1: p["t0"] += PAUSA; p["t1"] += PAUSA
+        for f in tp["falas"][1:]: f["t0"] += PAUSA; f["t1"] += PAUSA
+    F = [voz.fala_t(tp, i) for i in range(7)]
     pt = lambda s, f=None, o=0: voz.palavra_t(tp, s, f, o)
     def corte(i):                      # corte na batida que cai na pausa antes da fala i
         alvo = F[i][0] - 0.10; b = som.tempo_forte(TRILHA, alvo)
@@ -724,11 +709,13 @@ def tempos_da_peca(g):
     if g == "G1":
         T.update(tBal=-0.14, tPulso=pt("fluido", 0), tR=pt("Responde", 0), mx0=520, k0=1.3, chao0=1420, V=620)
         T["stop0"] = T["tR"] - 0.12; T["stopD"] = 0.6
+        T["tC"] = fim_g + 0.12; T["c1"] = T["tC"] + PAUSA                     # um número por segundo; no fim do "1" o vídeo segue
     else:
         fim = pt("mecânico", 0) + 0.6
         T.update(tBal=pt("perguntar", 0) - 0.06, tPulso=pt("vela", 0), tR=pt("Você", 0, 1), mx0=424, k0=0.96, chao0=1400, V=620)
         T["V"] = 260; T["stop0"] = 0.2; T["stopD"] = max(2.2, pt("Você", 0, 1) - 0.1 - 0.2)   # vem rodando devagar até o mecânico
     T["distF"] = T["V"] * (T["stop0"] + T["stopD"] / 2)
+    T.setdefault("tC", T["c1"])
     T["tCal"] = pt("responder", 1); T["tRasga"] = pt("chute", 1)
     T["p"] = [T["c2"], perto(pt("corrente", 2) - 0.1), perto(pt("moto parada", 2) - 0.1)]
     T["te"] = T["c3"] + 0.06
@@ -778,7 +765,9 @@ def legenda_fixa(img, t, blocos, tam, y=330):
 def efeitos(T):
     g = T["g"]; fx = [(0.02, "whoosh", -11), (T["tBal"], "pop", -7), (T["tPulso"], "pop", -11), (T["stop0"], "whoosh_desce", -13), (T["tR"], "pop", -7)]
     t = T["tR"] + 0.2
-    while t < T["c1"] - 0.1: fx.append((t, "tique", -13)); t += 0.2
+    while t < T["tC"] - 0.1: fx.append((t, "tique", -13)); t += 0.2
+    if T["tC"] < T["c1"]:              # contagem: tique forte em cada número, tique leve no meio
+        for i in range(3): fx += [(T["tC"] + i, "tique", -3), (T["tC"] + i, "pop", -12), (T["tC"] + i + 0.5, "tique", -15)]
     fx += [(T["c1"], "whoosh", -9)] + [(T["c1"] + 0.35 + i * 0.2, "pop", -13) for i in range(3)]
     fx += [(T["c1"] + 0.6 + i * 0.75, "pagina", -15) for i in range(3)]
     fx += [(T["tCal"], "pop", -10), (T["tRasga"], "pagina", -7)]
@@ -801,12 +790,6 @@ def cria(g):
     T = tempos_da_peca(g); c1, c2, c3, cta_t = T["c1"], T["c2"], T["c3"], T["cta"]
     te, c4 = T["te"], T["c4"]
 
-    def divisor(t):
-        if t < c1: return H + 60
-        if t < c3 - 0.15: return lerp(H + 60, 1180, mola(prog(t, c1, 0.6)))
-        if t < c3: return 1180 + 34 * ease_io(prog(t, c3 - 0.15, 0.15))
-        return lerp(1214, 300, mola(prog(t, c3, 0.7)))
-
     def dist(t):
         t0, D, V = T["stop0"], T["stopD"], T["V"]
         if t < t0: return V * t
@@ -815,8 +798,8 @@ def cria(g):
     # ---------------- "antes": gancho em cor, depois cinza na metade de cima ----------------
     def cena_antes(t):
         s1 = ease_io(prog(t, c1, 0.5))
-        chao = lerp(T["chao0"], 1120, s1); k = lerp(T["k0"], 0.95, s1)
-        mx = lerp(T["mx0"], 420, s1) - (1 - ease(prog(t, 0, 0.5))) * 300
+        chao = lerp(T["chao0"], 1400, s1); k = lerp(T["k0"], 1.22, s1)             # o "antes" ocupa o quadro inteiro
+        mx = lerp(T["mx0"], 470, s1) - (1 - ease(prog(t, 0, 0.5))) * 300
         ds = dist(t); parado = t >= T["stop0"] + T["stopD"]
         im = ceu().copy()
         for x0, y0, v, vel in NUVENS:
@@ -856,7 +839,7 @@ def cria(g):
                 f = ((t - c1 - 0.45) * 0.36 + i * 0.2)
                 vis = mola(prog(t, c1 + 0.45 + i * 0.12, 0.35)) * (1 - prog(t, T["p"][0] - 0.25, 0.3))
                 if vis <= 0.02: continue
-                f = f % 1.0; x = 120 + f * 850; y = (760 + (i % 3) * 110) + 34 * math.sin(f * 9 + i * 1.7)
+                f = f % 1.0; x = 120 + f * 850; y = (820 + (i % 3) * 130) + 34 * math.sin(f * 9 + i * 1.7)
                 poe_c(im, postit_lay(i % 3), x, y, 0.8 * vis * min(1.0, math.sin(math.pi * f) * 5), 360 * f * (1 if i % 2 else -1) * 0.7 + i * 30)
         d.ellipse((mx - 300 * k, chao - 15 * k, mx + 300 * k, chao + 17 * k), fill=(30, 40, 70))
         poe_moto(im, mx, chao + quica * 0.5, k, ds / (RODA_R), graus=-2.6 * freia, piloto=boneco_lay(J))
@@ -866,7 +849,7 @@ def cria(g):
                 x1 = mx - 300 * k - ph * 220; ln = (60 + 90 * ((i * 7) % 3) / 2) * (v / T["V"])
                 d.rounded_rectangle((x1 - ln, yy - 4, x1, yy + 4), 4, fill=(236, 244, 255))
         hx, hy = mx - 30 * k, chao - 516 * k                                    # cabeça do piloto
-        sai = 1 - prog(t, c1 - 0.05, 0.22)
+        sai = 1 - prog(t, T["tC"] - 0.05, 0.22)
         # balão da pergunta
         kb = mola(prog(t, T["tBal"], 0.42)) * sai
         if kb > 0.02:
@@ -885,6 +868,18 @@ def cria(g):
             for i in range(3):
                 f = ((t - T["tR"]) * 1.5 + i / 3) % 1.0; ang = math.radians(200 + i * 35)
                 poe_c(im, gota_lay(), hx + math.cos(ang) * (70 + 60 * f) * k, hy + math.sin(ang) * (70 + 60 * f) * k + 40 * f * f, 0.9 * (1 - 0.4 * f) * sai, 40 - i * 40)
+        # pausa do gancho: cronômetro grande contando 3, 2, 1 (anel esvaziando, número pulsando)
+        tC = T["tC"]
+        if tC < c1 and tC - 0.05 <= t < c1 + 0.2:
+            tc = max(0.0, t - tC); i = min(2, int(tc)); u = min(1.0, tc - i)
+            kin = mola(prog(t, tC - 0.05, 0.4)) * (1 - prog(t, c1 - 0.04, 0.2))
+            esc_ = prog(t, tC - 0.05, 0.25) * (1 - prog(t, c1 - 0.12, 0.14)) * 0.42
+            if esc_ > 0: im = Image.blend(im, Image.new(im.mode, im.size, (8, 20, 48, 255)[:len(im.getbands())]), esc_)
+            if kin > 0.02:
+                bate = math.exp(-u * 9); cx, cy = 540 + 6 * math.sin(u * 60) * bate, 900
+                poe(im, crono_g_lay(), (260, 330), cx, cy, 1.3 * kin * (1 + 0.025 * bate), 2.5 * math.sin(u * 50) * bate)
+                poe_c(im, anel_contagem(clamp(1 - tc / PAUSA)), cx, cy, kin * (1 + 0.025 * bate), 0, 1.0, esc=1.0)
+                poe_c(im, numero_lay(3 - i), cx, cy + 4, 1.3 * kin * (0.72 + 0.28 * mola(prog(u, 0, 0.32))) * (1 + 0.03 * math.sin(tc * 12)), 0, clamp(u / 0.08))
         # fala 1: interrogações, post-its voando, calendário rasgado
         if t >= c1:
             for i, (dx, dy, sz, rot) in enumerate(((-140, -84, 0.7, -14), (-22, -134, 0.8, 4), (104, -92, 0.66, 16))):
@@ -892,19 +887,20 @@ def cria(g):
                 if ki > 0.02: poe_c(im, interrog_lay(), hx + dx, hy + dy + 7 * math.sin(t * 3 + i * 2), sz * ki, rot + 5 * math.sin(t * 2.2 + i))
             kc2 = mola(prog(t, T["tCal"], 0.45))
             if kc2 > 0.02:
-                inteiro, esq, dire = calendario_lays(); cx, cy = 812, 716; er = t - T["tRasga"]
+                inteiro, esq, dire = calendario_lays(); cx, cy = 838, 640; er = t - T["tRasga"]
                 if er < 0: poe_c(im, inteiro, cx, cy + 5 * math.sin(t * 2.6), kc2, 5 + 2 * math.sin(t * 2))
                 else:
                     ant = min(er, 0.12) / 0.12; e2 = max(0.0, er - 0.12)
-                    poe_c(im, esq, cx - 6 * ant - 70 * e2 - 10 * e2 * e2, cy + 40 * e2 + 620 * e2 * e2, 1.0, 5 + 10 * ant + 50 * e2)
-                    poe_c(im, dire, cx + 6 * ant + 90 * e2, cy - 30 * e2 + 760 * e2 * e2, 1.0, 5 - 10 * ant - 70 * e2)
-        if t >= c1:                                                             # só a parte de cima (visível) vira cinza
-            dv = divisor(t); dy = min(0, (dv - 1180) * 1.3) if t >= c3 else 0
-            im = im.crop((0, 0, W, int(min(H, dv - dy + 4))))
+                    some = 1 - prog(e2, 0.55, 0.25)
+                    if some > 0.02:
+                        poe_c(im, esq, cx - 6 * ant - 70 * e2 - 10 * e2 * e2, cy + 40 * e2 + 620 * e2 * e2, 1.0, 5 + 10 * ant + 50 * e2, some)
+                        poe_c(im, dire, cx + 6 * ant + 90 * e2, cy - 30 * e2 + 760 * e2 * e2, 1.0, 5 - 10 * ant - 70 * e2, some)
         im = cinza_img(im, prog(t, c1, 0.45))
         # fala 2: três painéis de alerta, um por item
         if t >= T["p"][0] - 0.02:
             P = T["p"]
+            esc_ = 0.55 * prog(t, P[0], 0.3) * (1 - prog(t, c3 - 0.36, 0.3))          # a cena recua (escurece) e o cartão vira o assunto
+            if esc_ > 0: im = Image.blend(im, Image.new(im.mode, im.size, (20, 22, 30, 255)[:len(im.getbands())]), esc_)
             for i in range(3):
                 ini = P[i]; fim = P[i + 1] if i < 2 else c3 - 0.34
                 if t < ini: continue
@@ -913,13 +909,8 @@ def cria(g):
                 if t > fim:
                     s = ease_io(prog(t, fim, 0.34)); x = lerp(540, -520, s); rot -= 7 * s
                 trem = 5 * math.sin(tl * 55) * (1 - prog(tl, 0.26, 0.4)) if (i == 1 and tl > 0.26) else 0
-                poe_c(im, PAINEIS[i](tl), x + 12 + trem, 826, 1.0, rot, esc=1.0)
+                poe_c(im, PAINEIS[i](tl), x + trem, 900, 1.07, rot, esc=1.0)
         return im
-
-    @functools.lru_cache(maxsize=1)
-    def faixa_final():
-        t = c3 + 0.75; dv = divisor(t); dy = int(min(0, (dv - 1180) * 1.3))
-        c = cena_antes(t); return c.crop((0, -dy, W, min(c.height, -dy + 340)))
 
     # ---------------- "depois": o celular com o Histórico real ----------------
     def geo(t):
@@ -1014,20 +1005,15 @@ def cria(g):
             x, y = na_tela(*TOQUE_XY); mm.toque(img, x, y, tq); mm.particulas(img, x, y, tq, cores=(mm.LIMAO, BR), n=10, raio=150, seed=8, dur=0.45, tam=6)
 
     def desenha(t):
-        dv = divisor(t)
-        if t < c3: img = fundo_dorme(t)
-        else:
-            a = prog(t, c3, 0.45); img = Image.blend(fundo_dorme(t), fundo_acorda(), a) if a < 1 else fundo_acorda().copy()
-            flutuantes(img, t, a)
-        if dv > 2:
-            if t < c3 + 0.75:
-                topo = cena_antes(t); dy = int(min(0, (dv - 1180) * 1.3)) if t >= c3 else 0
-                hc = int(min(H, dv, topo.height + dy)); img.paste(topo.crop((0, -dy, W, -dy + hc)), (0, 0))
-            else:
-                f = faixa_final(); hc = int(min(dv, f.height)); img.paste(f.crop((0, 0, W, hc)), (0, 0))
-            if dv < H + 20:
-                d = ImageDraw.Draw(img); d.rectangle((0, dv - 8, W, dv + 8), fill=CONT); d.rectangle((0, dv + 8, W, dv + 12), fill=BR)
-        if t >= te: cena_depois(img, t)
+        if t < c3: img = cena_antes(t)
+        else:                                              # virada: o cinza desliza inteiro pra esquerda e o lado azul entra com o celular
+            img = fundo_acorda().copy(); flutuantes(img, t, 1.0)
+            if t >= te: cena_depois(img, t)
+            q = ease_io(prog(t, c3, 0.5))
+            if q < 1:
+                off = int(W * q); antes = cena_antes(c3 - 0.001).convert("RGB")
+                img.paste(antes.crop((off, 0, W, H)), (0, 0))
+                d = ImageDraw.Draw(img); d.rectangle((W - off - 2, 0, W - off + 14, H), fill=CONT); d.rectangle((W - off + 14, 0, W - off + 19, H), fill=BR)
         if t < cta_t: legenda_fixa(img, t, T["blocos"], T["tam_leg"])
         else:
             tl = t - cta_t; c = fundo_cta().copy()
@@ -1063,6 +1049,15 @@ def chaves(T):
             T["c4"] + 0.8, T["tData"] + 0.25, T["tKm"] + 0.25, T["tValor"] + 0.3, T["tNunca"] + 1.0, T["t5"] + 0.4, T["tAnel"] + 0.2,
             T["tToque"] + 0.15, T["tEla"] + 0.35, T["tVale"] + 0.4, T["cta"] + 0.2, T["cta"] + 1.2, T["cta"] + 2.1, T["cta"] + 3.6]
 
+def voz_com_pausa(mp3, corte, pausa, saida):
+    """Cópia da narração com `pausa` s de silêncio inseridos em `corte` (o MP3 original não muda)."""
+    import subprocess, numpy as np, soundfile as sf
+    bruto = saida.replace(".wav", "_orig.wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ac", "1", "-ar", str(som.SR), bruto], check=True)
+    x, sr = sf.read(bruto); k = int(corte * sr); f = int(0.015 * sr); a, b = x[:k].copy(), x[k:].copy()
+    a[-f:] *= np.linspace(1, 0, f); b[:f] *= np.linspace(0, 1, f)
+    sf.write(saida, np.concatenate([a, np.zeros(int(pausa * sr)), b]), sr); return saida
+
 def main():
     g = next((a for a in sys.argv[1:] if a in ("G1", "G2")), "G1")
     T, desenha = cria(g); os.makedirs(TMP, exist_ok=True)
@@ -1072,9 +1067,13 @@ def main():
         t0 = time.time(); ts = chaves(T)
         out = mm.render(None, T["dur"], desenha, so_quadros=ts, pasta_quadros=os.path.join(TMP, f"quadros_{g}"))
         print(f"{len(out)} quadros em {os.path.dirname(out[0])} · {(time.time() - t0) / len(out):.2f} s por quadro"); return
-    wav = os.path.join(TMP, f"audio_{g}.wav")
-    tr = som.trilha(T["dur"], estilo=TRILHA, calmo=[(T["c1"], T["c3"])], subidas=[(T["c3"] - 1.0, T["c3"])], impactos=[T["c3"], T["cta"]], seed=11)
-    som.mixar(wav, T["dur"], voz=T["tp"]["audio"], trilha_=tr, sfx=efeitos(T))
+    wav = os.path.join(TMP, f"audio_{g}.wav"); arq_voz = T["tp"]["audio"]
+    if T["tp"].get("pausa") and arq_voz: arq_voz = voz_com_pausa(arq_voz, *T["tp"]["pausa"], os.path.join(TMP, f"voz_{g}_pausa.wav"))
+    tr = som.trilha(T["dur"], estilo=TRILHA, calmo=[(T["tC"], T["c3"])], subidas=[(T["c3"] - 1.0, T["c3"])], impactos=[T["c3"], T["cta"]], seed=11)
+    if T["tC"] < T["c1"]:                                  # na contagem a trilha continua, mais baixa
+        import numpy as np
+        tt = np.arange(len(tr)) / som.SR; g_ = 1 - 0.55 * np.clip((tt - T["tC"]) / 0.3, 0, 1) * np.clip((T["c1"] - tt) / 0.3, 0, 1); tr = tr * g_
+    som.mixar(wav, T["dur"], voz=arq_voz, trilha_=tr, sfx=efeitos(T))
     t0 = time.time(); mm.render(base + ".mp4", T["dur"], desenha, audio=wav)
     n = int(round(T["dur"] * mm.FPS)); print(f"{base}.mp4 · {n} quadros · {(time.time() - t0) / n:.2f} s por quadro")
     mm.folha_quadros(base + ".mp4", base + " - folha.jpg", fps=3, colunas=10, larg_q=216)
