@@ -70,6 +70,9 @@
 - **(08/12, Léo) Estilos novos são feitos do zero:** não reaproveitar cena nem visual dos vídeos 3D do Davi; eles servem de referência de estrutura (gancho em movimento, legenda palavra a palavra, app só depois de entregar valor, CTA), não de imagem. Narração: o Claude gera sozinho no ElevenLabs, com a voz que julgar melhor. · 08/12
 - **(10/12, Léo) Gancho com pergunta "responde rápido" ganha pausa real:** depois da pergunta, 3 s sem voz com um cronômetro 3-2-1 grande na tela, para a pessoa tentar responder; só depois o vídeo segue. · 10/12
 - **(10/12, Léo) Nada de elemento sem sentido óbvio na tela:** em antes x depois, não deixar uma metade com algo abstrato "esperando" (moto dormindo, celular com cadeado) que só depois vira o app; quem assiste não entende. Cada cena usa o quadro inteiro e a virada pro app é uma transição clara. · ❌ 10/12: R1-1 com a metade de baixo "dormindo" nas falas 1–2
+- **(10/12, Léo) "Rodando no chute" não:** termo ruim, não usar. No lugar: "rodando na sorte". · 10/12
+- **(10/12, Léo) Mostrar os dois lados do app:** o que PRECISA ser feito (o que trocar e quando, antes de dar problema) e o que JÁ foi feito (histórico com data, km e valor). Só histórico deixa o criativo fraco. "Vale mais" só junto do motivo: você prova tudo e vende mais rápido. · 10/12
+- **(10/12, Léo) Telas do app sempre as oficiais mais novas:** antes de montar, conferir no repositório do app se houve mudança visual depois da última captura; o mockup do celular tem que ficar perfeito. · 10/12
 - **Duração do criativo de venda:** testar 15–30 s e 30–45 s. · 24/11
 - **Economia em reais:** pode prometer, só com base checada (fonte guardada na folha). · 24/11
 - **Comparação:** pode comparar com caderninho, planilha, "lembrar de cabeça"; **nunca citar outro app**. · 24/11

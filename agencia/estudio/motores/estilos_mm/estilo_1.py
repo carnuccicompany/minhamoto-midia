@@ -32,13 +32,16 @@ PELE = (236, 196, 160)
 MACACAO, MACACAOs = (172, 184, 208), (140, 152, 180)
 LEG_GANCHO = {"G1": "Quando foi|a última vez|que você trocou|o fluido de freio|da sua moto?|Responde rápido.",
               "G2": "Seu mecânico|vai perguntar|quando você|trocou a vela.|Você vai|saber responder?"}
-LEG_CORPO = ["Se você travou|pra responder…|sua moto tá|rodando no chute.",
-             "E chute em moto|vira freio borrachudo|na hora de parar,|corrente estourada,|moto parada|no meio da semana.",
+LEG_CORPO = ["Se você travou|pra responder…|sua moto tá|rodando na sorte.",
+             "E a sorte acaba:|freio borrachudo|na hora de parar,|corrente estourada,|moto parada|no meio da semana.",
              "Agora olha|o outro lado.",
-             "No MinhaMoto,|cada troca|fica salva,|com data,|km e valor.|Você nunca mais esquece.",
-             "E na hora|de vender a moto,|você mostra|o histórico inteiro,|e ela vale mais."]
+             "No MinhaMoto,|você sabe|o que trocar|na sua moto|e quando,|antes de dar problema.",
+             "E cada serviço|feito fica salvo,|com data,|km e valor.",
+             "Na hora de vender,|você prova tudo:|vende mais rápido,|e ela vale mais."]
 PAUSA = 3.0                            # segundos de silêncio com contagem depois do gancho (G1)
-DEST = "freio|rápido|vela|travou|chute|borrachudo|estourada|parada|outro|MinhaMoto|salva|data|km|valor|esquece|histórico|vale|mais"
+VEL = 1.03                             # a voz inteira 3% mais rápida (atempo, mesmo tom) pra caber em 35 s com a pausa e o CTA de 4 s
+DEST = ["freio|rápido|vela", "travou|sorte", "sorte|borrachudo|estourada|parada", "outro", "MinhaMoto|trocar|quando|problema",
+        "salvo|data|km|valor", "prova|rápido|vale"]          # palavras em limão, por fala (o "Quando" do gancho fica branco)
 
 
 # =====================================================================================================================
@@ -393,6 +396,30 @@ def crono_lay():
     return p.fim()
 
 @functools.lru_cache(maxsize=None)
+def dado_lay(n):
+    """Dado grande (a moto 'rodando na sorte')."""
+    p = Pena(220, 220, 110, 110, esp=6); p.rret(-78, -78, 78, 78, 24, BR)
+    p.recorte(lambda col: p.rret(-78, -78, 78, 78, 24, col, esp=0), lambda col: p.rret(-78, 40, 78, 100, 0, col, esp=0), (214, 222, 238), (-90, -90, 90, 90))
+    P = {1: [(0, 0)], 2: [(-38, -38), (38, 38)], 3: [(-40, -40), (0, 0), (40, 40)], 4: [(-38, -38), (38, -38), (-38, 38), (38, 38)],
+         5: [(-40, -40), (40, -40), (0, 0), (-40, 40), (40, 40)], 6: [(-38, -44), (38, -44), (-38, 0), (38, 0), (-38, 44), (38, 44)]}[n]
+    for x, y in P: p.circ(x, y, 14, CONT, esp=0)
+    return p.fim()
+
+@functools.lru_cache(maxsize=None)
+def caco_lay(v):
+    p = Pena(120, 120, 60, 60, esp=5)
+    p.pol([[(-40, -30), (30, -42), (44, 10), (-8, 38)], [(-36, -8), (10, -40), (40, 30), (-20, 36)], [(-30, -34), (38, -20), (18, 40), (-42, 14)]][v], BR)
+    p.circ((-4, 6, 4)[v], (-4, 2, -6)[v], 9, CONT, esp=0); return p.fim()
+
+@functools.lru_cache(maxsize=None)
+def etiqueta_lay():
+    """Etiqueta 'Vendida' pendurada no guidão (pequena, não compete com a legenda)."""
+    p = Pena(300, 190, 150, 20, esp=5)
+    p.traco([(0, 0), (-92, 80)], CONT, 5, esp=0)
+    p.pol([(-118, 80), (-84, 44), (118, 44), (118, 116), (-84, 116)], BR); p.circ(-90, 80, 8, CONT, esp=0)
+    p.txt("Vendida", 18, 80, 36, CONT); return p.fim()
+
+@functools.lru_cache(maxsize=None)
 def crono_g_lay():
     """Cronômetro grande da contagem 3, 2, 1 (o anel e o número entram por cima, quadro a quadro)."""
     p = Pena(520, 600, 260, 330, esp=7)
@@ -691,13 +718,15 @@ PAINEIS = (painel_freio, painel_corrente, painel_parada)
 def tempos_da_peca(g):
     tp = voz.tempos(N, g); fim_g = None
     if g == "G1":                      # pausa com contagem 3, 2, 1 depois de "Responde rápido."
-        tp = copy.deepcopy(tp); fim_g = max(p["t1"] for p in tp["palavras"] if p["fala"] == 0)
+        tp = copy.deepcopy(tp)
+        for x in tp["palavras"] + tp["falas"]: x["t0"] /= VEL; x["t1"] /= VEL
+        fim_g = max(p["t1"] for p in tp["palavras"] if p["fala"] == 0)
         prox = min(p["t0"] for p in tp["palavras"] if p["fala"] == 1)
         tp["pausa"] = (fim_g + min(0.12, (prox - fim_g) / 2), PAUSA)          # (ponto de corte no áudio original, silêncio inserido)
         for p in tp["palavras"]:
             if p["fala"] >= 1: p["t0"] += PAUSA; p["t1"] += PAUSA
         for f in tp["falas"][1:]: f["t0"] += PAUSA; f["t1"] += PAUSA
-    F = [voz.fala_t(tp, i) for i in range(7)]
+    F = [voz.fala_t(tp, i) for i in range(8)]
     pt = lambda s, f=None, o=0: voz.palavra_t(tp, s, f, o)
     def corte(i):                      # corte na batida que cai na pausa antes da fala i
         alvo = F[i][0] - 0.10; b = som.tempo_forte(TRILHA, alvo)
@@ -705,7 +734,7 @@ def tempos_da_peca(g):
     def perto(t, tol=0.18):
         b = som.tempo_forte(TRILHA, t); return b if abs(b - t) <= tol else t
     T = dict(tp=tp, F=F, g=g)
-    T["c1"], T["c2"], T["c3"], T["cta"] = corte(1), corte(2), corte(3), corte(6)
+    T["c1"], T["c2"], T["c3"], T["cta"] = corte(1), corte(2), corte(3), F[7][0] - 0.12
     if g == "G1":
         T.update(tBal=-0.14, tPulso=pt("fluido", 0), tR=pt("Responde", 0), mx0=520, k0=1.3, chao0=1420, V=620)
         T["stop0"] = T["tR"] - 0.12; T["stopD"] = 0.6
@@ -716,21 +745,30 @@ def tempos_da_peca(g):
         T["V"] = 260; T["stop0"] = 0.2; T["stopD"] = max(2.2, pt("Você", 0, 1) - 0.1 - 0.2)   # vem rodando devagar até o mecânico
     T["distF"] = T["V"] * (T["stop0"] + T["stopD"] / 2)
     T.setdefault("tC", T["c1"])
-    T["tCal"] = pt("responder", 1); T["tRasga"] = pt("chute", 1)
-    T["p"] = [T["c2"], perto(pt("corrente", 2) - 0.1), perto(pt("moto parada", 2) - 0.1)]
+    T["tCal"] = pt("responder", 1); T["tRasga"] = pt("sua", 1) - 0.05
+    T["tDado"] = pt("rodando", 1) - 0.15; T["tQuebra"] = pt("acaba", 2) + 0.05
+    T["p"] = [perto(pt("freio", 2) - 0.14, 0.1), perto(pt("corrente", 2) - 0.1), perto(pt("moto parada", 2) - 0.1)]
     T["te"] = T["c3"] + 0.06
+    # fala 4: Manutenção (o que trocar e quando, antes de dar problema)
     T["c4"] = F[4][0] - 0.1
-    T["tCada"] = max(pt("cada", 4), T["c4"] + 0.75)
-    T["tData"], T["tKm"], T["tValor"], T["tNunca"] = pt("data", 4), pt("km", 4), pt("valor", 4), pt("Você", 4)
-    T["tRol"] = 0.6
-    T["t5"] = F[5][0]
-    T["volta"] = max(0.6, pt("você", 5) - 0.2 - T["t5"])
-    T["tAnel"] = T["t5"] + T["volta"] - 0.05
-    T["tToque"] = max(pt("mostra", 5), T["tAnel"] + 0.2)
-    T["tEla"] = max(pt("histórico", 5), T["tToque"] + 0.4)          # a cena final começa em "o histórico inteiro"
-    T["tVale"] = T["tEla"] + 0.6                                      # o selo da seta entra já em "e ela" e fica até o CTA
-    T["cta"] = max(T["cta"], F[6][0] - 0.12, T["tVale"] + 0.6)
-    T["dur"] = round(T["cta"] + max(mm.CTA_DUR, F[6][1] - T["cta"] + 0.6), 3)
+    T["tTapM"] = max(pt("sabe", 4), T["c4"] + 0.8)
+    T["tTrocar"] = max(pt("o que trocar", 4) - 0.05, T["tTapM"] + 0.4)
+    T["tQuando"] = pt("quando", 4) - 0.08; T["tAntes"] = pt("antes", 4) - 0.05
+    T["tSobe"] = max(T["tTrocar"] + 0.7, T["tQuando"] - 0.45)            # a página volta pra cena da estrada ("e quando")
+    T["tTapH"] = max(T["tAntes"] - 0.12, T["tSobe"] + 0.75)              # toque na ampulheta
+    T["tBalM"] = T["tTapH"] + 0.06                                       # abre o balão "Chegando a hora" ("antes de dar problema")
+    # fala 5: Histórico (data, km, valor)
+    T["t5"] = F[5][0] - 0.14
+    T["tCada"] = max(pt("serviço", 5) - 0.1, T["t5"] + 0.3); T["tRol"] = 0.6
+    T["tData"], T["tKm"], T["tValor"] = pt("data", 5), pt("km", 5), pt("valor", 5)
+    # fala 6: exportar, vender, vale mais
+    T["t6"] = F[6][0] - 0.1; T["volta"] = 0.6
+    T["tAnel"] = T["t6"] + T["volta"] - 0.05
+    T["tToque"] = max(pt("prova", 6), T["tAnel"] + 0.25)
+    T["tEla"] = max(pt("tudo", 6) + 0.22, T["tToque"] + 0.4)          # cena final: celular abre espaço, a moto chega
+    T["tVende"] = max(pt("vende", 6), T["tEla"] + 0.62)
+    T["tVale"] = max(pt("e ela", 6) - 0.05, T["tVende"] + 0.5)
+    T["dur"] = round(T["cta"] + max(mm.CTA_DUR, F[7][1] - T["cta"] + 0.6), 3)
     T["blocos"], T["tam_leg"] = blocos_a_mao(tp, g)
     return T
 
@@ -758,7 +796,7 @@ def legenda_fixa(img, t, blocos, tam, y=330):
             dt = t - (p["t0"] - 0.04)
             if dt >= 0:
                 k = 0.86 + 0.14 * mola(clamp(dt / 0.22)); lw = mm.larg(p["w"], 800, tam)
-                mm.texto(img, p["w"], x + lw / 2, y + (1 - k) * tam * 0.5, 800, tam, mm.BRANCO, clamp(dt / 0.07), DEST, mm.LIMAO, "m", True, k, 5)
+                mm.texto(img, p["w"], x + lw / 2, y + (1 - k) * tam * 0.5, 800, tam, mm.BRANCO, clamp(dt / 0.07), DEST[p["fala"]], mm.LIMAO, "m", True, k, 5)
             x += mm.larg(p["w"] + " ", 800, tam)
         return
 
@@ -772,10 +810,13 @@ def efeitos(T):
     fx += [(T["c1"] + 0.6 + i * 0.75, "pagina", -15) for i in range(3)]
     fx += [(T["tCal"], "pop", -10), (T["tRasga"], "pagina", -7)]
     fx += [(t, "whoosh", -10) for t in T["p"]] + [(T["p"][1] + 0.26, "soco", -13), (T["p"][2] + 0.3, "pop", -11)]
+    fx += [(T["tDado"], "pop", -10), (T["tQuebra"], "soco", -9)]
     fx += [(T["c3"], "whoosh", -8), (T["te"] + 0.55, "pop", -9), (T["c4"], "whoosh", -13)]
+    fx += [(T["tTrocar"], "pop", -12), (T["tSobe"], "whoosh", -17), (T["tQuando"], "pop", -12), (T["tTapH"], "clique", -6), (T["tBalM"], "pop", -9)]
+    fx += [(T["t5"], "whoosh", -14)]
     fx += [(T[k], "pop", -11) for k in ("tData", "tKm", "tValor")]
-    fx += [(T["tNunca"], "whoosh", -15), (T["t5"], "whoosh_desce", -14), (T["tAnel"], "pop", -12), (T["tToque"] - 0.5, "whoosh", -16), (T["tToque"], "clique", -4)]
-    fx += [(T["tEla"], "whoosh", -10), (T["tVale"] + 0.05, "pop", -7), (T["cta"], "whoosh", -9), (T["cta"] + 1.95, "clique", -5)]
+    fx += [(T["t6"], "whoosh_desce", -14), (T["tAnel"], "pop", -12), (T["tToque"] - 0.5, "whoosh", -16), (T["tToque"], "clique", -4)]
+    fx += [(T["tEla"], "whoosh", -10), (T["tVende"], "pop", -8), (T["tVale"] + 0.05, "pop", -7), (T["cta"], "whoosh", -9), (T["cta"] + 1.95, "clique", -5)]
     return fx
 
 
@@ -783,6 +824,10 @@ def efeitos(T):
 # desenho de cada quadro
 # =====================================================================================================================
 NUVENS = ((120, 470, 0, 14), (640, 560, 1, 9), (980, 500, 2, 12))
+REG_M = dict(lista=(26, 1842, 1154, 2440), marco=(62, 938, 774, 1142))    # destaques na Manutenção (px da página)
+TOQUE_M = (606, 1248)                  # a ampulheta "2" da cena da estrada (abre o balão "Chegando a hora")
+ROL_LISTA = 1300                       # rolagem com "Por quilometragem" inteira no zoom (o corte sob o cabeçalho cai no vão)
+ROL_CENA = 342                         # rolagem com a cena da estrada logo abaixo do cabeçalho
 REG = dict(data=(378, 1826, 632, 1886), km=(196, 1898, 424, 1956), valor=(866, 1752, 1094, 1816), exportar=(46, 1092, 1134, 1302))
 TOQUE_XY = (590, 1197)                 # centro do botão "Exportar histórico" na página (px da captura)
 
@@ -895,6 +940,19 @@ def cria(g):
                     if some > 0.02:
                         poe_c(im, esq, cx - 6 * ant - 70 * e2 - 10 * e2 * e2, cy + 40 * e2 + 620 * e2 * e2, 1.0, 5 + 10 * ant + 50 * e2, some)
                         poe_c(im, dire, cx + 6 * ant + 90 * e2, cy - 30 * e2 + 760 * e2 * e2, 1.0, 5 - 10 * ant - 70 * e2, some)
+        # "rodando na sorte": um dado grande é jogado pra cima e gira; em "a sorte acaba" ele estala e quebra
+        td_ = t - T["tDado"]
+        if td_ >= 0 and t < T["tQuebra"] + 0.9:
+            dx_, dy0 = 846, 880; tq_ = t - T["tQuebra"]
+            if tq_ < 0:
+                per = 0.62; u = (td_ % per) / per; nb = int(td_ / per); kin = mola(prog(td_, 0, 0.35))
+                yy = dy0 - 300 * 4 * u * (1 - u); esm = 1 + 0.12 * max(0.0, 1 - min(u, 1 - u) * 9)
+                poe_c(im, dado_lay((3, 5, 2, 6, 1, 4)[nb % 6]), dx_ + 14 * math.sin(td_ * 3), yy, 1.5 * kin * esm, td_ * 250)
+            else:
+                if tq_ < 0.25: poe_c(im, brilho4_lay(), dx_, dy0 - 60, 5.5 * math.sin(math.pi * tq_ / 0.25), tq_ * 200)
+                for i, (vx, vy) in enumerate(((-260, -520), (40, -640), (300, -430))):
+                    a_ = 1 - prog(tq_, 0.55, 0.3)
+                    if a_ > 0.02: poe_c(im, caco_lay(i), dx_ + vx * tq_, dy0 - 60 + vy * tq_ + 1500 * tq_ * tq_, 1.5, tq_ * (300 + 140 * i) * (1 if i % 2 else -1), a_)
         im = cinza_img(im, prog(t, c1, 0.45))
         # fala 2: três painéis de alerta, um por item
         if t >= T["p"][0] - 0.02:
@@ -912,39 +970,73 @@ def cria(g):
                 poe_c(im, PAINEIS[i](tl), x + trem, 900, 1.07, rot, esc=1.0)
         return im
 
-    # ---------------- "depois": o celular com o Histórico real ----------------
+    # ---------------- "depois": o celular com as telas reais (Manutenção -> Histórico) ----------------
     def geo(t):
-        z1 = ease_io(prog(t, c4, 0.7)); z2 = ease_io(prog(t, T["tCada"], T["tRol"])); z3 = ease_io(prog(t, T["tNunca"], 0.6))
+        """Largura/posição do celular e o estado da tela: (nomeA, rolA, nomeB, rolB, modo, q) + rolagem usada nos destaques."""
+        z1 = ease_io(prog(t, c4, 0.7)); z2 = ease_io(prog(t, T["tCada"], T["tRol"])); z3 = ease_io(prog(t, T["t6"], T["volta"]))
         z4 = ease_io(prog(t, T["tEla"], 0.5))
         lw = 490 + 350 * z1 + 160 * z2 - 160 * z3 - 410 * z4
         topo = 458 + 2 * z1 + 88 * z4; cx = W / 2 + 222 * z4
+        rolM = 1 + (ROL_LISTA - 1) * z1 - (ROL_LISTA - ROL_CENA) * ease_io(prog(t, T["tSobe"], 0.42)) \
+               - 26 * prog(t, T["tBalM"], T["t5"] - T["tBalM"])                          # deriva leve com o balão aberto
+        rolM = int(round(rolM))
+        rolH = 1 + 1149 * z2 + 50 * prog(t, T["tData"] - 0.2, T["t6"] - T["tData"] + 0.2)
+        rolH = int(round(lerp(rolH, 1, z3)))
         if t < T["t5"]:
-            rol = 1 + 1149 * z2 + 50 * prog(t, T["tData"] - 0.2, max(0.3, T["tNunca"] - T["tData"] + 0.2)) \
-                  + 3368 * ease_io(prog(t, T["tNunca"], T["t5"] - T["tNunca"]))
+            qb = prog(t, T["tBalM"], 0.16)
+            tel = ("03", rolM, "32", rolM, "fade", round(qb, 3)) if qb > 0 else ("03", rolM, None, 0, None, 0)
+            return int(round(lw)), cx, topo, tel, rolM
+        qp = round(ease_io(prog(t, T["t5"], 0.42)), 3)
+        tel = ("32", rolM, "06", rolH, "push", qp) if qp < 1 else ("06", rolH, None, 0, None, 0)
+        return int(round(lw)), cx, topo, tel, rolH
+
+    @functools.lru_cache(maxsize=4)
+    def _pag(nome):
+        """Página inteira (rolagem/, sem a barra de abas) + cabeçalho fixo, na resolução da captura.
+        "32" = a Manutenção com o balão "Chegando a hora" aberto: a cena da estrada vem da captura 32 (mesmo estado, mesma
+        rolagem; o resto da página é idêntico pixel a pixel) e o resto da rolagem/03, então a barra de abas nunca aparece."""
+        if nome == "06": pag, vp = mm._rolagem("06-historico"), mm._tela("06-historico")
         else:
-            rol = lerp(4568, 1, ease_io(prog(t, T["t5"], T["volta"])))
-        return int(round(lw)), cx, topo, int(round(rol))
+            pag, vp = mm._rolagem("03-manutencao"), mm._tela("03-manutencao")
+            if nome == "32":
+                v = mm._tela("32-chegando-a-hora"); pag = pag.copy(); pag.paste(v.crop((0, 680, mm.TELA_W, 1660)), (0, 680)); vp = v
+        return pag, vp.crop((0, 0, mm.TELA_W, mm.CAB_H))
 
-    @functools.lru_cache(maxsize=3)
-    def _cel_lento(lw, rol): return mm.celular(mm.tela("06-historico", rolar=max(1, rol)), lw)
+    @functools.lru_cache(maxsize=12)
+    def _pag_esc(nome, tw, th):
+        pag, cab = _pag(nome)
+        if tw == mm.TELA_W: return pag, cab
+        return (pag.resize((tw, int(round(pag.height * th / mm.TELA_H))), Image.LANCZOS),
+                cab.resize((tw, int(round(mm.CAB_H * th / mm.TELA_H))), Image.LANCZOS))
 
-    @functools.lru_cache(maxsize=3)
-    def _cel_base(lw):
-        """Para uma largura fixa: o corpo do mm.celular, a página inteira do Histórico já na escala da tela e o cabeçalho fixo.
-        Dá o mesmo aparelho do mm.celular (mesma moldura, mesma máscara), só que a rolagem vira um recorte por quadro."""
+    def _quadro_tela(nome, rol, tw, th):
+        pag, cab = _pag_esc(nome, tw, th)
+        y = min(pag.height - th, max(0, int(round(rol * th / mm.TELA_H))))
+        im = pag.crop((0, y, tw, y + th)); im.paste(cab, (0, 0)); return im
+
+    def tela_comp(tel, tw, th):
+        a, ra, b_, rb, modo, q = tel
+        A = _quadro_tela(a, ra, tw, th)
+        if modo is None or q <= 0: return A
+        B = _quadro_tela(b_, rb, tw, th)
+        if q >= 1: return B
+        if modo == "fade": return Image.blend(A, B, q)
+        out = Image.new("RGB", (tw, th), (0, 0, 0))                                   # empurra (navegação do iOS)
+        out.paste(Image.blend(A, Image.new("RGB", A.size, (0, 0, 0)), 0.4 * q), (int(round(-0.3 * tw * q)), 0))
+        out.paste(B, (int(round(tw * (1 - q))), 0)); return out
+
+    @functools.lru_cache(maxsize=6)
+    def _corpo(lw):
+        """O mesmo aparelho do mm.celular (moldura, cantos e máscara da tela idênticos), pra largura lw."""
         b = max(8, int(lw * 0.026)); tw = lw - 2 * b; th = int(tw * mm.TELA_H / mm.TELA_W)
         corpo = mm.celular(Image.new("RGB", (mm.TELA_W // 3, mm.TELA_H // 3), (0, 0, 0)), lw)
-        pag = mm._rolagem("06-historico"); ph = int(round(pag.height * th / mm.TELA_H))
-        pag = pag.resize((tw, ph), Image.LANCZOS)
-        cab = mm.tela("06-historico").crop((0, 0, mm.TELA_W, mm.CAB_H)).resize((tw, int(round(mm.CAB_H * th / mm.TELA_H))), Image.LANCZOS)
-        return corpo, pag, cab, mm._mascara_tela(tw, th, int(lw * 0.135) - b), b, tw, th
+        return corpo, mm._mascara_tela(tw, th, int(lw * 0.135) - b), b, tw, th
 
     @functools.lru_cache(maxsize=3)
-    def cel_lay(lw, rol, fixo):
-        if not fixo: return _cel_lento(lw, rol)
-        corpo, pag, cab, masc, b, tw, th = _cel_base(lw)
-        y = min(pag.height - th, int(round(max(1, rol) * th / mm.TELA_H)))
-        tl = pag.crop((0, y, tw, y + th)); tl.paste(cab, (0, 0)); tl = tl.convert("RGBA"); tl.putalpha(masc)
+    def cel_lay(lw, tel, fixo):
+        if not fixo: return mm.celular(tela_comp(tel, mm.TELA_W, mm.TELA_H), lw)     # zoom: o mm.celular de sempre
+        corpo, masc, b, tw, th = _corpo(lw)
+        tl = tela_comp(tel, tw, th).convert("RGBA"); tl.putalpha(masc)
         lay = corpo.copy(); lay.alpha_composite(tl, (b, b)); return lay
 
     @functools.lru_cache(maxsize=4)
@@ -956,11 +1048,21 @@ def cria(g):
             if i % 3 == 0: poe_c(img, brilho4_lay(), x, y, 0.5 + 0.2 * math.sin(t * 2 + i), t * 20 + i * 30, 0.5 * a)
             else: mm.disco(img, x, y, r, (255, 255, 255), 0.22 * a)
 
+    def dedo_toca(img, x, y, td):
+        """A mão chega, toca em (x, y) aos 0,5 s e sai."""
+        if not (0 <= td < 0.88): return
+        if td < 0.5: q = ease(td / 0.5); dx, dy, ad = lerp(220, 0, q), lerp(280, 0, q), clamp(td / 0.15)
+        elif td < 0.62: dx, dy, ad = 0, -8 * math.sin((td - 0.5) / 0.12 * math.pi), 1.0
+        else: q = ease((td - 0.62) / 0.26); dx, dy, ad = lerp(0, 200, q), lerp(0, 260, q), 1 - q
+        mm.cola(img, mm._dedo(120), x - 10 + dx, y + 14 + dy, ad)
+
     def cena_depois(img, t):
-        lw, cx, topo, rol = geo(t); lay = cel_lay(lw, rol, geo(t - 0.034)[0] == lw == geo(t + 0.034)[0])
+        lw, cx, topo, tel, rol = geo(t)
+        fixo = geo(t - 0.034)[0] == lw == geo(t + 0.034)[0]
+        lay = cel_lay(lw, tel, fixo)
         en = mm.entrada_celular(t - te)
         b = max(8, int(lw * 0.026)); s = (lw - 2 * b) / mm.TELA_W
-        # final: a moto bem cuidada chega ao lado do celular ("e ela vale mais")
+        # final: a moto bem cuidada chega ao lado do celular, ganha a etiqueta "Vendida" e o selo de "vale mais"
         if t >= T["tEla"] + 0.18:                         # entra depois que o celular abriu espaço (nunca atrás dele)
             e = t - T["tEla"] - 0.18; q = ease(prog(e, 0, 0.5)); mxx = lerp(-280, 306, q); ch = 1410; k = 0.68
             ds = 560 * 0.6 * (q - 1); bal = math.sin(math.pi * prog(e, 0.1, 0.75)) if e < 0.9 else 0
@@ -970,6 +1072,10 @@ def cria(g):
             for i, (dx, dy) in enumerate(((-150, -250), (60, -215), (150, -120))):
                 f = ((t * 0.9 + i * 0.33) % 1.0); kk = math.sin(math.pi * f) * prog(e, 0.5, 0.2)
                 if kk > 0.03: poe_c(img, brilho4_lay(), mxx + dx * 1.1, ch + dy * 1.1, 0.8 * kk, f * 90)
+            tv_ = t - T["tVende"]
+            if tv_ >= 0:                                  # "vende mais rápido": a etiqueta cai no guidão e balança
+                ke = mola(prog(tv_, 0, 0.35)); hx_, hy_ = mxx + 128 * k, ch - 318 * k
+                poe(img, etiqueta_lay(), (150, 20), hx_, hy_ - (1 - ke) * 90, 0.86, 14 * math.sin(tv_ * 5.5) * math.exp(-tv_ * 1.6), clamp(tv_ / 0.1))
             tv = t - T["tVale"]
             if tv >= 0:
                 poe_c(img, selo_vale_lay(), 326, 896 - 9 * math.sin(tv * 5), 1.4 * mola(prog(tv, 0, 0.4)) * (1 + 0.05 * math.sin(tv * 9)))
@@ -990,17 +1096,19 @@ def cria(g):
             a = min(1.0, (fim - t) / 0.12)
             ly = anel_lay(round((x1 - x0) / 4) * 4 + 8, round((y1 - y0) / 4) * 4 + 8)
             mm.cola_centro(img, ly, (x0 + x1) / 2, (y0 + y1) / 2, a, 0.8 + 0.2 * kk)
+        # Manutenção: o que trocar (lista por quilometragem) e quando (próximo marco, faltam 200 km)
+        anel(REG_M["lista"], T["tTrocar"], T["tSobe"] + 0.05)
+        anel(REG_M["marco"], T["tQuando"], T["tTapH"] - 0.08)
+        if t < T["t5"]: dedo_toca(img, *na_tela(*TOQUE_M), t - (T["tTapH"] - 0.5))
+        if 0 <= t - T["tTapH"] <= 0.5:
+            x, y = na_tela(*TOQUE_M); mm.toque(img, x, y, t - T["tTapH"])
+        # Histórico: data, km e valor; depois "Exportar histórico" (PDF para mostrar na venda)
         anel(REG["data"], T["tData"] - 0.05, T["tKm"] - 0.05)
         anel(REG["km"], T["tKm"] - 0.05, T["tValor"] - 0.05)
-        anel(REG["valor"], T["tValor"] - 0.05, T["tNunca"] + 0.05)
+        anel(REG["valor"], T["tValor"] - 0.05, T["t6"] + 0.05)
         anel(REG["exportar"], T["tAnel"], T["tEla"] + 0.1, pulsa=True)
-        tq = t - T["tToque"]; td = t - (T["tToque"] - 0.5)
-        if 0 <= td < 0.88:                # a mão chega, toca em "Exportar histórico" e sai
-            x, y = na_tela(*TOQUE_XY)
-            if td < 0.5: q = ease(td / 0.5); dx, dy, ad = lerp(220, 0, q), lerp(280, 0, q), clamp(td / 0.15)
-            elif td < 0.62: dx, dy, ad = 0, -8 * math.sin((td - 0.5) / 0.12 * math.pi), 1.0
-            else: q = ease((td - 0.62) / 0.26); dx, dy, ad = lerp(0, 200, q), lerp(0, 260, q), 1 - q
-            mm.cola(img, mm._dedo(120), x - 10 + dx, y + 14 + dy, ad)
+        tq = t - T["tToque"]
+        if t >= T["t5"]: dedo_toca(img, *na_tela(*TOQUE_XY), t - (T["tToque"] - 0.5))
         if 0 <= tq <= 0.5:
             x, y = na_tela(*TOQUE_XY); mm.toque(img, x, y, tq); mm.particulas(img, x, y, tq, cores=(mm.LIMAO, BR), n=10, raio=150, seed=8, dur=0.45, tam=6)
 
@@ -1025,6 +1133,11 @@ def cria(g):
                 pul = 0.5 + 0.5 * math.sin(tl * 4.4)
                 poe_c(c, brilho_botao(), W / 2, 1140, 1.0 + 0.07 * pul, 0, ag * (0.3 + 0.6 * pul), esc=1.0)
             mm.cta(c, tl, fundo=False)
+            ag2 = prog(tl, 1.0, 0.5)                       # a metade de cima também não congela: faíscas piscando em volta do logo
+            if ag2 > 0:
+                for i, (dx, dy) in enumerate(((-250, 420), (250, 360), (-300, 590), (300, 560), (-170, 320), (190, 640))):
+                    f = (tl * 0.75 + i * 0.29) % 1.0; kk = math.sin(math.pi * f) * ag2
+                    if kk > 0.03: poe_c(c, brilho4_lay(), W / 2 + dx, dy - 30 * f, 0.95 * kk, f * 120)
             if ag > 0:
                 for i, (dx, dy) in enumerate(((-372, -58), (378, 44), (-300, 78), (330, -74))):
                     f = (tl * 0.8 + i * 0.27) % 1.0; kk = math.sin(math.pi * f) * ag
@@ -1044,16 +1157,19 @@ def cria(g):
 # =====================================================================================================================
 def chaves(T):
     P = T["p"]
-    return [0.0, 0.5, 1.2, T["tPulso"] + 0.2, T["tR"] + 0.6, T["c1"] + 0.25, T["c1"] + 1.4, T["tCal"] + 0.5, T["tRasga"] + 0.3,
+    return [0.0, 0.5, 1.2, T["tPulso"] + 0.2, T["tR"] + 0.6, T["tC"] + 1.5, T["c1"] + 0.25, T["c1"] + 1.4, T["tCal"] + 0.5, T["tRasga"] + 0.3,
+            T["tDado"] + 0.3, T["tDado"] + 0.9, T["tQuebra"] + 0.1, T["tQuebra"] + 0.3,
             P[0] + 0.2, P[0] + 0.9, P[1] + 0.2, P[1] + 0.6, P[2] + 0.2, P[2] + 1.0, T["c3"] + 0.1, T["c3"] + 0.45, T["te"] + 0.8,
-            T["c4"] + 0.8, T["tData"] + 0.25, T["tKm"] + 0.25, T["tValor"] + 0.3, T["tNunca"] + 1.0, T["t5"] + 0.4, T["tAnel"] + 0.2,
-            T["tToque"] + 0.15, T["tEla"] + 0.35, T["tVale"] + 0.4, T["cta"] + 0.2, T["cta"] + 1.2, T["cta"] + 2.1, T["cta"] + 3.6]
+            T["c4"] + 0.35, T["c4"] + 0.9, T["tTrocar"] + 0.4, T["tSobe"] + 0.2, T["tQuando"] + 0.3, T["tTapH"] + 0.05, T["tBalM"] + 0.5,
+            T["t5"] + 0.2, T["tCada"] + 0.8, T["tData"] + 0.15, T["tKm"] + 0.25, T["tValor"] + 0.3, T["t6"] + 0.3, T["tAnel"] + 0.2,
+            T["tToque"] + 0.1, T["tEla"] + 0.35, T["tVende"] + 0.3, T["tVale"] + 0.4, T["cta"] + 0.2, T["cta"] + 1.2, T["cta"] + 2.1, T["cta"] + 3.6]
 
 def voz_com_pausa(mp3, corte, pausa, saida):
-    """Cópia da narração com `pausa` s de silêncio inseridos em `corte` (o MP3 original não muda)."""
+    """Cópia da narração (acelerada VEL vezes com atempo, mesmo tom) com `pausa` s de silêncio inseridos em `corte`
+    (corte já no tempo acelerado). O MP3 original não muda; o WAV é refeito do MP3 a cada render."""
     import subprocess, numpy as np, soundfile as sf
     bruto = saida.replace(".wav", "_orig.wav")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ac", "1", "-ar", str(som.SR), bruto], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-af", f"atempo={VEL:.4f}", "-ac", "1", "-ar", str(som.SR), bruto], check=True)
     x, sr = sf.read(bruto); k = int(corte * sr); f = int(0.015 * sr); a, b = x[:k].copy(), x[k:].copy()
     a[-f:] *= np.linspace(1, 0, f); b[:f] *= np.linspace(0, 1, f)
     sf.write(saida, np.concatenate([a, np.zeros(int(pausa * sr)), b]), sr); return saida
@@ -1078,7 +1194,8 @@ def main():
     n = int(round(T["dur"] * mm.FPS)); print(f"{base}.mp4 · {n} quadros · {(time.time() - t0) / n:.2f} s por quadro")
     mm.folha_quadros(base + ".mp4", base + " - folha.jpg", fps=3, colunas=10, larg_q=216)
     momentos = [(0.0, "1º quadro"), (T["tPulso"] + 0.3, "gancho"), (T["p"][1] + 0.6, "alerta"), (T["te"] + 0.85, "celular inteiro"),
-                (T["tKm"] + 0.2, "prova: Histórico"), (T["tToque"] + 0.12, "prova: Exportar"), (T["cta"] + 3.4, "CTA")]
+                (T["tTrocar"] + 0.4, "prova: o que trocar"), (T["tBalM"] + 0.5, "prova: chegando a hora"), (T["tKm"] + 0.2, "prova: Histórico"),
+                (T["tToque"] + 0.12, "prova: Exportar"), (T["tVale"] + 0.4, "vale mais"), (T["cta"] + 3.4, "CTA")]
     mm.folha_recortes([desenha(t) for t, _ in momentos], base + " - recortes.jpg", [r for _, r in momentos])
     print("folha e recortes salvos")
 
