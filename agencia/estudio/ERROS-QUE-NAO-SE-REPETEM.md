@@ -29,3 +29,12 @@ Regra do Léo (26/11): erro de design é inadmissível. O revisor aponta uma vez
 23. Capa escura em peça de tema claro: a capa segue o tema da peça (`capa_clara`).
 24. Mais de 2 cards de app num carrossel.
 25. Motor medindo o texto com uma fonte diferente da que renderiza (a fonte renderizada é a Poppins).
+26. Vídeo: legenda quebrada no automático partindo expressão ("nunca / mais"), deixando palavra sozinha ou mudando de tamanho entre blocos. Em vídeo, os blocos de legenda são definidos à mão, por expressão, todos no mesmo corpo; bloco longo vai para duas linhas, não encolhe.
+27. Vídeo: fala do roteiro sem texto na tela (gancho só desenhado, fala do CTA sem legenda) ou balão com texto que não está no roteiro. Toda fala tem que ser lida sem som; o código conta as palavras e trava se faltar.
+28. Vídeo: legenda junto com outro texto grande dizendo a mesma coisa (balão, manuscrito, letreiro). Um texto por vez: quando o balão é o texto, a legenda sai antes.
+29. Vídeo: anel, sublinhado, lápis, tarja ou faixa passando por cima do texto do print do app. O destaque nasce no tamanho final, por fora do texto, e a tela limpa fica pelo menos 1,5 s para ser lida.
+30. Vídeo: celular que nunca aparece inteiro, print solto sem moldura de aparelho, borrado ou cortado. O celular entra inteiro primeiro; o zoom vem depois.
+31. Vídeo: metade do quadro parada ou vazia por mais de 1,5 s (inclusive o CTA depois do toque). Conferir com `freezedetect` no quadro inteiro e nas metades.
+32. Vídeo: personagem com pele à mostra (mecânico de braço de fora). Capacete, viseira, máscara, luva e manga comprida.
+33. Vídeo: MP4 cortado por reinício ou queda no meio do render ("moov atom not found"). Depois de qualquer interrupção, conferir todos com `ffprobe` antes de revisar ou entregar. Não rodar mais de 3 renders ao mesmo tempo.
+34. Vídeo: legenda no topo (y 330) some no recorte 1:1 (y 420–1500). Legenda a partir de y 430 quando a peça também vai em 1:1.
