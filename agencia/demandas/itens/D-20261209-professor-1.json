@@ -29,8 +29,14 @@
       "quando": "2026-12-09T12:00:00-03:00",
       "quem": "trafego",
       "o_que": "entregou parcial e bloqueou (lider): leitura por anúncio em múltiplo de CPA_eq sem dado do privado; régua, cortes riscados e pergunta do VENCEDOR prontos"
+    },
+    {
+      "quando": "2026-12-10T08:55-03:00",
+      "quem": "master",
+      "o_que": "pergunta levada aos sócios no Bilhete de 10/12 como resolução 2026-12-046 (VENCEDOR só com 5+ vendas); segue bloqueada no líder até as duas assinaturas. A parte por anúncio (m e vendas desde a religação) continua com o Turing."
     }
   ],
   "bloqueio": "lider",
-  "pergunta": "Mudar o veredito automático 'VENCEDOR' do CRIATIVOS.md (privado) para exigir >= 5 vendas (abaixo disso vira 'pista')? Recomendação: SIM (com 2 vendas o CPA real pode ser ~8x pior que o visto)."
+  "pergunta": "Mudar o veredito automático 'VENCEDOR' do CRIATIVOS.md (privado) para exigir >= 5 vendas (abaixo disso vira 'pista')? Recomendação: SIM (com 2 vendas o CPA real pode ser ~8x pior que o visto).",
+  "atualizada_em": "2026-12-10T08:55-03:00"
 }

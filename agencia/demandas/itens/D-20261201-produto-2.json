@@ -5,7 +5,8 @@
  "copia": [
   "produto",
   "dados",
-  "mkt:publicador"
+  "mkt:publicador",
+  "master"
  ],
  "titulo": "Aplicar 2 consertos de poucas linhas nos workflows: pull --rebase antes do push (insights e publicar) e nova tentativa do media_publish quando o Instagram devolver 9007/2207027",
  "por_que": "Duas falhas reais em 8 dias (25/11 e 27/11) tiveram a mesma classe de causa: corrida de push e contêiner do Instagram ainda não pronto. Os dois consertos estão descritos em agencia/demandas/entregas/D-20261130-master-4.md; a publicação do carrossel é a vitrine do MinhaMoto e uma falha atrasa um post (43 min na de 27/11).",
@@ -19,7 +20,7 @@
   "arquivo": "agencia/demandas/entregas/D-20261201-produto-2.md",
   "resumo": "3 consertos aplicados no arquivo (pull --rebase em insights e publicar; retry de media_publish em 9007/2207027); falta commit e 1 run verde de cada."
  },
- "cobrancas": 1,
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-12-01T09:45:00-03:00",
@@ -35,7 +36,12 @@
    "quando": "2026-12-09T11:30-03:00",
    "quem": "master",
    "o_que": "aplicou os consertos sem commit; aguarda commit do coordenador e ids dos runs verdes"
+  },
+  {
+   "quando": "2026-12-10T08:50-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 44 h; cobrado Thomas Shelby"
   }
  ],
- "atualizada_em": "2026-12-09T11:30-03:00"
+ "atualizada_em": "2026-12-10T08:50-03:00"
 }

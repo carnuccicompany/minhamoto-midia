@@ -29,9 +29,14 @@
    "quando": "2026-12-09T11:30-03:00",
    "quem": "master",
    "o_que": "entregue: pergunta ao Léo gravada com bloqueio lider; Briefing não editado (carnucci-dados fechado)"
+  },
+  {
+   "quando": "2026-12-10T08:55-03:00",
+   "quem": "master",
+   "o_que": "registrada no Briefing (carnucci-dados) juntando à resolução 2026-11-005, ampliada para 1 a 3 estrelas sem bug nem pagamento + o 3★ da App Store hoje; prazo 11/12. Aguarda as duas assinaturas."
   }
  ],
  "bloqueio": "lider",
  "pergunta": "Você libera, de forma permanente, o robô responder 1–3★ sem bug nem pagamento com o texto do guia, e libera hoje o rascunho do 3★ da App Store? Recomendação: SIM (custo zero; risco: resposta pública errada, mitigado pelo guia).",
- "atualizada_em": "2026-12-09T11:30-03:00"
+ "atualizada_em": "2026-12-10T08:55-03:00"
 }

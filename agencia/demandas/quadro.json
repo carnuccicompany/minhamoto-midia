@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-09T10:40-03:00",
+ "atualizado": "2026-12-10T08:50-03:00",
  "resumo": {
-  "abertas": 11,
-  "atrasadas": 1,
+  "abertas": 12,
+  "atrasadas": 2,
   "entregues": 4,
   "aceitas": 138,
-  "bloqueadas_lider": 38
+  "bloqueadas_lider": 37
  },
  "demandas": [
   {
@@ -15,7 +15,8 @@
    "copia": [
     "produto",
     "dados",
-    "mkt:publicador"
+    "mkt:publicador",
+    "master"
    ],
    "titulo": "Aplicar 2 consertos de poucas linhas nos workflows: pull --rebase antes do push (insights e publicar) e nova tentativa do media_publish quando o Instagram devolver 9007/2207027",
    "por_que": "Duas falhas reais em 8 dias (25/11 e 27/11) tiveram a mesma classe de causa: corrida de push e contêiner do Instagram ainda não pronto. Os dois consertos estão descritos em agencia/demandas/entregas/D-20261130-master-4.md; a publicação do carrossel é a vitrine do MinhaMoto e uma falha atrasa um post (43 min na de 27/11).",
@@ -29,7 +30,7 @@
     "arquivo": "agencia/demandas/entregas/D-20261201-produto-2.md",
     "resumo": "3 consertos aplicados no arquivo (pull --rebase em insights e publicar; retry de media_publish em 9007/2207027); falta commit e 1 run verde de cada."
    },
-   "cobrancas": 1,
+   "cobrancas": 2,
    "historico": [
     {
      "quando": "2026-12-01T09:45:00-03:00",
@@ -45,12 +46,113 @@
      "quando": "2026-12-09T11:30-03:00",
      "quem": "master",
      "o_que": "aplicou os consertos sem commit; aguarda commit do coordenador e ids dos runs verdes"
+    },
+    {
+     "quando": "2026-12-10T08:50-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 44 h; cobrado Thomas Shelby"
     }
    ],
-   "atualizada_em": "2026-12-09T11:30-03:00",
+   "atualizada_em": "2026-12-10T08:50-03:00",
    "_atrasada": true,
    "_de_nome": "Tony Stark",
    "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261202-mercado-1",
+   "de": "mercado",
+   "para": "lojas:respostas-as-avaliacoes",
+   "copia": [
+    "lojas",
+    "cria"
+   ],
+   "titulo": "Guardar data, nota, versão e texto literal de TODA avaliação nova (sem nome) num banco de frases",
+   "por_que": "Na D-20261130-cria-3 achei 17 avaliações, mas 'respostas.json' perde a data de várias (ex.: 1e827411, a99845f6, 0a2d444d) e 'ultimas.json' só guarda a janela recente. Sem data e versão não dá pra provar frase de gancho nem ver se o 'não conecta' sumiu depois do conserto. Alimenta F-008 e o banco de trabalhos da aula JTBD de 30/11 (§7).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261202-mercado-1.md com a proposta (pode ser um campo a mais em dados/avaliacoes/respostas.json ou arquivo novo) e as 17 avaliações atuais preenchidas com loja, nota, data, versão e texto literal, sem nome de usuário. Se a API não traz a data, dizer qual.",
+   "prioridade": "P3",
+   "prazo": "2026-12-09T18:00:00-03:00",
+   "status": "devolvida",
+   "criada_em": "2026-12-02T10:10:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261202-mercado-1.md",
+    "resumo": "Proposta: banco-frases.json só de acréscimo, alimentado pela coleta antes de o id sair da janela de 7 dias do Play. As 17 avaliações com loja, nota, texto literal sem nome e data/versão/aparelho onde o repo guarda; 7 sem data e versão do Play só em 3: marcado 'vazio no repo'. Divergências de nota e id da avaliação de 18/11 sinalizadas."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-02T10:10:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-07T15:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "aceito, prazo 09/12 18h mantido. Banco de frases com loja, nota, data, versão e texto literal sem nome; onde a coleta não traz data ou versão (ex.: 1★ do Play sem versão) escrevo 'vazio na API', não preencho."
+    },
+    {
+     "quando": "2026-12-08T09:30-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-09T10:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "devolvida: Devolvida pelo Salvatore. Falta: (1) respostas.json tem 18 avaliações e a tabela tem 17: falta c27bc698 (Play, 1★, rascunho, 'Porque tudo tem que ter a...'); incluir com texto literal ou explicar a exclusão. (2) Lacunas citam ids que não estão na tabela: '74be' e '74be-be2a', '70cb-781d', '...7127-8c2e', '...726a-cc73'; o repo tem 7127, 70cb, 7074, 74fd. Conferir id a id contra respostas.json/ultimas.json e corrigir. (3) Contagem '7 de 17 sem data' não bate com a lista (tabela mostra 7 'vazio no repo', mas o texto lista 5 Play + 2 App Store com ids errados). (4) Nota divergente 4★ vs 5★ (7127) e id divergente: sem fonte guardada; mostrar a linha de ultimas.json (versão do git) que prova, ou marcar 'não verificado' e pedir conferência do Turing (fiscal de número). (5) 'Data de 30/11' do 0a2d444d e 'hipótese confirmada 3→2→1→0' sem fonte reproduzível: citar arquivo/commit. Depois de corrigir, reenviar."
+    },
+    {
+     "quando": "2026-12-10T08:50-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Ted Lasso"
+    }
+   ],
+   "atualizada_em": "2026-12-10T08:50-03:00",
+   "_atrasada": true,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Ted Lasso"
+  },
+  {
+   "id": "D-20261209-professor-2",
+   "de": "professor",
+   "para": "mkt",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Check de prova dos depoimentos da página dos Corretores e proposta de teste: 2–3 depoimentos reais na 1ª tela",
+   "por_que": "O gargalo do lucro diário é a página: só ~13% dos cliques iniciam checkout (carnucci-dados/desempenho/NOTAS.md 02/12); subir pra 20% corta ~35% do custo por venda. Os 10 prints de depoimento aparecem só depois do preço (carnucci-dados/metas/AUDITORIA-OFERTA-CORRETORES.md item 3), onde quase ninguém chega. Regra nova da aula infoprodutos/aulas/2026-12-09-prova-social-honesta-depoimentos-e-numeros-com-prova.md: depoimento só real, com autorização guardada, sem renda ou nº de vendas (Meta, resultados irreais) e sem citar item que o comprador do plano de R$ 27,90 não recebe (CDC art. 30; entrega definida em decisoes.md 08/12); número só com relatório (CDC arts. 36 e 38; '+1000 corretores' já vetado em D-20261207-master-3).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261209-professor-2.md com: (1) tabela dos depoimentos que a página mostra hoje (com print do dia, ou [LIDO dd/mm] se não abrir), cada um marcado ok / tirar / borrar, pelo check da aula §6 (autorização, renda, item fora do plano); (2) os 3 escolhidos pra 1ª tela (iniciante, uso no celular/atendimento, valor pelo preço) com o motivo; (3) pergunta sim/não ao Léo: 'subir esses 3 depoimentos pra logo abaixo da 1ª tela, sem mexer em mais nada, e ler clique → início de checkout em 14 dias e 100 compras pela UTMify?'; (4) sem nome nem dado de cliente no público (originais e autorizações só no privado). Nada vai ao ar sem o Léo; página só Léo ou Ana Paula editam.",
+   "prioridade": "P1",
+   "prazo": "2026-12-10T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-09T12:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261209-professor-2.md",
+    "resumo": "Entrega parcial: critério de check (ok/tirar/borrar), perfil dos 3 da 1ª tela, desenho do teste (clique→início de checkout ~13%, 14 dias e 100 compras) e pergunta sim/não. Página e prints originais não abriram nesta rodada (proxy; privado fechado), então a tabela dos 10 prints fica pendente, sem inventar."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-09T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 09/12)"
+    },
+    {
+     "quando": "2026-12-09T20:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "entrega parcial gravada; bloqueada pelo líder: página e prints não abriram nesta rodada, não invento depoimento"
+    },
+    {
+     "quando": "2026-12-10T08:55-03:00",
+     "quem": "master",
+     "o_que": "Shelby devolve sem levar aos sócios: pergunta ainda não está pronta (faltam a tabela dos depoimentos e os 3 escolhidos). Cardone fecha a tabela pela página pública de hoje (print ou [LIDO 10/12]) e, se a sessão tiver o carnucci-dados, pelos originais; com a tabela pronta, a pergunta vai no próximo Bilhete. Sem inventar depoimento."
+    }
+   ],
+   "pergunta": "Léo, posso te mandar a lista dos 10 depoimentos com marca ok/tirar/borrar (libere prints originais e autorizações do privado, ou o print da página de hoje) e, com os 3 melhores, você sobe esses 3 logo abaixo da 1ª tela, sem mexer em mais nada, lendo clique → início de checkout em 14 dias e 100 compras pela UTMify? Recomendação: SIM.",
+   "atualizada_em": "2026-12-10T08:55-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Grant Cardone"
   },
   {
    "id": "D-20261123-mkt-1",
@@ -994,51 +1096,19 @@
      "quando": "2026-12-09T12:00:00-03:00",
      "quem": "trafego",
      "o_que": "entregou parcial e bloqueou (lider): leitura por anúncio em múltiplo de CPA_eq sem dado do privado; régua, cortes riscados e pergunta do VENCEDOR prontos"
+    },
+    {
+     "quando": "2026-12-10T08:55-03:00",
+     "quem": "master",
+     "o_que": "pergunta levada aos sócios no Bilhete de 10/12 como resolução 2026-12-046 (VENCEDOR só com 5+ vendas); segue bloqueada no líder até as duas assinaturas. A parte por anúncio (m e vendas desde a religação) continua com o Turing."
     }
    ],
    "bloqueio": "lider",
    "pergunta": "Mudar o veredito automático 'VENCEDOR' do CRIATIVOS.md (privado) para exigir >= 5 vendas (abaixo disso vira 'pista')? Recomendação: SIM (com 2 vendas o CPA real pode ser ~8x pior que o visto).",
+   "atualizada_em": "2026-12-10T08:55-03:00",
    "_atrasada": false,
    "_de_nome": "professor",
    "_para_nome": "Pablo Escobar"
-  },
-  {
-   "id": "D-20261209-professor-2",
-   "de": "professor",
-   "para": "mkt",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Check de prova dos depoimentos da página dos Corretores e proposta de teste: 2–3 depoimentos reais na 1ª tela",
-   "por_que": "O gargalo do lucro diário é a página: só ~13% dos cliques iniciam checkout (carnucci-dados/desempenho/NOTAS.md 02/12); subir pra 20% corta ~35% do custo por venda. Os 10 prints de depoimento aparecem só depois do preço (carnucci-dados/metas/AUDITORIA-OFERTA-CORRETORES.md item 3), onde quase ninguém chega. Regra nova da aula infoprodutos/aulas/2026-12-09-prova-social-honesta-depoimentos-e-numeros-com-prova.md: depoimento só real, com autorização guardada, sem renda ou nº de vendas (Meta, resultados irreais) e sem citar item que o comprador do plano de R$ 27,90 não recebe (CDC art. 30; entrega definida em decisoes.md 08/12); número só com relatório (CDC arts. 36 e 38; '+1000 corretores' já vetado em D-20261207-master-3).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261209-professor-2.md com: (1) tabela dos depoimentos que a página mostra hoje (com print do dia, ou [LIDO dd/mm] se não abrir), cada um marcado ok / tirar / borrar, pelo check da aula §6 (autorização, renda, item fora do plano); (2) os 3 escolhidos pra 1ª tela (iniciante, uso no celular/atendimento, valor pelo preço) com o motivo; (3) pergunta sim/não ao Léo: 'subir esses 3 depoimentos pra logo abaixo da 1ª tela, sem mexer em mais nada, e ler clique → início de checkout em 14 dias e 100 compras pela UTMify?'; (4) sem nome nem dado de cliente no público (originais e autorizações só no privado). Nada vai ao ar sem o Léo; página só Léo ou Ana Paula editam.",
-   "prioridade": "P1",
-   "prazo": "2026-12-10T18:00:00-03:00",
-   "status": "bloqueada",
-   "criada_em": "2026-12-09T12:00:00-03:00",
-   "fio": null,
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261209-professor-2.md",
-    "resumo": "Entrega parcial: critério de check (ok/tirar/borrar), perfil dos 3 da 1ª tela, desenho do teste (clique→início de checkout ~13%, 14 dias e 100 compras) e pergunta sim/não. Página e prints originais não abriram nesta rodada (proxy; privado fechado), então a tabela dos 10 prints fica pendente, sem inventar."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-09T12:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 09/12)"
-    },
-    {
-     "quando": "2026-12-09T20:00:00-03:00",
-     "quem": "mkt",
-     "o_que": "entrega parcial gravada; bloqueada pelo líder: página e prints não abriram nesta rodada, não invento depoimento"
-    }
-   ],
-   "bloqueio": "lider",
-   "pergunta": "Léo, posso te mandar a lista dos 10 depoimentos com marca ok/tirar/borrar (libere prints originais e autorizações do privado, ou o print da página de hoje) e, com os 3 melhores, você sobe esses 3 logo abaixo da 1ª tela, sem mexer em mais nada, lendo clique → início de checkout em 14 dias e 100 compras pela UTMify? Recomendação: SIM.",
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Grant Cardone"
   },
   {
    "de": "professor",
@@ -1146,54 +1216,6 @@
    "_atrasada": false,
    "_de_nome": "professor",
    "_para_nome": "Salvatore Greco"
-  },
-  {
-   "id": "D-20261202-mercado-1",
-   "de": "mercado",
-   "para": "lojas:respostas-as-avaliacoes",
-   "copia": [
-    "lojas",
-    "cria"
-   ],
-   "titulo": "Guardar data, nota, versão e texto literal de TODA avaliação nova (sem nome) num banco de frases",
-   "por_que": "Na D-20261130-cria-3 achei 17 avaliações, mas 'respostas.json' perde a data de várias (ex.: 1e827411, a99845f6, 0a2d444d) e 'ultimas.json' só guarda a janela recente. Sem data e versão não dá pra provar frase de gancho nem ver se o 'não conecta' sumiu depois do conserto. Alimenta F-008 e o banco de trabalhos da aula JTBD de 30/11 (§7).",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261202-mercado-1.md com a proposta (pode ser um campo a mais em dados/avaliacoes/respostas.json ou arquivo novo) e as 17 avaliações atuais preenchidas com loja, nota, data, versão e texto literal, sem nome de usuário. Se a API não traz a data, dizer qual.",
-   "prioridade": "P3",
-   "prazo": "2026-12-09T18:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-02T10:10:00-03:00",
-   "fio": "F-008",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261202-mercado-1.md",
-    "resumo": "Proposta: banco-frases.json só de acréscimo, alimentado pela coleta antes de o id sair da janela de 7 dias do Play. As 17 avaliações com loja, nota, texto literal sem nome e data/versão/aparelho onde o repo guarda; 7 sem data e versão do Play só em 3: marcado 'vazio no repo'. Divergências de nota e id da avaliação de 18/11 sinalizadas."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-02T10:10:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-12-07T15:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "aceito, prazo 09/12 18h mantido. Banco de frases com loja, nota, data, versão e texto literal sem nome; onde a coleta não traz data ou versão (ex.: 1★ do Play sem versão) escrevo 'vazio na API', não preencho."
-    },
-    {
-     "quando": "2026-12-08T09:30-03:00",
-     "quem": "lojas:respostas-as-avaliacoes",
-     "o_que": "entregou"
-    },
-    {
-     "quando": "2026-12-09T10:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "devolvida: Devolvida pelo Salvatore. Falta: (1) respostas.json tem 18 avaliações e a tabela tem 17: falta c27bc698 (Play, 1★, rascunho, 'Porque tudo tem que ter a...'); incluir com texto literal ou explicar a exclusão. (2) Lacunas citam ids que não estão na tabela: '74be' e '74be-be2a', '70cb-781d', '...7127-8c2e', '...726a-cc73'; o repo tem 7127, 70cb, 7074, 74fd. Conferir id a id contra respostas.json/ultimas.json e corrigir. (3) Contagem '7 de 17 sem data' não bate com a lista (tabela mostra 7 'vazio no repo', mas o texto lista 5 Play + 2 App Store com ids errados). (4) Nota divergente 4★ vs 5★ (7127) e id divergente: sem fonte guardada; mostrar a linha de ultimas.json (versão do git) que prova, ou marcar 'não verificado' e pedir conferência do Turing (fiscal de número). (5) 'Data de 30/11' do 0a2d444d e 'hipótese confirmada 3→2→1→0' sem fonte reproduzível: citar arquivo/commit. Depois de corrigir, reenviar."
-    }
-   ],
-   "atualizada_em": "2026-12-09T10:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Ted Lasso"
   },
   {
    "id": "D-20261203-mercado-3",
@@ -9631,11 +9653,16 @@
      "quando": "2026-12-09T11:30-03:00",
      "quem": "master",
      "o_que": "entregue: pergunta ao Léo gravada com bloqueio lider; Briefing não editado (carnucci-dados fechado)"
+    },
+    {
+     "quando": "2026-12-10T08:55-03:00",
+     "quem": "master",
+     "o_que": "registrada no Briefing (carnucci-dados) juntando à resolução 2026-11-005, ampliada para 1 a 3 estrelas sem bug nem pagamento + o 3★ da App Store hoje; prazo 11/12. Aguarda as duas assinaturas."
     }
    ],
    "bloqueio": "lider",
    "pergunta": "Você libera, de forma permanente, o robô responder 1–3★ sem bug nem pagamento com o texto do guia, e libera hoje o rascunho do 3★ da App Store? Recomendação: SIM (custo zero; risco: resposta pública errada, mitigado pelo guia).",
-   "atualizada_em": "2026-12-09T11:30-03:00",
+   "atualizada_em": "2026-12-10T08:55-03:00",
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Thomas Shelby"

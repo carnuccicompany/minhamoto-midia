@@ -23,7 +23,7 @@
 - **Formato:** 9:16 (1080×1920). Tudo o que importa fica entre y 300 e 1500 e x 90 e 990, inclusive a legenda. Nos vencedores do Davi a legenda fica no topo, e isso é cortado no feed: aqui não. Entregue com a folha dos 3 recortes.
 - **Telas:** as do app mais atual (confira o GitHub antes; `telas-app/v1.0.2/` está em dia em 08/12). Moto simulada: Honda CG 160 Titan 2022.
 - **Final de todos:** logo do MinhaMoto + "Baixe agora o MinhaMoto na App Store e no Google Play" + selos das lojas mais embaixo e separados.
-- **[OFERTA] LIBERADA (Léo 09/12):** no final de todos entra "7 dias grátis" em destaque, com "Depois, apenas R$19,90 por mês pra deixar sua moto sempre em dia" embaixo, no mesmo molde dos vencedores do Davi. Nos ganchos e no corpo, não.
+- **[OFERTA] LIBERADA (Léo 09/12):** no final de todos entra "7 dias grátis" em destaque, com "Depois, apenas R$ 19,90" embaixo, no mesmo molde dos vencedores do Davi, **sem "por mês"** (~~"Depois, apenas R$19,90 por mês pra deixar sua moto sempre em dia"~~, regra do Léo de 08/12 no DESIGN-MINHAMOTO.md; alinhado pelo Shelby em 10/12). Nos ganchos e no corpo, não.
 - **Duração:** 25 a 35 s.
 - **Linguagem:** português com "você". Sem rosto real, sem marca ou placa legível.
 - **Estilo 2 (3D low-poly):** use os mesmos bonecos e a mesma moto do Davi. Pergunte ao Léo ou ao Davi onde estão os arquivos do projeto (Blender ou outro) antes de começar. Se não houver, avise antes de recriar.

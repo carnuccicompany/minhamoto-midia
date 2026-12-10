@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261209-professor-2.md com: (1) tabela dos depoimentos que a página mostra hoje (com print do dia, ou [LIDO dd/mm] se não abrir), cada um marcado ok / tirar / borrar, pelo check da aula §6 (autorização, renda, item fora do plano); (2) os 3 escolhidos pra 1ª tela (iniciante, uso no celular/atendimento, valor pelo preço) com o motivo; (3) pergunta sim/não ao Léo: 'subir esses 3 depoimentos pra logo abaixo da 1ª tela, sem mexer em mais nada, e ler clique → início de checkout em 14 dias e 100 compras pela UTMify?'; (4) sem nome nem dado de cliente no público (originais e autorizações só no privado). Nada vai ao ar sem o Léo; página só Léo ou Ana Paula editam.",
   "prioridade": "P1",
   "prazo": "2026-12-10T18:00:00-03:00",
-  "status": "bloqueada",
+  "status": "aberta",
   "criada_em": "2026-12-09T12:00:00-03:00",
   "fio": null,
   "entrega": {
@@ -28,8 +28,13 @@
       "quando": "2026-12-09T20:00:00-03:00",
       "quem": "mkt",
       "o_que": "entrega parcial gravada; bloqueada pelo líder: página e prints não abriram nesta rodada, não invento depoimento"
+    },
+    {
+      "quando": "2026-12-10T08:55-03:00",
+      "quem": "master",
+      "o_que": "Shelby devolve sem levar aos sócios: pergunta ainda não está pronta (faltam a tabela dos depoimentos e os 3 escolhidos). Cardone fecha a tabela pela página pública de hoje (print ou [LIDO 10/12]) e, se a sessão tiver o carnucci-dados, pelos originais; com a tabela pronta, a pergunta vai no próximo Bilhete. Sem inventar depoimento."
     }
   ],
-  "bloqueio": "lider",
-  "pergunta": "Léo, posso te mandar a lista dos 10 depoimentos com marca ok/tirar/borrar (libere prints originais e autorizações do privado, ou o print da página de hoje) e, com os 3 melhores, você sobe esses 3 logo abaixo da 1ª tela, sem mexer em mais nada, lendo clique → início de checkout em 14 dias e 100 compras pela UTMify? Recomendação: SIM."
+  "pergunta": "Léo, posso te mandar a lista dos 10 depoimentos com marca ok/tirar/borrar (libere prints originais e autorizações do privado, ou o print da página de hoje) e, com os 3 melhores, você sobe esses 3 logo abaixo da 1ª tela, sem mexer em mais nada, lendo clique → início de checkout em 14 dias e 100 compras pela UTMify? Recomendação: SIM.",
+  "atualizada_em": "2026-12-10T08:55-03:00"
 }
