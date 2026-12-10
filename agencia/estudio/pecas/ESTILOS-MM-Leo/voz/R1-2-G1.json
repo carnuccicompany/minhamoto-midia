@@ -80,7 +80,7 @@
   },
   {
    "w": "Você",
-   "t0": 3.4,
+   "t0": 3.44,
    "t1": 3.66,
    "fala": 0
   },
@@ -159,19 +159,19 @@
   {
    "w": "Ligar",
    "t0": 7.3,
-   "t1": 7.56,
+   "t1": 7.54,
    "fala": 1
   },
   {
    "w": "pro",
-   "t0": 7.56,
+   "t0": 7.54,
    "t1": 7.7,
    "fala": 1
   },
   {
    "w": "cunhado?",
    "t0": 7.7,
-   "t1": 8.12,
+   "t1": 8.1,
    "fala": 1
   },
   {
@@ -195,12 +195,12 @@
   {
    "w": "pode",
    "t0": 9.54,
-   "t1": 9.76,
+   "t1": 9.78,
    "fala": 2
   },
   {
    "w": "transformar",
-   "t0": 9.76,
+   "t0": 9.78,
    "t1": 10.42,
    "fala": 2
   },
@@ -231,12 +231,12 @@
   {
    "w": "conserta-motor.",
    "t0": 11.62,
-   "t1": 12.98,
+   "t1": 12.96,
    "fala": 2
   },
   {
    "w": "Com",
-   "t0": 12.98,
+   "t0": 12.96,
    "t1": 13.16,
    "fala": 3
   },
@@ -447,12 +447,12 @@
   {
    "w": "você",
    "t0": 23.02,
-   "t1": 23.26,
+   "t1": 23.24,
    "fala": 4
   },
   {
    "w": "evitar",
-   "t0": 23.26,
+   "t0": 23.24,
    "t1": 23.6,
    "fala": 4
   },
@@ -500,7 +500,7 @@
   },
   {
    "w": "Explicado",
-   "t0": 26.72,
+   "t0": 26.7,
    "t1": 27.28,
    "fala": 5
   },
@@ -513,12 +513,12 @@
   {
    "w": "jeito",
    "t0": 27.42,
-   "t1": 27.72,
+   "t1": 27.74,
    "fala": 5
   },
   {
    "w": "que",
-   "t0": 27.72,
+   "t0": 27.74,
    "t1": 27.94,
    "fala": 5
   },
@@ -537,49 +537,73 @@
   {
    "w": "Baixe",
    "t0": 28.9,
-   "t1": 29.18,
+   "t1": 29.16,
    "fala": 6
   },
   {
    "w": "agora",
-   "t0": 29.18,
-   "t1": 29.48,
+   "t0": 29.16,
+   "t1": 29.46,
    "fala": 6
   },
   {
    "w": "e",
-   "t0": 29.48,
-   "t1": 29.76,
-   "fala": 6
-  },
-  {
-   "w": "nunca",
-   "t0": 29.76,
-   "t1": 30.08,
-   "fala": 6
-  },
-  {
-   "w": "mais",
-   "t0": 30.08,
-   "t1": 30.48,
+   "t0": 29.46,
+   "t1": 29.7,
    "fala": 6
   },
   {
    "w": "fique",
-   "t0": 30.48,
-   "t1": 30.66,
+   "t0": 29.7,
+   "t1": 29.9,
    "fala": 6
   },
   {
-   "w": "na",
-   "t0": 30.66,
-   "t1": 30.82,
+   "w": "por",
+   "t0": 29.9,
+   "t1": 30.08,
    "fala": 6
   },
   {
-   "w": "dúvida.",
-   "t0": 30.82,
-   "t1": 31.16,
+   "w": "dentro",
+   "t0": 30.08,
+   "t1": 30.32,
+   "fala": 6
+  },
+  {
+   "w": "de",
+   "t0": 30.32,
+   "t1": 30.52,
+   "fala": 6
+  },
+  {
+   "w": "tudo",
+   "t0": 30.52,
+   "t1": 30.88,
+   "fala": 6
+  },
+  {
+   "w": "sobre",
+   "t0": 30.88,
+   "t1": 31.2,
+   "fala": 6
+  },
+  {
+   "w": "a",
+   "t0": 31.2,
+   "t1": 31.3,
+   "fala": 6
+  },
+  {
+   "w": "sua",
+   "t0": 31.3,
+   "t1": 31.42,
+   "fala": 6
+  },
+  {
+   "w": "moto.",
+   "t0": 31.42,
+   "t1": 31.74,
    "fala": 6
   }
  ],
@@ -592,16 +616,16 @@
   {
    "texto": "Parar no meio da avenida? Seguir e torcer? Ligar pro cunhado?",
    "t0": 4.76,
-   "t1": 8.12
+   "t1": 8.1
   },
   {
    "texto": "Errar essa decisão pode transformar uma luz acesa em conserta-motor.",
    "t0": 8.52,
-   "t1": 12.98
+   "t1": 12.96
   },
   {
    "texto": "Com o MinhaMoto, você abre o app e em segundos sabe o que a luz significa e o que fazer agora.",
-   "t0": 12.98,
+   "t0": 12.96,
    "t1": 18.16
   },
   {
@@ -615,12 +639,12 @@
    "t1": 28.6
   },
   {
-   "texto": "Baixe agora e nunca mais fique na dúvida.",
+   "texto": "Baixe agora e fique por dentro de tudo sobre a sua moto.",
    "t0": 28.9,
-   "t1": 31.16
+   "t1": 31.74
   }
  ],
- "dur": 31.399,
+ "dur": 31.951,
  "voz": "Gabriel - Shorts & Reels",
  "modelo": "eleven_v4",
  "alinhamento": "whisper"

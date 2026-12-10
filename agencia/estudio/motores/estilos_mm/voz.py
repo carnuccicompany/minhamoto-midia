@@ -32,7 +32,7 @@ ROTEIROS = {
                    "Com o MinhaMoto, você abre o app e em segundos sabe o que a luz significa e o que fazer agora.",
                    "E mais: ele te mostra a hora de cada troca, lubrificação e revisão, pra você evitar que isso aconteça.",
                    "Sem achismo. Sem pânico. Explicado do jeito que você entende."],
-            cta="Baixe agora e nunca mais fique na dúvida."),
+            cta="Baixe agora e fique por dentro de tudo sobre a sua moto."),
     5: dict(nome="Quiz do km", estilo="programa de auditório",
             G1="Valendo! Se você acertar essa, você entende de moto.",
             G2="Tem 3 segundos. Sua moto depende disso.",
