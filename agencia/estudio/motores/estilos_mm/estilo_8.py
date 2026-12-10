@@ -180,10 +180,10 @@ MACRO_W, MACRO_TOPO = 900, 522                # macro do APARELHO: moldura intei
 R_CART = 265                                  # carteirinha rolada: o cartão sobe pra baixo do cabeçalho do app e fica todo na área
 GIROS = ((T12, 1), (T18, -1), (T22, 1))       # troca de tela com giro 3D, de quina exatamente na batida
 # anel de destaque (desenhado por fora, em px da página da carteirinha): o trecho que cada palavra nomeia
-ANEIS = ((T4, T6, (86, 758, 548, 864), 40),       # "Minha Titan" (apelido)
-         (T6, T8, (597, 961, 1079, 1179), 52),    # Placa BRA2E19
-         (T8, T10, (98, 961, 584, 1179), 52),     # km atual 29.800 km
-         (T10, T12, (40, 630, 1138, 1631), 78))   # Situação: a carteirinha inteira (sem anel nem zoom no item vencido)
+ANEIS = ((T4, T6, "seta", (545, 804, 690)),            # "Minha Titan" (apelido): seta ao lado, longe de qualquer texto
+         (T6, T8, "anel", (597, 961, 1079, 1179)),     # Placa BRA2E19 (o anel acompanha a borda do campo)
+         (T8, T10, "anel", (98, 961, 584, 1179)),      # km atual 29.800 km
+         (T10, T12, "seta", (406, 1527, 551)))         # só a linha "Situação geral" (nada no item vencido)
 
 def _chaves(t, pontos, d=0.7):
     """Valor que muda em cada batida (transição suave de d segundos começando na batida)."""
@@ -213,12 +213,6 @@ def estado(t, g):
         + (-12 * mm.prog(t, T12 + 0.45, T18 - T12 - 0.45) if T12 <= t < T18 else 0) + (12 * mm.prog(t, T18 + 0.45, T22 - T18 - 0.45) if t >= T18 else 0) \
         + 1.6 * math.sin(1.7 * t)
     ang = mm.lerp(ang, ang_m, mm.ease_io(mm.prog(t, T4 - 0.35, 0.7)))
-    # --- fecho (b22): volta pra carteirinha, aparelho inteiro assentando de frente na superfície e girando devagar ---
-    kf = mm.ease_io(mm.prog(t, T22 - 0.30, 0.75))
-    if kf > 0:
-        wf = FECHO_W * (0.90 + 0.10 * mm.mola(mm.prog(t, T22, 0.9))) * (1 + 0.035 * mm.prog(t, T22 + 0.8, T_CTA - T22 - 0.8))
-        wd = wd * (wf / wd) ** kf; topo = mm.lerp(topo, HERO_PISO - wf * RAZ, kf); fy = mm.lerp(fy, 1.0, kf)
-        ang = mm.lerp(ang, 11 * math.sin(2 * math.pi * (t - T22 - 0.45) / 4.4), mm.ease_io(mm.prog(t, T22, 0.45)))
     e = _st(wd, (0.5, fy), 540, topo + fy * wd * RAZ)      # pivô desce do topo pra base: em pé na superfície quando está inteiro
     for tb, s in GIROS:
         if tb - 0.30 <= t < tb: ang = ang * (1 - mm.prog(t, tb - 0.30, 0.3)) + s * 90 * mm.prog(t, tb - 0.30, 0.30) ** 2
@@ -229,33 +223,162 @@ def estado(t, g):
     elif t < T18:
         p = mm.prog(t, T12 + 0.30, T18 - T12 - 0.55); nome, rolar = "06-historico", 1 + int(round(2260 * (0.55 * mm.ease_io(p) + 0.45 * p)))
     elif t < T22: nome, rolar = "03-manutencao", 330 + int(round(790 * mm.ease_io(mm.prog(t, T20 - 0.05, 1.15))))
-    else: nome, rolar = "14-carteirinha", 1
-    alpha = 1.0
-    if t >= T_CTA:                                                    # sai enquanto o CTA entra (sem quadro vazio)
-        q = mm.prog(t, T_CTA, 0.32); alpha = 1 - q; e["cy"] += 320 * q * q; e["Wd"] *= 1 - 0.1 * q
+    else: nome, rolar = "03-manutencao", 1120
+    alpha = 1.0 if t < T22 else 0.0                                   # no fecho o celular sai de quina (a cena é da moto, sem print)
     # brilho especular: uma varrida em cada compasso (mais forte nas batidas do fecho)
-    esp = 1.0 + 0.7 * sum(math.exp(-((t - tb - 0.35) / 0.5) ** 2) for tb in (T24, T26, T28))
+    esp = 1.0
     e.update(nome=nome, rolar=rolar, ang=ang, lit=lit if t < 2.5 else 1.0, alpha=alpha, fase=0.4 if g == "G1" else 2.2, esp=esp)
     return e
 
 @functools.lru_cache(maxsize=8)
-def _anel(caixa, raio):
-    """Anel fino em limão, no tamanho do aparelho (mip 960), desenhado em 2x. Fica por fora do print, não muda a tela."""
+def _marca(tipo, geo):
+    """Destaque fino em limão, no tamanho do aparelho (mip 960), desenhado em 2x, já no tamanho final. Fica por fora do print."""
     L = 960; borda, tw, th, hh = _geo(L); k = tw / mm.TELA_W; S = 2
-    x0, y0, x1, y1 = [v * k for v in caixa]; y0 -= R_CART * k; y1 -= R_CART * k
-    m = Image.new("L", ((L + 2 * PAD) * S, (hh + 2 * PAD) * S), 0)
-    ImageDraw.Draw(m).rounded_rectangle(((PAD + borda + x0) * S, (PAD + borda + y0) * S, (PAD + borda + x1) * S, (PAD + borda + y1) * S), int(raio * k * S), outline=255, width=5 * S)
+    m = Image.new("L", ((L + 2 * PAD) * S, (hh + 2 * PAD) * S), 0); d = ImageDraw.Draw(m)
+    X = lambda x: (PAD + borda + x * k) * S; Y = lambda y: (PAD + borda + (y - R_CART) * k) * S
+    if tipo == "anel":
+        d.rounded_rectangle((X(geo[0]), Y(geo[1]), X(geo[2]), Y(geo[3])), int(52 * k * S), outline=255, width=5 * S)
+    else:                                                  # seta apontando pra esquerda, pro texto
+        x0, y, x1 = geo; e = 6 * S; c = 30 * k * S
+        d.line((X(x0), Y(y), X(x1), Y(y)), fill=255, width=e)
+        d.line((X(x0) + c, Y(y) - c, X(x0), Y(y), X(x0) + c, Y(y) + c), fill=255, width=e, joint="curve")
+        for px, py in ((X(x1), Y(y)), (X(x0), Y(y)), (X(x0) + c, Y(y) - c), (X(x0) + c, Y(y) + c)):
+            d.ellipse((px - e / 2, py - e / 2, px + e / 2, py + e / 2), fill=255)
     m = m.resize((L + 2 * PAD, hh + 2 * PAD), Image.LANCZOS)
-    return ImageChops.lighter(m, m.filter(ImageFilter.GaussianBlur(7)).point(lambda v: int(v * 0.55)))
+    return ImageChops.lighter(m, m.filter(ImageFilter.GaussianBlur(7)).point(lambda v: int(v * 0.5)))
 
 def aneis(img, t, leva, pos, alpha):
     if leva is None: return
-    for t0, t1, caixa, raio in ANEIS:
+    for t0, t1, tipo, geo in ANEIS:
         if not (t0 <= t < t1): continue
         a = mm.ease(mm.prog(t, t0 + 0.26, 0.28)) * (1 - mm.prog(t, t1 - 0.14, 0.14)) * alpha
         if a <= 0.01: continue
-        m = leva(_anel(caixa, raio)); lay = Image.new("RGBA", m.size, mm.LIMAO + (0,)); lay.putalpha(m.point(lambda v: int(v * a)))
+        m = leva(_marca(tipo, geo)); lay = Image.new("RGBA", m.size, mm.LIMAO + (0,)); lay.putalpha(m.point(lambda v: int(v * a)))
         mm.cola(img, lay, pos[0], pos[1])
+
+# ---------- fecho: a moto em silhueta no estúdio (feita do zero; sem tela do app, sem marca, sem placa) ----------
+MOTO_L = 1000
+@functools.lru_cache(maxsize=1)
+def _moto():
+    """Moto de trabalho (naked 160) de perfil. Unidades lógicas 800x460 (as rodas tocam o chão em y 458), desenhada em 3x."""
+    S = 3 * MOTO_L / 800; Wc, Hc = int(800 * S), int(460 * S)
+    corpo = Image.new("L", (Wc, Hc), 0); d = ImageDraw.Draw(corpo)
+    P = lambda pts: [(x * S, y * S) for x, y in pts]
+    def lin(dr, pts, esp, fill=255):
+        dr.line(P(pts), fill=fill, width=int(esp * S), joint="curve")
+        for x, y in (pts[0], pts[-1]): dr.ellipse(((x - esp / 2) * S, (y - esp / 2) * S, (x + esp / 2) * S, (y + esp / 2) * S), fill=fill)
+    def circ(dr, cx, cy, r, fill=255, esp=None):
+        b = ((cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S)
+        if esp: dr.ellipse(b, outline=fill, width=int(esp * S))
+        else: dr.ellipse(b, fill=fill)
+    RT, RD, R = (172, 372), (628, 372), 86
+    # carenagens e mecânica (depois arredondadas de uma vez)
+    lin(d, [RD, (566, 208)], 15); lin(d, [(566, 208), (552, 172)], 20)                         # garfo e mesa
+    d.polygon(P([(552, 150), (588, 146), (616, 172), (606, 206), (580, 216), (556, 208)]), fill=255)   # farol
+    d.polygon(P([(546, 130), (576, 124), (590, 148), (554, 152)]), fill=255)                   # painel
+    lin(d, [(552, 150), (528, 132), (500, 128)], 9); lin(d, [(500, 128), (482, 129)], 13)      # guidão e manopla
+    lin(d, [(522, 132), (508, 98)], 5); d.ellipse(P([(486, 80), (526, 104)]), fill=255)        # retrovisor
+    d.polygon(P([(350, 218), (368, 190), (414, 166), (484, 160), (530, 174), (550, 204), (532, 232), (470, 246), (368, 246)]), fill=255)  # tanque
+    d.polygon(P([(204, 214), (252, 204), (300, 214), (350, 214), (376, 244), (300, 252), (216, 246)]), fill=255)   # banco
+    d.polygon(P([(84, 166), (112, 176), (160, 190), (214, 208), (224, 246), (176, 238), (128, 214), (98, 190)]), fill=255)   # rabeta
+    lin(d, [(146, 188), (196, 194), (238, 200)], 5)                                            # alça do garupa
+    d.polygon(P([(300, 250), (378, 246), (372, 300), (318, 304)]), fill=255)                   # tampa lateral
+    lin(d, [(540, 210), (492, 330), (470, 384)], 11); lin(d, [(372, 246), (340, 330)], 11)     # quadro
+    d.polygon(P([(356, 300), (392, 262), (452, 250), (488, 268), (496, 330), (478, 384), (366, 390), (340, 352)]), fill=255)   # motor
+    lin(d, [(470, 300), (500, 350), (478, 396), (400, 404), (330, 398)], 12)                   # curva do escapamento
+    d.polygon(P([(332, 386), (340, 410), (210, 392), (122, 352), (116, 326), (204, 356)]), fill=255)   # ponteira
+    lin(d, [(352, 362), RT], 13); lin(d, [(262, 250), (214, 338)], 10)                         # balança e amortecedor
+    lin(d, [(106, 212), (74, 258)], 8)                                                         # suporte traseiro
+    lin(d, [(380, 392), (404, 398)], 8)                                                        # pedaleira
+    r = int(2.2 * S) | 1
+    corpo = corpo.filter(ImageFilter.GaussianBlur(r)).point(lambda v: 255 if v > 118 else 0).filter(ImageFilter.GaussianBlur(S / 3))
+    d = ImageDraw.Draw(corpo)
+    for cx, cy in (RT, RD):                                                                    # rodas de liga, nítidas
+        circ(d, cx, cy, R, esp=24); circ(d, cx, cy, R - 30, esp=5); circ(d, cx, cy, 15)
+        for i in range(5):
+            a = math.radians(i * 72 + (12 if cx < 400 else 40))
+            lin(d, [(cx + 12 * math.cos(a), cy + 12 * math.sin(a)), (cx + (R - 30) * math.cos(a), cy + (R - 30) * math.sin(a))], 7)
+    circ(d, RD[0], RD[1], 36, esp=5); circ(d, RT[0], RT[1], 30, esp=5)                         # disco e coroa
+    d.arc(((RD[0] - 98) * S, (RD[1] - 98) * S, (RD[0] + 98) * S, (RD[1] + 98) * S), 215, 318, fill=255, width=int(11 * S))   # paralamas
+    d.arc(((RT[0] - 100) * S, (RT[1] - 100) * S, (RT[0] + 100) * S, (RT[1] + 100) * S), 198, 262, fill=255, width=int(9 * S))
+    det = Image.new("L", (Wc, Hc), 0); dd = ImageDraw.Draw(det)                               # vincos (leem na luz)
+    lin(dd, [(372, 246), (470, 246), (530, 232)], 3); lin(dd, [(216, 246), (300, 252), (376, 244)], 3); lin(dd, [(420, 172), (486, 168)], 3)
+    for i in range(5): lin(dd, [(398 + i * 11, 260 + i * 2), (452 + i * 8, 252 + i * 3)], 2)
+    circ(dd, 410, 350, 26, esp=3); lin(dd, [(204, 356), (318, 392)], 3)
+    f = (MOTO_L, int(460 * MOTO_L / 800))
+    a = corpo.resize(f, Image.LANCZOS); dt = ImageChops.multiply(det, corpo).resize(f, Image.LANCZOS)
+    def contraluz(dx, dy):                                 # filete de luz na borda virada pra luz
+        return ImageChops.subtract(a, ImageChops.offset(a, dx, dy)).filter(ImageFilter.GaussianBlur(1.1))
+    return a, dt, contraluz(4, 3), contraluz(-4, 3), contraluz(0, 5)
+FAROL = (602 / 800, 180 / 460)                             # posição do farol na camada
+
+@functools.lru_cache(maxsize=1)
+def _selo():
+    """Selo discreto em limão (roseta com visto), desenhado em 3x."""
+    n, S = 132, 3; lay = Image.new("RGBA", (n * S, n * S), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); c = n * S / 2
+    pts = []
+    for i in range(240):
+        a = 2 * math.pi * i / 240; r = (50 + 4.2 * math.cos(12 * a)) * S; pts.append((c + r * math.cos(a), c + r * math.sin(a)))
+    d.polygon(pts, fill=(198, 255, 0, 34)); d.line(pts + pts[:2], fill=mm.LIMAO + (255,), width=int(3.4 * S), joint="curve")
+    d.line([(c - 20 * S, c + 1 * S), (c - 6 * S, c + 15 * S), (c + 22 * S, c - 15 * S)], fill=mm.LIMAO + (255,), width=int(7 * S), joint="curve")
+    for x, y in ((c - 20 * S, c + 1 * S), (c + 22 * S, c - 15 * S)): d.ellipse((x - 3.5 * S, y - 3.5 * S, x + 3.5 * S, y + 3.5 * S), fill=mm.LIMAO + (255,))
+    return lay.resize((n, n), Image.LANCZOS)
+
+_PO = np.random.default_rng(21).uniform(0, 1, (46, 5))   # poeira na luz: x, y, tamanho, velocidade, fase
+CHAO_M = 1212
+def geo_moto(t):
+    """Câmera do fecho: chega devagar e orbita de leve, sem parar. Devolve (largura, ângulo, opacidade)."""
+    p = mm.prog(t, T22 - 0.12, T_CTA - T22 + 0.12)
+    return 890 + 96 * p ** 0.9, -9 + 18 * p, mm.ease(mm.prog(t, T22 - 0.12, 0.42)) * (1 - mm.prog(t, T_CTA, 0.3))
+
+def quad_moto(t):
+    larg, ang, _ = geo_moto(t); a = math.radians(ang); ca, sa = math.cos(a), math.sin(a); hh = larg * 460 / 800; f = 2.6 * larg
+    def P(u, v):
+        k = f / (f + u * sa); return (540 + 0.021 * larg + u * ca * k, CHAO_M + v * k)
+    return [P(-larg / 2, -hh), P(larg / 2, -hh), P(larg / 2, 0), P(-larg / 2, 0)]
+
+def cena_moto(img, t):
+    larg, ang, alfa = geo_moto(t)
+    if alfa <= 0.003: return
+    A, det, c_esq, c_dir, c_cima = _moto(); tl = t - T22; w, h = A.size
+    # luz: varre de um lado pro outro uma vez por compasso; o filete da borda acompanha o lado da luz
+    fase = (tl / (2 * BEAT)) % 1.0; px = -0.25 + 1.5 * fase; lado = mm.clamp(px)
+    lay = Image.new("RGBA", (w, h), (4, 7, 14, 0)); lay.putalpha(A)
+    xs = (np.arange(0, w, 4, dtype=np.float32)[None, :] + 0.45 * np.arange(0, h, 4, dtype=np.float32)[:, None]) / w
+    faixa = np.exp(-((xs - px - 0.1) / 0.16) ** 2)
+    fx = Image.fromarray((faixa * 150).astype(np.uint8), "L").resize((w, h), Image.BILINEAR)
+    br = Image.new("RGBA", (w, h), (64, 118, 214, 0)); br.putalpha(ImageChops.multiply(fx, A)); lay.alpha_composite(br)        # brilho na pintura
+    vi = Image.new("RGBA", (w, h), (120, 170, 250, 0)); vi.putalpha(ImageChops.multiply(det, fx.point(lambda v: min(255, 40 + v)))); lay.alpha_composite(vi)
+    for cl, k in ((c_esq, 1 - lado), (c_dir, lado), (c_cima, 0.3)):
+        if k > 0.02:
+            r = Image.new("RGBA", (w, h), (150, 198, 255, 0)); r.putalpha(cl.point(lambda v, k=k: int(v * k))); lay.alpha_composite(r)
+    # câmera: homografia (órbita leve) direto no quadro
+    q = quad_moto(t); x0 = max(0, int(min(p[0] for p in q)) - 3); x1 = min(W, int(max(p[0] for p in q)) + 4)
+    y0 = max(0, int(min(p[1] for p in q)) - 3); y1 = min(H, int(max(p[1] for p in q)) + 4)
+    coef = _homografia([(p[0] - x0, p[1] - y0) for p in q], [(0, 0), (w, 0), (w, h), (0, h)])
+    cam = lay.transform((x1 - x0, y1 - y0), Image.PERSPECTIVE, coef, Image.BICUBIC)
+    hr = min(cam.height, 300)                                                              # reflexo no chão
+    ref = cam.crop((0, cam.height - 3 - hr, cam.width, cam.height - 3)).transpose(Image.FLIP_TOP_BOTTOM)
+    ref.putalpha(ImageChops.multiply(ref.getchannel("A"), _grad_v(ref.width, hr)).point(lambda v: int(v * 0.5)))
+    mm.cola(img, ref.filter(ImageFilter.GaussianBlur(2.4)), x0, CHAO_M - 1, alfa)
+    sp = _sombra_piso().resize((int(larg * 1.1), 110), Image.BILINEAR); mm.cola(img, sp, 540 - sp.width / 2, CHAO_M - 55, 0.85 * alfa)
+    mm.cola(img, cam, x0, y0, alfa)
+    kf = mm.ease(mm.prog(t, T24, 0.5))                                                     # o farol acende em "vale mais."
+    if kf > 0:
+        fxp = q[0][0] + (q[1][0] - q[0][0]) * FAROL[0]; fyp = q[0][1] + (q[3][1] - q[0][1]) * FAROL[1]
+        pul = 0.82 + 0.18 * math.sin(tl * 5.2)
+        mm.brilho(img, fxp + 10, fyp, 150, (120, 180, 255), 0.55 * kf * pul * alfa); mm.brilho(img, fxp + 6, fyp, 44, (235, 244, 255), 0.95 * kf * alfa)
+    for x, y, tm, v, fz in _PO:                                                            # poeira flutuando na luz
+        xx = (x * 1180 + tl * (10 + 26 * v)) % 1180 - 50; yy = 640 + y * 620 - tl * (6 + 14 * fz) % 80 + 12 * math.sin(tl * 1.3 + fz * 6.3)
+        lum = math.exp(-((xx / W - px + 0.1 - 0.45 * (yy - 700) / 1000) / 0.22) ** 2)
+        mm.disco(img, xx, yy, 1.6 + 2.6 * tm, (170, 205, 255), (0.10 + 0.55 * lum) * alfa)
+    ts = t - T24 - 0.12                                                                     # selo limão surge em "vale mais."
+    if ts >= 0:
+        ks = 0.6 + 0.4 * mm.mola(mm.clamp(ts / 0.55)); a_s = mm.clamp(ts / 0.12) * (1 - mm.prog(t, T_CTA - 0.05, 0.25))
+        gir = -10 * (1 - mm.ease(ts / 0.6)) + 2.5 * math.sin(ts * 1.6)
+        mm.brilho(img, 540, 598, 120, mm.LIMAO, 0.10 * a_s * (0.7 + 0.3 * math.sin(ts * 3)))
+        mm.cola_centro(img, _selo(), 540, 598, a_s, ks, gir)
+        mm.particulas(img, 540, 598, ts, cores=(mm.LIMAO, mm.BRANCO, mm.AZUL_CLARO), n=12, raio=118, seed=3, dur=0.6, tam=6)
 
 # ---------- texto ----------
 @functools.lru_cache(maxsize=256)
@@ -336,12 +459,13 @@ def cta_vivo(img, tl):
 def desenha(t, g, info=None):
     e = estado(t, g); face, pos, pts, tira, corpo, leva = projeta(e)
     y_base = max(p[1] for p in pts); y_topo = min(p[1] for p in pts); cx_ap = sum(p[0] for p in pts) / 4
-    k_cta = mm.ease_io(mm.prog(t, T_CTA - 0.1, 0.5))
-    piso_y = mm.lerp(y_base - 0.30 * e["Wd"], 1640, k_cta)
+    k_cta = mm.ease_io(mm.prog(t, T_CTA - 0.1, 0.5)); k_m = mm.ease_io(mm.prog(t, T22 - 0.2, 0.5))
+    piso_y = mm.lerp(mm.lerp(y_base - 0.30 * e["Wd"], CHAO_M - 104, k_m), 1640, k_cta)
     feixe = -500 + ((t * 420 + (0 if g == "G1" else 900)) % 2700)
     cy_halo = min((y_topo + y_base) / 2 - 0.12 * e["Wd"], y_topo + 620)
-    img = fundo(mm.lerp(cx_ap, 540, k_cta), mm.lerp(cy_halo, 520, k_cta), mm.lerp(min(0.9 * e["Wd"] + 330, 900), 620, k_cta),
+    img = fundo(mm.lerp(cx_ap, 540, max(k_cta, k_m)), mm.lerp(mm.lerp(cy_halo, 900, k_m), 520, k_cta), mm.lerp(mm.lerp(min(0.9 * e["Wd"] + 330, 900), 760, k_m), 620, k_cta),
                 mm.lerp(0.95, 0.75, k_cta), feixe, 0.34, piso_y)
+    cena_moto(img, t)
     if e["alpha"] > 0:
         if face is not None: face = luz_no_aparelho(face, pos, e, t, False)
         if y_base < 1880 and face is not None:                        # reflexo na superfície + sombra de contato
@@ -360,7 +484,7 @@ def desenha(t, g, info=None):
     reg = [] if info is not None else None
     textos(img, t, g, reg)
     if t >= T_CTA: cta_vivo(img, t - T_CTA)
-    if info is not None: info.update(pts=pts, textos=reg, e=e)
+    if info is not None: info.update(pts=pts, textos=reg, e=e, moto=quad_moto(t))
     return img
 
 # ---------- som ----------
@@ -368,7 +492,7 @@ def audio(g, pasta):
     tr = som.trilha(DUR, estilo=EST, calmo=[(T4, T12)], sem_batida=[(B(21), T22)], impactos=[0.0, T4, T12, T22, T_CTA],
                     subidas=[(T20, T22)], seed=8)
     sfx = [(0.02, "whoosh", -15), (T4 - 0.20, "whoosh", -13), (T4, "pop", -15), (T6, "pop", -15), (T8, "pop", -15), (T10, "pop", -15),
-           (T12 - 0.22, "whoosh_desce", -13), (T18 - 0.22, "whoosh", -14), (T20, "pagina", -16), (T22 - 0.24, "whoosh", -12), (T24, "pop", -12),
+           (T12 - 0.22, "whoosh_desce", -13), (T18 - 0.22, "whoosh", -14), (T20, "pagina", -16), (T22 - 0.24, "whoosh", -12), (T24, "pop", -13), (T24 + 0.12, "acerto", -17),
            (T26 + 0.1, "whoosh_desce", -20), (T28 + 0.1, "whoosh", -20),
            (T_CTA - 0.22, "whoosh_desce", -13), (T_CTA + 0.02, "pop", -13), (T_CTA + 1.95, "clique", -9), (T_CTA + 2.8, "whoosh", -22)]
     return som.mixar(os.path.join(pasta, f"R1-8-{g}.wav"), DUR, voz=None, trilha_=tr, sfx=sfx)   # sem voz, de propósito
@@ -382,13 +506,17 @@ def confere(g):
         t = i / mm.FPS; e = estado(t, g)
         if abs(math.cos(math.radians(e["ang"]))) < 0.03: continue
         pts = projeta(e)[2]; cx = (min(p[0] for p in pts), min(p[1] for p in pts), max(p[0] for p in pts), max(p[1] for p in pts))
-        if (t < T4 - 0.3 or T22 + 0.5 <= t < T_CTA) and mm.fora_da_area(cx): erros.append((round(t, 2), "aparelho inteiro", [round(v) for v in cx]))
+        if t < T4 - 0.3 and mm.fora_da_area(cx): erros.append((round(t, 2), "aparelho inteiro", [round(v) for v in cx]))
+        if T22 <= t < T_CTA:
+            qm = quad_moto(t); lx = lambda fr: min(qm[0][0], qm[3][0]) + (max(qm[1][0], qm[2][0]) - min(qm[0][0], qm[3][0])) * fr
+            cm = (lx(0.06), min(p[1] for p in qm) + 0.16 * (qm[3][1] - qm[0][1]), lx(0.90), max(p[1] for p in qm))     # só o desenho da moto
+            if mm.fora_da_area(cm) or cm[1] < 690: erros.append((round(t, 2), "moto", [round(v) for v in cm]))
         if T4 + 0.5 <= t < T22 - 0.3 and (cx[0] < 20 or cx[2] > W - 20 or cx[1] < 500): erros.append((round(t, 2), "macro", [round(v) for v in cx]))
         if i % 10 == 0:
             info = {}; desenha(t, g, info)
             for tx in info["textos"]:
                 if mm.fora_da_area(tx, texto_=True): erros.append((round(t, 2), "texto", [round(v) for v in tx]))
-                if tx[3] > cx[1] - 12 and T4 <= t < T_CTA: erros.append((round(t, 2), "texto encosta no aparelho", [round(v) for v in tx], round(cx[1])))
+                if tx[3] > cx[1] - 12 and T4 <= t < T22 - 0.05: erros.append((round(t, 2), "texto encosta no aparelho", [round(v) for v in tx], round(cx[1])))
     return erros
 
 # ---------- saída ----------
