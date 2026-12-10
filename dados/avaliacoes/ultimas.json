@@ -1,8 +1,8 @@
 {
- "coletado_em": "2026-12-09T16:14:19.737072Z",
+ "coletado_em": "2026-12-10T16:16:09.494559Z",
  "status": {
   "google_play": "ok (1 avaliações)",
-  "app_store": "ok (5 avaliações)"
+  "app_store": "ok (6 avaliações)"
  },
  "avaliacoes": [
   {
@@ -13,6 +13,17 @@
    "data": "2026-12-08T02:19:55Z",
    "versao_app": "1.0.5",
    "aparelho": "OP5EEDL1 (A5x)",
+   "respondida": false,
+   "resposta_atual": null
+  },
+  {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-7784-313e00000000",
+   "nota": 3,
+   "titulo": "O app trava",
+   "texto": "O app trava e fica somente como se estivesse carregando, vc precisa reiniciar constantemente o app e mesmo assim fica muito difícil de utilizar.\nTambém é necessário atualizar as trocas de óleo e demais manutenções para que fique de acordo com o manual do fabricante. Minha moto é uma nc750x",
+   "data": "2026-12-08T21:55:13-08:00",
+   "pais": "BRA",
    "respondida": false,
    "resposta_atual": null
   },
