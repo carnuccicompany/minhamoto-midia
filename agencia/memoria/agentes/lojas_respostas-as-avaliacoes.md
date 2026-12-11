@@ -279,3 +279,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: 3º relato de travamento/carregamento infinito no iPhone em 3 dias (74fd e 7784); vale o time olhar.
 - recebi: —
 - pendente: OK do Léo nos rascunhos 7784-313e (avisado agora), c27bc698 e 74fd (já avisados; não reavisar).
+
+## 2026-12-11 16:30
+- fiz: coleta 11/12 16:15Z (Play 1, App Store 6). Nenhuma avaliação nova sem resposta na loja e fora de respostas.json; nada a escrever nem publicar. Sem extra novo.
+- aprendi: coleta pronta em ~2 min; clone veio em HEAD solto, `git checkout main` resolveu.
+- recebi: —
+- pendente: OK do Léo nos rascunhos c27bc698, 7784-313e e 74fd (já avisados; não reavisar).
