@@ -187,3 +187,8 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - parecer (Léo e Davi): Cabe ao Léo e ao Davi. Recomenda: manter.
 - padrão da casa caiu pra Crise (3,0% do alvo na semana de 30/11). Ponte de % segue sendo a minha dívida nº 1.
 - pra subir: Ponte de % no ar (resposta do Léo na D-20261210-master-2), conferência em 24 h e nenhuma demanda minha passando do prazo.
+
+## 2026-12-11 19h · Fechamento da semana (feedback do Shelby)
+- fiz: conselho/fechamento-semana-2026-12-11.md; Briefing edição 018 (carnucci-dados); metas.json (30/11 revisada para 4,0%, 07/12 em 1,0%); decisoes.md e log. Resoluções novas 047 (Play, Davi), 048 (ponte de % pelo Arquivista), 049 (queda do Bezos, manter até 18/12).
+- aprendi: (1) a UTMify voltou em 08 e 09/12 e o placar de 09 e 10/12 não saiu pela falta de escolha do Chrome (3ª vez): problema de uma escolha do Léo, não de agente. (2) O resumo/semanal.json revisa a semana anterior depois do fechamento (3 para 4 pagantes): conferir a fonte antes de citar. (3) Resolução do Bilhete ainda sem resposta há 6 dias vira a 1ª linha do próximo plano.
+- pendente: transportar 043, 032 e 047 no Bilhete de segunda 14/12 9h; ponte de % (048); conferir D-20261210-master-1 (13/12) e master-2; cobrar Ted Lasso (mercado-1) e Bezos (lojas-3) até 14/12 12h; Folha de 18/12 (Moneypenny Imaculada, tomada de cadeira Ted e Sun Tzu).

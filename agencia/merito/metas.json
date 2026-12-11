@@ -29,14 +29,14 @@
   {
    "semana": "2026-11-30",
    "status": "avaliada",
-   "pct": 3.0,
-   "nota": "Folha de 04/12: semana de 23 a 29/11 fechada em 0% e de 30/11 em 0,0% até aqui. Padrão por meta não avaliado: teste de 7 dias (1º pagante só em 05/12) e MinhaMoto pausado de 01 a 03/12. Autópsia sem número, sem culpado. Avaliação na Folha de 11/12. Fechamento do Shelby de 04/12: 1,0% do alvo (primeiro pagante), ainda sem avaliação por meta (Folha de 11/12). Fechamento da semana (07/12): 3,0% do alvo (resumo/semanal.json). Não bateu o degrau 1; avaliação por meta na Folha de 11/12. Folha de 11/12: avaliada em 3,0% do alvo → padrão Crise; autópsia sem culpado (sem número por etapa)."
+   "pct": 4.0,
+   "nota": "Folha de 04/12: semana de 23 a 29/11 fechada em 0% e de 30/11 em 0,0% até aqui. Padrão por meta não avaliado: teste de 7 dias (1º pagante só em 05/12) e MinhaMoto pausado de 01 a 03/12. Autópsia sem número, sem culpado. Avaliação na Folha de 11/12. Fechamento do Shelby de 04/12: 1,0% do alvo (primeiro pagante), ainda sem avaliação por meta (Folha de 11/12). Fechamento da semana (07/12): 3,0% do alvo (resumo/semanal.json). Não bateu o degrau 1; avaliação por meta na Folha de 11/12. Folha de 11/12: avaliada em 3,0% do alvo → padrão Crise; autópsia sem culpado (sem número por etapa). Fechamento do Shelby (11/12): revisada para 4,0% do alvo em resumo/semanal.json (atribuição tardia); o padrão Crise não muda."
   },
   {
    "semana": "2026-12-07",
    "status": "em andamento",
    "pct": 1.0,
-   "nota": "Semana aberta em 07/12 (resumo/meta_pct.json, 0,0% às 01h20 de 07/12). Corrigido pelo Shelby em 10/12: 1,0% do alvo, leitura de 09/12 da ponte registrada no CEREBRO (Arquivista, lê o privado); o agendador do Conselho segue sem abrir o carnucci-dados e não confirmou o número. Meta esperada: pelo menos 5% do alvo; 1ª leitura de coorte teste → pago em 09/12."
+   "nota": "Semana aberta em 07/12 (resumo/meta_pct.json, 0,0% às 01h20 de 07/12). Corrigido pelo Shelby em 10/12: 1,0% do alvo, leitura de 09/12 da ponte registrada no CEREBRO (Arquivista, lê o privado); o agendador do Conselho segue sem abrir o carnucci-dados e não confirmou o número. Meta esperada: pelo menos 5% do alvo; 1ª leitura de coorte teste → pago em 09/12. Fechamento do Shelby (11/12): 1,0% do alvo na leitura de 10/12 23h45 (esperado ≥ 5%); a semana fecha no domingo 13/12."
   }
  ],
  "degrau": {
