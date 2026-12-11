@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-10T21:41:00-03:00",
+ "rodada": "2026-12-11T08:41:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada, PENDING); nada a re-disparar",
@@ -9,7 +9,7 @@
   ]
  },
  "publicacao_hoje": {
-  "slots": "10/12 fechou 3/3 IG+FB (12h A13, 15h DV18, 21h B19)",
+  "slots": "10/12 fechou 3/3 IG+FB; 11/12 ainda sem slot vencido (12h BRT é o primeiro)",
   "proximo": "12h BRT 11/12"
  },
  "dias_de_fila": 9.3,
@@ -18,17 +18,18 @@
  "tiktok_916": "118/118",
  "acoes": [
   "Nenhuma ação: sem tarefa falha, sem slot atrasado",
-  "Mesa não disparada: nenhuma P1 aberta/devolvida; 4 atrasadas mas nenhuma com 2d+ (maior: D-20261207-lojas-1, ~1d9h); Mesa já rodou hoje (log 10/12)"
+  "Mesa não disparada: nenhuma P1 aberta/devolvida; 4 atrasadas, nenhuma com 2d+ (maior D-20261207-lojas-1, ~2d); Mesa rodou 09/12 e 10/12"
  ],
  "alertas": [
-  "fila 9,3 dias (28 carrosséis ÷ 3/dia, <14): aviso de estoque, já avisado; <7 vira urgente"
+  "fila 9,3 dias (28 ÷ 3/dia, <14): aviso de estoque, já avisado; <7 vira urgente",
+  "insights: falta dados/insights-2026-12-11.json (passou das 06h BRT); coleta costuma sair ~10h41, rechecar na rodada das 21h; erros vazio"
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-11",
-  "alerta": false,
+  "alerta": true,
   "ultimo_arquivo": "dados/insights-2026-12-10.json",
   "erros": [],
-  "linha": "insights-2026-12-10 ok; arquivo de 11/12 ainda não esperado (cron 23h41 BRT)"
+  "linha": "insights-2026-12-10 ok; arquivo de 11/12 ainda não gerado às 08h41 BRT (coleta ~10h41), sem erro"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
