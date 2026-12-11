@@ -6,6 +6,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`.
 ## 1. O funil de um app de assinatura
 Instalação → abertura → cadastro → ativação (primeiro valor) → paywall visto → assinatura → renovação.
 - **Ativação** é o momento em que a pessoa sente o valor. No MinhaMoto: ver o plano de manutenção da própria moto (com datas e km).
+- **Atualizado em 11/12/2026:** com teste de 7 dias, a ativação tem prazo (dia 0 e 1). Candidato a "aha": moto configurada com o km de hoje no D0, logo depois da tela pós-compra (`boas-vindas-pro.tsx`). Régua e ordem das propostas: ver `aulas/2026-12-11-ativacao-no-dia-0-do-teste.md`.
 - Mede cada etapa em %, separado por **plataforma** (iOS converte bem mais que Android na mediana do mercado; a diferença está na entrada) e por **origem** (orgânico x pago).
 - **Como aplicamos aqui:** toda proposta de produto diz qual etapa mexe, qual a linha de base e qual evento mede (`onboarding_complete`, `paywall_view`, moto cadastrada).
 
@@ -57,3 +58,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 |---|---|---|
 | 27/11/2026 | `aulas/2026-11-27-paywall-pago-direto.md` | Paywall pago direto: o que mostrar antes de cobrar, desenho da tela que cobra, exigências da Apple (3.1.2, HIG) e do Google, números hard × freemium, regras da casa |
 | 04/12/2026 | `aulas/2026-12-04-teste-ao-pago-e-cobranca-recusada.md` | Do teste de 7 dias ao pago: as 4 saídas do teste, carência/nova tentativa/suspensão de conta na Apple e no Google, mensagem da loja no app, números com fonte, régua teste→pago por coorte de 7 dias, quem decide o quê |
+| 11/12/2026 | `aulas/2026-12-11-ativacao-no-dia-0-do-teste.md` | Ativação no dia 0 do teste: momento "aha", tela pós-compra, cancelamento no D0–D1 (64% dos cancelamentos de teste de 7 dias; ~1/3 das nossas coortes de 06–10/12 com renovação desligada cedo), candidato a "aha" do MinhaMoto, régua e ordem das propostas |

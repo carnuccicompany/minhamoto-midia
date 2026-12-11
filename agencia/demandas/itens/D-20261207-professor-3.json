@@ -10,7 +10,7 @@
   "pronto_quando": "Proposta em agencia/demandas/entregas/ com: (1) leitura de 7 dias pela UTMify (ou 'sem dado' enquanto parada) do AP-1 cópia x AP-1 antigo, separando o efeito verba; (2) se confirmar, pergunta sim/não ao Léo: 'trocar a cópia do AP-1 na ESCALA pelo post antigo (ID do post), numa mexida só junto com o resto da semana?'; (3) desenho de teste justo pros novatos sem gasto (verba parecida por peça, 7 dias, uma cópia nova do melhor vencedor como régua, critério escrito antes); (4) planilha de fadiga por vídeo (custo por compra 7 dias x 14–28 dias anteriores do mesmo vídeo, CTR, CPM). Só % no público. Nada vai ao ar sem o Léo.",
   "prioridade": "P2",
   "prazo": "2026-12-10T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-07T12:00:00-03:00",
   "fio": null,
   "entrega": {
@@ -28,6 +28,11 @@
       "quando": "2026-12-09T12:00:00-03:00",
       "quem": "cria",
       "o_que": "entregou: método + teste ABO + planilha de fadiga; sem número novo; pergunta 2 dispensada (ESCALA CBO extinta)"
+    },
+    {
+      "quando": "2026-12-11T09:00:00-03:00",
+      "quem": "professor",
+      "o_que": "aceita: os 4 pontos cobertos; (1) 'sem dado' honesto com método de separar efeito verba; (2) pergunta ao Léo dispensada com motivo certo (ESCALA CBO extinta pela volta ao ABO 1-2-1 de 07/12 23h); (3) teste justo no ABO com régua e critério escrito antes; (4) planilha de fadiga por vídeo. Só % no público. Vira lição em criativos/LICOES.md (11/12)."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-09",
-  "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados. Em 30/11 (teste ainda 'planejado'): dados-financas e mercado (nunca treinados) + trafego (prioridade e treino mais antigo, empatado com criativos e infoprodutos). Em 02/12 (teste de 6 criativos dos Corretores subindo em ABO 1-2-1; Corretores único no pago): criativos e infoprodutos (prioridade e treino mais antigo, 25/11) + direcao-geral (empatado em 27/11 com produto e lojas; escolhido por tocar a venda dos Corretores: CDC, garantia e atendimento). Em 04/12 (teste dos Corretores rodando na estrutura CBO nova desde 03/12; Protocolo Recuperação Financeira): trafego (prioridade e treino mais antigo entre os 3, 30/11; hipótese nº 1 do diagnóstico é estrutura/verba) + infoprodutos (prioridade; alavanca 2 do Protocolo, oferta nova de 03/12) + produto (mais antigo, 27/11, empatado com lojas; religamento do MinhaMoto ~05/12 com teste→pago). Lojas fica para a próxima rodada (mais antigo). Em 07/12 (teste dos Corretores rodando; TESTE B quase sem venda; UTMify parada desde 29/11): criativos (prioridade e treino mais antigo entre os 3, 02/12) + lojas (mais antigo, 27/11, prometido em 04/12) + dados-financas (30/11, empatado com mercado; escolhido pelo Protocolo: lucro diário sem leitura). Em 09/12 (teste dos Corretores de volta ao ABO 1-2-1; Protocolo): trafego e infoprodutos (prioridade e treino mais antigo entre os 3, 04/12) + mercado (mais antigo, 30/11; aula voltada aos Corretores). Direcao-geral (02/12) fica para a próxima rodada.",
+  "atualizado": "2026-12-11",
+  "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados. Em 30/11 (teste ainda 'planejado'): dados-financas e mercado (nunca treinados) + trafego (prioridade e treino mais antigo, empatado com criativos e infoprodutos). Em 02/12 (teste de 6 criativos dos Corretores subindo em ABO 1-2-1; Corretores único no pago): criativos e infoprodutos (prioridade e treino mais antigo, 25/11) + direcao-geral (empatado em 27/11 com produto e lojas; escolhido por tocar a venda dos Corretores: CDC, garantia e atendimento). Em 04/12 (teste dos Corretores rodando na estrutura CBO nova desde 03/12; Protocolo Recuperação Financeira): trafego (prioridade e treino mais antigo entre os 3, 30/11; hipótese nº 1 do diagnóstico é estrutura/verba) + infoprodutos (prioridade; alavanca 2 do Protocolo, oferta nova de 03/12) + produto (mais antigo, 27/11, empatado com lojas; religamento do MinhaMoto ~05/12 com teste→pago). Lojas fica para a próxima rodada (mais antigo). Em 07/12 (teste dos Corretores rodando; TESTE B quase sem venda; UTMify parada desde 29/11): criativos (prioridade e treino mais antigo entre os 3, 02/12) + lojas (mais antigo, 27/11, prometido em 04/12) + dados-financas (30/11, empatado com mercado; escolhido pelo Protocolo: lucro diário sem leitura). Em 09/12 (teste dos Corretores de volta ao ABO 1-2-1; Protocolo): trafego e infoprodutos (prioridade e treino mais antigo entre os 3, 04/12) + mercado (mais antigo, 30/11; aula voltada aos Corretores). Direcao-geral (02/12) fica para a próxima rodada. Em 11/12 (teste dos Corretores no ABO 1-2-1; Protocolo): criativos (prioridade e treino mais antigo entre os 3, 07/12) + direcao-geral (mais antigo, 02/12; prazo tributário de 20/12) + produto (04/12; ativação dos testes do MinhaMoto). Próxima rodada: dados-financas e lojas (07/12) + prioridade.",
   "prioridade_enquanto_teste_de_criativo": [
     "trafego",
     "criativos",
@@ -24,11 +24,12 @@
         "cria",
         "mkt:publicador"
       ],
-      "ultimo_treino": "2026-12-07",
+      "ultimo_treino": "2026-12-11",
       "temas": [
         "2026-11-25 retenção de vídeo: taxa de gancho, retenção e iteração de ganchos",
         "2026-12-02 criativo modular com a expert: roteiro e direção de gravação em blocos (gancho × corpo × CTA)",
-        "2026-12-07 fadiga e refresh do criativo vencedor: fadiga por vídeo, frequência no Andromeda, publicação existente, escada de refresh, teste justo e cadência"
+        "2026-12-07 fadiga e refresh do criativo vencedor: fadiga por vídeo, frequência no Andromeda, publicação existente, escada de refresh, teste justo e cadência",
+        "2026-12-11 níveis de consciência (Schwartz), sofisticação de mercado e mapa nível × persona × ângulo (diversidade de conceito no Andromeda)"
       ]
     },
     "infoprodutos": {
@@ -49,10 +50,11 @@
         "master:secretario-do-conselho",
         "master:auditor-de-entregas"
       ],
-      "ultimo_treino": "2026-12-02",
+      "ultimo_treino": "2026-12-11",
       "temas": [
         "2026-11-27 classificação etária e ECA Digital pra app de assinatura no Brasil",
-        "2026-12-02 CDC e arrependimento em infoproduto e assinatura: garantia, reembolso, chargeback/MED, cancelamento"
+        "2026-12-02 CDC e arrependimento em infoproduto e assinatura: garantia, reembolso, chargeback/MED, cancelamento",
+        "2026-12-11 reforma tributária (CBS/IBS) e Simples Nacional pra infoproduto e app: opções de 2027 e prazo de 20/12"
       ]
     },
     "dados-financas": {
@@ -71,10 +73,11 @@
         "produto",
         "produto:analista-do-paywall"
       ],
-      "ultimo_treino": "2026-12-04",
+      "ultimo_treino": "2026-12-11",
       "temas": [
         "2026-11-27 paywall pago direto: o que mostrar antes de cobrar e o que a tela que cobra tem que ter",
-        "2026-12-04 do teste de 7 dias ao pago: cobrança recusada, carência/account hold e recuperação do involuntário"
+        "2026-12-04 do teste de 7 dias ao pago: cobrança recusada, carência/account hold e recuperação do involuntário",
+        "2026-12-11 ativação no dia 0 do teste: momento aha, tela pós-compra, cancelamento D0–D1 e régua"
       ]
     },
     "lojas": {

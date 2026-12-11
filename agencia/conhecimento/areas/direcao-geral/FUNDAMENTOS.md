@@ -35,7 +35,10 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`.
 - A ANPD orienta verificação etária proporcional ao risco, com mínimo de dados.
 - Lojas: a Apple bloqueia no Brasil o download de app 18+ para quem não confirmou ser adulto (desde 24/02/2026) e oferece a API Declared Age Range.
 - **Como aplicamos aqui:** MinhaMoto é app de manutenção de moto (público adulto, mas sem conteúdo proibido a menores): manter a classificação etária correta e não mirar anúncio em menor. Conferir com advogado se algum recurso novo exigir verificação.
-- **Aprofundado na aula de 27/11/2026** (`aulas/2026-11-27-classificacao-etaria-e-eca-digital.md`): tabela do Brasil na Apple (AL a A18), IARC/ClassInd no Play, régua do "acesso provável" (art. 1º), prazos 11/12/2026 (Play) e 12/01/2027 (Apple), fiscalização da ANPD a partir de jan/2027 e checklist com dono.
+- **Aprofundado na aula de 27/11/2026** (`aulas/2026-11-27-classificacao-etaria-e-eca-digital.md`): tabela do Brasil na Apple (AL a A18), IARC/ClassInd no Play, régua do "acesso provável" (art. 1º), prazos 11/12/2026 (Play) e 12/01/2027 (Apple), fiscalização da ANPD a partir de jan/2027 (**atualização 11/12: guia definitivo publicado em 09/12 e fiscalização adiada pra março de 2027 [OF*], ver NOVIDADES**) e checklist com dono.
+
+### Tributos (Simples e reforma CBS/IBS)
+- **Aula de 11/12/2026** (`aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md`): CBS cheia e fim do PIS/Cofins em 01/01/2027; optante do Simples escolhe "Simples puro" ou regime regular de IBS/CBS (B2C quase sempre fica no puro); fator R 28% (Anexo III x V); imposto entra no lucro do dia. Decisão é do contador com o Léo.
 
 ### Plataformas
 - Termos da Meta, TikTok, Apple e Google valem tanto quanto a lei na prática: violação derruba conta. Política de anúncio (promessa, antes/depois, dados pessoais) e diretrizes das lojas (2.3, 3.1, 5.1 da Apple) são leitura obrigatória antes de aprovar peça.
@@ -53,10 +56,11 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`.
 - Lê NOVIDADES (leis, ANPD, regras das plataformas).
 
 ---
-## Índice da biblioteca completa (atualizado em 02/12/2026)
+## Índice da biblioteca completa (atualizado em 11/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
 |---|---|---|
 | 27/11/2026 | `aulas/2026-11-27-classificacao-etaria-e-eca-digital.md` | Classificação etária (Apple e Play) e ECA Digital pra app de assinatura: o que é obrigatório, prazos, acesso provável, checklist |
 | 02/12/2026 | `aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md` | CDC e arrependimento em infoproduto e assinatura: garantia, reembolso, chargeback/MED, cancelamento nas lojas, Decreto 7.962 e checklist com dono |
+| 11/12/2026 | `aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md` | Reforma tributária (CBS/IBS) e Simples pra infoproduto e app: linha do tempo 2026–2033, Simples puro x regime regular (cancelar até 20/12/2026), fator R e anexos, imposto no lucro diário, pergunta pronta ao contador |

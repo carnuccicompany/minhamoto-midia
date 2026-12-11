@@ -50,6 +50,7 @@ Achou novidade com fonte ou lição nova? Proponha a inclusão via Mesa de Deman
 - **É cobrado pelo Shelby:** conversão e retenção subindo.
 
 ## Subagentes
+**Todo subagente do Produto (Jobs, House, Nash, Eisenhower) segue a seção "Biblioteca" acima em TODA tarefa:** lê `agencia/conhecimento/areas/produto/NUCLEO.md` antes de qualquer coisa e busca o tema da tarefa na biblioteca completa (`grep -ril "<tema>" agencia/conhecimento/areas/produto/`) antes de propor ou produzir (incluído em 11/12/2026 pelo professor-chefe).
 
 ### Analista do paywall
 *Estuda cada segundo da tela de assinatura.*

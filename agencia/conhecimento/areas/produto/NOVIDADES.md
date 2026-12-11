@@ -1,7 +1,25 @@
 # Produto: novidades (últimos 90 dias)
 
-Janela: 29/08/2026 a 04/12/2026. Pesquisado em 24/11/2026, 27/11/2026 e 04/12/2026 (treino do setor). Mais novo em cima.
+Janela: 29/08/2026 a 11/12/2026. Pesquisado em 24/11/2026, 27/11/2026, 04/12/2026 e 11/12/2026 (treino do setor). Mais novo em cima.
 Checado em 27/11/2026: Apple Developer News (último item 18/11, nada novo desde 24/11), App Review Guidelines (3.1.2 e 2.3.14 lidas), Apple HIG In-App Purchase (versão .md), página de assinaturas da Apple, Google Play (play-policies, política de assinaturas, blog Android Developers), RevenueCat blog (itens até 26/11), AppsFlyer (sem item datado relevante achado). Itens marcados "buraco da janela" são anteriores a 24/11 e faltavam aqui.
+
+## Rodada de 11/12/2026 (professor-chefe)
+Checado em 11/12/2026, de 04/12 a 11/12, **só por busca (títulos e links)**: o ambiente barrou a leitura de developer.apple.com, revenuecat.com, support.google.com e do GitHub da RevenueCat (`purchases-capacitor`, repositório fora do escopo desta tarefa). Por isso **nenhum item abaixo foi lido na fonte**: tudo é pista **[confirmar]** e não entra em proposta pro Davi até alguém abrir a página. Quem tiver leitura de web na próxima rodada (Stark, Jobs ou o treino) abre estes 3 primeiro.
+
+## 09/12/2026 · Google Play: "Developer Program announcement: December 9, 2026" · [confirmar]
+- Existe um anúncio oficial de política do Play datado de 09/12/2026 (achado pela busca; conteúdo não lido). Os anúncios desse tipo trazem regras novas com prazo (a de 29/10 trouxe a permissão de rede local).
+- **O que muda pra nós:** ainda não se sabe. Ler e cruzar com o app (manifesto só INTERNET e AD_ID, target 36; assinatura mensal e anual) e com os prazos já vigiados (trader 01/02/2027, prazos de 27/01/2027). Se tocar assinatura, cobrança ou conta de desenvolvedor no Brasil, vira demanda P1 pro Lojas/Produto.
+- Fonte: https://support.google.com/googleplay/android-developer/answer/19029379 · tabela de prazos: https://support.google.com/googleplay/android-developer/table/12921780
+
+## 01/12/2026 · Apple: assinatura vendida a grupos e organizações (volume) · [confirmar] · buraco da janela
+- Imprensa (9to5Mac, 01/12; PPC Land) diz que a Apple está liberando a venda de assinaturas do App Store pra grupos (até 100 pessoas) e organizações/escolas, com desconto definido pelo desenvolvedor, e que a opção viria **ligada por padrão**. Recurso anunciado na WWDC26 (vídeo "Offer subscriptions to groups and organizations").
+- **O que muda pra nós:** pista de canal novo (frota, motoboy de empresa, clube de moto) e de risco (se vem ligado por padrão, pode haver venda em volume com preço que ninguém decidiu). Conferir no App Store Connect se a opção aparece pro MinhaMoto e se está ligada; preço e desconto são decisão do Léo/Davi.
+- Fontes: https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/ · https://ppc.land/apple-puts-developers-subscriptions-on-sale-to-schools-and-firms-by-default/ · https://developer.apple.com/videos/play/wwdc2026/391/ · possível item oficial: https://developer.apple.com/news/?id=likeohx4 ("Get your subscriptions ready for iOS 27", data não vista)
+
+## Sem data vista · RevenueCat: "The post-purchase screen: how to stop day 0 cancellations" · [confirmar]
+- Artigo da RevenueCat sobre a tela logo depois da compra como arma contra o cancelamento no dia 0 (só o título foi visto). Base da aula de 11/12 (ativação no dia 0).
+- **O que muda pra nós:** o app já tem tela pós-compra com um passo só (`boas-vindas-pro.tsx`, "Configurar minha moto"); ler os números do artigo antes de propor mudança nela.
+- Fonte: https://www.revenuecat.com/blog/growth/post-purchase-screen (versão `.md` costuma abrir quando a normal falha)
 
 ## Rodada de 04/12/2026 (professor-chefe)
 Checado em 04/12/2026, de 27/11 a 04/12: Apple Developer News pelo RSS (`news/rss/news.rss`; a página normal não listou os itens novos), Play Console (anúncios de política e tabela de prazos), notas da Google Play Developer API, documentação de ciclo de vida de assinatura do Play (revisada 20/11), blog da RevenueCat (itens até 02/12), ajuda do App Store Connect (carência). **Não abriram nesta rodada:** a página do item da Apple de 17/11 e a do "Hello Developer" de 10/11 (bloqueio do ambiente; usei o resumo do RSS), o blog do Android Developers (RSS redireciona e foi barrado) e o changelog da RevenueCat (carrega em branco). **Expo não se aplica:** o app é Capacitor 8.5.2 + `@revenuecat/purchases-capacitor` 13.7.4 (package.json do branch `fix/codigo-amigo`); a fonte a vigiar é o changelog desses dois.

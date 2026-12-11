@@ -27,6 +27,16 @@
 - RevenueCat, cobrança recusada no Google Play (02/04/2026): https://www.revenuecat.com/blog/growth/google-play-billing-error-churn-how-to-fix
 - SDK do app (o app é Capacitor, não Expo): https://github.com/RevenueCat/purchases-capacitor (releases) e o changelog do Capacitor
 
+### Acrescentadas em 11/12/2026 (professor-chefe)
+- Play Console, anúncio de política de 09/12/2026 (ler na próxima rodada): https://support.google.com/googleplay/android-developer/answer/19029379
+- Apple, vídeo WWDC26 "Offer subscriptions to groups and organizations" (assinatura em volume): https://developer.apple.com/videos/play/wwdc2026/391/
+- Apple, "What's new" do App Store (lista de recursos novos de loja): https://developer.apple.com/app-store/whats-new/
+- RevenueCat, changelog oficial: https://www.revenuecat.com/changelog · notas de versão: https://revenuecat.releasenotes.io/ · anúncios na comunidade: https://community.revenuecat.com/revenuecat-announcements-2
+- RevenueCat, tela pós-compra e cancelamento no dia 0: https://www.revenuecat.com/blog/growth/post-purchase-screen.md
+- RevenueCat, gráfico de cancelamento de teste (docs; como ler por dia): https://www.revenuecat.com/docs/dashboard-and-metrics/charts/trial-cancellation-chart.md
+- Imprensa que costuma dar a novidade da Apple primeiro (pista, confirmar na Apple): https://9to5mac.com/
+- **Acesso:** nesta rodada o ambiente só fez busca; o GitHub da RevenueCat (`purchases-capacitor`) não está no escopo da tarefa. Pra vigiar o SDK do app, pedir ao Léo que inclua leitura desse repositório ou usar a página de releases no navegador.
+
 ## Alta qualidade (dados de mercado de assinatura)
 - RevenueCat, State of Subscription Apps 2026: https://www.revenuecat.com/state-of-subscription-apps-2026/
 - RevenueCat, benchmarks e tendências 2026: https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026

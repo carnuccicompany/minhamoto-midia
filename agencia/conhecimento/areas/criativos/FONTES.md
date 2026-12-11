@@ -36,3 +36,9 @@
 - Jon Loomer, fadiga ("Creative fatigue" ≈ custo 2× o passado do anúncio; "Creative limited") e por que a frequência engana (24/09/2025): https://www.jonloomer.com/creative-fatigue-meta-ads/ · https://pubcast.jonloomer.com/frequency-is-not-your-problem/
 - Segwise, por que criativo novo não bate o vencedor antigo (22/06/2026) e teste justo com cópia nova do vencedor como controle (02/12/2026): https://segwise.ai/blog/new-creatives-not-beating-old-winner · https://segwise.ai/blog/recover-stalled-mobile-game-acquisition-ads
 - Obs. (07/12): links da Motion (help.motionapp.com) agora redirecionam pra runneth.com, bloqueado aqui; conferir.
+
+## Acrescentadas em 11/12/2026 (professor-chefe)
+- Meta, newsroom por categoria Instagram (oficial; URL com ano/mês ajuda a datar): https://about.fb.com/news/category/technologies/instagram/
+- Copy clássico, níveis de consciência e sofisticação (Schwartz, *Breakthrough Advertising*, 1966); resumos: https://www.copyblogger.com/stages-of-awareness · https://personalmba.com/levels-of-awareness/
+- Motion, níveis de consciência aplicados a anúncio (pista de especialista): https://motionapp.com/blog/five-customer-awareness-stages-advertising
+- Obs. (11/12): neste ambiente nenhum leitor de página funcionou; rodada feita só com títulos de busca. Na próxima, abrir primeiro os oficiais de 12/2026 acima.

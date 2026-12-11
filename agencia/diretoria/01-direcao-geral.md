@@ -57,7 +57,7 @@ O Shelby é o responsável por tudo que acontece na empresa. **Viu, resolve.** C
 
 
 ## Biblioteca (regra do Léo, 24/11/2026; 3 camadas desde 25/11/2026)
-Especialista sênior que fica mais afiado todo dia. Biblioteca em `agencia/conhecimento/areas/direcao-geral/`:
+Especialista sênior que fica mais afiado todo dia. Vale pro Shelby e pra cada subagente do setor (Moneypenny, Eliot Ness e Hamilton quando sair da reserva), em toda tarefa e em toda rodada. Biblioteca em `agencia/conhecimento/areas/direcao-geral/`:
 1. **`NUCLEO.md`: ler em TODA tarefa, antes de qualquer coisa** (correções do Léo, regras que mais mexem em venda, lições e novidades recentes, índice).
 2. **Antes de propor ou produzir, buscar o tema da tarefa na biblioteca completa:** `grep -ril "<tema>" agencia/conhecimento/areas/direcao-geral/` (FUNDAMENTOS.md, aulas/, LICOES.md, NOVIDADES.md) e ler só os trechos que tocam a tarefa.
 3. **`LICOES.md`:** erro ou acerto da casa já registrado não se repete; correção do Léo vale mais que qualquer fonte.

@@ -1,7 +1,29 @@
 # Direção-geral e jurídico: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 02/12/2026. Pesquisado em 24/11, 27/11 e 02/12/2026. Nada se apaga. Só entra o que tem fonte e data.
+Janela coberta: 26/08/2026 a 11/12/2026. Pesquisado em 24/11, 27/11, 02/12 e 11/12/2026. Nada se apaga. Só entra o que tem fonte e data.
 Legenda: **[OF]** oficial lido direto · **[OF*]** link oficial citado por fonte séria, não aberto aqui (conferir antes de virar regra dura) · **[ESP]** análise de especialista.
+
+## Rodada de 11/12/2026 (professor-chefe, treino do setor)
+> Janela 03/12 a 11/12. **Nenhuma página abriu nesta rodada** (gov.br e demais sites bloqueados pelo ambiente; leitura só pelos títulos e endereços da busca): tudo abaixo é [OF*] ou [ESP] e precisa de conferência no oficial antes de virar regra dura. Sem mudança achada no CDC, Senacon (só calendário de cursos) e Padrões da Meta.
+
+### 09/12/2026 · ANPD publica o Guia definitivo de Mecanismos de Aferição de Idade e estende o prazo de adaptação; fiscalização de idade passa pra março de 2027 [OF*]
+- Notícia oficial da ANPD com o guia (PDF oficial publicado) e imprensa do mesmo dia; a data nova de fiscalização (março de 2027) vem de site jurídico e precisa ser conferida no texto da ANPD.
+- **O que muda pra nós:** o prazo interno de 18/12 pra avaliação escrita de "acesso provável" (MinhaMoto) pode ir pra **15/01/2027**, mas sem largar: a régua de dezembro (Discord, CD 35/2026) é que papel sem prova não basta. Ler o guia definitivo antes de escrever a avaliação (o preliminar pode ter mudado). Não muda nada nos Corretores (público adulto, profissional).
+- Fontes: https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes · guia: https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file · https://www.mobiletime.com.br/noticias/09/12/2026/anpd-guia-afericao-idade-2/ · prazo: https://www.jusconsulta.com.br/noticias/anpd-adia-fiscalizacao-de-verificacao-de-idade-em-plataformas-para-marco-de-2027 · https://www.mattosfilho.com.br/unico/anpd-publica-guia-mecanismos/
+
+### Set/2026 (achado agora; confirma o item de 01/12) · Receita e CGSN: novos prazos de opção pelo Simples e pelo regime regular de IBS/CBS em 2027; cancelamento da opção do 1º semestre até 20/12/2026 [OF*] + [ESP]
+- Receita Federal publicou em setembro "Simples Nacional 2027: entenda os novos prazos"; CGSN prorrogou os prazos (fim de set/2026); escritórios repetem **20/12/2026** como último dia pra cancelar a opção pelo regime regular do 1º semestre de 2027.
+- **O que muda pra nós:** 20/12 cai num domingo, daqui a 9 dias (tratar sexta 18/12 como último dia útil) e a pergunta está no Bilhete desde 02/12 (resolução 029) sem resposta registrada. Regra de bolso: quem vende pra consumidor final fica melhor no Simples puro (aula de 11/12). Demanda D-20261211-professor-3 (Shelby, P1).
+- Fontes: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade · https://www8.receita.fazenda.gov.br/simplesnacional/noticias/NoticiaCompleta.aspx?id=c739e03c-8482-473f-8e82-f38ec3b13637 · https://www.cgibs.gov.br/embora-os-periodos-sejam-parecidos-tratam-de-escolhas-diferentes-por-isso-e-importante-entender-cada-situacao · https://gilli.adv.br/empresas-do-simples-nacional-tem-ate-20-de-dezembro-para-cancelar-opcao-pelo-regime-regular-de-ibs-e-cbs/
+
+### 26/11/2026 · Fórum Pix do Banco Central: plenária de novembro (pauta de MED e devoluções) [OF*] (pista: conteúdo não lido)
+- Imprensa de dezembro fala em "nova regra do Pix" que amplia o rastreio do dinheiro na contestação de fraude (MED em camadas). Nada indica que o MED passe a cobrir desacordo comercial.
+- **O que muda pra nós:** por enquanto nada; vale a aula de 02/12 (MED não cobre desistência). Conferir a norma quando o texto oficial abrir: se houver bloqueio cautelar mais amplo de saldo de quem recebe, o Pix dos Corretores no Mercado Pago entra no risco de caixa.
+- Fontes: https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Forum_Pix_Plenaria/20261126-Forum_Pix.pdf · https://www.spacemoney.com.br/economia/legislacao/nova-regra-pix
+
+### Lembrete de prazo (sem fato novo): Apple ainda sem aviso de revisão nas festas de 2026 [ESP]
+- Em anos anteriores a revisão ficou mais lenta perto do Natal (aviso de 02/12/2024). Atualização com os descritores de idade (prazo 12/01/2027) e a da 1.0.7 vão antes de ~20/12.
+- Fonte: https://www.macrumors.com/2024/12/02/app-store-review-times-holidays/
 
 ## Rodada de 02/12/2026 (professor-chefe, treino do setor)
 > Sem mudança encontrada no CDC (art. 49 relido) e no Decreto 7.962; Senacon, Procon-SP e CONAR sem nada que nos atinja; Play Assinaturas só com a mudança de 27/01/2027 já registrada. **Não abriram (permissão ou erro):** developer.apple.com/news, comunicado da ANPD sobre dosimetria, STJ.

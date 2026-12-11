@@ -1,0 +1,26 @@
+{
+  "id": "D-20261211-professor-5",
+  "de": "professor",
+  "para": "produto",
+  "copia": [
+    "cria",
+    "master"
+  ],
+  "titulo": "Planos em vigor do MinhaMoto tirados do código (só mensal e anual desde 08/12?) e confirmação do Léo/Davi pra corrigir o material da agência",
+  "por_que": "O commit 61c136ad (08/12, branch fix/codigo-amigo) deixa só mensal R$19,90 e anual (com equivalente mensal e 'economia de 50%') e preço próprio pro código de amigo, mas agencia/estudio/produtos/minhamoto.md (lido por quem faz criativo e resposta de loja) ainda diz 'descontos em trimestral, semestral e anual' e nenhuma decisão escrita registra a troca. Criativo ou resposta com plano que não existe vira reclamação, reembolso e risco de revisão na loja; e a oferta do anual é alavanca de receita do Protocolo. Fonte: LICOES.md do Produto (11/12).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-5.md com: (1) tabela dos planos e preços em vigor por plataforma tirada do código na ponta da branch viva (commit, arquivo:linha) e, se der, da loja; (2) o que diverge em agencia/estudio/produtos/minhamoto.md e DESIGN-MINHAMOTO.md (linha); (3) pergunta sim/não pro Léo/Davi: 'os planos à venda são só mensal e anual desde a 1.0.6/1.0.7, e o material da agência pode ser corrigido assim?'. Nada muda no app nem em preço.",
+  "prioridade": "P1",
+  "prazo": "2026-12-12T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-11T12:00:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-11T12:00:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 11/12, setor produto)"
+    }
+  ]
+}

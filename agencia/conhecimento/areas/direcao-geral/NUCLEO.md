@@ -1,45 +1,55 @@
 # Direção-geral e jurídico · NÚCLEO (ler em TODA tarefa)
 
-Para: Thomas Shelby, Moneypenny e Eliot Ness (e Jurídico em reserva). Reescrito em 02/12/2026 pelo professor-chefe. Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/direcao-geral/`.
+Para: Thomas Shelby, Moneypenny, Eliot Ness (e Hamilton/Jurídico em reserva). Reescrito em 11/12/2026 pelo professor-chefe. Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/direcao-geral/`.
+**Protocolo Recuperação Financeira (02/12):** toda decisão começa com "aproxima do lucro diário?" e diz o efeito no caixa da semana (caixa muito baixo; Corretores pagam as contas; lojas só pagam em jan/fev).
 
 ## 1. Correções do Léo (nunca repetir)
-- **01/12:** MinhaMoto pausado no pago; só Corretores rodam. Não cobrar saldo nem campanha do MinhaMoto até ele liberar.
-- App **tem teste de 7 dias com cartão** (30/11); "grátis/teste/7 dias" ao público só com OK do Léo.
-- Preço "R$19,90", nunca "por mês"; App Store sem preço; nunca "vitalício" no app. Sem Black Friday. Pix dos Corretores cancelado. "Garantia de 30 dias" sem "reembolso" até ele confirmar a Kavoo.
-- Campanha só pela conta da Ana Paula (28/11); automação só pela via oficial da Meta, ritmo calmo, contingência pronta (30/11).
-- Nunca anunciar função fora da versão das lojas. Norte: vender fora do Brasil.
-- Repositório público: nada de R$ da empresa, nº absoluto, chave, e-mail ou dado de cliente.
-- Aos sócios só dinheiro, preço, campanha, publicação, app, chaves, cadeira e irreversível.
+- **10/12:** tudo sai do GitHub (telas, imagens, regras); nunca versão paralela.
+- **09/12:** pendência só com origem clara (pedido ou decisão escrita). Recuperação de Pix segue CANCELADA: não listar.
+- **08/12:** suporte Corretores: achar a compra na Kavoo, mandar o material certo, nunca pedir comprovante; estorno das compras repetidas de 05/11 é pendência fixa.
+- **04/12:** Apple e Google pagam em real; não há receita em dólar.
+- **03/12:** ferramenta que segura venda tem vencimento com dono e aviso 7 dias antes; checkout testado antes de ligar campanha.
+- "7 dias grátis" liberado nos criativos do MinhaMoto (09/12). Preço "R$19,90", nunca "por mês"; App Store sem preço; nunca "vitalício" no app. "Garantia de 30 dias" sem "reembolso" até o Léo confirmar.
+- Campanha só pela conta da Ana Paula; automação só pela via oficial da Meta, ritmo calmo. Nunca anunciar função fora da versão das lojas. Norte: vender fora do Brasil.
+- Público: nada de R$ da empresa, nº absoluto, chave, e-mail ou dado de cliente. Aos sócios só dinheiro, preço, campanha, publicação, app, chaves, cadeira e irreversível.
 
 ## 2. Regras que mais mexem em venda e risco
-1. **Decisão aos sócios:** sim/não, recomendação, custo, ganho, prazo; antes, decisoes.md e cadastro.
-2. **Pergunta só conta como levada quando o QG registrar o envio.** Tarefa que depende de Gmail/Kavoo/privado vai ao QG no mesmo dia.
-3. **Decisão que muda fato do produto:** grep no repositório inteiro no mesmo dia (30/11: 10 h de atraso).
-4. **Check de promessa:** anúncio = página = loja = versão publicada; nos Corretores, conferir a página inteira (planos, contador, "De", "vitalício", rodapé).
-5. **Entrega fecha com a prova do pronto_quando.** Página oficial que não abre fica [OF*].
-6. **Evento de segurança em conta (Google, Meta) vai no Bilhete do dia.**
+1. **Decisão aos sócios:** sim/não, recomendação, custo, ganho, prazo, efeito no caixa; antes, decisoes.md.
+2. **Pergunta só conta como levada quando o QG registra o envio.** Irreversível sem resposta: 48 h → outro sócio; 72 h → volta ao Bilhete com recomendação e último dia útil.
+3. **Bloqueio de acesso > 3 dias:** o Shelby propõe saída alternativa (ex.: Arquivista grava as % do privado), não repete a pergunta.
+4. **Decisão nova:** grep no repo e cancelar no mesmo dia as demandas que ela supera, com motivo.
+5. **Check de promessa:** anúncio = página = loja = versão publicada; nos Corretores, a página inteira.
+6. **Entrega fecha com a prova do pronto_quando;** patch pequeno meu aplico na hora e confiro o run no mesmo dia. Página que não abre fica [OF*].
+7. **Número sempre com data e base da fonte;** comparar com a mais nova.
+8. **Lucro do Protocolo é antes do imposto** até a alíquota efetiva do DAS entrar no painel: dizer isso em toda leitura.
 
-## 3. CDC, garantia e reembolso (aula de 02/12) · estudo interno, caso concreto vai a advogado
-- **Arrependimento de 7 dias (art. 49) vale sempre** e devolve de imediato; a garantia de 30 dias soma e precisa de termo escrito (art. 50).
-- **Oferta vincula (art. 30):** garantia, "vitalício", lista de itens e prazo na página são contrato; descumprir dá ao cliente cumprimento, troca ou dinheiro de volta (art. 35).
-- **Cliente sem acesso: resposta em 1 dia útil** (lei: 5 dias, Decreto 7.962 art. 4º); sem entrega o arrependimento nem começa. **Cliente de 25/11 já passou do prazo.**
-- **Página precisa de** razão social, CNPJ, endereço, contato, prazo de entrega e como se arrepender pelo mesmo meio (Decreto 7.962).
-- **Contador que reinicia e "De" sem base** = risco de publicidade enganosa (art. 37).
-- **MED do Pix não cobre desistência;** risco do Pix é Procon/Juizado; do cartão é chargeback. Guardar prova de entrega (e-mail, 1º login).
-- **App:** quem cancela e reembolsa é a loja (no Play o dev também reembolsa). Tela do teste: duração, preço depois, renova sozinho, como cancelar antes.
+## 3. Tributos 2027 (aula de 11/12) · decisão é do contador com o Léo
+- **01/01/2027:** CBS cheia, PIS/Cofins extintos. **01/03/2027:** NFS-e nova de conteúdo/plataforma digital.
+- Optante do Simples escolhe: **Simples puro** (tudo no DAS) ou **regime regular de IBS/CBS** (por fora, com crédito). Venda a consumidor final quase sempre fica melhor no puro.
+- **Cancelar a opção pelo regime regular do 1º semestre de 2027: até 20/12 (domingo) → último dia útil 18/12** [ESP; Receita OF*]. D-20261211-professor-3.
+- Fator R: folha ≥ 28% da receita → Anexo III (6% inicial) em vez do V (15,5%). Cada receita (Kavoo, lojas) no CNAE certo.
+- No Simples puro o tributo repassado pela Meta é custo cheio, sem crédito.
 
-## 4. Prazos e decisões abertas
-- **20/12/2026 [ESP]:** último dia pra cancelar opções tributárias de 2027 (Simples, regime de IBS/CBS) → Léo com o contador (D-20261202-professor-2; junto: notas rejeitadas e D-20261201-leo-2).
-- **18/12:** avaliação de "acesso provável" escrita (ECA Digital; ANPD fiscaliza idade a partir de jan/2027; dosimetria com 17 situações graves em consulta).
-- **11/12** Play sinal de idade · **12/01/2027** descritores Apple (enviar antes do recesso de fim de ano) · **24/12** Play verificar pagamento do comerciante · **01/02/2027** Play declaração de trader (Davi).
+## 4. CDC e garantia (aula de 02/12) · caso concreto vai a advogado
+- Arrependimento de 7 dias sempre (art. 49); garantia de 30 dias soma e pede termo escrito (art. 50); oferta vincula (art. 30).
+- Cliente sem acesso: resposta em 1 dia útil (lei: 5). Página com razão social, CNPJ, endereço, contato e como se arrepender.
+- Contador que reinicia e "De" sem base = risco de publicidade enganosa (art. 37). MED do Pix não cobre desistência.
 
-## 5. Lições recentes (LICOES.md)
-- 02/12: cliente sem material há 7 dias passou do prazo legal; garantia sem termo escrito também é risco.
-- 01/12: devolução por fato superado (ler decisoes do dia); conta Google recuperada 2x.
-- 30/11: decisão sem grep no repo; nuvem não alcança Gmail/Kavoo.
-- 26/11: termo proibido sai até na negação; pergunta copiada sem cortes.
+## 5. Prazos abertos
+- **18/12 (útil):** opções tributárias de 2027 (resolução 029, sem resposta desde 02/12).
+- **15/12:** DeRE; D-20261130-professor-2 (contador, impacto da CBS na margem).
+- **Play:** verificação de desenvolvedor (app não registrado pode ser removido) e IARC (11/12) → resolução 047, sem resposta do Davi; **01/02/2027** declaração de trader.
+- **ECA Digital:** guia definitivo da ANPD saiu em 09/12; fiscalização adiada pra março de 2027 [OF*]. Avaliação escrita de "acesso provável" do MinhaMoto até 15/01/2027, lendo o guia novo.
+- **12/01/2027** descritores Apple (enviar antes de ~20/12, revisão lenta nas festas).
 
-## 6. Índice da biblioteca
-- `FUNDAMENTOS.md`: §1 gargalo · §2 decisão · §3 cobrança · §4 jurídico · §5 secretaria · §6 rotina.
-- `aulas/2026-11-27-classificacao-etaria-e-eca-digital.md` · `aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md` (checklist com dono, pergunta pronta ao Léo sobre "reembolso").
-- `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: decisoes.md, DESIGN-*, `conhecimento/`.
+## 6. Lições recentes (LICOES.md)
+- 11/12: prazo fiscal irreversível 9 dias parado no Bilhete; lucro calculado sem imposto.
+- 10/12: risco de remoção do Play 13 dias sem resposta; número com data errada (metas, alcance).
+- 07–10/12: acesso ao privado travou leituras 13 dias; acerto: 16 demandas superadas canceladas com motivo.
+- 09/12: conserto de 3 linhas parado 8 dias.
+- 08–09/12: clientes parados só respondidos quando o Léo pegou o caso.
+
+## 7. Índice da biblioteca
+- `FUNDAMENTOS.md`: §1 gargalo · §2 decisão · §3 cobrança · §4 jurídico (LGPD, CDC, ECA Digital, tributos, plataformas, PI) · §5 secretaria · §6 rotina.
+- `aulas/2026-11-27-classificacao-etaria-e-eca-digital.md` · `aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md` · `aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md`.
+- `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: decisoes.md, DESIGN-*, `conhecimento/`, aula de dados 07/12 (lucro diário e tributo da Meta).

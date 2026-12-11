@@ -13,6 +13,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Regras de marca 
 - Ângulo = o motivo pelo qual alguém compra (economia, rapidez, destaque, confiança, medo de perder a venda). Cada ângulo abre um público diferente.
 - No leilão atual da Meta, criativos parecidos dividem a mesma entrega: diversidade real é ângulo + formato + pessoa + cenário diferentes.
 - **Como aplicamos aqui:** os 6 estilos dos Corretores (Historinha, Quiz, Split-screen e mais 3) são o mapa de diversidade. Vencedor vira base de variações de gancho.
+- **Conceito = nível de consciência × persona × ângulo (aula 11/12):** iteração muda a execução do mesmo trio; diversificação muda um eixo E a abertura visual. Toda ficha leva nível, persona e ângulo.
 
 ## 3. Formatos por plataforma
 - **Reels/TikTok:** vertical 9:16, área segura (evitar texto nas bordas de cima e de baixo), legenda queimada (muita gente vê sem som), ritmo de corte rápido no começo.
@@ -45,7 +46,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Regras de marca 
 - Lê o radar de tendências e as NOVIDADES das plataformas.
 
 ---
-## Índice da biblioteca completa (atualizado em 07/12/2026)
+## Índice da biblioteca completa (atualizado em 11/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -53,3 +54,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 2026-11-25 | `aulas/2026-11-25-retencao-de-video-hook-e-hold-rate.md` | Retenção de vídeo de anúncio: taxa de gancho, retenção e iteração de ganchos |
 | 2026-12-02 | `aulas/2026-12-02-criativo-modular-direcao-de-gravacao-da-expert.md` | Criativo modular com a expert: roteiro e direção de gravação em blocos (gancho × corpo × CTA), códigos G/B/C e leitura por parte |
 | 2026-12-07 | `aulas/2026-12-07-fadiga-e-refresh-de-criativo-vencedor.md` | Fadiga e refresh do vencedor: fadiga por vídeo contra o próprio passado, por que a frequência engana, cópia nova não herda veredito, publicação existente (ID do post), escada de refresh, teste justo de novatos e cadência |
+| 2026-12-11 | `aulas/2026-12-11-niveis-de-consciencia-e-mapa-de-angulos.md` | Níveis de consciência (Schwartz) e sofisticação de mercado: mapa nível × persona × ângulo, iteração × diversificação de conceito no Andromeda, o que abrir em cada nível, buracos do mapa dos Corretores e estilos × nível do MinhaMoto |

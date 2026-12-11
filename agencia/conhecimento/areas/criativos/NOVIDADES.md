@@ -1,6 +1,18 @@
 # Criativos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 07/12/2026. Pesquisado em 24/11, 25/11, 02/12 e 07/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 11/12/2026. Pesquisado em 24/11, 25/11, 02/12, 07/12 e 11/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 11/12/2026 (professor-chefe)
+> Janela 07/12 a 11/12: **nenhuma mudança oficial nova** em formato, especificação, política de criativo ou ferramenta de IA de anúncio na Meta, no TikTok ou no YouTube encontrada. Neste ambiente a leitura de páginas falhou (proxy recusou os sites e não havia leitor de página); só títulos e URLs de busca. Os dois itens abaixo são oficiais pela URL (about.fb.com/news/2026/12/…), conteúdo não aberto. Pistas sem leitura, fora: "Meta Ads Updates: December 2026 Changelog" (admakeai.com) e vários artigos de agência sobre a coluna "Creative Diversity" (já registrada em 26/08, segue como alerta, não prova).
+
+### 12/2026 · Instagram lança "ReelTalk", série em que o Instagram explica o que molda os algoritmos (com Jimmy Rees) [OF, conteúdo não aberto]
+- **O que muda pra nós:** nada no pago. No orgânico (3 carrosséis + 1 Reels/dia desde 08–09/12), vale o Disney assistir e trazer o que o próprio Instagram diz sobre recomendação pra `FUNDAMENTOS.md` §4, marcado [OF].
+- Fonte: https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/ · cobertura: https://www.bandt.com.au/instagram-launches-podcast-with-jimmy-rees-to-unpack-its-algorithms/
+
+### 12/2026 · Muse for Small Business (agente de IA da Meta para pequenas empresas) chega à Austrália; Muse chega à UE [OF, conteúdo não aberto]
+- Lançado nos EUA em 29/09/2026 (https://about.fb.com/news/2026/09/introducing-muse-small-business/). Expansão por país; Brasil não citado nos títulos.
+- **O que muda pra nós:** nada agora. Se chegar ao Brasil, é ferramenta de IA que mexe em post e anúncio: entra só com OK do Léo, nunca com rosto ou voz da Ana Paula, e tudo revisado antes.
+- Fonte: https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/ · https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
 
 ## Rodada de 07/12/2026 (professor-chefe)
 > Janela 02/12 a 07/12: **nenhuma mudança oficial nova** em formato, especificação ou ferramenta de IA de criativo de anúncio na Meta ou no TikTok. Os dois itens abaixo são fiscalização e política (orgânico do Instagram e regulador europeu). Não abriram neste ambiente: about.fb.com/news, mudanças fora de ciclo 2026 da Marketing API, creators.instagram.com, help.instagram.com, facebook.com/business/help. Abriram: newsroom do TikTok (04/12 só retrospectiva), blog ads.tiktok.com, Geekout (última 27/11), Social Media Today, PPC Land, WERSM. Pista sem data e sem oficial, fora: anúncio de 5 s depois de Reels orgânico com mais de 60 s (eMarketer).

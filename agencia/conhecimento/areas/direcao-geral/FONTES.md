@@ -40,3 +40,12 @@
 - Google Play, política de Assinaturas: https://support.google.com/googleplay/android-developer/answer/9900533?hl=pt-BR · reembolso e revogação pelo Console: https://support.google.com/googleplay/android-developer/answer/2741495?hl=pt-br
 - Google Play, declaração de trader: https://support.google.com/googleplay/android-developer/answer/18100766?hl=en-GB
 - Hotmart, termo de compra (referência de mercado pra garantia e chargeback; regra da plataforma, não lei): https://www.hotmart.com/legal/pt-BR/purchase-terms
+
+## Acrescentadas em 11/12/2026 (professor-chefe)
+- Receita Federal, Simples Nacional 2027 (prazos de opção e regime regular de IBS/CBS): https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade
+- Portal do Simples Nacional, notícias oficiais: https://www8.receita.fazenda.gov.br/simplesnacional/noticias/NoticiaCompleta.aspx?id=c739e03c-8482-473f-8e82-f38ec3b13637
+- Comitê Gestor do IBS (CGIBS): https://www.cgibs.gov.br/
+- LC 214/2025 (IBS/CBS) e LC 227/2026: https://planalto.gov.br/ccivil_03/leis/lcp/LCP214.htm · https://planalto.gov.br/ccivil_03/leis/lcp/Lcp227.htm
+- ANPD, Guia definitivo de Mecanismos de Aferição de Idade (09/12/2026): https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file
+- Banco Central, plenárias do Fórum Pix (pauta de MED e devoluções): https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Forum_Pix_Plenaria/20261126-Forum_Pix.pdf
+- Pista (contabilidade, conferir no oficial): Unclik (fator R, split payment em infoproduto) https://unclik.com.br/conteudos/fator-r-anexo-iii-anexo-v-negocios-digitais/ · Agilize (anexos 2026) https://agilize.com.br/artigos/atividades-anexos-simples-nacional-2026/ · Jusbrasil (cancelamento do regime regular) https://www.jusbrasil.com.br/artigos/simples-nacional-e-ibs-cbs-em-2027-o-que-e-o-regime-regular-e-ate-quando-e-possivel-cancelar-a-opcao/7957359617
