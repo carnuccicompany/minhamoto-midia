@@ -19,6 +19,7 @@ from mm import W, H, clamp, ease, ease_io, lerp, prog
 N = 6
 NOME = "Quanto custa cada km"
 TMP = os.path.normpath(os.path.join(mm.AQUI, "..", "..", "..", "..", "..", "_tmp", "p6"))
+TMP_VOZ = os.path.normpath(os.path.join(TMP, "..", "estilo_6"))   # cópia da narração com os respiros (o MP3 original não muda)
 
 PAPEL = (251, 249, 243)
 CANETA = mm.AZUL_ESC                 # traço azul oficial
@@ -222,8 +223,8 @@ class Desenho:
 
 class Escrita:
     """Texto lido (Poppins) "escrito" pelo lápis: aparece da esquerda pra direita, com a ponta fazendo o vaivém da letra."""
-    def __init__(s, txt, peso, tam, cor, graus=-3.0, grao=0.14):
-        base = mm._linha(txt, peso, int(tam), tuple(cor), "", tuple(cor), 0).copy()
+    def __init__(s, txt, peso, tam, cor, graus=-3.0, grao=0.14, destaque="", cor_destaque=None):
+        base = mm._linha(txt, peso, int(tam), tuple(cor), destaque, tuple(cor_destaque or cor), 0).copy()
         a = np.asarray(base.getchannel("A")).astype(np.float32); G = np.resize(np.tile(_grao(grao), (1, 4)), a.shape) if a.shape[1] > 2560 else np.tile(_grao(grao), (1, 4))[:a.shape[0], :a.shape[1]]
         base.putalpha(Image.fromarray((a * G).astype(np.uint8)))
         s.w0, s.h0 = base.size; s.g = graus; s.lay = base.rotate(graus, resample=Image.BICUBIC, expand=True); s.n = max(2, len(txt.replace(" ", "")))
@@ -238,6 +239,30 @@ class Escrita:
         p = clamp(p); dx = (p - 0.5) * s.w0; dy = math.sin(p * s.n * 2 * math.pi) * s.tam * 0.2 + s.tam * 0.05
         a = math.radians(-s.g); return dx * math.cos(a) - dy * math.sin(a), dx * math.sin(a) + dy * math.cos(a), 0.0
     def caixa(s, cx, cy): return (cx - s.lay.width / 2, cy - s.lay.height / 2, cx + s.lay.width / 2, cy + s.lay.height / 2)
+
+
+@functools.lru_cache(maxsize=None)
+def _adesivo_icone(lado=150, graus=-7.0):
+    """Ícone oficial do app (assets/icon.png) como adesivo colado na folha: borda branca de adesivo + sombra curta."""
+    ic = Image.open(os.path.join(mm.ASSETS, "icon.png")).convert("RGBA").resize((lado, lado), Image.LANCZOS)
+    b = 10; S = 2; tot = lado + 2 * b
+    m = Image.new("L", (tot * S, tot * S), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, tot * S - 1, tot * S - 1), int(lado * 0.26) * S, fill=255)
+    m = m.resize((tot, tot), Image.LANCZOS); lay = Image.new("RGBA", (tot, tot), (255, 255, 255, 0)); lay.putalpha(m)
+    mi = Image.new("L", (lado * S, lado * S), 0); ImageDraw.Draw(mi).rounded_rectangle((0, 0, lado * S - 1, lado * S - 1), int(lado * 0.22) * S, fill=255)
+    ic.putalpha(Image.fromarray(np.minimum(np.asarray(ic.getchannel("A")), np.asarray(mi.resize((lado, lado), Image.LANCZOS)))))
+    lay.alpha_composite(ic, (b, b)); lay = lay.rotate(graus, resample=Image.BICUBIC, expand=True)
+    sh, pad, dy = mm.sombra_de(lay, 10, 0.35, 6); out = Image.new("RGBA", (lay.width + 2 * pad, lay.height + 2 * pad), (0, 0, 0, 0))
+    out.alpha_composite(sh, (0, dy)); out.alpha_composite(lay, (pad, pad)); return out
+
+
+class Adesivo:
+    """O ícone do app colado na folha: cai girando um pouco e assenta com mola (p = 0..1)."""
+    def desenha(s, img, cx, cy, p, t=0.0, alpha=1.0):
+        if p <= 0 or alpha <= 0: return
+        lay = _adesivo_icone(); k = 0.55 + 0.45 * mm.mola(p)
+        mm.cola_centro(img, lay, cx, cy - 26 * (1 - ease(p)), alpha * clamp(p / 0.25), k, 10 * (1 - ease(p)))
+    def ponta(s, p): return 0.0, 0.0, 1.0
+    def caixa(s, cx, cy): w = _adesivo_icone().width / 2; return (cx - w, cy - w, cx + w, cy + w)
 
 
 # =====================================================================================================================
@@ -596,17 +621,42 @@ class Item:
         x, y = s.pos(t); px, py, lv = s.obj.ponta(prog(t, s.t0, s.t1 - s.t0)); return x + px, y + py, lv
 
 
+def com_pausas(tp, pausas):
+    """Cópia dos tempos com silêncio inserido depois de cada fala listada: {fala: segundos}. Guarda os cortes
+    (no tempo do áudio original) em tp["pausas"] pra montar a cópia da narração com os mesmos silêncios."""
+    import copy
+    tp = copy.deepcopy(tp); cortes = []
+    for f in sorted(pausas):
+        fim = tp["falas"][f]["t1"]; prox = tp["falas"][f + 1]["t0"]
+        cortes.append((round(fim + min(0.12, (prox - fim) / 2), 3), pausas[f]))
+    tp["pausas"] = cortes
+    desl = lambda fala: sum(p for f, p in pausas.items() if fala > f)
+    for x in tp["palavras"]: d = desl(x["fala"]); x["t0"] = round(x["t0"] + d, 3); x["t1"] = round(x["t1"] + d, 3)
+    for i, x in enumerate(tp["falas"]): d = desl(i); x["t0"] = round(x["t0"] + d, 3); x["t1"] = round(x["t1"] + d, 3)
+    return tp
+
+# respiros na fala (G2, 10/12): "de graça" riscado, a conta com o "?" de "sobra", o círculo no custo por km, a página
+# que vira pro CTA antes do "Baixe". Nunca parado: o lápis/página seguem se mexendo.
+PAUSAS = {"G2": {0: 0.4, 1: 0.4, 2: 0.5, 3: 0.4}}
+FIM_CTA = 1.15                           # o CTA segura ~1 s depois do fim da fala
+
+
 class Peca:
     def __init__(s, g):
-        s.g = g; s.tp = tp = voz.tempos(N, g); F = lambda i: voz.fala_t(tp, i); P = lambda tr, f=None, o=0: voz.palavra_t(tp, tr, f, o)
+        s.g = g; s.tp = tp = voz.tempos(N, g)
+        if g in PAUSAS and tp.get("real"): s.tp = tp = com_pausas(tp, PAUSAS[g])
+        F = lambda i: voz.fala_t(tp, i); P = lambda tr, f=None, o=0: voz.palavra_t(tp, tr, f, o)
         s.F = [F(i) for i in range(5)]
         (g0, g1), (a0, a1), (b0, b1), (c0, c1), (z0, z1) = s.F
         s.t_apaga = a0 - 0.14                  # o rabisco do gancho é apagado quando começa a fala 1
         s.t_vira = b0 - 0.12                   # a página vira quando começa a fala 2
-        s.t_capa = z1 + 0.02                   # a fala do CTA toca com legenda sobre o caderno; a capa fecha quando ela termina
-        s.t_cta = s.t_capa + 0.14              # o mm.cta já vem desenhado na capa que fecha (sem quadro vazio; a legenda já saiu)
+        # "Baixe" nunca solto (10/12): o CTA entra JUNTO com a palavra "Baixe". A capa do caderno fecha por cima da
+        # página logo antes; o título "Baixe agora o MinhaMoto" do mm.cta aparece (0,35 s) enquanto "Baixe" é dito.
+        s.t_baixe = z0
+        s.t_cta = s.t_baixe - 0.42
+        s.t_capa = s.t_cta                     # o logo do CTA já vem na capa que fecha (nenhum quadro vazio na virada)
         s.t_fecha = s.t_capa + 0.36            # capa fechada
-        s.dur = min(s.t_cta + mm.CTA_DUR, 28.0)
+        s.dur = round(max(s.t_cta + mm.CTA_DUR, z1 + FIM_CTA), 3)
         s.itens = []; s.sfx = []; s.tremores = []
         fx = lambda x, y: (lambda t, x=x, y=y: (x, y))
         add = lambda *a, **k: s.itens.append(Item(*a, **k))
@@ -635,40 +685,55 @@ class Peca:
         # ---------------- fala 1: "Se você não sabe quanto custa cada km, você não sabe quanto sobra no fim do dia." ----------------
         # conta rabiscada: entregas − combustível = ?   (sem valor em R$)
         t = max(P("quanto", 1) - 0.1, s.t_apaga + 0.2); add(d_pacotes(0.98), fx(118, yc - 128), t, t + 0.62, "p1")
-        s.e_ent = Escrita("entregas", 600, 40, GRAFITE, graus=-2); add(s.e_ent, fx(244, yc + 176), t + 0.64, t + 0.84, "p1", som_=False)
+        s.e_ent = Escrita("entregas", 700, 44, GRAFITE, graus=-2); add(s.e_ent, fx(262, yc + 178), t + 0.64, t + 0.84, "p1", som_=False)
         t = P("cada", 1) - 0.1; add(d_sinal("-"), fx(372, yc), t, t + 0.12, "p1")
         add(d_bomba(0.98), fx(446, yc - 128), t + 0.15, t + 0.8, "p1")
-        s.e_comb = Escrita("combustível", 600, 40, GRAFITE, graus=-2); add(s.e_comb, fx(530, yc + 176), t + 0.82, t + 1.05, "p1", som_=False)
+        s.e_comb = Escrita("combustível", 700, 44, GRAFITE, graus=-2); add(s.e_comb, fx(560, yc + 178), t + 0.82, t + 1.05, "p1", som_=False)
         t = P("você", 1, 1) - 0.02; add(d_sinal("="), fx(636, yc - 12), t, t + 0.2, "p1")
         t = P("quanto", 1, 1) - 0.05; add(d_interrogacao(0.74, 6.4, CANETA, True, 6), fx(741, yc - 124), t, t + 0.7, "p1")
-        s.e_sobra = Escrita("sobra", 600, 40, GRAFITE, graus=-2); add(s.e_sobra, fx(852, yc + 176), t + 0.72, t + 0.92, "p1", som_=False)
+        s.e_sobra = Escrita("sobra", 700, 44, GRAFITE, graus=-2); add(s.e_sobra, fx(852, yc + 178), t + 0.72, t + 0.92, "p1", som_=False)
 
         # ---------------- fala 2 (página 2 + celular com a tela real de Combustível) ----------------
-        # "No MinhaMoto, você lança o abastecimento e ele mostra na hora quanto custa cada km rodado."
+        # "No app MinhaMoto, você lança o abastecimento e ele mostra na hora quanto custa cada km rodado."
         s.t_cel = s.t_vira + 0.25              # entrada do celular (por cima da página virando)
-        t = P("lança", 2) - 0.1
-        add(d_bomba(0.74, 4.8, 14), fx(112, 836), t, t + 0.5, "p2", lado=-1)
+        # "No app MinhaMoto": o celular fica à esquerda e, na coluna da direita, o ícone oficial do app é colado na folha
+        # como adesivo, "MinhaMoto" escrito à mão em azul embaixo e uma seta riscada até o celular (a marca é este app).
+        try: tm = P("MinhaMoto", 2)
+        except KeyError: tm = s.t_cel + 0.3
+        s.t_marca = max(tm - 0.12, s.t_cel + 0.25)
+        add(Adesivo(), fx(814, 652), s.t_marca, s.t_marca + 0.42, "p2", lapis=None, som_=False)
+        s.e_marca = Escrita("MinhaMoto", 700, 40, mm.AZUL, graus=-3)
+        add(s.e_marca, fx(812, 790), s.t_marca + 0.3, s.t_marca + 0.62, "p2", som_=False, lapis=None)   # o lápis não passa por cima da marca
+        add(d_seta(((0, 0), (-14, 44), (-46, 80), (-92, 96)), CANETA, 5.0, 51), fx(770, 846), s.t_marca + 0.66, s.t_marca + 0.9, "p2", lapis=None)   # sem lápis: o corpo dele cobriria o "MinhaMoto"
+        t = max(P("lança", 2) - 0.1, s.t_marca + 0.96)
+        add(d_bomba(0.74, 4.8, 14), fx(752, 1000), t, t + 0.42, "p2")
         s.t_toque = P("abastecimento", 2) + 0.42
-        add(d_seta(((0, 0), (10, 110), (64, 196), (128, 222)), CANETA, 5.0), fx(176, 1064), t + 0.54, s.t_toque - 0.06, "p2", lado=-1)
+        add(d_seta(((0, 0), (-6, 60), (-40, 104), (-92, 120)), CANETA, 5.0, 53), fx(780, 1196), t + 0.45, s.t_toque - 0.06, "p2")
         s.t_zoom1 = P("mostra", 2) - 0.1        # sobe a tela e aproxima no "R$ 0,16 por km"
         tc = P("quanto", 2) - 0.05
-        add(d_circulo(132, 82, mm.LIMAO, 7.5), s.ancora(590, 1832), tc, tc + 0.4, "fone", sai=c0 - 0.2, lapis=mm.LIMAO, lado=2)
+        # destaque sem lápis por cima do print (ERROS 29): o anel se risca sozinho, por fora do texto
+        add(d_circulo(128, 88, mm.LIMAO, 7.0), s.ancora(590, 1840), tc, tc + 0.4, "fone", sai=c0 - 0.2, lapis=None)
 
         # ---------------- fala 3 (mesmo celular: rola até a comparação de postos) ----------------
         # "E compara os postos: qual rende mais e sai mais barato. Abastecer certo é dinheiro no seu bolso."
         s.t_rola = c0 - 0.2
         s.t_sai3 = P("Abastecer", 3) - 0.15     # volta pro celular inteiro
-        t = s.t_rola + 0.82                     # prova pelo texto real: "Mais econômico: Posto Central" (traço rápido, lápis por baixo)
-        add(d_sublinhado(432, GIZ, 6.0, 33, duplo=False), s.ancora(102, 4246, canto=True), t, t + 0.3, "fone", sai=s.t_sai3 - 0.1, lapis=GIZ, lado=2)
+        t = s.t_rola + 0.82                     # prova pelo texto real: "Mais econômico: Posto Central" (traço rápido, sem lápis por cima)
+        add(d_sublinhado(432, GIZ, 6.0, 33, duplo=False), s.ancora(102, 4246, canto=True), t, t + 0.3, "fone", sai=s.t_sai3 - 0.1, lapis=None)
         t = t + 0.38                         # "...o preço faz o Posto Central sair mais barato."
-        add(d_sublinhado(358, GIZ, 6.0, 37, duplo=False), s.ancora(101, 4374, canto=True), t, t + 0.3, "fone", sai=s.t_sai3 - 0.1, lapis=GIZ, lado=2)
+        add(d_sublinhado(358, GIZ, 6.0, 37, duplo=False), s.ancora(101, 4374, canto=True), t, t + 0.3, "fone", sai=s.t_sai3 - 0.1, lapis=None)
         t = P("Abastecer", 3) + 0.45
         add(d_moedas(1.05), fx(684, 792), t, P("seu", 3) + 0.15, "p2")
 
-        # ---------------- fala do CTA sobre o caderno: "Baixe agora e descubra quanto sua moto custa por km." ----------------
-        s.t_volta = P("descubra", 4) - 0.12     # a tela rola de volta pro custo por km
-        t = max(P("custa", 4) - 0.05, s.t_volta + 0.95)
-        add(d_circulo(62, 40, mm.LIMAO, 5.0, 45), s.ancora(590, 1832), t, t + 0.32, "fone", lapis=mm.LIMAO, lado=2)
+        # ---------------- fala do CTA: "Baixe agora o MinhaMoto e descubra quanto sua moto custa por km." ----------------
+        # o título do mm.cta é o texto de "Baixe agora o MinhaMoto"; o resto da fala é escrito à mão na capa, entre o
+        # botão e os selos (sem legenda duplicando o texto grande do CTA).
+        try: td = P("descubra", 4)
+        except KeyError: td = s.t_cta + 1.8
+        s.t_nota = max(td + 0.02, s.t_cta + 2.3) - s.t_cta        # depois que a mão do toque sai        # tempo local do CTA
+        s.n1 = Escrita("Descubra quanto sua moto", 600, 44, (226, 234, 248), graus=-2, grao=0.06)
+        s.n2 = Escrita("custa por km", 700, 48, (226, 234, 248), graus=-2, grao=0.06, destaque="km", cor_destaque=mm.LIMAO)
+        s.NOTA = ((W / 2, 1256), (W / 2 + 10, 1316))
 
         # ---------------- som: um risco de lápis por traço, página virando, toques ----------------
         for i, it in enumerate(s.itens):
@@ -676,28 +741,32 @@ class Peca:
             t0 = max(it.t0, 0.02); d = it.t1 - t0; k = 0
             while d > 0.12:
                 dd = min(d, 0.36 + 0.07 * ((i + k) % 3)); s.sfx.append((t0, som.risco(dd, 40 + i * 7 + k), -9.0)); t0 += dd + 0.07; d -= dd + 0.07; k += 1
-        s.sfx += [(s.t_vira, "pagina", -5), (s.t_cel + 0.5, "pop", -11), (s.t_toque, "clique", -8),
+        s.sfx += [(s.t_vira, "pagina", -5), (s.t_cel + 0.5, "pop", -11), (s.t_marca + 0.08, "pop", -12), (s.t_toque, "clique", -8),
                   (s.t_zoom1, "whoosh", -15), (s.t_rola, "whoosh_desce", -15), (s.t_sai3, "whoosh", -17),
-                  (s.t_capa, "pagina", -5), (s.t_cta + 0.02, "pop", -10), (s.t_cta + 0.78, "pop", -13), (s.t_cta + 1.95, "clique", -7), (s.t_volta, "whoosh", -18)]
+                  (s.t_capa, "pagina", -5), (s.t_cta + 0.02, "pop", -10), (s.t_cta + 0.78, "pop", -13), (s.t_cta + 1.95, "clique", -7),
+                  (s.t_cta + s.t_nota, som.risco(0.5, 91), -13), (s.t_cta + s.t_nota + 0.6, som.risco(0.4, 92), -13)]
         s.jobs = sorted([it for it in s.itens if it.lapis is not None], key=lambda it: it.t0)
-        s.barreiras = [s.t_vira + 0.1, s.t_zoom1, s.t_rola + 0.2, s.t_sai3 + 0.1, s.t_volta + 0.2, s.t_capa]
+        s.barreiras = [s.t_vira + 0.1, s.t_zoom1, s.t_rola + 0.2, s.t_sai3 + 0.1, s.t_capa]
         # legenda: blocos por expressão, escolhidos à mão; o bloco entra inteiro, centralizado, sempre no mesmo corpo.
+        # A fala do CTA não tem legenda: o título do cartão ("Baixe agora o MinhaMoto") e a nota escrita na capa
+        # ("Descubra quanto sua moto custa por km") são o texto dela (sem duplicar o texto grande do CTA).
+        novo2 = tp["falas"][2]["texto"].startswith("No app")
         cortes = {0: ["Motoboy:", "você sabe quanto", "paga pra rodar", "1 km?"] if g == "G1" else ["Você pode estar", "trabalhando de graça", "e nem sabe."],
-                  4: ["Baixe agora", "e descubra", "quanto sua moto", "custa por km."],
                   1: ["Se você não sabe", "quanto custa", "cada km,", "você não sabe", "quanto sobra", "no fim do dia."],
-                  2: ["No MinhaMoto,", "você lança", "o abastecimento", "e ele mostra", "na hora", "quanto custa", "cada km rodado."],
+                  2: (["No app MinhaMoto,"] if novo2 else ["No MinhaMoto,"]) + ["você lança", "o abastecimento", "e ele mostra", "na hora", "quanto custa", "cada km rodado."],
                   3: ["E compara os postos:", "qual rende mais", "e sai mais barato.", "Abastecer certo", "é dinheiro", "no seu bolso."]}
-        dest = {0: "1|km" if g == "G1" else "graça", 1: "sobra", 2: "MinhaMoto|km", 3: "barato|bolso", 4: "km"}
+        dest = {0: "1|km" if g == "G1" else "graça", 1: "sobra", 2: "km", 3: "barato|bolso"}
         s.blocos = []
-        for f in range(5):
+        for f in range(4):
             pal = [p for p in tp["palavras"] if p["fala"] == f]; i = 0
             for c in cortes[f]:
                 n = len(c.split()); b = pal[i:i + n]; assert " ".join(p["w"] for p in b) == c, (c, [p["w"] for p in b])
+                assert c.split()[-1].lower().strip(",.:?") not in mm.NAO_TERMINA, c
                 s.blocos.append(dict(txt=c, ini=b[0]["t0"] - 0.05, fim=b[-1]["t1"] + 0.3, dest=dest[f])); i += n
             assert i == len(pal), f
         for i, b in enumerate(s.blocos[:-1]):                    # emenda os blocos vizinhos: a fita nunca fica vazia
-            if s.blocos[i + 1]["ini"] - b["fim"] < 0.45: b["fim"] = s.blocos[i + 1]["ini"]
-        s.blocos[-1]["fim"] = s.t_capa + 0.1
+            if s.blocos[i + 1]["ini"] - b["fim"] < 0.6: b["fim"] = s.blocos[i + 1]["ini"]
+        s.blocos[-1]["fim"] = s.t_fecha                          # a capa que fecha cobre a última legenda
         if s.blocos[0]["ini"] < 0.1: s.blocos[0]["ini"] = -0.5       # no 1º quadro a legenda já está inteira
         s.leg_tam = 76
         while max(mm.larg(b["txt"], 800, s.leg_tam) for b in s.blocos) > (mm.TX1 - mm.TX0) - 40: s.leg_tam -= 2
@@ -710,12 +779,11 @@ class Peca:
         return img
 
     # ---------- celular: sempre com o topo ABAIXO da fita da legenda (nada do print fica atrás dela) ----------
-    ZI = dict(larg=470, topo=490, cx=540, rolar=1)                       # inteiro, apresentado
+    ZI = dict(larg=470, topo=490, cx=430, rolar=1)                       # inteiro, apresentado (à esquerda: o ícone do app à direita)
     Z1 = dict(larg=1000, topo=486, cx=540, rolar=900)                    # tela rolada + zoom: "R$ 0,16 por km" no meio da área
     Z2 = dict(larg=1000, topo=486, cx=540, rolar=3562)                   # comparação de postos: texto "Mais econômico" no meio
     Z3 = dict(larg=470, topo=490, cx=398, rolar=3562)                    # inteiro, à esquerda (moedas à direita)
 
-    Z4 = dict(larg=470, topo=490, cx=398, rolar=1)                       # fala do CTA: de volta ao custo por km
 
     def estado(s, t):
         def mist(a, b, e, afasta=0.0):
@@ -723,8 +791,7 @@ class Peca:
         if t < s.t_zoom1: st = dict(s.ZI)
         elif t < s.t_rola: st = mist(s.ZI, s.Z1, ease_io(prog(t, s.t_zoom1, 0.75)))
         elif t < s.t_sai3: st = mist(s.Z1, s.Z2, ease_io(prog(t, s.t_rola, 0.8)), afasta=180)
-        elif t < s.t_volta: st = mist(s.Z2, s.Z3, ease_io(prog(t, s.t_sai3, 0.75)))
-        else: st = mist(s.Z3, s.Z4, ease_io(prog(t, s.t_volta, 0.9)))
+        else: st = mist(s.Z2, s.Z3, ease_io(prog(t, s.t_sai3, 0.75)))
         st["larg"] = int(round(st["larg"] / 2) * 2); st["topo"] += 2.0 * math.sin(t * 1.5)      # o aparelho respira de leve
         return st
 
@@ -809,9 +876,28 @@ class Peca:
             cy = (FITA[1] + FITA[3]) / 2; x = W / 2 - mm.larg(b["txt"], 800, tm) / 2
             for w in b["txt"].split(" "):
                 lw = mm.larg(w, 800, tm); cxw = W / 2 + (x + lw / 2 - W / 2) * k
-                mm.texto(img, w, cxw, cy - tm * 0.78 * k, 800, tm, mm.BRANCO, a, b["dest"], mm.LIMAO, "m", True, k, 3)
+                if w.strip(",.:;!?") == "MinhaMoto":       # a marca na legenda sempre em azul claro (10/12), nunca limão
+                    mm.texto(img, w, cxw, cy - tm * 0.78 * k, 800, tm, mm.AZUL_CLARO, a, "", mm.LIMAO, "m", True, k, 3)
+                else:
+                    mm.texto(img, w, cxw, cy - tm * 0.78 * k, 800, tm, mm.BRANCO, a, b["dest"], mm.LIMAO, "m", True, k, 3)
                 x += mm.larg(w + " ", 800, tm)
             return
+
+    # ---------- CTA: mm.cta com "MinhaMoto" em azul claro no título + o resto da fala escrito à mão ----------
+    def cta(s, img, tc):
+        # o mm.py pinta o destaque do título com mm.LIMAO: troca só durante a chamada (o cartão "7 dias grátis" já
+        # está em cache e segue limão), como no estilo_2.py.
+        mm._cartao_oferta(); limao = mm.LIMAO
+        try:
+            mm.LIMAO = mm.AZUL_CLARO; mm.cta(img, tc, fundo=False)
+        finally:
+            mm.LIMAO = limao
+        p1 = prog(tc, s.t_nota, 0.75); p2 = prog(tc, s.t_nota + 0.8, 0.5)
+        (x1, y1), (x2, y2) = s.NOTA
+        s.n1.desenha(img, x1, y1, ease(p1), tc); s.n2.desenha(img, x2, y2, ease(p2), tc)
+        if p2 >= 1:                                              # "km" ganha um sublinhado limão riscado (fervendo: o fim do CTA não congela)
+            cx2 = x2 + s.n2.w0 / 2 - mm.larg("km", 700, 48) / 2 - 4
+            d_sublinhado(78, mm.LIMAO, 5.0, 57, duplo=False).desenha(img, cx2 - 39, y2 + 30, prog(tc, s.t_nota + 1.4, 0.25), tc)
 
     # ---------- o quadro ----------
     def desenha(s, t):
@@ -823,9 +909,14 @@ class Peca:
             for i in range(16):
                 x0, y0, v, f = rng.uniform(110, 970), rng.uniform(0, 1), rng.uniform(40, 90), rng.uniform(0, 6.28)
                 y = 1560 - ((y0 * 520 + tc * v) % 520); a = 0.55 * math.sin(math.pi * ((1560 - y) / 520)) * prog(tc, 0.4, 0.6)
-                if 1040 < y < 1250 and 200 < x0 < 880: continue
+                if 1040 < y < 1370 and 150 < x0 < 930: continue
                 mm.disco(img, x0 + 14 * math.sin(tc * 1.3 + f), y, 3 + (i % 3), mm.AZUL_CLARO if i % 4 else mm.LIMAO, a)
-            mm.cta(img, tc, fundo=False)
+            ag = prog(tc, 1.0, 0.5)                                                 # a metade de cima também não congela: brilhos em volta do logo
+            for i, (dx, dy) in enumerate(((-300, 380), (300, 400), (-370, 580), (370, 580), (-210, 300), (225, 310))):
+                f = (tc * 0.75 + i * 0.29) % 1.0; kk = math.sin(math.pi * f) * ag
+                if kk > 0.03:
+                    mm.brilho(img, W / 2 + dx, dy - 30 * f, 46 * kk + 8, mm.AZUL_CLARO, 0.8 * kk); mm.disco(img, W / 2 + dx, dy - 30 * f, 3 + 5 * kk, mm.BRANCO, kk)
+            s.cta(img, tc)
             d_brilhos().desenha(img, 160 - 6 * pul, 1140, prog(tc, 2.5, 0.35), t)   # risquinhos do caderno em volta do botão (fervendo)
             return img
         tv = t - s.t_vira
@@ -847,7 +938,7 @@ class Peca:
         if tcp >= 0:                                            # a capa do caderno fecha por cima (vira o fundo do CTA)
             a = (1 - ease_io(tcp / (s.t_fecha - s.t_capa))) * math.pi / 2
             cv = capa().copy()
-            if t >= s.t_cta: mm.cta(cv, t - s.t_cta, fundo=False)
+            if t >= s.t_cta: s.cta(cv, t - s.t_cta)
             cp, xr = vira_pagina(cv, a); mm.cola(img, _sombra_dobra(), xr, 0, 0.9 * math.sin(a) + 0.1); img.alpha_composite(cp)
         return img
 
@@ -861,18 +952,34 @@ def caminhos(g):
 
 def tempos_chave(pc):
     P = lambda tr, f=None, o=0: voz.palavra_t(pc.tp, tr, f, o); F = pc.F
-    return dict(primeiro=0.0, gancho=pc.t_apaga - 0.15, conta=F[1][1] + 0.1, celular=pc.t_cel + 1.3, custo_km=P("rodado", 2) + 0.2,
-                postos=P("barato", 3) + 0.3, bolso=F[3][1] + 0.05, fala_cta=F[4][1] - 0.05, cta=pc.t_cta + 3.0)
+    return dict(primeiro=0.0, gancho=pc.t_apaga - 0.15, conta=F[1][1] + 0.1, app=pc.t_marca + 0.95, celular=pc.t_cel + 1.3,
+                custo_km=P("rodado", 2) + 0.2, postos=P("barato", 3) + 0.3, bolso=F[3][1] + 0.05, vira_cta=pc.t_capa + 0.18,
+                baixe=pc.t_baixe + 0.05, nota=pc.t_cta + pc.t_nota + 0.5, cta=pc.t_cta + 3.0, fim=pc.dur - 0.05)
+
+def voz_com_pausas(mp3, cortes, saida):
+    """Cópia da narração com silêncio inserido em cada corte [(t no áudio original, segundos)]. O MP3 não muda."""
+    import subprocess, soundfile as sf
+    bruto = saida.replace(".wav", "_orig.wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ac", "1", "-ar", str(som.SR), bruto], check=True)
+    x, sr = sf.read(bruto); partes = []; ini = 0; f = int(0.012 * sr)
+    for corte, pausa in sorted(cortes):
+        k = int(corte * sr); a = x[ini:k].copy(); a[-f:] *= np.linspace(1, 0, f)
+        if ini > 0: a[:f] *= np.linspace(0, 1, f)
+        partes += [a, np.zeros(int(pausa * sr))]; ini = k
+    b = x[ini:].copy(); b[:f] *= np.linspace(0, 1, f); partes.append(b)
+    sf.write(saida, np.concatenate(partes), sr); return saida
 
 def audio(pc):
     os.makedirs(TMP, exist_ok=True); wav = os.path.join(TMP, f"audio_{pc.g}.wav")
     tr = som.trilha(pc.dur, estilo="caderno", impactos=[pc.t_cta], subidas=[(pc.t_cta - 1.0, pc.t_cta)], seed=6)
-    som.mixar(wav, pc.dur, voz=pc.tp.get("audio"), trilha_=tr, sfx=[(max(0.0, t), n, db) for t, n, db in pc.sfx if t < pc.dur - 0.05])
+    vz = pc.tp.get("audio")
+    if vz and pc.tp.get("pausas"): vz = voz_com_pausas(vz, pc.tp["pausas"], os.path.join(TMP_VOZ, f"voz_{pc.g}_pausas.wav"))
+    som.mixar(wav, pc.dur, voz=vz, trilha_=tr, sfx=[(max(0.0, t), n, db) for t, n, db in pc.sfx if t < pc.dur - 0.05])
     return wav
 
 def confere(pc):
     """Trava de formato: todo texto de tela dentro de x 140–940 / y 300–1500 no momento em que é lido."""
-    for nome in ("e_lucro", "e_ent", "e_comb", "e_sobra"):
+    for nome in ("e_lucro", "e_ent", "e_comb", "e_sobra", "e_marca"):
         e = getattr(pc, nome, None)
         if e is None: continue
         it = next(i for i in pc.itens if i.obj is e); x, y = it.pos(it.t1 + 0.05); cx = e.caixa(x, y)
@@ -902,8 +1009,8 @@ def main():
     os.makedirs(voz.PECAS, exist_ok=True); wav = audio(pc)
     mm.render(mp4, pc.dur, pc.desenha, audio=wav)
     mm.folha_quadros(mp4, folha_jpg, fps=3, colunas=10, larg_q=216)
-    mm.folha_recortes([pc.desenha(ch[k]) for k in ("primeiro", "gancho", "custo_km", "postos", "cta")], rec_jpg,
-                      rotulos=["1º quadro", "gancho", "prova: custo por km", "prova: postos", "CTA"])
+    mm.folha_recortes([pc.desenha(ch[k]) for k in ("primeiro", "gancho", "app", "custo_km", "postos", "cta")], rec_jpg,
+                      rotulos=["1º quadro", "gancho", "no app MinhaMoto", "prova: custo por km", "prova: postos", "CTA"])
     print(mp4); print(folha_jpg); print(rec_jpg)
 
 if __name__ == "__main__":
