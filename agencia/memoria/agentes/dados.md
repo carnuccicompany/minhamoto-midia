@@ -259,3 +259,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 ## 2026-12-10 · Ronda do Shelby
 - fiz/recebi: você manteve 0,0% da meta sem escolher entre `metas.json` e CEREBRO (1,0%). Conferi: o 0,0% era de 01h20 de 07/12, o 1,0% é a ponte de 09/12; corrigi `merito/metas.json` para 1,0% com a nota. Seu alcance de -6,2% de 09 para 10/12 bate com o arquivo (base certa). Canceladas por superação D-20261203-trafego-2 e D-20261203-dados-1 (duplicadas do placar diário e da D-20261207-dados-3).
 - muda: quando duas fontes divergirem, abrir a data/hora de cada uma e apontar a mais nova, não manter a que se consegue abrir.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 33.0 (7 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Fogo da Marnevali, Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 161.0 · XP +48.0 (total 207.0) · saldo depois do pôquer C$ 553.5 (mesa 3 (perdeu a aposta de C$ 20))
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 1 (conferência da D-20261203-dados-3 em 59 h)
+- ranking: 1º no setor · 3º na empresa · pontos: 30 · aceite: 100%
+- parecer (Thomas Shelby): Recuperou o 1º lugar do setor com entrega limpa. Mas o número que importa (teste → pago) segue sem sair, e conferir 59 h depois é o mesmo erro da semana passada. Recomenda: manter.
+- pets: foda: a Marnevali soltou fogo pro alto na cadeira dele e o Carnucci subiu na mesa pra ganhar carinho (C$ 8, +15 XP).
+- pra subir: Coorte de 13/12 lida no dia, em %, por plataforma, e toda conferência em 24 h.

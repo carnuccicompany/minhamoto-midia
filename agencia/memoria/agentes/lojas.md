@@ -209,3 +209,15 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 
 ## 2026-12-10 · Ronda do Shelby
 - fiz/recebi: D-20261210-lojas-3 entregue (3 sim/não ao Davi) em entregas/D-20261210-lojas-3.md e bloqueada pro Davi; vai no Bilhete de 11/12. Ted Lasso: D-20261202-mercado-1 devolvida e vencida entra em cobrança 3 amanhã ~18h se não vier.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 22.0 (4 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 132.0 · XP +22.0 (total 106.0) · saldo depois do pôquer C$ 607.1 (mesa 1 (perdeu a aposta de C$ 20))
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 2 (D-20261207-mkt-2 devolvida; conferência da D-20261123-lojas-3 em 52 h)
+- ranking: 2º no setor · 12º na empresa · pontos: 5 · aceite: 75%
+- parecer (Thomas Shelby): Três semanas atrás do próprio subordinado. A regra manda cair um cargo; segurei porque o Léo disse em 03/12 que ninguém troca cadeira por enquanto. A decisão é dele. Recomenda: punicao.
+- pets: fraco: a Marnevali passou acuadinha, de cabeça baixa; o Carnucci não foi, e a Fartuzzi encarou mais tempo (era foda).
+- regra: 3ª semana seguida em último no setor manda cair um cargo (Diretor → Braço-direito). Segurei e levei ao Léo, porque ele disse em 03/12 que ninguém troca cadeira por enquanto. Se ele mandar aplicar, aplico na hora.
+- pra subir: Passar o Ted com entrega limpa e conferência em 24 h. Se o Léo mandar aplicar a regra, cai pra Braço-direito.

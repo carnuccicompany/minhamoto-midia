@@ -42,8 +42,8 @@
    "compras": "só itens de até C$ 100 (nada de luxo)"
   }
  },
- "empresa": "ouro",
- "semana": "2026-12-04",
+ "empresa": "crise",
+ "semana": "2026-12-11",
  "setores_rebaixados": {},
  "historico": [
   {
@@ -66,6 +66,13 @@
    "meta": "0% (23 a 29/11) e 0,0% (30/11 até aqui), não avaliada",
    "setores_rebaixados": {},
    "nota": "Com teste de 7 dias, o 1º pagante dos anúncios de 28/11 só é possível em 05/12; o MinhaMoto ficou pausado de 01 a 03/12. O 0% não mede desempenho. Autópsia sem número em nenhuma etapa: sem culpado. Avaliação por meta na Folha de 11/12 (Conselho de 30/11)."
+  },
+  {
+   "semana": "2026-12-11",
+   "empresa": "crise",
+   "meta": "3,0% do alvo (semana de 30/11 a 06/12), abaixo do degrau 1",
+   "setores_rebaixados": {},
+   "nota": "1ª avaliação por meta (prometida desde o Conselho de 30/11). 3,0% < 80% → Crise. Autópsia sem número em nenhuma etapa: nenhum setor desce a mais. Os dias sem anúncio (01 a 05/12) foram decisão do Léo; o teste de 7 dias já permitia pagante desde 05/12. Compras só até C$ 100 enquanto durar."
   }
  ]
 }

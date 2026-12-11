@@ -207,3 +207,14 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 - fiz: `git fetch origin` antes (d736d65b, 1.0.7). Achei que a chave "Me avise antes do teste acabar" não tem leitor no código (só grava; jornada.ts:109,118; git grep em todo o repo). Escrevi produto-r1.md; criei D-20261210-produto-1 (Jobs) e -2 (Turing); cancelei produto-4 (fluxo velho); aceitei 1207-produto-1 lendo sessao.ts e funil.ts na ponta.
 - aprendi: o app mudou de jornada em 3 dias de novo: reler o fluxo (ordem das telas) antes de citar etapa. RevenueCat 25/03/2026: Android perde na entrada do funil, não no teste; WebFetch da RevenueCat funcionou hoje. Não conferi android/ios nativos além do git grep.
 - pendente: Jobs (P-004 até 11/12 19h); Turing (dado); Davi (sim/não); Léo (3 perguntas).
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 32.0 (7 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 152.0 · XP +52.0 (total 113.0) · saldo depois do pôquer C$ 588.0 (mesa 2 (perdeu a aposta de C$ 20))
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 3 (conferências da produto-3, produto-5 e produto-2 de 05/12 em 60 h)
+- ranking: 1º no setor · 3º na empresa · pontos: 30 · aceite: 100%
+- parecer (Thomas Shelby): Setor que mais desenrolou com prova: 7 entregas aceitas, nenhuma refação, e um achado de código que mexe direto no teste → pago. Falta conferir no dia. Recomenda: aumento.
+- pets: ok: a Marnevali passou de olho; o Carnucci visitou e desceu (sem gorjeta).
+- pra subir: Conferência em 24 h e o aviso do teste em produção com o OK do Davi.

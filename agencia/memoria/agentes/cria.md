@@ -237,3 +237,15 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 
 ## 2026-12-10 · Ronda do Shelby
 - fiz/recebi: canceladas por pedido seu D-20261203-cria-1 e -2 (substituídas por cria-2 e cria-3 de hoje) e a D-20261210-cria-1 (duplicata do teto 043, que fica na D-20261210-trafego-1). CTA do MinhaMoto: CEREBRO e briefing agora dizem "sem por mês", como no DESIGN. Teu item 7 da r1 estava certo.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 21.0 (3 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 131.0 · XP +21.0 (total 139.0) · saldo depois do pôquer C$ 458.3 (mesa 1 (perdeu a aposta de C$ 20))
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 1 (D-20261207-mkt-3 devolvida)
+- ranking: 1º no setor · 13º na empresa · pontos: 0 · aceite: 67%
+- parecer (Thomas Shelby): Melhorou (de −20 pra 0), mas o setor que faz a fábrica do Protocolo fechou a semana com zero ponto e uma devolução. O estagiário dela vai pra reserva. Recomenda: manter.
+- pets: fraco: a Marnevali passou acuadinha pela 2ª semana; o Carnucci não foi, e a Fartuzzi encarou mais tempo.
+- em risco: aceite abaixo de 70% pela 2ª semana (43% e 67%): recomendação "lapidar ou cortar". O Fogg foi pra reserva.
+- pra subir: Aceite acima de 70%: roteiro com tempos e duração na primeira entrega, e um criativo do MinhaMoto com código no link.

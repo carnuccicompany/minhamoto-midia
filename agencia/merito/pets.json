@@ -1,13 +1,13 @@
 {
  "regra": "ver README, seção Os pets",
- "semana": "2026-12-04",
+ "semana": "2026-12-11",
  "humor": {
+  "mercado": "foda",
   "dados": "foda",
-  "lojas": "foda",
-  "trafego": "ok",
-  "mercado": "ok",
   "produto": "ok",
-  "mkt": "fraco",
+  "trafego": "ok",
+  "mkt": "ok",
+  "lojas": "fraco",
   "cria": "fraco"
  },
  "historico": [
@@ -105,6 +105,38 @@
      "Carinho do Carnucci"
     ]
    }
+  },
+  {
+   "semana": "2026-12-11",
+   "humor": {
+    "mercado": "foda",
+    "dados": "foda",
+    "produto": "ok",
+    "trafego": "ok",
+    "mkt": "ok",
+    "lojas": "fraco",
+    "cria": "fraco"
+   },
+   "gorjetas": {
+    "mercado": [
+     "Fogo da Marnevali",
+     "Carinho do Carnucci"
+    ],
+    "dados": [
+     "Fogo da Marnevali",
+     "Carinho do Carnucci"
+    ],
+    "master:secretario-do-conselho": [
+     "Carinho do Carnucci"
+    ],
+    "mercado:radar-de-concorrentes": [
+     "Carinho do Carnucci"
+    ],
+    "lojas:respostas-as-avaliacoes": [
+     "Carinho do Carnucci"
+    ]
+   },
+   "nota": "Empate em 15 pontos entre Tráfego, Infoprodutos e Lojas: desempate pelos pontos do próprio diretor (Escobar 15, Cardone 15, Bezos 5)."
   }
  ],
  "criterio": "Ranking dos setores pelos pontos da semana (bônus com prova − multas, diretor + equipe). 7 diretores: 2 de cima foda, 3 do meio ok, 2 de baixo fraco. Carinho do Carnucci pro subagente que ficou em 1º no próprio setor (passou o diretor). O Shelby fica fora: quem avalia é o Léo e o Davi."

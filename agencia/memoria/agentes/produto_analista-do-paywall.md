@@ -137,3 +137,13 @@ Setor: Produto · Cargo: Estagiário · Playbook: agencia/diretoria/06-produto.m
 - fiz: entreguei D-20261210-produto-1 (P-004). Em d736d65b (1.0.7, branch fix/codigo-amigo) a chave minhamoto-avisar-teste só é escrita (jornada.ts:109,118), ninguém lê; sem agendamento em notificacoes/, android/ nem ios/. Página sim/não pro Davi em agencia/produto/propostas/P-004-aviso-do-fim-do-teste.html.
 - aprendi: o checkout local do app fica solto em HEAD antigo; ler sempre com git grep/show no commit da branch. Não reabri a página da RevenueCat: citei só como contexto da demanda.
 - pendente: conferência do Stark; sim/não do Davi; linha de base de reembolso da coorte de 05/12 (peço ao Mestre dos Dados).
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 10 (2 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 20.0 · XP +10 (total 45.0) · saldo depois do pôquer C$ 42.0 (mesa 1 (perdeu a aposta de C$ 4.7))
+- broche: nenhum → bronze (1 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 0
+- ranking: 2º no setor · 8º na empresa · pontos: 10 · aceite: 100%
+- parecer (Tony Stark): Semana limpa: duas entregas no prazo, zero devolução, e a prova do aviso que não existe saiu dele. É isso que eu quero toda semana. Recomenda: aumento.
+- pra subir: Faltam 55 XP pro Analista: um extra por semana com arquivo:linha e as entregas no prazo.

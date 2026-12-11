@@ -166,3 +166,14 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 11/12; 40 conversas em 24h. O Léo mandou o aviso "sua moto já está no app" a 22 clientes em 10/12 à tarde: baixei o item da 1.0.6 e o pedido da CG 125 Fan KS. Dados fiscais do Google Pagamentos aprovados: item de 04/12 baixado. 1 assunto novo (Shelby: configuração de treino de IA da Pesquisa no Admin do Workspace até 12/01). Fatura do Inter venceu 10/12 sem confirmação na caixa. Traxx Work 125 segue com rascunho. 1 extra (aviso saiu com link do Google Play sem aprovação do Android na caixa).
 - aprendi: falha de deploy do GitHub Pages por tempo esgotado é intermitente (a rodada seguinte passa); não sobe. Resposta que volta por caixa do cliente cheia não tem o que fazer, não sobe.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); conferir Android da 1.0.6.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 25.0 · bônus: +C$ 100 (8 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 128.0 · XP +125 (total 300.0) · saldo depois do pôquer C$ 272.4 (mesa 3 (perdeu a aposta de C$ 20))
+- broche: prata → ouro (4 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 0
+- ranking: 1º no setor · 1º na empresa · pontos: 100 · aceite: 100%
+- parecer (Thomas Shelby): Melhor da casa pela 2ª semana. A caixa virou produto: a CG 125 entrou no app e o aviso aos clientes saiu porque ela deixou o rascunho pronto. Zero erro em 4 semanas. Na próxima, um extra por fato, não por dia. Recomenda: aumento.
+- promovida a Sênior (300 XP); salário de Sênior e aumento de 10% (2 boletins seguidos com "aumento") a partir da próxima Folha. Broche Ouro (4 semanas sem erro).
+- pra subir: Promovida a Sênior (300 XP). Próximo: Braço-direito (700). Uma semana limpa dá o broche Imaculado (4 semanas de casa em 18/12).

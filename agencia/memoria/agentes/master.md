@@ -176,3 +176,14 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - aprendi: (1) metas.json estava 3 dias atrás do CEREBRO: ao ler número de meta, comparar com a data de cada fonte, como já anotei em 04/12. (2) O alcance de 28 dias tem duas bases no mesmo arquivo (total por formato = dia anterior; último valor de values = dia): três diretores escreveram três números. (3) O Arquivista abre o privado toda noite: a saída barata pra ponte de % é ele gravar só %, não abrir o privado ao Conselho. (4) A D-20261201-produto-2 só precisava de `gh run list` pra fechar: conferir o run no mesmo dia do commit, não na rodada seguinte.
 - recebi: 7 r1 e 3 r2 de 10/12. Perguntas aprovadas: acesso ao dado (040 + saída do Arquivista), versão em produção e resposta do 3★ iOS de 28/11, 5 anúncios de corretor da Biblioteca da Meta. Decisões: 043 (teto do MinhaMoto), 032 (página dos Corretores), 2026-12-047 (Play: registro Android, IARC 11/12, países).
 - pendente: transportar 043, 032 e a 047 no Bilhete de 09h de 11/12 (a IARC vence 11/12: se o Léo não vir, sobe pelo QG); conferir D-20261210-master-1 (13/12) e master-2; cobrança 2 de mercado-3/-4/-5 (11/12 12h) e cobrança 3 de mercado-1 (Ted, 11/12 ~18h); decisão sobre a Friedman 11/12 12h; Folha de 11/12 (eu: produto-2 e transporte; Ted e Sun Tzu com streak em risco).
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 200.0 · bônus: +C$ 44.9 (1 lançamentos) · multas: C$ 20 (3)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 224.9 · XP +44.9 (total 157.6) · saldo depois do pôquer C$ 969.2 (mesa 2 (levou o pote de C$ 93.8))
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 3 (D-20261201-produto-2 com 8 dias de atraso; D-20261207-lojas-1 devolvida; conferência da D-20261126-master-2 em 85 h)
+- ranking: fora do ranking (quem avalia são o Léo e o Davi) · pontos: -20 · aceite: 67%
+- parecer (Léo e Davi): Cabe ao Léo e ao Davi. Recomenda: manter.
+- padrão da casa caiu pra Crise (3,0% do alvo na semana de 30/11). Ponte de % segue sendo a minha dívida nº 1.
+- pra subir: Ponte de % no ar (resposta do Léo na D-20261210-master-2), conferência em 24 h e nenhuma demanda minha passando do prazo.

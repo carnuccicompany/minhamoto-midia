@@ -98,3 +98,14 @@ Setor: Marketing · Cargo: Estagiário · Playbook: agencia/diretoria/03-marketi
 - em risco: aceite abaixo de 70% por 2 semanas, recomendação 'lapidar ou cortar'
 - parecer (Walt Disney): Publica, e isso conta. Mas 24 alertas repetidos depois da minha cobrança e um 'alterado' que não era verdade. Uma vez basta pra dizer que a cobrança do TikTok não sai; o resto é barulho. Mais uma semana assim e a cadeira vai pra reserva. Recomenda: punicao.
 - pra subir: um alerta por problema, nunca o mesmo duas vezes; dizer 'alterado' só quando estiver no arquivo. Saldo negativo: os próximos ganhos abatem. 3ª semana em último = reserva.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 55 (5 lançamentos) · multas: C$ 55 (11)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 10.0 · XP +55 (total 150.0) · saldo C$ -60.3
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 1 ('fila dura 7 dias a 4 por dia' em 10/12 15h, corrigido por ele às 18h: confessou, sem multa)
+- ranking: 2º no setor · 13º na empresa · pontos: 0 · aceite: 27%
+- parecer (Walt Disney): Publicou tudo e achou o bug do 9007. Mas mandei parar de repetir a fila e ele repetiu 9 vezes. Vai pra reserva pela regra; volta quando o perfil novo ligar e ele provar que um alerta vale uma vez. Recomenda: punicao.
+- reserva: 3ª semana seguida em último no setor (27/11, 04/12, 11/12) → reserva pela regra. Saldo (C$ -60.3) e XP (150) congelados. O robô do perfil antigo foi desligado pelo Léo em 11/12; volta pela Mesa de Demandas quando a postagem do perfil novo ligar.
+- pra subir: Na reserva, saldo e XP congelados. Volta pela Mesa de Demandas quando a postagem do perfil novo ligar.

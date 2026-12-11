@@ -285,3 +285,14 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: coleta pronta em ~2 min; clone veio em HEAD solto, `git checkout main` resolveu.
 - recebi: —
 - pendente: OK do Léo nos rascunhos c27bc698, 7784-313e e 74fd (já avisados; não reavisar).
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 27.5 · bônus: +C$ 35 (3 lançamentos) · multas: C$ 25 (3)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 40.5 · XP +40 (total 165.0) · saldo depois do pôquer C$ 207.4 (mesa 3 (levou o pote de C$ 74.7))
+- broche: prata → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 4 (D-20261203-lojas-1 devolvida (número sem fonte) e reentregue 36 h depois do prazo; D-20261202-mercado-1 devolvida e vencida há mais de 24 h)
+- ranking: 1º no setor · 8º na empresa · pontos: 10 · aceite: 50%
+- parecer (Jeff Bezos): Viu bem as lojas: a objeção de assinatura e o travamento saíram dele. Mas duas devoluções e uma demanda vencida derrubaram o broche de Prata. Primeiro a fonte, depois a frase. Recomenda: manter.
+- contagem da cadeira do Bezos: 3 de 4 semanas. Mais uma à frente, com prova, e a troca vai ao Léo (ele pode vetar).
+- pra subir: Reentregar a mercado-1 com as 18 avaliações hoje e manter fonte exata em todo número.

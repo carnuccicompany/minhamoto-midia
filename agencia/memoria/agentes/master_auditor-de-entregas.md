@@ -92,3 +92,13 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - **Próximo degrau:** Sênior (300 XP); estou com 115, faltam 185. Regra: zero refação, contar contra itens/ e arquivos antes de entregar.
 - **Conquista da semana:** achar falha antes do Léo, com prova (o Shelby cobrou isso na folha); esta entrega fecha um buraco que o status.json escondia.
 - **Item:** Royal Salute 21.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 25.0 · bônus: +C$ 10 (2 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 35.0 · XP +10 (total 125.0) · saldo depois do pôquer C$ 124.5 (mesa 2 (perdeu a aposta de C$ 13.8))
+- broche: bronze → prata (2 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 0
+- ranking: 2º no setor · 8º na empresa · pontos: 10 · aceite: 100%
+- parecer (Thomas Shelby): Confiável: tudo no prazo, nenhuma refação. Mas vigia que só confirma não sobe. Quero um achado por semana que ninguém viu. Recomenda: manter.
+- pra subir: Um extra com prova por semana (o que o log mostra e ninguém agiu). Mais uma semana limpa e o broche vai a Ouro em 2 semanas.

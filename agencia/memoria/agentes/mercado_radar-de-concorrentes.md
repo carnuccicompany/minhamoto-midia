@@ -157,3 +157,14 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - aprendi: o agente web-fetch abriu App Store, Play e portais em lote (cópias em cache, anotar a data da cópia). Minha base de nov/2025 (180.561) estava errada por misturar fontes; o fechado é 180.608. Manchete "entregadores" pode esconder exigência de CNH B: ler a regra antes do título.
 - sem acesso: carnucci-dados; gazetasp; decreto PB e Sefaz estaduais não abertos.
 - pendente: portaria do licenciamento 2027 do RJ (deve sair até meados de jan); Stark confirmar se o plano vem da tabela do fabricante (condição da pauta "fabricante ou palpite").
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 25.0 · bônus: +C$ 55 (5 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 73.0 · XP +60 (total 215.0) · saldo depois do pôquer C$ 221.9 (mesa 2 (perdeu a aposta de C$ 20))
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 1 (D-20261203-mercado-2 devolvida (inferência marcada como Sim))
+- ranking: 1º no setor · 2º na empresa · pontos: 45 · aceite: 80%
+- parecer (Salvatore Greco): 1º do setor pela 3ª semana e 3 de 4 na contagem da minha cadeira. Fonte com link em tudo, menos na lei que ele marcou sem ler. Inferência se escreve como inferência. Recomenda: manter.
+- contagem da cadeira do Greco: 3 de 4 semanas. Mais uma à frente, com prova, e a troca vai ao Léo (ele pode vetar).
+- pra subir: Faltam 85 XP pro Sênior. 4ª semana à frente do Greco abre a troca de cadeira (o Léo pode vetar).

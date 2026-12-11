@@ -266,3 +266,14 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 ## 2026-12-10 · Rodada de demandas (noite)
 - fiz: D-20261210-master-1 (regra do % de alcance: último valor de ig_alcance_28d.values; r1 corrigida para -6,2%), D-20261210-cria-2 (ficha dos estilos: códigos cr-f1-1 e cr-f2-1, iOS e Android separados, corte 20% acima da régua por 2 dias com 10.000 impressões; verba mínima e K<n> sem dado) e D-20261210-dados-1 (4 códigos org-ig-* com link OneLink; clique de teste sem dado, Léo). Criei D-20261210-trafego-3 (Turing, prova do af_ad) e -4 (Cria, 3º estilo e K<n>).
 - aprendi: meu corte de 72 h e o de 2 dias da Cria divergem; mantive 2 dias só pra propor pausa e escalar só por coorte de 7 dias. Pergunta ao Léo (sim/não) em dados-1: trocar a bio pro OneLink com código.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 25 (5 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 135.0 · XP +25 (total 115.0) · saldo depois do pôquer C$ 593.8 (mesa 1 (perdeu a aposta de C$ 20))
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 1 (alcance de 28 dias com base errada na r1 de 10/12, pego pelo Shelby)
+- ranking: 1º no setor · 5º na empresa · pontos: 15 · aceite: 100%
+- parecer (Thomas Shelby): Entrega muito e no prazo; travou honesto onde faltou dado. O erro do alcance foi de leitura de arquivo, coisa de 1 minuto pra conferir. Recomenda: manter.
+- pets: ok: a Marnevali passou de olho (sem gorjeta).
+- pra subir: Todo número com o arquivo e o campo conferidos antes de escrever, e a régua de corte rodando quando a ponte de % abrir.

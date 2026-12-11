@@ -1,7 +1,7 @@
 {
   "id": "D-20261126-mkt_publicador-1",
   "de": "master",
-  "para": "mkt:publicador",
+  "para": "cria",
   "copia": [
     "cria",
     "master"
@@ -61,8 +61,13 @@
       "quando": "2026-12-04T12:00:00-03:00",
       "quem": "coordenador",
       "o_que": "Coordenador não commitou a alteração em scripts/publicar.py (mexe no que vai ao ar; regra da Mesa: nada vai pro ar por demanda). Alteração revertida na cópia de trabalho; o patch segue em entregas. Bloqueada pro líder."
+    },
+    {
+      "quando": "2026-12-11T18:00:00-03:00",
+      "quem": "master",
+      "o_que": "redirecionada: Phileas Fogg foi pra reserva na Folha de 11/12 (3ª semana seguida em último no setor); o robô do perfil antigo está desligado pelo Léo desde 11/12; absorvida pelo diretor do setor (cria), prazo mantido"
     }
   ],
   "resposta_shelby": "Autorizado pelo Shelby (27/11, regra 'Dono da porra toda': correção de erro, só peças já aprovadas da fila, sem dinheiro, nada novo no ar). Fogg altera scripts/publicar.py para publicar o slot aberto mais antigo do dia: máx. 1 por execução, 4 por dia, sem mudar a ordem da fila, nunca slot de dia anterior. Validar com SIMULAR=1 e anexar a saída na entrega antes do primeiro run real.",
-  "atualizada_em": "2026-12-04T09:20:00-03:00"
+  "atualizada_em": "2026-12-11T18:00:00-03:00"
 }

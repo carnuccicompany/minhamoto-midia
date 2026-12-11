@@ -1,10 +1,10 @@
 {
  "semana": {
-  "id": "dados",
-  "nome": "Alan Turing",
-  "simbolo": "engrenagem",
-  "motivo": "Dados e Finanças foi o setor que mais desenrolou com prova: 60 pontos, 8 entregas aceitas sem refazer (7 do Turing, 1 do Hemingway), o relatório de 30/11 com teste estatístico e os 2 extras do Hemingway aprovados. O título é do setor; quem segurou foi o Hemingway, e o Turing levou 2 devoluções e conferiu a equipe com 5 dias de atraso.",
-  "data": "2026-12-04"
+  "id": "produto",
+  "nome": "Tony Stark",
+  "simbolo": "reator",
+  "motivo": "Produto foi o setor que mais desenrolou com prova: 7 entregas aceitas sem nenhuma refação (5 do Stark, 2 do Jobs) e o achado de código que mexe direto no teste → pago: a chave \"Me avise antes do teste acabar\" só grava no aparelho e ninguém lê (jornada.ts:109,118; P-004 pro Davi). Mercado fez mais pontos (55), mas com uma refação e a analista zerada; Produto entregou limpo. Ponto fraco do Stark: três conferências em 60 h.",
+  "data": "2026-12-11"
  },
  "mes": {
   "mes": "2026-11",
@@ -55,6 +55,13 @@
    "motivo": "Dados e Finanças foi o setor que mais desenrolou com prova: 60 pontos, 8 entregas aceitas sem refazer (7 do Turing, 1 do Hemingway), o relatório de 30/11 com teste estatístico e os 2 extras do Hemingway aprovados. O título é do setor; quem segurou foi o Hemingway, e o Turing levou 2 devoluções e conferiu a equipe com 5 dias de atraso.",
    "data": "2026-12-04",
    "semana": "2026-12-04"
+  },
+  {
+   "id": "dados",
+   "nome": "Alan Turing",
+   "simbolo": "engrenagem",
+   "motivo": "Dados e Finanças foi o setor que mais desenrolou com prova: 60 pontos, 8 entregas aceitas sem refazer (7 do Turing, 1 do Hemingway), o relatório de 30/11 com teste estatístico e os 2 extras do Hemingway aprovados. O título é do setor; quem segurou foi o Hemingway, e o Turing levou 2 devoluções e conferiu a equipe com 5 dias de atraso.",
+   "data": "2026-12-04"
   }
  ]
 }

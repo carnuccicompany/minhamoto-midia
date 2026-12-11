@@ -135,3 +135,14 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - fiz: escrevi conselho/rodadas/2026-12-10/mercado-r1.md; criei D-20261210-mercado-1 (Sun Tzu, 8 fichas de oferta de concorrentes dos Corretores) e -2 (Cardone, 5 concorrentes e nossa ficha); atualizei a agenda.
 - aprendi: Abraciclo (AutoData 10/12) produção jan-nov +8,7%, emplacamentos nov +6,8% (192.847, contagem da Abraciclo; Fenabrave 192.795). Motonline: só PR publicou licenciamento 2027 até 26/11. Biblioteca de Anúncios segue sem abrir (permissão). Hotmart marketplace traz cópia de 18/10 sem preço: pista, não prova.
 - pendente: Friedman (mercado-3 e -5) e Sun Tzu (-4) venceram 10/12; Léo: 5 anúncios de corretor, leitura do carnucci-dados, entrevistas de troca.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 21.0 (3 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Fogo da Marnevali, Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 149.0 · XP +36.0 (total 106.0) · saldo depois do pôquer C$ 489.5 (mesa 2 (perdeu a aposta de C$ 20))
+- broche: nenhum → bronze (1 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 0
+- ranking: 2º no setor · 8º na empresa · pontos: 10 · aceite: 100%
+- parecer (Thomas Shelby): Setor no topo do placar, carregado pelo Sun Tzu de novo. Conferências em dia e sem erro, mas a analista dele zerou. Recomenda: manter.
+- pets: foda: a Marnevali soltou fogo pro alto e o Carnucci deitou do lado dele (C$ 8, +15 XP); era ok.
+- pra subir: Passar o próprio subordinado: um fato de concorrente dos Corretores por semana com link aberto.

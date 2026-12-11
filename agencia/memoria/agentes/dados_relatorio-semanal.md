@@ -115,3 +115,13 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - **Conquista que estou perseguindo:** **Relatório impecável**; o erro do 53.138 pode contar como correção, então declaro antes de alguém pegar.
 - **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
 - **Regra que eu sigo:** só vale o que tem prova; número sai do JSON, conferido antes de entregar.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 15 (1 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 25.0 · XP +15 (total 90.0) · saldo depois do pôquer C$ 235.5 (mesa 1 (levou o pote de C$ 81.8))
+- broche: bronze → prata (2 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 0
+- ranking: 2º no setor · 5º na empresa · pontos: 15 · aceite: 100%
+- parecer (Alan Turing): Relatório útil e honesto, com teste e sem número inventado. Perdeu o +5 por 32 minutos. Na segunda, 08h é 08h. Recomenda: manter.
+- pra subir: Faltam 10 XP pro Analista: relatório de 14/12 até 08h e um extra com prova.

@@ -13,7 +13,7 @@
   "prioridade": "P3",
   "prazo": "2026-12-13T12:00:00-03:00",
   "fio": "F-007",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-10T19:50:00-03:00",
   "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261210-master-1.md",
@@ -30,7 +30,12 @@
       "quando": "2026-12-10T21:00:00-03:00",
       "quem": "trafego",
       "o_que": "entregou"
+    },
+    {
+      "quando": "2026-12-11T17:47:00-03:00",
+      "quem": "master",
+      "o_que": "aceita (Folha 11/12): regra escrita como pedida e -6,2% conferido no arquivo (dados/insights-2026-12-10.json: 56.117 / 59.842 = 0,938); r1 de 10/12 corrigida. É refação do erro da r1 de 10/12: −10 na Folha, sem o +5."
     }
   ],
-  "atualizada_em": "2026-12-10T21:00:00-03:00"
+  "atualizada_em": "2026-12-11T17:47:00-03:00"
 }

@@ -23,3 +23,14 @@ Herdeira de Salvatore Greco e Alan Turing (Fechamento de novembro/2026).
 - ranking: 3º no setor · 11º na empresa · pontos: 0 · aceite: sem entrega avaliada
 - parecer (Salvatore Greco): Chegou na quarta. Duas demandas com prazo 10/12; a primeira nota sai na próxima Folha. Recomenda: manter.
 - pra subir: entregar mercado-3 e mercado-5 até 10/12 com fonte; faltam 200.0 XP pra Sênior.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 25.0 · bônus: +C$ 0 (0 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 25.0 · XP +0 (total 100.0) · saldo C$ 47.5
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 2 (mercado-3 e mercado-5 vencidas há mais de 24 h sem entrega)
+- ranking: 3º no setor · 13º na empresa · pontos: 0 · aceite: sem entrega avaliada
+- parecer (Salvatore Greco): Duas demandas vencidas e nenhuma linha entregue. Vai pra reserva; as duas ficam comigo. Recomenda: punicao.
+- reserva: 11 dias de casa, 0 entrega, mercado-3 e mercado-5 vencidas e redirecionadas ao Greco (prazo 15/12). Saldo e XP congelados.
+- pra subir: Na reserva, saldo e XP congelados. Volta se o Greco pedir com tarefa real e número.

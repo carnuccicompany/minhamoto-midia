@@ -153,3 +153,14 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## 2026-12-10 · Ronda do Shelby
 - fiz/recebi: o bloco único da página (D-20261210-mkt-1) está em entregas/D-20261210-mkt-1.md e vai na resolução 032 do Bilhete de 11/12. Cancelei D-20261125-professor-1 (CBO extinta). Os "13% → 16–20%" e "~35%" seguem marcados como hipótese do Turing, sem linha de base.
+
+## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 15 (3 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 135.0 · XP +15 (total 25.0) · saldo depois do pôquer C$ 398.8 (mesa 3 (perdeu a aposta de C$ 20))
+- broche: nenhum → nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 3,0% do alvo na semana de 30/11 a 06/12)
+- erros da semana: 2 (conferências da D-20261203-mkt-1 (62 h) e da D-20261203-mkt-3 (97 h), pegas pelo Shelby)
+- ranking: 1º no setor · 5º na empresa · pontos: 15 · aceite: 67%
+- parecer (Thomas Shelby): Os Corretores pagam a casa e o diretor deles ainda não trouxe um número de venda. Entregou texto bom; conferência atrasada de novo. Recomenda: manter.
+- pets: ok: a Marnevali passou de olho (era fraco); a Fartuzzi parou de encarar.
+- pra subir: Clique → checkout dos Corretores lido em % assim que a página nova entrar, e conferência no mesmo dia.

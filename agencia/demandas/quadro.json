@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-10T19:46-03:00",
+ "atualizado": "2026-12-11T17:57-03:00",
  "resumo": {
-  "abertas": 19,
-  "atrasadas": 4,
-  "entregues": 4,
-  "aceitas": 144,
+  "abertas": 23,
+  "atrasadas": 2,
+  "entregues": 2,
+  "aceitas": 146,
   "bloqueadas_lider": 37
  },
  "demandas": [
@@ -29,7 +29,7 @@
     "arquivo": "agencia/demandas/entregas/D-20261207-lojas-1.md",
     "resumo": "Pergunta sim/não pronta com recomendação SIM, custo zero, risco e efeito; fica para o Bilhete de 11/12. Briefing não escrito: carnucci-dados indisponível."
    },
-   "cobrancas": 2,
+   "cobrancas": 3,
    "historico": [
     {
      "quando": "2026-12-07T21:00:00-03:00",
@@ -55,11 +55,16 @@
      "quando": "2026-12-10T19:46-03:00",
      "quem": "mesa-de-demandas",
      "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-11T17:57-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 53 h; cobrado Thomas Shelby"
     }
    ],
    "bloqueio": "lider",
    "pergunta": "Você libera, de forma permanente, o robô responder 1–3★ sem bug nem pagamento com o texto do guia, e libera hoje o rascunho do 3★ da App Store? Recomendação: SIM (custo zero; risco: resposta pública errada, mitigado pelo guia).",
-   "atualizada_em": "2026-12-10T19:46-03:00",
+   "atualizada_em": "2026-12-11T17:57-03:00",
    "_atrasada": true,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Thomas Shelby"
@@ -124,73 +129,62 @@
    "_para_nome": "Ted Lasso"
   },
   {
-   "id": "D-20261203-mercado-3",
-   "de": "mercado",
-   "para": "mercado:decifradora-de-sinais",
+   "id": "D-20261211-professor-5",
+   "de": "professor",
+   "para": "produto",
    "copia": [
-    "mercado",
+    "cria",
     "master"
    ],
-   "titulo": "Linha do tempo de 60 dias das versões de Drivvo, MotorManage, MotoMainte e KyroTune, contando o que cada uma mexeu",
-   "por_que": "Primeiro trabalho com prova da Friedman (pedido do Shelby em 01/12). O radar acha 'o que mudou na semana'; ninguém contou o padrão. Se 3 de 4 concorrentes mexem no cadastro e nenhum mexe em plano por modelo, nosso diferencial segue de pé e o anúncio pode dizer isso com data. Mexe no ângulo de venda, não em número que eu invente.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-3.md: tabela por concorrente com cada versão dos últimos 60 dias (nº, data, o que as notas dizem, link da loja), uma coluna de tema (cadastro, IA, preço, plano por modelo, outro) e a contagem final por tema. Só o que as notas escrevem; página que não abrir fica 'não abriu', sem preencher de memória.",
-   "prioridade": "P3",
-   "prazo": "2026-12-10T12:00:00-03:00",
+   "titulo": "Planos em vigor do MinhaMoto tirados do código (só mensal e anual desde 08/12?) e confirmação do Léo/Davi pra corrigir o material da agência",
+   "por_que": "O commit 61c136ad (08/12, branch fix/codigo-amigo) deixa só mensal R$19,90 e anual (com equivalente mensal e 'economia de 50%') e preço próprio pro código de amigo, mas agencia/estudio/produtos/minhamoto.md (lido por quem faz criativo e resposta de loja) ainda diz 'descontos em trimestral, semestral e anual' e nenhuma decisão escrita registra a troca. Criativo ou resposta com plano que não existe vira reclamação, reembolso e risco de revisão na loja; e a oferta do anual é alavanca de receita do Protocolo. Fonte: LICOES.md do Produto (11/12).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-5.md com: (1) tabela dos planos e preços em vigor por plataforma tirada do código na ponta da branch viva (commit, arquivo:linha) e, se der, da loja; (2) o que diverge em agencia/estudio/produtos/minhamoto.md e DESIGN-MINHAMOTO.md (linha); (3) pergunta sim/não pro Léo/Davi: 'os planos à venda são só mensal e anual desde a 1.0.6/1.0.7, e o material da agência pode ser corrigido assim?'. Nada muda no app nem em preço.",
+   "prioridade": "P1",
+   "prazo": "2026-12-12T12:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-03T10:30:00-03:00",
-   "fio": null,
+   "criada_em": "2026-12-11T12:00:00-03:00",
+   "fio": "F-001",
    "entrega": null,
-   "cobrancas": 1,
+   "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-03T10:30:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-12-10T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Elizebeth Friedman"
+     "quando": "2026-12-11T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 11/12, setor produto)"
     }
    ],
-   "atualizada_em": "2026-12-10T19:24-03:00",
-   "_atrasada": true,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Elizebeth Friedman"
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Tony Stark"
   },
   {
-   "id": "D-20261203-mercado-5",
-   "de": "mercado",
-   "para": "mercado:decifradora-de-sinais",
+   "id": "D-20261211-professor-3",
+   "de": "professor",
+   "para": "master",
    "copia": [
-    "mercado"
+    "master:secretario-do-conselho",
+    "dados"
    ],
-   "titulo": "Frota circulante de motos em Portugal e documentos obrigatórios (matrícula, imposto, inspeção) com fonte oficial",
-   "por_que": "O mapa recomenda Portugal primeiro, mas só tem vendas novas, não a frota que precisaria do app, nem os documentos de moto lá (o app hoje cobre Renavam, IPVA, licenciamento). Sem isso a lista de mudanças no app fica incompleta.",
-   "pronto_quando": "Em arquivo em entregas/: frota de motociclos em circulação em Portugal (instituto oficial ou ACAP, link e data) ou \"sem dado\"; e, de fonte oficial portuguesa (IMT, Portal das Finanças, Autoridade Tributária), quais documentos e prazos valem pra moto (inspeção periódica, imposto de circulação), com link. Texto que não abrir: \"não abriu\".",
-   "prioridade": "P3",
-   "prazo": "2026-12-10T12:00:00-03:00",
+   "titulo": "Opções tributárias de 2027: cancelar a opção pelo regime regular de IBS/CBS até 20/12 (domingo; último dia útil 18/12) — voltar ao Bilhete com recomendação pronta",
+   "por_que": "A resolução 029 (D-20261202-professor-2) está no Bilhete desde 02/12 sem resposta registrada e o prazo é irreversível: depois de 20/12 a escolha vale o 1º semestre de 2027 inteiro. Pra quem vende a consumidor final (Corretores e MinhaMoto), o regime regular costuma custar alguns pontos de receita a mais que o Simples puro, e imposto já fica fora da conta de lucro do Protocolo. Fontes e conta ilustrativa: conhecimento/areas/direcao-geral/aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md (§2.2, §4 e §6); NOVIDADES 11/12.",
+   "pronto_quando": "No Bilhete de 14/12 (ou antes, pelo QG direto ao Léo), com envio registrado: (1) 1 pergunta sim/não pro Léo levar ao contador: 'Marcamos a opção pelo regime regular de IBS/CBS pra 2027? Se sim, cancelamos até 18/12?' com a recomendação 'cancelar, porque vendemos a consumidor final, salvo conta contrária do contador'; (2) 2 perguntas curtas junto: anexo e CNAE de cada receita (Kavoo e lojas) e a alíquota efetiva do último DAS, pra entrar no painel de lucro (número só no privado); (3) ligação com D-20261130-professor-2 e D-20261204-leo-1; (4) a Moneypenny põe 15/12 (DeRE), 18/12 e o DAS de janeiro na lista de cobranças com aviso. Status 'bloqueada' com bloqueio 'lider' depois de registrado o envio. Sem R$ no repositório público.",
+   "prioridade": "P1",
+   "prazo": "2026-12-14T09:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-03T20:00:00-03:00",
+   "criada_em": "2026-12-11T12:00:00-03:00",
    "fio": null,
    "entrega": null,
-   "cobrancas": 1,
+   "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-03T20:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou (mapa da gringa 03/12)"
-    },
-    {
-     "quando": "2026-12-10T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Elizebeth Friedman"
+     "quando": "2026-12-11T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino do setor direcao-geral, 11/12)"
     }
    ],
-   "atualizada_em": "2026-12-10T19:24-03:00",
-   "_atrasada": true,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Elizebeth Friedman"
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261123-mkt-1",
@@ -244,7 +238,7 @@
   {
    "id": "D-20261126-mkt_publicador-1",
    "de": "master",
-   "para": "mkt:publicador",
+   "para": "cria",
    "copia": [
     "cria",
     "master"
@@ -304,13 +298,18 @@
      "quando": "2026-12-04T12:00:00-03:00",
      "quem": "coordenador",
      "o_que": "Coordenador não commitou a alteração em scripts/publicar.py (mexe no que vai ao ar; regra da Mesa: nada vai pro ar por demanda). Alteração revertida na cópia de trabalho; o patch segue em entregas. Bloqueada pro líder."
+    },
+    {
+     "quando": "2026-12-11T18:00:00-03:00",
+     "quem": "master",
+     "o_que": "redirecionada: Phileas Fogg foi pra reserva na Folha de 11/12 (3ª semana seguida em último no setor); o robô do perfil antigo está desligado pelo Léo desde 11/12; absorvida pelo diretor do setor (cria), prazo mantido"
     }
    ],
    "resposta_shelby": "Autorizado pelo Shelby (27/11, regra 'Dono da porra toda': correção de erro, só peças já aprovadas da fila, sem dinheiro, nada novo no ar). Fogg altera scripts/publicar.py para publicar o slot aberto mais antigo do dia: máx. 1 por execução, 4 por dia, sem mudar a ordem da fila, nunca slot de dia anterior. Validar com SIMULAR=1 e anexar a saída na entrega antes do primeiro run real.",
-   "atualizada_em": "2026-12-04T09:20:00-03:00",
+   "atualizada_em": "2026-12-11T18:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
-   "_para_nome": "Phileas Fogg"
+   "_para_nome": "Walt Disney"
   },
   {
    "id": "D-20261127-professor-2",
@@ -1361,6 +1360,62 @@
    "_para_nome": "Ernest Hemingway"
   },
   {
+   "id": "D-20261211-professor-1",
+   "de": "professor",
+   "para": "cria",
+   "copia": [
+    "mkt"
+   ],
+   "titulo": "Mapa nível de consciência × persona × ângulo dos Corretores e próxima família da Ana Paula num buraco do mapa",
+   "por_que": "Os vencedores de 7 dias até 10/12 são quase todos da mesma família (Ana Paula falando pra câmera: AP-4, AP-LC8, AP-LC7, AP-1 antigo) + K2 (carnucci-dados/desempenho/CRIATIVOS.md, coleta 10/12 23h45); a Meta agrupa anúncios parecidos como um só (Meta, 16/12/2025), e os mesmos 6 criativos rodando desde outubro já fizeram o custo subir em novembro (corretores-aprendizados.md). Quando a família atual cansar, o lucro diário do Protocolo depende de um conceito novo pronto. Aula criativos/aulas/2026-12-11-niveis-de-consciencia-e-mapa-de-angulos.md: conceito novo nasce de nível ou persona que ainda não está no ar (buraco provável: nível 3, mecanismo, e nível 5, oferta seca).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-1.md com: (1) tabela dos criativos dos Corretores no ar e na fila (código do catálogo) com nível (1–5), persona e ângulo de cada um, marcando a fonte da 1ª frase (catálogo) ou 'sem dado'; (2) os buracos do mapa (trios sem nenhum criativo); (3) 2 roteiros em texto da Ana Paula pra família nova num buraco (fala inteira, tempos por bloco, 15–30 s, abertura visual nova), dentro da régua (sem renda, sem 'De R$', sem número sem fonte, 'Garantia de 30 dias' sem 'reembolso'), marcados 'precisa OK do Léo'. Só veredito ou % no público. Nada vai ao ar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-14T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-11T09:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-11T09:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 11/12, setor criativos)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261211-professor-6",
+   "de": "professor",
+   "para": "produto:analista-do-paywall",
+   "copia": [
+    "produto"
+   ],
+   "titulo": "Página sim/não pro Davi: medir a ativação no dia 0 (evento configuracao_concluida + renovação desligada por dia do teste)",
+   "por_que": "~1/3 dos testes das coortes de 06–10/12 já estava com renovação desligada antes da cobrança (carnucci-dados/produto/MINHAMOTO-TRIALS.md, leitura de 10/12; só %), e 64% dos cancelamentos de teste de 7 dias caem no dia 0–1 (RevenueCat 19/03/2026). Hoje o funil (src/lib/funil.ts) não tem evento de configuração concluída, então ninguém sabe se quem configura a moto no D0 paga mais. Sem essa medida, qualquer mudança na tela pós-compra é chute. Base: aulas/2026-12-11-ativacao-no-dia-0-do-teste.md §6.",
+   "pronto_quando": "Página em agencia/produto/propostas/ (P-005 ou próximo número livre) com: o evento proposto (nome, propriedades, onde dispara, arquivo:linha na ponta da branch viva com commit), a régua por coorte diária e plataforma (% configurou no D0, % renovação desligada no D0–D1 e D2–D7, % pago no D+7), linha de base em % ou 'sem dado' escrito, custo estimado e a pergunta sim/não pro Davi. Nada muda no app.",
+   "prioridade": "P2",
+   "prazo": "2026-12-14T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-11T12:00:00-03:00",
+   "fio": "F-001",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-11T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 11/12, setor produto)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Steve Jobs"
+  },
+  {
    "id": "D-20261210-trafego-3",
    "de": "trafego",
    "para": "dados",
@@ -1611,6 +1666,96 @@
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261203-mercado-3",
+   "de": "mercado",
+   "para": "mercado",
+   "copia": [
+    "mercado",
+    "master"
+   ],
+   "titulo": "Linha do tempo de 60 dias das versões de Drivvo, MotorManage, MotoMainte e KyroTune, contando o que cada uma mexeu",
+   "por_que": "Primeiro trabalho com prova da Friedman (pedido do Shelby em 01/12). O radar acha 'o que mudou na semana'; ninguém contou o padrão. Se 3 de 4 concorrentes mexem no cadastro e nenhum mexe em plano por modelo, nosso diferencial segue de pé e o anúncio pode dizer isso com data. Mexe no ângulo de venda, não em número que eu invente.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-3.md: tabela por concorrente com cada versão dos últimos 60 dias (nº, data, o que as notas dizem, link da loja), uma coluna de tema (cadastro, IA, preço, plano por modelo, outro) e a contagem final por tema. Só o que as notas escrevem; página que não abrir fica 'não abriu', sem preencher de memória.",
+   "prioridade": "P3",
+   "prazo": "2026-12-15T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-03T10:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 2,
+   "historico": [
+    {
+     "quando": "2026-12-03T10:30:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-10T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Elizebeth Friedman"
+    },
+    {
+     "quando": "2026-12-11T17:57-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 29 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-11T18:00:00-03:00",
+     "quem": "master",
+     "o_que": "redirecionada: Elizebeth Friedman foi pra reserva na Folha de 11/12 (0 entrega em 11 dias, decisão da ata de 10/12); absorvida pelo diretor do setor (mercado), prazo novo 15/12 18h (o atraso é da Friedman, não do Greco)"
+    }
+   ],
+   "atualizada_em": "2026-12-11T18:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Salvatore Greco"
+  },
+  {
+   "id": "D-20261203-mercado-5",
+   "de": "mercado",
+   "para": "mercado",
+   "copia": [
+    "mercado",
+    "master"
+   ],
+   "titulo": "Frota circulante de motos em Portugal e documentos obrigatórios (matrícula, imposto, inspeção) com fonte oficial",
+   "por_que": "O mapa recomenda Portugal primeiro, mas só tem vendas novas, não a frota que precisaria do app, nem os documentos de moto lá (o app hoje cobre Renavam, IPVA, licenciamento). Sem isso a lista de mudanças no app fica incompleta.",
+   "pronto_quando": "Em arquivo em entregas/: frota de motociclos em circulação em Portugal (instituto oficial ou ACAP, link e data) ou \"sem dado\"; e, de fonte oficial portuguesa (IMT, Portal das Finanças, Autoridade Tributária), quais documentos e prazos valem pra moto (inspeção periódica, imposto de circulação), com link. Texto que não abrir: \"não abriu\".",
+   "prioridade": "P3",
+   "prazo": "2026-12-15T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-03T20:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 2,
+   "historico": [
+    {
+     "quando": "2026-12-03T20:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (mapa da gringa 03/12)"
+    },
+    {
+     "quando": "2026-12-10T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Elizebeth Friedman"
+    },
+    {
+     "quando": "2026-12-11T17:57-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 29 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-11T18:00:00-03:00",
+     "quem": "master",
+     "o_que": "redirecionada: Elizebeth Friedman foi pra reserva na Folha de 11/12 (0 entrega em 11 dias, decisão da ata de 10/12); absorvida pelo diretor do setor (mercado), prazo novo 15/12 18h (o atraso é da Friedman, não do Greco)"
+    }
+   ],
+   "atualizada_em": "2026-12-11T18:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Salvatore Greco"
   },
   {
    "id": "D-20261210-cria-3",
@@ -10320,7 +10465,7 @@
    "pronto_quando": "Proposta em agencia/demandas/entregas/ com: (1) leitura de 7 dias pela UTMify (ou 'sem dado' enquanto parada) do AP-1 cópia x AP-1 antigo, separando o efeito verba; (2) se confirmar, pergunta sim/não ao Léo: 'trocar a cópia do AP-1 na ESCALA pelo post antigo (ID do post), numa mexida só junto com o resto da semana?'; (3) desenho de teste justo pros novatos sem gasto (verba parecida por peça, 7 dias, uma cópia nova do melhor vencedor como régua, critério escrito antes); (4) planilha de fadiga por vídeo (custo por compra 7 dias x 14–28 dias anteriores do mesmo vídeo, CTR, CPM). Só % no público. Nada vai ao ar sem o Léo.",
    "prioridade": "P2",
    "prazo": "2026-12-10T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-07T12:00:00-03:00",
    "fio": null,
    "entrega": {
@@ -10338,6 +10483,11 @@
      "quando": "2026-12-09T12:00:00-03:00",
      "quem": "cria",
      "o_que": "entregou: método + teste ABO + planilha de fadiga; sem número novo; pergunta 2 dispensada (ESCALA CBO extinta)"
+    },
+    {
+     "quando": "2026-12-11T09:00:00-03:00",
+     "quem": "professor",
+     "o_que": "aceita: os 4 pontos cobertos; (1) 'sem dado' honesto com método de separar efeito verba; (2) pergunta ao Léo dispensada com motivo certo (ESCALA CBO extinta pela volta ao ABO 1-2-1 de 07/12 23h); (3) teste justo no ABO com régua e critério escrito antes; (4) planilha de fadiga por vídeo. Só % no público. Vira lição em criativos/LICOES.md (11/12)."
     }
    ],
    "_atrasada": false,
@@ -12628,7 +12778,7 @@
    "prioridade": "P3",
    "prazo": "2026-12-13T12:00:00-03:00",
    "fio": "F-007",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-10T19:50:00-03:00",
    "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261210-master-1.md",
@@ -12645,9 +12795,14 @@
      "quando": "2026-12-10T21:00:00-03:00",
      "quem": "trafego",
      "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-11T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita (Folha 11/12): regra escrita como pedida e -6,2% conferido no arquivo (dados/insights-2026-12-10.json: 56.117 / 59.842 = 0,938); r1 de 10/12 corrigida. É refação do erro da r1 de 10/12: −10 na Folha, sem o +5."
     }
    ],
-   "atualizada_em": "2026-12-10T21:00:00-03:00",
+   "atualizada_em": "2026-12-11T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Pablo Escobar"
