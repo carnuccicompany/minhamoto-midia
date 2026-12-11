@@ -237,6 +237,15 @@ def cupom_cheio():
              dict(kind="margem", h=46)]
     c = Cupom(rows, 620, 38, seed=5); c.fura("fluido"); return c
 
+@functools.lru_cache(maxsize=None)
+def cupom_gancho():
+    """Rodada 3: orçamento em branco do gancho (o 'sem saber' em papel)."""
+    rows = [dict(kind="margem", h=26), dict(kind="titulo", txt="Orçamento", dir="nº 0426", h=80),
+            dict(kind="sub", txt="Serviços e peças", h=44), dict(kind="sep", h=28)]
+    rows += [dict(kind="item", txt="Serviço ?", preco="R$ ?", h=66, id=f"g{i}") for i in (1, 2, 3)]
+    rows += [dict(kind="sep", h=28), dict(kind="item", txt="Total", preco="R$ ?", h=80), dict(kind="margem", h=30)]
+    return Cupom(rows, 520, 34, seed=4)
+
 ITENS_LIMPO = [("Troca de óleo", "60,00"), ("Vela de ignição", "30,00"), ("Fluido de freio", "40,00")]
 TOTAL_LIMPO = "R$ 130,00"
 
@@ -301,26 +310,30 @@ class Peca:
     ZL1 = dict(larg=860, cx=540, topo=560, rolar=1170, ang=0.0)       # lista: óleo, vela, fluido
     ZH1 = dict(larg=860, cx=540, topo=560, rolar=1250, ang=0.0)       # histórico rolado: registros por mês
     Z3 = dict(larg=360, cx=318, topo=478, rolar=1, ang=20.0)          # mostrando a tela pro mecânico
+    Z3F = dict(larg=360, cx=-260, topo=478, rolar=1, ang=20.0)        # sai pela esquerda (entra a comparação 400 → 130)
+    ZS = dict(larg=760, cx=540, topo=560, rolar=1, ang=0.0)           # Saúde inteira: km da moto + medidor 89%
+    ZS2 = dict(larg=780, cx=540, topo=552, rolar=1, ang=0.0)          # aproxima devagar (nunca parado)
 
     def __init__(s, g):
         s.g = g; tp = voz.tempos(N, g); s.tp = tp
         P = lambda tr, f=None, o=0: voz.palavra_t(tp, tr, f, o)
         s.P = P; s.F = [voz.fala_t(tp, i) for i in range(9)]
         pal = tp["palavras"]
-        # ---- gancho cinético (aprovado)
-        w0 = [p for p in pal if p["fala"] == 0]
-        s.k1 = ("Nunca chegue", [-0.25, w0[1]["t0"] - 0.04])
-        s.k2 = ("na oficina falando:", [w0[2]["t0"] - 0.04, w0[3]["t0"] - 0.04, w0[4]["t0"] - 0.04])
-        s.k3 = ("dá uma olhada geral.", [w0[5]["t0"] - 0.04, w0[6]["t0"] - 0.04, w0[7]["t0"] - 0.04, w0[8]["t0"] - 0.04])
-        s.t_risca = w0[8]["t1"] + 0.04
+        # ---- gancho (rodada 3): impressora já imprimindo forte no 1º quadro, cupom em branco com "?", frase grande
+        w0 = [p for p in pal if p["fala"] == 0]; T = lambda i: w0[i]["t0"] - 0.04
+        s.kA1 = ("Nunca mais", [-0.3, T(1)]); s.kA2 = ("chegue na oficina", [T(2), T(3), T(4)])
+        s.kB1 = ("sem saber", [T(5), T(6)]); s.kB2 = ("exatamente", [T(7)]); s.kB3 = ("o que precisa fazer.", [T(8), T(9), T(10), T(11)])
+        s.t_fase = T(5) - 0.08                                            # "sem saber": troca de frase + carimbo "?"
+        s.t_exato = T(7)
         s.t_sai_gancho = s.F[1][0] - 0.12
+        s.t_gtear = s.F[1][0] - 0.36                                      # o cupom em branco é arrancado
+        cg = cupom_gancho(); s.cg = cg
+        s.Lg = [(0.0, 120.0), (0.5, 250.0), (1.1, float(cg.Ltot))]
+        s.Lgx, s.Lgy = np.array([a for a, _ in s.Lg]), np.array([b for _, b in s.Lg])
         # ---- cupom cheio: óleo + 3 itens a mais; total; o fluido de freio entra e cai; total pisca vermelho
         c = cupom_cheio(); s.cup = c; ix = {r.get("id"): k for k, r in enumerate(c.rows)}
         s.t_cab = s.F[1][0] - 0.22
-        L = [(0.0, 0.0), (1.2, 0.0)]
-        for i in range(10):                                              # o papel espia na fenda durante o gancho
-            tt = 1.3 + i * 0.2
-            if tt < s.t_cab - 0.05: L.append((tt, 5.0 + 7 * (i % 2) + i * 0.6))
+        L = [(0.0, 0.0)]
         L.append((s.t_cab, 14.0)); L.append((s.t_cab + 0.45, float(c.cum[ix["oleo"]])))
         def linha(t0, k, d=0.24):
             L.append((t0, float(c.cum[k]))); L.append((t0 + d, float(c.cum[k] + c.rows[k]["h"])))
@@ -336,28 +349,38 @@ class Peca:
         s.t_verm = P("trás.", 2) - 0.08                                   # o total fica vermelho e pisca
         s.L = L; s.Lx, s.Ly = np.array([a for a, _ in L]), np.array([b for _, b in L])
         s.t_rasga = s.F[3][0] - 0.32
-        # ---- app: marca + mini-apresentação
-        s.t_marca = P("No", 3) - 0.08
+        # ---- app: marca + celular entram JUNTOS (sem vazio depois do rasgo)
+        s.t_marca = P("No", 3) - 0.1
         s.k_no = ("No app", [P("No", 3) - 0.04, P("app", 3) - 0.04])
         s.k_mm = ("MinhaMoto", [P("MinhaMoto", 3) - 0.06])
-        s.t_cel = P("você", 3) - 0.14
+        s.t_cel = s.t_marca + 0.06
+        s.t_sai_marca = P("você", 3) - 0.32                               # a marca sai antes da legenda de cima entrar
         s.t_zg = P("moto:", 3) + 0.05                                     # aproxima no cartão da moto
-        s.t_man = s.F[4][0] - 0.12                                        # troca para Manutenção
-        s.t_m1 = P("cada", 4) - 0.05
+        s.t_sau = s.F[4][0] - 0.12                                        # Saúde: medidor 89% e km da moto
+        s.t_man = P("quais", 4) - 0.12                                    # troca para Manutenção
+        s.t_m1 = P("componentes", 4) + 0.25
         s.t_m0 = P("quando", 4) - 0.42
         s.t_lis = s.F[5][0] - 0.12                                        # troca para Lista para revisão
         s.t_l1 = P("qual", 5) - 0.5
         s.t_his = s.F[6][0] - 0.08                                        # troca para Histórico
         s.t_h1 = P("histórico", 6) - 0.2
         s.t_mostra = s.F[7][0] - 0.1                                      # celular vai pro lado e vira
-        s.trocas = [(s.t_cel, "01-garagem"), (s.t_man, "03-manutencao"), (s.t_lis, "10-lista-revisao"), (s.t_his, "06-historico"),
-                    (s.t_mostra, "10-lista-revisao")]
-        s.movs = [(s.t_zg, 0.6, s.ZG), (s.t_man, 0.55, s.ZM0), (s.t_m1, 0.55, s.ZM1), (s.t_m0, 0.5, s.ZM0),
-                  (s.t_lis, 0.4, s.ZM0), (s.t_l1, 0.5, s.ZL1), (s.t_his, 0.4, s.ZM0), (s.t_h1, 1.9, s.ZH1), (s.t_mostra, 0.65, s.Z3)]
+        s.t_gasta = P("não", 7) - 0.1                                     # celular sai; entra o orçamento antigo (R$ 400) riscado
+        s.t_risca2 = P("gasta", 7) + 0.05
+        s.t_chip = P("evita", 7) - 0.06                                   # 400 → 130
+        s.t_selo = P("trocando", 7) - 0.06                                # selo "Na hora certa"
+        s.trocas = [(s.t_cel, "01-garagem"), (s.t_sau, "02-saude"), (s.t_man, "03-manutencao"), (s.t_lis, "10-lista-revisao"),
+                    (s.t_his, "06-historico"), (s.t_mostra, "10-lista-revisao")]
+        s.movs = [(s.t_zg, 0.6, s.ZG), (s.t_sau, 0.55, s.ZS), (s.t_sau + 0.6, 3.0, s.ZS2), (s.t_man, 0.55, s.ZM0),
+                  (s.t_m1, 0.55, s.ZM1), (s.t_m0, 0.5, s.ZM0),
+                  (s.t_lis, 0.4, s.ZM0), (s.t_l1, 0.5, s.ZL1), (s.t_his, 0.4, s.ZM0), (s.t_h1, 1.9, s.ZH1), (s.t_mostra, 0.65, s.Z3),
+                  (s.t_gasta - 0.3, 0.5, s.Z3F)]
         # destaques (página do app em px da captura): anel por fora do texto, ou sublinhado por baixo; nascem no tamanho final
         s.dest = [
             ("01-garagem", "anel", (88, 1774, 418, 1912), P("modelo,", 3) - 0.06, P("ano.", 3) - 0.08),
-            ("01-garagem", "sub", (225, 1908, 324, 1908), P("ano.", 3) - 0.06, s.t_man),
+            ("01-garagem", "sub", (225, 1908, 324, 1908), P("ano.", 3) - 0.06, s.t_sau),
+            ("02-saude", "anel", (420, 1180, 774, 1374), P("saúde", 4) - 0.06, P("quilometragem", 4) + 0.3),
+            ("02-saude", "anel", (728, 628, 1100, 728), P("quilometragem", 4) - 0.02, s.t_man),
             ("03-manutencao", "anel", (54, 1869, 578, 2129), P("troca,", 4) - 0.04, s.t_m0),
             ("03-manutencao", "anel", (603, 1869, 1127, 2129), P("lubrificação", 4) - 0.04, s.t_m0),
             ("03-manutencao", "anel", (54, 2442, 1124, 2702), P("revisão,", 4) - 0.04, s.t_m0),
@@ -369,7 +392,7 @@ class Peca:
         ]
         # ---- cena final: impressora 2 + cupom limpo
         s.t_imp2 = s.t_mostra + 0.1
-        s.t_print2 = P("mostra", 7) - 0.1
+        s.t_print2 = P("chega", 7) - 0.3
         # ---- CTA: entra junto com "Baixe"
         s.t_baixe = s.F[8][0]
         s.t_cta = s.t_baixe - 0.36
@@ -394,18 +417,22 @@ class Peca:
         cortes = {1: ["Você vai pra trocar o óleo…", "e sai com mais três itens", "na nota, sem saber", "se precisava."],
                   2: ["E o que precisava", "mesmo às vezes", "fica pra trás."],
                   3: [None, "você cadastra a sua moto:", "o seu modelo,", "o seu ano."],
-                  4: ["Ele mostra cada componente", "que precisa de troca,", "lubrificação ou revisão,", "*e quando fazer cada um."],
+                  4: ["Ele mostra a saúde", "da sua moto", "e, pela quilometragem", "dela, quais", "componentes precisam",
+                      "de troca, lubrificação", "ou revisão,", "*e quando fazer cada um."],
                   5: ["Tem as peças certas", "da sua moto:", "qual óleo,", "qual vela,", "qual fluido."],
                   6: ["E guarda o histórico", "de tudo que foi feito."],
-                  7: ["Na oficina, você mostra a tela", "e paga só o que precisa."]}
-        dest = {1: "óleo|três|itens", 2: "precisava|trás", 3: "moto|modelo|ano", 4: "troca|lubrificação|revisão|quando",
-                5: "óleo|vela|fluido", 6: "histórico", 7: "precisa"}
+                  7: ["Na oficina, você", "já chega sabendo", "o que trocar:", "não gasta à toa", "e evita prejuízo,",
+                      "#trocando sempre na hora certa."]}
+        dest = {1: "óleo|três|itens", 2: "precisava|trás", 3: "moto|modelo|ano", 4: "saúde|quilometragem|troca|lubrificação|revisão|quando",
+                5: "óleo|vela|fluido", 6: "histórico", 7: "sabendo|trocar|toa|prejuízo"}
         s.blocos = []
         for f, lista in cortes.items():
             pal = [p for p in tp["palavras"] if p["fala"] == f]; i = 0
             for c in lista:
                 if c is None:                                            # "No app MinhaMoto," é o texto cinético
                     assert " ".join(p["w"] for p in pal[:3]) == "No app MinhaMoto,"; i = 3; continue
+                if c.startswith("#"):                                    # dito pelo selo "Na hora certa" (sem legenda junto)
+                    c = c[1:]; n = len(c.split()); assert " ".join(p["w"] for p in pal[i:i + n]) == c, c; i += n; continue
                 pron = c.startswith("*"); c = c.lstrip("*")              # "cada um": 'um' é pronome aqui, não artigo
                 n = len(c.split()); b = pal[i:i + n]
                 assert " ".join(p["w"] for p in b) == c, (c, [p["w"] for p in b])
@@ -414,12 +441,13 @@ class Peca:
                 s.blocos.append(dict(txt=c, ini=b[0]["t0"] - 0.05, fim=b[-1]["t1"] + 0.3, dest=dest[f], f=f)); i += n
             assert i == len(pal), (f, i, len(pal))
         w0 = " ".join(p["w"] for p in tp["palavras"] if p["fala"] == 0)
-        assert w0 == f"{s.k1[0]} {s.k2[0]} {s.k3[0]}", w0
+        assert w0 == " ".join(k[0] for k in (s.kA1, s.kA2, s.kB1, s.kB2, s.kB3)), w0
         for i, b in enumerate(s.blocos[:-1]):
             if s.blocos[i + 1]["ini"] - b["fim"] < 0.7: b["fim"] = s.blocos[i + 1]["ini"]
         for b in s.blocos:
             if b["f"] == 2 and b["fim"] > s.t_marca: b["fim"] = s.t_marca
             b["alto"] = 3 <= b["f"] <= 6                                  # cenas do app: legenda em cima
+            if b["f"] == 7 and b["fim"] > s.t_selo: b["fim"] = s.t_selo
         s.blocos[-1]["fim"] = min(s.blocos[-1]["fim"] + 0.2, s.t_cta)
         s.leg_tam = LEG_TAM
         while max(mm.larg(b["txt"], 800, s.leg_tam) for b in s.blocos) > 700: s.leg_tam -= 2
@@ -444,13 +472,13 @@ class Peca:
 
     # ---------- som ----------
     def sons(s):
-        sf = []
-        for i, tt in enumerate((1.3, 1.95, 2.55)): sf.append((tt, termica(0.16 + 0.03 * i, 1 + i, 0.5), -19 + 2 * i))
+        sf = [(0.0, termica(1.15, 2, 1.3), -9), (0.0, "soco", -9), (0.02, "whoosh", -16)]   # 1º quadro: impressora a toda + impacto
+        sf += [(s.t_fase, "soco", -8), (s.t_fase + 0.02, "pop", -11), (s.t_exato, "tique", -10), (s.t_fase - 0.2, "whoosh", -17)]
+        sf += [(s.t_gtear, rasgo(), -8), (s.t_gtear + 0.04, "whoosh_desce", -15)]
         sf.append((s.t_cab, termica(0.45, 7), -12)); sf.append((s.t_oleo_p, termica(0.24, 8), -12))
         for i, a in enumerate(s.t_x): sf.append((a, termica(0.24, 10 + i), -12)); sf.append((a + 0.26, "pop", -16))
         sf.append((s.t_tot, termica(0.34, 20), -12))
         for i, a in enumerate(s.t_duvida): sf.append((a, "tique", -15))
-        sf.append((s.t_risca, som.risco(0.24, 4), -6)); sf.append((s.t_risca + 0.02, "soco", -16))
         sf.append((s.t_fluido, termica(0.36, 30), -12)); sf.append((s.t_corta, som.risco(0.3, 8), -12)); sf.append((s.t_levanta, "pop", -14))
         sf.append((s.t_cai, "whoosh_desce", -12)); sf.append((s.t_verm, "alerta", -14))
         sf.append((s.t_rasga, rasgo(), -6)); sf.append((s.t_rasga + 0.05, "whoosh_desce", -14))
@@ -463,6 +491,8 @@ class Peca:
             a, b = s.L2[k][0], s.L2[k + 1][0]
             if b - a > 0.1: sf.append((a, termica(b - a, 60 + k), -14))
         sf.append((s.t_check, "acerto", -11))
+        sf += [(s.t_gasta, "whoosh", -15), (s.t_risca2, som.risco(0.26, 6), -9), (s.t_chip, "pop", -11), (s.t_selo, carimbo(), -7),
+               (s.t_selo + 0.05, "acerto", -14)]
         sf.append((s.t_sai5, "whoosh", -15)); sf.append((s.t_cta + 0.02, "pop", -10)); sf.append((s.t_cta + 0.78, "pop", -13))
         sf.append((s.t_cta + 1.95, "clique", -7))
         s.sfx = sf
@@ -553,15 +583,16 @@ class Peca:
         img = bancada().copy()
         c = s.cup
         if t < s.t_sai_gancho + 0.4: s.gancho(img, t)                  # atrás do papel que desce
-        # ================= impressora 1 + cupom cheio =================
+        # ================= impressora 1: cupom em branco (gancho) e depois o cupom cheio =================
         if t < s.t_rasga + 1.0:
             L = s.Lc(t)
             imprimindo = any(a <= t <= a + 0.26 for a in [s.t_oleo_p, s.t_tot, s.t_fluido] + s.t_x) or (s.t_cab <= t <= s.t_cab + 0.45)
-            tremor = 0.0
-            if 1.2 <= t < s.t_cab: tremor = 0.8 + 2.4 * prog(t, 1.2, 1.9)
-            if imprimindo: tremor = max(tremor, 1.4)
+            gimp = t < 1.15
+            tremor = 3.2 if gimp else (1.4 if imprimindo else 0.0)
+            if s.t_fase <= t < s.t_fase + 0.3: tremor = max(tremor, 4.0 * (1 - (t - s.t_fase) / 0.3))
             sway = 3.0 * math.sin(t * 1.7) * clamp(L / 500)
             x0 = W / 2 - c.larg / 2 + sway
+            if t < s.t_gtear + 1.2: s.cupom_gancho_quadro(img, t)
             if t < s.t_rasga:
                 c.desenha(img, x0, SLOT_Y, L, furado=t >= s.t_corta + 0.25)
                 if t >= s.t_cai + 0.15: s.furo_vazio(img, t, x0, L)
@@ -572,17 +603,58 @@ class Peca:
                 c.desenha(img, x0 + 40 * q, SLOT_Y + 8, L, furado=True, dy=dy, graus=gr, rasgado=True,
                           extra=[(_furo(c.peca.width, c.peca.height), c.peca_x, y0f + 3), (_total_cheio("verm"), 0, c.pos["total"][0])])
             yimp = SLOT_Y - 700 * ease_io(prog(t, s.t_rasga + 0.08, 0.5))
-            poe_impressora(img, W / 2, yimp, t, led=1.0 if imprimindo else (0.35 if t < s.t_rasga else 0.0), tremor=tremor,
-                           luz=1.0 if imprimindo else 0.0)
+            luz = 1.8 * (1 - 0.35 * prog(t, 0.9, 0.4)) if t < s.t_gtear else (1.0 if imprimindo else 0.0)
+            poe_impressora(img, W / 2, yimp, t, led=1.0 if (imprimindo or t < s.t_gtear) else (0.35 if t < s.t_rasga else 0.0), tremor=tremor,
+                           luz=luz)
             s.peca_cai(img, t, x0, L)
         # ================= app =================
-        if s.t_marca <= t < s.t_cel + 0.4: s.marca(img, t)
-        if s.t_cel <= t < s.t_cta + 0.2:
+        if s.t_marca <= t < s.t_sai_marca + 0.4: s.marca(img, t)
+        if s.t_cel <= t < min(s.t_cta + 0.2, s.t_gasta + 0.3):
             sai = prog(t, s.t_sai5, 0.36); s.poe_fone(img, t, 1 - ease(sai), 260 * ease_io(sai))
         if s.t_imp2 <= t < s.t_cta + 0.2: s.cena_limpa(img, t)
+        if s.t_gasta <= t < s.t_cta + 0.2: s.fecho(img, t)
         s.legenda(img, t)
         if t >= s.t_cta - 0.12: s.cta(img, t)
+        if t < s.t_sai_gancho + 0.5:                                     # câmera: push-in leve + tranco nos impactos
+            z = 1 + 0.055 * ease_io(prog(t, 0, 3.9)) * (1 - ease_io(prog(t, s.t_sai_gancho - 0.15, 0.5)))
+            amp = 0.0
+            for ti, f in ((0.0, 9.0), (s.t_fase, 11.0)):
+                if t >= ti: amp += f * math.exp(-(t - ti) * 9)
+            img = mm.camera(img, z, W / 2, 860, (amp * math.sin(t * 73), amp * math.cos(t * 59)))
         return img
+
+    def cupom_gancho_quadro(s, img, t):
+        """Cupom em branco saindo rápido no 1º quadro; carimbo "?" grande em "sem saber"; arrancado antes do "Você vai"."""
+        cg = s.cg; Lg = float(np.interp(t, s.Lgx, s.Lgy)); x0 = W / 2 - cg.larg / 2 + 2.5 * math.sin(t * 2.1)
+        y_i0, _ = cg.pos["g1"]; y_i1 = sum(cg.pos["g3"]); yc_img = (y_i0 + y_i1) / 2
+        if t < s.t_gtear:
+            cg.desenha(img, x0, SLOT_Y, Lg)
+            if t >= s.t_fase:
+                p = prog(t, s.t_fase, 0.32); k = 1.7 - 0.7 * ease(p)
+                te = t - s.t_exato
+                if 0 <= te < 0.4: k *= 1 + 0.16 * math.sin(te / 0.4 * math.pi)
+                k *= 1 + 0.03 * math.sin(t * 6)
+                mm.brilho(img, W / 2, SLOT_Y + yc_img, 190, mm.AZUL, 0.35 * ease(p))
+                mm.cola_centro(img, _duvida(150), W / 2, SLOT_Y + yc_img, clamp(p / 0.12), k, -8, sombra=(16, 0.5, 10))
+        else:
+            q = t - s.t_gtear; dy = 2600 * q * q + 50 * q; gr = 8 * ease(q / 0.6)
+            cg.desenha(img, x0 - 50 * q, SLOT_Y + 8, cg.Ltot, dy=dy, graus=gr, rasgado=True,
+                       extra=[(_duvida_rot(150), cg.larg / 2 - _duvida_rot(150).width / 2, yc_img - _duvida_rot(150).height / 2)])
+
+    def fecho(s, img, t):
+        """'não gasta à toa': o orçamento antigo (R$ 400) entra riscado à esquerda; 400 → 130; selo 'Na hora certa'."""
+        sai = prog(t, s.t_sai5, 0.36); a_sai = 1 - ease(sai); ds = 260 * ease_io(sai)
+        p = ease(prog(t, s.t_gasta, 0.45)); pk = round(clamp((t - s.t_risca2) / 0.3) * 10) / 10
+        mini = _mini_cheio(pk)
+        mm.cola_centro(img, mini, 300 - 440 * (1 - p), 590 + mini.height / 2 + ds, a_sai * clamp((t - s.t_gasta) / 0.12), 1.0,
+                       4 * (1 - p) + 3, sombra=(18, 0.55, 14))
+        if t >= s.t_chip:
+            pc = prog(t, s.t_chip, 0.4); k = 0.85 + 0.15 * mm.mola(pc)
+            mm.cola_centro(img, _chip_400_130(), W / 2, 1196 + ds, a_sai * clamp(pc / 0.15), k, sombra=(16, 0.5, 8))
+        if t >= s.t_selo:
+            ps = prog(t, s.t_selo, 0.3); k = 1.5 - 0.5 * ease(ps)
+            mm.cola_centro(img, _selo_hora(), W / 2, 1298 + ds, a_sai * clamp(ps / 0.1), k * (1 + 0.02 * math.sin(t * 5)), -3,
+                           sombra=(18, 0.55, 10))
 
     def furo_vazio(s, img, t, x0, L):
         c = s.cup; y = c.y_tela("fluido", SLOT_Y, L) + 3; xa = x0 + c.peca_x
@@ -624,36 +696,29 @@ class Peca:
             mm.cola_centro(img, peca, px + peca.width / 2 + dx, y + peca.height / 2 - 10 + dy, 1.0, k, gr, sombra=(20, 0.55, 22))
 
     def gancho(s, img, t):
-        sai = ease_io(prog(t, s.t_sai_gancho, 0.38)); a = 1 - sai; dy = 140 * sai - 34 * ease_io(prog(t, 0.6, 3.2))
+        """Frase grande em duas batidas: 'Nunca mais / chegue na oficina' -> 'sem saber / exatamente / o que precisa fazer.'"""
+        sai = ease_io(prog(t, s.t_sai_gancho, 0.35)); a = 1 - sai; dy = 120 * sai - 24 * ease_io(prog(t, 0, 4.0))
         if a <= 0: return
-        kin(img, s.k1[0], W / 2, 680 + dy, 800, 104, s.k1[1], t, alpha=a)
-        tam2 = mm.cabe(s.k2[0], 700, 76, 780, 1)[0]
-        kin(img, s.k2[0], W / 2, 822 + dy, 700, tam2, s.k2[1], t, cor=(206, 218, 238), dest="oficina", alpha=a)
-        t0 = s.k3[1][0]
-        if t < t0 - 0.1: return
-        fala = "“" + s.k3[0] + "”"
-        tam3 = mm.cabe(fala, 700, 70, 700, 1)[0]; wt = mm.larg(fala, 700, tam3)
-        bw, bh = wt + 110, tam3 * 1.3 + 70; cx, cy = W / 2, 1100 + dy
-        shake = 0.0
-        if t > s.t_risca + 0.22:
-            q = t - s.t_risca - 0.22; shake = 18 * math.sin(q * 34) * math.exp(-q * 6) if q < 0.7 else 0.0
-        pa = ease(prog(t, t0 - 0.1, 0.3)); kk = 0.9 + 0.1 * mm.mola(prog(t, t0 - 0.1, 0.45))
-        mm.cola_centro(img, _cartao_fala(int(bw), int(bh)), cx + shake, cy, a * pa, kk, sombra=(22, 0.5, 14))
-        risc = ease(prog(t, s.t_risca, 0.22)); dim = 1 - 0.5 * risc
-        kin(img, fala, cx + shake, cy - tam3 * 0.7, 700, tam3, s.k3[1], t, alpha=a * dim)
-        mm.ret(img, cx - bw / 2 * kk + 26 + shake, cy - 30, cx - bw / 2 * kk + 33 + shake, cy + 30, 4, mm.LIMAO, a * pa)
-        if risc > 0:
-            x0 = cx - wt / 2 - 18 + shake; x1 = x0 + (wt + 36) * risc
-            mm.ret(img, x0, cy - 6, max(x1, x0 + 16), cy + 10, 8, mm.AZUL, a)
+        fA = ease_io(prog(t, s.t_fase - 0.06, 0.24))
+        if fA < 1:
+            tm1 = mm.cabe(s.kA1[0], 800, 134, 740, 1)[0]; tm2 = mm.cabe(s.kA2[0], 700, 84, 740, 1)[0]
+            kin(img, s.kA1[0], W / 2, 1000 + dy - 90 * fA, 800, tm1, s.kA1[1], t, alpha=a * (1 - fA))
+            kin(img, s.kA2[0], W / 2, 1170 + dy - 90 * fA, 700, tm2, s.kA2[1], t, cor=(206, 218, 238), dest="oficina", alpha=a * (1 - fA))
+        if t >= s.t_fase - 0.1:
+            tb1 = mm.cabe(s.kB1[0], 800, 140, 740, 1)[0]; tb2 = mm.cabe(s.kB2[0], 800, 126, 740, 1)[0]; tb3 = mm.cabe(s.kB3[0], 700, 72, 740, 1)[0]
+            mm.brilho(img, W / 2, 1130 + dy, 420, mm.LIMAO, 0.10 * a * ease(prog(t, s.t_fase, 0.4)))
+            kin(img, s.kB1[0], W / 2, 990 + dy, 800, tb1, s.kB1[1], t, cor=mm.LIMAO, alpha=a)
+            kin(img, s.kB2[0], W / 2, 1146 + dy, 800, tb2, s.kB2[1], t, cor=mm.LIMAO, alpha=a)
+            kin(img, s.kB3[0], W / 2, 1318 + dy, 700, tb3, s.kB3[1], t, alpha=a)
 
     def marca(s, img, t):
-        """'No app MinhaMoto': ícone oficial + 'MinhaMoto' em azul claro. Sai antes de o celular chegar (sem sobrepor)."""
-        sai = ease_io(prog(t, s.t_cel - 0.22, 0.26)); a = 1 - sai; dy = -90 * sai
+        """'No app MinhaMoto': ícone + nome no alto, ENTRANDO JUNTO com o celular (sem tela vazia depois do rasgo)."""
+        sai = ease_io(prog(t, s.t_sai_marca, 0.28)); a = 1 - sai; dy = -60 * sai
         if a <= 0: return
-        p = prog(t, s.t_marca, 0.5); k = (0.6 + 0.4 * mm.mola(p)) * (1 - 0.2 * sai)
-        mm.cola_centro(img, _icone(210), W / 2, 760 + dy, a * clamp(p / 0.2), k, sombra=(26, 0.6, 18))
-        kin(img, s.k_no[0], W / 2, 900 + dy, 600, 56, s.k_no[1], t, cor=(196, 210, 234), alpha=a)
-        kin(img, s.k_mm[0], W / 2, 968 + dy, 800, 124, s.k_mm[1], t, cor=mm.AZUL_CLARO, alpha=a)
+        p = prog(t, s.t_marca, 0.5); k = (0.6 + 0.4 * mm.mola(p))
+        mm.cola_centro(img, _icone(150), 232, 420 + dy, a * clamp(p / 0.2), k, sombra=(22, 0.6, 14))
+        kin(img, s.k_no[0], 610, 330 + dy, 600, 48, s.k_no[1], t, cor=(196, 210, 234), alpha=a)
+        kin(img, s.k_mm[0], 610, 392 + dy, 800, 96, s.k_mm[1], t, cor=mm.AZUL_CLARO, alpha=a)
 
     def cena_limpa(s, img, t):
         """Impressora 2 desce à direita e imprime o cupom curto: só o que precisa; total azul e check limão."""
@@ -744,6 +809,46 @@ def _duvida(d):
     f = mm.fonte(800, int(d * 0.62 * S)); tw = dr.textlength("?", font=f)
     dr.text(((d * S - tw) / 2, d * S * 0.12), "?", font=f, fill=(255, 255, 255, 255))
     return lay.resize((d, d), Image.LANCZOS)
+
+@functools.lru_cache(maxsize=None)
+def _duvida_rot(d):
+    return _duvida(d).rotate(-8, resample=Image.BICUBIC, expand=True)
+
+@functools.lru_cache(maxsize=None)
+def _mini_cheio(pk):
+    """Orçamento antigo (R$ 400) em miniatura, com o total sendo riscado (pk 0..1)."""
+    c = cupom_cheio(); im = c.furo.copy()
+    im.alpha_composite(_total_cheio("verm"), (0, c.pos["total"][0]))
+    im.alpha_composite(_furo(c.peca.width, c.peca.height), (c.peca_x, c.pos["fluido"][0] + 3))
+    if pk > 0:
+        d = ImageDraw.Draw(im); y = c.pos["total"][0] + 62
+        d.rounded_rectangle((300, y - 7, 300 + (c.larg - 330) * pk, y + 7), 7, fill=mm.AZUL + (255,))
+    im = Image.alpha_composite(Image.new("RGBA", im.size, (0, 0, 0, 0)), im)
+    return im.resize((int(im.width * 0.6), int(im.height * 0.6)), Image.LANCZOS)
+
+@functools.lru_cache(maxsize=None)
+def _chip_400_130():
+    tam = 44; a, b = "R$ 400", "R$ 130"; wa, wb = mm.larg(a, 800, tam), mm.larg(b, 800, tam); seta = 70
+    w = int(wa + wb + seta + 90); h = 84; lay = mm.novo(tam=(w, h)); mm.ret(lay, 0, 0, w, h, 42, (10, 22, 46), 1.0, borda=(80, 110, 160), esp=2)
+    x = 36; mm.texto(lay, a, x + wa / 2, h / 2 - tam * 0.8, 800, tam, mm.ALERTA, 0.85, "", mm.LIMAO, "m", False)
+    mm.ret(lay, x - 4, h / 2 - 3, x + wa + 4, h / 2 + 4, 3, mm.BRANCO, 0.9)
+    x += wa + 14; d = ImageDraw.Draw(lay); y = h / 2
+    d.line((x, y, x + seta - 28, y), fill=mm.BRANCO + (255,), width=5)
+    d.polygon([(x + seta - 30, y - 12), (x + seta - 12, y), (x + seta - 30, y + 12)], fill=mm.BRANCO + (255,))
+    x += seta; mm.texto(lay, b, x + wb / 2, h / 2 - tam * 0.8, 800, tam, mm.LIMAO, 1.0, "", mm.LIMAO, "m", False)
+    return lay
+
+@functools.lru_cache(maxsize=None)
+def _selo_hora():
+    """Selo limão 'Na hora certa' com relógio."""
+    tam = 46; txt = "Na hora certa"; tw = mm.larg(txt, 800, tam); w, h = int(tw + 150), 92; S = 2
+    lay = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle((0, 0, w * S - 1, h * S - 1), 46 * S, fill=mm.LIMAO + (255,))
+    cx, cy, r = 56 * S, h * S / 2, 24 * S
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=mm.NAVY + (255,), width=5 * S)
+    d.line((cx, cy, cx, cy - 14 * S), fill=mm.NAVY + (255,), width=5 * S); d.line((cx, cy, cx + 11 * S, cy + 5 * S), fill=mm.NAVY + (255,), width=5 * S)
+    d.text((96 * S, h * S / 2 - tam * S * 0.68), txt, font=mm.fonte(800, tam * S), fill=mm.NAVY + (255,))
+    return lay.resize((w, h), Image.LANCZOS)
 
 @functools.lru_cache(maxsize=None)
 def _total_limpo():
@@ -837,18 +942,21 @@ def caminhos(g):
 
 def tempos_chave(pc):
     P = pc.P
-    return dict(primeiro=0.0, gancho=P("geral.", 0) + 0.1, riscado=pc.t_risca + 0.3, oleo_cupom=pc.t_oleo_p + 0.5,
+    return dict(primeiro=0.0, nunca=0.6, sem_saber=pc.t_fase + 0.35, exatamente=P("exatamente", 0) + 0.35, gancho_fim=P("fazer.", 0) + 0.2,
+                rasgo_g=pc.t_gtear + 0.15, oleo_cupom=pc.t_oleo_p + 0.5,
                 tres_itens=pc.t_tot + 0.5, duvida=pc.t_duvida[2] + 0.2, esquecido=pc.t_cai + 0.35, total=pc.t_verm + 0.2,
                 rasgo=pc.t_rasga + 0.18, marca=P("MinhaMoto", 3) + 0.3, garagem=pc.t_cel + 0.9, modelo=P("modelo,", 3) + 0.3,
-                ano=P("ano.", 3) + 0.35, manut=pc.t_man + 0.6, troca=P("troca,", 4) + 0.3, revisao=P("revisão,", 4) + 0.3,
+                ano=P("ano.", 3) + 0.35, saude=P("saúde", 4) + 0.4, km=P("quilometragem", 4) + 0.5, manut=pc.t_man + 0.6,
+                troca=P("troca,", 4) + 0.3, revisao=P("revisão,", 4) + 0.3,
                 quando=P("fazer", 4) + 0.4, lista=P("da", 5) + 0.4, oleo=P("óleo,", 5) + 0.3, vela=P("vela,", 5) + 0.3,
                 fluido=P("fluido.", 5) + 0.3, historico=pc.t_h1 + 1.0, mostra=pc.t_mostra + 0.9, limpo=pc.t_check + 0.2,
+                gasta=pc.t_risca2 + 0.4, chip=pc.t_chip + 0.5, selo=pc.t_selo + 0.6,
                 baixe=pc.t_baixe + 0.05, cta=pc.t_cta + 3.0, fim=pc.dur - 0.05)
 
 def audio(pc):
     os.makedirs(TMP, exist_ok=True); wav = os.path.join(TMP, f"audio_{pc.g}.wav")
-    tr = som.trilha(pc.dur, estilo="k6", calmo=[(0, pc.F[1][0] - 0.3), (pc.t_rasga + 0.3, pc.t_cel + 1.5)],
-                    impactos=[pc.t_rasga, pc.t_cta], subidas=[(pc.t_cta - 1.0, pc.t_cta)], seed=7)
+    tr = som.trilha(pc.dur, estilo="k6", calmo=[(pc.t_rasga + 0.3, pc.t_cel + 1.2)],
+                    impactos=[0.0, pc.t_fase, pc.t_rasga, pc.t_cta], subidas=[(pc.t_cta - 1.0, pc.t_cta)], seed=7)
     som.mixar(wav, pc.dur, voz=pc.tp.get("audio"), trilha_=tr, sfx=[(max(0.0, t), n, db) for t, n, db in pc.sfx if t < pc.dur - 0.05])
     return wav
 
@@ -857,7 +965,9 @@ def confere(pc):
     for b in pc.blocos:
         cy = LEG_ALTO if b["alto"] else LEG_CY; w = mm.larg(b["txt"], 800, pc.leg_tam)
         assert not mm.fora_da_area((W / 2 - w / 2, cy - 48, W / 2 + w / 2, cy + 48), True), b
-    assert mm.larg(pc.k1[0], 800, 104) <= 800 and mm.larg("MinhaMoto", 800, 124) <= 800
+    assert 610 - mm.larg("MinhaMoto", 800, 96) / 2 >= 232 + 80 and 610 + mm.larg("MinhaMoto", 800, 96) / 2 <= mm.TX1   # marca ao lado do ícone
+    for k, p, m in ((pc.kA1, 800, 134), (pc.kA2, 700, 84), (pc.kB1, 800, 140), (pc.kB2, 800, 126), (pc.kB3, 700, 72)):
+        assert mm.larg(k[0], p, mm.cabe(k[0], p, m, 740, 1)[0]) <= 740, k
     assert W / 2 - 310 + 40 >= mm.TX0 and W / 2 + 310 - 40 <= mm.TX1
     assert W / 2 + 310 + 34 + 23 <= mm.TX1                                   # selinho "?"
     assert 778 - 185 + 26 >= mm.TX0 and 778 + 185 - 26 <= mm.TX1 and 778 + 210 <= mm.SEG[2]
@@ -887,8 +997,9 @@ def main():
     os.makedirs(voz.PECAS, exist_ok=True); wav = audio(pc)
     mm.render(mp4, pc.dur, pc.desenha, audio=wav)
     mm.folha_quadros(mp4, folha_jpg, fps=3, colunas=10, larg_q=216)
-    mm.folha_recortes([pc.desenha(ch[k]) for k in ("primeiro", "gancho", "tres_itens", "modelo", "troca", "oleo", "limpo", "cta")], rec_jpg,
-                      rotulos=["1º quadro", "gancho", "+3 itens na nota", "a moto dele: modelo", "manutenção", "peças certas", "cupom limpo", "CTA"])
+    mm.folha_recortes([pc.desenha(ch[k]) for k in ("primeiro", "sem_saber", "tres_itens", "modelo", "saude", "troca", "oleo", "chip", "selo", "cta")],
+                      rec_jpg, rotulos=["1º quadro", "gancho: sem saber", "+3 itens na nota", "a moto dele: modelo", "saúde 89%", "manutenção",
+                                        "peças certas", "400 → 130", "na hora certa", "CTA"])
     print(mp4); print(folha_jpg); print(rec_jpg)
 
 if __name__ == "__main__":
