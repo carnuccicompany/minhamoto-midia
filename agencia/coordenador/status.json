@@ -1,42 +1,46 @@
 {
- "rodada": "2026-12-11T08:41:00-03:00",
+ "rodada": "2026-12-11T21:41:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada, PENDING); nada a re-disparar",
+  "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada, PENDING); nada falhou, nada a re-disparar",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
   ]
  },
  "publicacao_hoje": {
-  "slots": "10/12 fechou 3/3 IG+FB; 11/12 ainda sem slot vencido (12h BRT é o primeiro)",
-  "proximo": "12h BRT 11/12"
+  "slots": "11/12 saíram 12h e 15h (IG+FB). Slot das 21h não saiu: workflow publicar.yml foi DESLIGADO pelo Léo hoje 11/12 15h38 (decisoes.md, 11/12), então não é falha e não re-disparei",
+  "proximo": "nenhum automático até o Léo religar/definir o perfil novo"
  },
- "dias_de_fila": 9.3,
- "nao_publicados": 28,
+ "dias_de_fila": null,
+ "nao_publicados": 26,
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Nenhuma ação: sem tarefa falha, sem slot atrasado",
-  "Mesa não disparada: nenhuma P1 aberta/devolvida; 4 atrasadas, nenhuma com 2d+ (maior D-20261207-lojas-1, ~2d); Mesa rodou 09/12 e 10/12"
+  "Publicador não re-disparado: workflow desligado pelo Léo (esperado)",
+  "Mesa de Demandas disparada 1x: 2 P1 abertas (D-20261211-professor-5 prazo 12/12 12h; D-20261211-professor-3), Mesa não rodou hoje (última 09/12)"
  ],
  "alertas": [
-  "fila 9,3 dias (28 ÷ 3/dia, <14): aviso de estoque, já avisado; <7 vira urgente",
-  "insights: falta dados/insights-2026-12-11.json (passou das 06h BRT); coleta costuma sair ~10h41, rechecar na rodada das 21h; erros vazio"
+  "fila parada em 26 posts (publicação automática do perfil antigo desligada por decisão do Léo em 11/12; dias de fila deixam de contar até definir o perfil novo)"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-11",
-  "alerta": true,
-  "ultimo_arquivo": "dados/insights-2026-12-10.json",
+  "data_utc_hoje": "2026-12-12",
+  "alerta": false,
+  "ultimo_arquivo": "dados/insights-2026-12-11.json",
   "erros": [],
-  "linha": "insights-2026-12-10 ok; arquivo de 11/12 ainda não gerado às 08h41 BRT (coleta ~10h41), sem erro"
+  "linha": "insights-2026-12-11 ok (coletado 15h43 BRT), sem erro"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": "nenhuma aberta/devolvida",
-  "atrasadas_2d+": [],
-  "atrasadas_total": 4,
-  "mesa": "última 10/12; não disparada"
+  "P1_aberta": [
+   "D-20261211-professor-5",
+   "D-20261211-professor-3"
+  ],
+  "atrasadas_2d+": [
+   "D-20261207-lojas-1 (devolvida, prazo 09/12)",
+   "D-20261202-mercado-1 (devolvida, prazo 09/12)"
+  ],
+  "mesa": "disparada nesta rodada (1x)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
