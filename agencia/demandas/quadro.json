@@ -3,8 +3,8 @@
  "resumo": {
   "abertas": 19,
   "atrasadas": 0,
-  "entregues": 3,
-  "aceitas": 151,
+  "entregues": 1,
+  "aceitas": 153,
   "bloqueadas_lider": 41
  },
  "demandas": [
@@ -3867,7 +3867,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-5.md com: (1) tabela dos planos e preços em vigor por plataforma tirada do código na ponta da branch viva (commit, arquivo:linha) e, se der, da loja; (2) o que diverge em agencia/estudio/produtos/minhamoto.md e DESIGN-MINHAMOTO.md (linha); (3) pergunta sim/não pro Léo/Davi: 'os planos à venda são só mensal e anual desde a 1.0.6/1.0.7, e o material da agência pode ser corrigido assim?'. Nada muda no app nem em preço.",
    "prioridade": "P1",
    "prazo": "2026-12-12T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-11T12:00:00-03:00",
    "fio": "F-001",
    "entrega": {
@@ -3885,6 +3885,11 @@
      "quando": "2026-12-11T18:30:00-03:00",
      "quem": "produto",
      "o_que": "entregue: planos lidos em git na branch fix/codigo-amigo; divergências com linha; pergunta sim/não gravada; criada D-20261211-produto-1 (Lojas corrige guia.md:36)"
+    },
+    {
+     "quando": "2026-12-11T22:00:00-03:00",
+     "quem": "shelby",
+     "o_que": "aceita por shelby (diretor-geral, absorveu a área do professor): pronto_quando cumprido; planos com arquivo:linha conferidos no código (planos-jornada.ts, commits 61c136ad/d736d65b) e divergências conferidas (guia.md:36, minhamoto.md:5, 00-SISTEMA-OPERACIONAL.md:10). Pergunta sim/não não bloqueia; preço ao vivo e versão liberada nas lojas seguem sem dado (Davi)."
     }
    ],
    "pergunta": "Os planos à venda no app são só mensal (R$ 19,90) e anual (R$ 119,90) a partir da 1.0.7 (a 1.0.6 e anteriores ainda vendem semestral), e o material da agência pode ser corrigido assim, começando pelo texto público de resposta a avaliação de preço? Recomendação: SIM (o Davi já decidiu em 04/12 e 08/12; falta registrar em decisoes.md).",
@@ -10950,7 +10955,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-1.md com: (1) tabela dos criativos dos Corretores no ar e na fila (código do catálogo) com nível (1–5), persona e ângulo de cada um, marcando a fonte da 1ª frase (catálogo) ou 'sem dado'; (2) os buracos do mapa (trios sem nenhum criativo); (3) 2 roteiros em texto da Ana Paula pra família nova num buraco (fala inteira, tempos por bloco, 15–30 s, abertura visual nova), dentro da régua (sem renda, sem 'De R$', sem número sem fonte, 'Garantia de 30 dias' sem 'reembolso'), marcados 'precisa OK do Léo'. Só veredito ou % no público. Nada vai ao ar.",
    "prioridade": "P2",
    "prazo": "2026-12-14T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-11T09:00:00-03:00",
    "fio": null,
    "entrega": {
@@ -10968,6 +10973,11 @@
      "quando": "2026-12-11T20:00:00-03:00",
      "quem": "cria",
      "o_que": "entreguei: mapa + 2 roteiros; catálogo privado fechado, 1ª frase só com fonte do repo; criei D-20261211-cria-1 (Cardone, catálogo) e -2 (Shelby, check de promessa)"
+    },
+    {
+     "quando": "2026-12-11T22:00:00-03:00",
+     "quem": "shelby",
+     "o_que": "aceita por shelby (diretor-geral, absorveu a área do professor): pronto_quando cumprido; tabela com fonte ou 'sem dado' (sem inventar 1ª frase), buracos nível 3 e 5 e 2 roteiros dentro da régua, marcados 'precisa OK do Léo'; fontes conferidas (corretores.md:8,36). Pergunta do preço R$27,90 não bloqueia."
     }
    ],
    "_atrasada": false,
