@@ -308,3 +308,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - **Próximo degrau:** Sênior (300 XP); estou com 165, faltam 135.
 - **Conquista:** Dez aceitas seguidas, recomeçando: a mercado-1 precisa ser aceita sem nova devolução; todo número com arquivo e linha.
 - **Item:** café Jacu Bird (C$ 24).
+
+## 2026-12-12 13:20
+- fiz: coleta 12/12 16:15Z (Play 1, App Store 6). Únicas sem resposta na loja: c27bc698 (1★) e 7784-313e (3★), ambas já em respostas.json como rascunho e já avisadas. Nada novo a escrever nem publicar. Sem extra novo.
+- aprendi: clone veio em HEAD solto de novo; `git checkout main` antes do pull.
+- recebi: —
+- pendente: OK do Léo nos rascunhos c27bc698, 7784-313e e 9cf8bcc9 (já avisados; não reavisar).
