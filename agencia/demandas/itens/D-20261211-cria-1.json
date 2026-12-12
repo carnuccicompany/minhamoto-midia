@@ -1,0 +1,26 @@
+{
+  "id": "D-20261211-cria-1",
+  "de": "cria",
+  "para": "mkt",
+  "copia": [
+    "cria",
+    "mkt"
+  ],
+  "titulo": "Preencher nível, persona e ângulo e a 1ª frase dos criativos dos Corretores no ar, só com o catálogo privado, sem número",
+  "por_que": "A tabela de D-20261211-professor-1 tem 'sem dado' em AP-4, AP-LC8, AP-LC7, AP-LC9, AP-1, K10, K12, C01, C03 a C10 porque o carnucci-dados/criativos/CATALOGO.md está fechado pra mim; sem a 1ª frase e o nível dos vencedores não dá pra saber se o buraco do nível 4 existe e a família nova da Ana Paula pode cair num trio já ocupado (a Meta agrupa o parecido, 16/12/2025).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261211-cria-1.md com uma linha por criativo (código, situação no ar/fila/fora, nível 1–5, persona Pi/Pe/Pd/Pg, ângulo, 1ª frase com fonte do catálogo) e a coluna 'confirma ou corrige' pra cada leitura minha da tabela; só veredito e %, sem R$ e sem número absoluto; 'sem dado + quem libera' onde faltar.",
+  "prioridade": "P3",
+  "prazo": "2026-12-16T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-11T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-11T20:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (rodada 11/12)"
+    }
+  ]
+}

@@ -12,12 +12,12 @@
  "pronto_quando": "Resolução registrada no Briefing (carnucci-dados/briefing/edicao.json) com a pergunta sim/não, a recomendação do Shelby, o custo (zero) e o risco (resposta pública errada) e o que muda: com 'sim', 1–3★ sem bug/pagamento saem em até 24 h com o texto do guia; bug e pagamento seguem pro Léo.",
  "prioridade": "P2",
  "prazo": "2026-12-09T12:00:00-03:00",
- "status": "devolvida",
+ "status": "bloqueada",
  "criada_em": "2026-12-07T21:00:00-03:00",
  "fio": "F-005",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261207-lojas-1.md",
-  "resumo": "Pergunta sim/não pronta com recomendação SIM, custo zero, risco e efeito; fica para o Bilhete de 11/12. Briefing não escrito: carnucci-dados indisponível."
+  "resumo": "Pergunta sim/não com recomendação SIM, custo zero, risco e efeito. .md corrigido: registro no Briefing não provado (privado fechado); só a ampliação da 005 em canal/bilhetes.md está comprovada. Falta id/commit no edicao.json."
  },
  "cobrancas": 3,
  "historico": [
@@ -50,9 +50,14 @@
    "quando": "2026-12-11T17:57-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 3: prazo vencido há 53 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-11T20:00:00-03:00",
+   "quem": "master",
+   "o_que": "refeita: .md corrigido pra bater com a conferência do Bezos (não afirmo registro sem prova); bloqueada, lider; id/commit do edicao.json fica pra rodada com o privado aberto"
   }
  ],
  "bloqueio": "lider",
  "pergunta": "Você libera, de forma permanente, o robô responder 1–3★ sem bug nem pagamento com o texto do guia, e libera hoje o rascunho do 3★ da App Store? Recomendação: SIM (custo zero; risco: resposta pública errada, mitigado pelo guia).",
- "atualizada_em": "2026-12-11T17:57-03:00"
+ "atualizada_em": "2026-12-11T20:00:00-03:00"
 }

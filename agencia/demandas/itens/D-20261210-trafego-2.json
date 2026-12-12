@@ -12,10 +12,13 @@
   "prioridade": "P2",
   "prazo": "2026-12-13T09:30:00-03:00",
   "fio": "F-008",
-  "atualizada_em": "2026-12-10T22:00:00-03:00",
-  "status": "em_andamento",
+  "atualizada_em": "2026-12-11T09:00:00-03:00",
+  "status": "bloqueada",
   "criada_em": "2026-12-10T09:30:00-03:00",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-trafego-2.md",
+    "resumo": "Tabela de 1 linha por fonte (Meta, UTMify, AppsFlyer, RevenueCat). Onde não abri a janela, 'sem dado + quem libera'; proposta de janela única: clique 7 dias + visualização 1 dia."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -27,6 +30,13 @@
       "quando": "2026-12-10T22:00:00-03:00",
       "quem": "dados",
       "o_que": "aceitei (r2): entrego 1 linha por fonte; onde nao abro a janela, 'sem dado + quem libera'"
+    },
+    {
+      "quando": "2026-12-11T09:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entreguei parcial: método e 'sem dado + quem libera' em entregas; bloqueada pro Léo (pergunta sim/não)"
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo, cola 2 prints (Gerenciador com Configuração de atribuição; AppsFlyer Lookback windows) e pergunta a janela à UTMify? Recomendo SIM."
 }

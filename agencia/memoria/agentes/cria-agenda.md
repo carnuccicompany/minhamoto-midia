@@ -99,3 +99,10 @@
 - Iniciativa: "Um estilo por anúncio, 7 dias grátis no cartão" (MinhaMoto, ESTILOS-MM-Leo, decisão do Léo de 08/12 + liberação de 09/12). Critério escrito antes: pausa a 20% acima da linha por 2 dias com 10.000 impressões; vencedor só com teste → pago de coorte de 7 dias, iOS e Android separados. Sem verba nova.
 - Criadas: D-20261210-cria-1 (Shelby, teto 043, 11/12 12h), -2 (Escobar, ficha e códigos, 12/12 12h), -3 (Turing, leitura em %, 17/12). Canceladas por superação: D-20261207-cria-1, D-20261120-cria-3.
 - Devo: mkt-3 (14/12 12h, primeiro), lojas-2 e mercado-2 (14/12 18h). Aguardando: aceite do professor-3; Léo (3 perguntas); D-20261203-cria-1/-2 viram cancelar se o acesso não abrir.
+
+## 2026-12-11 · Rodada de demandas
+- Entregues: D-20261211-professor-1 (mapa nível × persona × ângulo + 2 roteiros da Ana Paula, N3-Pi e N5-Pe) e D-20261207-mkt-3 (reentrega do roteiro 2 do K2). Aguardam aceite do Professor e do Cardone.
+- Aposta: a próxima família da Ana Paula nasce no nível 3 (mecanismo) e no nível 5 (oferta seca), que não têm nenhuma peça dela. Critério escrito antes: nível 3 lido por gancho e retenção antes do custo por venda; nível 5 por clique em "Saiba Mais" e venda na UTMify, 3 dias sem mexer, corte em 2× o ticket sem venda.
+- Criadas: D-20261211-cria-1 (Cardone, completar nível/persona/ângulo e 1ª frase no catálogo, 16/12) e -2 (Shelby, parecer de promessa dos 2 roteiros, 16/12).
+- Aguardando: Léo (aprovar roteiros; preço do N5-Pe; K2 em 42,7 s só com CTA trocado); Davi (gravar); Cardone (aceite, cria-1); Shelby (cria-2).
+- Devo: lojas-2 e mercado-2 (P3, 14/12 18h).

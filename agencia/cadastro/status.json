@@ -1,6 +1,6 @@
 {
- "atualizado": "10/12/2026 19:46",
- "pct": 96.6,
+ "atualizado": "11/12/2026 21:50",
+ "pct": 97.5,
  "categorias": [
   {
    "id": "estrutura",
@@ -199,7 +199,7 @@
     },
     {
      "id": "master:secretario-do-conselho",
-     "titulo": "Moneypenny — Analista · Direção-Geral",
+     "titulo": "Moneypenny — Sênior · Direção-Geral",
      "valor": 1.0,
      "status": "feito",
      "falta": []
@@ -228,13 +228,6 @@
     {
      "id": "mkt",
      "titulo": "Grant Cardone — Diretor · Infoprodutos (Corretores)",
-     "valor": 1.0,
-     "status": "feito",
-     "falta": []
-    },
-    {
-     "id": "mkt:publicador",
-     "titulo": "Phileas Fogg — Estagiário · Criativos e Marketing",
      "valor": 1.0,
      "status": "feito",
      "falta": []
@@ -294,20 +287,11 @@
      "valor": 1.0,
      "status": "feito",
      "falta": []
-    },
-    {
-     "id": "mercado:decifradora-de-sinais",
-     "titulo": "Elizebeth Friedman — Analista · Mercado",
-     "valor": 0.5,
-     "status": "parcial",
-     "falta": [
-      "lapidar com o Léo"
-     ]
     }
    ],
-   "pct": 96.9,
-   "feitos": 15,
-   "total": 16
+   "pct": 100.0,
+   "feitos": 14,
+   "total": 14
   },
   {
    "id": "conhecimento",
@@ -383,19 +367,12 @@
    "total": 9
   }
  ],
- "pendentes": 2,
+ "pendentes": 1,
  "lista_pendentes": [
   {
    "categoria": "Conexões (tudo linkado)",
    "titulo": "TikTok for Business",
    "falta": []
-  },
-  {
-   "categoria": "Agentes com função, cargo e cobrança",
-   "titulo": "Elizebeth Friedman — Analista · Mercado",
-   "falta": [
-    "lapidar com o Léo"
-   ]
   }
  ],
  "historico": [
@@ -466,6 +443,10 @@
   {
    "data": "10/12/2026",
    "pct": 96.6
+  },
+  {
+   "data": "11/12/2026",
+   "pct": 97.5
   }
  ]
 }

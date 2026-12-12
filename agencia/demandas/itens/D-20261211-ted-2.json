@@ -1,0 +1,26 @@
+{
+ "id": "D-20261211-ted-2",
+ "de": "lojas:respostas-as-avaliacoes",
+ "para": "lojas",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Conferir no Play Console se a resposta ao 1★ ec124592 (publicada pelo robô em 01/12) ficou visível, e então liberar o rascunho do 9cf8bcc9 pelo mesmo caminho",
+ "por_que": "respostas.json mostra ec124592 como publicada em 01/12T16:17:54Z, 5 dias depois de sair da lista da API (26/11), e o script só marca publicada após sucesso HTTP (scripts/avaliacoes.py:103-104). O relatório de 07/12 diz que o 9cf8bcc9 'só dá pra responder pelo Console'. O 9cf8bcc9 e o c27bc698 (1★) esperam 11,7+ e 3,6 dias (D-20261210-lojas-2).",
+ "pronto_quando": "Sim/não do Léo ou Davi: a resposta ao ec124592 aparece no Console? Se sim, o rascunho do 9cf8bcc9 vira 'aprovada' quando o Léo der o OK (um sim). Se não, relatório corrigido. Registrar em agencia/demandas/entregas/D-20261211-ted-2.md.",
+ "prioridade": "P2",
+ "prazo": "2026-12-14T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-11T22:30:00-03:00",
+ "fio": "F-005",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-11T22:30:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "criou"
+  }
+ ],
+ "atualizada_em": "2026-12-11T22:30:00-03:00"
+}

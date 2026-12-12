@@ -270,3 +270,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - parecer (Thomas Shelby): Recuperou o 1º lugar do setor com entrega limpa. Mas o número que importa (teste → pago) segue sem sair, e conferir 59 h depois é o mesmo erro da semana passada. Recomenda: manter.
 - pets: foda: a Marnevali soltou fogo pro alto na cadeira dele e o Carnucci subiu na mesa pra ganhar carinho (C$ 8, +15 XP).
 - pra subir: Coorte de 13/12 lida no dia, em %, por plataforma, e toda conferência em 24 h.
+
+## 2026-12-11 · Mesa de Demandas
+- fiz: D-20261210-trafego-2 e -trafego-3 entregues como parciais e bloqueadas (lider, sim/não). Janela única proposta: clique 7 dias + visualização 1 dia. Nenhuma demanda nova criada (nada que destrave sem o Léo).
+- aprendi: AppsFlyer glossário: padrão 7 dias, configurável (https://www.appsflyer.com/glossary/lookback-window/). Páginas oficiais da Meta e da ajuda do AppsFlyer não abriram (URL sem aprovação): não afirmei detalhe delas. UTMify sem doc oficial achada. LICOES 02/12 cita "janela de 14 dias da Meta", que não bate com as janelas restantes: a conferir.
+- erro a evitar: não chamar de verificado o que só a demanda cita.
+- pendente: prints do Léo (Gerenciador, AppsFlyer, UTMify) e 8 cliques; 13/12 dados-1; 14/12 relatório.
+
+## Minha ambição (atualizada em 11/12/2026)
+- **Próximo degrau:** seguir Diretor (XP 207 de 1500) e Conselheiro; zero devolução, conferência em até 24 h.
+- **Conquista da semana:** Previu o gargalo: depende do privado aberto ou dos prints do Léo.
+- **Item que quero:** Omega Speedmaster Moonwatch.

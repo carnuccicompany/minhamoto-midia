@@ -107,3 +107,9 @@
 - Fato novo do app: origin/fix/codigo-amigo d736d65b = 1.0.7 (10/12, mesmo código da 1.0.6). Jornada nova (paywall antes da conta), só mensal/anual (61c136ad). A chave "Me avise antes do teste acabar" só grava minhamoto-avisar-teste (jornada.ts:118); nenhum leitor achado em src.
 - Iniciativa nova: "O aviso do teste que cumpre o que a tela promete" (P-004, Jobs). "Dia 0 que não trava" em vigia. Criadas: D-20261210-produto-1 (Jobs, P1 11/12 19h), -2 (Turing, 13/12). Canceladas/aceitas: produto-4 (superada), 1207-produto-1 (aceita).
 - Pendências: Turing (dado), Davi (sim/não do aviso, mensagens da loja), coorte 05/12 cobra em 12/12; Léo (3 perguntas).
+
+## Rodada 11/12
+- Entregues: D-20261211-professor-5 (planos em vigor; pergunta sim/não pro Léo/Davi, recomendação SIM) e D-20261210-lojas-1 (iOS "carregando", NC750X). Criadas: D-20261211-produto-1 (Lojas, guia.md:36 e conferir "corrigido" no ar, 14/12 12h) e D-20261211-produto-2 (Mercado, NC750X vs manual Honda, 14/12 12h).
+- Fato novo do app: 1.0.7 = `d736d65b` (10/12); `61c136ad` (08/12) tirou o semestral e pôs prazo de 25 s nas chamadas (`client.ts:33-60`); trimestral saiu em `e9a45b8f` (04/12, 1.0.6). `sessao.ts` sem timeout (inalterado desde 17/11).
+- Pendências: Davi (versão liberada por loja; sim/não planos; OK de `sessao_pronta_ms` e `edicao_manutencao_resultado`); Lojas (guia.md:36); Mercado (NC750X); coorte de 05/12 em 12/12; Turing (produto-2, 13/12).
+- Pesquisa: manual Honda Brasil NC 750X 2020, tabela p. 47 (https://www.honda.com.br/pos-venda/sites/customer_service_motos/files/manuais/MP%20NC750X%20(2020)%20D2203-MAN-1234_WEB_0.pdf), lido por extração automática; manual 2022-2023 não abriu.

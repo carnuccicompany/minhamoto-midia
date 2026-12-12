@@ -11,7 +11,7 @@
   "pronto_quando": "Arquivo em entregas/D-20261210-mercado-2.md com: (1) 5 concorrentes (nome do produto e link de página ou anúncio), ou 'não conheço' escrito; (2) a ficha da nossa oferta em 6 linhas (promessa, garantia, bumps, mecanismo, prova, ângulo principal), sem preço em R$ de faturamento nem dado de cliente (repositório público).",
   "prioridade": "P2",
   "prazo": "2026-12-13T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-10T20:00:00-03:00",
   "fio": "F-009",
   "entrega": {
@@ -29,7 +29,12 @@
       "quando": "2026-12-10T20:30-03:00",
       "quem": "mkt",
       "o_que": "entregou"
+    },
+    {
+      "quando": "2026-12-11T09:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceitou: 5 concorrentes com link e fonte (D-20261120-mkt-3), ficha de 6 linhas sem dado financeiro, lacunas escritas; numeros conferidos (7 dias, R$ 97, ~13% com fonte em LICOES/NUCLEO, 125 paginas em corretores.md)"
     }
   ],
-  "atualizada_em": "2026-12-10T20:30-03:00"
+  "atualizada_em": "2026-12-11T09:00:00-03:00"
 }

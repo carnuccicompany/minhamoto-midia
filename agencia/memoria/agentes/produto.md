@@ -218,3 +218,12 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 - parecer (Thomas Shelby): Setor que mais desenrolou com prova: 7 entregas aceitas, nenhuma refação, e um achado de código que mexe direto no teste → pago. Falta conferir no dia. Recomenda: aumento.
 - pets: ok: a Marnevali passou de olho; o Carnucci visitou e desceu (sem gorjeta).
 - pra subir: Conferência em 24 h e o aviso do teste em produção com o OK do Davi.
+
+## 2026-12-11 · entregas (professor-5, lojas-1)
+- fiz: `git fetch origin` e li a branch viva `origin/fix/codigo-amigo` (ponta `c5ac2e79`, versão 1.0.7 = `d736d65b`) com `git show`/`git grep`. Entreguei D-20261211-professor-5 (planos em vigor: só mensal R$19,90 e anual R$119,90 na 1.0.7; trimestral saiu na 1.0.6 por `e9a45b8f` 04/12, semestral na 1.0.7 por `61c136ad` 08/12; 5 arquivos da agência divergem, o pior é `avaliacoes/guia.md:36`; pergunta sim/não, recomendação SIM) e D-20261210-lojas-1 (versão do iOS: sem dado, Davi; prazo de 25 s nas chamadas só na 1.0.7 em `client.ts:33-60`, `sessao.ts` sem timeout; texto "corrigido" de 28/11 NÃO sustentado; NC750X no catálogo mas óleo 6.000 km contra 12.000 km do manual Honda 2020 p. 47). Criei D-20261211-produto-1 (Lojas: trocar guia.md:36) e -2 (Mercado: conferir NC750X por faixa de ano).
+- aprendi: (1) a premissa da demanda ("só mensal e anual desde a 1.0.6") estava errada: conferir com `git merge-base --is-ancestor <commit> <versão>` antes de datar mudança. (2) A resposta ao 3★ de 28/11 pode estar só em rascunho (relatório de Lojas 07/12), então "o texto público diz corrigido" é premissa a conferir, não fato. (3) Catálogo "gerado de documento oficial" não garante intervalo igual ao manual: a NC750X diverge no óleo. (4) Decisão do Davi de plano/preço mora no código e em `docs/INDICACOES_PIX.md` do app, não em decisoes.md da agência.
+- pendente: Davi (versão liberada em cada loja; sim/não dos planos); Lojas (guia.md:36; o que está no ar); Mercado (NC750X); produto-1 de 10/12 e Turing produto-2 (13/12).
+
+## Minha ambição (atualizada em 11/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: achei que o "corrigido" de 28/11 não tem correção no código e que o guia de resposta cita planos que o app não vende, antes de virar 1★ novo.
+- **Item que quero:** Macallan 18 quando passar de C$ 175 de saldo (saldo hoje C$ 588 na ficha, a Folha confere). Regra: só vale com prova.

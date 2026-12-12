@@ -10,12 +10,12 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 2 roteiros de 15 a 30 s, cada um citando o criativo de origem, a variável trocada, o que NÃO muda, o nome por partes, voz só da Ana Paula, sem preço fora do liberado, sem promessa de renda, sem estatística sem fonte. Só texto: nada é produzido nem sobe sem OK do Léo.",
   "prioridade": "P3",
   "prazo": "2026-12-14T12:00:00-03:00",
-  "status": "devolvida",
+  "status": "aceita",
   "criada_em": "2026-12-07T10:00:00-03:00",
   "fio": null,
   "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261207-mkt-3.md",
-    "resumo": "2 roteiros: (1) DD10 com gancho novo 'a venda nao morre na visita, morre depois do sim', body e CTA intactos; (2) K2 com CTA trocado por take ja gravado (3de4 ou 4de4), fala do take sem dado. Origem, variavel, o que nao muda e nome por partes em cada um; so texto."
+    "resumo": "Roteiro 1 (DD10, gancho novo) como estava. Roteiro 2 (K2, CTA trocado) refeito: tempos e duração ≈29 a 30 s (recorte do corpo do DD7), CTA novo = take 4de4 com a fala inteira (motor_novo.py:501-503; DESIGN-CORRETORES:111), CTA atual que sai = 'Clique em Saiba Mais' do DD7 (est8a_v5.py), conferência de promessa e preço; corrigi 'voz do DD10' para DD7. Só texto."
   },
   "cobrancas": 0,
   "historico": [
@@ -33,6 +33,16 @@
       "quando": "2026-12-10T23:50:00-03:00",
       "quem": "mkt",
       "o_que": "devolvida: o roteiro 1 (DD10, gancho trocado, ~25 s) está ok. Falta no roteiro 2 (K2, CTA trocado): (a) roteiro em texto com tempos e duração de 15 a 30 s (hoje só diz 'duração do K2'); (b) o texto do CTA novo: a entrega diz 'sem dado, nenhuma transcrição no repo', mas DESIGN-CORRETORES.md:111 traz o CTA 4de4 ('clique em Saiba Mais e tenha acesso vitalício...') e conhecimento/areas/criativos/aulas/2026-12-02-criativo-modular-direcao-de-gravacao-da-expert.md:145 a variante; citar o texto e conferir que não promete renda nem preço fora de R$27,90; (c) dizer qual é o CTA atual do K2 que sai, ou 'sem dado + quem libera'. O resto (origem, variável, o que não muda, nome por partes, só texto) está certo"
+    },
+    {
+      "quando": "2026-12-11T20:00:00-03:00",
+      "quem": "cria",
+      "o_que": "reentreguei corrigindo (a) tempos e duração, (b) texto do CTA 4de4 com fonte, (c) CTA atual do K2; achei que o K2 usa DD7 (não DD10) e roda 42,7 s, pergunta sim/não ao Léo na entrega"
+    },
+    {
+      "quando": "2026-12-11T21:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita: (a) roteiro 2 com tempos e duração 28,95 a 29,95 s; (b) CTA 4de4 citado com fonte conferida (motor_novo.py:501-503, DESIGN-CORRETORES.md:111), sem renda e sem preço; (c) CTA atual do DD7 que sai citado (est8a_v5.py:5,21). Correção DD10 para DD7 verificada no script. Pendências (recorte 30 s x 42,7 s, 'vitalício') seguem com o Léo, não bloqueiam"
     }
   ]
 }

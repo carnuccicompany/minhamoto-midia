@@ -1,0 +1,26 @@
+{
+  "id": "D-20261211-cria-2",
+  "de": "cria",
+  "para": "master",
+  "copia": [
+    "cria",
+    "master"
+  ],
+  "titulo": "Parecer (check de promessa) dos 2 roteiros da Ana Paula do mapa de níveis: texto, preço e garantia",
+  "por_que": "Lição de 24/11: autoverificação não vale como check de terceiro. Os roteiros N3-Pi e N5-Pe (D-20261211-professor-1) usam 'mais de 120 mapas', 'Garantia de 30 dias' e, no N5-Pe, 'R$27,90' na abertura; o repo tem 4 registros diferentes sobre preço em criativo (23/11, 25/11, 01/12, 03/12). Sem parecer, nada vai ao Léo como pronto pra gravar.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261211-cria-2.md com o veredito (libera / volta com o que mudar) pra cada roteiro, apontando a frase e a regra (promessa de renda, estatística sem fonte, 'reembolso', preço fora do liberado), e dizendo qual dos 4 registros de preço vale hoje ou 'só o Léo decide'. Só texto.",
+  "prioridade": "P3",
+  "prazo": "2026-12-16T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-11T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-11T20:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (rodada 11/12)"
+    }
+  ]
+}

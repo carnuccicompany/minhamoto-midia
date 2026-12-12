@@ -115,3 +115,7 @@
 - Fato: alcance 28d -6,2% de 09 a 10/12; 99,9% anúncio; só FEED nas mídias (sem Reels no coletor).
 - Devo: master-2 (bloqueada, Léo), trafego-1, professor-1 (bloqueadas), mercado-3 (14/12); ler D-20261210-cria-3 e -trafego-2 (recebidas hoje). Relatório 14/12 (Hemingway).
 - Esperar: Léo (privado, OneLink da bio, MinhaMoto ligado ou não), Davi (1.0.6, run verde do produto-2).
+
+## Atualização 2026-12-11
+- Bloqueadas pro Léo (sim/não): D-20261210-trafego-2 (3 prints/pergunta à UTMify) e -trafego-3 (8 cliques e 4 prints). Quando chegarem: preencher a tabela de janelas e marcar chega/não chega.
+- 13/12 dados-1 (Escobar) e 14/12 relatório (Hemingway) seguem.

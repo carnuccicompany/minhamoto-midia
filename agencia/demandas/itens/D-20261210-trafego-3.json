@@ -11,16 +11,27 @@
   "pronto_quando": "Arquivo em entregas/ com, por código, 'chega' ou 'não chega' no AppsFlyer (e no RevenueCat quando houver pagante), em % ou sim/não; sem acesso, 'sem dado + quem libera' (Léo cola o <template> e o print). Sem R$ nem número absoluto.",
   "prioridade": "P2",
   "prazo": "2026-12-14T20:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-10T21:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-trafego-3.md",
+    "resumo": "4 códigos 'sem dado + quem libera' (sem acesso e links ainda não publicados) e roteiro de 8 cliques com prints para o Léo."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-10T21:00:00-03:00",
       "quem": "trafego",
       "o_que": "criou (rodada 10/12)"
+    },
+    {
+      "quando": "2026-12-11T09:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entreguei parcial: método e 'sem dado + quem libera' em entregas; bloqueada pro Léo (pergunta sim/não)"
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Léo, você faz 1 clique de cada link em iPhone e Android e manda 4 prints do AppsFlyer? Recomendo SIM.",
+  "atualizada_em": "2026-12-11T09:00:00-03:00"
 }

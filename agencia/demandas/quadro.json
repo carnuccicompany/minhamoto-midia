@@ -1,191 +1,13 @@
 {
- "atualizado": "2026-12-11T17:57-03:00",
+ "atualizado": "2026-12-11T21:50-03:00",
  "resumo": {
-  "abertas": 23,
-  "atrasadas": 2,
-  "entregues": 2,
-  "aceitas": 146,
-  "bloqueadas_lider": 37
+  "abertas": 19,
+  "atrasadas": 0,
+  "entregues": 3,
+  "aceitas": 151,
+  "bloqueadas_lider": 41
  },
  "demandas": [
-  {
-   "id": "D-20261207-lojas-1",
-   "de": "lojas",
-   "para": "master",
-   "copia": [
-    "lojas",
-    "produto",
-    "master"
-   ],
-   "titulo": "Levar ao Léo 1 sim/não: OK permanente pra responder 1–3★ sem bug nem pagamento com o texto do guia, e OK hoje no 3★ iOS",
-   "por_que": "O 3★ iOS de 28/11 está há 9 dias sem OK e o 1★ do Play 9cf8bcc9 saiu da janela da API em 06/12 sem resposta (agencia/lojas/relatorio-2026-12-07.md); é a 2ª vez (ec124592 em 27/11). Nota do Play 3,93 contra meta 4,7+: resposta pública rápida e no tom do guia é a alavanca de nota que já está pronta (texto em D-20261203-produto-3).",
-   "pronto_quando": "Resolução registrada no Briefing (carnucci-dados/briefing/edicao.json) com a pergunta sim/não, a recomendação do Shelby, o custo (zero) e o risco (resposta pública errada) e o que muda: com 'sim', 1–3★ sem bug/pagamento saem em até 24 h com o texto do guia; bug e pagamento seguem pro Léo.",
-   "prioridade": "P2",
-   "prazo": "2026-12-09T12:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-07T21:00:00-03:00",
-   "fio": "F-005",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261207-lojas-1.md",
-    "resumo": "Pergunta sim/não pronta com recomendação SIM, custo zero, risco e efeito; fica para o Bilhete de 11/12. Briefing não escrito: carnucci-dados indisponível."
-   },
-   "cobrancas": 3,
-   "historico": [
-    {
-     "quando": "2026-12-07T21:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou (r1 do Conselho de 07/12)"
-    },
-    {
-     "quando": "2026-12-09T11:30-03:00",
-     "quem": "master",
-     "o_que": "entregue: pergunta ao Léo gravada com bloqueio lider; Briefing não editado (carnucci-dados fechado)"
-    },
-    {
-     "quando": "2026-12-10T08:55-03:00",
-     "quem": "master",
-     "o_que": "registrada no Briefing (carnucci-dados) juntando à resolução 2026-11-005, ampliada para 1 a 3 estrelas sem bug nem pagamento + o 3★ da App Store hoje; prazo 11/12. Aguarda as duas assinaturas."
-    },
-    {
-     "quando": "2026-12-10T20:10:00-03:00",
-     "quem": "lojas",
-     "o_que": "devolvida (conferência Bezos): pronto_quando exige a resolução registrada no Briefing (carnucci-dados/briefing/edicao.json). A entrega .md diz 'Briefing não escrito', o histórico de 10/12 08:55 diz 'registrada', e não consegui conferir o arquivo (repo fechado nesta rodada). Falta: id/commit da entrada no edicao.json com pergunta sim/não, recomendação, custo zero, risco e efeito, e corrigir o .md para bater com isso. Conteúdo da pergunta em si está ok."
-    },
-    {
-     "quando": "2026-12-10T19:46-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Thomas Shelby"
-    },
-    {
-     "quando": "2026-12-11T17:57-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 3: prazo vencido há 53 h; cobrado Thomas Shelby"
-    }
-   ],
-   "bloqueio": "lider",
-   "pergunta": "Você libera, de forma permanente, o robô responder 1–3★ sem bug nem pagamento com o texto do guia, e libera hoje o rascunho do 3★ da App Store? Recomendação: SIM (custo zero; risco: resposta pública errada, mitigado pelo guia).",
-   "atualizada_em": "2026-12-11T17:57-03:00",
-   "_atrasada": true,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261202-mercado-1",
-   "de": "mercado",
-   "para": "lojas:respostas-as-avaliacoes",
-   "copia": [
-    "lojas",
-    "cria",
-    "master"
-   ],
-   "titulo": "Guardar data, nota, versão e texto literal de TODA avaliação nova (sem nome) num banco de frases",
-   "por_que": "Na D-20261130-cria-3 achei 17 avaliações, mas 'respostas.json' perde a data de várias (ex.: 1e827411, a99845f6, 0a2d444d) e 'ultimas.json' só guarda a janela recente. Sem data e versão não dá pra provar frase de gancho nem ver se o 'não conecta' sumiu depois do conserto. Alimenta F-008 e o banco de trabalhos da aula JTBD de 30/11 (§7).",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261202-mercado-1.md com a proposta (pode ser um campo a mais em dados/avaliacoes/respostas.json ou arquivo novo) e as 17 avaliações atuais preenchidas com loja, nota, data, versão e texto literal, sem nome de usuário. Se a API não traz a data, dizer qual.",
-   "prioridade": "P3",
-   "prazo": "2026-12-09T18:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-02T10:10:00-03:00",
-   "fio": "F-008",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261202-mercado-1.md",
-    "resumo": "Proposta: banco-frases.json só de acréscimo, alimentado pela coleta antes de o id sair da janela de 7 dias do Play. As 17 avaliações com loja, nota, texto literal sem nome e data/versão/aparelho onde o repo guarda; 7 sem data e versão do Play só em 3: marcado 'vazio no repo'. Divergências de nota e id da avaliação de 18/11 sinalizadas."
-   },
-   "cobrancas": 2,
-   "historico": [
-    {
-     "quando": "2026-12-02T10:10:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-12-07T15:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "aceito, prazo 09/12 18h mantido. Banco de frases com loja, nota, data, versão e texto literal sem nome; onde a coleta não traz data ou versão (ex.: 1★ do Play sem versão) escrevo 'vazio na API', não preencho."
-    },
-    {
-     "quando": "2026-12-08T09:30-03:00",
-     "quem": "lojas:respostas-as-avaliacoes",
-     "o_que": "entregou"
-    },
-    {
-     "quando": "2026-12-09T10:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "devolvida: Devolvida pelo Salvatore. Falta: (1) respostas.json tem 18 avaliações e a tabela tem 17: falta c27bc698 (Play, 1★, rascunho, 'Porque tudo tem que ter a...'); incluir com texto literal ou explicar a exclusão. (2) Lacunas citam ids que não estão na tabela: '74be' e '74be-be2a', '70cb-781d', '...7127-8c2e', '...726a-cc73'; o repo tem 7127, 70cb, 7074, 74fd. Conferir id a id contra respostas.json/ultimas.json e corrigir. (3) Contagem '7 de 17 sem data' não bate com a lista (tabela mostra 7 'vazio no repo', mas o texto lista 5 Play + 2 App Store com ids errados). (4) Nota divergente 4★ vs 5★ (7127) e id divergente: sem fonte guardada; mostrar a linha de ultimas.json (versão do git) que prova, ou marcar 'não verificado' e pedir conferência do Turing (fiscal de número). (5) 'Data de 30/11' do 0a2d444d e 'hipótese confirmada 3→2→1→0' sem fonte reproduzível: citar arquivo/commit. Depois de corrigir, reenviar."
-    },
-    {
-     "quando": "2026-12-10T08:50-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Ted Lasso"
-    },
-    {
-     "quando": "2026-12-10T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 2: prazo vencido há 25 h; cobrado Thomas Shelby"
-    }
-   ],
-   "atualizada_em": "2026-12-10T19:24-03:00",
-   "_atrasada": true,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Ted Lasso"
-  },
-  {
-   "id": "D-20261211-professor-5",
-   "de": "professor",
-   "para": "produto",
-   "copia": [
-    "cria",
-    "master"
-   ],
-   "titulo": "Planos em vigor do MinhaMoto tirados do código (só mensal e anual desde 08/12?) e confirmação do Léo/Davi pra corrigir o material da agência",
-   "por_que": "O commit 61c136ad (08/12, branch fix/codigo-amigo) deixa só mensal R$19,90 e anual (com equivalente mensal e 'economia de 50%') e preço próprio pro código de amigo, mas agencia/estudio/produtos/minhamoto.md (lido por quem faz criativo e resposta de loja) ainda diz 'descontos em trimestral, semestral e anual' e nenhuma decisão escrita registra a troca. Criativo ou resposta com plano que não existe vira reclamação, reembolso e risco de revisão na loja; e a oferta do anual é alavanca de receita do Protocolo. Fonte: LICOES.md do Produto (11/12).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-5.md com: (1) tabela dos planos e preços em vigor por plataforma tirada do código na ponta da branch viva (commit, arquivo:linha) e, se der, da loja; (2) o que diverge em agencia/estudio/produtos/minhamoto.md e DESIGN-MINHAMOTO.md (linha); (3) pergunta sim/não pro Léo/Davi: 'os planos à venda são só mensal e anual desde a 1.0.6/1.0.7, e o material da agência pode ser corrigido assim?'. Nada muda no app nem em preço.",
-   "prioridade": "P1",
-   "prazo": "2026-12-12T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-11T12:00:00-03:00",
-   "fio": "F-001",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-11T12:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 11/12, setor produto)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261211-professor-3",
-   "de": "professor",
-   "para": "master",
-   "copia": [
-    "master:secretario-do-conselho",
-    "dados"
-   ],
-   "titulo": "Opções tributárias de 2027: cancelar a opção pelo regime regular de IBS/CBS até 20/12 (domingo; último dia útil 18/12) — voltar ao Bilhete com recomendação pronta",
-   "por_que": "A resolução 029 (D-20261202-professor-2) está no Bilhete desde 02/12 sem resposta registrada e o prazo é irreversível: depois de 20/12 a escolha vale o 1º semestre de 2027 inteiro. Pra quem vende a consumidor final (Corretores e MinhaMoto), o regime regular costuma custar alguns pontos de receita a mais que o Simples puro, e imposto já fica fora da conta de lucro do Protocolo. Fontes e conta ilustrativa: conhecimento/areas/direcao-geral/aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md (§2.2, §4 e §6); NOVIDADES 11/12.",
-   "pronto_quando": "No Bilhete de 14/12 (ou antes, pelo QG direto ao Léo), com envio registrado: (1) 1 pergunta sim/não pro Léo levar ao contador: 'Marcamos a opção pelo regime regular de IBS/CBS pra 2027? Se sim, cancelamos até 18/12?' com a recomendação 'cancelar, porque vendemos a consumidor final, salvo conta contrária do contador'; (2) 2 perguntas curtas junto: anexo e CNAE de cada receita (Kavoo e lojas) e a alíquota efetiva do último DAS, pra entrar no painel de lucro (número só no privado); (3) ligação com D-20261130-professor-2 e D-20261204-leo-1; (4) a Moneypenny põe 15/12 (DeRE), 18/12 e o DAS de janeiro na lista de cobranças com aviso. Status 'bloqueada' com bloqueio 'lider' depois de registrado o envio. Sem R$ no repositório público.",
-   "prioridade": "P1",
-   "prazo": "2026-12-14T09:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-11T12:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-11T12:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino do setor direcao-geral, 11/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Thomas Shelby"
-  },
   {
    "id": "D-20261123-mkt-1",
    "de": "mkt",
@@ -1213,6 +1035,46 @@
    "_para_nome": "Thomas Shelby"
   },
   {
+   "id": "D-20261211-professor-3",
+   "de": "professor",
+   "para": "master",
+   "copia": [
+    "master:secretario-do-conselho",
+    "dados"
+   ],
+   "titulo": "Opções tributárias de 2027: cancelar a opção pelo regime regular de IBS/CBS até 20/12 (domingo; último dia útil 18/12) — voltar ao Bilhete com recomendação pronta",
+   "por_que": "A resolução 029 (D-20261202-professor-2) está no Bilhete desde 02/12 sem resposta registrada e o prazo é irreversível: depois de 20/12 a escolha vale o 1º semestre de 2027 inteiro. Pra quem vende a consumidor final (Corretores e MinhaMoto), o regime regular costuma custar alguns pontos de receita a mais que o Simples puro, e imposto já fica fora da conta de lucro do Protocolo. Fontes e conta ilustrativa: conhecimento/areas/direcao-geral/aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md (§2.2, §4 e §6); NOVIDADES 11/12.",
+   "pronto_quando": "No Bilhete de 14/12 (ou antes, pelo QG direto ao Léo), com envio registrado: (1) 1 pergunta sim/não pro Léo levar ao contador: 'Marcamos a opção pelo regime regular de IBS/CBS pra 2027? Se sim, cancelamos até 18/12?' com a recomendação 'cancelar, porque vendemos a consumidor final, salvo conta contrária do contador'; (2) 2 perguntas curtas junto: anexo e CNAE de cada receita (Kavoo e lojas) e a alíquota efetiva do último DAS, pra entrar no painel de lucro (número só no privado); (3) ligação com D-20261130-professor-2 e D-20261204-leo-1; (4) a Moneypenny põe 15/12 (DeRE), 18/12 e o DAS de janeiro na lista de cobranças com aviso. Status 'bloqueada' com bloqueio 'lider' depois de registrado o envio. Sem R$ no repositório público.",
+   "prioridade": "P1",
+   "prazo": "2026-12-14T09:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-11T12:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261211-professor-3.md",
+    "resumo": "Pergunta sim/não pro contador com recomendação cancelar, 2 perguntas curtas, ligações e prazos pra Moneypenny. Envio no Briefing de 14/12 9h ainda não feito: privado fechado nesta rodada."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-11T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino do setor direcao-geral, 11/12)"
+    },
+    {
+     "quando": "2026-12-11T20:00:00-03:00",
+     "quem": "master",
+     "o_que": "entregue: pergunta pronta, bloqueio lider; Briefing não escrito (carnucci-dados fechado), sobe em 14/12 9h ou pelo QG"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Marcamos a opção pelo regime regular de IBS/CBS pra 2027? Se sim, cancelamos até sexta 18/12? Recomendação: CANCELAR (vendemos a consumidor final), salvo conta contrária do contador. Junto: anexo e CNAE de cada receita e alíquota efetiva do último DAS.",
+   "atualizada_em": "2026-12-11T20:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "de": "professor",
    "copia": [
     "master"
@@ -1257,75 +1119,6 @@
    "_para_nome": "Alan Turing"
   },
   {
-   "id": "D-20261210-trafego-2",
-   "de": "trafego",
-   "para": "dados",
-   "copia": [
-    "dados",
-    "master"
-   ],
-   "titulo": "Conferir a janela de atribuição de cada leitura (Meta, UTMify, AppsFlyer) depois que a Meta removeu as janelas de visualização de 7 e 28 dias",
-   "por_que": "Documentação oficial da Meta (https://developers.facebook.com/documentation/ads-commerce/marketing-api/out-of-cycle-changes/occ-2025): as janelas view-through de 7 e 28 dias deixam de existir e 'return no data' a partir de 12/01/2026 (aviso de 13/10/2025). A Meta já contava ~40% mais compras que a UTMify (LICOES 02/12); se o placar de % misturar janelas, o corte por custo (vendas+2 x CPA de equilíbrio) sai errado.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-trafego-2.md com 1 linha por fonte (Meta, UTMify, AppsFlyer/RevenueCat): janela usada (clique/visualização, dias) ou 'sem dado + quem libera', e a janela única que o placar em % vai adotar.",
-   "prioridade": "P2",
-   "prazo": "2026-12-13T09:30:00-03:00",
-   "fio": "F-008",
-   "atualizada_em": "2026-12-10T22:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-10T09:30:00-03:00",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-10T09:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (Conselho r1 10/12)"
-    },
-    {
-     "quando": "2026-12-10T22:00:00-03:00",
-     "quem": "dados",
-     "o_que": "aceitei (r2): entrego 1 linha por fonte; onde nao abro a janela, 'sem dado + quem libera'"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261210-lojas-1",
-   "de": "lojas",
-   "para": "produto",
-   "copia": [
-    "lojas",
-    "master"
-   ],
-   "titulo": "O 'carregando sem parar' do iOS voltou em 08/12: reproduzir na versão em produção e dizer se o texto público de 28/11 ('corrigido nas versões mais novas') é verdadeiro",
-   "por_que": "dados/avaliacoes/ultimas.json (coleta de 10/12): 2 dos 6 comentários da App Store são 3★ pelo mesmo sintoma (28/11 'carrega infinitamente' ao mudar manutenção; 08/12 'o app trava e fica carregando', moto NC750X). A resposta pública de 28/11 já diz que foi corrigido; se o sintoma volta, a promessa pública está errada e o iOS é de onde vem o grosso do download dos anúncios (relatório de lojas de 30/11). Meta de nota 4,7+; iOS cai de 4,6 pra ~4,3 com esse 3★.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-lojas-1.md com: (1) a versão do iOS em produção hoje (se o repositório não prova, escrever 'sem dado + quem libera'); (2) causa provável com arquivo:linha ou 'não reproduz' dizendo o que foi lido; (3) sim/não: o texto de 28/11 continua verdadeiro nessa versão; (4) sim/não: a NC750X está no catálogo com plano do fabricante (o 2º trecho do 3★ de 08/12 reclama que o plano não bate com o manual). Nada é alterado no app.",
-   "prioridade": "P2",
-   "prazo": "2026-12-13T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-10T21:00:00-03:00",
-   "fio": "F-005",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-10T21:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou (r1 do Conselho de 10/12)"
-    },
-    {
-     "quando": "2026-12-10T22:30:00-03:00",
-     "quem": "produto",
-     "o_que": "aceitou (r2 do Conselho de 10/12); leitura do código na ponta d736d65b, sem alterar o app"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Tony Stark"
-  },
-  {
    "id": "D-20261207-dados-2",
    "de": "dados",
    "para": "dados:relatorio-semanal",
@@ -1360,32 +1153,62 @@
    "_para_nome": "Ernest Hemingway"
   },
   {
-   "id": "D-20261211-professor-1",
-   "de": "professor",
-   "para": "cria",
+   "id": "D-20261211-produto-1",
+   "de": "produto",
+   "para": "lojas",
    "copia": [
-    "mkt"
+    "produto",
+    "master"
    ],
-   "titulo": "Mapa nível de consciência × persona × ângulo dos Corretores e próxima família da Ana Paula num buraco do mapa",
-   "por_que": "Os vencedores de 7 dias até 10/12 são quase todos da mesma família (Ana Paula falando pra câmera: AP-4, AP-LC8, AP-LC7, AP-1 antigo) + K2 (carnucci-dados/desempenho/CRIATIVOS.md, coleta 10/12 23h45); a Meta agrupa anúncios parecidos como um só (Meta, 16/12/2025), e os mesmos 6 criativos rodando desde outubro já fizeram o custo subir em novembro (corretores-aprendizados.md). Quando a família atual cansar, o lucro diário do Protocolo depende de um conceito novo pronto. Aula criativos/aulas/2026-12-11-niveis-de-consciencia-e-mapa-de-angulos.md: conceito novo nasce de nível ou persona que ainda não está no ar (buraco provável: nível 3, mecanismo, e nível 5, oferta seca).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-1.md com: (1) tabela dos criativos dos Corretores no ar e na fila (código do catálogo) com nível (1–5), persona e ângulo de cada um, marcando a fonte da 1ª frase (catálogo) ou 'sem dado'; (2) os buracos do mapa (trios sem nenhum criativo); (3) 2 roteiros em texto da Ana Paula pra família nova num buraco (fala inteira, tempos por bloco, 15–30 s, abertura visual nova), dentro da régua (sem renda, sem 'De R$', sem número sem fonte, 'Garantia de 30 dias' sem 'reembolso'), marcados 'precisa OK do Léo'. Só veredito ou % no público. Nada vai ao ar.",
+   "titulo": "Trocar a resposta pública de '1★ preço' do guia (cita trimestral e semestral que o app já não vende) e conferir se algum texto no ar fala em 'corrigido'",
+   "por_que": "avaliacoes/guia.md:36 responde a 1★ de preço com 'Os planos trimestral, semestral e anual saem mais em conta que o mensal'. Pelo código (d736d65b, 1.0.7, 10/12; planos-jornada.ts:22-23 e pro-producao-checkout.tsx:181-182) o app vende só mensal R$19,90 e anual R$119,90; trimestral saiu em 04/12 e semestral em 08/12 (D-20261211-professor-5). Resposta pública que cita plano inexistente vira 1★ e reembolso. Junto: o 3★ de 28/11 pode ter ido ao ar com 'corrigido nas versões mais novas', que o código não sustenta (D-20261210-lojas-1, item 3).",
+   "pronto_quando": "(1) guia.md:36 reescrito sem 'trimestral' nem 'semestral', sem preço, sem 'grátis/teste/dias' (sugestão em D-20261211-professor-5.md, seção 3, para o Léo aprovar antes de uso); (2) conferido no App Store Connect e no Console do Play se alguma resposta no ar diz 'corrigido': sim/não, com id da avaliação; se sim, texto de retirada para o Léo aprovar. Nada é publicado por esta demanda.",
    "prioridade": "P2",
    "prazo": "2026-12-14T12:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-11T09:00:00-03:00",
-   "fio": null,
+   "criada_em": "2026-12-11T18:30:00-03:00",
+   "fio": "F-005",
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-11T09:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 11/12, setor criativos)"
+     "quando": "2026-12-11T18:30:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (entregas professor-5 e lojas-1 de 11/12)"
     }
    ],
    "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Walt Disney"
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Jeff Bezos"
+  },
+  {
+   "id": "D-20261211-produto-2",
+   "de": "produto",
+   "para": "mercado:radar-de-concorrentes",
+   "copia": [
+    "produto",
+    "lojas"
+   ],
+   "titulo": "Conferir os intervalos de óleo e vela da NC 750X no app contra o manual Honda de cada faixa de ano",
+   "por_que": "O app planeja óleo a cada 6.000 km e vela a cada 12.000 km em todos os 8 perfis da NC 750X (honda-nc-750x.ts:1937-1939, d736d65b). O manual Honda Brasil NC 750X 2020, p. 47, diz óleo e filtro a cada 12.000 km (ou 1 ano), vela verificar a cada 24.000 e trocar a cada 48.000 km (https://www.honda.com.br/pos-venda/sites/customer_service_motos/files/manuais/MP%20NC750X%20(2020)%20D2203-MAN-1234_WEB_0.pdf). O 3★ iOS de 08/12 reclama que o plano não bate com o manual (D-20261210-lojas-1). Plano errado no catálogo gera 3★ e cancelamento justamente no recurso que o app vende.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-produto-2.md com tabela por faixa de ano (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026): óleo, filtro, vela, válvulas e freio em km e meses, com link e página do manual Honda de cada uma; coluna 'o que o app planeja' (honda-nc-750x.ts); e veredito por linha: bate / não bate. Se não achar o PDF oficial de alguma faixa, escrever 'sem fonte' (não inventar). Nada é alterado no app.",
+   "prioridade": "P2",
+   "prazo": "2026-12-14T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-11T18:30:00-03:00",
+   "fio": "F-005",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-11T18:30:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (entrega lojas-1 de 11/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Sun Tzu"
   },
   {
    "id": "D-20261211-professor-6",
@@ -1416,33 +1239,33 @@
    "_para_nome": "Steve Jobs"
   },
   {
-   "id": "D-20261210-trafego-3",
-   "de": "trafego",
-   "para": "dados",
+   "id": "D-20261211-ted-2",
+   "de": "lojas:respostas-as-avaliacoes",
+   "para": "lojas",
    "copia": [
-    "master",
-    "trafego"
+    "master"
    ],
-   "titulo": "Provar que af_ad com os códigos org-ig-bio, org-ig-reels, org-ig-dicas e org-ig-story chega no AppsFlyer e no RevenueCat",
-   "por_que": "Sem a prova de 1 clique por link, a iniciativa 'Orgânico com código' (prova: 1 pagante org-ig-* em 14 dias) começa às cegas; links montados em entregas/D-20261210-dados-1.md.",
-   "pronto_quando": "Arquivo em entregas/ com, por código, 'chega' ou 'não chega' no AppsFlyer (e no RevenueCat quando houver pagante), em % ou sim/não; sem acesso, 'sem dado + quem libera' (Léo cola o <template> e o print). Sem R$ nem número absoluto.",
+   "titulo": "Conferir no Play Console se a resposta ao 1★ ec124592 (publicada pelo robô em 01/12) ficou visível, e então liberar o rascunho do 9cf8bcc9 pelo mesmo caminho",
+   "por_que": "respostas.json mostra ec124592 como publicada em 01/12T16:17:54Z, 5 dias depois de sair da lista da API (26/11), e o script só marca publicada após sucesso HTTP (scripts/avaliacoes.py:103-104). O relatório de 07/12 diz que o 9cf8bcc9 'só dá pra responder pelo Console'. O 9cf8bcc9 e o c27bc698 (1★) esperam 11,7+ e 3,6 dias (D-20261210-lojas-2).",
+   "pronto_quando": "Sim/não do Léo ou Davi: a resposta ao ec124592 aparece no Console? Se sim, o rascunho do 9cf8bcc9 vira 'aprovada' quando o Léo der o OK (um sim). Se não, relatório corrigido. Registrar em agencia/demandas/entregas/D-20261211-ted-2.md.",
    "prioridade": "P2",
-   "prazo": "2026-12-14T20:00:00-03:00",
+   "prazo": "2026-12-14T18:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-10T21:00:00-03:00",
-   "fio": null,
+   "criada_em": "2026-12-11T22:30:00-03:00",
+   "fio": "F-005",
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-10T21:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (rodada 10/12)"
+     "quando": "2026-12-11T22:30:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "criou"
     }
    ],
+   "atualizada_em": "2026-12-11T22:30:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Alan Turing"
+   "_de_nome": "Ted Lasso",
+   "_para_nome": "Jeff Bezos"
   },
   {
    "id": "D-20261209-professor-3",
@@ -1499,47 +1322,6 @@
    ],
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
-   "_para_nome": "Walt Disney"
-  },
-  {
-   "id": "D-20261207-mkt-3",
-   "de": "mkt",
-   "para": "cria",
-   "copia": [
-    "mkt"
-   ],
-   "titulo": "2 roteiros em texto, cada um nascido de um vencedor da UTMify, com UMA variável trocada (gancho ou CTA)",
-   "por_que": "TESTE B (novos) quase sem venda em 04 e 05/12 (CEREBRO 06/12); regra do Léo de 30/11: criativo novo nasce de criativo validado, nome por partes (ex.: K8 - Corretores - G03 B02 C01). Vencedores 7 dias: AP-4, K2, DD10 (CEREBRO). Variável isolada é a única forma de ler o que mexeu.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 2 roteiros de 15 a 30 s, cada um citando o criativo de origem, a variável trocada, o que NÃO muda, o nome por partes, voz só da Ana Paula, sem preço fora do liberado, sem promessa de renda, sem estatística sem fonte. Só texto: nada é produzido nem sobe sem OK do Léo.",
-   "prioridade": "P3",
-   "prazo": "2026-12-14T12:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-07T10:00:00-03:00",
-   "fio": null,
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261207-mkt-3.md",
-    "resumo": "2 roteiros: (1) DD10 com gancho novo 'a venda nao morre na visita, morre depois do sim', body e CTA intactos; (2) K2 com CTA trocado por take ja gravado (3de4 ou 4de4), fala do take sem dado. Origem, variavel, o que nao muda e nome por partes em cada um; so texto."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-07T10:00:00-03:00",
-     "quem": "mkt",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-12-10T23:30:00-03:00",
-     "quem": "cria",
-     "o_que": "entreguei: 2 roteiros, uma variável cada; fala do AP-4 e do CTA 3de4/4de4 sem dado; recorte 15-30 s a confirmar pelo Léo"
-    },
-    {
-     "quando": "2026-12-10T23:50:00-03:00",
-     "quem": "mkt",
-     "o_que": "devolvida: o roteiro 1 (DD10, gancho trocado, ~25 s) está ok. Falta no roteiro 2 (K2, CTA trocado): (a) roteiro em texto com tempos e duração de 15 a 30 s (hoje só diz 'duração do K2'); (b) o texto do CTA novo: a entrega diz 'sem dado, nenhuma transcrição no repo', mas DESIGN-CORRETORES.md:111 traz o CTA 4de4 ('clique em Saiba Mais e tenha acesso vitalício...') e conhecimento/areas/criativos/aulas/2026-12-02-criativo-modular-direcao-de-gravacao-da-expert.md:145 a variante; citar o texto e conferir que não promete renda nem preço fora de R$27,90; (c) dizer qual é o CTA atual do K2 que sai, ou 'sem dado + quem libera'. O resto (origem, variável, o que não muda, nome por partes, só texto) está certo"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Grant Cardone",
    "_para_nome": "Walt Disney"
   },
   {
@@ -1758,6 +1540,64 @@
    "_para_nome": "Salvatore Greco"
   },
   {
+   "id": "D-20261211-cria-1",
+   "de": "cria",
+   "para": "mkt",
+   "copia": [
+    "cria",
+    "mkt"
+   ],
+   "titulo": "Preencher nível, persona e ângulo e a 1ª frase dos criativos dos Corretores no ar, só com o catálogo privado, sem número",
+   "por_que": "A tabela de D-20261211-professor-1 tem 'sem dado' em AP-4, AP-LC8, AP-LC7, AP-LC9, AP-1, K10, K12, C01, C03 a C10 porque o carnucci-dados/criativos/CATALOGO.md está fechado pra mim; sem a 1ª frase e o nível dos vencedores não dá pra saber se o buraco do nível 4 existe e a família nova da Ana Paula pode cair num trio já ocupado (a Meta agrupa o parecido, 16/12/2025).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261211-cria-1.md com uma linha por criativo (código, situação no ar/fila/fora, nível 1–5, persona Pi/Pe/Pd/Pg, ângulo, 1ª frase com fonte do catálogo) e a coluna 'confirma ou corrige' pra cada leitura minha da tabela; só veredito e %, sem R$ e sem número absoluto; 'sem dado + quem libera' onde faltar.",
+   "prioridade": "P3",
+   "prazo": "2026-12-16T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-11T20:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-11T20:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada 11/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Grant Cardone"
+  },
+  {
+   "id": "D-20261211-cria-2",
+   "de": "cria",
+   "para": "master",
+   "copia": [
+    "cria",
+    "master"
+   ],
+   "titulo": "Parecer (check de promessa) dos 2 roteiros da Ana Paula do mapa de níveis: texto, preço e garantia",
+   "por_que": "Lição de 24/11: autoverificação não vale como check de terceiro. Os roteiros N3-Pi e N5-Pe (D-20261211-professor-1) usam 'mais de 120 mapas', 'Garantia de 30 dias' e, no N5-Pe, 'R$27,90' na abertura; o repo tem 4 registros diferentes sobre preço em criativo (23/11, 25/11, 01/12, 03/12). Sem parecer, nada vai ao Léo como pronto pra gravar.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261211-cria-2.md com o veredito (libera / volta com o que mudar) pra cada roteiro, apontando a frase e a regra (promessa de renda, estatística sem fonte, 'reembolso', preço fora do liberado), e dizendo qual dos 4 registros de preço vale hoje ou 'só o Léo decide'. Só texto.",
+   "prioridade": "P3",
+   "prazo": "2026-12-16T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-11T20:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-11T20:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada 11/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "id": "D-20261210-cria-3",
    "de": "cria",
    "para": "dados",
@@ -1791,34 +1631,6 @@
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261210-lojas-2",
-   "de": "lojas",
-   "para": "lojas:respostas-as-avaliacoes",
-   "copia": [
-    "lojas"
-   ],
-   "titulo": "Tempo de resposta por 1–3★: quantos dias cada um esperou entre a avaliação e a resposta (ou até hoje), só com o que o git prova",
-   "por_que": "A hipótese 'resposta rápida vira nota melhor' é a base da minha meta de nota (Play 3,93, App Store ~4,3 na janela, meta 4,7+) e ainda não tem uma linha de evidência de tempo. Exemplos já vistos: 3★ iOS de 28/11 esperou 9+ dias, 1★ Play de 29/11 saiu da janela sem resposta, 1★ Play de 08/12 sai da janela da API em ~15/12 (dados/avaliacoes/ultimas.json e respostas.json).",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-lojas-2.md com tabela: loja, id (8 caracteres), nota, data da avaliação, data da resposta ou 'sem resposta', dias de espera, fonte (commit ou campo). Só avaliações de 1 a 3★ desde 17/11. Se a data da resposta não está no repositório, escrever 'sem dado' em vez de estimar. Fecha com 1 frase: o que se vê (ou não se vê) sobre nota depois de resposta rápida.",
-   "prioridade": "P3",
-   "prazo": "2026-12-17T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-10T21:00:00-03:00",
-   "fio": "F-005",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-10T21:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou (r1 do Conselho de 10/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Ted Lasso"
   },
   {
    "id": "D-20261210-dados-2",
@@ -1878,6 +1690,35 @@
    "_atrasada": false,
    "_de_nome": "Alan Turing",
    "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261211-ted-1",
+   "de": "lojas:respostas-as-avaliacoes",
+   "para": "dados",
+   "copia": [
+    "lojas"
+   ],
+   "titulo": "Coletor grava cada avaliação nova inteira (texto sem corte, id, nota, data, versão) em dados/avaliacoes/banco-frases.json, só de acréscimo",
+   "por_que": "Play só lista 7 dias e o respostas.json corta texto longo com '...' (7784-313e); hoje 6 de 19 avaliações não têm data no repo e 6 só têm data citada de outro arquivo (D-20261202-mercado-1). Sem isso não dá pra provar frase de gancho (F-008) nem 'o não conecta sumiu depois da 1.0.4' (F-005).",
+   "pronto_quando": "Proposta de mudança em scripts/avaliacoes.py (diff ou arquivo:linha) no arquivo agencia/demandas/entregas/D-20261211-ted-1.md, com o campo id_antigo e nota_na_resposta e a regra 'nunca apagar'. Nada é alterado no app; só o coletor, e só depois do OK do Davi se mudar o workflow.",
+   "prioridade": "P3",
+   "prazo": "2026-12-18T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-11T22:30:00-03:00",
+   "fio": "F-008",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-11T22:30:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "criou"
+    }
+   ],
+   "atualizada_em": "2026-12-11T22:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Ted Lasso",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261120-mkt-1",
@@ -4012,6 +3853,44 @@
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Steve Jobs"
+  },
+  {
+   "id": "D-20261211-professor-5",
+   "de": "professor",
+   "para": "produto",
+   "copia": [
+    "cria",
+    "master"
+   ],
+   "titulo": "Planos em vigor do MinhaMoto tirados do código (só mensal e anual desde 08/12?) e confirmação do Léo/Davi pra corrigir o material da agência",
+   "por_que": "O commit 61c136ad (08/12, branch fix/codigo-amigo) deixa só mensal R$19,90 e anual (com equivalente mensal e 'economia de 50%') e preço próprio pro código de amigo, mas agencia/estudio/produtos/minhamoto.md (lido por quem faz criativo e resposta de loja) ainda diz 'descontos em trimestral, semestral e anual' e nenhuma decisão escrita registra a troca. Criativo ou resposta com plano que não existe vira reclamação, reembolso e risco de revisão na loja; e a oferta do anual é alavanca de receita do Protocolo. Fonte: LICOES.md do Produto (11/12).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-5.md com: (1) tabela dos planos e preços em vigor por plataforma tirada do código na ponta da branch viva (commit, arquivo:linha) e, se der, da loja; (2) o que diverge em agencia/estudio/produtos/minhamoto.md e DESIGN-MINHAMOTO.md (linha); (3) pergunta sim/não pro Léo/Davi: 'os planos à venda são só mensal e anual desde a 1.0.6/1.0.7, e o material da agência pode ser corrigido assim?'. Nada muda no app nem em preço.",
+   "prioridade": "P1",
+   "prazo": "2026-12-12T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-11T12:00:00-03:00",
+   "fio": "F-001",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261211-professor-5.md",
+    "resumo": "Tabela dos planos em vigor tirada do código (1.0.7, d736d65b/c5ac2e79, arquivo:linha): só mensal R$19,90 e anual R$119,90; trimestral saiu na 1.0.6 (04/12) e semestral na 1.0.7 (08/12), não 'desde a 1.0.6'. 5 arquivos da agência divergem (o pior: guia.md:36, resposta pública de 1★ preço, cita trimestral/semestral). Pergunta sim/não com recomendação SIM; preço ao vivo e versão liberada nas lojas sem dado (Davi)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-11T12:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 11/12, setor produto)"
+    },
+    {
+     "quando": "2026-12-11T18:30:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: planos lidos em git na branch fix/codigo-amigo; divergências com linha; pergunta sim/não gravada; criada D-20261211-produto-1 (Lojas corrige guia.md:36)"
+    }
+   ],
+   "pergunta": "Os planos à venda no app são só mensal (R$ 19,90) e anual (R$ 119,90) a partir da 1.0.7 (a 1.0.6 e anteriores ainda vendem semestral), e o material da agência pode ser corrigido assim, começando pelo texto público de resposta a avaliação de preço? Recomendação: SIM (o Davi já decidiu em 04/12 e 08/12; falta registrar em decisoes.md).",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261201-leo-2",
@@ -10316,6 +10195,72 @@
    "_para_nome": "Pablo Escobar"
   },
   {
+   "id": "D-20261207-lojas-1",
+   "de": "lojas",
+   "para": "master",
+   "copia": [
+    "lojas",
+    "produto",
+    "master"
+   ],
+   "titulo": "Levar ao Léo 1 sim/não: OK permanente pra responder 1–3★ sem bug nem pagamento com o texto do guia, e OK hoje no 3★ iOS",
+   "por_que": "O 3★ iOS de 28/11 está há 9 dias sem OK e o 1★ do Play 9cf8bcc9 saiu da janela da API em 06/12 sem resposta (agencia/lojas/relatorio-2026-12-07.md); é a 2ª vez (ec124592 em 27/11). Nota do Play 3,93 contra meta 4,7+: resposta pública rápida e no tom do guia é a alavanca de nota que já está pronta (texto em D-20261203-produto-3).",
+   "pronto_quando": "Resolução registrada no Briefing (carnucci-dados/briefing/edicao.json) com a pergunta sim/não, a recomendação do Shelby, o custo (zero) e o risco (resposta pública errada) e o que muda: com 'sim', 1–3★ sem bug/pagamento saem em até 24 h com o texto do guia; bug e pagamento seguem pro Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-09T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-07T21:00:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-lojas-1.md",
+    "resumo": "Pergunta sim/não com recomendação SIM, custo zero, risco e efeito. .md corrigido: registro no Briefing não provado (privado fechado); só a ampliação da 005 em canal/bilhetes.md está comprovada. Falta id/commit no edicao.json."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-12-07T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (r1 do Conselho de 07/12)"
+    },
+    {
+     "quando": "2026-12-09T11:30-03:00",
+     "quem": "master",
+     "o_que": "entregue: pergunta ao Léo gravada com bloqueio lider; Briefing não editado (carnucci-dados fechado)"
+    },
+    {
+     "quando": "2026-12-10T08:55-03:00",
+     "quem": "master",
+     "o_que": "registrada no Briefing (carnucci-dados) juntando à resolução 2026-11-005, ampliada para 1 a 3 estrelas sem bug nem pagamento + o 3★ da App Store hoje; prazo 11/12. Aguarda as duas assinaturas."
+    },
+    {
+     "quando": "2026-12-10T20:10:00-03:00",
+     "quem": "lojas",
+     "o_que": "devolvida (conferência Bezos): pronto_quando exige a resolução registrada no Briefing (carnucci-dados/briefing/edicao.json). A entrega .md diz 'Briefing não escrito', o histórico de 10/12 08:55 diz 'registrada', e não consegui conferir o arquivo (repo fechado nesta rodada). Falta: id/commit da entrada no edicao.json com pergunta sim/não, recomendação, custo zero, risco e efeito, e corrigir o .md para bater com isso. Conteúdo da pergunta em si está ok."
+    },
+    {
+     "quando": "2026-12-10T19:46-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-11T17:57-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 53 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-11T20:00:00-03:00",
+     "quem": "master",
+     "o_que": "refeita: .md corrigido pra bater com a conferência do Bezos (não afirmo registro sem prova); bloqueada, lider; id/commit do edicao.json fica pra rodada com o privado aberto"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Você libera, de forma permanente, o robô responder 1–3★ sem bug nem pagamento com o texto do guia, e libera hoje o rascunho do 3★ da App Store? Recomendação: SIM (custo zero; risco: resposta pública errada, mitigado pelo guia).",
+   "atualizada_em": "2026-12-11T20:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "id": "D-20261207-cria-2",
    "de": "cria",
    "para": "dados",
@@ -10733,6 +10678,51 @@
    "_para_nome": "claude"
   },
   {
+   "id": "D-20261210-trafego-2",
+   "de": "trafego",
+   "para": "dados",
+   "copia": [
+    "dados",
+    "master"
+   ],
+   "titulo": "Conferir a janela de atribuição de cada leitura (Meta, UTMify, AppsFlyer) depois que a Meta removeu as janelas de visualização de 7 e 28 dias",
+   "por_que": "Documentação oficial da Meta (https://developers.facebook.com/documentation/ads-commerce/marketing-api/out-of-cycle-changes/occ-2025): as janelas view-through de 7 e 28 dias deixam de existir e 'return no data' a partir de 12/01/2026 (aviso de 13/10/2025). A Meta já contava ~40% mais compras que a UTMify (LICOES 02/12); se o placar de % misturar janelas, o corte por custo (vendas+2 x CPA de equilíbrio) sai errado.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-trafego-2.md com 1 linha por fonte (Meta, UTMify, AppsFlyer/RevenueCat): janela usada (clique/visualização, dias) ou 'sem dado + quem libera', e a janela única que o placar em % vai adotar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-13T09:30:00-03:00",
+   "fio": "F-008",
+   "atualizada_em": "2026-12-11T09:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T09:30:00-03:00",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-trafego-2.md",
+    "resumo": "Tabela de 1 linha por fonte (Meta, UTMify, AppsFlyer, RevenueCat). Onde não abri a janela, 'sem dado + quem libera'; proposta de janela única: clique 7 dias + visualização 1 dia."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T09:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho r1 10/12)"
+    },
+    {
+     "quando": "2026-12-10T22:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceitei (r2): entrego 1 linha por fonte; onde nao abro a janela, 'sem dado + quem libera'"
+    },
+    {
+     "quando": "2026-12-11T09:00:00-03:00",
+     "quem": "dados",
+     "o_que": "entreguei parcial: método e 'sem dado + quem libera' em entregas; bloqueada pro Léo (pergunta sim/não)"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Léo, cola 2 prints (Gerenciador com Configuração de atribuição; AppsFlyer Lookback windows) e pergunta a janela à UTMify? Recomendo SIM.",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261210-mkt-2",
    "de": "mkt",
    "para": "cria",
@@ -10780,6 +10770,54 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "id": "D-20261210-lojas-1",
+   "de": "lojas",
+   "para": "produto",
+   "copia": [
+    "lojas",
+    "master"
+   ],
+   "titulo": "O 'carregando sem parar' do iOS voltou em 08/12: reproduzir na versão em produção e dizer se o texto público de 28/11 ('corrigido nas versões mais novas') é verdadeiro",
+   "por_que": "dados/avaliacoes/ultimas.json (coleta de 10/12): 2 dos 6 comentários da App Store são 3★ pelo mesmo sintoma (28/11 'carrega infinitamente' ao mudar manutenção; 08/12 'o app trava e fica carregando', moto NC750X). A resposta pública de 28/11 já diz que foi corrigido; se o sintoma volta, a promessa pública está errada e o iOS é de onde vem o grosso do download dos anúncios (relatório de lojas de 30/11). Meta de nota 4,7+; iOS cai de 4,6 pra ~4,3 com esse 3★.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-lojas-1.md com: (1) a versão do iOS em produção hoje (se o repositório não prova, escrever 'sem dado + quem libera'); (2) causa provável com arquivo:linha ou 'não reproduz' dizendo o que foi lido; (3) sim/não: o texto de 28/11 continua verdadeiro nessa versão; (4) sim/não: a NC750X está no catálogo com plano do fabricante (o 2º trecho do 3★ de 08/12 reclama que o plano não bate com o manual). Nada é alterado no app.",
+   "prioridade": "P2",
+   "prazo": "2026-12-13T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-10T21:00:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-lojas-1.md",
+    "resumo": "(1) versão do iOS em produção: sem dado, quem libera é o Davi (relatório de 07/12 diz 1.0.5; repo tem até 1.0.7). (2) Causa provável: chamadas sem prazo e getSession sem timeout (sessao.ts:41-49); o prazo de 25 s só nasce em client.ts:33-60 (1.0.7); não reproduzi. (3) Texto 'corrigido' de 28/11: NÃO verdadeiro (conferir se chegou a ser publicado). (4) NC750X está no catálogo, mas óleo a 6.000 km diverge do manual Honda 2020 (12.000 km, p. 47)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (r1 do Conselho de 10/12)"
+    },
+    {
+     "quando": "2026-12-10T22:30:00-03:00",
+     "quem": "produto",
+     "o_que": "aceitou (r2 do Conselho de 10/12); leitura do código na ponta d736d65b, sem alterar o app"
+    },
+    {
+     "quando": "2026-12-11T18:30:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue; criada D-20261211-produto-2 (Mercado confere intervalos da NC750X contra os manuais Honda)"
+    },
+    {
+     "quando": "2026-12-11T23:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "aceitou: os 4 itens respondidos com arquivo:linha e 'sem dado + quem libera' onde falta. Conferi a premissa que ele deixou pra mim: dados/avaliacoes/ultimas.json (74fd-7fc0, 3★ iOS de 28/11) tem resposta_atual PUBLICADA dizendo 'foi corrigido nas versões mais novas'. Ou seja, o texto falso está no ar; a 3★ de 08/12 (7784-313e) provou que o sintoma voltou. Próximo: pedir ao Léo/Davi OK pra editar essa resposta tirando 'corrigido' (texto sem promessa em D-20261203-produto-3). NC750X segue com Mercado em D-20261211-produto-2."
+    }
+   ],
+   "atualizada_em": "2026-12-11T23:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Tony Stark"
+  },
+  {
    "id": "D-20261210-mercado-2",
    "de": "mercado",
    "para": "mkt",
@@ -10792,7 +10830,7 @@
    "pronto_quando": "Arquivo em entregas/D-20261210-mercado-2.md com: (1) 5 concorrentes (nome do produto e link de página ou anúncio), ou 'não conheço' escrito; (2) a ficha da nossa oferta em 6 linhas (promessa, garantia, bumps, mecanismo, prova, ângulo principal), sem preço em R$ de faturamento nem dado de cliente (repositório público).",
    "prioridade": "P2",
    "prazo": "2026-12-13T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-10T20:00:00-03:00",
    "fio": "F-009",
    "entrega": {
@@ -10810,9 +10848,14 @@
      "quando": "2026-12-10T20:30-03:00",
      "quem": "mkt",
      "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-11T09:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "aceitou: 5 concorrentes com link e fonte (D-20261120-mkt-3), ficha de 6 linhas sem dado financeiro, lacunas escritas; numeros conferidos (7 dias, R$ 97, ~13% com fonte em LICOES/NUCLEO, 125 paginas em corretores.md)"
     }
    ],
-   "atualizada_em": "2026-12-10T20:30-03:00",
+   "atualizada_em": "2026-12-11T09:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Grant Cardone"
@@ -10894,6 +10937,82 @@
    "_atrasada": false,
    "_de_nome": "Alan Turing",
    "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261211-professor-1",
+   "de": "professor",
+   "para": "cria",
+   "copia": [
+    "mkt"
+   ],
+   "titulo": "Mapa nível de consciência × persona × ângulo dos Corretores e próxima família da Ana Paula num buraco do mapa",
+   "por_que": "Os vencedores de 7 dias até 10/12 são quase todos da mesma família (Ana Paula falando pra câmera: AP-4, AP-LC8, AP-LC7, AP-1 antigo) + K2 (carnucci-dados/desempenho/CRIATIVOS.md, coleta 10/12 23h45); a Meta agrupa anúncios parecidos como um só (Meta, 16/12/2025), e os mesmos 6 criativos rodando desde outubro já fizeram o custo subir em novembro (corretores-aprendizados.md). Quando a família atual cansar, o lucro diário do Protocolo depende de um conceito novo pronto. Aula criativos/aulas/2026-12-11-niveis-de-consciencia-e-mapa-de-angulos.md: conceito novo nasce de nível ou persona que ainda não está no ar (buraco provável: nível 3, mecanismo, e nível 5, oferta seca).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-1.md com: (1) tabela dos criativos dos Corretores no ar e na fila (código do catálogo) com nível (1–5), persona e ângulo de cada um, marcando a fonte da 1ª frase (catálogo) ou 'sem dado'; (2) os buracos do mapa (trios sem nenhum criativo); (3) 2 roteiros em texto da Ana Paula pra família nova num buraco (fala inteira, tempos por bloco, 15–30 s, abertura visual nova), dentro da régua (sem renda, sem 'De R$', sem número sem fonte, 'Garantia de 30 dias' sem 'reembolso'), marcados 'precisa OK do Léo'. Só veredito ou % no público. Nada vai ao ar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-14T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-11T09:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261211-professor-1.md",
+    "resumo": "Tabela dos criativos dos Corretores com nível, persona e ângulo (1ª frase só onde o repo escreve; resto 'sem dado'), grade nível × persona com buracos (nível 3 inteiro, nível 5 com a Ana Paula, persona iniciante) e 2 roteiros em texto da Ana Paula (N3-Pi 'Você não precisa decorar' ≈28 s; N5-Pe oferta seca ≈23 s), todos marcados 'precisa OK do Léo'."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-11T09:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 11/12, setor criativos)"
+    },
+    {
+     "quando": "2026-12-11T20:00:00-03:00",
+     "quem": "cria",
+     "o_que": "entreguei: mapa + 2 roteiros; catálogo privado fechado, 1ª frase só com fonte do repo; criei D-20261211-cria-1 (Cardone, catálogo) e -2 (Shelby, check de promessa)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261210-trafego-3",
+   "de": "trafego",
+   "para": "dados",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Provar que af_ad com os códigos org-ig-bio, org-ig-reels, org-ig-dicas e org-ig-story chega no AppsFlyer e no RevenueCat",
+   "por_que": "Sem a prova de 1 clique por link, a iniciativa 'Orgânico com código' (prova: 1 pagante org-ig-* em 14 dias) começa às cegas; links montados em entregas/D-20261210-dados-1.md.",
+   "pronto_quando": "Arquivo em entregas/ com, por código, 'chega' ou 'não chega' no AppsFlyer (e no RevenueCat quando houver pagante), em % ou sim/não; sem acesso, 'sem dado + quem libera' (Léo cola o <template> e o print). Sem R$ nem número absoluto.",
+   "prioridade": "P2",
+   "prazo": "2026-12-14T20:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T21:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-trafego-3.md",
+    "resumo": "4 códigos 'sem dado + quem libera' (sem acesso e links ainda não publicados) e roteiro de 8 cliques com prints para o Léo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (rodada 10/12)"
+    },
+    {
+     "quando": "2026-12-11T09:00:00-03:00",
+     "quem": "dados",
+     "o_que": "entreguei parcial: método e 'sem dado + quem libera' em entregas; bloqueada pro Léo (pergunta sim/não)"
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Léo, você faz 1 clique de cada link em iPhone e Android e manda 4 prints do AppsFlyer? Recomendo SIM.",
+   "atualizada_em": "2026-12-11T09:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261122-master-4",
@@ -12585,6 +12704,80 @@
    "_para_nome": "Sun Tzu"
   },
   {
+   "id": "D-20261202-mercado-1",
+   "de": "mercado",
+   "para": "lojas:respostas-as-avaliacoes",
+   "copia": [
+    "lojas",
+    "cria",
+    "master"
+   ],
+   "titulo": "Guardar data, nota, versão e texto literal de TODA avaliação nova (sem nome) num banco de frases",
+   "por_que": "Na D-20261130-cria-3 achei 17 avaliações, mas 'respostas.json' perde a data de várias (ex.: 1e827411, a99845f6, 0a2d444d) e 'ultimas.json' só guarda a janela recente. Sem data e versão não dá pra provar frase de gancho nem ver se o 'não conecta' sumiu depois do conserto. Alimenta F-008 e o banco de trabalhos da aula JTBD de 30/11 (§7).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261202-mercado-1.md com a proposta (pode ser um campo a mais em dados/avaliacoes/respostas.json ou arquivo novo) e as 17 avaliações atuais preenchidas com loja, nota, data, versão e texto literal, sem nome de usuário. Se a API não traz a data, dizer qual.",
+   "prioridade": "P3",
+   "prazo": "2026-12-09T18:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-02T10:10:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261202-mercado-1.md",
+    "resumo": "Refeita: 19 avaliações (as 18 do respostas.json da devolução mais a 7784-313e), incluindo o c27bc698. Ids conferidos por script contra respostas.json e ultimas.json; data em 3 níveis (A lida hoje no git: 7; B citada de outro arquivo: 6; C sem data no repo: 6). Nota 4★ x 5★ da avaliação de 18/11 mostrada com as duas linhas-fonte e marcada 'não verificado'; clone atual só guarda 3 versões do ultimas.json (09 a 11/12) e isso está dito."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-12-02T10:10:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-07T15:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "aceito, prazo 09/12 18h mantido. Banco de frases com loja, nota, data, versão e texto literal sem nome; onde a coleta não traz data ou versão (ex.: 1★ do Play sem versão) escrevo 'vazio na API', não preencho."
+    },
+    {
+     "quando": "2026-12-08T09:30-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-09T10:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "devolvida: Devolvida pelo Salvatore. Falta: (1) respostas.json tem 18 avaliações e a tabela tem 17: falta c27bc698 (Play, 1★, rascunho, 'Porque tudo tem que ter a...'); incluir com texto literal ou explicar a exclusão. (2) Lacunas citam ids que não estão na tabela: '74be' e '74be-be2a', '70cb-781d', '...7127-8c2e', '...726a-cc73'; o repo tem 7127, 70cb, 7074, 74fd. Conferir id a id contra respostas.json/ultimas.json e corrigir. (3) Contagem '7 de 17 sem data' não bate com a lista (tabela mostra 7 'vazio no repo', mas o texto lista 5 Play + 2 App Store com ids errados). (4) Nota divergente 4★ vs 5★ (7127) e id divergente: sem fonte guardada; mostrar a linha de ultimas.json (versão do git) que prova, ou marcar 'não verificado' e pedir conferência do Turing (fiscal de número). (5) 'Data de 30/11' do 0a2d444d e 'hipótese confirmada 3→2→1→0' sem fonte reproduzível: citar arquivo/commit. Depois de corrigir, reenviar."
+    },
+    {
+     "quando": "2026-12-10T08:50-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Ted Lasso"
+    },
+    {
+     "quando": "2026-12-10T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 25 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-11T21:42-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 51 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-11T22:30:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "entregou de novo, corrigindo os 5 pontos da devolução de 09/12 (19 avaliações, ids conferidos, níveis de fonte)"
+    },
+    {
+     "quando": "2026-12-11T23:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "aceita: 19 de 19 avaliacoes do respostas.json presentes (conferido), ids 726a-cc73, 7784-313e e c27bc698 batem com ultimas.json, niveis de data A/B/C somam 19, sem nome nem dado sensivel. Ressalva: a nota 4 estrela x 5 estrela da avaliacao de 18/11 segue 'nao verificado' e fica com o Turing (fiscal de numero) conferir; datas nivel B/C dependem do historico completo do git."
+    }
+   ],
+   "atualizada_em": "2026-12-11T23:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Ted Lasso"
+  },
+  {
    "id": "D-20261203-mercado-4",
    "de": "mercado",
    "para": "mercado:radar-de-concorrentes",
@@ -12808,6 +13001,57 @@
    "_para_nome": "Pablo Escobar"
   },
   {
+   "id": "D-20261207-mkt-3",
+   "de": "mkt",
+   "para": "cria",
+   "copia": [
+    "mkt"
+   ],
+   "titulo": "2 roteiros em texto, cada um nascido de um vencedor da UTMify, com UMA variável trocada (gancho ou CTA)",
+   "por_que": "TESTE B (novos) quase sem venda em 04 e 05/12 (CEREBRO 06/12); regra do Léo de 30/11: criativo novo nasce de criativo validado, nome por partes (ex.: K8 - Corretores - G03 B02 C01). Vencedores 7 dias: AP-4, K2, DD10 (CEREBRO). Variável isolada é a única forma de ler o que mexeu.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 2 roteiros de 15 a 30 s, cada um citando o criativo de origem, a variável trocada, o que NÃO muda, o nome por partes, voz só da Ana Paula, sem preço fora do liberado, sem promessa de renda, sem estatística sem fonte. Só texto: nada é produzido nem sobe sem OK do Léo.",
+   "prioridade": "P3",
+   "prazo": "2026-12-14T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-07T10:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-mkt-3.md",
+    "resumo": "Roteiro 1 (DD10, gancho novo) como estava. Roteiro 2 (K2, CTA trocado) refeito: tempos e duração ≈29 a 30 s (recorte do corpo do DD7), CTA novo = take 4de4 com a fala inteira (motor_novo.py:501-503; DESIGN-CORRETORES:111), CTA atual que sai = 'Clique em Saiba Mais' do DD7 (est8a_v5.py), conferência de promessa e preço; corrigi 'voz do DD10' para DD7. Só texto."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-07T10:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-10T23:30:00-03:00",
+     "quem": "cria",
+     "o_que": "entreguei: 2 roteiros, uma variável cada; fala do AP-4 e do CTA 3de4/4de4 sem dado; recorte 15-30 s a confirmar pelo Léo"
+    },
+    {
+     "quando": "2026-12-10T23:50:00-03:00",
+     "quem": "mkt",
+     "o_que": "devolvida: o roteiro 1 (DD10, gancho trocado, ~25 s) está ok. Falta no roteiro 2 (K2, CTA trocado): (a) roteiro em texto com tempos e duração de 15 a 30 s (hoje só diz 'duração do K2'); (b) o texto do CTA novo: a entrega diz 'sem dado, nenhuma transcrição no repo', mas DESIGN-CORRETORES.md:111 traz o CTA 4de4 ('clique em Saiba Mais e tenha acesso vitalício...') e conhecimento/areas/criativos/aulas/2026-12-02-criativo-modular-direcao-de-gravacao-da-expert.md:145 a variante; citar o texto e conferir que não promete renda nem preço fora de R$27,90; (c) dizer qual é o CTA atual do K2 que sai, ou 'sem dado + quem libera'. O resto (origem, variável, o que não muda, nome por partes, só texto) está certo"
+    },
+    {
+     "quando": "2026-12-11T20:00:00-03:00",
+     "quem": "cria",
+     "o_que": "reentreguei corrigindo (a) tempos e duração, (b) texto do CTA 4de4 com fonte, (c) CTA atual do K2; achei que o K2 usa DD7 (não DD10) e roda 42,7 s, pergunta sim/não ao Léo na entrega"
+    },
+    {
+     "quando": "2026-12-11T21:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "aceita: (a) roteiro 2 com tempos e duração 28,95 a 29,95 s; (b) CTA 4de4 citado com fonte conferida (motor_novo.py:501-503, DESIGN-CORRETORES.md:111), sem renda e sem preço; (c) CTA atual do DD7 que sai citado (est8a_v5.py:5,21). Correção DD10 para DD7 verificada no script. Pendências (recorte 30 s x 42,7 s, 'vitalício') seguem com o Léo, não bloqueiam"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Walt Disney"
+  },
+  {
    "id": "D-20261207-lojas-2",
    "de": "lojas",
    "para": "cria",
@@ -12883,6 +13127,48 @@
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Sun Tzu"
+  },
+  {
+   "id": "D-20261210-lojas-2",
+   "de": "lojas",
+   "para": "lojas:respostas-as-avaliacoes",
+   "copia": [
+    "lojas"
+   ],
+   "titulo": "Tempo de resposta por 1–3★: quantos dias cada um esperou entre a avaliação e a resposta (ou até hoje), só com o que o git prova",
+   "por_que": "A hipótese 'resposta rápida vira nota melhor' é a base da minha meta de nota (Play 3,93, App Store ~4,3 na janela, meta 4,7+) e ainda não tem uma linha de evidência de tempo. Exemplos já vistos: 3★ iOS de 28/11 esperou 9+ dias, 1★ Play de 29/11 saiu da janela sem resposta, 1★ Play de 08/12 sai da janela da API em ~15/12 (dados/avaliacoes/ultimas.json e respostas.json).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-lojas-2.md com tabela: loja, id (8 caracteres), nota, data da avaliação, data da resposta ou 'sem resposta', dias de espera, fonte (commit ou campo). Só avaliações de 1 a 3★ desde 17/11. Se a data da resposta não está no repositório, escrever 'sem dado' em vez de estimar. Fecha com 1 frase: o que se vê (ou não se vê) sobre nota depois de resposta rápida.",
+   "prioridade": "P3",
+   "prazo": "2026-12-17T18:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-10T21:00:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-lojas-2.md",
+    "resumo": "6 avaliações 1 a 3★ com data no repo: 1 com hora de resposta provada (ec124592, 11,8 dias), 1 respondida sem hora (74fd, no máximo 10,6 dias), 4 sem resposta hoje (2,4 a 12,7 dias). Nenhuma resposta em menos de 24 h; sobre nota depois de resposta rápida: nada se vê, não há caso."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (r1 do Conselho de 10/12)"
+    },
+    {
+     "quando": "2026-12-11T22:30:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-11T23:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "aceitou: 6 linhas com id, nota, data, resposta, dias e fonte; 'sem dado' onde não há hora; conta conferida (ec124592: 19/11 21:35 a 01/12 16:17 = 11,8 dias); fecha com 1 frase honesta (sem caso de resposta rápida). Achado: nenhuma resposta em menos de 24 h; 4 de 6 sem resposta, o que vira meta de tempo na próxima rodada."
+    }
+   ],
+   "atualizada_em": "2026-12-11T23:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Ted Lasso"
   }
  ]
 }

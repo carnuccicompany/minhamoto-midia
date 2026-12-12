@@ -1,0 +1,26 @@
+{
+  "id": "D-20261211-produto-1",
+  "de": "produto",
+  "para": "lojas",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Trocar a resposta pública de '1★ preço' do guia (cita trimestral e semestral que o app já não vende) e conferir se algum texto no ar fala em 'corrigido'",
+  "por_que": "avaliacoes/guia.md:36 responde a 1★ de preço com 'Os planos trimestral, semestral e anual saem mais em conta que o mensal'. Pelo código (d736d65b, 1.0.7, 10/12; planos-jornada.ts:22-23 e pro-producao-checkout.tsx:181-182) o app vende só mensal R$19,90 e anual R$119,90; trimestral saiu em 04/12 e semestral em 08/12 (D-20261211-professor-5). Resposta pública que cita plano inexistente vira 1★ e reembolso. Junto: o 3★ de 28/11 pode ter ido ao ar com 'corrigido nas versões mais novas', que o código não sustenta (D-20261210-lojas-1, item 3).",
+  "pronto_quando": "(1) guia.md:36 reescrito sem 'trimestral' nem 'semestral', sem preço, sem 'grátis/teste/dias' (sugestão em D-20261211-professor-5.md, seção 3, para o Léo aprovar antes de uso); (2) conferido no App Store Connect e no Console do Play se alguma resposta no ar diz 'corrigido': sim/não, com id da avaliação; se sim, texto de retirada para o Léo aprovar. Nada é publicado por esta demanda.",
+  "prioridade": "P2",
+  "prazo": "2026-12-14T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-11T18:30:00-03:00",
+  "fio": "F-005",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-11T18:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (entregas professor-5 e lojas-1 de 11/12)"
+    }
+  ]
+}

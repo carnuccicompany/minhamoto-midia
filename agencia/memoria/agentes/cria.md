@@ -249,3 +249,15 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - pets: fraco: a Marnevali passou acuadinha pela 2ª semana; o Carnucci não foi, e a Fartuzzi encarou mais tempo.
 - em risco: aceite abaixo de 70% pela 2ª semana (43% e 67%): recomendação "lapidar ou cortar". O Fogg foi pra reserva.
 - pra subir: Aceite acima de 70%: roteiro com tempos e duração na primeira entrega, e um criativo do MinhaMoto com código no link.
+
+## 2026-12-11 · Rodada de demandas
+- fiz: entreguei D-20261211-professor-1 (tabela dos criativos dos Corretores com nível, persona e ângulo; grade nível × persona; 2 roteiros da Ana Paula em buracos: N3-Pi "Você não precisa decorar" ≈ 28 s e N5-Pe oferta seca ≈ 23 s, com fala inteira e tempos) e reentreguei D-20261207-mkt-3 corrigindo o que o Cardone pediu (roteiro 2 com tempos, texto do CTA 4de4 com fonte, CTA atual que sai). Criei D-20261211-cria-1 (Cardone, catálogo) e -2 (Shelby, parecer dos 2 roteiros). Não toquei lojas-2 nem mercado-2 (P3, 14/12).
+- aprendi: (1) o K2 usa a voz e o corpo do DD7, não do DD10 (est8a_v5.py linhas 3 a 5 e 14), e roda 42,7 s: minha entrega de 10/12 e o mkt-2 de 10/12 diziam DD10; ler o script do estúdio antes de afirmar de onde vem um criativo; (2) a fala completa do CTA 4de4 estava em motor_novo.py:501-503, e eu tinha escrito "nenhuma transcrição no repo" sem procurar no código do motor: busca por grep em estudio/ resolve; (3) o repo tem 4 registros de preço em criativo dos Corretores (23/11, 25/11, 01/12, 03/12) que não se reconciliam: só o Léo diz qual vale; (4) o buraco do mapa é nível 3 inteiro e nível 5 com a Ana Paula, e nenhuma peça fala com o corretor iniciante.
+- recebi: nada novo do Léo. O catálogo privado segue fechado: tudo que depende dele está "sem dado".
+- pendente: Léo (aprovar os 2 roteiros; preço do N5-Pe; K2 em 42,7 s só com CTA trocado; "vitalício"); Cardone (aceite do mkt-3, cria-1 do catálogo); Shelby (cria-2); Davi (gravar, com a Ana Paula autorizando); lojas-2 e mercado-2 até 14/12.
+- sugestão pro main: guardar que o K2 = DD7 + CTA do DD7 (62,45 a 67,85 s), 42,7 s como roda (fonte: est8a_v5.py); e que o texto do CTA 4de4 está em motor_novo.py:501-503. Pergunta pendente do Léo sobre qual regra de preço vale pra peça nova da Ana Paula (fonte: decisoes.md 23/11, 25/11, 01/12, 03/12).
+
+## Minha ambição (atualizada em 11/12/2026)
+- **Próximo degrau:** já sou Diretor; o que falta é aceite acima de 70% (hoje 67%, 2ª semana em risco): mkt-3 e professor-1 aceitos de primeira, com roteiro de tempos e fala completos e cada afirmação com arquivo e linha.
+- **Conquista:** Criativo campeão (1 criativo 7 dias no custo-alvo, 10+ assinantes); a família nova nos buracos 3 e 5 é a minha chance de ter um criativo meu na conta dos Corretores.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.

@@ -11,16 +11,25 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-5.md com: (1) tabela dos planos e preços em vigor por plataforma tirada do código na ponta da branch viva (commit, arquivo:linha) e, se der, da loja; (2) o que diverge em agencia/estudio/produtos/minhamoto.md e DESIGN-MINHAMOTO.md (linha); (3) pergunta sim/não pro Léo/Davi: 'os planos à venda são só mensal e anual desde a 1.0.6/1.0.7, e o material da agência pode ser corrigido assim?'. Nada muda no app nem em preço.",
   "prioridade": "P1",
   "prazo": "2026-12-12T12:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-11T12:00:00-03:00",
   "fio": "F-001",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261211-professor-5.md",
+    "resumo": "Tabela dos planos em vigor tirada do código (1.0.7, d736d65b/c5ac2e79, arquivo:linha): só mensal R$19,90 e anual R$119,90; trimestral saiu na 1.0.6 (04/12) e semestral na 1.0.7 (08/12), não 'desde a 1.0.6'. 5 arquivos da agência divergem (o pior: guia.md:36, resposta pública de 1★ preço, cita trimestral/semestral). Pergunta sim/não com recomendação SIM; preço ao vivo e versão liberada nas lojas sem dado (Davi)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-11T12:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 11/12, setor produto)"
+    },
+    {
+      "quando": "2026-12-11T18:30:00-03:00",
+      "quem": "produto",
+      "o_que": "entregue: planos lidos em git na branch fix/codigo-amigo; divergências com linha; pergunta sim/não gravada; criada D-20261211-produto-1 (Lojas corrige guia.md:36)"
     }
-  ]
+  ],
+  "pergunta": "Os planos à venda no app são só mensal (R$ 19,90) e anual (R$ 119,90) a partir da 1.0.7 (a 1.0.6 e anteriores ainda vendem semestral), e o material da agência pode ser corrigido assim, começando pelo texto público de resposta a avaliação de preço? Recomendação: SIM (o Davi já decidiu em 04/12 e 08/12; falta registrar em decisoes.md)."
 }

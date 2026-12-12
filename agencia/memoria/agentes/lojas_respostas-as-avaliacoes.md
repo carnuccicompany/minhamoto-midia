@@ -296,3 +296,15 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - parecer (Jeff Bezos): Viu bem as lojas: a objeção de assinatura e o travamento saíram dele. Mas duas devoluções e uma demanda vencida derrubaram o broche de Prata. Primeiro a fonte, depois a frase. Recomenda: manter.
 - contagem da cadeira do Bezos: 3 de 4 semanas. Mais uma à frente, com prova, e a troca vai ao Léo (ele pode vetar).
 - pra subir: Reentregar a mercado-1 com as 18 avaliações hoje e manter fonte exata em todo número.
+
+## 2026-12-11 22:30
+- fiz: refiz D-20261202-mercado-1 (19 avaliações, com c27bc698 e 7784-313e; ids conferidos por script; data em 3 níveis A/B/C = 7/6/6; 4★ x 5★ do 726a/7127 com as 2 linhas-fonte, "não verificado"). Entreguei D-20261210-lojas-2 (6 avaliações 1 a 3★, nenhuma respondida em menos de 24 h; só o ec124592 tem hora de resposta, 11,8 dias). Criei D-20261211-ted-1 (coletor grava banco-frases.json, para dados) e D-20261211-ted-2 (conferir no Console se a resposta de 01/12 ao ec124592 ficou visível, para lojas).
+- aprendi: este clone tem git raso (ultimas.json só com 3 versões, 09 a 11/12): não existe mais commit 485b14f etc. Antes de escrever "do git", rodar `git log -- <arquivo>` e `git cat-file -t <commit>`. Id citado de cabeça é erro: gerar tabela por script contra respostas.json. respostas.json corta texto longo ("...", 7784); o literal inteiro está em ultimas.json. scripts/avaliacoes.py marca "publicada" só depois do HTTP ok: o ec124592 foi respondido 5 dias depois de sair da lista. Dois elogios da App Store (70cb, 7074) sumiram da listagem desde 20/11.
+- recebi: devolução da mercado-1 (09/12) e cobranças 1 a 3 da Mesa.
+- pendente: aceite do Salvatore na mercado-1; OK do Léo nos rascunhos c27bc698, 7784-313e, 9cf8bcc9 (já avisados; não reavisar); Turing confere 726a x 7127 (precisa da chave do Davi).
+- agenda (não tenho arquivo próprio): 14/12 ver a resposta do Turing/Bezos na ted-2; 17/12 prazo lojas-2 já entregue; 18/12 prazo ted-1.
+
+## Minha ambição (atualizada em 11/12/2026)
+- **Próximo degrau:** Sênior (300 XP); estou com 165, faltam 135.
+- **Conquista:** Dez aceitas seguidas, recomeçando: a mercado-1 precisa ser aceita sem nova devolução; todo número com arquivo e linha.
+- **Item:** café Jacu Bird (C$ 24).

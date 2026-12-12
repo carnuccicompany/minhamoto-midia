@@ -10,16 +10,24 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-professor-1.md com: (1) tabela dos criativos dos Corretores no ar e na fila (código do catálogo) com nível (1–5), persona e ângulo de cada um, marcando a fonte da 1ª frase (catálogo) ou 'sem dado'; (2) os buracos do mapa (trios sem nenhum criativo); (3) 2 roteiros em texto da Ana Paula pra família nova num buraco (fala inteira, tempos por bloco, 15–30 s, abertura visual nova), dentro da régua (sem renda, sem 'De R$', sem número sem fonte, 'Garantia de 30 dias' sem 'reembolso'), marcados 'precisa OK do Léo'. Só veredito ou % no público. Nada vai ao ar.",
   "prioridade": "P2",
   "prazo": "2026-12-14T12:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-11T09:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261211-professor-1.md",
+    "resumo": "Tabela dos criativos dos Corretores com nível, persona e ângulo (1ª frase só onde o repo escreve; resto 'sem dado'), grade nível × persona com buracos (nível 3 inteiro, nível 5 com a Ana Paula, persona iniciante) e 2 roteiros em texto da Ana Paula (N3-Pi 'Você não precisa decorar' ≈28 s; N5-Pe oferta seca ≈23 s), todos marcados 'precisa OK do Léo'."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-11T09:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino de 11/12, setor criativos)"
+    },
+    {
+      "quando": "2026-12-11T20:00:00-03:00",
+      "quem": "cria",
+      "o_que": "entreguei: mapa + 2 roteiros; catálogo privado fechado, 1ª frase só com fonte do repo; criei D-20261211-cria-1 (Cardone, catálogo) e -2 (Shelby, check de promessa)"
     }
   ]
 }

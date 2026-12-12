@@ -12,14 +12,14 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261202-mercado-1.md com a proposta (pode ser um campo a mais em dados/avaliacoes/respostas.json ou arquivo novo) e as 17 avaliações atuais preenchidas com loja, nota, data, versão e texto literal, sem nome de usuário. Se a API não traz a data, dizer qual.",
  "prioridade": "P3",
  "prazo": "2026-12-09T18:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-12-02T10:10:00-03:00",
  "fio": "F-008",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261202-mercado-1.md",
-  "resumo": "Proposta: banco-frases.json só de acréscimo, alimentado pela coleta antes de o id sair da janela de 7 dias do Play. As 17 avaliações com loja, nota, texto literal sem nome e data/versão/aparelho onde o repo guarda; 7 sem data e versão do Play só em 3: marcado 'vazio no repo'. Divergências de nota e id da avaliação de 18/11 sinalizadas."
+  "resumo": "Refeita: 19 avaliações (as 18 do respostas.json da devolução mais a 7784-313e), incluindo o c27bc698. Ids conferidos por script contra respostas.json e ultimas.json; data em 3 níveis (A lida hoje no git: 7; B citada de outro arquivo: 6; C sem data no repo: 6). Nota 4★ x 5★ da avaliação de 18/11 mostrada com as duas linhas-fonte e marcada 'não verificado'; clone atual só guarda 3 versões do ultimas.json (09 a 11/12) e isso está dito."
  },
- "cobrancas": 2,
+ "cobrancas": 3,
  "historico": [
   {
    "quando": "2026-12-02T10:10:00-03:00",
@@ -50,7 +50,22 @@
    "quando": "2026-12-10T19:24-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 2: prazo vencido há 25 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-11T21:42-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 3: prazo vencido há 51 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-11T22:30:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "entregou de novo, corrigindo os 5 pontos da devolução de 09/12 (19 avaliações, ids conferidos, níveis de fonte)"
+  },
+  {
+   "quando": "2026-12-11T23:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "aceita: 19 de 19 avaliacoes do respostas.json presentes (conferido), ids 726a-cc73, 7784-313e e c27bc698 batem com ultimas.json, niveis de data A/B/C somam 19, sem nome nem dado sensivel. Ressalva: a nota 4 estrela x 5 estrela da avaliacao de 18/11 segue 'nao verificado' e fica com o Turing (fiscal de numero) conferir; datas nivel B/C dependem do historico completo do git."
   }
  ],
- "atualizada_em": "2026-12-10T19:24-03:00"
+ "atualizada_em": "2026-12-11T23:00:00-03:00"
 }
