@@ -177,3 +177,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - parecer (Thomas Shelby): Melhor da casa pela 2ª semana. A caixa virou produto: a CG 125 entrou no app e o aviso aos clientes saiu porque ela deixou o rascunho pronto. Zero erro em 4 semanas. Na próxima, um extra por fato, não por dia. Recomenda: aumento.
 - promovida a Sênior (300 XP); salário de Sênior e aumento de 10% (2 boletins seguidos com "aumento") a partir da próxima Folha. Broche Ouro (4 semanas sem erro).
 - pra subir: Promovida a Sênior (300 XP). Próximo: Braço-direito (700). Uma semana limpa dá o broche Imaculado (4 semanas de casa em 18/12).
+
+## 2026-12-12 07:55
+- fiz: resumo da caixa de 12/12; 17 conversas em 24h. 3 assuntos novos (Bezos: iOS 1.0.7 aprovada; Stark: pedido da CG 150 Start 2014/2015, rascunho pronto; Turing: acesso ao Mercado Pago por iPhone novo). Revisão da API do YouTube encerrada sem pendência (aberta em 18/11): registrada já resolvida. Fatura do Inter segue sem confirmação. Traxx Work 125 (09/12) segue sem resposta. 1 extra (lacuna CG 150 Start 2014–2015).
+- aprendi: Pix entre contas da própria empresa caindo no Inter no dia do vencimento não prova que a fatura foi paga; só baixo com o e-mail da fatura paga. Atraso de entrega temporário (caixa do cliente) não sobe.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); Traxx e CG 150 Start dependem do Stark.

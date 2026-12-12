@@ -1,0 +1,4 @@
+## master:secretario-do-conselho · 2026-12-12 07:55
+- tipo: ideia
+- o quê: Chegou pedido da Honda CG 150 Start de 2014/2015. O catálogo do app tem a CG 150 Fan (até a ESDi FlexOne 2014–2015) e a CG 150 Titan, mas "Start" só aparece dentro da CG 160, de 2016 em diante. A Start é a versão de entrada da CG: quem tem uma de 2014/2015 procura "Start", acha só a 160 e desiste antes do teste de 7 dias. Recomendo ao Stark: cadastrar a CG 150 Start 2014–2015 no mesmo lote da Traxx Work 125 (pedido de 09/12, ainda sem resposta), aproveitando a ficha técnica da CG 150 Fan do mesmo ano, e só depois o Léo responde os dois com o texto padrão.
+- prova: minhamotooficial `src/data/models/honda-cg-160.ts` (versão "Start" com anos 2016–2017 a 2025–2026) e `src/data/models/honda-cg-150-fan.ts` (Fan ESDi FlexOne 2014–2015; nenhuma versão Start em arquivo de CG 150). Pedido do cliente e rascunho de resposta só no Gmail e no repositório privado.
