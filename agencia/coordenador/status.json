@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-11T21:41:00-03:00",
+ "rodada": "2026-12-12T08:41:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada, PENDING); nada falhou, nada a re-disparar",
@@ -9,7 +9,7 @@
   ]
  },
  "publicacao_hoje": {
-  "slots": "11/12 saíram 12h e 15h (IG+FB). Slot das 21h não saiu: workflow publicar.yml foi DESLIGADO pelo Léo hoje 11/12 15h38 (decisoes.md, 11/12), então não é falha e não re-disparei",
+  "slots": "12/12 ainda sem slot (primeiro 12h). publicar.yml segue DESLIGADO pelo Léo (11/12): não é falha, não re-disparei",
   "proximo": "nenhum automático até o Léo religar/definir o perfil novo"
  },
  "dias_de_fila": null,
@@ -18,29 +18,24 @@
  "tiktok_916": "118/118",
  "acoes": [
   "Publicador não re-disparado: workflow desligado pelo Léo (esperado)",
-  "Mesa de Demandas disparada 1x: 2 P1 abertas (D-20261211-professor-5 prazo 12/12 12h; D-20261211-professor-3), Mesa não rodou hoje (última 09/12)"
+  "Mesa não disparada: nenhuma P1 aberta/devolvida (todas as P1 estão bloqueadas pelo líder/QG) e 0 demandas atrasadas; menor prazo aberto é 13/12"
  ],
  "alertas": [
-  "fila parada em 26 posts (publicação automática do perfil antigo desligada por decisão do Léo em 11/12; dias de fila deixam de contar até definir o perfil novo)"
+  "fila parada em 26 posts (publicação automática do perfil antigo desligada por decisão do Léo em 11/12; já avisado na rodada anterior)"
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-12",
-  "alerta": false,
+  "alerta": true,
   "ultimo_arquivo": "dados/insights-2026-12-11.json",
   "erros": [],
-  "linha": "insights-2026-12-11 ok (coletado 15h43 BRT), sem erro"
+  "linha": "insights-2026-12-11 ok; arquivo de 12/12 ainda não saiu (insights.yml é schedule e roda entre 10h e 15h BRT nos últimos dias, última execução success 11/12 15h41); recheca 21h, só vira alerta se faltar depois disso"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": [
-   "D-20261211-professor-5",
-   "D-20261211-professor-3"
-  ],
-  "atrasadas_2d+": [
-   "D-20261207-lojas-1 (devolvida, prazo 09/12)",
-   "D-20261202-mercado-1 (devolvida, prazo 09/12)"
-  ],
-  "mesa": "disparada nesta rodada (1x)"
+  "P1_aberta": [],
+  "P1_bloqueadas_lider_qg": 25,
+  "atrasadas_2d+": [],
+  "mesa": "não disparada (sem gatilho); última execução 11/12 21h41"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
