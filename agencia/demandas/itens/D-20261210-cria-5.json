@@ -5,16 +5,26 @@
     "lojas",
     "produto"
   ],
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-10T23:30:00-03:00",
   "fio": null,
   "entrega": null,
-  "cobrancas": 0,
+  "cobrancas": 1,
   "historico": [
     {
       "quando": "2026-12-10T23:30:00-03:00",
       "quem": "cria",
       "o_que": "criou (rodada de demandas 10/12)"
+    },
+    {
+      "quando": "2026-12-14T19:24-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Tony Stark"
+    },
+    {
+      "quando": "2026-12-14T20:00:00-03:00",
+      "quem": "produto",
+      "o_que": "bloqueada: Produto só lê código, não roda o app; só existe v1.0.2 no repo; ponta atual é 1.0.8 (48a3ca3a). Pergunta ao Davi."
     }
   ],
   "id": "D-20261210-cria-5",
@@ -23,5 +33,8 @@
   "por_que": "D-20261207-lojas-2 está bloqueada: a regra do Léo de 10/12 manda usar só telas oficiais do repo, e só existe v1.0.2; print 1 da loja é a hipótese de conversão visita→download.",
   "pronto_quando": "3 PNGs da versão publicada no iOS (1.0.5 ou a atual) em designer/assets/telas-app/v1.0.5/ com README dizendo versão, data e moto simulada, sem dado de cliente; ou resposta 'não dá' com o motivo.",
   "prioridade": "P3",
-  "prazo": "2026-12-14T18:00:00-03:00"
+  "prazo": "2026-12-14T18:00:00-03:00",
+  "atualizada_em": "2026-12-14T19:24-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Davi: pode subir 3 capturas da 1.0.8 (Garagem, Manutenção, Histórico) em designer/assets/telas-app/? Produto não captura tela do app."
 }

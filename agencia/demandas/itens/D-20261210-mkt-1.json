@@ -28,6 +28,11 @@
    "quando": "2026-12-10T19:45:00-03:00",
    "quem": "master",
    "o_que": "entregue e bloqueada pro líder: pacote pronto em entregas/D-20261210-mkt-1.md; vai na resolução 032 do Bilhete de 11/12"
+  },
+  {
+   "quando": "2026-12-14T21:45:00-03:00",
+   "quem": "master",
+   "o_que": "recebeu as 4 demandas da página (professor-1 de 02 e 04/12, professor-2 de 09/12, mkt-3). O pacote que vai ao Léo na 032 passa a incluir: (1) print da seção de depoimentos e da 1ª tela da página (Léo ou Ana Paula; só o Cardone vê); (2) dados do rodapé (CNPJ, endereço, e-mail de atendimento) pelo canal privado; (3) as 3 vagas de depoimento do critério da entrega professor-2. Um sim/não só."
   }
  ],
  "bloqueio": {
@@ -35,5 +40,5 @@
   "de_quem": "Léo",
   "pergunta": "Aplicar o pacote da página dos Corretores de uma vez (texto da D-20261207-master-3 + 3 depoimentos autorizados + rodapé legal)? Recomendo SIM."
  },
- "atualizada_em": "2026-12-10T19:45:00-03:00"
+ "atualizada_em": "2026-12-14T21:45:00-03:00"
 }

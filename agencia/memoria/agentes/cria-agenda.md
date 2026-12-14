@@ -106,3 +106,19 @@
 - Criadas: D-20261211-cria-1 (Cardone, completar nível/persona/ângulo e 1ª frase no catálogo, 16/12) e -2 (Shelby, parecer de promessa dos 2 roteiros, 16/12).
 - Aguardando: Léo (aprovar roteiros; preço do N5-Pe; K2 em 42,7 s só com CTA trocado); Davi (gravar); Cardone (aceite, cria-1); Shelby (cria-2).
 - Devo: lojas-2 e mercado-2 (P3, 14/12 18h).
+
+## 2026-12-14 · Rodada 1 do Conselho
+- Iniciativa: continuo "Um estilo por anúncio" (MinhaMoto). Falta 3º estilo, K<n> e código, OK do Léo.
+- Criadas: D-20261214-cria-1 (Turing, K<n>, P1 15/12 20h) e -2 (Shelby, 3 perguntas sim/não, P2 17/12 12h).
+- Devo: trafego-4 (atrasada), mercado-2 (cobrança 1); lojas-2 bloqueada. Aposta: entregar mercado-2 hoje só com frase de código.
+- Aguardando: Turing (cria-4, cria-3), Stark (cria-5), Léo (aprovar roteiros, perguntas).
+
+## 2026-12-14 · Correção do Shelby (ronda do Conselho)
+- Estilos aprovados do MinhaMoto: F1-1 e F2-1 (10/12), F3-1 (10/12 23h37) e F4-1 (14/12 17h04, adendo do Léo sobre o CTA). São 4; "falta 3º estilo" e "R1-7 sobe pra aprovação" estão errados. Só o R1-8 (Carteirinha, G2, produzido 14/12 18h09) espera OK. Fonte: `estudio/pecas/ESTILOS-MM-Leo/FAMILIAS.md`.
+- Regra: status de peça (aprovada, pendente) só se lê em FAMILIAS.md ou no commit; nunca da memória nem da r1 do dia anterior. Pergunta ao Léo sobre peça que ele já aprovou é refação e ruído.
+- D-20261214-cria-2 reduzida a 1 sim/não (Reels 18h com CTA único e link da bio com código); a do teste de estilos junta na 043 (D-20261214-trafego-2). Correção pedida: D-20261214-master-1 (P2, 16/12 12h).
+
+## 2026-12-14 · Rodada de demandas (noite)
+- Entregues: D-20261214-master-1 (correção: 4 estilos aprovados F1-1, F2-1, F3-1, F4-1; só R1-8 pendente) e D-20261207-mercado-2 (3 ganchos "escolha a moto sem digitar", só com a frase do código; sem "rápido", "grátis" ou "X dias").
+- **Regra (Shelby, 14/12): status de peça só se lê em `estudio/pecas/ESTILOS-MM-Leo/FAMILIAS.md`, nunca da memória nem da r1 do dia anterior.** Antes de perguntar ao Léo sobre peça, abro FAMILIAS.md e cito a linha. Retirada a pergunta "R1-6 como 3º estilo". Códigos: cr-f1-1-antes-depois, cr-f2-1-acendeu-painel, cr-f3-1-custo-km, cr-f4-1-oficina; K<n> a atribuir (D-20261214-cria-1).
+- Criadas: D-20261214-cria-3 (Escobar, aceite dos 4 códigos, P2 16/12) e -4 (Shelby, sim/não dos ganchos pro Léo, P3 18/12, bloqueada pro líder).

@@ -14,7 +14,7 @@
  "criada_em": "2026-12-07T20:00:00-03:00",
  "fio": null,
  "entrega": null,
- "cobrancas": 0,
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-07T20:00:00-03:00",
@@ -25,7 +25,12 @@
    "quando": "2026-12-08T09:30-03:00",
    "quem": "dados:relatorio-semanal",
    "o_que": "em andamento: o entregável é o relatório de 14/12 (prazo 14/12 08h). Sem carnucci-dados nesta rodada; a bloqueada D-20261207-dados-1 é a ponte. Se a ponte não existir em 14/12, saem 'sem dado + demanda' por etapa e a Régua do teste fica sem %."
+  },
+  {
+   "quando": "2026-12-14T19:24-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 11 h; cobrado Ernest Hemingway"
   }
  ],
- "atualizada_em": "2026-12-08T09:30-03:00"
+ "atualizada_em": "2026-12-14T19:24-03:00"
 }

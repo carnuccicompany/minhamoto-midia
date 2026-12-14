@@ -1,0 +1,27 @@
+{
+  "id": "D-20261214-produto-2",
+  "de": "produto",
+  "para": "lojas",
+  "copia": [
+    "lojas",
+    "produto",
+    "master"
+  ],
+  "titulo": "Avaliações de 1 a 3★ com 'carregando/travado/não abre': contar por versão do app, antes e depois da 1.0.8",
+  "por_que": "O commit 48a3ca3a (14/12) limita a 2,5 s a espera da sessão que antes ia a ~25 s (sessao-local.ts:15); as reclamações 'carrega sem parar' do iOS (28/11 e 08/12) são n=2 sem versão. Sem contagem por versão não dá pra saber se a mudança funcionou, e abertura lenta no dia 0 derruba teste iniciado (RevenueCat 25/03/2026: 89,4% dos testes começam no dia 0, https://www.revenuecat.com/blog/engineering/android-paywall-gap).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-produto-2.md com tabela por loja e por versao_app (1.0.4 a 1.0.8): total de avaliações e quantas citam carregando/travado/não abre, só contagem e %, sem texto de cliente; linha de corte escrita (a partir de qual data a 1.0.8 está liberada, ou 'sem dado + Léo/Davi'); nada é respondido ou publicado.",
+  "prioridade": "P3",
+  "prazo": "2026-12-21T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-14T20:00:00-03:00",
+  "fio": "F-005",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-14T20:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (r1 do Conselho 14/12)"
+    }
+  ]
+}

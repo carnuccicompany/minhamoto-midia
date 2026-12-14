@@ -1,0 +1,26 @@
+{
+ "id": "D-20261214-mkt-3",
+ "de": "mkt",
+ "para": "cria",
+ "copia": [
+  "mkt"
+ ],
+ "titulo": "3 ganchos de até 10 palavras do ângulo 'perder comissão' pro próximo lote dos Corretores, cada um com a frase da régua que o sustenta",
+ "por_que": "Escolhi o ângulo 'perder comissão' pro G do próximo lote (entregas/D-20261214-mercado-1.md); caixa curto e Corretores pagam as contas (decisoes.md, 07/12). O gancho 1 já está escrito; faltam variações pra testar G contra G com B e C iguais, que é como o Léo mede por partes (decisoes 30/11).",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mkt-3.md com 3 ganchos (um pode ser o 'Uma dúvida mal respondida pode custar sua comissão.'), cada um de até 10 palavras, com 'você', sem estatística, sem preço e sem promessa de renda (DESIGN-CORRETORES §2), e a frase da régua ou da ficha que o sustenta. Nada produzido nem subido: só texto pra o Léo aprovar.",
+ "prioridade": "P2",
+ "prazo": "2026-12-17T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-14T22:30:00-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T22:30:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou (D-20261214-mercado-1)"
+  }
+ ],
+ "atualizada_em": "2026-12-14T22:30:00-03:00"
+}

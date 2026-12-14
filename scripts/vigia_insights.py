@@ -5,7 +5,8 @@ Imprime JSON {"linha": ..., "alerta": bool, ...} pro Coordenador copiar em statu
 Regra: o cron do insights.yml (02:41 UTC = 23h41 BRT) grava dados/insights-<data UTC>.json.
 Se o arquivo da data UTC de hoje não existir até 09:00 UTC (06h BRT), vira alerta. Arquivo com 'erros' não vazio também é alerta.
 D-20261203-dados-3: também lista dias_sem_arquivo_7d (datas UTC sem insights-*.json nos últimos 7 dias, hoje incluído só depois das 09h UTC); lista não vazia = alerta.
-Não imprime nenhum valor de métrica, só data, hora e nomes dos erros."""
+D-20261214-dados-1: também conta valor_repetido (coletas seguidas, até a última, com o mesmo alcance 28d em ig_alcance_28d); 3 ou mais = alerta. Imprime só a contagem, nunca o valor.
+Não imprime nenhum valor de métrica, só data, hora, contagem e nomes dos erros."""
 import datetime, glob, json, os, re, sys
 UTC = datetime.timezone.utc
 BRT = datetime.timezone(datetime.timedelta(hours=-3))
@@ -39,6 +40,23 @@ faltam = [d for d in janela if d not in existentes and (d != hoje or agora.hour 
 out['dias_sem_arquivo_7d'] = faltam
 if faltam:
     out['alerta'] = True; partes.append('ALERTA: dias sem arquivo de insights nos últimos 7 dias (UTC): ' + ', '.join(faltam))
+def _alcance28(arq):
+    try:
+        v = json.load(open(arq, encoding='utf-8'))['ig_alcance_28d']['data'][0]['values']
+        return v[-1]['value']
+    except Exception:
+        return None
+repetido = 0
+if arqs:
+    ref = _alcance28(arqs[-1])
+    if ref is not None:
+        for arq in reversed(arqs):
+            if _alcance28(arq) != ref:
+                break
+            repetido += 1
+out['valor_repetido'] = repetido
+if repetido >= 3:
+    out['alerta'] = True; partes.append(f'ALERTA: alcance 28d igual em {repetido} coletas seguidas (coleta travada ou dado real: comparar com 1 leitura da API)')
 if out['erros']:
     out['alerta'] = True; partes.append('ALERTA: erros na coleta: ' + ', '.join(out['erros']))
 elif ultimo:

@@ -277,3 +277,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - parecer (Thomas Shelby): Entrega muito e no prazo; travou honesto onde faltou dado. O erro do alcance foi de leitura de arquivo, coisa de 1 minuto pra conferir. Recomenda: manter.
 - pets: ok: a Marnevali passou de olho (sem gorjeta).
 - pra subir: Todo número com o arquivo e o campo conferidos antes de escrever, e a régua de corte rodando quando a ponte de % abrir.
+
+## 2026-12-14 · Rodada do Conselho (r1)
+- fiz: agencia/conselho/rodadas/2026-12-14/trafego-r1.md; criei D-20261214-trafego-1 (Turing), -2 (Shelby), -3 (Stark); agenda atualizada.
+- aprendi: Meta liberou em 02/12 janela de 28 dias de valor em campanha de app Android (oficial https://business.meta.com/news/28d-app-value-optimzation/, li o resumo via PPC Land; iOS em teste). Alcance 28d travado em 54.168 por 3 dias: parece coleta parada. Semana de 07/12 em 1,0% do alvo. F3-1 já aprovado em 10/12 (CEREBRO), então a trafego-4 só precisa dos K<n>.
+- pendente: 17ª rodada sem número de campanha; 043; UTMify (038); coorte 06–13/12 lida até 20/12.
+
+## Minha ambição (atualizada em 14/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 115. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": gatilho de religação escrito antes da leitura da coorte.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

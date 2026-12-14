@@ -1,0 +1,26 @@
+{
+  "id": "D-20261214-produto-1",
+  "de": "produto",
+  "para": "produto:analista-do-paywall",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Reler a P-004 (aviso do fim do teste) na ponta 48a3ca3a com os horários da RevenueCat e o plugin de notificação já no app",
+  "por_que": "A chave 'Me avise antes do teste acabar' ainda só grava (jornada.ts:109,118) e nada agenda; a ponta da branch andou de d736d65b para 48a3ca3a (1.0.8, 14/12) e a P-004 cita o commit velho. RevenueCat (https://www.revenuecat.com/blog/engineering/how-to-add-trial-notifications-to-your-subscriptions) sugere aviso 2 dias antes e 8 h antes do fim, e diz que lembrete local falha com aparelho desligado e tem limite de horário no Android. Mexe em reembolso na 1ª cobrança e em teste→pago, logo em assinante pago novo.",
+  "pronto_quando": "P-004 v2 em agencia/produto/propostas/ e resumo em agencia/demandas/entregas/D-20261214-produto-1.md com: (1) versão e commit lidos depois de git fetch origin; (2) git grep novo da chave minhamoto-avisar-teste em src, android/ e ios/, com arquivo:linha; (3) como reaproveitar notificacoes/adaptador-nativo.ts e o pedido de permissão existente, com os horários 2 dias e 8 h antes, e o que muda se o aparelho estiver desligado (limite declarado); (4) plano B sem notificação (data da cobrança no Perfil); (5) 1 sim/não pro Davi, métrica em % antes de mudar, 50/50; nada marcado como lido sem abrir; repo do app só leitura.",
+  "prioridade": "P2",
+  "prazo": "2026-12-17T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-14T20:00:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-14T20:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (r1 do Conselho 14/12)"
+    }
+  ]
+}

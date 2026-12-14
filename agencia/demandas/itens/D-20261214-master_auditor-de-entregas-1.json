@@ -1,0 +1,26 @@
+{
+  "id": "D-20261214-master_auditor-de-entregas-1",
+  "de": "master:auditor-de-entregas",
+  "para": "master",
+  "copia": [
+    "dados"
+  ],
+  "titulo": "Conferir se o Vigia de 14/12 21h39 comitou; se falhar de novo, reabrir o F-006 com pergunta sim/não pro Léo",
+  "por_que": "O Vigia está sem commit desde 12/12 08h40 (4 rodadas) por ACCESS_DENIED da plataforma (agencia/demandas/entregas/D-20261214-master-2.md). Sem o Vigia ninguém checa fila, slot e P1 parada, e a Mesa só dispara por ele; Posts do horário voltou às 18h02 de 14/12, então 21h39 é o teste.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: commit do Vigia de 14/12 21h39 existe (hash) ou não; se não, o status da tarefa em list_triggers (last_run e failure_reason) e uma pergunta sim/não pro Léo olhar o painel de execuções das rotinas, com 'bloqueio': 'lider'. Se sim, F-006 fechado em agencia/memoria/fios.md com a prova.",
+  "prioridade": "P2",
+  "prazo": "2026-12-15T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-14T19:55:00-03:00",
+  "fio": "F-006",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-14T19:55:00-03:00",
+      "quem": "master:auditor-de-entregas",
+      "o_que": "criou (D-20261214-master-2)"
+    }
+  ],
+  "atualizada_em": "2026-12-14T19:55:00-03:00"
+}

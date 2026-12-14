@@ -281,3 +281,9 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - **Próximo degrau:** seguir Diretor (XP 207 de 1500) e Conselheiro; zero devolução, conferência em até 24 h.
 - **Conquista da semana:** Previu o gargalo: depende do privado aberto ou dos prints do Léo.
 - **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-14 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-14/dados-r1.md; criei D-20261214-dados-1 (auditor) e -2 (Escobar).
+- aprendi: alcance 28d 4 coletas iguais (11 a 14/12), -11,2% do pico de 08/12, 99,7% anúncio; seguidores +4,4% em 8 dias; mediana de post ~0,9% dos seguidores. Changelog oficial do Instagram sem mudança de insights em 2026 (https://developers.facebook.com/docs/instagram-platform/changelog). Coorte 06-13/12 (~1 em 3 já desligou renovação) veio do CEREBRO, não de leitura minha.
+- erro a evitar: deixar duas demandas P3 minhas (cria-4, mercado-3) vencerem sem aviso; declarar antes do prazo.
+- pendente: entregar cria-4 e mercado-3 na Mesa; 17/12 dados-1 e -2; relatório do Hemingway.

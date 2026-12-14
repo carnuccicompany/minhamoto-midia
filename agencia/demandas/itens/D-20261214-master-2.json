@@ -1,0 +1,34 @@
+{
+  "id": "D-20261214-master-2",
+  "de": "master",
+  "para": "master:auditor-de-entregas",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Provar que o Vigia (Coordenador 24h) rodou de 12/12 21h41 até hoje, ou dizer a causa: nenhum registro em coordenador/log.md e status.json está parado em 12/12 08h41",
+  "por_que": "O último commit do Vigia é de 12/12 08h40 (130be23); faltam 5 rodadas (12/12 21h, 13/12 e 14/12). O F-006 foi fechado em 30/11 com a regra \"reabre se falhar de novo\". Sem o Vigia ninguém avisa fila, slot nem P1 parada (a Mesa não foi disparada). Pode ser só o commit não ter chegado ao repositório; precisa de prova. Fonte: git log e agencia/coordenador/status.json.",
+  "pronto_quando": "Arquivo em entregas/ com: (1) o estado de cada rodada perdida (rodou e não comitou, ou não rodou) com o id do run ou a falta dele; (2) status.json e log.md atualizados com a rodada de agora; (3) se não rodou, a causa em 1 linha. Sem alerta falso ao Léo.",
+  "prioridade": "P2",
+  "prazo": "2026-12-15T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-14T21:45:00-03:00",
+  "fio": "F-006",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-master-2.md",
+    "resumo": "Sem commit nem log do Vigia desde 12/12 08h40 (130be23). A rodada de 14/12 08h39 disparou e caiu em 44 s com ACCESS_DENIED (sessão cse_01GzJAJ8akU7frCA2qFQ6C6e); as de 12/12 21h, 13/12 08h e 21h não têm commit nem id (a API guarda só a última execução): não provado se dispararam. 12 de 13 tarefas de nuvem concluídas desde 13/12 19h51 caíram igual; causa raiz do ACCESS_DENIED não provada. status.json e log.md atualizados como auditoria, sem re-disparo e sem aviso ao Léo."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-14T21:45:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby 14/12, demanda de correção)"
+    },
+    {
+      "quando": "2026-12-14T19:55:00-03:00",
+      "quem": "master:auditor-de-entregas",
+      "o_que": "entregue: estado das 4 rodadas, causa (ACCESS_DENIED da plataforma, raiz não provada), status.json e log.md atualizados; nada re-disparado"
+    }
+  ],
+  "atualizada_em": "2026-12-14T19:55:00-03:00"
+}

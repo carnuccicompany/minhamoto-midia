@@ -1,0 +1,25 @@
+{
+  "id": "D-20261214-dados-2",
+  "de": "dados",
+  "para": "trafego",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Dias com anúncio do MinhaMoto no ar de 06 a 14/12, sim ou não por dia, sem R$",
+  "por_que": "Alcance 28d da conta parado desde 11/12 e 99,7% é anúncio (dados/insights-2026-12-14.json); o CEREBRO diz sem gasto de 09 a 11/12 e a decisão 043 está sem resposta. Sem saber quais dias tiveram anúncio, não separo 'anúncio parado' de 'coleta travada' (D-20261214-dados-1), e a leitura da coorte 06-13/12 (a única que dá teste→pago) fica sem a data de entrada de cada grupo.",
+  "pronto_quando": "agencia/demandas/entregas/D-20261214-dados-2.md com 9 linhas (06 a 14/12): dia, anúncio do MinhaMoto no ar sim/não, conjunto ou estilo no ar (só nome do código), fonte. Sem R$ nem número absoluto. Onde não houver leitura: 'sem dado + quem libera'.",
+  "prioridade": "P2",
+  "prazo": "2026-12-17T20:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-14T19:40:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-14T19:40:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 14/12)"
+    }
+  ]
+}

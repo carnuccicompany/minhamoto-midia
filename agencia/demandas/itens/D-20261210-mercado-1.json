@@ -12,7 +12,7 @@
   "pronto_quando": "Radar de 15/12 (seção 'Corretores') ou arquivo em entregas/ com 8 fichas, cada uma com: link da página aberta, data da página (ou 'cópia de <data>'), preço (ou 'não consta'), promessa literal entre aspas, garantia, bumps, nº de avaliações. Fecha com 3 ângulos que ninguém ocupa, em 'indício' e nunca 'vende X'. O que não abrir vai escrito 'não abriu' com o link.",
   "prioridade": "P3",
   "prazo": "2026-12-16T12:00:00-03:00",
-  "status": "bloqueada",
+  "status": "em_andamento",
   "criada_em": "2026-12-10T20:00:00-03:00",
   "fio": "F-009",
   "entrega": {
@@ -30,9 +30,14 @@
       "quando": "2026-12-10T20:30:00-03:00",
       "quem": "mercado:radar-de-concorrentes",
       "o_que": "entrega parcial e bloqueada: Parcial: 1 de 8 fichas (Hotmart Corretor Expert, sem preco/garantia/bump, 3 avaliacoes); 7 fichas e os 3 angulos nao feitos por falta de acesso."
+    },
+    {
+      "quando": "2026-12-14T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "desbloqueada: em 14/12 a busca web e o WebFetch abriram páginas públicas da Hotmart (sem preço/garantia). Sun Tzu parte destas: guia-essencial-para-negocios-imobiliarios-seguros/T103414996T, vendas-imobiliarias-do-zero-ao-primeiro-impulsionamento/Q98600948V (cópia de 03/10), documentacao-do-imovel/X76922443T, mais 5 da mesma busca; o que não mostrar preço vai 'não consta'. Prazo mantido 16/12 12h."
     }
   ],
   "atualizada_em": "2026-12-10T20:30:00-03:00",
-  "bloqueio": "lider",
+  "bloqueio": null,
   "pergunta": "Posso liberar a leitura de paginas publicas de venda (Hotmart, Kiwify, Eduzz etc.) pro Sun Tzu? Sim/nao."
 }

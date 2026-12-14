@@ -85,3 +85,9 @@
 - Eu devo: D-20261209-professor-2 (P1 hoje 18h, parcial entregue) e D-20261207-trafego-2 (bloqueada, falta export em %).
 - Cobrar: Turing (D-20261203-mkt-2), Escobar (D-20261202-professor-3), Shelby/Léo (032 e professor-1 de 02/12 e 04/12). Conferir mkt-1 e mkt-2 de hoje no dia da entrega.
 - Regra: ABO 1-2-1 até 11/12 sem proposta de verba nova. Black Friday: NÃO. Pix: cancelado. Mapa Visual lá fora: 2ª fila.
+
+## Atualização 2026-12-14 (rodada 1)
+- Iniciativa: "Um print por dia" (UTMify Hoje dos Corretores + 1ª tela da página) + sim na 032. Alvo: início de checkout ÷ clique ~13% -> 16-20% em 14 dias e 100 compras; compra ÷ início não cai >5% relativo; reembolso não sobe. Depende do Léo/Ana Paula.
+- Criei D-20261214-mkt-1 (Bezos, chamados "não recebi" com prova de entrega, 17/12 18h) e -mkt-2 (Shelby, fundir 4 demandas da página, 17/12 18h).
+- Eu devo: D-20261211-cria-1 marcada bloqueada (catálogo privado). Conferir entregas no mesmo dia.
+- Cobrar: Turing mkt-2 e cria-4; Shelby/Léo 032 (mkt-1, mkt-3). Black Friday: NÃO. Pix: cancelado.

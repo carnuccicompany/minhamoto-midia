@@ -1,0 +1,35 @@
+{
+ "id": "D-20261214-master-1",
+ "de": "master",
+ "para": "cria",
+ "copia": [
+  "trafego",
+  "master"
+ ],
+ "titulo": "Corrigir na memória e nas perguntas ao Léo: são 4 estilos aprovados (F4-1 em 14/12 17h04), R1-7 não \"sobe pra aprovação\"; só o R1-8 está pendente",
+ "por_que": "A r2 de 14/12 corrige o \"só 2 estilos\" (F3-1 aprovado em 10/12), mas ainda diz que o R1-7 \"sobe pro Léo depois de aprovado\" e a r1 pede ao Léo \"posso pôr R1-6 como 3º estilo\". FAMILIAS.md (commit b3fe5ae, 14/12 17h04) já traz a linha F4-1 aprovada com adendo do Léo, e o R1-8 foi produzido às 18h09. Pergunta ao Léo sobre o que ele já aprovou vira refação e ruído (CULTURA.md). Fonte: estudio/pecas/ESTILOS-MM-Leo/FAMILIAS.md.",
+ "pronto_quando": "Memória da Cria (cria-agenda.md) com a lista dos 4 estilos aprovados e a regra \"status de peça só se lê em FAMILIAS.md, nunca da memória\"; na próxima rodada nenhuma pergunta ao Léo sobre aprovar F3-1 ou F4-1; ficha de 4 códigos (cr-f1-1 a cr-f4-1) conferida com o Escobar, sem K<n> inventado.",
+ "prioridade": "P2",
+ "prazo": "2026-12-16T12:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-14T21:45:00-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261214-master-1.md",
+  "resumo": "4 estilos aprovados (F1-1, F2-1, F3-1, F4-1) conferidos em FAMILIAS.md e CEREBRO.md; regra 'status de peça só em FAMILIAS.md' gravada na agenda; só R1-8 pendente. Aceite dos 4 códigos pelo Escobar pedido em D-20261214-cria-3; K<n> segue em cria-1."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T21:45:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda do Shelby 14/12, demanda de correção)"
+  },
+  {
+   "quando": "2026-12-14T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "entregue: correção registrada em cria-agenda.md, entrega em entregas/D-20261214-master-1.md"
+  }
+ ],
+ "atualizada_em": "2026-12-14T22:30:00-03:00"
+}

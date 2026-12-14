@@ -97,3 +97,9 @@
 - Fato novo (oficial): app Android não registrado na verificação de desenvolvedor (obrigatória no Brasil desde 30/09/2026) sofre remoção global do Play ([Google](https://android-developers.googleblog.com/2026/06/android-developer-verification.html)). Pergunta ao Davi aberta desde 27/11.
 - Calendário: IARC 11/12 (Davi); 1★ Play c27bc698 (08/12) sai da janela da API ~15/12; pagamento do comerciante no Play 24/12; Apple descritores 12/01/2027 (lembrar 29/12); trader 01/02/2027.
 - Pendências do Léo: OK nos rascunhos 1★ Play e 3★ iOS de 08/12; confirmar quem respondeu o 3★ iOS de 28/11; versão em produção iOS e Android. apps.apple.com e developer.apple.com seguem bloqueados no WebFetch hoje.
+
+## Atualização 14/12 (r1)
+- Iniciativa "Loja sem promessa quebrada" 2ª rodada. Achados: resposta de 28/11 ("corrigido nas versões mais novas") está no ar no iOS (ultimas.json, coleta 12/12); guia.md:36 e rascunho do 1★ Play c27bc698 citavam trimestral/semestral que o app não vende (só mensal e anual desde a 1.0.7). Trocados, aguardam OK do Léo. Barra: iOS ao menos 4,6 na janela, 0 relato novo em 14 dias, 0 resposta nossa sem lastro. Mato em 24/12.
+- Novas: D-20261214-lojas-1 (Shelby, 2 sim/não ao Léo, P1 15/12 18h), D-20261214-lojas-2 (Ted, conferir rascunhos, 17/12). Entregue: D-20261211-produto-1.
+- Calendário: c27bc698 sai da janela do Play ~15/12; pagamento do comerciante no Play 24/12; Apple descritores 12/01/2027 (lembrar 29/12); trader 01/02/2027. Pendências do Léo: 2 textos, versões em produção, IARC/registro Android (Davi).
+- Cobrar: D-20261211-produto-2 (mercado), D-20261210-cria-5 (Stark), D-20261207-lojas-1 (Shelby). Res. 049 (queda de cargo) é dos sócios; meu caminho é entregar limpo e conferir em 24 h.

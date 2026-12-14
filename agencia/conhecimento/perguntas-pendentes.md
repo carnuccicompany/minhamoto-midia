@@ -52,3 +52,8 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - Léo: o agendador pode ler o carnucci-dados (resolução 2026-12-040, 6ª noite), ou o Arquivista grava `merito/resumo-pct.json` só com % (D-20261210-master-2)? Sim/não, recomendação sim.
 - Léo/Davi: qual versão está em produção no iOS e no Android hoje? Foi o Léo quem respondeu o 3★ do iOS de 28/11 ("corrigido nas versões mais novas")? (Stark, Bezos)
 - Léo: cola 5 anúncios antigos de corretor da Biblioteca da Meta (Greco, Cardone).
+
+## Aprovadas pelo Shelby, Conselho 14/12/2026
+- Léo: MinhaMoto fica pausado até a leitura da coorte de 20/12 e só religa no mínimo pelo gatilho em % de 3 portões (D-20261214-trafego-2)? Sim/não, recomendação sim.
+- Léo: o Arquivista grava todo dia um arquivo público só com % e faixa de amostra (048)? E escolher o Chrome certo do robô da UTMify (038)? Sim/não, recomendação sim (D-20261210-master-2).
+- Léo/Davi, loja: trocar a resposta do 3★ iOS de 28/11 ("corrigido") pelo texto de retirada? Usar o texto novo (plano anual) no 1★ do Play c27bc698? Qual versão está no ar no iOS e no Android, e o "All Renewals" da Apple está ligado? (D-20261214-lojas-1)

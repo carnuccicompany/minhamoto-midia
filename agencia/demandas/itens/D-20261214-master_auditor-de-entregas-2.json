@@ -1,0 +1,26 @@
+{
+  "id": "D-20261214-master_auditor-de-entregas-2",
+  "de": "master:auditor-de-entregas",
+  "para": "dados",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Fechar a causa do alcance 28d parado: conferir a coleta de 15/12 e, se repetir pela 5ª vez, comparar com 1 leitura da API",
+  "por_que": "Alcance 28d igual em 4 coletas (11 a 14/12) com coleta ok; a leitura de pago (quase todo o alcance é anúncio) e a decisão sobre religar o MinhaMoto dependem de saber se é congelamento da Meta ou dado real (agencia/demandas/entregas/D-20261214-dados-1.md). Precedente: 04 a 06/12 soltou sozinho em 07/12.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: valor_repetido de scripts/vigia_insights.py depois da coleta de 15/12 (mudou ou virou 5) e, se virou 5, 1 leitura de ig_alcance_28d pela API em modo só leitura (ou 'sem acesso + quem libera') comparada ao arquivo. Fecha com 'congelamento da Meta' ou 'dado real' e a prova. Sem R$, sem valor absoluto de métrica no repositório público; nenhum workflow alterado.",
+  "prioridade": "P2",
+  "prazo": "2026-12-16T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-14T19:55:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-14T19:55:00-03:00",
+      "quem": "master:auditor-de-entregas",
+      "o_que": "criou (D-20261214-dados-1)"
+    }
+  ],
+  "atualizada_em": "2026-12-14T19:55:00-03:00"
+}

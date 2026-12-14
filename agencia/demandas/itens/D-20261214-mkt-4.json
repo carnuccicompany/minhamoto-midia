@@ -1,0 +1,26 @@
+{
+ "id": "D-20261214-mkt-4",
+ "de": "mkt",
+ "para": "master",
+ "copia": [
+  "mkt"
+ ],
+ "titulo": "Provar no Bilhete de 15/12 que a 032 foi como UMA pergunta sim/não, com a linha do canal/bilhetes.md",
+ "por_que": "A 032 está sem resposta há 9 dias e é a única alavanca do Protocolo que depende só de um sim do Léo (ata de 14/12). Hoje canal/bilhetes.md termina em 10/12, então não há prova de que o Bilhete de 14/12 levou as decisões; sem o bilhete, a fusão da D-20261214-mkt-2 não destrava nada.",
+ "pronto_quando": "Linha de 15/12 em agencia/canal/bilhetes.md mostrando a 032 como uma pergunta sim/não com o pacote da D-20261210-mkt-1 (2 prints e rodapé dentro), ou o motivo concreto de não ter ido.",
+ "prioridade": "P2",
+ "prazo": "2026-12-15T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-14T22:30:00-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T22:30:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou (D-20261214-mercado-1)"
+  }
+ ],
+ "atualizada_em": "2026-12-14T22:30:00-03:00"
+}

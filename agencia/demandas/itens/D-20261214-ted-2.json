@@ -1,0 +1,26 @@
+{
+ "id": "D-20261214-ted-2",
+ "de": "lojas:respostas-as-avaliacoes",
+ "para": "produto",
+ "copia": [
+  "lojas"
+ ],
+ "titulo": "Dizer, pelo código da 1.0.7, o que o usuário vê quando a chamada ao servidor passa de 25 s (e se o getSession sai do 'carregando')",
+ "por_que": "Dois 3★ do iOS (28/11 e 08/12) relatam 'carregando sem parar'. A resposta pública hoje só pode pedir versão e aparelho: o prazo de 25 s (src/integrations/supabase/client.ts:33-60 na fix/codigo-amigo) é hipótese, e o D-20261210-lojas-1 deixou em aberto se tira o app do carregamento (src/lib/sessao.ts:41-49 sem prazo próprio). Sem isso não dá para trocar a resposta por uma frase verdadeira de correção.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-ted-2.md com: (a) o que acontece na tela quando a chamada é cancelada aos 25 s, com arquivo:linha; (b) se o getSession fica coberto; (c) uma frase de resposta pública que o código sustente, ou 'sem lastro'. Sem executar o app, dizer isso; nada é alterado.",
+ "prioridade": "P2",
+ "prazo": "2026-12-17T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-14T21:00:00-03:00",
+ "fio": "F-005",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T21:00:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "criou (conferência D-20261214-lojas-2)"
+  }
+ ],
+ "atualizada_em": "2026-12-14T21:00:00-03:00"
+}

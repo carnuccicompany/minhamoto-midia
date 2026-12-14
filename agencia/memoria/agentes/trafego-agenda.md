@@ -144,3 +144,10 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 ## Atualização 10/12/2026 (noite)
 - Entregues: D-20261210-master-1, -cria-2, -dados-1. Criadas: D-20261210-trafego-3 (Turing, P2 14/12) e -4 (Cria, P3 13/12).
 - Aposta: org-ig-* dá 1 pagante em 14 dias (hipótese do Turing). Pergunta pro Léo: colar o <template> do OneLink e trocar a bio (sim/não, recomendo sim).
+
+## Atualização 14/12/2026 (r1)
+- Criadas: D-20261214-trafego-1 (Turing, P1 15/12: Corretores 7 dias até 13/12 em múltiplo do CPA de equilíbrio), -2 (Shelby, P2 17/12: gatilho de religação), -3 (Stark, P3 21/12: compra com valor no Android).
+- Devo: D-20261209-professor-1 entregue; bloqueadas pelo acesso: D-20261207-trafego-1, D-20261203-trafego-1, D-20261210-trafego-1 (043). Me devem: Disney (trafego-4, 2 cobranças), Turing (trafego-2/-3 parciais).
+- Meta pessoal: 1ª leitura de custo por pagante em % do teto até 20/12 (coorte 06–13/12). Hoje: sem número.
+- Aposta: gatilho de religação (teste→pago >= 80% do benchmark ~32%, hipótese minha) antes de qualquer verba do MinhaMoto.
+- Perguntas pro Léo: MinhaMoto pausado até 20/12; Chrome da UTMify (038); Arquivista grava resumo-pct (048).

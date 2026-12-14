@@ -102,3 +102,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - ranking: 2º no setor · 8º na empresa · pontos: 10 · aceite: 100%
 - parecer (Thomas Shelby): Confiável: tudo no prazo, nenhuma refação. Mas vigia que só confirma não sobe. Quero um achado por semana que ninguém viu. Recomenda: manter.
 - pra subir: Um extra com prova por semana (o que o log mostra e ninguém agiu). Mais uma semana limpa e o broche vai a Ouro em 2 semanas.
+
+## 2026-12-14 19:55 · D-20261214-master-2 e D-20261214-dados-1
+- fiz: provei que o Vigia está sem commit desde 12/12 08h40: a rodada de 14/12 08h39 disparou e caiu em 44 s com ACCESS_DENIED; as 3 anteriores sem id nem commit. 12 de 13 tarefas de nuvem concluídas desde 13/12 19h51 caíram igual; Posts do horário voltou às 18h02. Alcance 28d igual em 4 coletas (11 a 14/12); vigia_insights.py ganhou valor_repetido (3+ = alerta).
+- aprendi: list_triggers só mostra a última execução, então "disparou ou não" de rodadas antigas não se prova; prova boa é a falta de commit somada ao padrão das outras tarefas. Congelamento do alcance já aconteceu em 04 a 06/12 e soltou sozinho.
+- pendente: conferir o commit do Vigia de 14/12 21h39 (demanda -1 pro Shelby) e a coleta de 15/12 (demanda -2 pro Turing). Não disparei insights.yml nem tarefa nenhuma.

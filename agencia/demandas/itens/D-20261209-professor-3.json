@@ -11,16 +11,27 @@
   "pronto_quando": "Radar de 15/12 com uma seção 'Corretores': (1) tabela de pelo menos 8 anúncios ativos no Brasil de infoproduto pra corretor com link/ID da Biblioteca, data de início, nº de versões, gancho literal, ângulo, formato e destino; (2) ficha de oferta (preço, bumps, garantia, promessa literal) de pelo menos 3 anunciantes; (3) 3 ângulos priorizados pro próximo lote de criativos dos Corretores, cada um dizendo se é saturado ou vazio e em que parte (G/B/C) entra; (4) seção Corretores do 04-concorrentes.md atualizada com os 5 primeiros anunciantes e link. Só indício, nunca 'vende X'; nada de dado pessoal de anunciante.",
   "prioridade": "P2",
   "prazo": "2026-12-15T18:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-09T09:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261209-professor-3.md",
+    "resumo": "Parcial: Biblioteca da Meta não abriu (permissão sem resposta), então 0 de 8 anúncios. 6 fichas de oferta da Hotmart (sem preço/garantia), 3 ângulos priorizados (perder comissão e mapa numa folha vazios; fechamento saturado) e 04-concorrentes atualizado."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-09T09:00:00-03:00",
       "quem": "professor",
       "o_que": "criou (treino do setor mercado, 09/12)"
+    },
+    {
+      "quando": "2026-12-14T22:30:00-03:00",
+      "quem": "mercado",
+      "o_que": "entrega parcial e bloqueada: itens 2, 3 e 4 feitos com páginas da Hotmart; item 1 (Biblioteca de Anúncios) não abriu; bloqueio do líder com pergunta sim/não"
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "pergunta": "Posso abrir a Biblioteca de Anúncios da Meta (Brasil, ativos) pelo agente pra varrer anúncios de infoproduto pra corretor? Sim/não (se não, mande 5 links ou prints).",
+  "atualizada_em": "2026-12-14T22:30:00-03:00"
 }

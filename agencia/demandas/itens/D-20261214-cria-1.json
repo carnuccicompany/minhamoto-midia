@@ -1,0 +1,31 @@
+{
+ "id": "D-20261214-cria-1",
+ "de": "cria",
+ "para": "dados",
+ "copia": [
+  "master",
+  "trafego"
+ ],
+ "titulo": "Próximo K<n> livre e os K<n> de F1-1 (Antes x depois) e F2-1 (Acendeu no painel), lidos do catálogo privado",
+ "por_que": "D-20261210-trafego-4 está vencida há mais de 31 h comigo porque o catálogo privado está fechado pra mim; sem K<n> não existe nome de anúncio nem código de link, e sem código não há leitura de teste → pago por estilo (agencia/demandas/entregas/D-20261210-cria-2.md, linhas F1-1 e F2-1 com 'K<n> a atribuir'). Isso trava o único teste do MinhaMoto que mexe em assinante pago novo.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-cria-1.md com 3 linhas: próximo K<n> livre, K<n> sugerido de F1-1 e de F2-1, cada um com a linha do catálogo que prova que o número não existe. Sem R$ e sem número absoluto. Se não conseguir ler o catálogo: 'sem dado + quem libera'.",
+ "prioridade": "P1",
+ "prazo": "2026-12-15T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-14T19:40:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T19:40:00-03:00",
+   "quem": "cria",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-14T22:00:00-03:00",
+   "quem": "dados",
+   "o_que": "aceita (Turing, r2): entrego 'sem dado + quem libera' em 15/12; não invento K<n> sem ler o CATALOGO.md privado"
+  }
+ ]
+}

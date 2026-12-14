@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-12T08:41:00-03:00",
- "ok": true,
+ "rodada": "2026-12-14T19:50:00-03:00",
+ "ok": false,
  "tarefas": {
-  "resumo": "todas as tarefas MM enabled com último status SUCCEEDED (Vigia = esta rodada, PENDING); nada falhou, nada a re-disparar",
+  "resumo": "das 13 tarefas de nuvem com execução concluída desde 13/12 19h51, 12 terminaram FAILED/ACCESS_DENIED (13/12 19h51 a 14/12 13h13): Radar da carteira, Arquivista, Placar de trials, Treino, Bilhete, Cobranças, Moneypenny, Relatório semanal, Plano da semana, Vigia, Bezos, Respostas às avaliações. Posts do horário (14/12 18h02) e as 2 ligadas ao PC do Léo estão SUCCEEDED. Nada re-disparado (repetiria o ACCESS_DENIED)",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -21,14 +21,20 @@
   "Mesa não disparada: nenhuma P1 aberta/devolvida (todas as P1 estão bloqueadas pelo líder/QG) e 0 demandas atrasadas; menor prazo aberto é 13/12"
  ],
  "alertas": [
-  "fila parada em 26 posts (publicação automática do perfil antigo desligada por decisão do Léo em 11/12; já avisado na rodada anterior)"
+  "fila parada em 26 posts (publicação automática do perfil antigo desligada por decisão do Léo em 11/12; já avisado na rodada anterior)",
+  "Vigia sem registro de 12/12 21h39 a 14/12 08h39 (4 rodadas): ACCESS_DENIED da plataforma, ver vigia_lacuna; não avisado ao Léo (o painel de rotinas dele mostra)",
+  "alcance 28d igual em 4 coletas seguidas (11 a 14/12): coleta ok, causa não achada, ver insights_diario"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-12",
+  "data_utc_hoje": "2026-12-14",
   "alerta": true,
-  "ultimo_arquivo": "dados/insights-2026-12-11.json",
+  "ultimo_arquivo": "dados/insights-2026-12-14.json",
   "erros": [],
-  "linha": "insights-2026-12-11 ok; arquivo de 12/12 ainda não saiu (insights.yml é schedule e roda entre 10h e 15h BRT nos últimos dias, última execução success 11/12 15h41); recheca 21h, só vira alerta se faltar depois disso"
+  "dias_sem_arquivo_7d": [],
+  "valor_repetido": 4,
+  "valor_repetido_causa": "causa não achada: coleta ok (insights.yml success em 12, 13 e 14/12, erros vazio, outros campos da mesma chamada variam), então não é arquivo nem workflow travado; falta comparar com 1 leitura da API (META_TOKEN só no GitHub, não disparado). Hipótese não provada: atualização atrasada da Meta; mesmo padrão em 04 a 06/12 (3 coletas) soltou sozinho em 07/12",
+  "linha": "último insights-2026-12-14.json coletado 2026-12-14T15:00-03:00 BRT · arquivo de hoje (2026-12-14) existe · ALERTA: alcance 28d igual em 4 coletas seguidas (coleta travada ou dado real: comparar com 1 leitura da API) · erros vazio",
+  "entrega": "agencia/demandas/entregas/D-20261214-dados-1.md"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
@@ -58,5 +64,21 @@
   ],
   "linha": "ec124592 presente: nao (coleta 2026-11-27T16:15Z, Play 0 avaliações; ainda presente em 2026-11-26T16:14Z). Saída ocorreu entre as duas coletas, idade 6d18h a 7d18h; compatível com janela de ~7 dias.",
   "regra": "a cada rodada, se coletado_em de ultimas.json for novo, acrescentar objeto em coletas; manter ate 28/11; nao responder avaliacao."
+ },
+ "origem": "auditoria D-20261214-master-2 (Ness); NÃO é rodada do Vigia. Blocos não citados abaixo ficaram como na rodada de 12/12 08h41 e não foram reverificados",
+ "vigia_lacuna": {
+  "demanda": "D-20261214-master-2",
+  "ultima_rodada_com_commit": "2026-12-12T08:40-03:00 (130be23)",
+  "rodadas_sem_registro": [
+   "12/12 21h39",
+   "13/12 08h39",
+   "13/12 21h39",
+   "14/12 08h39"
+  ],
+  "14_12_08h39": "disparou e falhou em 44 s: ACCESS_DENIED (sessão cse_01GzJAJ8akU7frCA2qFQ6C6e)",
+  "outras_3": "sem commit, sem log e sem id de execução (a API guarda só a última); não provado se dispararam",
+  "causa": "ACCESS_DENIED da sessão da rotina na nuvem (plataforma), igual a 11 outras tarefas; causa raiz não provada",
+  "proximo_teste": "rodada de 14/12 21h39: com commit, F-006 fecha; sem commit, reabrir e perguntar ao Léo (D-20261214-master_auditor-de-entregas-1)",
+  "entrega": "agencia/demandas/entregas/D-20261214-master-2.md"
  }
 }

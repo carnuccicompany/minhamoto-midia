@@ -104,3 +104,9 @@
 - Vencidas hoje, cobrança 1: D-20261203-mercado-3 e -5 (Friedman), -4 (Sun Tzu). Se Friedman não entregar até 11/12 12h, levo ao Shelby.
 - Prova de que errei: concorrente de corretor não anunciar em Meta (mapa vira de página, não de anúncio) ou o ângulo "perder comissão" já estar ocupado.
 - Pendente: Biblioteca de Anúncios e prints do MotorManage (Léo), leitura do carnucci-dados (6ª noite), professor-3 (15/12).
+
+## Atualização 14/12/2026 (rodada 1)
+- Iniciativa (mantida, método novo): **mapa de ângulos dos Corretores por páginas da Hotmart**. A busca web e o WebFetch abrem páginas da Hotmart (sem preço/garantia/bump); a Biblioteca da Meta segue fechada. Demandas: D-20261214-mercado-1 (Cardone, 3 ângulos e ganchos, P2 17/12) e -2 (Turing, % clique→checkout por ângulo, P2 17/12). D-20261210-mercado-1 (Sun Tzu) desbloqueada, vence 16/12 12h.
+- Assumi da Friedman (reserva): mercado-5 cancelada (Portugal atrás dos Corretores); mercado-3 movida pra 22/12.
+- Prova de que errei: anúncio de concorrente ocupando "perder comissão" ou "fechamento numa folha"; ou clique→checkout por ângulo não diferir.
+- Pendente: professor-3 vence 15/12 18h (minha); Sun Tzu produto-2 (NC 750X) vencida; Biblioteca da Meta, `carnucci-dados` e entrevistas de troca (Léo); radar 15/12.

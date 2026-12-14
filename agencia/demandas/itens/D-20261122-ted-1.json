@@ -10,7 +10,7 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261122-ted-1.md com total de avaliações e média do Google Play na fonte oficial (Play Console, se alguém tiver acesso, ou página pública) com data da captura; se não abrir, dizer qual fonte falhou e se precisa do Léo.",
  "prioridade": "P2",
  "prazo": "2026-11-25T21:00:00-03:00",
- "status": "bloqueada",
+ "status": "cancelada",
  "criada_em": "2026-11-22T23:59:00-03:00",
  "fio": null,
  "entrega": {
@@ -33,10 +33,14 @@
    "quando": "2026-11-23T19:45:00-03:00",
    "quem": "master",
    "o_que": "ronda do Shelby: campo pergunta_lider preenchido (estava vazio)"
+  },
+  {
+   "quando": "2026-12-14T21:45:00-03:00",
+   "quem": "master",
+   "o_que": "cancelada (ronda do Shelby 14/12): superada: a dúvida (média do Play com 3 ou 6 avaliações) é de 22/11; o Console traz 3,93 até 04/12 (lojas-r1 de 14/12). Média se lê no Console, não no ultimas.json."
   }
  ],
- "bloqueio": "lider",
  "pergunta": "Léo, você abre o Play Console (ou a página pública do app no Google Play) e me passa total de avaliações e média de estrelas de hoje? Sim/não.",
- "atualizada_em": "2026-11-23T19:45:00-03:00",
+ "atualizada_em": "2026-12-14T21:45:00-03:00",
  "pergunta_lider": "Léo: qual a nota e o total de avaliações que a página do app mostra hoje no Google Play? (resposta curta)"
 }

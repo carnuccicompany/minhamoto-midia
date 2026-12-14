@@ -164,3 +164,12 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - parecer (Thomas Shelby): Os Corretores pagam a casa e o diretor deles ainda não trouxe um número de venda. Entregou texto bom; conferência atrasada de novo. Recomenda: manter.
 - pets: ok: a Marnevali passou de olho (era fraco); a Fartuzzi parou de encarar.
 - pra subir: Clique → checkout dos Corretores lido em % assim que a página nova entrar, e conferência no mesmo dia.
+
+## 2026-12-14 (Conselho, rodada 1)
+- fiz: li ficha, estrutura enxuta, playbook, NUCLEO, memória, agenda, decisões até 14/12, CEREBRO, quadro, fios, boletim, metas, coordenador. Escrevi agencia/conselho/rodadas/2026-12-14/mkt-r1.md; criei D-20261214-mkt-1 (Bezos, chamados "não recebi") e -mkt-2 (Shelby, fundir demandas da página); marquei D-20261211-cria-1 bloqueada (catálogo privado).
+- aprendi: (1) Meta, 26/02/2026: ações contra anunciantes fraudulentos no BR e revisão de critérios de parceiros (https://about.fb.com/br/news/2026/02/meta-toma-medidas-legais-contra-anunciantes-fraudulentos-no-brasil/); sem regra nova pra infoproduto. (2) Quadro 14/12 19h24: 19 abertas, 10 atrasadas, 41 bloqueadas pro líder; 4 delas são a mesma página. (3) Léo 14/12 aprovou refação de carrosséis do MinhaMoto (não é meu). (4) carnucci-dados fechado (8ª noite): sem número.
+- recebi: nada novo de outros agentes (não li os r1).
+- pendente: sim/não do Léo (032, prints, rodapé); UTMify; entregas das 2 demandas.
+
+## Minha ambição (atualizada em 14/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: tirar o Léo de 4 perguntas soltas pra 1 sim/não e conferir tudo no dia.

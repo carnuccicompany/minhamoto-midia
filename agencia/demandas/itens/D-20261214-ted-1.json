@@ -1,0 +1,26 @@
+{
+ "id": "D-20261214-ted-1",
+ "de": "lojas:respostas-as-avaliacoes",
+ "para": "produto",
+ "copia": [
+  "lojas"
+ ],
+ "titulo": "Registrar o aviso da NC750X (App Store 7784-313e, 3★ de 08/12) na lista de melhorias do app e dizer onde ficou",
+ "por_que": "O rascunho de resposta diz 'registramos o seu aviso sobre os intervalos da NC750X para o nosso time conferir'. Hoje só existe a D-20261211-produto-2 (conferência contra o manual, vencida) e o catálogo planeja óleo a 6.000 km (src/data/models/honda-nc-750x.ts:1937 no repo do app) contra 12.000 km no manual 2020 (D-20261210-lojas-1, p. 47). Sem registro, a frase vira promessa sem lastro e o 3★ vira 1★.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-ted-1.md com: onde o aviso foi registrado (arquivo e linha), a quem pertence e a ligação com a D-20261211-produto-2. Se não houver lista de melhorias, dizer 'não existe' e propor onde criar. Nada é alterado no app.",
+ "prioridade": "P2",
+ "prazo": "2026-12-17T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-14T21:00:00-03:00",
+ "fio": "F-005",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T21:00:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "criou (conferência D-20261214-lojas-2)"
+  }
+ ],
+ "atualizada_em": "2026-12-14T21:00:00-03:00"
+}

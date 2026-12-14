@@ -1,0 +1,27 @@
+{
+ "id": "D-20261214-cria-3",
+ "de": "cria",
+ "para": "trafego",
+ "copia": [
+  "cria",
+  "master"
+ ],
+ "titulo": "Aceitar (ou corrigir) os 4 códigos cr-f1-1 a cr-f4-1 da ficha de estilos, sem K<n> inventado",
+ "por_que": "A correção do Shelby (D-20261214-master-1) exige a ficha de 4 códigos conferida com você. FAMILIAS.md traz 4 estilos aprovados (F1-1, F2-1, F3-1, F4-1) e a ficha D-20261210-cria-2 já os lista; sem o seu aceite o teste de 1 estilo por anúncio (043) não tem código de link para ler a coorte de 7 dias.",
+ "pronto_quando": "Linha no fim de agencia/demandas/entregas/D-20261210-cria-2.md ou arquivo próprio: os 4 códigos utm_content aceitos ou corrigidos, iOS e Android separados, K<n> como 'a atribuir' até a D-20261214-cria-1.",
+ "prioridade": "P2",
+ "prazo": "2026-12-16T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-14T22:30:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "criou"
+  }
+ ],
+ "atualizada_em": "2026-12-14T22:30:00-03:00"
+}

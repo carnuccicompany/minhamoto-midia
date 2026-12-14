@@ -119,3 +119,10 @@
 ## Atualização 2026-12-11
 - Bloqueadas pro Léo (sim/não): D-20261210-trafego-2 (3 prints/pergunta à UTMify) e -trafego-3 (8 cliques e 4 prints). Quando chegarem: preencher a tabela de janelas e marcar chega/não chega.
 - 13/12 dados-1 (Escobar) e 14/12 relatório (Hemingway) seguem.
+
+## Atualização 2026-12-14 (rodada 1 do Conselho)
+- Iniciativa nova: "Alcance parado" (alcance 28d igual em 4 coletas, 11 a 14/12). Causa até 17/12: coleta travada ou dado real. Precisa: auditor (dados-1) e Escobar (dados-2).
+- Criadas: D-20261214-dados-1 (auditor, P2 17/12 20h), -2 (Escobar, P2 17/12 20h).
+- Devo hoje na Mesa: D-20261210-cria-4 e D-20261207-mercado-3 (vencidas, entregar "sem dado + quem libera"). Cobrar: Hemingway relatório 14/12 (D-20261207-dados-2, cobrança 1).
+- 17/12: dados-2 e -3 de 10/12 (Reels, CTA); 18/12 ted-1 (ler).
+- Esperar: Léo (048 Arquivista, MinhaMoto pausado ou não, bio com código).

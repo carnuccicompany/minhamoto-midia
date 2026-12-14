@@ -1,0 +1,17 @@
+{
+  "id": "D-20261214-mkt-1",
+  "de": "mkt",
+  "para": "lojas",
+  "copia": ["master"],
+  "titulo": "Atendimento dos Corretores: chamados 'não recebi' da semana 07-13/12 contados e, em cada um, se a prova de entrega está guardada",
+  "por_que": "Regra 8 do NUCLEO (infoprodutos): atendimento é funil, e o Mercado Pago (onde cai o dinheiro dos Corretores) pode bloquear ou devolver em caso de contestação; a defesa é prova de entrega guardada e resposta em 1 dia útil (agencia/conhecimento/areas/infoprodutos/NOVIDADES.md, guia do Mercado Pago: https://www.mercadopago.com.br/blog/novas-regras-pix-contas-juridicas). Hoje não há nenhuma contagem de chamados no repositório; sem ela não sei se o reembolso é problema de produto ou de entrega, e reembolso come o lucro diário do Protocolo.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mkt-1.md com: (1) quantidade de chamados 'não recebi' de 07 a 13/12 (número de chamados, sem nome, sem e-mail, sem dado de cliente); (2) quantos foram respondidos em até 1 dia útil; (3) quantos têm registro de envio guardado (caminho provas-entrega/AAAA-MM/); (4) 'sem dado + quem libera' onde o Gmail ou a Kavoo não abrirem. Sem prometer devolução (parecer CDC do NUCLEO). Quem divide pelas vendas pra virar % é o Turing, não você.",
+  "prioridade": "P2",
+  "prazo": "2026-12-17T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-14T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [{"quando": "2026-12-14T20:00:00-03:00", "quem": "mkt", "o_que": "criou (Conselho 14/12)"}]
+}

@@ -26,7 +26,7 @@ Para: Thomas Shelby, Moneypenny, Eliot Ness (e Hamilton/Jurídico em reserva). R
 ## 3. Tributos 2027 (aula de 11/12) · decisão é do contador com o Léo
 - **01/01/2027:** CBS cheia, PIS/Cofins extintos. **01/03/2027:** NFS-e nova de conteúdo/plataforma digital.
 - Optante do Simples escolhe: **Simples puro** (tudo no DAS) ou **regime regular de IBS/CBS** (por fora, com crédito). Venda a consumidor final quase sempre fica melhor no puro.
-- **Cancelar a opção pelo regime regular do 1º semestre de 2027: até 20/12 (domingo) → último dia útil 18/12** [ESP; Receita OF*]. D-20261211-professor-3.
+- **Cancelar a opção pelo regime regular do 1º semestre de 2027: até 20/12 (domingo) → último dia útil 18/12** [Receita, oficial, aberto em 14/12: opção 01/09 a 30/10/2026; cancelamento 03/11 a 20/12/2026 (https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade). A janela de opção já fechou: só quem marcou precisa cancelar; a pergunta ao contador é se a opção foi marcada]. D-20261211-professor-3.
 - Fator R: folha ≥ 28% da receita → Anexo III (6% inicial) em vez do V (15,5%). Cada receita (Kavoo, lojas) no CNAE certo.
 - No Simples puro o tributo repassado pela Meta é custo cheio, sem crédito.
 

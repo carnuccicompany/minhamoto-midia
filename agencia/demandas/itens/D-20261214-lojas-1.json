@@ -1,0 +1,38 @@
+{
+ "id": "D-20261214-lojas-1",
+ "de": "lojas",
+ "para": "master",
+ "copia": [],
+ "titulo": "Levar ao Léo 2 sim/não até amanhã: OK no rascunho do 1★ do Play (sai da janela ~15/12) e retirada do 'corrigido' no 3★ iOS de 28/11",
+ "por_que": "1★ Play c27bc698 (08/12, 1.0.5) está sem resposta e sai da janela da API por volta de 15/12 (dados/avaliacoes/ultimas.json, coleta 12/12); depois só pelo Console. O 3★ iOS de 28/11 tem no ar 'foi corrigido nas versões mais novas' (mesma coleta) e o código não sustenta (D-20261210-lojas-1, item 3) com o sintoma repetido em 08/12. Nota: Play 3,93 e iOS ~4,3 contra meta 4,7+; resposta sem lastro vira 1★ e reembolso. Textos prontos em agencia/demandas/entregas/D-20261211-produto-1.md.",
+ "pronto_quando": "Pergunta registrada no Briefing/bilhete do Léo com os 2 textos e sim/não cada um, ou 'sem dado + quem libera' se o privado seguir fechado; recomendação SIM nos dois; nada publicado pela demanda.",
+ "prioridade": "P1",
+ "prazo": "2026-12-15T18:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-14T20:30:00-03:00",
+ "fio": "F-005",
+ "entrega": {
+  "arquivo": "agencia/conselho/rodadas/2026-12-14/master.md",
+  "resumo": "pergunta 3 da ata de 14/12; textos prontos em agencia/demandas/entregas/D-20261211-produto-1.md; conferi: a frase \"corrigido\" está mesmo no ar (ultimas.json, coleta 12/12) e o 3★ de 08/12 repete o sintoma"
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T20:30:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou (r1 do Conselho de 14/12)"
+  },
+  {
+   "quando": "2026-12-14T21:45:00-03:00",
+   "quem": "master",
+   "o_que": "entregue e bloqueada pro líder: conferi o achado do Bezos contra dados/avaliacoes/ultimas.json (resposta_atual do 3★ 74fd-7fc0 diz \"corrigido nas versões mais novas\"), contra respostas.json (o rascunho do robô para esse id é outro texto, então a frase foi publicada fora do robô) e contra o código (Stark, produto-r2: a 1.0.8 não mexe no travamento da edição). Vai no Bilhete de 15/12 9h"
+  }
+ ],
+ "bloqueio": {
+  "bloqueio": "lider",
+  "de_quem": "Léo",
+  "pergunta": "(a) Posso trocar a resposta do 3★ iOS de 28/11 (\"corrigido nas versões mais novas\") pelo texto de retirada? (b) Posso responder o 1★ do Play c27bc698 com o texto novo (plano anual, sem trimestral/semestral)? (c) Qual versão está no ar no iOS e no Android? Recomendo SIM e SIM."
+ },
+ "pergunta": "(a) Posso trocar a resposta do 3★ iOS de 28/11 (\"corrigido nas versões mais novas\") pelo texto de retirada? (b) Posso responder o 1★ do Play c27bc698 com o texto novo (plano anual, sem trimestral/semestral)? (c) Qual versão está no ar no iOS e no Android? Recomendo SIM e SIM.",
+ "atualizada_em": "2026-12-14T21:45:00-03:00"
+}

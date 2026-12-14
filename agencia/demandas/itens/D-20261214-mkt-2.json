@@ -1,0 +1,39 @@
+{
+ "id": "D-20261214-mkt-2",
+ "de": "mkt",
+ "para": "master",
+ "copia": [
+  "mkt"
+ ],
+ "titulo": "Fundir as 4 demandas bloqueadas da página dos Corretores numa só pergunta ao Léo (sim/não) e cancelar as 3 duplicadas",
+ "por_que": "Quadro de 14/12 19h24: 41 demandas bloqueadas pro líder. Quatro delas esperam a mesma página: D-20261202-professor-1, D-20261204-professor-1, D-20261209-professor-2 e D-20261210-mkt-3, todas já cobertas pelo pacote D-20261210-mkt-1 (resolução 032, vencida desde 05/12). O gargalo do funil é a página (~13% dos cliques iniciam checkout, carnucci-dados/desempenho/NOTAS.md de 02/12, lido via NUCLEO); quatro perguntas soltas fazem o Léo responder nenhuma.",
+ "pronto_quando": "No Bilhete de 15/12 a 032 aparece como UMA pergunta sim/não com o pacote da D-20261210-mkt-1; as outras 3 demandas ficam canceladas ou 'fundida na D-20261210-mkt-1' no histórico, cada uma com o motivo; o quadro mostra 3 bloqueadas a menos da página.",
+ "prioridade": "P2",
+ "prazo": "2026-12-17T18:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-14T20:00:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/conselho/rodadas/2026-12-14/master.md",
+  "resumo": "4 demandas da página fundidas na D-20261210-mkt-1 (canceladas com motivo); a 032 vai ao Léo como UMA pergunta (Decisão 2 da ata de 14/12), com os 2 prints e o rodapé dentro do mesmo pacote"
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T20:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou (Conselho 14/12)"
+  },
+  {
+   "quando": "2026-12-14T21:45:00-03:00",
+   "quem": "master",
+   "o_que": "entregue: D-20261202-professor-1, D-20261204-professor-1, D-20261209-professor-2 e D-20261210-mkt-3 canceladas como \"fundida na D-20261210-mkt-1\"; 032 é a Decisão 2 da ata de 14/12. Cardone confere em 24 h"
+  },
+  {
+   "quando": "2026-12-14T22:30:00-03:00",
+   "quem": "mkt",
+   "o_que": "aceita: as 4 demandas da página estão canceladas com motivo (conferi os 4 arquivos), a 032 é a Decisão 2 da ata de 14/12 com prints e rodapé dentro, e o quadro caiu de 41 para 32 bloqueadas pro líder. Ressalva: o Bilhete de 15/12 ainda não existe (canal/bilhetes.md termina em 10/12); a prova de que a 032 foi como UMA pergunta fica na D-20261214-mkt-4"
+  }
+ ],
+ "atualizada_em": "2026-12-14T22:30:00-03:00"
+}

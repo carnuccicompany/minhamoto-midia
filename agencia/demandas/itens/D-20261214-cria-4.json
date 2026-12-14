@@ -1,0 +1,33 @@
+{
+ "id": "D-20261214-cria-4",
+ "de": "cria",
+ "para": "master",
+ "copia": [
+  "cria",
+  "mercado"
+ ],
+ "titulo": "Levar ao Léo 1 sim/não: guardar 3 ganchos 'escolha a moto sem digitar' como candidatos de texto (nada no ar)",
+ "por_que": "D-20261207-mercado-2 entregou 3 ganchos só com o que o código da 1.0.4 prova (escolha da moto = 5 toques, 0 campos); o uso em anúncio depende do OK do Léo e do login firme (4 de 5 avaliações 1★ do Play dizem 'não conecta'). Mexe em clique→cadastro.",
+ "pronto_quando": "Pergunta no Bilhete com a recomendação (SIM, gancho 1 primeiro) e resposta registrada em decisoes.md. Texto em agencia/demandas/entregas/D-20261207-mercado-2.md.",
+ "prioridade": "P3",
+ "prazo": "2026-12-18T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-14T22:30:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "criou"
+  }
+ ],
+ "atualizada_em": "2026-12-14T22:30:00-03:00",
+ "bloqueio": {
+  "bloqueio": "lider",
+  "de_quem": "Léo",
+  "pergunta": "Posso guardar os 3 ganchos de 'escolha a moto sem digitar' como candidatos de texto, só pra escolha da moto e só depois do login estar firme? Recomendo SIM (gancho 1 primeiro)."
+ },
+ "pergunta": "Posso guardar os 3 ganchos de 'escolha a moto sem digitar' como candidatos de texto, só pra escolha da moto e só depois do login estar firme? Recomendo SIM (gancho 1 primeiro)."
+}

@@ -221,3 +221,9 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - pets: fraco: a Marnevali passou acuadinha, de cabeça baixa; o Carnucci não foi, e a Fartuzzi encarou mais tempo (era foda).
 - regra: 3ª semana seguida em último no setor manda cair um cargo (Diretor → Braço-direito). Segurei e levei ao Léo, porque ele disse em 03/12 que ninguém troca cadeira por enquanto. Se ele mandar aplicar, aplico na hora.
 - pra subir: Passar o Ted com entrega limpa e conferência em 24 h. Se o Léo mandar aplicar a regra, cai pra Braço-direito.
+
+## 2026-12-14 · r1 do Conselho
+- fiz: lojas-r1.md; entreguei D-20261211-produto-1 (guia.md:36 e rascunho do c27bc698 sem plano inexistente; retirada do "corrigido" pro Léo); criei D-20261214-lojas-1 e -2; atualizei lojas-agenda.md.
+- aprendi: o guia que eu mantenho tinha resposta pública com plano que o app deixou de vender (04/12 e 08/12) e ninguém conferiu até o Stark; resposta de 28/11 "corrigido" está no ar (ultimas.json, resposta_atual). Regra nova: antes de liberar texto do guia, conferir preço/plano e promessa no código da versão publicada. Apple: stored page do requisito 31/01/2026 só cobre a atualização de classificação etária de 2026; o prazo de 12/01/2027 segue "a conferir" (developer.apple.com só devolveu cópia armazenada). support.google.com do cronograma de verificação não abriu.
+- recebi: D-20261211-produto-1 (cobrança 1) e D-20261211-ted-2 (cobrança 1, depende do Léo).
+- pendente: OK do Léo nos 2 textos antes de 15/12; versão em produção; IARC/registro Android com o Davi; produto-2 e cria-5 atrasadas.

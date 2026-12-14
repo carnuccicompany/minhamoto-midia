@@ -146,3 +146,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - parecer (Thomas Shelby): Setor no topo do placar, carregado pelo Sun Tzu de novo. Conferências em dia e sem erro, mas a analista dele zerou. Recomenda: manter.
 - pets: foda: a Marnevali soltou fogo pro alto e o Carnucci deitou do lado dele (C$ 8, +15 XP); era ok.
 - pra subir: Passar o próprio subordinado: um fato de concorrente dos Corretores por semana com link aberto.
+
+## 2026-12-14 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-14/mercado-r1.md; criei D-20261214-mercado-1 (Cardone, 3 ângulos) e -2 (Turing, % por ângulo); desbloqueei a D-20261210-mercado-1; cancelei a D-20261203-mercado-5 e movi a -3 pra 22/12; atualizei a agenda.
+- aprendi: WebSearch e WebFetch abrem páginas da Hotmart (nome, promessa, às vezes nota), mas sem preço, garantia ou bump; uma veio de cópia de 03/10. car.blog.br 09/12 (Fenabrave até dia 8): CG 160 11.822, Biz 7.030, Pop 110i 6.896, NXR160 5.781. Detran-PR não cita moto.
+- pendente: professor-3 (15/12 18h); respostas do Léo (Biblioteca, carnucci-dados, entrevistas).

@@ -113,3 +113,10 @@
 - Fato novo do app: 1.0.7 = `d736d65b` (10/12); `61c136ad` (08/12) tirou o semestral e pôs prazo de 25 s nas chamadas (`client.ts:33-60`); trimestral saiu em `e9a45b8f` (04/12, 1.0.6). `sessao.ts` sem timeout (inalterado desde 17/11).
 - Pendências: Davi (versão liberada por loja; sim/não planos; OK de `sessao_pronta_ms` e `edicao_manutencao_resultado`); Lojas (guia.md:36); Mercado (NC750X); coorte de 05/12 em 12/12; Turing (produto-2, 13/12).
 - Pesquisa: manual Honda Brasil NC 750X 2020, tabela p. 47 (https://www.honda.com.br/pos-venda/sites/customer_service_motos/files/manuais/MP%20NC750X%20(2020)%20D2203-MAN-1234_WEB_0.pdf), lido por extração automática; manual 2022-2023 não abriu.
+
+## Rodada 14/12 (Conselho, r1)
+- Fato novo do app: origin/fix/codigo-amigo 48a3ca3a (14/12) = 1.0.8 (bcdc73f8). Abertura lê sessão guardada em 2,5 s (sessao-local.ts:15): ataca o H1 de D-20261130-lojas-2. `minhamoto-avisar-teste` ainda sem leitor (jornada.ts:109,118).
+- Iniciativa "Aviso do teste que cumpre o que a tela promete" mantida; "Dia 0 que não trava" em vigia (evento configuracao_concluida ainda não existe; professor-6 com o Jobs, atrasada).
+- Criadas: D-20261214-produto-1 (Jobs, P-004 v2, 17/12 18h), -2 (Lojas, "carregando" por versão, 21/12). D-20261210-cria-5 passou a bloqueada (pergunta ao Davi).
+- Pendências: Jobs (professor-6); Bezos (produto-1 de 11/12); Radar (produto-2 de 11/12); Turing (acesso ao dado); Léo (3 perguntas); coorte de 06 a 13/12 lê-se de 13 a 20/12.
+- Pesquisa: RevenueCat trial notifications (2 dias e 8 h antes; local falha com aparelho desligado; sem número).

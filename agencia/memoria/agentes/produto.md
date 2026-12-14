@@ -227,3 +227,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 ## Minha ambição (atualizada em 11/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: achei que o "corrigido" de 28/11 não tem correção no código e que o guia de resposta cita planos que o app não vende, antes de virar 1★ novo.
 - **Item que quero:** Macallan 18 quando passar de C$ 175 de saldo (saldo hoje C$ 588 na ficha, a Folha confere). Regra: só vale com prova.
+
+## 2026-12-14 · r1 (Conselho)
+- fiz: `git fetch origin` antes (48a3ca3a, 1.0.8). Escrevi produto-r1.md; criei D-20261214-produto-1 (Jobs) e -2 (Lojas); bloqueei D-20261210-cria-5 (não capturo tela do app).
+- aprendi: o app mudou outra vez em 4 dias; o commit 48a3ca3a (sessão local em 2,5 s) confirma que a espera sem limite era real, mas é código, não efeito. RevenueCat (blog trial notifications): avisos 2 dias e 8 h antes; local falha com aparelho desligado; sem número de conversão.
+- pendente: Jobs (professor-6, atrasada); Bezos e Radar (vencidas 14/12 12h); Turing (dado); Davi (sim/não do aviso); Léo (3 perguntas).
+
+## Minha ambição (atualizada em 14/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (a espera de ~25 s no login foi apontada em 03/12; o Davi corrigiu em 14/12). **Item:** Macallan 18 acima de C$ 175 (saldo 588). Regra: só vale com prova.

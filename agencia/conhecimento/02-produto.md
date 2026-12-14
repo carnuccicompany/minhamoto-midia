@@ -7,7 +7,7 @@ _Status: pré-preenchido pelo Claude em 23/11/2026; inclui também o produto dos
 ### MinhaMoto (app de assinatura)
 - App pra motociclista cuidar da moto: **plano de revisão por modelo e km**, histórico de manutenção, saúde da moto (em dia, atenção, vencido, acompanhamento, sem histórico), combustível e consumo, documentos, gastos, várias motos na garagem, notificações de marcos. (ficha do produto, `agencia/estudio/produtos/minhamoto.md`)
 - Lojas: App Store (id 6815447825) e Google Play (com.carnuccicompany.minhamoto). (Léo, 16/11)
-- Preço de vitrine: "por R$19,90" (preço público da loja); descontos no trimestral, semestral e anual. Nunca "vitalício" (oferta antiga). (Léo, 16/11)
+- Preço de vitrine: "por R$19,90" (preço público da loja); planos à venda no código desde a 1.0.7: só mensal (R$ 19,90) e anual (R$ 119,90); trimestral e semestral saíram da vitrine por decisão do Davi (04/12 e 08/12) e quem já assina continua (fonte: `demandas/entregas/D-20261211-professor-5.md`, corrigido pelo Shelby em 14/12; versão em produção a confirmar). Nunca "vitalício" (oferta antiga). (Léo, 16/11)
 - **TEM teste de 7 dias com cartão** (Léo, 30/11; o RevenueCat mostra testes desde 26/11). Fluxo: onboarding → cadastro da moto → paywall → cartão cadastrado inicia o teste → depois do teste vira pago. ~~"Não existe teste grátis" (Léo, 20/11)~~ superada. Medida do funil: instalação → teste iniciado → pago. **Comunicação ao público: "grátis", "teste" e "7 dias" só com OK do Léo** (pergunta aberta em D-20261130-trafego-2); até lá, nada disso em anúncio, loja, print, vídeo, roteiro ou resposta de avaliação.
 - Paywall não se mexe agora (preço, ordem dos planos); só volta a ser proposto com dado de funil. (Léo, 20/11)
 - Próxima build (semana de 23/11): estética nova + SDK do AppsFlyer. (Léo, 18/11)
@@ -25,6 +25,6 @@ _Status: pré-preenchido pelo Claude em 23/11/2026; inclui também o produto dos
 ## Perguntas pro Léo
 - [x] O que o app faz, em uma frase que um motoqueiro entende? → "Tudo da sua moto num lugar só" (Léo, 23/11).
 - [x] Quais as 5 funções que mais seguram o assinante? → Ainda sem dado; a aposta é plano de revisão, lembretes, histórico e documentos (Léo, 23/11). Turing confirma quando o RevenueCat/AppsFlyer tiverem uso por função.
-- [x] Planos e preços hoje? (teste grátis: NÃO existe, fato do Léo de 20/11/2026) (vitrine "por R$19,90", trimestral/semestral/anual com desconto)
+- [x] Planos e preços hoje? (~~teste grátis: NÃO existe, Léo 20/11~~ superado: há teste de 7 dias com cartão, Léo 30/11; vitrine "por R$19,90"; planos à venda: mensal e anual, ver linha de preço acima)
 - [x] O que vem nas próximas versões? → Depois da build desta semana (estética + AppsFlyer): foco máximo em VENDER (Léo, 23/11).
 - [x] Qual a maior reclamação do produto hoje? → Ainda não sabemos (pouca avaliação) (Léo, 23/11).

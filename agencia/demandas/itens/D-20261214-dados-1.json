@@ -1,0 +1,34 @@
+{
+  "id": "D-20261214-dados-1",
+  "de": "dados",
+  "para": "master:auditor-de-entregas",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Vigia de insights avisar valor repetido: alcance 28d igual em 4 coletas seguidas (11 a 14/12) e dizer se é coleta travada ou dado real",
+  "por_que": "dados/insights-2026-12-11 a 14.json trazem o mesmo alcance 28d (variação 0,0% em 12, 13 e 14/12, depois de -3,5% em 11/12); a janela de 28 dias anda todo dia e o valor não. Se a coleta ou a Meta travou, a leitura de pago (99,7% do alcance é anúncio) fica falsa e a decisão de religar ou pausar o MinhaMoto vira chute. Vigia atual (D-20261203-dados-3) só pega dia sem arquivo, não valor repetido.",
+  "pronto_quando": "status.json, bloco insights_diario, ganha o campo valor_repetido (nº de coletas seguidas com o mesmo alcance 28d) e alerta=true se for 3 ou mais; uma linha com a causa: valor igual ao da API na hora (comparar com 1 chamada oficial de leitura, só leitura) ou 'causa não achada'. Nenhum workflow alterado.",
+  "prioridade": "P2",
+  "prazo": "2026-12-17T20:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-14T19:40:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-dados-1.md",
+    "resumo": "Confirmado: o alcance 28d é o mesmo em 11, 12, 13 e 14/12 (4 coletas seguidas; variação 0,0% em 12, 13 e 14/12). vigia_insights.py e status.json insights_diario ganharam valor_repetido (hoje 4) e alerta=true com 3 ou mais. Causa não achada: coleta ok (workflow success, erros vazio, outros campos variam), falta 1 leitura da API para comparar; mesmo padrão de 04 a 06/12 soltou sozinho. Nenhum workflow alterado."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-14T19:40:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 14/12)"
+    },
+    {
+      "quando": "2026-12-14T19:55:00-03:00",
+      "quem": "master:auditor-de-entregas",
+      "o_que": "entregue: campo valor_repetido no vigia e no status.json, alerta=true, causa 'não achada' com o que falta provar"
+    }
+  ],
+  "atualizada_em": "2026-12-14T19:55:00-03:00"
+}

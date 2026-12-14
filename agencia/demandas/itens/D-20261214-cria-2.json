@@ -1,0 +1,41 @@
+{
+ "id": "D-20261214-cria-2",
+ "de": "cria",
+ "para": "master",
+ "copia": [
+  "cria",
+  "trafego"
+ ],
+ "titulo": "Levar ao Léo 1 sim/não de rastreio do orgânico: Reels das 18h com o mesmo CTA falado e link da bio com código (org-ig-bio)",
+ "por_que": "Os 7 Reels das 18h só provam venda com CTA igual e código no link (D-20261210-dados-3, \"precisa OK do Léo\"); sem isso a semana repete a de 07/12 (1,0% do alvo, metas.json). As outras duas perguntas da versão original saíram: (a) \"teste de estilos no gasto mínimo\" virou a 043 com gatilho (D-20261214-trafego-2); (b) \"3º estilo\" não existe mais como pergunta: F3-1 (10/12 23h37) e F4-1 (14/12 17h04) estão aprovados, são 4 estilos (FAMILIAS.md). Corrigido pelo Shelby na ronda de 14/12.",
+ "pronto_quando": "1 pergunta sim/não pro Léo no Bilhete (Reels 18h com CTA falado único + troca do link da bio do @minhamoto.app para o link com código org-ig-bio), com a recomendação e o custo zero; resposta registrada em decisoes.md.",
+ "prioridade": "P2",
+ "prazo": "2026-12-17T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-14T19:40:00-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/conselho/rodadas/2026-12-14/master.md",
+  "resumo": "versão enxuta da pergunta; as outras duas foram absorvidas (043/trafego-2) ou ficaram sem objeto (3º estilo já aprovado)"
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T19:40:00-03:00",
+   "quem": "cria",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-14T21:45:00-03:00",
+   "quem": "master",
+   "o_que": "corrigida na ronda de 14/12: o 3º estilo já está aprovado (F3-1 10/12, F4-1 14/12), a pergunta do teste de estilos junta na 043/trafego-2. Fica 1 sim/não, bloqueada pro líder, vai no Bilhete de 15/12 depois das 3 decisões"
+  }
+ ],
+ "bloqueio": {
+  "bloqueio": "lider",
+  "de_quem": "Léo",
+  "pergunta": "Os 7 Reels das 18h podem ir com o mesmo CTA falado e o link da bio do @minhamoto.app pode trocar para o link com código org-ig-bio? Recomendo SIM (custo zero; sem o código nenhum Reels prova pagante)."
+ },
+ "pergunta": "Os 7 Reels das 18h podem ir com o mesmo CTA falado e o link da bio do @minhamoto.app pode trocar para o link com código org-ig-bio? Recomendo SIM (custo zero; sem o código nenhum Reels prova pagante).",
+ "atualizada_em": "2026-12-14T21:45:00-03:00"
+}

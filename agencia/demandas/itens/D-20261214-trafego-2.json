@@ -1,0 +1,45 @@
+{
+ "id": "D-20261214-trafego-2",
+ "de": "trafego",
+ "para": "master",
+ "copia": [
+  "trafego"
+ ],
+ "titulo": "Aprovar com o Léo o gatilho de religação do MinhaMoto em % (3 portões) antes de qualquer verba nova",
+ "por_que": "MinhaMoto sem gasto na Meta desde 09/12 e a 043 (ligado x pausado) segue sem resposta (CEREBRO, linha MinhaMoto: tráfego). Gatilho escrito antes da leitura da coorte 06–13/12 (lida de 13 a 20/12) evita religar no escuro ou ficar parado sem critério; meta é assinante pago novo/semana (1,0% do alvo em 07–13/12, metas.json).",
+ "pronto_quando": "Pergunta sim/não pro Léo no Bilhete com a regra: religa no mínimo só se (1) teste→pago da coorte >= 80% do benchmark de mercado (hipótese minha, sem histórico), (2) Corretores no teto na UTMify, (3) checkout testado; resposta registrada em decisoes.md ou 043 fechada.",
+ "prioridade": "P2",
+ "prazo": "2026-12-17T20:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-14T19:40:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/conselho/rodadas/2026-12-14/master.md",
+  "resumo": "pergunta 1 dos diretores na ata de 14/12; absorve a 043, a pergunta 1 do Disney e a 2 do Turing"
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-14T19:40:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou (Conselho r1 14/12)"
+  },
+  {
+   "quando": "2026-12-14T21:45:00-03:00",
+   "quem": "master",
+   "o_que": "entregue e bloqueada pro líder: pergunta 1 da ata de 14/12; a 043 passa a ser \"pausado até 20/12 + gatilho\" (CEREBRO: gasto zero desde 09/12 já é o estado real)"
+  },
+  {
+   "quando": "2026-12-14T21:45:00-03:00",
+   "quem": "master",
+   "o_que": "unidades: o portão 1 do gatilho é CONVERSÃO teste → pago (80% de ~32% = ~26%, referência RevenueCat, hipótese sem histórico); a régua de 25,5% da D-20261210-cria-2 é CUSTO por pagante em % do teto. Números parecidos, grandezas diferentes: escrever a unidade em toda linha do gatilho e do placar"
+  }
+ ],
+ "bloqueio": {
+  "bloqueio": "lider",
+  "de_quem": "Léo",
+  "pergunta": "O MinhaMoto fica pausado até a leitura da coorte de 20/12 e só religa no mínimo pelo gatilho em % (3 portões)? Recomendo SIM."
+ },
+ "pergunta": "O MinhaMoto fica pausado até a leitura da coorte de 20/12 e só religa no mínimo pelo gatilho em % (3 portões)? Recomendo SIM.",
+ "atualizada_em": "2026-12-14T21:45:00-03:00"
+}
