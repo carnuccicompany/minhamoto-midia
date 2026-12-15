@@ -298,4 +298,5 @@
 
 ### Quadro "Só Motoqueiro Raiz Sabe" (Léo, 15/12/2026)
 - O perfil é um programa com quadros fixos: Quiz, Ronco do Motor e Só Motoqueiro Raiz Sabe (cultura de motoqueiro de todas as tribos: quebrada, motoboy, estrada, motoclube, oficina).
+- Aprovado (Léo): isca de comentário "E na sua quebrada, como chama isso?" no fim de todo episódio; gíria regional gera briga nos comentários e os comentários viram pergunta do próximo episódio.
 - Níveis do final: ~~"Lenda do corredor" pro 5/5~~ (Léo: "tá uma merda"). Nome novo do nível máximo: a definir com o Léo.
