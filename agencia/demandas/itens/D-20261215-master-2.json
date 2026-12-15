@@ -1,0 +1,28 @@
+{
+ "id": "D-20261215-master-2",
+ "de": "master",
+ "para": "dados",
+ "copia": [
+  "trafego",
+  "produto",
+  "master"
+ ],
+ "titulo": "Régua do teste em %: coorte 06 a 13/12 por plataforma e por dia, com 'x de n' (parcial 17/12, final 20/12)",
+ "por_que": "Plano da semana 14 a 20/12, prioridade 2. A coorte 06 a 13/12 está em 17% pagos, 26% sobre os cobrados e até ~48% com os marcados, exatamente no gatilho de 26% da resolução 043 (produto/caixa_minhamoto.json, 15/12 09h06). Sem a conversão por plataforma (iOS e Android) e por dia, a decisão de religar o MinhaMoto sai por palpite. A entrada de testes secou desde 08/12 (72% da coorte veio dos dias 06 e 07).",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-2.md, parcial até 17/12 12h e final até 20/12 20h: teste → pago em % por dia de coorte, por plataforma e total, sempre 'x de n' (nunca % sem n), o que ainda está marcado para converter e o que desligou a renovação, e a leitura do gatilho 043 (26%) em uma linha: passou, no limite ou não. Fonte: produto/caixa_minhamoto.json e RevenueCat (carnucci-dados). Sem acesso ao privado, não escrever 'sem dado': abrir D-20261215-master-2 como bloqueada com a pergunta pronta ao Léo.",
+ "prioridade": "P2",
+ "prazo": "2026-12-17T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-15T14:30:00-03:00",
+ "fio": "F-001",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-15T14:30:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano da semana 14 a 20/12, prioridade 2)"
+  }
+ ],
+ "atualizada_em": "2026-12-15T14:30:00-03:00"
+}

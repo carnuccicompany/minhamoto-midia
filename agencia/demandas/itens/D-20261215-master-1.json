@@ -1,0 +1,28 @@
+{
+ "id": "D-20261215-master-1",
+ "de": "master",
+ "para": "trafego",
+ "copia": [
+  "mkt",
+  "dados",
+  "master"
+ ],
+ "titulo": "Corretores, Fase 2: proposta de escala dos vencedores (LC8, C07, AP-1), K-2 e ponto de corte da C03, com freio escrito",
+ "por_que": "Plano da semana 14 a 20/12, prioridade 1. UTMify 08 a 14/12: custo por venda em 56% do teto, lucro positivo, 3 conjuntos com 5 vendas ou mais (regra 046) e custo entre 45% e 54% do teto. Lucro médio por dia ≈ 10% da meta de 4 dígitos (carnucci-dados/desempenho/NOTAS.md, 14/12; metas/PLANO-1000.md Fase 2). Sem proposta com freio, ninguém escala ou escala sem regra. Resolução 053 (escala) e 051 (K-2/C03) esperam o Léo.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-1.md com: (a) a lista de conjuntos que passam na regra 046 (5 vendas ou mais) com o custo por venda de cada um em % do teto; (b) passo de +20% de verba por dia por conjunto, durante 5 dias, e o freio: se o custo por venda passar de 70% do teto num dia, volta ao nível anterior; se passar 2 dias seguidos, pausa o passo; (c) K-2 aberto e C03 pausada no ponto de corte da 051; (d) o dia e a hora de cada leitura (UTMify, 'Hoje' só do dia). Só % no arquivo; R$ no privado (carnucci-dados/desempenho/NOTAS.md). Nada executa campanha: o Léo executa.",
+ "prioridade": "P1",
+ "prazo": "2026-12-16T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-15T14:30:00-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-15T14:30:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano da semana 14 a 20/12, prioridade 1)"
+  }
+ ],
+ "atualizada_em": "2026-12-15T14:30:00-03:00"
+}

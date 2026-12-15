@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-14T19:47-03:00",
+ "atualizado": "2026-12-15T16:45-03:00",
  "resumo": {
-  "abertas": 27,
+  "abertas": 28,
   "atrasadas": 5,
-  "entregues": 7,
+  "entregues": 10,
   "aceitas": 155,
   "bloqueadas_lider": 34
  },
@@ -13,7 +13,8 @@
    "de": "dados",
    "para": "dados:relatorio-semanal",
    "copia": [
-    "dados"
+    "dados",
+    "master"
    ],
    "titulo": "Relatório de 14/12: bloco 'Régua do teste' (coorte teste → pago em %, por plataforma) e funil completo em % no topo",
    "por_que": "O relatório de 07/12 (dados/relatorios/2026-12-07.md) tem 0 de 6 etapas do funil e abre com mediana de alcance de post, que não vende: alcance 28d da conta dobrou (26.439 → 53.138) e 99,7% é anúncio; orgânico do MinhaMoto é 0,4% do alcance. A meta é assinante pago e a 1ª e a 2ª leitura de coorte saem em 09/12 e 13/12 (plano-semana-2026-12-07.md). Benchmark só de referência: RevenueCat 2026, teste → pago mediana 37,4% para teste de 5 a 9 dias (https://www.revenuecat.com/state-of-subscription-apps/).",
@@ -24,7 +25,7 @@
    "criada_em": "2026-12-07T20:00:00-03:00",
    "fio": null,
    "entrega": null,
-   "cobrancas": 1,
+   "cobrancas": 2,
    "historico": [
     {
      "quando": "2026-12-07T20:00:00-03:00",
@@ -40,47 +41,17 @@
      "quando": "2026-12-14T19:24-03:00",
      "quem": "mesa-de-demandas",
      "o_que": "cobrança 1: prazo vencido há 11 h; cobrado Ernest Hemingway"
+    },
+    {
+     "quando": "2026-12-15T16:45-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 32 h; cobrado Thomas Shelby"
     }
    ],
-   "atualizada_em": "2026-12-14T19:24-03:00",
+   "atualizada_em": "2026-12-15T16:45-03:00",
    "_atrasada": true,
    "_de_nome": "Alan Turing",
    "_para_nome": "Ernest Hemingway"
-  },
-  {
-   "id": "D-20261211-produto-2",
-   "de": "produto",
-   "para": "mercado:radar-de-concorrentes",
-   "copia": [
-    "produto",
-    "lojas"
-   ],
-   "titulo": "Conferir os intervalos de óleo e vela da NC 750X no app contra o manual Honda de cada faixa de ano",
-   "por_que": "O app planeja óleo a cada 6.000 km e vela a cada 12.000 km em todos os 8 perfis da NC 750X (honda-nc-750x.ts:1937-1939, d736d65b). O manual Honda Brasil NC 750X 2020, p. 47, diz óleo e filtro a cada 12.000 km (ou 1 ano), vela verificar a cada 24.000 e trocar a cada 48.000 km (https://www.honda.com.br/pos-venda/sites/customer_service_motos/files/manuais/MP%20NC750X%20(2020)%20D2203-MAN-1234_WEB_0.pdf). O 3★ iOS de 08/12 reclama que o plano não bate com o manual (D-20261210-lojas-1). Plano errado no catálogo gera 3★ e cancelamento justamente no recurso que o app vende.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-produto-2.md com tabela por faixa de ano (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026): óleo, filtro, vela, válvulas e freio em km e meses, com link e página do manual Honda de cada uma; coluna 'o que o app planeja' (honda-nc-750x.ts); e veredito por linha: bate / não bate. Se não achar o PDF oficial de alguma faixa, escrever 'sem fonte' (não inventar). Nada é alterado no app.",
-   "prioridade": "P2",
-   "prazo": "2026-12-14T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-11T18:30:00-03:00",
-   "fio": "F-005",
-   "entrega": null,
-   "cobrancas": 1,
-   "historico": [
-    {
-     "quando": "2026-12-11T18:30:00-03:00",
-     "quem": "produto",
-     "o_que": "criou (entrega lojas-1 de 11/12)"
-    },
-    {
-     "quando": "2026-12-14T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Sun Tzu"
-    }
-   ],
-   "atualizada_em": "2026-12-14T19:24-03:00",
-   "_atrasada": true,
-   "_de_nome": "Tony Stark",
-   "_para_nome": "Sun Tzu"
   },
   {
    "id": "D-20261211-professor-6",
@@ -98,7 +69,7 @@
    "criada_em": "2026-12-11T12:00:00-03:00",
    "fio": "F-001",
    "entrega": null,
-   "cobrancas": 1,
+   "cobrancas": 2,
    "historico": [
     {
      "quando": "2026-12-11T12:00:00-03:00",
@@ -109,12 +80,51 @@
      "quando": "2026-12-14T19:24-03:00",
      "quem": "mesa-de-demandas",
      "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Steve Jobs"
+    },
+    {
+     "quando": "2026-12-15T16:45-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 28 h; cobrado Tony Stark"
     }
    ],
-   "atualizada_em": "2026-12-14T19:24-03:00",
+   "atualizada_em": "2026-12-15T16:45-03:00",
    "_atrasada": true,
    "_de_nome": "professor",
    "_para_nome": "Steve Jobs"
+  },
+  {
+   "id": "D-20261214-master_auditor-de-entregas-1",
+   "de": "master:auditor-de-entregas",
+   "para": "master",
+   "copia": [
+    "dados"
+   ],
+   "titulo": "Conferir se o Vigia de 14/12 21h39 comitou; se falhar de novo, reabrir o F-006 com pergunta sim/não pro Léo",
+   "por_que": "O Vigia está sem commit desde 12/12 08h40 (4 rodadas) por ACCESS_DENIED da plataforma (agencia/demandas/entregas/D-20261214-master-2.md). Sem o Vigia ninguém checa fila, slot e P1 parada, e a Mesa só dispara por ele; Posts do horário voltou às 18h02 de 14/12, então 21h39 é o teste.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: commit do Vigia de 14/12 21h39 existe (hash) ou não; se não, o status da tarefa em list_triggers (last_run e failure_reason) e uma pergunta sim/não pro Léo olhar o painel de execuções das rotinas, com 'bloqueio': 'lider'. Se sim, F-006 fechado em agencia/memoria/fios.md com a prova.",
+   "prioridade": "P2",
+   "prazo": "2026-12-15T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-14T19:55:00-03:00",
+   "fio": "F-006",
+   "entrega": null,
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-14T19:55:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "criou (D-20261214-master-2)"
+    },
+    {
+     "quando": "2026-12-15T16:45-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 4 h; cobrado Thomas Shelby"
+    }
+   ],
+   "atualizada_em": "2026-12-15T16:45-03:00",
+   "_atrasada": true,
+   "_de_nome": "Eliot Ness",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "de": "cria",
@@ -127,7 +137,7 @@
    "criada_em": "2026-12-10T23:30:00-03:00",
    "fio": null,
    "entrega": null,
-   "cobrancas": 1,
+   "cobrancas": 2,
    "historico": [
     {
      "quando": "2026-12-10T23:30:00-03:00",
@@ -138,6 +148,11 @@
      "quando": "2026-12-14T19:24-03:00",
      "quem": "mesa-de-demandas",
      "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-15T16:45-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 28 h; cobrado Alan Turing"
     }
    ],
    "id": "D-20261210-cria-4",
@@ -147,7 +162,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-cria-4.md com uma linha por criativo: nome, primeira frase (só texto), no ar sim/não e o índice do grupo em % (sem R$ nem número absoluto). Sem dado: escrever 'sem dado + quem libera'.",
    "prioridade": "P3",
    "prazo": "2026-12-14T12:00:00-03:00",
-   "atualizada_em": "2026-12-14T19:24-03:00",
+   "atualizada_em": "2026-12-15T16:45-03:00",
    "_atrasada": true,
    "_de_nome": "Walt Disney",
    "_para_nome": "Alan Turing"
@@ -260,6 +275,37 @@
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261215-master-1",
+   "de": "master",
+   "para": "trafego",
+   "copia": [
+    "mkt",
+    "dados",
+    "master"
+   ],
+   "titulo": "Corretores, Fase 2: proposta de escala dos vencedores (LC8, C07, AP-1), K-2 e ponto de corte da C03, com freio escrito",
+   "por_que": "Plano da semana 14 a 20/12, prioridade 1. UTMify 08 a 14/12: custo por venda em 56% do teto, lucro positivo, 3 conjuntos com 5 vendas ou mais (regra 046) e custo entre 45% e 54% do teto. Lucro médio por dia ≈ 10% da meta de 4 dígitos (carnucci-dados/desempenho/NOTAS.md, 14/12; metas/PLANO-1000.md Fase 2). Sem proposta com freio, ninguém escala ou escala sem regra. Resolução 053 (escala) e 051 (K-2/C03) esperam o Léo.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-1.md com: (a) a lista de conjuntos que passam na regra 046 (5 vendas ou mais) com o custo por venda de cada um em % do teto; (b) passo de +20% de verba por dia por conjunto, durante 5 dias, e o freio: se o custo por venda passar de 70% do teto num dia, volta ao nível anterior; se passar 2 dias seguidos, pausa o passo; (c) K-2 aberto e C03 pausada no ponto de corte da 051; (d) o dia e a hora de cada leitura (UTMify, 'Hoje' só do dia). Só % no arquivo; R$ no privado (carnucci-dados/desempenho/NOTAS.md). Nada executa campanha: o Léo executa.",
+   "prioridade": "P1",
+   "prazo": "2026-12-16T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-15T14:30:00-03:00",
+   "fio": "F-009",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-15T14:30:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 14 a 20/12, prioridade 1)"
+    }
+   ],
+   "atualizada_em": "2026-12-15T14:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261127-professor-2",
@@ -1054,35 +1100,6 @@
    "_para_nome": "Alan Turing"
   },
   {
-   "id": "D-20261214-master_auditor-de-entregas-1",
-   "de": "master:auditor-de-entregas",
-   "para": "master",
-   "copia": [
-    "dados"
-   ],
-   "titulo": "Conferir se o Vigia de 14/12 21h39 comitou; se falhar de novo, reabrir o F-006 com pergunta sim/não pro Léo",
-   "por_que": "O Vigia está sem commit desde 12/12 08h40 (4 rodadas) por ACCESS_DENIED da plataforma (agencia/demandas/entregas/D-20261214-master-2.md). Sem o Vigia ninguém checa fila, slot e P1 parada, e a Mesa só dispara por ele; Posts do horário voltou às 18h02 de 14/12, então 21h39 é o teste.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: commit do Vigia de 14/12 21h39 existe (hash) ou não; se não, o status da tarefa em list_triggers (last_run e failure_reason) e uma pergunta sim/não pro Léo olhar o painel de execuções das rotinas, com 'bloqueio': 'lider'. Se sim, F-006 fechado em agencia/memoria/fios.md com a prova.",
-   "prioridade": "P2",
-   "prazo": "2026-12-15T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-14T19:55:00-03:00",
-   "fio": "F-006",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-14T19:55:00-03:00",
-     "quem": "master:auditor-de-entregas",
-     "o_que": "criou (D-20261214-master-2)"
-    }
-   ],
-   "atualizada_em": "2026-12-14T19:55:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Eliot Ness",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
    "id": "D-20261214-mkt-4",
    "de": "mkt",
    "para": "master",
@@ -1168,6 +1185,67 @@
    "atualizada_em": "2026-12-14T19:55:00-03:00",
    "_atrasada": false,
    "_de_nome": "Eliot Ness",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261215-master-3",
+   "de": "master",
+   "para": "mkt",
+   "copia": [
+    "dados",
+    "master"
+   ],
+   "titulo": "Página dos Corretores: linha de base de clique → checkout antes de aplicar a 032, e 1 bump novo para testar o ticket",
+   "por_que": "Plano da semana 14 a 20/12, prioridade 3. O ticket líquido real dos Corretores está ~20% abaixo da premissa do Plano e o lucro por venda é pouco mais de um terço dele; só escala não chega ao piso (metas/PLANO-1000.md, alavanca 2: ticket). A 032 está vencida desde 05/12; sem a linha de base de clique → checkout (hoje ~13%), a 1ª leitura de 20/12 não prova nada.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-3.md até 16/12 18h com: (a) a linha de base de clique → checkout em % (7 dias fechados até 14/12, vinda do Turing) e o que será comparado em 20/12; (b) 1 bump novo com texto e preço proposto, check de promessa do Jurídico (sem 'de/por' sem prova nem contador que reinicia); (c) o pacote da 032 em uma lista do que muda na página, para o Léo aplicar de uma vez. Nada vai ao ar: o Léo aplica.",
+   "prioridade": "P2",
+   "prazo": "2026-12-16T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-15T14:30:00-03:00",
+   "fio": "F-009",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-15T14:30:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 14 a 20/12, prioridade 3)"
+    }
+   ],
+   "atualizada_em": "2026-12-15T14:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Grant Cardone"
+  },
+  {
+   "id": "D-20261215-master-2",
+   "de": "master",
+   "para": "dados",
+   "copia": [
+    "trafego",
+    "produto",
+    "master"
+   ],
+   "titulo": "Régua do teste em %: coorte 06 a 13/12 por plataforma e por dia, com 'x de n' (parcial 17/12, final 20/12)",
+   "por_que": "Plano da semana 14 a 20/12, prioridade 2. A coorte 06 a 13/12 está em 17% pagos, 26% sobre os cobrados e até ~48% com os marcados, exatamente no gatilho de 26% da resolução 043 (produto/caixa_minhamoto.json, 15/12 09h06). Sem a conversão por plataforma (iOS e Android) e por dia, a decisão de religar o MinhaMoto sai por palpite. A entrada de testes secou desde 08/12 (72% da coorte veio dos dias 06 e 07).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-2.md, parcial até 17/12 12h e final até 20/12 20h: teste → pago em % por dia de coorte, por plataforma e total, sempre 'x de n' (nunca % sem n), o que ainda está marcado para converter e o que desligou a renovação, e a leitura do gatilho 043 (26%) em uma linha: passou, no limite ou não. Fonte: produto/caixa_minhamoto.json e RevenueCat (carnucci-dados). Sem acesso ao privado, não escrever 'sem dado': abrir D-20261215-master-2 como bloqueada com a pergunta pronta ao Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-17T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-15T14:30:00-03:00",
+   "fio": "F-001",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-15T14:30:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 14 a 20/12, prioridade 2)"
+    }
+   ],
+   "atualizada_em": "2026-12-15T14:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
    "_para_nome": "Alan Turing"
   },
   {
@@ -1377,52 +1455,6 @@
    "_para_nome": "Pablo Escobar"
   },
   {
-   "id": "D-20261210-mercado-1",
-   "de": "mercado",
-   "para": "mercado:radar-de-concorrentes",
-   "copia": [
-    "mercado",
-    "mkt",
-    "master"
-   ],
-   "titulo": "8 fichas de oferta de infoproduto pra corretor, por páginas públicas de venda (sem esperar a Biblioteca da Meta)",
-   "por_que": "Corretores pagam as contas (decisoes.md 07/12) e o 04-concorrentes.md diz 'ainda não mapeados'. A Biblioteca de Anúncios não abre pra agente (D-20261122-cria-3 bloqueada desde 29/11; permissão sem resposta em 10/12). A D-20261209-professor-3 pede a varredura da Biblioteca; esta é o caminho que roda hoje. Pista: a página Hotmart 'Corretor Expert em Vendas' abriu de cópia de 18/10, sem preço e com 3 avaliações (hotmart.com/pt-br/marketplace/produtos/curso-corretor-bem-pago/L37175160I). Meta do Cardone: clique → checkout 13% → 20% (fio F-009).",
-   "pronto_quando": "Radar de 15/12 (seção 'Corretores') ou arquivo em entregas/ com 8 fichas, cada uma com: link da página aberta, data da página (ou 'cópia de <data>'), preço (ou 'não consta'), promessa literal entre aspas, garantia, bumps, nº de avaliações. Fecha com 3 ângulos que ninguém ocupa, em 'indício' e nunca 'vende X'. O que não abrir vai escrito 'não abriu' com o link.",
-   "prioridade": "P3",
-   "prazo": "2026-12-16T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-10T20:00:00-03:00",
-   "fio": "F-009",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261210-mercado-1.md",
-    "resumo": "Parcial: 1 de 8 fichas (Hotmart Corretor Expert, sem preco/garantia/bump, 3 avaliacoes); 7 fichas e os 3 angulos nao feitos por falta de acesso."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-10T20:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou (Conselho 10/12)"
-    },
-    {
-     "quando": "2026-12-10T20:30:00-03:00",
-     "quem": "mercado:radar-de-concorrentes",
-     "o_que": "entrega parcial e bloqueada: Parcial: 1 de 8 fichas (Hotmart Corretor Expert, sem preco/garantia/bump, 3 avaliacoes); 7 fichas e os 3 angulos nao feitos por falta de acesso."
-    },
-    {
-     "quando": "2026-12-14T21:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "desbloqueada: em 14/12 a busca web e o WebFetch abriram páginas públicas da Hotmart (sem preço/garantia). Sun Tzu parte destas: guia-essencial-para-negocios-imobiliarios-seguros/T103414996T, vendas-imobiliarias-do-zero-ao-primeiro-impulsionamento/Q98600948V (cópia de 03/10), documentacao-do-imovel/X76922443T, mais 5 da mesma busca; o que não mostrar preço vai 'não consta'. Prazo mantido 16/12 12h."
-    }
-   ],
-   "atualizada_em": "2026-12-10T20:30:00-03:00",
-   "bloqueio": null,
-   "pergunta": "Posso liberar a leitura de paginas publicas de venda (Hotmart, Kiwify, Eduzz etc.) pro Sun Tzu? Sim/nao.",
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Sun Tzu"
-  },
-  {
    "id": "D-20261211-cria-2",
    "de": "cria",
    "para": "master",
@@ -1575,36 +1607,6 @@
    "_para_nome": "Alan Turing"
   },
   {
-   "id": "D-20261214-produto-2",
-   "de": "produto",
-   "para": "lojas",
-   "copia": [
-    "lojas",
-    "produto",
-    "master"
-   ],
-   "titulo": "Avaliações de 1 a 3★ com 'carregando/travado/não abre': contar por versão do app, antes e depois da 1.0.8",
-   "por_que": "O commit 48a3ca3a (14/12) limita a 2,5 s a espera da sessão que antes ia a ~25 s (sessao-local.ts:15); as reclamações 'carrega sem parar' do iOS (28/11 e 08/12) são n=2 sem versão. Sem contagem por versão não dá pra saber se a mudança funcionou, e abertura lenta no dia 0 derruba teste iniciado (RevenueCat 25/03/2026: 89,4% dos testes começam no dia 0, https://www.revenuecat.com/blog/engineering/android-paywall-gap).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-produto-2.md com tabela por loja e por versao_app (1.0.4 a 1.0.8): total de avaliações e quantas citam carregando/travado/não abre, só contagem e %, sem texto de cliente; linha de corte escrita (a partir de qual data a 1.0.8 está liberada, ou 'sem dado + Léo/Davi'); nada é respondido ou publicado.",
-   "prioridade": "P3",
-   "prazo": "2026-12-21T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-14T20:00:00-03:00",
-   "fio": "F-005",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-14T20:00:00-03:00",
-     "quem": "produto",
-     "o_que": "criou (r1 do Conselho 14/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Tony Stark",
-   "_para_nome": "Jeff Bezos"
-  },
-  {
    "id": "D-20261214-trafego-3",
    "de": "trafego",
    "para": "produto",
@@ -1631,6 +1633,34 @@
    ],
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261215-mercado_radar-de-concorrentes-1",
+   "de": "mercado:radar-de-concorrentes",
+   "para": "produto",
+   "copia": [
+    "mercado"
+   ],
+   "titulo": "Confirmar se a TVS Apache RTR 160 4V está no catálogo e se Raider 125 e NTorq 125 cobrem as versões vendidas em 2027",
+   "por_que": "A TVS terá venda direta no Brasil a partir de janeiro de 2027 (Motor em Ação, 14/11/2026: https://www.motoremacao.com.br/noticia/mottu-e-tvs-apresentam-quatro-modelos-com-aluguel-a-partir-de-r-610-por-mes-e-opcao-de-compra). Não achei arquivo da Apache RTR 160 em src/data/models (commit 70341381). Quem compra e não acha a moto não assina.",
+   "pronto_quando": "Resposta em agencia/demandas/entregas/ com sim/não por modelo (NTorq 125, Raider 125, Apache RTR 160 4V, Apache RTR 200 4V), arquivo do catálogo e, se faltar, proposta pro Davi. Nada é alterado no app.",
+   "prioridade": "P3",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-15T09:55:00-03:00",
+   "fio": "F-005",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-15T09:55:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "criou (radar de 15/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Sun Tzu",
    "_para_nome": "Tony Stark"
   },
   {
@@ -11370,6 +11400,50 @@
    "_para_nome": "Jeff Bezos"
   },
   {
+   "id": "D-20261211-produto-2",
+   "de": "produto",
+   "para": "mercado:radar-de-concorrentes",
+   "copia": [
+    "produto",
+    "lojas"
+   ],
+   "titulo": "Conferir os intervalos de óleo e vela da NC 750X no app contra o manual Honda de cada faixa de ano",
+   "por_que": "O app planeja óleo a cada 6.000 km e vela a cada 12.000 km em todos os 8 perfis da NC 750X (honda-nc-750x.ts:1937-1939, d736d65b). O manual Honda Brasil NC 750X 2020, p. 47, diz óleo e filtro a cada 12.000 km (ou 1 ano), vela verificar a cada 24.000 e trocar a cada 48.000 km (https://www.honda.com.br/pos-venda/sites/customer_service_motos/files/manuais/MP%20NC750X%20(2020)%20D2203-MAN-1234_WEB_0.pdf). O 3★ iOS de 08/12 reclama que o plano não bate com o manual (D-20261210-lojas-1). Plano errado no catálogo gera 3★ e cancelamento justamente no recurso que o app vende.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-produto-2.md com tabela por faixa de ano (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026): óleo, filtro, vela, válvulas e freio em km e meses, com link e página do manual Honda de cada uma; coluna 'o que o app planeja' (honda-nc-750x.ts); e veredito por linha: bate / não bate. Se não achar o PDF oficial de alguma faixa, escrever 'sem fonte' (não inventar). Nada é alterado no app.",
+   "prioridade": "P2",
+   "prazo": "2026-12-14T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-11T18:30:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261211-produto-2.md",
+    "resumo": "Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-11T18:30:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (entrega lojas-1 de 11/12)"
+    },
+    {
+     "quando": "2026-12-14T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Sun Tzu"
+    },
+    {
+     "quando": "2026-12-15T09:55:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entregou: Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
+    }
+   ],
+   "atualizada_em": "2026-12-15T09:55:00-03:00",
+   "bloqueio": null,
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Sun Tzu"
+  },
+  {
    "id": "D-20261211-professor-1",
    "de": "professor",
    "para": "cria",
@@ -14111,6 +14185,56 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "id": "D-20261210-mercado-1",
+   "de": "mercado",
+   "para": "mercado:radar-de-concorrentes",
+   "copia": [
+    "mercado",
+    "mkt",
+    "master"
+   ],
+   "titulo": "8 fichas de oferta de infoproduto pra corretor, por páginas públicas de venda (sem esperar a Biblioteca da Meta)",
+   "por_que": "Corretores pagam as contas (decisoes.md 07/12) e o 04-concorrentes.md diz 'ainda não mapeados'. A Biblioteca de Anúncios não abre pra agente (D-20261122-cria-3 bloqueada desde 29/11; permissão sem resposta em 10/12). A D-20261209-professor-3 pede a varredura da Biblioteca; esta é o caminho que roda hoje. Pista: a página Hotmart 'Corretor Expert em Vendas' abriu de cópia de 18/10, sem preço e com 3 avaliações (hotmart.com/pt-br/marketplace/produtos/curso-corretor-bem-pago/L37175160I). Meta do Cardone: clique → checkout 13% → 20% (fio F-009).",
+   "pronto_quando": "Radar de 15/12 (seção 'Corretores') ou arquivo em entregas/ com 8 fichas, cada uma com: link da página aberta, data da página (ou 'cópia de <data>'), preço (ou 'não consta'), promessa literal entre aspas, garantia, bumps, nº de avaliações. Fecha com 3 ângulos que ninguém ocupa, em 'indício' e nunca 'vende X'. O que não abrir vai escrito 'não abriu' com o link.",
+   "prioridade": "P3",
+   "prazo": "2026-12-16T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-10T20:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-mercado-1.md",
+    "resumo": "11 fichas lidas (10 novas em 15/12), 6 com preço e garantia de 7 dias; 3 ângulos em indício. Nota de avaliações quase nunca aparece."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-10T20:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (Conselho 10/12)"
+    },
+    {
+     "quando": "2026-12-10T20:30:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entrega parcial e bloqueada: Parcial: 1 de 8 fichas (Hotmart Corretor Expert, sem preco/garantia/bump, 3 avaliacoes); 7 fichas e os 3 angulos nao feitos por falta de acesso."
+    },
+    {
+     "quando": "2026-12-14T21:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "desbloqueada: em 14/12 a busca web e o WebFetch abriram páginas públicas da Hotmart (sem preço/garantia). Sun Tzu parte destas: guia-essencial-para-negocios-imobiliarios-seguros/T103414996T, vendas-imobiliarias-do-zero-ao-primeiro-impulsionamento/Q98600948V (cópia de 03/10), documentacao-do-imovel/X76922443T, mais 5 da mesma busca; o que não mostrar preço vai 'não consta'. Prazo mantido 16/12 12h."
+    },
+    {
+     "quando": "2026-12-15T09:55:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entregou: 11 fichas lidas (10 novas em 15/12), 6 com preço e garantia de 7 dias; 3 ângulos em indício. Nota de avaliações quase nunca aparece."
+    }
+   ],
+   "atualizada_em": "2026-12-15T09:55:00-03:00",
+   "bloqueio": null,
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Sun Tzu"
+  },
+  {
    "id": "D-20261211-cria-1",
    "de": "cria",
    "para": "mkt",
@@ -14222,6 +14346,44 @@
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261214-produto-2",
+   "de": "produto",
+   "para": "lojas",
+   "copia": [
+    "lojas",
+    "produto",
+    "master"
+   ],
+   "titulo": "Avaliações de 1 a 3★ com 'carregando/travado/não abre': contar por versão do app, antes e depois da 1.0.8",
+   "por_que": "O commit 48a3ca3a (14/12) limita a 2,5 s a espera da sessão que antes ia a ~25 s (sessao-local.ts:15); as reclamações 'carrega sem parar' do iOS (28/11 e 08/12) são n=2 sem versão. Sem contagem por versão não dá pra saber se a mudança funcionou, e abertura lenta no dia 0 derruba teste iniciado (RevenueCat 25/03/2026: 89,4% dos testes começam no dia 0, https://www.revenuecat.com/blog/engineering/android-paywall-gap).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-produto-2.md com tabela por loja e por versao_app (1.0.4 a 1.0.8): total de avaliações e quantas citam carregando/travado/não abre, só contagem e %, sem texto de cliente; linha de corte escrita (a partir de qual data a 1.0.8 está liberada, ou 'sem dado + Léo/Davi'); nada é respondido ou publicado.",
+   "prioridade": "P3",
+   "prazo": "2026-12-21T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-14T20:00:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-produto-2.md",
+    "resumo": "Play 1.0.5: 1 avaliação 1–3★, 0 citam carregando. iOS: 2 de 2 citam, sem versão na API. iOS em produção 1.0.7; 1.0.8 sem dado + Léo/Davi. Histórico pequeno e coleta parada desde 12/12."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-14T20:00:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (r1 do Conselho 14/12)"
+    },
+    {
+     "quando": "2026-12-14T22:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "entregue (relatório semanal)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Jeff Bezos"
   }
  ]
 }

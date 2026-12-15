@@ -14,7 +14,7 @@
  "criada_em": "2026-12-11T12:00:00-03:00",
  "fio": "F-001",
  "entrega": null,
- "cobrancas": 1,
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-12-11T12:00:00-03:00",
@@ -25,7 +25,12 @@
    "quando": "2026-12-14T19:24-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Steve Jobs"
+  },
+  {
+   "quando": "2026-12-15T16:45-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 28 h; cobrado Tony Stark"
   }
  ],
- "atualizada_em": "2026-12-14T19:24-03:00"
+ "atualizada_em": "2026-12-15T16:45-03:00"
 }

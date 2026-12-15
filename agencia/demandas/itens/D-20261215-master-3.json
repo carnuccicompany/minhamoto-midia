@@ -1,0 +1,27 @@
+{
+ "id": "D-20261215-master-3",
+ "de": "master",
+ "para": "mkt",
+ "copia": [
+  "dados",
+  "master"
+ ],
+ "titulo": "Página dos Corretores: linha de base de clique → checkout antes de aplicar a 032, e 1 bump novo para testar o ticket",
+ "por_que": "Plano da semana 14 a 20/12, prioridade 3. O ticket líquido real dos Corretores está ~20% abaixo da premissa do Plano e o lucro por venda é pouco mais de um terço dele; só escala não chega ao piso (metas/PLANO-1000.md, alavanca 2: ticket). A 032 está vencida desde 05/12; sem a linha de base de clique → checkout (hoje ~13%), a 1ª leitura de 20/12 não prova nada.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-3.md até 16/12 18h com: (a) a linha de base de clique → checkout em % (7 dias fechados até 14/12, vinda do Turing) e o que será comparado em 20/12; (b) 1 bump novo com texto e preço proposto, check de promessa do Jurídico (sem 'de/por' sem prova nem contador que reinicia); (c) o pacote da 032 em uma lista do que muda na página, para o Léo aplicar de uma vez. Nada vai ao ar: o Léo aplica.",
+ "prioridade": "P2",
+ "prazo": "2026-12-16T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-15T14:30:00-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-15T14:30:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano da semana 14 a 20/12, prioridade 3)"
+  }
+ ],
+ "atualizada_em": "2026-12-15T14:30:00-03:00"
+}
