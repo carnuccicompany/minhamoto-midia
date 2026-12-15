@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-12T16:15:16.054243Z",
+ "coletado_em": "2026-12-15T16:14:50.705779Z",
  "status": {
   "google_play": "ok (1 avaliações)",
   "app_store": "ok (6 avaliações)"
@@ -7,12 +7,12 @@
  "avaliacoes": [
   {
    "loja": "google_play",
-   "id": "c27bc698-25a4-4295-adf8-0d1625d60f73",
+   "id": "7b68d472-a0bc-44bd-88a3-7cac4b854886",
    "nota": 1,
-   "texto": "Porque tudo tem que ter assinatura hoje em dia? na minha vez de ser adulto tem essa safadeza, colocar uns anúncios e quem não quiser ver assina. oxi",
-   "data": "2026-12-08T02:19:55Z",
-   "versao_app": "1.0.5",
-   "aparelho": "OP5EEDL1 (A5x)",
+   "texto": "Total o desprezo pelos compradores e usuários!!!! Comprei a versão web e vitalícia anunciada no Instagram. Agora não consigo acessar pela web e o app me cobra. Suporte não responde. Furada.",
+   "data": "2026-12-14T15:51:36Z",
+   "versao_app": "1.0.6",
+   "aparelho": "iron (Redmi Note 13 5G)",
    "respondida": false,
    "resposta_atual": null
   },
