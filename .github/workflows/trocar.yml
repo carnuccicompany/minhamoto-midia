@@ -1,0 +1,49 @@
+name: Trocar posts do perfil antigo
+
+# Léo (14/12/2026): no @minhamoto.app, postar as versões refeitas na ordem original,
+# 15 por dia (8h às 22h de Brasília), só Instagram. O Claude arquiva o antigo pelo Chrome do Léo.
+# Pausar: "pausado": true em fila/troca/estado.json.
+on:
+  schedule:
+    - cron: "13,43 0,1,11-23 * * *"
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "Só mostrar o próximo, sem publicar"
+        type: boolean
+        default: false
+      forcar:
+        description: "Publicar o próximo agora, fora do horário"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trocar
+  cancel-in-progress: false
+
+jobs:
+  trocar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar próximo da troca
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          REDES: ig
+          SIMULAR: ${{ inputs.simular && '1' || '0' }}
+          FORCAR: ${{ inputs.forcar && '1' || '0' }}
+        run: python scripts/trocar.py
+      - name: Salvar estado
+        if: always()
+        run: |
+          git config user.name "minhamoto-bot"
+          git config user.email "minhamoto-bot@users.noreply.github.com"
+          git add fila/troca/estado.json
+          git diff --cached --quiet || (git commit -m "Troca: publicado 1" && git pull --rebase -q && git push)

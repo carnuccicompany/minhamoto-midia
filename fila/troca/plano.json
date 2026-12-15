@@ -1,0 +1,1643 @@
+{
+ "_leia": "Troca do perfil antigo @minhamoto.app (Léo 14/12/2026): posta a versão refeita na ordem original, 15 por dia, só Instagram; depois o Claude arquiva o post antigo pelo Chrome do Léo. Itens sem 'antigo' são inéditos (entram no fim).",
+ "por_dia": 15,
+ "posts": [
+  {
+   "seq": 1,
+   "novo": "U001",
+   "cards": [
+    "fila/unicos/001.jpg"
+   ],
+   "legenda": "Registre seus abastecimentos no MinhaMoto e acompanhe consumo em km/L, gastos, médias do mês e histórico.\n\nEntenda quanto sua moto consome e quanto você gasta para rodar!",
+   "antigo": {
+    "ordem": 1,
+    "id": "18042708197637179",
+    "link": "https://www.instagram.com/p/De_6XPXqNbT/"
+   }
+  },
+  {
+   "seq": 2,
+   "novo": "U002",
+   "cards": [
+    "fila/unicos/002.jpg"
+   ],
+   "legenda": "Honda, Yamaha, Suzuki, Kawasaki, BMW, Harley-Davidson, Ducati, Triumph, Royal Enfield, KTM, Bajaj, Dafra, Avelloz, Haojue, Shineray, Zontes e TVS.\n\nEncontre sua moto pelo modelo, versão e ano e reúna manutenções, especificações, abastecimentos e documentos no MinhaMoto.",
+   "antigo": {
+    "ordem": 2,
+    "id": "18436686763194136",
+    "link": "https://www.instagram.com/p/De_9T3CK8n1/"
+   }
+  },
+  {
+   "seq": 3,
+   "novo": "U003",
+   "cards": [
+    "fila/unicos/003.jpg"
+   ],
+   "legenda": "Um cuidado esquecido pode virar um gasto maior!\n\nAcompanhe óleo, filtros, velas, freios e outras manutenções por tempo e quilometragem no MinhaMoto.",
+   "antigo": {
+    "ordem": 3,
+    "id": "18133292506780740",
+    "link": "https://www.instagram.com/p/De_9c12qKaY/"
+   }
+  },
+  {
+   "seq": 4,
+   "novo": "U004",
+   "cards": [
+    "fila/unicos/004.jpg"
+   ],
+   "legenda": "Motor, fluidos, pneus, freios, elétrica e muito mais!\n\nNo MinhaMoto, você consulta as especificações do seu modelo, versão e ano e conhece os detalhes da moto que pilota.",
+   "antigo": {
+    "ordem": 4,
+    "id": "18057993929568121",
+    "link": "https://www.instagram.com/p/De_9jkZKDfV/"
+   }
+  },
+  {
+   "seq": 5,
+   "novo": "U005",
+   "cards": [
+    "fila/unicos/005.jpg"
+   ],
+   "legenda": "Quando foi a última troca de óleo, vela ou filtro?\n\nRegistre as manutenções no MinhaMoto e consulte o histórico com as datas e quilometragens de cada cuidado.",
+   "antigo": {
+    "ordem": 5,
+    "id": "18125014579810248",
+    "link": "https://www.instagram.com/p/De_9qogqq2z/"
+   }
+  },
+  {
+   "seq": 6,
+   "novo": "U006",
+   "cards": [
+    "fila/unicos/006.jpg"
+   ],
+   "legenda": "Barulhos, vibrações e luzes no painel merecem atenção!\n\nNo MinhaMoto, entenda o que esses sinais podem indicar e consulte o que precisa ser verificado.",
+   "antigo": {
+    "ordem": 6,
+    "id": "18421622707156432",
+    "link": "https://www.instagram.com/p/De_9v8HK7fT/"
+   }
+  },
+  {
+   "seq": 7,
+   "novo": "U007",
+   "cards": [
+    "fila/unicos/007.jpg"
+   ],
+   "legenda": "Poucos quilômetros rodados não significam manutenção em dia...\n\nNo MinhaMoto, você acompanha as manutenções por tempo e quilometragem, considerando as últimas trocas registradas!",
+   "antigo": {
+    "ordem": 7,
+    "id": "18128294173845641",
+    "link": "https://www.instagram.com/p/De_913VKv9v/"
+   }
+  },
+  {
+   "seq": 8,
+   "novo": "U008",
+   "cards": [
+    "fila/unicos/008.jpg"
+   ],
+   "legenda": "CRLV, seguro, notas fiscais e comprovantes de IPVA também fazem parte da sua moto.\n\nGuarde seus documentos no MinhaMoto e tenha tudo organizado em um só lugar, à mão quando precisar!",
+   "antigo": {
+    "ordem": 8,
+    "id": "18353206765265436",
+    "link": "https://www.instagram.com/p/De_975VKM4Y/"
+   }
+  },
+  {
+   "seq": 9,
+   "novo": "U009",
+   "cards": [
+    "fila/unicos/009.jpg"
+   ],
+   "legenda": "No MinhaMoto, as especificações e orientações de manutenção vêm de documentos oficiais dos fabricantes, conforme modelo, versão e ano!\n\nInformação específica para a sua moto, sem aplicar a mesma média a modelos diferentes.",
+   "antigo": {
+    "ordem": 9,
+    "id": "17875640811636358",
+    "link": "https://www.instagram.com/p/DfABauyqm1q/"
+   }
+  },
+  {
+   "seq": 10,
+   "novo": "U010",
+   "cards": [
+    "fila/unicos/010.jpg"
+   ],
+   "legenda": "Planejar a viagem também é preparar a moto.\n\nPneus, freios, corrente, óleo e outros itens merecem atenção antes de pegar a estrada!\n\nNo MinhaMoto, você consulta as especificações do seu modelo, versão e ano, acompanha as manutenções por tempo e quilometragem e organiza o que precisa verificar antes de sair!",
+   "antigo": {
+    "ordem": 10,
+    "id": "18103145042039838",
+    "link": "https://www.instagram.com/p/DfADQG1Kmtg/"
+   }
+  },
+  {
+   "seq": 11,
+   "novo": "U011",
+   "cards": [
+    "fila/unicos/011.jpg"
+   ],
+   "legenda": "Marcas diferentes, a mesma paixão pela estrada.\n\nO rolê pode ser em grupo, mas cada moto tem suas próprias especificações e cuidados.\n\nNo MinhaMoto, você acompanha as informações e manutenções da sua moto conforme modelo, versão e ano.",
+   "antigo": {
+    "ordem": 11,
+    "id": "18378020482209440",
+    "link": "https://www.instagram.com/p/DfAFQqGqOXF/"
+   }
+  },
+  {
+   "seq": 12,
+   "novo": "U012",
+   "cards": [
+    "fila/unicos/012.jpg"
+   ],
+   "legenda": "Quando a moto é ferramenta de trabalho, o prejuízo vai além do conserto...\n\nÉ entrega que não sai, cliente que espera e dinheiro que deixa de entrar!\n\nNo MinhaMoto, você acompanha óleo, freios, corrente e outros cuidados por tempo e quilometragem, registra as manutenções e consulta as especificações do seu modelo, versão e ano.\n\nCuidar da moto também é cuidar da sua renda!",
+   "antigo": {
+    "ordem": 12,
+    "id": "18095967311166594",
+    "link": "https://www.instagram.com/p/DfAFu7_KY0e/"
+   }
+  },
+  {
+   "seq": 13,
+   "novo": "U013",
+   "cards": [
+    "fila/unicos/013.jpg"
+   ],
+   "legenda": "Motoclube é parceria dentro e fora da estrada!\n\nCuidar dos pneus, freios, corrente e outros itens também faz parte do respeito por quem roda ao seu lado.\n\nNo MinhaMoto, você consulta as especificações do seu modelo, versão e ano, acompanha as manutenções por tempo e quilometragem e mantém o histórico de cada cuidado organizado.",
+   "antigo": {
+    "ordem": 13,
+    "id": "17946576429357491",
+    "link": "https://www.instagram.com/p/DfAGgC1K1A2/"
+   }
+  },
+  {
+   "seq": 14,
+   "novo": "U014",
+   "cards": [
+    "fila/unicos/014.jpg"
+   ],
+   "legenda": "Elas escolhem a moto, comandam o guidão e decidem o caminho!\n\nNo MinhaMoto, especificações, manutenções, consumo e documentos ficam à mão para cuidar da própria moto com informação e autonomia.",
+   "antigo": {
+    "ordem": 14,
+    "id": "18402312964206565",
+    "link": "https://www.instagram.com/p/DfAHiYoqjc6/"
+   }
+  },
+  {
+   "seq": 15,
+   "novo": "U015",
+   "cards": [
+    "fila/unicos/015.jpg"
+   ],
+   "legenda": "Quem vai na garupa também conta com o seu cuidado!\n\nNo MinhaMoto, consulte as informações sobre pneus, freios, suspensão e capacidade de carga do seu modelo, versão e ano, além de acompanhar os prazos de manutenção.",
+   "antigo": {
+    "ordem": 15,
+    "id": "18648467542038113",
+    "link": "https://www.instagram.com/p/DfAJuRJqFy9/"
+   }
+  },
+  {
+   "seq": 16,
+   "novo": "U016",
+   "cards": [
+    "fila/unicos/016.jpg"
+   ],
+   "legenda": "Entre uma entrega e outra, sua moto também precisa de atenção!\n\nNo MinhaMoto, acompanhe o consumo e os gastos com combustível, organize as manutenções e mantenha os documentos à mão.\n\nMais controle para cuidar da moto que faz parte da sua renda.",
+   "antigo": {
+    "ordem": 16,
+    "id": "17951461287056300",
+    "link": "https://www.instagram.com/p/DfAKERTK_Lm/"
+   }
+  },
+  {
+   "seq": 17,
+   "novo": "U017",
+   "cards": [
+    "fila/unicos/017.jpg"
+   ],
+   "legenda": "Qual óleo usar? Quando trocar os filtros? Qual a pressão dos pneus?\n\nA primeira moto traz dúvidas que merecem respostas específicas!\n\nNo MinhaMoto, você consulta as informações do seu modelo, versão e ano, acompanha os prazos de manutenção e organiza documentos e abastecimentos desde o começo.",
+   "antigo": {
+    "ordem": 17,
+    "id": "18129677674748907",
+    "link": "https://www.instagram.com/p/DfAKl4MKGt5/"
+   }
+  },
+  {
+   "seq": 18,
+   "novo": "U018",
+   "cards": [
+    "fila/unicos/018.jpg"
+   ],
+   "legenda": "Uma para o dia a dia, outra para viajar, outra para o fim de semana.\n\nCada moto tem sua quilometragem, suas últimas trocas e seus próprios prazos.\n\nNa garagem do MinhaMoto, você mantém as informações, o histórico e as manutenções de cada uma organizados separadamente!",
+   "antigo": {
+    "ordem": 18,
+    "id": "17918024964265134",
+    "link": "https://www.instagram.com/p/DfAMDQVKQJI/"
+   }
+  },
+  {
+   "seq": 19,
+   "novo": "U019",
+   "cards": [
+    "fila/unicos/019.jpg"
+   ],
+   "legenda": "Aparência parecida não garante a mesma aplicação!\n\nNo MinhaMoto, consulte medidas de pneus, especificações de fluidos, capacidades e outras informações do seu modelo, versão e ano.\n\nConheça o que a sua moto precisa antes de comprar ou substituir um item!",
+   "antigo": {
+    "ordem": 19,
+    "id": "18114675568850108",
+    "link": "https://www.instagram.com/p/DfAM01HqL1g/"
+   }
+  },
+  {
+   "seq": 20,
+   "novo": "U020",
+   "cards": [
+    "fila/unicos/020.jpg"
+   ],
+   "legenda": "Quilometragem, últimas trocas e especificações deixam a conversa na oficina mais clara.\n\nNo MinhaMoto, você consulta as informações do seu modelo, versão e ano e mantém o histórico das manutenções organizado.\n\nChegue sabendo o que já foi feito e quais cuidados merecem atenção.",
+   "antigo": {
+    "ordem": 20,
+    "id": "17945340447090154",
+    "link": "https://www.instagram.com/p/DfANSFvq6CG/"
+   }
+  },
+  {
+   "seq": 21,
+   "novo": "U021",
+   "cards": [
+    "fila/unicos/021.jpg"
+   ],
+   "legenda": "Antes de chegar à oficina, organize o que precisa de atenção.\n\nNo MinhaMoto, você reúne numa lista os itens que precisam ser verificados ou substituídos, como filtros, freios, pneus e corrente.\n\nMais clareza para combinar a manutenção com o mecânico e acompanhar cada cuidado.",
+   "antigo": {
+    "ordem": 21,
+    "id": "18147938446583366",
+    "link": "https://www.instagram.com/p/DfAN3rEKRj6/"
+   }
+  },
+  {
+   "seq": 22,
+   "novo": "U022",
+   "cards": [
+    "fila/unicos/022.jpg"
+   ],
+   "legenda": "Na hora de vender, o histórico também conta!\n\nDatas, quilometragens, manutenções e comprovantes ajudam a mostrar os cuidados que a moto recebeu.\n\nNo MinhaMoto, você mantém os registros e documentos organizados para apresentar o que foi feito ao próximo dono.",
+   "antigo": {
+    "ordem": 22,
+    "id": "18223390105339708",
+    "link": "https://www.instagram.com/p/DfAOubkK0Y-/"
+   }
+  },
+  {
+   "seq": 23,
+   "novo": "U023",
+   "cards": [
+    "fila/unicos/023.jpg"
+   ],
+   "legenda": "Quanto você roda também entra no planejamento da manutenção!\n\nNo MinhaMoto, sua média de uso diário, semanal ou mensal ajuda a estimar quando os próximos cuidados por quilometragem vão chegar.\n\nVocê também acompanha os prazos por tempo, para se organizar mesmo quando a moto roda pouco!",
+   "antigo": {
+    "ordem": 23,
+    "id": "17895053682614009",
+    "link": "https://www.instagram.com/p/DfAXoAlKOLW/"
+   }
+  },
+  {
+   "seq": 24,
+   "novo": "U024",
+   "cards": [
+    "fila/unicos/024.jpg"
+   ],
+   "legenda": "Preço por litro é só parte da conta!\n\nNo MinhaMoto, registre seus abastecimentos e acompanhe consumo em km/L, gastos e médias do mês.\n\nCompare o histórico da sua moto para entender quanto ela está rendendo na sua rotina!",
+   "antigo": {
+    "ordem": 24,
+    "id": "18395419048164082",
+    "link": "https://www.instagram.com/p/DfAYzWkqYqr/"
+   }
+  },
+  {
+   "seq": 25,
+   "novo": "U025",
+   "cards": [
+    "fila/unicos/025.jpg"
+   ],
+   "legenda": "Trabalho, estudo, compras e o caminho de volta para casa.\n\nCuidar da moto também é cuidar da sua rotina.\n\nNo MinhaMoto, acompanhe manutenções e abastecimentos, consulte especificações e mantenha os documentos organizados em um só lugar.",
+   "antigo": {
+    "ordem": 25,
+    "id": "18106457297250187",
+    "link": "https://www.instagram.com/p/DfAZefdqB2i/"
+   }
+  },
+  {
+   "seq": 26,
+   "novo": "U026",
+   "cards": [
+    "fila/unicos/026.jpg"
+   ],
+   "legenda": "Depois do barro e da poeira, o cuidado continua.\n\nCorrente, pneus, freios, filtros e outros itens merecem atenção conforme o uso e as orientações do fabricante.\n\nNo MinhaMoto, consulte as informações do seu modelo, versão e ano, organize a lista de cuidados e registre as manutenções.",
+   "antigo": {
+    "ordem": 26,
+    "id": "18101165465075054",
+    "link": "https://www.instagram.com/p/DfAappXqGE0/"
+   }
+  },
+  {
+   "seq": 27,
+   "novo": "U027",
+   "cards": [
+    "fila/unicos/027.jpg"
+   ],
+   "legenda": "Cuidar da moto durante a semana ajuda a deixar o sábado para o que você gosta.\n\nNo MinhaMoto, acompanhe os prazos de manutenção, reúna os itens que precisam de atenção e confira o histórico do que já foi feito.\n\nMais organização para programar os cuidados e planejar o próximo rolê.",
+   "antigo": {
+    "ordem": 27,
+    "id": "18371701696215575",
+    "link": "https://www.instagram.com/p/DfAbf_GqdPs/"
+   }
+  },
+  {
+   "seq": 28,
+   "novo": "U029",
+   "cards": [
+    "fila/troca/img/U029.jpg"
+   ],
+   "legenda": "Pequenos componentes também merecem grandes cuidados!\n\nNo MinhaMoto, você consulta as especificações do seu modelo, versão e ano, acompanha os prazos de manutenção por tempo e quilometragem e mantém o histórico dos cuidados organizado.",
+   "antigo": {
+    "ordem": 29,
+    "id": "18099831422399061",
+    "link": "https://www.instagram.com/p/DfAedAuKtxd/"
+   }
+  },
+  {
+   "seq": 29,
+   "novo": "U030",
+   "cards": [
+    "fila/unicos/030.jpg"
+   ],
+   "legenda": "Cuidar da moto também é pensar em quem espera você voltar!\n\nNo MinhaMoto, acompanhe os prazos de manutenção, consulte as especificações do seu modelo, versão e ano e mantenha os cuidados com pneus, freios, corrente e outros itens organizados.",
+   "antigo": {
+    "ordem": 30,
+    "id": "18126520229488668",
+    "link": "https://www.instagram.com/p/DfAfUAbqm7g/"
+   }
+  },
+  {
+   "seq": 30,
+   "novo": "U031",
+   "cards": [
+    "fila/unicos/031.jpg"
+   ],
+   "legenda": "Últimas trocas, próximos cuidados, consumo e documentos. É muita coisa para guardar de cabeça...\n\nNo MinhaMoto, essas informações ficam organizadas em um só lugar. Você acompanha o que precisa de atenção e mantém o histórico à mão para seguir com mais tranquilidade!",
+   "antigo": {
+    "ordem": 31,
+    "id": "18132696464499578",
+    "link": "https://www.instagram.com/p/DfAfYofqCCL/"
+   }
+  },
+  {
+   "seq": 31,
+   "novo": "E04",
+   "cards": [
+    "fila/troca/img/E04/01.jpg",
+    "fila/troca/img/E04/02.jpg",
+    "fila/troca/img/E04/03.jpg",
+    "fila/troca/img/E04/04.jpg",
+    "fila/troca/img/E04/05.jpg"
+   ],
+   "legenda": "10W-30: você sabe o que esses números dizem?\n\nO W não é de “weight” e número maior não quer dizer óleo melhor. Arrasta pra entender o rótulo antes da próxima troca.\n\nSalva pra ter quando precisar.\n\nBaixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 33,
+    "id": "18418477537085879",
+    "link": "https://www.instagram.com/p/Df0A1DLGllw/"
+   }
+  },
+  {
+   "seq": 32,
+   "novo": "M01",
+   "cards": [
+    "fila/troca/img/M01/01.jpg",
+    "fila/troca/img/M01/02.jpg",
+    "fila/troca/img/M01/03.jpg",
+    "fila/troca/img/M01/04.jpg",
+    "fila/troca/img/M01/05.jpg",
+    "fila/troca/img/M01/06.jpg",
+    "fila/troca/img/M01/07.jpg"
+   ],
+   "legenda": "Tem Honda na garagem? Isso aqui é pra você.\n\nCG, Biz, PCX, XRE, CB 500F, Africa Twin: o MinhaMoto já tem o plano de manutenção do seu modelo, com cada cuidado por km e por tempo.\n\n📌 Salva pra não esquecer e manda pra quem tem Honda.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#honda #hondamotos #cg160 #biz125 #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 34,
+    "id": "18121076581989278",
+    "link": "https://www.instagram.com/p/Df0R1CEDGD0/"
+   }
+  },
+  {
+   "seq": 33,
+   "novo": "DV01",
+   "cards": [
+    "fila/troca/img/DV01/01.jpg",
+    "fila/troca/img/DV01/02.jpg",
+    "fila/troca/img/DV01/03.jpg",
+    "fila/troca/img/DV01/04.jpg",
+    "fila/troca/img/DV01/05.jpg",
+    "fila/troca/img/DV01/06.jpg",
+    "fila/troca/img/DV01/07.jpg",
+    "fila/troca/img/DV01/08.jpg"
+   ],
+   "legenda": "Sua moto tem um plano de revisão. Você sabe qual é o dela?\n\nCada modelo tem seus próprios intervalos de troca e inspeção. Cadastra modelo, versão e ano, informa o km e pronto: você vê o que vence agora e o que vem depois, sem caçar manual.\n\n📌 Salva pra não esquecer e manda pra quem acabou de comprar moto e nunca abriu o manual.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #planoderevisao #revisaodemoto #manualdamoto #minhamoto",
+   "antigo": {
+    "ordem": 36,
+    "id": "17953486095056558",
+    "link": "https://www.instagram.com/p/Df2NfaLFyYW/"
+   }
+  },
+  {
+   "seq": 34,
+   "novo": "S01",
+   "cards": [
+    "fila/troca/img/S01/01.jpg",
+    "fila/troca/img/S01/02.jpg",
+    "fila/troca/img/S01/03.jpg",
+    "fila/troca/img/S01/04.jpg",
+    "fila/troca/img/S01/05.jpg"
+   ],
+   "legenda": "Você compraria a sua moto de você?\n\nSe o comprador pedisse o histórico dela hoje, você teria o que mostrar? Arrasta e vê o que faz a moto valer mais.\n\n📌 Salva pra não esquecer e manda pra quem vai vender a moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 37,
+    "id": "18084644324357864",
+    "link": "https://www.instagram.com/p/Df2iETqEw8g/"
+   }
+  },
+  {
+   "seq": 35,
+   "novo": "E03",
+   "cards": [
+    "fila/troca/img/E03/01.jpg",
+    "fila/troca/img/E03/02.jpg",
+    "fila/troca/img/E03/03.jpg",
+    "fila/troca/img/E03/04.jpg"
+   ],
+   "legenda": "Filtro de ar e filtro de óleo NÃO são a mesma coisa.\n\nO nome é parecido, mas um protege o motor do que entra e o outro do que circula. Arraste pra entender por que os dois entram na revisão.\n\n📌 Salve pra não esquecer e mande pra quem confunde os dois.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 38,
+    "id": "18118471265019602",
+    "link": "https://www.instagram.com/p/Df22kw6Dfis/"
+   }
+  },
+  {
+   "seq": 36,
+   "novo": "DV16",
+   "cards": [
+    "fila/troca/img/DV16/01.jpg",
+    "fila/troca/img/DV16/02.jpg",
+    "fila/troca/img/DV16/03.jpg",
+    "fila/troca/img/DV16/04.jpg",
+    "fila/troca/img/DV16/05.jpg",
+    "fila/troca/img/DV16/06.jpg",
+    "fila/troca/img/DV16/07.jpg"
+   ],
+   "legenda": "Sua moto é seu ganha-pão. Moto parada na oficina é dinheiro perdido.\n\nInforme quanto você roda, veja a previsão dos próximos cuidados e registre abastecimentos e serviços com valor. Você antecipa a manutenção em vez de ser pego de surpresa.\n\n📌 Salve pra não esquecer e mande pra quem trabalha de moto o dia inteiro.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #motoboy #entregador #motofrete #minhamoto",
+   "antigo": {
+    "ordem": 40,
+    "id": "18101349905655095",
+    "link": "https://www.instagram.com/p/Df4yOsTl5R5/"
+   }
+  },
+  {
+   "seq": 37,
+   "novo": "J06",
+   "cards": [
+    "fila/troca/img/J06/01.jpg",
+    "fila/troca/img/J06/02.jpg",
+    "fila/troca/img/J06/03.jpg",
+    "fila/troca/img/J06/04.jpg",
+    "fila/troca/img/J06/05.jpg"
+   ],
+   "legenda": "Cadê a nota da última revisão?\n\nGaveta, porta-luva, foto perdida no celular… Arraste e veja como deixar revisões, serviços e documentos da moto num lugar só.\n\n📌 Salve pra não esquecer e mande pra quem perde nota de oficina.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 41,
+    "id": "17929166958431357",
+    "link": "https://www.instagram.com/p/Df5GxOuDZ61/"
+   }
+  },
+  {
+   "seq": 38,
+   "novo": "DV05",
+   "cards": [
+    "fila/troca/img/DV05/01.jpg",
+    "fila/troca/img/DV05/02.jpg",
+    "fila/troca/img/DV05/03.jpg",
+    "fila/troca/img/DV05/04.jpg",
+    "fila/troca/img/DV05/05.jpg",
+    "fila/troca/img/DV05/06.jpg",
+    "fila/troca/img/DV05/07.jpg",
+    "fila/troca/img/DV05/08.jpg"
+   ],
+   "legenda": "Quanto você gastou de gasolina esse mês? Chuta um número.\n\nAnote litros e valor a cada abastecida, marque quando o tanque ficou cheio e veja consumo médio e custo por km de verdade. Chute vira número.\n\n📌 Salve pra não esquecer e mande pra quem reclama do preço da gasolina todo dia.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #gasolina #consumodemoto #economiademoto #minhamoto",
+   "antigo": {
+    "ordem": 43,
+    "id": "18000363917832738",
+    "link": "https://www.instagram.com/p/Df5wDhCCZY3/"
+   }
+  },
+  {
+   "seq": 39,
+   "novo": "M02",
+   "cards": [
+    "fila/troca/img/M02/01.jpg",
+    "fila/troca/img/M02/02.jpg",
+    "fila/troca/img/M02/03.jpg",
+    "fila/troca/img/M02/04.jpg",
+    "fila/troca/img/M02/05.jpg",
+    "fila/troca/img/M02/06.jpg",
+    "fila/troca/img/M02/07.jpg"
+   ],
+   "legenda": "Tem Yamaha na garagem? Salve esse.\n\nFazer, Factor, NMAX, Lander, MT-03: o MinhaMoto mostra os cuidados previstos pro seu modelo, por km e por tempo.\n\n📌 Salve pra não esquecer e mande pra quem tem Yamaha.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#yamaha #yamahamotos #fazer250 #nmax #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 44,
+    "id": "18092494376257117",
+    "link": "https://www.instagram.com/p/Df7XCY8jT-e/"
+   }
+  },
+  {
+   "seq": 40,
+   "novo": "M06",
+   "cards": [
+    "fila/troca/img/M06/01.jpg",
+    "fila/troca/img/M06/02.jpg",
+    "fila/troca/img/M06/03.jpg",
+    "fila/troca/img/M06/04.jpg",
+    "fila/troca/img/M06/05.jpg",
+    "fila/troca/img/M06/06.jpg",
+    "fila/troca/img/M06/07.jpg"
+   ],
+   "legenda": "Tem Kawasaki na garagem?\n\nDo manual do fabricante pra sua rotina: os cuidados do seu modelo organizados por km e por tempo, num app só.\n\n📌 Salve pra não esquecer e mande pra quem tem Kawasaki.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#kawasaki #kawasakininja #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 46,
+    "id": "18038334791903543",
+    "link": "https://www.instagram.com/p/Df8ALgajM5g/"
+   }
+  },
+  {
+   "seq": 41,
+   "novo": "DV11",
+   "cards": [
+    "fila/troca/img/DV11/01.jpg",
+    "fila/troca/img/DV11/02.jpg",
+    "fila/troca/img/DV11/03.jpg",
+    "fila/troca/img/DV11/04.jpg",
+    "fila/troca/img/DV11/05.jpg",
+    "fila/troca/img/DV11/06.jpg",
+    "fila/troca/img/DV11/07.jpg"
+   ],
+   "legenda": "Primeira moto? Esse é o carrossel que ninguém te mostrou na concessionária.\n\nCadastre sua moto, informe o km e veja o plano de revisão inteiro. Fez a primeira manutenção? Registre data e km e comece o histórico do jeito certo.\n\n📌 Salve pra não esquecer e mande pra quem acabou de tirar a primeira moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #primeiramoto #motonova #dicasparamotociclista #minhamoto",
+   "antigo": {
+    "ordem": 47,
+    "id": "18179808436446656",
+    "link": "https://www.instagram.com/p/Df8Uwcxlwhl/"
+   }
+  },
+  {
+   "seq": 42,
+   "novo": "S03",
+   "cards": [
+    "fila/troca/img/S03/01.jpg",
+    "fila/troca/img/S03/02.jpg",
+    "fila/troca/img/S03/03.jpg",
+    "fila/troca/img/S03/04.jpg",
+    "fila/troca/img/S03/05.jpg",
+    "fila/troca/img/S03/06.jpg"
+   ],
+   "legenda": "A revisão começa ANTES de você chegar na oficina.\n\n3 respostas que você leva e que mudam a conversa com o mecânico. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem vai levar a moto na revisão.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 49,
+    "id": "17957547801039713",
+    "link": "https://www.instagram.com/p/Df-QZqBErXP/"
+   }
+  },
+  {
+   "seq": 43,
+   "novo": "E05",
+   "cards": [
+    "fila/troca/img/E05/01.jpg",
+    "fila/troca/img/E05/02.jpg",
+    "fila/troca/img/E05/03.jpg",
+    "fila/troca/img/E05/04.jpg"
+   ],
+   "legenda": "Trocou só a corrente? Então trocou errado.\n\nCorrente, coroa e pinhão trabalham juntos e se desgastam juntos. Arraste pra entender o conjunto da relação.\n\n📌 Salve pra não esquecer e mande pra quem vai trocar a relação.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 50,
+    "id": "18125525026980280",
+    "link": "https://www.instagram.com/p/Df-k9CsiYdO/"
+   }
+  },
+  {
+   "seq": 44,
+   "novo": "DV08",
+   "cards": [
+    "fila/troca/img/DV08/01.jpg",
+    "fila/troca/img/DV08/02.jpg",
+    "fila/troca/img/DV08/03.jpg",
+    "fila/troca/img/DV08/04.jpg",
+    "fila/troca/img/DV08/05.jpg",
+    "fila/troca/img/DV08/06.jpg",
+    "fila/troca/img/DV08/07.jpg"
+   ],
+   "legenda": "Parou na blitz e cadê o documento da moto?\n\nGuarde cópias de CRLV, seguro e comprovantes direto na moto certa, em PDF ou foto. Quando precisar consultar, tá a dois toques. (Cópia organiza, mas o documento oficial continua obrigatório.)\n\n📌 Salve pra não esquecer e mande pra quem vive procurando documento da moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #documentosdamoto #crlv #licenciamento #minhamoto",
+   "antigo": {
+    "ordem": 51,
+    "id": "18063897887534168",
+    "link": "https://www.instagram.com/p/Df-5l3NCRXS/"
+   }
+  },
+  {
+   "seq": 45,
+   "novo": "M05",
+   "cards": [
+    "fila/troca/img/M05/01.jpg",
+    "fila/troca/img/M05/02.jpg",
+    "fila/troca/img/M05/03.jpg",
+    "fila/troca/img/M05/04.jpg",
+    "fila/troca/img/M05/05.jpg",
+    "fila/troca/img/M05/06.jpg",
+    "fila/troca/img/M05/07.jpg"
+   ],
+   "legenda": "Tem Suzuki na garagem?\n\nYes, Intruder, V-Strom, GSX: o plano de manutenção do seu modelo, com tudo que precisa por km e por tempo.\n\n📌 Salve pra não esquecer e mande pra quem tem Suzuki.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#suzuki #suzukimotos #vstrom #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 52,
+    "id": "18378881500241829",
+    "link": "https://www.instagram.com/p/DgAqHEKIF4f/"
+   }
+  },
+  {
+   "seq": 46,
+   "novo": "DV21",
+   "cards": [
+    "fila/troca/img/DV21/01.jpg",
+    "fila/troca/img/DV21/02.jpg",
+    "fila/troca/img/DV21/03.jpg",
+    "fila/troca/img/DV21/04.jpg",
+    "fila/troca/img/DV21/05.jpg",
+    "fila/troca/img/DV21/06.jpg",
+    "fila/troca/img/DV21/07.jpg",
+    "fila/troca/img/DV21/08.jpg"
+   ],
+   "legenda": "Verde, amarelo ou vermelho: em que cor tá a sua moto hoje?\n\nNa tela Saúde, verde é em dia, amarelo pede atenção, vermelho é ação necessária. Você abre o item e vê exatamente o motivo.\n\n📌 Salve pra não esquecer e mande pra quem nunca sabe se a moto tá precisando de algo.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #saudedamoto #manutencaopreventiva #revisaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 54,
+    "id": "18073348811786513",
+    "link": "https://www.instagram.com/p/DgBpqF2iQwu/"
+   }
+  },
+  {
+   "seq": 47,
+   "novo": "E08",
+   "cards": [
+    "fila/troca/img/E08/01.jpg",
+    "fila/troca/img/E08/02.jpg",
+    "fila/troca/img/E08/03.jpg",
+    "fila/troca/img/E08/04.jpg"
+   ],
+   "legenda": "Sua moto rodou pouco. O óleo não sabe disso.\n\nAlguns cuidados vencem pelo calendário, não pelo km. Arraste e entenda por que moto parada também precisa de revisão.\n\n📌 Salve pra não esquecer e mande pra quem quase não use a moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 55,
+    "id": "18168848740489894",
+    "link": "https://www.instagram.com/p/DgD31jbjNdW/"
+   }
+  },
+  {
+   "seq": 48,
+   "novo": "J03",
+   "cards": [
+    "fila/troca/img/J03/01.jpg",
+    "fila/troca/img/J03/02.jpg",
+    "fila/troca/img/J03/03.jpg",
+    "fila/troca/img/J03/04.jpg",
+    "fila/troca/img/J03/05.jpg",
+    "fila/troca/img/J03/06.jpg"
+   ],
+   "legenda": "Te pararam e pediram CRLV, CNH e nota. Você acha de primeira?\n\nArraste e veja como deixar os documentos da moto sempre à mão, no celular.\n\n📌 Salve pra não esquecer e mande pra quem vive procurando documento.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 56,
+    "id": "18095703194210064",
+    "link": "https://www.instagram.com/p/DgFqPPxDy45/"
+   }
+  },
+  {
+   "seq": 49,
+   "novo": "DV12",
+   "cards": [
+    "fila/troca/img/DV12/01.jpg",
+    "fila/troca/img/DV12/02.jpg",
+    "fila/troca/img/DV12/03.jpg",
+    "fila/troca/img/DV12/04.jpg",
+    "fila/troca/img/DV12/05.jpg",
+    "fila/troca/img/DV12/06.jpg",
+    "fila/troca/img/DV12/07.jpg",
+    "fila/troca/img/DV12/08.jpg"
+   ],
+   "legenda": "Comprou moto usada? O histórico dela começa hoje.\n\nVocê não sabe tudo o que o dono anterior fez, mas pode registrar o que consegue confirmar e anexar notas e comprovantes. A partir daqui, nada se perde.\n\n📌 Salve pra não esquecer e mande pra quem tá pensando em comprar moto usada.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #motousada #comprarmoto #historicodamoto #minhamoto",
+   "antigo": {
+    "ordem": 58,
+    "id": "18346178359261127",
+    "link": "https://www.instagram.com/p/DgGTXZslxAU/"
+   }
+  },
+  {
+   "seq": 50,
+   "novo": "S04",
+   "cards": [
+    "fila/troca/img/S04/01.jpg",
+    "fila/troca/img/S04/02.jpg",
+    "fila/troca/img/S04/03.jpg",
+    "fila/troca/img/S04/04.jpg",
+    "fila/troca/img/S04/05.jpg"
+   ],
+   "legenda": "\"Não lembro quando troquei.\" Normal. E agora?\n\nArraste pra ver por onde começar a organizar a manutenção a partir de hoje, mesmo sem histórico.\n\n📌 Salve pra não esquecer e mande pra quem nunca lembra quando trocou.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 59,
+    "id": "18427368103158093",
+    "link": "https://www.instagram.com/p/DgGn7RnCUWI/"
+   }
+  },
+  {
+   "seq": 51,
+   "novo": "E01",
+   "cards": [
+    "fila/troca/img/E01/01.jpg",
+    "fila/troca/img/E01/02.jpg",
+    "fila/troca/img/E01/03.jpg",
+    "fila/troca/img/E01/04.jpg"
+   ],
+   "legenda": "Nem toda revisão é troca de peça.\n\nInspecionar é conferir. Substituir é trocar. Entender a diferença muda como você lê o orçamento da oficina.\n\n📌 Salve pra não esquecer e mande pra quem acha que revisão é sempre troca.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 60,
+    "id": "18172284745468431",
+    "link": "https://www.instagram.com/p/DgIO9vFDEQQ/"
+   }
+  },
+  {
+   "seq": 52,
+   "novo": "DV10",
+   "cards": [
+    "fila/troca/img/DV10/01.jpg",
+    "fila/troca/img/DV10/02.jpg",
+    "fila/troca/img/DV10/03.jpg",
+    "fila/troca/img/DV10/04.jpg",
+    "fila/troca/img/DV10/05.jpg",
+    "fila/troca/img/DV10/06.jpg",
+    "fila/troca/img/DV10/07.jpg"
+   ],
+   "legenda": "Moto parada também precisa de manutenção. E é aí que muita gente se ferra.\n\nTem cuidado que vence por tempo, não por km. Registre a data da última manutenção e acompanhe o prazo de cada item, mesmo rodando pouco.\n\n📌 Salve pra não esquecer e mande pra quem deixa a moto parada a semana inteira.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #motoparada #manutencaoportempo #cuidadoscomamoto #minhamoto",
+   "antigo": {
+    "ordem": 62,
+    "id": "18229428766340438",
+    "link": "https://www.instagram.com/p/DgJMwOvjzxM/"
+   }
+  },
+  {
+   "seq": 53,
+   "novo": "M08",
+   "cards": [
+    "fila/troca/img/M08/01.jpg",
+    "fila/troca/img/M08/02.jpg",
+    "fila/troca/img/M08/03.jpg",
+    "fila/troca/img/M08/04.jpg",
+    "fila/troca/img/M08/05.jpg",
+    "fila/troca/img/M08/06.jpg",
+    "fila/troca/img/M08/07.jpg"
+   ],
+   "legenda": "Tem Royal Enfield na garagem?\n\nHimalayan, Hunter, Meteor, Classic: os cuidados do seu modelo organizados por km e por tempo.\n\n📌 Salve pra não esquecer e mande pra quem é fã de Royal Enfield.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#royalenfield #himalayan #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 63,
+    "id": "17905230537378774",
+    "link": "https://www.instagram.com/p/DgKzzejl1RJ/"
+   }
+  },
+  {
+   "seq": 54,
+   "novo": "DV19",
+   "cards": [
+    "fila/troca/img/DV19/01.jpg",
+    "fila/troca/img/DV19/02.jpg",
+    "fila/troca/img/DV19/03.jpg",
+    "fila/troca/img/DV19/04.jpg",
+    "fila/troca/img/DV19/05.jpg",
+    "fila/troca/img/DV19/06.jpg",
+    "fila/troca/img/DV19/07.jpg",
+    "fila/troca/img/DV19/08.jpg"
+   ],
+   "legenda": "Quanto sua moto te custou esse mês? Se você não sabe, provavelmente é mais do que imagina.\n\nAnote o valor de cada manutenção e de cada abastecida. No fim do mês, você vê o gasto de verdade e o custo por km. Aí dá pra cortar onde dói.\n\n📌 Salve pra não esquecer e mande pra quem acha que moto não dá gasto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #custodemoto #economia #financaspessoais #minhamoto",
+   "antigo": {
+    "ordem": 65,
+    "id": "18119567714033815",
+    "link": "https://www.instagram.com/p/DgLc-5wDbk7/"
+   }
+  },
+  {
+   "seq": 55,
+   "novo": "M03",
+   "cards": [
+    "fila/troca/img/M03/01.jpg",
+    "fila/troca/img/M03/02.jpg",
+    "fila/troca/img/M03/03.jpg",
+    "fila/troca/img/M03/04.jpg",
+    "fila/troca/img/M03/05.jpg",
+    "fila/troca/img/M03/06.jpg",
+    "fila/troca/img/M03/07.jpg"
+   ],
+   "legenda": "Tem BMW na garagem?\n\nG 310, F 850, R 1250 GS e mais: os cuidados do seu modelo por km e por tempo, sem procurar no manual.\n\n📌 Salve pra não esquecer e mande pra quem tem BMW.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#bmw #bmwmotorrad #gs #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 66,
+    "id": "18106532765361948",
+    "link": "https://www.instagram.com/p/DgLxkqejYCC/"
+   }
+  },
+  {
+   "seq": 56,
+   "novo": "J05",
+   "cards": [
+    "fila/troca/img/J05/01.jpg",
+    "fila/troca/img/J05/02.jpg",
+    "fila/troca/img/J05/03.jpg",
+    "fila/troca/img/J05/04.jpg",
+    "fila/troca/img/J05/05.jpg",
+    "fila/troca/img/J05/06.jpg"
+   ],
+   "legenda": "\"O que já fizeram nessa moto?\"\n\nNa hora de vender, \"acho que fiz\" derruba o preço. Arraste e veja o que muda com o histórico organizado.\n\n📌 Salve pra não esquecer e mande pra quem vai vender a moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 67,
+    "id": "18152856305672382",
+    "link": "https://www.instagram.com/p/DgNYkESjSX_/"
+   }
+  },
+  {
+   "seq": 57,
+   "novo": "DV09",
+   "cards": [
+    "fila/troca/img/DV09/01.jpg",
+    "fila/troca/img/DV09/02.jpg",
+    "fila/troca/img/DV09/03.jpg",
+    "fila/troca/img/DV09/04.jpg",
+    "fila/troca/img/DV09/05.jpg",
+    "fila/troca/img/DV09/06.jpg",
+    "fila/troca/img/DV09/07.jpg"
+   ],
+   "legenda": "Qual óleo sua moto usa? E a medida do pneu? Sem pesquisar no Google.\n\nViscosidade do óleo, capacidade, fluidos, medidas de pneu dianteiro e traseiro — tudo do seu modelo, reunido numa tela. Chega na loja já sabendo o que pedir.\n\n📌 Salve pra não esquecer e mande pra quem sempre pergunta pro vendedor qual óleo comprar.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #oleodemoto #pneudemoto #especificacoes #minhamoto",
+   "antigo": {
+    "ordem": 70,
+    "id": "17915502828563657",
+    "link": "https://www.instagram.com/p/DgP9cMyjjKo/"
+   }
+  },
+  {
+   "seq": 58,
+   "novo": "E06",
+   "cards": [
+    "fila/troca/img/E06/01.jpg",
+    "fila/troca/img/E06/02.jpg",
+    "fila/troca/img/E06/03.jpg",
+    "fila/troca/img/E06/04.jpg",
+    "fila/troca/img/E06/05.jpg"
+   ],
+   "legenda": "Folga das válvulas: o cuidado que quase ninguém lembra.\n\nUma medida pequena que faz parte do funcionamento do motor. Arraste pra entender por que ela precisa ser conferida.\n\n📌 Salve pra não esquecer e mande pra quem entende de motor.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 71,
+    "id": "17919547506544009",
+    "link": "https://www.instagram.com/p/DgQSA2IGAq9/"
+   }
+  },
+  {
+   "seq": 59,
+   "novo": "E07",
+   "cards": [
+    "fila/troca/img/E07/01.jpg",
+    "fila/troca/img/E07/02.jpg",
+    "fila/troca/img/E07/03.jpg",
+    "fila/troca/img/E07/04.jpg",
+    "fila/troca/img/E07/05.jpg"
+   ],
+   "legenda": "O manual da sua moto diz muito mais que \"quando revisar\".\n\nEle explica o que fazer em cada componente. Arraste e aprenda a ler o plano de manutenção.\n\n📌 Salve pra não esquecer e mande pra quem nunca abriu o manual.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 74,
+    "id": "18131693833848640",
+    "link": "https://www.instagram.com/p/DgSiPoQm2-v/"
+   }
+  },
+  {
+   "seq": 60,
+   "novo": "DV14",
+   "cards": [
+    "fila/troca/img/DV14/01.jpg",
+    "fila/troca/img/DV14/02.jpg",
+    "fila/troca/img/DV14/03.jpg",
+    "fila/troca/img/DV14/04.jpg",
+    "fila/troca/img/DV14/05.jpg",
+    "fila/troca/img/DV14/06.jpg",
+    "fila/troca/img/DV14/07.jpg",
+    "fila/troca/img/DV14/08.jpg"
+   ],
+   "legenda": "Antes de pegar estrada, confira isso aqui.\n\nAtualize o km, veja os próximos cuidados, confira as últimas manutenções e organize os documentos. E na viagem, registre os abastecimentos pra acompanhar o consumo.\n\n📌 Salve pra não esquecer e mande pra quem tá planejando viagem de moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #viagemdemoto #motoviagem #estrada #minhamoto",
+   "antigo": {
+    "ordem": 76,
+    "id": "17957739051282089",
+    "link": "https://www.instagram.com/p/DgTLht1jlRi/"
+   }
+  },
+  {
+   "seq": 61,
+   "novo": "S02",
+   "cards": [
+    "fila/troca/img/S02/01.jpg",
+    "fila/troca/img/S02/02.jpg",
+    "fila/troca/img/S02/03.jpg",
+    "fila/troca/img/S02/04.jpg"
+   ],
+   "legenda": "Sua moto roda pouco. O tempo, não.\n\nÓleo e outros itens vencem mesmo com a moto parada. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem deixa a moto parada.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 79,
+    "id": "18134160493877215",
+    "link": "https://www.instagram.com/p/DgVbnCQnKcZ/"
+   }
+  },
+  {
+   "seq": 62,
+   "novo": "DV02",
+   "cards": [
+    "fila/troca/img/DV02/01.jpg",
+    "fila/troca/img/DV02/02.jpg",
+    "fila/troca/img/DV02/03.jpg",
+    "fila/troca/img/DV02/04.jpg",
+    "fila/troca/img/DV02/05.jpg",
+    "fila/troca/img/DV02/06.jpg",
+    "fila/troca/img/DV02/07.jpg"
+   ],
+   "legenda": "Quando foi a última troca de óleo da sua moto? Responda sem olhar a nota.\n\nSe você travou, não tá sozinho. Quem registra data, km, peça e valor de cada serviço nunca mais depende da memória — nem da palavra da oficina.\n\n📌 Salve pra não esquecer e mande pra quem nunca lembra quando trocou o óleo.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #trocadeoleo #oleodemoto #historicodemanutencao #minhamoto",
+   "antigo": {
+    "ordem": 82,
+    "id": "18391563904228107",
+    "link": "https://www.instagram.com/p/DgXr-BgDYr9/"
+   }
+  },
+  {
+   "seq": 63,
+   "novo": "M04",
+   "cards": [
+    "fila/troca/img/M04/01.jpg",
+    "fila/troca/img/M04/02.jpg",
+    "fila/troca/img/M04/03.jpg",
+    "fila/troca/img/M04/04.jpg",
+    "fila/troca/img/M04/05.jpg",
+    "fila/troca/img/M04/06.jpg",
+    "fila/troca/img/M04/07.jpg"
+   ],
+   "legenda": "Tem Harley-Davidson na garagem?\n\nDo manual do fabricante pra sua rotina: os cuidados da sua Harley organizados num lugar só.\n\n📌 Salve pra não esquecer e mande pra quem é apaixonado por Harley.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#harleydavidson #harley #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 83,
+    "id": "18130101406922289",
+    "link": "https://www.instagram.com/p/DgYAgobjXG3/"
+   }
+  },
+  {
+   "seq": 64,
+   "novo": "DV22",
+   "cards": [
+    "fila/troca/img/DV22/01.jpg",
+    "fila/troca/img/DV22/02.jpg",
+    "fila/troca/img/DV22/03.jpg",
+    "fila/troca/img/DV22/04.jpg",
+    "fila/troca/img/DV22/05.jpg",
+    "fila/troca/img/DV22/06.jpg",
+    "fila/troca/img/DV22/07.jpg",
+    "fila/troca/img/DV22/08.jpg"
+   ],
+   "legenda": "Qual é a próxima revisão da sua moto? E falta quanto pra ela?\n\nAtualize a quilometragem e veja o marco em foco, o que tá previsto nele e quantos km faltam. Registre o que foi feito e já enxergue o próximo.\n\n📌 Salve pra não esquecer e mande pra quem sempre passa do km da revisão.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #revisaodemoto #quilometragem #planoderevisao #minhamoto",
+   "antigo": {
+    "ordem": 85,
+    "id": "17991937968090638",
+    "link": "https://www.instagram.com/p/DgYphXuDiLF/"
+   }
+  },
+  {
+   "seq": 65,
+   "novo": "E09",
+   "cards": [
+    "fila/troca/img/E09/01.jpg",
+    "fila/troca/img/E09/02.jpg",
+    "fila/troca/img/E09/03.jpg",
+    "fila/troca/img/E09/04.jpg"
+   ],
+   "legenda": "Toda peça tem um km certo pra trocar? Não.\n\nTem peça que vence pelo prazo e peça que vence pela condição. Arraste e entenda a diferença.\n\n📌 Salve pra não esquecer e mande pra quem troca peça antes da hora.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 86,
+    "id": "18111339452258356",
+    "link": "https://www.instagram.com/p/DgaQkfOHegx/"
+   }
+  },
+  {
+   "seq": 66,
+   "novo": "DV07",
+   "cards": [
+    "fila/troca/img/DV07/01.jpg",
+    "fila/troca/img/DV07/02.jpg",
+    "fila/troca/img/DV07/03.jpg",
+    "fila/troca/img/DV07/04.jpg",
+    "fila/troca/img/DV07/05.jpg",
+    "fila/troca/img/DV07/06.jpg"
+   ],
+   "legenda": "Duas motos na garagem = o dobro de coisa pra lembrar.\n\nCada moto com seu plano, seu histórico, seus abastecimentos. Você troca de moto no app e vê só os cuidados dela. Zero confusão.\n\n📌 Salve pra não esquecer e mande pra quem tem mais de uma moto e mistura tudo na cabeça.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #garagem #duasmotos #colecaodemotos #minhamoto",
+   "antigo": {
+    "ordem": 89,
+    "id": "18100841777322791",
+    "link": "https://www.instagram.com/p/DgbOVOrjduP/"
+   }
+  },
+  {
+   "seq": 67,
+   "novo": "J02",
+   "cards": [
+    "fila/troca/img/J02/01.jpg",
+    "fila/troca/img/J02/02.jpg",
+    "fila/troca/img/J02/03.jpg",
+    "fila/troca/img/J02/04.jpg",
+    "fila/troca/img/J02/05.jpg"
+   ],
+   "legenda": "A moto chegou. O que revisar primeiro?\n\nA resposta começa no painel. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem acabou de pegar moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 90,
+    "id": "17935686021166382",
+    "link": "https://www.instagram.com/p/Dgc1ZZLm6Gi/"
+   }
+  },
+  {
+   "seq": 68,
+   "novo": "S05",
+   "cards": [
+    "fila/troca/img/S05/01.jpg",
+    "fila/troca/img/S05/02.jpg",
+    "fila/troca/img/S05/03.jpg"
+   ],
+   "legenda": "Quanto custa cuidar da sua moto? A resposta assusta.\n\nArraste e veja por que vale saber esse número.\n\n📌 Salve pra não esquecer e mande pra quem quer controlar os gastos.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 92,
+    "id": "17902539426394130",
+    "link": "https://www.instagram.com/p/DgdzIbyD1Jh/"
+   }
+  },
+  {
+   "seq": 69,
+   "novo": "DV17",
+   "cards": [
+    "fila/troca/img/DV17/01.jpg",
+    "fila/troca/img/DV17/02.jpg",
+    "fila/troca/img/DV17/03.jpg",
+    "fila/troca/img/DV17/04.jpg",
+    "fila/troca/img/DV17/05.jpg",
+    "fila/troca/img/DV17/06.jpg",
+    "fila/troca/img/DV17/07.jpg"
+   ],
+   "legenda": "Sua moto fica parada a semana toda? Não ignora isso.\n\nMesmo sem rodar, tem item que vence pelo tempo. Registre a data da última manutenção e o app mostra o que vence primeiro: o km ou o prazo.\n\n📌 Salve pra não esquecer e mande pra quem só usa a moto no fim de semana.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #motoparada #motofimdesemana #cuidadoscomamoto #minhamoto",
+   "antigo": {
+    "ordem": 93,
+    "id": "18122837335994866",
+    "link": "https://www.instagram.com/p/DgfaLzNEXrk/"
+   }
+  },
+  {
+   "seq": 70,
+   "novo": "E02",
+   "cards": [
+    "fila/troca/img/E02/01.jpg",
+    "fila/troca/img/E02/02.jpg",
+    "fila/troca/img/E02/03.jpg",
+    "fila/troca/img/E02/04.jpg"
+   ],
+   "legenda": "Lubrificou a corrente. E o ajuste, fez?\n\nLimpar, lubrificar e ajustar são três coisas diferentes. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem cuida da corrente.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 95,
+    "id": "18135940898505193",
+    "link": "https://www.instagram.com/p/DggDRYNIZhR/"
+   }
+  },
+  {
+   "seq": 71,
+   "novo": "DV25",
+   "cards": [
+    "fila/troca/img/DV25/01.jpg",
+    "fila/troca/img/DV25/02.jpg",
+    "fila/troca/img/DV25/03.jpg",
+    "fila/troca/img/DV25/04.jpg",
+    "fila/troca/img/DV25/05.jpg",
+    "fila/troca/img/DV25/06.jpg",
+    "fila/troca/img/DV25/07.jpg",
+    "fila/troca/img/DV25/08.jpg"
+   ],
+   "legenda": "Abasteceu? Leva 15 segundos pra registrar e você vai agradecer depois.\n\nKm, litros, valor e se o tanque ficou cheio ou parcial. Com isso o app calcula o consumo real nos ciclos válidos e mostra o resumo do mês.\n\n📌 Salve pra não esquecer e mande pra quem abastece e esqueça.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #gasolina #consumodemoto #controledegastos #minhamoto",
+   "antigo": {
+    "ordem": 96,
+    "id": "18100465916451171",
+    "link": "https://www.instagram.com/p/DggX6B9Gh5K/"
+   }
+  },
+  {
+   "seq": 72,
+   "novo": "M10",
+   "cards": [
+    "fila/troca/img/M10/01.jpg",
+    "fila/troca/img/M10/02.jpg",
+    "fila/troca/img/M10/03.jpg",
+    "fila/troca/img/M10/04.jpg",
+    "fila/troca/img/M10/05.jpg",
+    "fila/troca/img/M10/06.jpg",
+    "fila/troca/img/M10/07.jpg"
+   ],
+   "legenda": "Tem Haojue na garagem?\n\nOs cuidados previstos pro seu modelo, organizados por km e por tempo.\n\n📌 Salve pra não esquecer e mande pra quem tem Haojue.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#haojue #haojuemotos #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 97,
+    "id": "17941348596127632",
+    "link": "https://www.instagram.com/p/Dgh-8LJHVv-/"
+   }
+  },
+  {
+   "seq": 73,
+   "novo": "G05",
+   "cards": [
+    "fila/troca/img/G05/01.jpg",
+    "fila/troca/img/G05/02.jpg",
+    "fila/troca/img/G05/03.jpg",
+    "fila/troca/img/G05/04.jpg",
+    "fila/troca/img/G05/05.jpg"
+   ],
+   "legenda": "Sua moto é seu ganha-pão?\n\nCuidar dela é cuidar da sua renda. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem trabalha de moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #minhamoto",
+   "antigo": {
+    "ordem": 98,
+    "id": "18166568518451154",
+    "link": "https://www.instagram.com/p/DgiTeIGDSwQ/"
+   }
+  },
+  {
+   "seq": 74,
+   "novo": "J10",
+   "cards": [
+    "fila/troca/img/J10/01.jpg",
+    "fila/troca/img/J10/02.jpg",
+    "fila/troca/img/J10/03.jpg",
+    "fila/troca/img/J10/04.jpg",
+    "fila/troca/img/J10/05.jpg"
+   ],
+   "legenda": "Vai pra oficina? Saiba exatamente o que pedir.\n\nDa lista de revisão ao serviço feito. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem vai levar a moto na oficina.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 99,
+    "id": "17958713841277552",
+    "link": "https://www.instagram.com/p/DgioHiYGhAf/"
+   }
+  },
+  {
+   "seq": 75,
+   "novo": "DV13",
+   "cards": [
+    "fila/troca/img/DV13/01.jpg",
+    "fila/troca/img/DV13/02.jpg",
+    "fila/troca/img/DV13/03.jpg",
+    "fila/troca/img/DV13/04.jpg",
+    "fila/troca/img/DV13/05.jpg",
+    "fila/troca/img/DV13/06.jpg",
+    "fila/troca/img/DV13/07.jpg"
+   ],
+   "legenda": "Moto cara pede cuidado registrado. Sem exceção.\n\nPlano do modelo, serviços com peças e valores, cópias de documentos organizadas. Histórico completo protege o seu investimento — e vale muito na hora de vender.\n\n📌 Salve pra não esquecer e mande pra quem tem moto de alto valor na garagem.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #motopremium #bigtrail #revendademoto #minhamoto",
+   "antigo": {
+    "ordem": 100,
+    "id": "18345897394258859",
+    "link": "https://www.instagram.com/p/Dgi8ulRDYwE/"
+   }
+  },
+  {
+   "seq": 76,
+   "novo": "DV03",
+   "cards": [
+    "fila/troca/img/DV03/01.jpg",
+    "fila/troca/img/DV03/02.jpg",
+    "fila/troca/img/DV03/03.jpg",
+    "fila/troca/img/DV03/04.jpg",
+    "fila/troca/img/DV03/05.jpg",
+    "fila/troca/img/DV03/06.jpg",
+    "fila/troca/img/DV03/07.jpg"
+   ],
+   "legenda": "Tem coisa vencida na sua moto agora e você nem sabe.\n\nO que já foi feito, o que tá pendente e o que pede atenção, tudo separado numa tela. Você abre cada cuidado e vê o último registro na hora.\n\n📌 Salve pra não esquecer e mande pra quem acha que tá tudo em dia com a moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #manutencaopreventiva #cuidadoscomamoto #revisaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 104,
+    "id": "17967299886255702",
+    "link": "https://www.instagram.com/p/DglhiVqDGMP/"
+   }
+  },
+  {
+   "seq": 77,
+   "novo": "E10",
+   "cards": [
+    "fila/troca/img/E10/01.jpg",
+    "fila/troca/img/E10/02.jpg",
+    "fila/troca/img/E10/03.jpg",
+    "fila/troca/img/E10/04.jpg"
+   ],
+   "legenda": "\"Revisão feita.\" Tá, mas o que foi feito exatamente?\n\nUm bom registro guarda muito mais que o nome do serviço. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem nunca anota nada.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#manutencaodemoto #mecanicademoto #moto #motociclista #revisaodemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 105,
+    "id": "17954713569055635",
+    "link": "https://www.instagram.com/p/DgnIeUtjI0q/"
+   }
+  },
+  {
+   "seq": 78,
+   "novo": "DV26",
+   "cards": [
+    "fila/troca/img/DV26/01.jpg",
+    "fila/troca/img/DV26/02.jpg",
+    "fila/troca/img/DV26/03.jpg",
+    "fila/troca/img/DV26/04.jpg",
+    "fila/troca/img/DV26/05.jpg",
+    "fila/troca/img/DV26/06.jpg",
+    "fila/troca/img/DV26/07.jpg"
+   ],
+   "legenda": "Como saber se a bateria da sua moto tá pedindo atenção?\n\nTem item que se acompanha pela condição, não só por km. Você abre o item, vê a orientação e registra o que foi feito quando tiver os dados.\n\n📌 Salve pra não esquecer e mande pra quem já ficou na mão com bateria arriada.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #bateriademoto #motonaopega #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 107,
+    "id": "18107179751168307",
+    "link": "https://www.instagram.com/p/DgnxrP6mhHh/"
+   }
+  },
+  {
+   "seq": 79,
+   "novo": "M11",
+   "cards": [
+    "fila/troca/img/M11/01.jpg",
+    "fila/troca/img/M11/02.jpg",
+    "fila/troca/img/M11/03.jpg",
+    "fila/troca/img/M11/04.jpg",
+    "fila/troca/img/M11/05.jpg",
+    "fila/troca/img/M11/06.jpg",
+    "fila/troca/img/M11/07.jpg"
+   ],
+   "legenda": "Tem Shineray na garagem?\n\nOs cuidados do seu modelo organizados por km e por tempo, no celular.\n\n📌 Salve pra não esquecer e mande pra quem tem Shineray.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#shineray #shineraymotos #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": {
+    "ordem": 108,
+    "id": "18227483326345211",
+    "link": "https://www.instagram.com/p/DgoGSlxmryl/"
+   }
+  },
+  {
+   "seq": 80,
+   "novo": "J01",
+   "cards": [
+    "fila/troca/img/J01/01.jpg",
+    "fila/troca/img/J01/02.jpg",
+    "fila/troca/img/J01/03.jpg",
+    "fila/troca/img/J01/04.jpg",
+    "fila/troca/img/J01/05.jpg",
+    "fila/troca/img/J01/06.jpg"
+   ],
+   "legenda": "Toda moto deveria vir com esse app.\n\nRevisões, serviços e documentos da sua moto num lugar só. Arraste pra conhecer.\n\n📌 Salve pra não esquecer e mande pra quem tem moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": {
+    "ordem": 110,
+    "id": "17990885282886012",
+    "link": "https://www.instagram.com/p/DgqWfBZDujc/"
+   }
+  },
+  {
+   "seq": 81,
+   "novo": "DV15",
+   "cards": [
+    "fila/troca/img/DV15/01.jpg",
+    "fila/troca/img/DV15/02.jpg",
+    "fila/troca/img/DV15/03.jpg",
+    "fila/troca/img/DV15/04.jpg",
+    "fila/troca/img/DV15/05.jpg",
+    "fila/troca/img/DV15/06.jpg",
+    "fila/troca/img/DV15/07.jpg"
+   ],
+   "legenda": "No motoclube cada moto é de um jeito. O cuidado também.\n\nCada integrante cadastra seu modelo e acompanha o próprio plano, consumo e garagem. Antes do rolê, todo mundo sabe como a sua moto tá.\n\n📌 Salve pra não esquecer e mande pra quem é do motoclube e marque rolê todo fim de semana.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #motoclube #roledemoto #motociclismo #minhamoto",
+   "antigo": {
+    "ordem": 111,
+    "id": "18119411912130835",
+    "link": "https://www.instagram.com/p/DgqrEGxjAFt/"
+   }
+  },
+  {
+   "seq": 82,
+   "novo": "G06",
+   "cards": [
+    "fila/troca/img/G06/01.jpg",
+    "fila/troca/img/G06/02.jpg",
+    "fila/troca/img/G06/03.jpg",
+    "fila/troca/img/G06/04.jpg",
+    "fila/troca/img/G06/05.jpg"
+   ],
+   "legenda": "Vai pegar estrada? Comece pela moto em dia.\n\nArraste e veja o que conferir antes da viagem longa.\n\n📌 Salve pra não esquecer e mande pra quem vai viajar de moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #minhamoto",
+   "antigo": {
+    "ordem": 112,
+    "id": "17994281130096066",
+    "link": "https://www.instagram.com/p/DgsSEM2DdQW/"
+   }
+  },
+  {
+   "seq": 83,
+   "novo": "DV04",
+   "cards": [
+    "fila/troca/img/DV04/01.jpg",
+    "fila/troca/img/DV04/02.jpg",
+    "fila/troca/img/DV04/03.jpg",
+    "fila/troca/img/DV04/04.jpg",
+    "fila/troca/img/DV04/05.jpg",
+    "fila/troca/img/DV04/06.jpg",
+    "fila/troca/img/DV04/07.jpg"
+   ],
+   "legenda": "Quem roda todo dia não pode cuidar da moto igual quem roda no fim de semana.\n\nInforme quanto você roda por dia, semana ou mês. O app usa essa média pra estimar quando cada cuidado vai vencer — e você se planeja antes de apertar.\n\n📌 Salve pra não esquecer e mande pra quem usa a moto todo santo dia.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #motoboy #motodiadia #manutencaopreventiva #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 84,
+   "novo": "G01",
+   "cards": [
+    "fila/troca/img/G01/01.jpg",
+    "fila/troca/img/G01/02.jpg",
+    "fila/troca/img/G01/03.jpg",
+    "fila/troca/img/G01/04.jpg",
+    "fila/troca/img/G01/05.jpg",
+    "fila/troca/img/G01/06.jpg"
+   ],
+   "legenda": "Sua moto, finalmente organizada.\n\nRevisão, histórico, plano e serviços num lugar só. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem é bagunçado com a moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 85,
+   "novo": "DV06",
+   "cards": [
+    "fila/troca/img/DV06/01.jpg",
+    "fila/troca/img/DV06/02.jpg",
+    "fila/troca/img/DV06/03.jpg",
+    "fila/troca/img/DV06/04.jpg",
+    "fila/troca/img/DV06/05.jpg",
+    "fila/troca/img/DV06/06.jpg",
+    "fila/troca/img/DV06/07.jpg"
+   ],
+   "legenda": "Lembrete de troca que você mesmo configura vs. plano do seu modelo. Qual cuida melhor da moto?\n\nNo lembrete manual, você inventa intervalo e torce pra acertar. Com o modelo cadastrado, os cuidados e intervalos vêm do perfil da sua moto.\n\n📌 Salve pra não esquecer e mande pra quem ainda usa alarme no celular pra lembrar da troca de óleo.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #planoderevisao #manutencaodemoto #organizacao #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 86,
+   "novo": "J04",
+   "cards": [
+    "fila/troca/img/J04/01.jpg",
+    "fila/troca/img/J04/02.jpg",
+    "fila/troca/img/J04/03.jpg",
+    "fila/troca/img/J04/04.jpg",
+    "fila/troca/img/J04/05.jpg",
+    "fila/troca/img/J04/06.jpg"
+   ],
+   "legenda": "O que o manual pede pro seu km?\n\nDo manual pra rotina, sem complicação. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem nunca sabe o que fazer na revisão.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 87,
+   "novo": "DV18",
+   "cards": [
+    "fila/troca/img/DV18/01.jpg",
+    "fila/troca/img/DV18/02.jpg",
+    "fila/troca/img/DV18/03.jpg",
+    "fila/troca/img/DV18/04.jpg",
+    "fila/troca/img/DV18/05.jpg",
+    "fila/troca/img/DV18/06.jpg",
+    "fila/troca/img/DV18/07.jpg"
+   ],
+   "legenda": "Antes de ir na oficina, abra isso aqui.\n\nConfira quando foi a última manutenção, quais peças foram trocadas e quanto você pagou. Depois do atendimento, registre o serviço feito. Conversa com o mecânico fica outra.\n\n📌 Salve pra não esquecer e mande pra quem sempre sai da oficina sem entender o que foi feito.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #oficinademoto #mecanicodemoto #manutencaodemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 88,
+   "novo": "G02",
+   "cards": [
+    "fila/troca/img/G02/01.jpg",
+    "fila/troca/img/G02/02.jpg",
+    "fila/troca/img/G02/03.jpg",
+    "fila/troca/img/G02/04.jpg"
+   ],
+   "legenda": "\"Ah, foi esses dias…\" Foi mesmo?\n\nArraste e veja por que \"esses dias\" não serve na revisão.\n\n📌 Salve pra não esquecer e mande pra quem sempre diz isso.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 89,
+   "novo": "DV20",
+   "cards": [
+    "fila/troca/img/DV20/01.jpg",
+    "fila/troca/img/DV20/02.jpg",
+    "fila/troca/img/DV20/03.jpg",
+    "fila/troca/img/DV20/04.jpg",
+    "fila/troca/img/DV20/05.jpg",
+    "fila/troca/img/DV20/06.jpg",
+    "fila/troca/img/DV20/07.jpg",
+    "fila/troca/img/DV20/08.jpg"
+   ],
+   "legenda": "Faz a própria manutenção? Então registre também.\n\nConsulte as especificações do modelo, veja o plano de revisão e registre cada serviço que você mesmo fez, com data, km e material. Seu trabalho vira histórico.\n\n📌 Salve pra não esquecer e mande pra quem faz a manutenção da moto sozinho em casa.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #facavocemesmo #mecanicaemcasa #manutencaodemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 90,
+   "novo": "J07",
+   "cards": [
+    "fila/troca/img/J07/01.jpg",
+    "fila/troca/img/J07/02.jpg",
+    "fila/troca/img/J07/03.jpg",
+    "fila/troca/img/J07/04.jpg",
+    "fila/troca/img/J07/05.jpg",
+    "fila/troca/img/J07/06.jpg"
+   ],
+   "legenda": "Comprou usada. E o histórico, veio junto?\n\nDá pra começar com o que você sabe. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem comprou moto usada.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 91,
+   "novo": "DV23",
+   "cards": [
+    "fila/troca/img/DV23/01.jpg",
+    "fila/troca/img/DV23/02.jpg",
+    "fila/troca/img/DV23/03.jpg",
+    "fila/troca/img/DV23/04.jpg",
+    "fila/troca/img/DV23/05.jpg",
+    "fila/troca/img/DV23/06.jpg",
+    "fila/troca/img/DV23/07.jpg",
+    "fila/troca/img/DV23/08.jpg"
+   ],
+   "legenda": "Quanto você roda por dia? Esse número muda tudo na manutenção.\n\nCom a sua média, o app projeta quando cada cuidado vai chegar, em km e em data. Mudou a rotina? Atualize a média e a previsão acompanha.\n\n📌 Salve pra não esquecer e mande pra quem mudou de emprego e agora roda o dobro.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #rotinademoto #quilometragem #manutencaopreventiva #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 92,
+   "novo": "G03",
+   "cards": [
+    "fila/troca/img/G03/01.jpg",
+    "fila/troca/img/G03/02.jpg",
+    "fila/troca/img/G03/03.jpg",
+    "fila/troca/img/G03/04.jpg",
+    "fila/troca/img/G03/05.jpg"
+   ],
+   "legenda": "Uma nova forma de cuidar da sua moto.\n\nO que foi feito, o que tá pendente e o que vem depois. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem tem moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 93,
+   "novo": "DV24",
+   "cards": [
+    "fila/troca/img/DV24/01.jpg",
+    "fila/troca/img/DV24/02.jpg",
+    "fila/troca/img/DV24/03.jpg",
+    "fila/troca/img/DV24/04.jpg",
+    "fila/troca/img/DV24/05.jpg",
+    "fila/troca/img/DV24/06.jpg",
+    "fila/troca/img/DV24/07.jpg"
+   ],
+   "legenda": "Vai sair de moto? Confira se dá pra achar seus documentos em 10 segundos.\n\nAnexa PDF ou foto de cada documento na moto certa e consulta a cópia quando precisar. Organiza a vida — o documento oficial você ainda leva.\n\n📌 Salve pra não esquecer e mande pra quem sempre esquece onde guardou o documento da moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #documentosdamoto #crlv #organizacao #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 94,
+   "novo": "M07",
+   "cards": [
+    "fila/troca/img/M07/01.jpg",
+    "fila/troca/img/M07/02.jpg",
+    "fila/troca/img/M07/03.jpg",
+    "fila/troca/img/M07/04.jpg",
+    "fila/troca/img/M07/05.jpg",
+    "fila/troca/img/M07/06.jpg",
+    "fila/troca/img/M07/07.jpg"
+   ],
+   "legenda": "Tem Triumph na garagem?\n\nOs cuidados do seu modelo organizados por km e por tempo, sem abrir o manual.\n\n📌 Salve pra não esquecer e mande pra quem é fã de Triumph.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#triumph #triumphmotorcycles #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 95,
+   "novo": "DV27",
+   "cards": [
+    "fila/troca/img/DV27/01.jpg",
+    "fila/troca/img/DV27/02.jpg",
+    "fila/troca/img/DV27/03.jpg",
+    "fila/troca/img/DV27/04.jpg",
+    "fila/troca/img/DV27/05.jpg",
+    "fila/troca/img/DV27/06.jpg",
+    "fila/troca/img/DV27/07.jpg",
+    "fila/troca/img/DV27/08.jpg"
+   ],
+   "legenda": "Não sabe quando foi a última troca? Tudo bem. Comece pelo que você sabe.\n\nRegistre data e km dos cuidados que você conhece. O que ainda é dúvida fica marcado até você confirmar. Histórico incompleto vale mais que histórico nenhum.\n\n📌 Salve pra não esquecer e mande pra quem comprou a moto sem saber nada do histórico.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #historicodamoto #motousada #manutencaodemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 96,
+   "novo": "J08",
+   "cards": [
+    "fila/troca/img/J08/01.jpg",
+    "fila/troca/img/J08/02.jpg",
+    "fila/troca/img/J08/03.jpg",
+    "fila/troca/img/J08/04.jpg",
+    "fila/troca/img/J08/05.jpg"
+   ],
+   "legenda": "O rolê rendeu. E a revisão, tá perto?\n\nA quilometragem dá a primeira pista. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem roda muito.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 97,
+   "novo": "DV28",
+   "cards": [
+    "fila/troca/img/DV28/01.jpg",
+    "fila/troca/img/DV28/02.jpg",
+    "fila/troca/img/DV28/03.jpg",
+    "fila/troca/img/DV28/04.jpg",
+    "fila/troca/img/DV28/05.jpg",
+    "fila/troca/img/DV28/06.jpg",
+    "fila/troca/img/DV28/07.jpg",
+    "fila/troca/img/DV28/08.jpg"
+   ],
+   "legenda": "Rodar pouco não te livra da revisão. O prazo chega antes do km.\n\nMantenha o km atualizado e confira os itens que têm prazo por tempo. Em cada item você vê o critério e o que vence primeiro.\n\n📌 Salve pra não esquecer e mande pra quem roda pouco e acha que não precisa revisar.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #motoparada #manutencaoportempo #revisaodemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 98,
+   "novo": "G04",
+   "cards": [
+    "fila/troca/img/G04/01.jpg",
+    "fila/troca/img/G04/02.jpg",
+    "fila/troca/img/G04/03.jpg",
+    "fila/troca/img/G04/04.jpg"
+   ],
+   "legenda": "Na hora de revender, histórico vale dinheiro.\n\nArraste e veja como mostrar tudo que foi feito na moto.\n\n📌 Salve pra não esquecer e mande pra quem vai revender a moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 99,
+   "novo": "DV29",
+   "cards": [
+    "fila/troca/img/DV29/01.jpg",
+    "fila/troca/img/DV29/02.jpg",
+    "fila/troca/img/DV29/03.jpg",
+    "fila/troca/img/DV29/04.jpg",
+    "fila/troca/img/DV29/05.jpg",
+    "fila/troca/img/DV29/06.jpg",
+    "fila/troca/img/DV29/07.jpg",
+    "fila/troca/img/DV29/08.jpg"
+   ],
+   "legenda": "Fez manutenção e não registrou? Então daqui 3 meses ninguém lembra.\n\nInforme o serviço, a data e o km. O histórico guarda tudo e a Saúde atualiza na hora mostrando o próximo cuidado.\n\n📌 Salve pra não esquecer e mande pra quem sempre esquece o que foi feito na última revisão.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #manutencaodemoto #historicodemanutencao #revisaodemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 100,
+   "novo": "M09",
+   "cards": [
+    "fila/troca/img/M09/01.jpg",
+    "fila/troca/img/M09/02.jpg",
+    "fila/troca/img/M09/03.jpg",
+    "fila/troca/img/M09/04.jpg",
+    "fila/troca/img/M09/05.jpg",
+    "fila/troca/img/M09/06.jpg",
+    "fila/troca/img/M09/07.jpg"
+   ],
+   "legenda": "Tem Dafra na garagem?\n\nOs cuidados previstos pro seu modelo, por km e por tempo.\n\n📌 Salve pra não esquecer e mande pra quem tem Dafra.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#dafra #daframotos #moto #motociclista #manutencaodemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 101,
+   "novo": "DV30",
+   "cards": [
+    "fila/troca/img/DV30/01.jpg",
+    "fila/troca/img/DV30/02.jpg",
+    "fila/troca/img/DV30/03.jpg",
+    "fila/troca/img/DV30/04.jpg",
+    "fila/troca/img/DV30/05.jpg",
+    "fila/troca/img/DV30/06.jpg",
+    "fila/troca/img/DV30/07.jpg",
+    "fila/troca/img/DV30/08.jpg"
+   ],
+   "legenda": "Qual posto rende mais na sua moto? Dá pra saber com número, não com achismo.\n\nInforme o posto em cada abastecida e marque os tanques cheios. A comparação mostra o consumo e o custo por km de cada posto nos ciclos válidos.\n\n📌 Salve pra não esquecer e mande pra quem jura que a gasolina de um posto rende mais.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #motoboy #manutencaodemoto #motosbrasil #gasolina #posto #consumodemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 102,
+   "novo": "J09",
+   "cards": [
+    "fila/troca/img/J09/01.jpg",
+    "fila/troca/img/J09/02.jpg",
+    "fila/troca/img/J09/03.jpg",
+    "fila/troca/img/J09/04.jpg",
+    "fila/troca/img/J09/05.jpg",
+    "fila/troca/img/J09/06.jpg"
+   ],
+   "legenda": "O que o seu km diz sobre a próxima revisão?\n\nO que fez, o que falta, o que vem. Arraste.\n\n📌 Salve pra não esquecer e mande pra quem esquece da revisão.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #dicasdemoto #minhamoto",
+   "antigo": null
+  },
+  {
+   "seq": 103,
+   "novo": "G07",
+   "cards": [
+    "fila/troca/img/G07/01.jpg",
+    "fila/troca/img/G07/02.jpg",
+    "fila/troca/img/G07/03.jpg",
+    "fila/troca/img/G07/04.jpg"
+   ],
+   "legenda": "Paixão por moto também é cuidado.\n\nArraste.\n\n📌 Salve pra não esquecer e mande pra quem é apaixonado por moto.\n\n📲 Baixe agora o MinhaMoto na App Store e no Google Play.\n\n#moto #motociclista #manutencaodemoto #appdemoto #minhamoto",
+   "antigo": null
+  }
+ ]
+}
