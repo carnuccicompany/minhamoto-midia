@@ -1,26 +1,40 @@
 #!/usr/bin/env python3
-"""ESTILOS-MM-Leo · peça 5 · "Quiz do MinhaMoto" (Reels/TikTok orgânico, molde de SÉRIE) · auditório 2D feito do zero.
+"""ESTILOS-MM-Leo · peça 5 · "Quiz do MinhaMoto" (Reels/TikTok ORGÂNICO, SÉRIE) · auditório 2D feito do zero.
+Episódio com 3 PERGUNTAS de temas variados, placar com título por acertos e fecho de INTERAÇÃO (comentar, marcar, seguir).
+Não é anúncio: nada de "Baixe", preço ou mm.cta.
 
-    python estilo_5.py G1            -> pecas/ESTILOS-MM-Leo/R1-5 - Quiz do km - G1.mp4 (+ folha.jpg e recortes.jpg)
-    python estilo_5.py G2
-    python estilo_5.py G1 --quadros  -> só quadros-chave em PNG (C:/Users/repal/estudio-mm/_tmp/estilo_5/G1/)
+    python estilo_5.py G1               -> pecas/ESTILOS-MM-Leo/R1-5 - Quiz 01 - G1.mp4 (+ folha.jpg e recortes.jpg)
+    python estilo_5.py G1 --quadros     -> só quadros-chave em PNG (C:/Users/repal/estudio-mm/_tmp/estilo_5/G1/)
+    python estilo_5.py G1 --sintetico   -> usa o tempo SINTÉTICO (_tmp/estilo_5/sintetico-R1-5-G1.json) e nenhuma voz
+                                           (só pra montar antes de a narração existir; gera o JSON se faltar)
 
 COMO FAZER UM EPISÓDIO NOVO (série de 20 a 30 quizzes)
-  1. Escreva as 7 falas no voz.py (mesma estrutura: 0 gancho "Quiz do MinhaMoto! Valendo: …", 1 moto + pergunta + "Pausa o
-     vídeo e escolhe", 2 "3… 2… 1…", 3 vereditos das duas erradas, 4 "A resposta certa…", 5 o app, 6 CTA) e gere a voz.
-  2. Troque SÓ o bloco EP logo abaixo (número, moto/km, pergunta, opções, letra certa, vereditos, itens da resposta, linha de
-     explicação, telas do app e as palavras da fala que disparam cada entrada). Confira os fatos no plano de manutenção do app.
-  3. Rode `--quadros`, depois o render. Os asserts travam se a legenda não bater com a fala, se texto vazar da área etc.
+  1. No voz.py, ROTEIROS[5] (ou um número novo): 12 falas sempre na MESMA estrutura
+        0 gancho ("Quiz do MinhaMoto! Três perguntas. Conta quantas você acerta.")
+        1 pergunta 1 ("Primeira. <pergunta> A: … B: … C: …")   2 "3… 2… 1…"   3 revelação 1 (+ explicação)
+        4 pergunta 2                                            5 "3… 2… 1…"   6 revelação 2 (+ prova do app, opcional)
+        7 pergunta 3 ("Última, a mais difícil. …")              8 "3… 2… 1…"   9 revelação 3
+       10 placar ("Zero: … Uma: … Duas: … Acertou as três? …")  11 interação ("Comenta… marca… Segue o MinhaMoto…")
+     Gere a voz (ElevenLabs, Gabriel) e rode `python alinhar.py 5 G1` (grava voz/R1-5-G1.json com o tempo de cada palavra).
+  2. Troque SÓ o bloco EP logo abaixo: para cada pergunta, tema, linhas da pergunta (com a palavra que dispara cada linha),
+     opções (cada item da lista = uma linha no telão), letra certa, linhas da explicação + gatilho, "ponto" opcional, e a tela
+     do app opcional (tela real v1.0.2, rolagem, anel/seta em px da captura, legenda em blocos à mão). Placar: 4 títulos com
+     os gatilhos. Interação: textos do telão e gatilhos. Fatos: só o que está na fala, conferidos.
+  3. Rode `--quadros` e olhe; depois o render. Os asserts travam se a legenda não bater com a fala, se o telão estourar a
+     altura, se o apresentador cobrir texto ou sair da área etc. Todo tempo de tela vem das palavras faladas: trocou a voz,
+     tudo se reencaixa sozinho.
 
-Estética FIXA da série (regra do Léo, 10/12; fica fora do EP): vinheta "Quiz do MinhaMoto" no alto (moto do logo em cima,
-título embaixo, vidro escuro com borda azul, brilho que passa), telão com borda de LED (a pergunta, as opções e a contagem
-3-2-1), embaixo dele um palco de verdade (piso brilhante com reflexo, plataforma redonda iluminada, luz de chão, refletores,
-plateia de costas) e o apresentador no centro: capacete de viseira fechada, jaqueta com o logo MinhaMoto no peito, luvas,
-manga comprida (sem rosto, sem pele), luz de recorte dos refletores e reflexo no piso. O app aparece só como tela REAL dentro do celular do mm.py.
-Regra de texto: um texto por vez. Quando o telão carrega a fala (pergunta, pausa, vereditos, "Comenta a letra"), a legenda
-falada sai; a legenda volta no gancho e na prova com o app. "MinhaMoto" sempre em azul claro; limão nas palavras-chave.
+Estética FIXA da série (regra do Léo, 10/12; fica fora do EP): vinheta de vidro escuro no alto (moto do logo em cima,
+"Quiz do MinhaMoto" embaixo, "MinhaMoto" azul claro, sem "#1"); telão com borda de LED azul (pergunta, opções, contagem
+3-2-1, placar e interação); embaixo dele um palco de verdade (piso com reflexo, plataforma iluminada, refletores, plateia de
+costas), sem pódio ABC; apresentador de capacete com viseira fechada, jaqueta azul com o logo no peito, luvas, sem pele.
+Retenção: "Pergunta n/3" + três bolinhas de progresso no telão (a respondida fica limão com a letra certa = o espectador
+confere e conta), opções entram quando são faladas, contagem com luz baixa / telão pulsando / tique, revelação com a certa
+acendendo e as erradas apagando, giro do telão entre as fases (horizontal e vertical alternados).
+Regra de texto: um texto por vez. O telão carrega a fala (sem legenda); a legenda falada só aparece na prova com o app.
+"MinhaMoto" sempre azul claro; limão só em detalhe/palavra-chave; nunca caixa alta; texto de tela sem imperativo de "tu".
 """
-import os, sys, math, re, functools
+import os, sys, math, re, json, functools
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 import mm, voz, som
@@ -32,40 +46,39 @@ NOME = voz.ROTEIROS[N]["nome"]
 
 # =====================================================================================================================
 # EPISÓDIO: o único bloco que muda de um quiz para o outro.
-# "gatilho" = palavra (ou trecho) da fala que dispara a entrada na tela; (trecho, ocorrência) quando a palavra se repete.
+# Gatilho = palavra da fala (sem pontuação; maiúsc./minúsc. tanto faz) que dispara a entrada na tela, procurada SÓ dentro
+# da fala daquela fase; (palavra, n) = n-ésima ocorrência. Opções: disparam na letra falada ("A:", "B:", "C:").
 # =====================================================================================================================
 EP = dict(
-    numero=1,                                                     # número do episódio (não aparece na tela)
-    # fala 0 (gancho): palavras que viram o título da abertura e o carimbo; o resto vira legenda (blocos à mão, "|")
-    abertura="Quiz do MinhaMoto!", carimbo="Valendo:",
-    legenda_gancho="se você acertar essa,|você entende de moto.", destaque_gancho="moto",
-    # fala 1: moto do quiz, hodômetro e pergunta
-    moto="CG 160", km=15000, gat_km=("com", "km"),
-    contexto="Uma CG 160 com 15 mil km.",                         # linha pequena acima da pergunta
-    pergunta=("O que já devia", "ter sido trocado?"), gat_pergunta=("O que", "ter"),
-    gat_opcoes="trocado",                                         # A, B e C entram a partir desta palavra
-    pausa="Pausa o vídeo e escolhe", gat_pausa="Pausa",
-    # opções (cada item da lista = uma linha no telão; as três saem no mesmo corpo)
-    opcoes=dict(A=["Só o óleo"], B=["Óleo e vela"], C=["Óleo, vela", "e filtro de combustível"]),
-    certa="C",
-    # fala 3: as duas erradas, na ordem em que são faladas: letra, gatilho da citação, gatilho do veredito, texto, reação
-    # do apresentador ("nao" = balança a cabeça; "quase" = gesto de quase)
-    vereditos=[("A", ("a", 1), ("sua", 0), "Sua moto agradece pouco", "nao"),
-               ("B", ("B", 0), ("Faltou", 0), "Faltou coisa", "quase")],
-    # fala 4: o que a resposta certa tem, item a item; o destaque leva o selo e a linha de explicação
-    itens=("Óleo do motor", "Vela de ignição", "Filtro de combustível"), item_destaque=2,
-    selo_destaque="Quase ninguém lembra", gat_selo="quase",
-    explicacao="Troca aos 12.000 km",                             # conferido no plano da CG 160 dentro do app
-    # fala 5: prova com o app (telas oficiais 1.0.2). Pontos em px da captura 1179×2556.
-    tela_plano="03-manutencao", tela_aviso="32-chegando-a-hora",
-    ponto_modelo=(501, 548),                                      # fim de "CG 160 Titan · 2022" (seta em "modelo")
-    ponto_toque=(606, 1247),                                      # ampulheta "chegando a hora" (toque em "km")
-    caixa_aviso=(248, 762, 932, 1186),                            # balão "Chegando a hora" (anel por fora em "avisa")
-    gat_app=dict(modelo="modelo", toque=("e", 0), anel="avisa"),  # toque cedo: o aviso fica ≥ 2,4 s pra ler
-    legenda_app="O MinhaMoto|monta esse plano|pro seu modelo|e seu km,|e avisa|antes de vencer.",
-    destaque_app="plano|antes|vencer",
-    # fala 6: a 1ª frase vai pro telão; o CTA (mm.cta) entra no gatilho
-    comenta=("Comenta a letra", "que você chutou"), destaque_comenta="letra", gat_cta="baixa",
+    numero=1,
+    gancho=dict(voa="Três",                                  # título grande voa pra vinheta; entra "3 perguntas"
+                conte=("Conta", "Conte quantas você acerta", "acerta")),   # (gatilho, texto do telão, palavra em limão)
+    perguntas=[
+        dict(tema="grau",
+             pergunta=[("Dar grau na rua é", "Dar"), ("infração de que tipo?", "infração")],
+             opcoes=dict(A=["Leve"], B=["Média"], C=["Gravíssima"]), certa="C",
+             explicacao=dict(linhas=["Multa e suspensão", "da carteira"], gatilho="Multa", destaque="suspensão"),
+             ponto=dict(texto="Ponto pra quem marcou a C", gatilho="Ponto")),
+        dict(tema="blitz / documento",
+             pergunta=[("Na blitz, dá pra mostrar", "Na"), ("o documento da moto no celular?", "documento")],
+             opcoes=dict(A=["Não, só impresso"], B=["Sim, o CRLV digital"], C=["Só a nota fiscal"]), certa="B",
+             explicacao=dict(linhas=["O CRLV digital", "vale na blitz"], gatilho="CRLV", destaque="vale"),
+             # prova do app: tela REAL (v1.0.2) dentro do celular do mm.py; px da captura já rolada (rolar=30, como no estilo_8)
+             app=dict(tela="07-documentos", rolar=30, entra=("E", 0),
+                      anel=(30, 682, 1149, 974), gat_anel="guardado",          # cartão "CRLV digital" (por fora, 16 px de folga)
+                      seta=(504, 512), gat_seta="sua",                          # fim de "CG 160 Titan · 2022" (a sua moto)
+                      legenda="E no MinhaMoto|ele fica guardado|junto com a sua moto.", destaque="guardado")),
+        dict(tema="pneu", kicker="Última, a mais difícil",
+             pergunta=[("Calibrar o pneu:", "Calibrar"), ("qual é o jeito certo?", "qual")],
+             opcoes=dict(A=["Depois de rodar,", "com o pneu quente"], B=["Com o pneu frio"], C=["Tanto faz"]), certa="B",
+             explicacao=dict(linhas=["Quente, a pressão sobe", "e engana o calibrador"], gatilho="Quente", destaque="engana")),
+    ],
+    # placar: (número, título, gatilho do número, gatilho do título); o último é a "festa"
+    placar=[("0", "Garupa profissional", "Zero", "garupa"), ("1", "Piloto de domingo", "Uma", "piloto"),
+            ("2", "Motoqueiro raiz", "Duas", "motoqueiro"), ("3", "Lenda do corredor", "Acertou", "Lenda")],
+    # interação (fala 11): (texto do telão, gatilho, palavra em limão); o botão Seguir recebe o toque no gatilho "toque"
+    interacao=dict(comenta=("Comente seu título", "Comenta", "título"), marca=("Marque o amigo que ia zerar", "marca", "zerar"),
+                   segue="Segue", toque="jogar"),
 )
 # =====================================================================================================================
 
@@ -93,7 +106,7 @@ TOPO_C = 486                        # topo da certa quando vira cabeçalho da re
 FAIXA_Y = 1016                      # faixa de recado do telão (pausa, vereditos, contagem)
 PAREDE, PISO = 1168, 1536           # fundo do palco (rodapé de LED) / borda da frente (ribalta, fora da área)
 PLAT = (540, 1484, 252, 34)         # plataforma redonda iluminada: centro e raios (o apresentador pisa no centro)
-AP_X, AP_Y, AP_X_APP = 540, 1482, 822
+AP_X, AP_Y, AP_X_APP = 540, 1482, 814
 AP_ESC = 1.08                       # escala do boneco no quadro (pés em AP_Y; AP_X_APP = ao lado do celular)
 REFLETORES = (120, 215, 445, 635, 865, 960)
 PH_W, PH_TOP, PH_BIG, PH_CX0 = 440, 566, 924, 385
@@ -739,17 +752,7 @@ def balanco(t):
     """Balanço contínuo do corpo (peso de um pé pro outro): deslocamento x e inclinação em graus."""
     return 3.0 * math.sin(t * 1.25), 1.1 * math.sin(t * 1.25 + 0.6)
 
-def ap_estado(t):
-    """(x dos pés, alpha, escala) do apresentador; None = fora de cena. No app ele fica nítido sobre o palco desfocado."""
-    if t >= T.t_cta: return None
-    if T.tp0 - 0.12 <= t < T.k0:
-        if t >= T.t_ap_sai + 0.3: return None
-        q = ease_io(prog(t, T.tp0 - 0.12, 0.45)); s = ease_io(prog(t, T.t_ap_sai, 0.3))
-        return lerp(AP_X, AP_X_APP, q), 1 - s, 1.0 - 0.15 * s
-    if t >= T.k0:
-        p = prog(t, T.k0, 0.4); return AP_X, clamp(p * 4), 0.7 + 0.3 * mola(p)
-    p = prog(t, 0.0, 0.45) if T.g == "G1" else 1.0
-    return AP_X, clamp(p * 4 + 0.6), 0.8 + 0.2 * mola(p)
+# ap_estado(t): definido mais abaixo (depende da cena do app do episódio)
 
 def camada_ap(t):
     """(camada final, x, y do canto) do apresentador no quadro, ou None."""
@@ -787,133 +790,6 @@ def mascara_apresentador(t):
     lay, x0, y0, a, _ = c
     return lay.getchannel("A").point(lambda v: 255 if v > 40 else 0), x0, y0
 
-# ---------- peças do telão ----------
-@functools.lru_cache(maxsize=None)
-def peca_letra(letra, tam, estado):
-    if estado == "certa": c1, c2, cb, ct = (220, 255, 84), (176, 232, 0), BRANCO, NAVY
-    elif estado == "apagada": c1, c2, cb, ct = (26, 44, 80), (13, 26, 52), (54, 76, 114), (104, 124, 158)
-    else: c1, c2, cb, ct = AZUL_CLARO, AZUL_ESC, BRANCO, BRANCO
-    lay = grad_ret(tam, tam, int(tam * 0.27), c1, c2, borda=cb, esp=max(3, tam // 34))
-    g = glifo(letra, 800, int(tam * 0.66), ct); lay.alpha_composite(g, ((tam - g.width) // 2, (tam - g.height) // 2))
-    return lay
-
-OPCOES = EP["opcoes"]; CERTA = EP["certa"]
-ERRADAS = [v[0] for v in EP["vereditos"]]
-assert sorted(ERRADAS + [CERTA]) == ["A", "B", "C"]
-if EP["numero"] == 1 and N == 5:                                    # episódio 1 = roteiro aprovado do voz.py
-    for l in "ABC": assert " ".join(OPCOES[l]) == voz.QUIZ[l], l
-    assert CERTA == voz.QUIZ["certa"]
-OP_TX = 112; OP_TW = LIN_W - OP_TX - 26
-OP_TAM = corpo_que_cabe([l for ls in OPCOES.values() for l in ls], 700, 42, OP_TW)                 # as três no MESMO corpo
-
-@functools.lru_cache(maxsize=None)
-def linha_opcao(letra, estado):
-    w, h = LIN_W, LIN_H
-    if estado == "certa": lay = grad_ret(w, h, 38, (46, 132, 250), (0, 90, 214), borda=LIMAO, esp=5)
-    elif estado == "apagada": lay = grad_ret(w, h, 38, (10, 26, 56), (6, 18, 42), borda=(38, 58, 94), esp=2)
-    else: lay = grad_ret(w, h, 38, (22, 80, 176), (12, 54, 134), borda=AZUL_CLARO, esp=3)
-    lay.alpha_composite(peca_letra(letra, 76, estado), (18, (h - 76) // 2))
-    if estado == "apagada": lay.alpha_composite(xis(44), (18 + 76 - 32, (h - 76) // 2 + 76 - 32))
-    ls = OPCOES[letra]; cor = (118, 136, 166) if estado == "apagada" else BRANCO
-    tam = OP_TAM; passo = int(tam * 1.16); alt = linha("Ag", 700, tam, cor).height
-    y0 = (h - (passo * (len(ls) - 1) + alt)) // 2
-    for i, l in enumerate(ls):
-        assert larg(l, 700, tam) <= OP_TW, l
-        lay.alpha_composite(linha(l, 700, tam, cor), (OP_TX - 4, y0 + i * passo))
-    return lay
-
-@functools.lru_cache(maxsize=1)
-def selo_certa():
-    return mm._pilula("Resposta certa", 700, 28, LIMAO, NAVY, (22, 6), None, "", AZUL, None)
-
-ITENS = EP["itens"]; DEST = EP["item_destaque"]
-ITEM_H = tuple(196 if i == DEST else 78 for i in range(len(ITENS)))
-ITEM_Y = tuple(602 + sum(ITEM_H[:i]) + 8 * i for i in range(len(ITENS)))
-assert ITEM_Y[-1] + ITEM_H[-1] <= FAIXA_Y - 36
-IT_TX = 110
-IT_TAM = min(50, corpo_que_cabe(list(ITENS), 700, 56, LIN_W - IT_TX - 30))
-
-@functools.lru_cache(maxsize=None)
-def item_telao(i, com_selo):
-    """Item da resposta: nome grande. O destaque leva o selo (em "quase") e a linha de explicação."""
-    w, h = LIN_W, ITEM_H[i]; destaque = i == DEST
-    if destaque: lay = grad_ret(w, h, 38, (30, 96, 204), (14, 62, 150), borda=LIMAO, esp=4)
-    else:
-        lay = novo(tam=(w, h)); lay.alpha_composite(aa(w, 4, lambda d, S: d.rounded_rectangle((IT_TX * S, 0, (w - 24) * S, 3 * S), 2 * S, fill=(120, 170, 240, 90))), (0, h - 6))
-    cf = LIMAO if destaque else AZUL_CLARO
-    ok = aa(60, 60, lambda d, S: (d.ellipse((0, 0, 60 * S - 1, 60 * S - 1), fill=cf + (255,)),
-                                  d.line((17 * S, 31 * S, 26 * S, 40 * S, 43 * S, 21 * S), fill=NAVY + (255,), width=7 * S, joint="curve")))
-    alt = linha("Ag", 700, IT_TAM, BRANCO).height
-    if destaque:
-        if com_selo:
-            p = mm._pilula(EP["selo_destaque"], 700, 28, LIMAO, NAVY, (22, 6), None, "", AZUL, None); lay.alpha_composite(p, (IT_TX - 2, 16))
-        y = 58; lay.alpha_composite(linha(ITENS[i], 700, IT_TAM, BRANCO), (IT_TX - 4, y))
-        ex = linha(EP["explicacao"], 500, 34, GELO); ye = y + alt - 10; assert ye + ex.height <= h - 6
-        lay.alpha_composite(ex, (IT_TX - 4, ye))
-        lay.alpha_composite(ok, (30, y + alt // 2 - 30))
-    else:
-        y = (h - alt) // 2 - 2; lay.alpha_composite(linha(ITENS[i], 700, IT_TAM, BRANCO), (IT_TX - 4, y)); lay.alpha_composite(ok, (30, y + alt // 2 - 30))
-    return lay
-
-@functools.lru_cache(maxsize=None)
-def _roda_digitos(cw, ch, tam):
-    lay = novo(tam=(cw, ch * 11))
-    for i in range(11):
-        g = glifo(str(i % 10), 800, tam, BRANCO); lay.alpha_composite(g, ((cw - g.width) // 2, i * ch + (ch - g.height) // 2))
-    return lay
-
-@functools.lru_cache(maxsize=1)
-def _caixa_digito(cw, ch):
-    cx = grad_ret(cw, ch, 16, (3, 14, 36), (8, 30, 72), borda=(58, 106, 186), esp=3)
-    luz = aa(cw, ch, lambda d, S: d.rectangle((0, 0, cw * S, ch * S * 0.5), fill=(255, 255, 255, 14)), 1)
-    luz.putalpha(ImageChops.multiply(luz.getchannel("A"), cx.getchannel("A"))); return cx, luz
-
-def hodometro(v):
-    """Hodômetro de tambor girando até v (até 99.999)."""
-    cw, ch, gap = 96, 132, 10; km = glifo("km", 700, 64, AZUL_CLARO); pt = glifo(".", 800, 96, BRANCO)
-    wt = 5 * cw + 5 * gap + pt.width + 18 + km.width; lay = novo(tam=(wt, ch)); x = 0
-    caixa, luz = _caixa_digito(cw, ch); roda = _roda_digitos(cw, ch, 96); m = caixa.getchannel("A")
-    for i, k in enumerate((4, 3, 2, 1, 0)):
-        xx = v / 10 ** k; d = math.floor(xx); f = xx - d
-        off = (xx % 10) if k == 0 else (d % 10) + clamp((f - 0.9) * 10)
-        lay.alpha_composite(caixa, (x, 0))
-        tira = roda.crop((0, int(off * ch), cw, int(off * ch) + ch)); tira.putalpha(ImageChops.multiply(tira.getchannel("A"), m))
-        lay.alpha_composite(tira, (x, 0)); lay.alpha_composite(luz, (x, 0)); x += cw + gap
-        if i == 1: lay.alpha_composite(pt, (x - 2, ch - pt.height - 6)); x += pt.width + gap - 4
-    lay.alpha_composite(km, (x + 8, ch - km.height - 14))
-    return lay
-
-def relogio(img, cx, cy, r, digito, frac, pulso, alpha=1.0, k=1.0):
-    """Contagem falada (3, 2, 1): disco + anel que esvazia + número que salta a cada tique."""
-    if alpha <= 0.01: return
-    n = 2 * r + 24; esp = max(8, r // 8)
-    def f(d, S):
-        c = n * S / 2
-        d.ellipse((c - r * S, c - r * S, c + r * S, c + r * S), fill=(5, 22, 60, 255), outline=(40, 84, 160, 255), width=esp * S)
-        if frac > 0.002:
-            d.arc((c - r * S, c - r * S, c + r * S, c + r * S), -90, -90 + 360 * frac, fill=AZUL_CLARO + (255,), width=esp * S)
-    cola_centro(img, aa(n, n, f), cx, cy, alpha, k)
-    g = glifo(str(digito), 800, int(r * 1.26), BRANCO)
-    cola_centro(img, g, cx, cy, alpha, k * (1 + 0.42 * (1 - ease(pulso)) if pulso < 1 else 1.0))
-
-def cronometro(img, cx, cy, r, resta, total, alpha=1.0):
-    """Gancho G2: relógio correndo."""
-    if alpha <= 0.01: return
-    n = 2 * r + 60; frac = clamp(resta / total); esp = 18
-    def f(d, S):
-        c = n * S / 2
-        d.ellipse((c - r * S, c - r * S, c + r * S, c + r * S), fill=(5, 22, 60, 255), outline=(40, 84, 160, 255), width=esp * S)
-        d.arc((c - r * S, c - r * S, c + r * S, c + r * S), -90, -90 + 360 * frac, fill=AZUL_CLARO + (255,), width=esp * S)
-        a = math.radians(-90 + 360 * frac); mx, my = c + math.cos(a) * r * S, c + math.sin(a) * r * S
-        d.ellipse((mx - 20 * S, my - 20 * S, mx + 20 * S, my + 20 * S), fill=QUENTE + (255,), outline=BRANCO + (255,), width=4 * S)
-    cola(img, aa(n, n, f), cx - n / 2, cy - n / 2, alpha)
-    seg = max(0.0, resta); a_, b_ = int(seg), int(seg * 10) % 10
-    cola_centro(img, glifo(str(a_), 800, 150, BRANCO), cx - 74, cy, alpha); cola_centro(img, glifo(",", 800, 150, BRANCO), cx, cy + 54, alpha)
-    cola_centro(img, glifo(str(b_), 800, 150, GELO), cx + 74, cy, alpha)
-
-
-# ---------- linha do tempo (tudo vem do tempo da fala) ----------
-class Tempo: pass
 
 def _blocos_mao(pal, frases, rotulo):
     """Blocos de legenda à mão: cada frase (separada por |) tem que bater, palavra a palavra, com a fala."""
@@ -927,177 +803,458 @@ def _blocos_mao(pal, frases, rotulo):
     assert k == len(pal), f"{rotulo}: a legenda não cobre a fala inteira ({k} de {len(pal)} palavras)"
     return out
 
-def linha_do_tempo(g):
-    tp = voz.tempos(N, g); T = Tempo(); T.tp, T.g = tp, g
-    pt = lambda s, f, o=0: voz.palavra_t(tp, s, fala=f, ocorrencia=o)
-    pal = tp["palavras"]
-    T.h0, T.h1 = voz.fala_t(tp, 0); T.q0, T.q1 = voz.fala_t(tp, 1)
-    f0 = [p for p in pal if p["fala"] == 0]
-    if g == "G1":
-        # fala 0 = título (abertura) + carimbo + legenda; as três juntas cobrem a fala inteira
-        na, nc = len(EP["abertura"].split()), len(EP["carimbo"].split())
-        assert all(_mesma(p["w"], w) for p, w in zip(f0, EP["abertura"].split() + EP["carimbo"].split())), [p["w"] for p in f0]
-        T.t_voa = f0[na]["t0"]                                             # "Valendo": o título voa pra placa
-        T.t_carimbo = f0[na]["t0"]
-        T.leg_gancho = _blocos_mao(f0[na + nc:], EP["legenda_gancho"], "gancho")
-        T.t_fim_carimbo = T.leg_gancho[0][0]["t0"] - 0.05
+
+# =====================================================================================================================
+# QUIZ DE 3 PERGUNTAS (miolo novo, 15/12)
+# =====================================================================================================================
+PERG = EP["perguntas"]; NQ = len(PERG)
+assert NQ == 3 and all(sorted(q["opcoes"]) == ["A", "B", "C"] and q["certa"] in "ABC" for q in PERG)
+HDR_Y = 503                                  # centro do cabeçalho do telão (projeto)
+Q_Y0, OP_GAP, CONT_MAX = 556, 8, 972         # topo da pergunta; nada de texto abaixo de CONT_MAX (o capacete fica livre)
+OP_H = {1: 78, 2: 108}
+OP_TX = 112; OP_TW = LIN_W - OP_TX - 26
+Q_TAM = corpo_que_cabe([l for q in PERG for l, _ in q["pergunta"]], 700, 46, LIN_W)          # um corpo só pras perguntas
+OP_TAM = corpo_que_cabe([l for q in PERG for ls in q["opcoes"].values() for l in ls], 700, 42, OP_TW)  # e um pras opções
+Q_PASSO = int(Q_TAM * 1.24)
+EXP_TAM = corpo_que_cabe([l for q in PERG for l in q["explicacao"]["linhas"]], 700, 50, LIN_W)
+
+def _layout(qi):
+    q = PERG[qi]; assert len(q["pergunta"]) <= 2, "pergunta com mais de 2 linhas não cabe no telão"
+    y = Q_Y0 + len(q["pergunta"]) * Q_PASSO + 14; out = {}
+    for l in "ABC":
+        h = OP_H[len(q["opcoes"][l])]; out[l] = (y, h); y += h + OP_GAP
+    assert y - OP_GAP <= CONT_MAX, (qi, y)
+    return out
+LAY = [_layout(i) for i in range(NQ)]
+REG = None                                    # quando é lista, o telão anota as caixas de texto (projeto) pra conferência
+
+def reg(caixa):
+    if REG is not None and caixa: REG.append(tuple(caixa))
+    return caixa
+
+def tx(cv, s, cx, y, peso, tam, cor=BRANCO, a=1.0, dest="", cor_dest=LIMAO, k=1.0):
+    if a <= 0.01: return
+    assert larg(s, peso, tam) <= LIN_W + 40, s
+    reg(texto(cv, s, cx, y, peso, tam, cor, a, dest, cor_dest, "m", False, k))
+
+def cc(cv, lay, cx, cy, a=1.0, k=1.0, graus=0.0, registra=True):
+    if a <= 0.01: return
+    b = cola_centro(cv, lay, cx, cy, a, k, graus)
+    if registra: reg(b)
+
+
+# ---------- peças do telão ----------
+@functools.lru_cache(maxsize=None)
+def peca_letra(letra, tam, estado):
+    if estado == "certa": c1, c2, cb, ct = (220, 255, 84), (176, 232, 0), BRANCO, NAVY
+    elif estado == "apagada": c1, c2, cb, ct = (26, 44, 80), (13, 26, 52), (54, 76, 114), (104, 124, 158)
+    else: c1, c2, cb, ct = AZUL_CLARO, AZUL_ESC, BRANCO, BRANCO
+    lay = grad_ret(tam, tam, int(tam * 0.27), c1, c2, borda=cb, esp=max(3, tam // 34))
+    g = glifo(letra, 800, int(tam * 0.66), ct); lay.alpha_composite(g, ((tam - g.width) // 2, (tam - g.height) // 2))
+    return lay
+
+@functools.lru_cache(maxsize=None)
+def linha_opcao(qi, letra, estado):
+    w, h = LIN_W, LAY[qi][letra][1]
+    if estado == "certa": lay = grad_ret(w, h, 34, (46, 132, 250), (0, 90, 214), borda=LIMAO, esp=5)
+    elif estado == "apagada": lay = grad_ret(w, h, 34, (10, 26, 56), (6, 18, 42), borda=(38, 58, 94), esp=2)
+    else: lay = grad_ret(w, h, 34, (22, 80, 176), (12, 54, 134), borda=AZUL_CLARO, esp=3)
+    lay.alpha_composite(peca_letra(letra, 66, estado), (16, (h - 66) // 2))
+    if estado == "apagada": lay.alpha_composite(xis(40), (16 + 66 - 28, (h - 66) // 2 + 66 - 28))
+    ls = PERG[qi]["opcoes"][letra]; cor = (118, 136, 166) if estado == "apagada" else BRANCO
+    passo = int(OP_TAM * 1.18); alt = linha("Ag", 700, OP_TAM, cor).height
+    y0 = (h - (passo * (len(ls) - 1) + alt)) // 2
+    for i, l in enumerate(ls):
+        assert larg(l, 700, OP_TAM) <= OP_TW, l
+        lay.alpha_composite(linha(l, 700, OP_TAM, cor), (OP_TX - 6, y0 + i * passo))
+    return lay
+
+@functools.lru_cache(maxsize=None)
+def chip(s, dest=""):
+    return mm._pilula(s, 700, 30, (8, 30, 72), BRANCO, (22, 8), None, dest, AZUL_CLARO, AZUL_CLARO)
+
+@functools.lru_cache(maxsize=None)
+def bolinha(estado, txt, r=22):
+    n = 2 * r + 4
+    if estado == "ok": fill, bor, ct = LIMAO, BRANCO, NAVY
+    elif estado == "atual": fill, bor, ct = AZUL, BRANCO, BRANCO
+    else: fill, bor, ct = (10, 28, 64), (70, 110, 180), (130, 158, 204)
+    lay = aa(n, n, lambda d, S: d.ellipse((2 * S, 2 * S, (n - 2) * S, (n - 2) * S), fill=fill + (255,), outline=bor + (255,), width=3 * S))
+    g = glifo(txt, 800, int(r * 1.1), ct); lay.alpha_composite(g, ((n - g.width) // 2, (n - g.height) // 2)); return lay
+
+DOT_X = [LIN_X0 + LIN_W - 24 - 58 * k for k in (2, 1, 0)]
+
+@functools.lru_cache(maxsize=None)
+def numero_grande(k):
+    a = glifo(str(k + 1), 800, 230, BRANCO); b = glifo(f"/{NQ}", 700, 92, GELO)
+    lay = novo(tam=(a.width + 14 + b.width, a.height)); lay.alpha_composite(a, (0, 0)); lay.alpha_composite(b, (a.width + 14, a.height - b.height - 6))
+    return lay
+
+@functools.lru_cache(maxsize=None)
+def pilula_limao(s, tam=34):
+    return mm._pilula(s, 700, tam, LIMAO, NAVY, (26, 10), None, "", NAVY, None)
+
+@functools.lru_cache(maxsize=None)
+def pilula_ponto(s, letra):
+    p = mm._pilula(s, 700, 34, (8, 30, 72), BRANCO, (26, 12), None, letra, LIMAO, LIMAO)
+    b = aa(64, 64, lambda d, S: d.ellipse((0, 0, 64 * S - 1, 64 * S - 1), fill=LIMAO + (255,)))
+    g = glifo("+1", 800, 30, NAVY); b.alpha_composite(g, ((64 - g.width) // 2, (64 - g.height) // 2))
+    lay = novo(tam=(64 + 14 + p.width, max(64, p.height))); lay.alpha_composite(b, (0, (lay.height - 64) // 2))
+    lay.alpha_composite(p, (78, (lay.height - p.height) // 2)); return lay
+
+@functools.lru_cache(maxsize=1)
+def _disco_conta():
+    return aa(300, 300, lambda d, S: d.ellipse((0, 0, 300 * S - 1, 300 * S - 1), fill=(4, 18, 50, 225), outline=AZUL_CLARO + (255,), width=6 * S))
+
+def relogio(img, cx, cy, r, digito, frac, pulso, alpha=1.0, k=1.0):
+    """Relógio pequeno do cabeçalho: disco + anel que esvazia + número que salta a cada tique."""
+    if alpha <= 0.01: return
+    n = 2 * r + 24; esp = max(6, r // 6)
+    def f(d, S):
+        c = n * S / 2
+        d.ellipse((c - r * S, c - r * S, c + r * S, c + r * S), fill=(5, 22, 60, 255), outline=(40, 84, 160, 255), width=esp * S)
+        if frac > 0.002: d.arc((c - r * S, c - r * S, c + r * S, c + r * S), -90, -90 + 360 * frac, fill=LIMAO + (255,), width=esp * S)
+    cc(img, aa(n, n, f), cx, cy, alpha, k)
+    cc(img, glifo(str(digito), 800, int(r * 1.2), BRANCO), cx, cy, alpha, k * (1 + 0.42 * (1 - ease(pulso)) if pulso < 1 else 1.0))
+
+
+# ---------- linha do tempo (tudo vem do tempo das palavras) ----------
+class Tempo: pass
+_SINT = os.path.join(TMP, "sintetico-R1-5-G1.json")
+
+def gera_sintetico(g="G1", ritmo=2.6, pausa=0.35):
+    """Tempo SINTÉTICO no formato do alinhar.py: ~2,6 palavras/s, 0,35 s entre falas, '3… 2… 1…' com 1 s por número."""
+    pal, fl, t = [], [], 0.2
+    for k, f in enumerate(voz.falas(N, g)):
+        ws = f.split(); t0 = t; conta = all(re.fullmatch(r"\d…", w) for w in ws)
+        for i, w in enumerate(ws):
+            d = 0.55 if conta else 1 / ritmo - 0.04
+            pal.append(dict(w=w, t0=round(t, 3), t1=round(t + d, 3), fala=k)); t += 1.0 if conta else 1 / ritmo
+            if not conta and w[-1] in ".!?:" and i < len(ws) - 1: t += 0.12
+        t = pal[-1]["t1"] + pausa
+        fl.append(dict(texto=f, t0=t0, t1=pal[-1]["t1"]))
+    d = dict(palavras=pal, falas=fl, dur=round(pal[-1]["t1"] + 0.3, 3), voz="sintetico", modelo="-", alinhamento="sintetico")
+    os.makedirs(TMP, exist_ok=True); json.dump(d, open(_SINT, "w", encoding="utf-8"), ensure_ascii=False, indent=1); return d
+
+def carrega_tempos(g, sintetico):
+    if sintetico:
+        d = json.load(open(_SINT, encoding="utf-8")) if os.path.exists(_SINT) else gera_sintetico(g)
+        d["audio"], d["real"] = None, False
     else:
-        T.t_voa = -1.0; T.t_carimbo = T.t_fim_carimbo = -1.0
-        T.leg_gancho = _blocos_mao(f0, "Tem 3 segundos.|Sua moto|depende disso.", "gancho G2")
-    T.dest_gancho = set(EP["destaque_gancho"].split("|")) if g == "G1" else {"3", "segundos"}
-    T.t_sai_gancho = T.q0 - 0.08
-    T.t_od0, T.t_od1 = T.t_sai_gancho + 0.2, pt(EP["gat_km"][1], 1) + 0.25       # o hodômetro já entra girando
-    T.t_q, T.t_q2 = pt(EP["gat_pergunta"][0], 1) - 0.06, pt(EP["gat_pergunta"][1], 1) - 0.04
-    T.t_op = [pt(EP["gat_opcoes"], 1) + 0.3 * i for i in range(3)]
-    T.t_pausa = max(pt(EP["gat_pausa"], 1), T.t_op[2] + 0.15)
-    T.c0, T.c1 = voz.fala_t(tp, 2); T.n = [pt("3", 2), pt("2", 2), pt("1", 2)]; T.t_buz = T.c1 + 0.08
-    T.t_rel0, T.t_rel1 = max(T.n[0] - 0.2, T.t_pausa + 0.6), T.t_buz + 0.45
-    T.ver = {}
-    for letra, cit, off, frase, reacao in EP["vereditos"]:
-        T.ver[letra] = (pt(cit[0], 3, cit[1]), pt(off[0], 3, off[1]), frase, reacao)
-    (a_c, a_o, _, _), (b_c, b_o, _, _) = T.ver[ERRADAS[0]], T.ver[ERRADAS[1]]
-    T.r0, T.r1 = voz.fala_t(tp, 4)
-    T.t_m = T.r0 + 0.2                                                    # a certa sobe e vira cabeçalho
-    T.t_it = [T.t_m + 0.34, T.t_m + 0.34, T.t_m + 0.55]
-    T.t_selo = max(pt(EP["gat_selo"], 4) - 0.06, T.t_it[2] + 0.3)
-    T.p0, T.p1 = voz.fala_t(tp, 5); T.tp0 = max(pt("MinhaMoto", 5), T.t_it[2] + 2.4)   # celular entra
-    ga = EP["gat_app"]
-    def pg(g, f): return pt(g[0], f, g[1]) if isinstance(g, tuple) else pt(g, f)
-    tm = pg(ga["modelo"], 5)
-    T.t_zB = min(tm - 0.3, max(T.tp0 + 1.25, tm - 0.6))                 # celular inteiro (≥ 1,25 s) e depois o zoom
-    T.t_ap_sai = T.t_zB - 0.1
-    T.t_seta = max(tm, T.t_zB + 0.45)
-    T.t_toque = max(pg(ga["toque"], 5), T.t_seta + 0.45); T.t_troca = T.t_toque + 0.14
-    T.t_anel = max(pg(ga["anel"], 5), T.t_troca + 0.5)
-    T.k0 = voz.fala_t(tp, 6)[0]                                           # "Comenta a letra…" no telão
-    T.t_cel_sai = T.k0 + 0.25                                             # o aviso fica mais tempo pra ler
-    T.t_cta = pt(EP["gat_cta"], 6) - 0.1                                  # mm.cta entra em "E baixa o app…"
-    T.dur = round(max(tp["dur"], T.t_cta + mm.CTA_DUR + 0.1, voz.fala_t(tp, 6)[1] + 1.0), 2)
-    T.leg_app = _blocos_mao([p for p in pal if p["fala"] == 5], EP["legenda_app"], "app")
-    T.dest_app = set(EP["destaque_app"].split("|"))
-    T.leg_tam = 74                                                        # um corpo só pra todos os blocos
-    while max(larg(" ".join(p["w"] for p in b), 800, T.leg_tam) for b in T.leg_gancho + T.leg_app) > mm.TX1 - mm.TX0 - 10: T.leg_tam -= 1
+        d = voz.tempos(N, g)
+    esperado = voz.falas(N, g)
+    assert [f["texto"] for f in d["falas"]] == esperado, \
+        "o JSON de tempos não é deste roteiro (voz antiga?). Gere a voz nova + alinhar.py, ou rode com --sintetico."
+    return d
+
+def linha_do_tempo(g, sintetico=False):
+    tp = carrega_tempos(g, sintetico); T = Tempo(); T.tp, T.g = tp, g; pal = tp["palavras"]
+    def pt(s, f, o=0):
+        if isinstance(s, tuple): s, o = s
+        return voz.palavra_t(tp, s, fala=f, ocorrencia=o)
+    def letra_t(f, l):
+        return next(p["t0"] for p in pal if p["fala"] == f and p["w"] == l + ":")
+    ft = lambda i: voz.fala_t(tp, i)
+    T.t_cta = 1e9                                                     # (a vinheta fica até o fim: não há CTA de loja)
+    # gancho
+    T.t_voa = pt(EP["gancho"]["voa"], 0); T.t_tres = T.t_voa + 0.12
+    T.t_conte = pt(EP["gancho"]["conte"][0], 0)
+    # perguntas
+    T.Q = []
+    for k, q in enumerate(PERG):
+        fq, fc, fr = 1 + 3 * k, 2 + 3 * k, 3 + 3 * k; Q = Tempo(); Q.k = k
+        Q.sw = ft(fq)[0] - 0.06                                        # giro do telão (meio do giro)
+        Q.t_lin = [pt(gat, fq) - 0.05 for _, gat in q["pergunta"]]; Q.t_q = Q.t_lin[0]
+        Q.t_op = {l: letra_t(fq, l) - 0.05 for l in "ABC"}
+        Q.n = [pt("3", fc), pt("2", fc), pt("1", fc)]; Q.c1 = ft(fc)[1]
+        Q.r0 = ft(fr)[0] - 0.03                                        # revelação na 1ª palavra
+        Q.ten0 = Q.n[0] - 0.35                                         # luz baixa
+        ex = q["explicacao"]; Q.t_exp = pt(ex["gatilho"], fr) - 0.05; Q.t_sobe = max(Q.r0 + 0.55, Q.t_exp - 0.32); Q.t_exp = max(Q.t_exp, Q.t_sobe + 0.15)
+        Q.t_ponto = pt(q["ponto"]["gatilho"], fr) - 0.05 if q.get("ponto") else None
+        Q.fim = ft(fr + 1)[0] - 0.06                                   # = giro da fase seguinte
+        if q.get("app"):
+            ap = q["app"]; A = Tempo(); T.A = A; A.qi = k
+            A.tp0 = pt(ap["entra"], fr) - 0.05
+            A.t_zB = max(A.tp0 + 1.15, pt(ap["gat_anel"], fr) - 0.2); A.t_ap_sai = A.t_zB - 0.1
+            A.t_anel = A.t_zB + 0.62
+            A.t_seta = max(pt(ap["gat_seta"], fr), A.t_anel + 0.3)
+            A.t_cel_sai = Q.fim + 0.12
+            ws = [p for p in pal if p["fala"] == fr and p["t0"] >= A.tp0 - 0.01]
+            T.leg_app = _blocos_mao(ws, ap["legenda"], "app"); T.dest_app = set(ap["destaque"].split("|"))
+            assert ex and Q.t_exp < A.tp0 - 1.2, "a explicação precisa de tempo no telão antes do celular"
+        T.Q.append(Q)
+    assert hasattr(T, "A"), "o episódio precisa da prova com o app em uma das perguntas"
+    # placar
+    P = Tempo(); T.P = P; P.sw = ft(10)[0] - 0.06
+    P.t_num = [pt(r[2], 10) - 0.05 for r in EP["placar"]]; P.t_tit = [pt(r[3], 10) - 0.05 for r in EP["placar"]]
+    P.lenda = P.t_tit[-1]
+    # interação
+    C = Tempo(); T.C = C; C.sw = ft(11)[0] - 0.06; it = EP["interacao"]
+    C.t_com = pt(it["comenta"][1], 11) - 0.05; C.t_mar = pt(it["marca"][1], 11) - 0.05; C.t_seg = pt(it["segue"], 11) - 0.05
+    C.t_toque = max(pt(it["toque"], 11), C.t_seg + 0.7)
+    T.dur = round(max(tp["dur"] + 0.2, ft(11)[1] + 3.3), 2)
+    T.flips = [(T.Q[0].sw, "x"), (T.Q[1].sw, "y"), (T.Q[2].sw, "x"), (P.sw, "y"), (C.sw, "x")]
+    T.leg_tam = 74
+    while max(larg(" ".join(p["w"] for p in b), 800, T.leg_tam) for b in T.leg_app) > mm.TX1 - mm.TX0 - 10: T.leg_tam -= 1
     # apresentador: (início, pose, parâmetros)
-    ang_op = (150, 140, 118)                                             # a C (mais baixa) já com o braço baixo: a faixa da pausa entra logo depois
-    ps = [(0.0, "acena", {})] if g == "G1" else [(0.0, "pausa", {})]
-    if g == "G1":
-        ps += [(T.t_voa, "apresenta", {}), (T.leg_gancho[0][0]["t0"], "fala", {}), (T.leg_gancho[-1][0]["t0"], "aponta", dict(ang=146))]
-    ps += [(T.q0 - 0.05, "aponta", dict(ang=146)), (T.t_q - 0.05, "pensa", {})]
-    ps += [(T.t_op[i], "aponta", dict(ang=ang_op[i])) for i in range(3)]
-    ps += [(T.t_pausa, "pausa", {}), (T.n[0] - 0.06, "conta", dict(mao="n3")), (T.n[1] - 0.06, "conta", dict(mao="n2")),
-           (T.n[2] - 0.06, "conta", dict(mao="n1")), (T.t_buz, "apresenta", {})]
-    lin_i = {l: i for i, l in enumerate("ABC")}
-    for letra in ERRADAS:
-        cit, off, _, reacao = T.ver[letra]
-        ps += [(cit - 0.1, "aponta", dict(ang=(114, 110, 106)[lin_i[letra]])), (off, reacao, {})]   # baixo: a faixa do veredito está no ar
-    ps += [(T.r0, "comemora", {}), (T.r0 + 1.25, "aponta", dict(ang=146)), (T.t_selo - 0.1, "aponta", dict(ang=134)),
-           (T.tp0 - 0.12, "aponta_cel", {}), (T.k0, "aponta", dict(ang=142)), (pt("chutou", 6) + 0.1, "acena", {})]
+    ps = [(0.0, "acena", {}), (T.t_voa, "apresenta", {}), (T.t_conte, "fala", {})]
+    for k, Q in enumerate(T.Q):
+        ps += [(Q.sw, "apresenta", {}), (Q.t_q, "aponta", dict(ang=146))]
+        ps += [(Q.t_op[l], "aponta", dict(ang=a)) for l, a in zip("ABC", (148, 138, 126))]
+        ps += [(Q.t_op["C"] + 0.75, "pensa", {})]
+        ps += [(Q.n[i] - 0.06, "conta", dict(mao=m)) for i, m in enumerate(("n3", "n2", "n1"))]
+        ps += [(Q.r0, "comemora", {}), (Q.r0 + 1.15, "aponta", dict(ang=144))]
+        if k == T.A.qi: ps += [(T.A.tp0 - 0.12, "aponta_cel", {}), (T.A.t_cel_sai, "apresenta", {})]
+    ps += [(P.sw, "apresenta", {})] + [(x, "aponta", dict(ang=a)) for x, a in zip(P.t_num, (146, 140, 134, 128))]
+    ps += [(P.lenda, "comemora", {}), (C.sw, "apresenta", {}), (C.t_com, "aponta", dict(ang=146)), (C.t_mar, "aponta", dict(ang=138)),
+           (C.t_seg, "aponta", dict(ang=128)), (C.t_toque + 0.4, "acena", {})]
     T.poses = sorted(ps, key=lambda x: x[0])
-    ordem = [0, T.t_voa if g == "G1" else 0, T.t_sai_gancho, T.t_od0, T.t_q, T.t_q2, T.t_op[0], T.t_op[2], T.t_pausa, T.t_rel0, T.n[0], T.t_buz,
-             a_c, a_o, b_c, b_o, T.r0, T.t_m, T.t_it[0], T.t_it[2], T.t_selo, T.tp0, T.t_ap_sai, T.t_zB, T.t_seta, T.t_toque, T.t_troca,
-             T.t_anel, T.k0, T.t_cel_sai, T.t_cta, T.dur]
-    assert all(a <= b for a, b in zip(ordem, ordem[1:])), ordem
-    assert T.t_zB - T.tp0 >= 1.2, "o celular tem que aparecer inteiro antes do zoom"
-    assert T.t_cel_sai - T.t_troca >= 2.3, "a tela do aviso tem que ficar limpa ≥ 2,3 s (tempo de ler o \"faltam\")"
-    assert T.dur - T.t_cta >= 3.5 and T.dur <= 36.5, (T.t_cta, T.dur)
+    ordem = [0, T.t_voa, T.t_conte]
+    for Q in T.Q:
+        ordem += [Q.sw, Q.t_q] + Q.t_lin + [Q.t_op[l] for l in "ABC"] + Q.n + [Q.r0, Q.t_sobe, Q.t_exp] + ([Q.t_ponto] if Q.t_ponto else [])
+        if Q.k == T.A.qi: ordem += [T.A.tp0, T.A.t_zB, T.A.t_anel, T.A.t_seta, T.A.t_cel_sai - 0.12]
+    ordem += [P.sw] + [x for ab in zip(P.t_num, P.t_tit) for x in ab] + [C.sw, C.t_com, C.t_mar, C.t_seg, C.t_toque, T.dur]
+    assert all(a <= b + 1e-6 for a, b in zip(ordem, ordem[1:])), ordem
+    assert T.A.t_zB - T.A.tp0 >= 1.1, "o celular tem que aparecer inteiro antes do zoom"
+    assert T.dur - C.sw >= 3.5
     return T
 
 T = None
 
 
-# ---------- o telão, fase a fase ----------
+# ---------- fase do telão ----------
+def fase(t):
+    """('gancho' | 'q' | 'placar' | 'cta', índice)"""
+    if t < T.Q[0].sw: return "gancho", -1
+    for k in range(NQ - 1, -1, -1):
+        if t >= T.Q[k].sw and t < (T.Q[k + 1].sw if k + 1 < NQ else T.P.sw): return "q", k
+    return ("cta", -1) if t >= T.C.sw else ("placar", -1)
+
+def tensao(t):
+    """Luz baixa da contagem (0..1)."""
+    f = 0.0
+    for Q in T.Q: f = max(f, ease(prog(t, Q.ten0, 0.3)) * (1 - ease(prog(t, Q.r0, 0.12))))
+    return f
+
+def tiques(): return [x for Q in T.Q for x in Q.n]
+
 def lamp_forcas(t, n, passo=3, vel=7.0):
-    """Lâmpadas correndo; piscam todas juntas na abertura, nos aplausos, no tique e na buzina."""
-    if T.g == "G1" and t < 0.35: return [1.0 if i < n * t / 0.35 else 0.0 for i in range(n)]
-    festa = (T.g == "G1" and t < 1.8) or (T.r0 <= t < T.r0 + 1.7)
-    tiq = any(0 <= t - x < 0.13 for x in T.n)
-    buz = T.t_buz <= t < T.t_buz + 0.55
-    if tiq: return [1.0] * n
-    if buz: return [1.0 if int(t * 14) % 2 == 0 else 0.0] * n
-    if festa: return [1.0 if (i + int(t * 7)) % 2 == 0 else 0.4 for i in range(n)]
+    """LEDs correndo; piscam juntos nos tiques; festa na abertura, nas revelações e na 'Lenda'."""
+    if t < 0.35: return [1.0 if i < n * t / 0.35 else 0.0 for i in range(n)]
+    if any(0 <= t - x < 0.14 for x in tiques()): return [1.0] * n
+    if tensao(t) > 0.5: return [0.35] * n
+    festa = t < 1.6 or any(Q.r0 <= t < Q.r0 + 1.5 for Q in T.Q) or (T.P.lenda <= t < T.P.lenda + 2.2)
+    if festa: return [1.0 if (i + int(t * 8)) % 2 == 0 else 0.35 for i in range(n)]
     f = int(t * vel)
     return [1.0 if (i - f) % passo == 0 else (0.5 if (i - f) % passo == 1 else 0.0) for i in range(n)]
 
-def pecas_abc(img, t, t0, cy, tam=176, ordem=(2, 0, 1), vel=0.36):
-    dt = t - t0; vez = ordem[int(max(0, dt) / vel) % 3]
-    for i, (l, x) in enumerate(zip("ABC", (300, 540, 780))):
-        p = prog(dt, 0.07 * i, 0.3)
-        if p <= 0: continue
-        k = (0.6 + 0.4 * mola(p)) * (1.07 if i == vez else 1.0); dy = -12 * abs(math.sin(dt * 3.3 + i * 0.9))
-        if i == vez: mm.brilho(img, x, cy + dy, 200, AZUL_CLARO, 0.6)
-        cola_centro(img, peca_letra(l, tam, "normal"), x, cy + dy, clamp(p * 4), k, graus=3 * math.sin(dt * 2.7 + i * 2))
 
-def abertura(img, t):
-    """Vinheta (G1): o título 'Quiz do MinhaMoto' cai no telão com brilho; em 'Valendo' ele voa pra placa e o carimbo entra."""
-    if T.g != "G1" or t >= T.t_voa + 0.45: return
+# ---------- conteúdo do telão, fase a fase (coordenadas de projeto) ----------
+def abertura(cv, t):
+    """O título 'Quiz do MinhaMoto' cai no telão com brilho; na palavra 'Três' ele voa pra vinheta."""
+    if t >= T.t_voa + 0.45: return
     tg = titulo_grande(); cy0 = 760
     if t < T.t_voa:
         cai = ease(prog(t, -0.16, 0.5)); y = lerp(cy0 - 260, cy0, cai) - 14 * math.sin(clamp((t - 0.34) / 0.3) * math.pi) * (t > 0.34)
-        k = 1.0 + 0.04 * math.sin(t * 5)
-        mm.brilho(img, CX, y, 430, AZUL_CLARO, 0.35 + 0.25 * math.exp(-max(0, t - 0.34) * 3))
-        cola_centro(img, tg, CX, y, 1.0, k)
-        for i in range(10):                                                   # brilhos girando em volta
-            a = t * 1.6 + i * 2 * math.pi / 10; rx, ry = 380, 300
-            f = 0.5 + 0.5 * math.sin(t * 7 + i * 1.3)
-            mm.brilho(img, CX + math.cos(a) * rx, cy0 + math.sin(a) * ry, 26 + 18 * f, BRANCO, 0.75 * f)
-        mm.particulas(img, CX, cy0, t - 0.34, n=22, raio=420, seed=3, dur=0.7, tam=11)
+        mm.brilho(cv, CX, y, 430, AZUL_CLARO, 0.35 + 0.25 * math.exp(-max(0, t - 0.34) * 3))
+        cc(cv, tg, CX, y, 1.0, 1.0 + 0.04 * math.sin(t * 5))
+        for i in range(10):
+            a = t * 1.6 + i * 2 * math.pi / 10; f = 0.5 + 0.5 * math.sin(t * 7 + i * 1.3)
+            mm.brilho(cv, CX + math.cos(a) * 380, cy0 + math.sin(a) * 300, 26 + 18 * f, BRANCO, 0.75 * f)
+        mm.particulas(cv, CX, cy0, t - 0.34, n=22, raio=420, seed=3, dur=0.7, tam=11)
     else:
-        q = ease_io(prog(t, T.t_voa, 0.4)); cy1 = TE[1] + ((PLACA[1] + PLACA[3]) / 2 - TE_Y) / K_T   # centro da vinheta (projeto)
+        q = ease_io(prog(t, T.t_voa, 0.4)); cy1 = TE[1] + ((PLACA[1] + PLACA[3]) / 2 - TE_Y) / K_T
         k = lerp(1.0, simbolo(92).width / simbolo(210).width / K_T, q)
-        cola_centro(img, tg, CX, lerp(cy0, cy1, q), 1 - clamp((q - 0.55) / 0.45), k)
+        cola_centro(cv, tg, CX, lerp(cy0, cy1, q), 1 - clamp((q - 0.55) / 0.45), k)
 
-def carimbo(img, t):
-    if not (T.t_carimbo <= t < T.t_fim_carimbo): return
-    p = prog(t, T.t_carimbo + 0.08, 0.3); k = 1.5 - 0.5 * mola(p)
-    s = EP["carimbo"].rstrip(":") + "!"
-    mm.brilho(img, CX, 660, 300, AZUL, 0.5 * clamp(p * 3))
-    cola_centro(img, glifo(s, 800, 120, BRANCO), CX, 660, clamp(p * 4), k, graus=-4)
+def tela_gancho(cv, t):
+    abertura(cv, t)
+    if t < T.t_tres: return
+    p = prog(t, T.t_tres, 0.4); a = clamp(p * 4)
+    tres = glifo("3", 800, 190, BRANCO); per = glifo("perguntas", 700, 76, BRANCO)
+    wt = tres.width + 22 + per.width; x0 = CX - wt / 2; k = 0.75 + 0.25 * mola(p)
+    mm.brilho(cv, CX, 640, 300, AZUL, 0.4 * a)
+    cc(cv, tres, x0 + tres.width / 2, 640, a, k); cc(cv, per, x0 + tres.width + 22 + per.width / 2, 640 + 40, a, k)
+    for i in range(NQ):                                                               # as 3 bolinhas: uma por pergunta
+        pb = prog(t, T.t_tres + 0.15 + 0.1 * i, 0.35)
+        cc(cv, bolinha("pend", str(i + 1), 34), CX + (i - 1) * 104, 800 - 8 * math.sin(t * 4 + i), clamp(pb * 4), 0.6 + 0.4 * mola(pb))
+    s, dest = EP["gancho"]["conte"][1], EP["gancho"]["conte"][2]
+    e = ease(prog(t, T.t_conte, 0.25))
+    if e > 0: tx(cv, s, CX, 890 + (1 - e) * 18, 700, 50, BRANCO, e, dest)
 
-def tela_gancho_g1(img, t):
-    """Depois do carimbo: '?' + A B C pulando (a legenda falada fica no alto do telão)."""
-    if t >= T.t_carimbo + 0.1: pecas_abc(img, t, T.t_carimbo + 0.1, 905)
-    if t >= T.t_fim_carimbo:
-        p = prog(t, T.t_fim_carimbo, 0.3)
-        cola_centro(img, glifo("?", 800, 200, BRANCO), CX, 690 - 6 * math.sin(t * 4.2), clamp(p * 4), 0.7 + 0.3 * mola(p), graus=7 * math.sin(t * 2.3))
+def cabecalho(cv, t, k, chip_txt=None, chip_a=1.0):
+    """'Pergunta n/3' à esquerda + 3 bolinhas de progresso à direita (a respondida fica limão com a letra certa)."""
+    if chip_txt and chip_a > 0.01:
+        c = chip(*chip_txt); cc(cv, c, LIN_X0 + c.width / 2, HDR_Y, chip_a, 0.8 + 0.2 * chip_a)
+    for i, x in enumerate(DOT_X):
+        Q = T.Q[i]
+        if t >= Q.r0: est, s = "ok", PERG[i]["certa"]
+        elif i == k: est, s = "atual", str(i + 1)
+        else: est, s = "pend", str(i + 1)
+        kk = 1.0
+        if est == "atual": kk = 1 + 0.06 * math.sin(t * 6)
+        if est == "ok" and t - Q.r0 < 0.5: kk = 1 + 0.5 * (1 - ease((t - Q.r0) / 0.5))
+        cc(cv, bolinha(est, s), x, HDR_Y, 1.0, kk)
 
-def tela_gancho_g2(img, t):
-    fim = T.t_sai_gancho; cronometro(img, CX, 800, 220, 3.0 * (1 - t / fim), 3.0)
+def tela_pergunta(cv, t, k):
+    _tela_pergunta(cv, t, k)
+    Q = T.Q[k]                                                                         # por cima de tudo:
+    if Q.n[0] <= t < Q.r0:                                                             # número grande salta e encolhe pro relógio
+        i = max(0, sum(1 for x in Q.n if t >= x) - 1); dig = 3 - i; dt = t - Q.n[i]
+        if dt < 0.5:
+            qd = ease_io(clamp((dt - 0.2) / 0.3)); a = clamp(dt / 0.06) * (1 - qd)
+            kd = (0.6 + 0.4 * mola(clamp(dt / 0.2))) * lerp(1.0, 0.2, qd); y = lerp(780, HDR_Y, qd)
+            mm.brilho(cv, CX, y, int(240 * kd) + 20, AZUL, 0.55 * a)
+            cc(cv, _disco_conta(), CX, y, a, kd); cc(cv, glifo(str(dig), 800, 210, BRANCO), CX, y + 4 * kd, a, kd)
 
-def tela_moto(img, t):
-    """'Uma CG 160 com 15 mil km': modelo + hodômetro girando. Quando a pergunta entra, desce e encolhe; sai antes da A."""
-    sai = prog(t, T.t_op[0] - 0.2, 0.16)
-    if t < T.t_sai_gancho or sai >= 1: return
-    desce = ease_io(prog(t, T.t_q - 0.3, 0.3)); p = prog(t, T.t_sai_gancho, 0.4)
-    k = (0.8 + 0.2 * ease(p)) * (1 - 0.2 * desce) * (1 - 0.12 * sai); a = (1 - sai) * clamp(p * 4)
-    cola_centro(img, glifo(EP["moto"], 800, 140, BRANCO), CX, lerp(660, 740, desce) + sai * 30, a, k)
-    v = EP["km"] * ease_io(prog(t, T.t_od0, T.t_od1 - T.t_od0))
-    cola_centro(img, hodometro(v), CX, lerp(850, 880, desce) + sai * 30, a, k * 0.86)
+def _tela_pergunta(cv, t, k):
+    Q, q = T.Q[k], PERG[k]
+    # intertítulo "Pergunta n/3" (+ "Última, a mais difícil")
+    sai = ease_io(prog(t, Q.t_q - 0.22, 0.24))
+    if sai < 1:
+        p = prog(t, Q.sw, 0.45); a = clamp(p * 4) * (1 - sai); kk = (0.7 + 0.3 * mola(p)) * (1 - 0.25 * sai)
+        tx(cv, "Pergunta", CX, 600 - 40 * sai, 700, 66, BRANCO, a)
+        mm.brilho(cv, CX, 800, 260, AZUL, 0.45 * a)
+        cc(cv, numero_grande(k), CX, 800 - 60 * sai, a, kk)
+        if q.get("kicker"):
+            pk = prog(t, Q.sw + 0.25, 0.35); cc(cv, pilula_limao(q["kicker"]), CX, 950 - 40 * sai, clamp(pk * 4) * (1 - sai), 0.7 + 0.3 * mola(pk))
+    cp = ease(prog(t, Q.t_q - 0.08, 0.3))
+    cabecalho(cv, t, k, (f"Pergunta {k + 1}/{NQ}", f"{k + 1}/{NQ}"), cp)
+    # contagem: relógio no centro do cabeçalho + número grande que salta e encolhe pra ele
+    if Q.n[0] - 0.2 <= t < Q.r0 + 0.1:
+        kc = ease(prog(t, Q.n[0] - 0.2, 0.2)) * (1 - ease(prog(t, Q.r0 - 0.05, 0.15)))
+        i = max(0, sum(1 for x in Q.n if t >= x) - 1); dig = 3 - i if t >= Q.n[0] else 3
+        fr = clamp(1 - (t - Q.n[0]) / max(0.01, Q.r0 - Q.n[0]))
+        relogio(cv, CX, HDR_Y, 26, dig, fr, (t - Q.n[i]) / 0.28 if t >= Q.n[0] else 1.0, kc, 0.7 + 0.3 * kc)
+    # pergunta
+    some = ease(prog(t, Q.t_sobe, 0.22))
+    for i, (s, _) in enumerate(q["pergunta"]):
+        e = ease(prog(t, Q.t_lin[i], 0.22))
+        if e > 0 and some < 1: tx(cv, s, CX, Q_Y0 + i * Q_PASSO + (1 - e) * 16 - 20 * some, 700, Q_TAM, BRANCO, e * (1 - some))
+    # opções
+    for l in "ABC":
+        p = prog(t, Q.t_op[l], 0.35)
+        if p <= 0: continue
+        y, h = LAY[k][l]; cy = y + h / 2 + (1 - ease(p)) * 24; kk = 0.95 + 0.05 * ease(p); al = clamp(p * 4); dx = 0.0; est = "normal"
+        if t >= Q.r0:
+            if l == q["certa"]:
+                est = "certa"; qq = prog(t, Q.r0, 0.4); kk *= 1 + 0.05 * math.sin(qq * math.pi)
+                cy = lerp(cy, Q_Y0 + h / 2, ease_io(prog(t, Q.t_sobe, 0.3)))
+                mm.brilho(cv, CX, cy, 420, LIMAO, (0.16 + 0.06 * math.sin(t * 5)) * clamp((t - Q.r0) / 0.15))
+            else:
+                est = "apagada"
+                if t - Q.r0 < 0.3: dx = 8 * math.sin((t - Q.r0) * 60) * (1 - (t - Q.r0) / 0.3)
+                s2 = ease(prog(t, Q.t_sobe, 0.2)); al *= 1 - s2; kk *= 1 - 0.08 * s2
+        elif Q.n[0] - 0.2 <= t:
+            kk *= 1 + 0.012 * math.sin(t * 9 + "ABC".index(l))                            # tremidinha da tensão
+        cc(cv, linha_opcao(k, l, est), CX + dx, cy, al, kk)
+        if est == "certa":
+            ps_ = prog(t, Q.r0 + 0.1, 0.3); mm.particulas(cv, LIN_X0 + 60, cy, t - Q.r0, n=16, raio=220, seed=9 + k, dur=0.6)
+            ps_ *= 1 - prog(t, Q.t_sobe, 0.15)                                       # o selo sai quando a certa sobe
+            if ps_ > 0:
+                s = mm._pilula("Certa", 700, 28, LIMAO, NAVY, (22, 6), None, "", AZUL, None)
+                cc(cv, s, LIN_X0 + LIN_W - 30 - s.width / 2, cy - h / 2, clamp(ps_ * 4), 0.7 + 0.3 * mola(ps_))
+    # explicação (+ ponto)
+    ex = q["explicacao"]; hc = LAY[k][q["certa"]][1]; y = Q_Y0 + hc + 36
+    for i, s in enumerate(ex["linhas"]):
+        e = ease(prog(t, Q.t_exp + 0.12 * i, 0.25))
+        if e > 0: tx(cv, s, CX, y + i * EXP_TAM * 1.22 + (1 - e) * 16, 700, EXP_TAM, BRANCO, e, ex["destaque"])
+    if Q.t_ponto is not None:
+        pp = prog(t, Q.t_ponto, 0.35)
+        if pp > 0: cc(cv, pilula_ponto(q["ponto"]["texto"], q["certa"]), CX, y + len(ex["linhas"]) * EXP_TAM * 1.22 + 64, clamp(pp * 4), 0.7 + 0.3 * mola(pp))
 
-def bloco_pergunta(img, t):
-    sai = prog(t, T.t_m, 0.14)
-    if sai >= 1: return
-    a = 1 - sai; dy = -22 * sai
-    for s, y, t0, peso, tam, cor in ((EP["contexto"], 462, T.t_op[0], 600, 28, (150, 200, 255)),
-                                     (EP["pergunta"][0], 494, T.t_q, 700, 46, BRANCO), (EP["pergunta"][1], 546, T.t_q2, 700, 46, BRANCO)):
-        e = ease(prog(t, t0, 0.22))
-        if e > 0:
-            assert larg(s, peso, tam) <= mm.TX1 - mm.TX0, s
-            texto(img, s, CX, y + (1 - e) * 16 + dy, peso, tam, cor, a * e, sombra=False)
+@functools.lru_cache(maxsize=None)
+def linha_placar(i, com_titulo, festa):
+    n, tit = EP["placar"][i][0], EP["placar"][i][1]; w, h = LIN_W, 88; ult = i == len(EP["placar"]) - 1
+    if ult and festa: lay = grad_ret(w, h, 34, (46, 132, 250), (0, 90, 214), borda=LIMAO, esp=5)
+    else: lay = grad_ret(w, h, 34, (22, 80, 176), (12, 54, 134), borda=AZUL_CLARO, esp=3)
+    lay.alpha_composite(peca_letra(n, 66, "certa" if (ult and festa) else "normal"), (16, (h - 66) // 2))
+    if com_titulo:
+        lay.alpha_composite(linha(tit, 700, PL_TAM, BRANCO), (OP_TX - 6, (h - linha("Ag", 700, PL_TAM, BRANCO).height) // 2))
+    else:
+        lay.alpha_composite(linha("?", 700, PL_TAM, GELO), (OP_TX - 6, (h - linha("Ag", 700, PL_TAM, BRANCO).height) // 2))
+    return lay
+PL_TAM = corpo_que_cabe([r[1] for r in EP["placar"]], 700, 46, OP_TW)
 
-def recado(img, s, t, t0, t1, icone=None, tam=46):
-    if not (t0 <= t < t1): return
-    e = ease(prog(t, t0, 0.2)); tam = corpo_que_cabe([s], 700, tam, 640); wt = larg(s, 700, tam); wi = (icone.width + 18) if icone else 0
-    x = CX - (wt + wi) / 2; y = FAIXA_Y - (tam * 1.5 + 8) / 2 + (1 - e) * 20
-    if icone: cola(img, icone, x, FAIXA_Y - icone.height / 2 + (1 - e) * 20, e)
-    texto(img, s, x + wi, y, 700, tam, BRANCO, e, ancora="l", sombra=False)
+def tela_placar(cv, t):
+    P = T.P; p = prog(t, P.sw, 0.3)
+    cabecalho(cv, t, NQ, ("Seu título", "título"), ease(p))
+    for i in range(len(EP["placar"])):
+        pn = prog(t, P.t_num[i], 0.35)
+        if pn <= 0: continue
+        festa = i == len(EP["placar"]) - 1 and t >= P.lenda; y = 566 + i * 100 + 44
+        kk = (0.95 + 0.05 * ease(pn)) * (1 + (0.06 * math.sin(prog(t, P.lenda, 0.5) * math.pi) if festa else 0))
+        if festa: mm.brilho(cv, CX, y, 460, LIMAO, 0.2 + 0.08 * math.sin(t * 6))
+        cc(cv, linha_placar(i, t >= P.t_tit[i], festa), CX, y + (1 - ease(pn)) * 22, clamp(pn * 4), kk)
+        if festa: mm.particulas(cv, CX, y, t - P.lenda, n=24, raio=480, seed=31, dur=0.8, tam=11)
 
-@functools.lru_cache(maxsize=1)
-def _pausa_icone():
-    return aa(48, 48, lambda d, S: (d.rounded_rectangle((8 * S, 5 * S, 19 * S, 43 * S), 5 * S, fill=LIMAO + (255,)),
-                                    d.rounded_rectangle((29 * S, 5 * S, 40 * S, 43 * S), 5 * S, fill=LIMAO + (255,))))
+@functools.lru_cache(maxsize=None)
+def icone(tipo, cor=AZUL_CLARO, n=76):
+    def f(d, S):
+        c = cor + (255,); e = 5 * S
+        if tipo == "comenta":                                                         # balão de fala com rabicho, sem bolinhas
+            d.rounded_rectangle((8 * S, 10 * S, 68 * S, 54 * S), 18 * S, outline=c, width=e)
+            d.polygon([(22 * S, 50 * S), (36 * S, 52 * S), (18 * S, 68 * S)], fill=c)
+            for x in (26, 38, 50): d.line((x * S, 32 * S, (x + 2) * S, 32 * S), fill=c, width=6 * S)
+        else:                                                                         # marcar amigo: pessoa + "+"
+            d.ellipse((14 * S, 10 * S, 40 * S, 36 * S), outline=c, width=e)
+            d.arc((4 * S, 40 * S, 50 * S, 86 * S), 180, 360, fill=c, width=e)
+            d.line((54 * S, 30 * S, 72 * S, 30 * S), fill=c, width=e); d.line((63 * S, 21 * S, 63 * S, 39 * S), fill=c, width=e)
+    return aa(n, n, f, 3)
 
-def varredura(img, t, t0, dur=0.3):
-    """Transição de LED: uma faixa de luz varre o telão enquanto o conteúdo troca."""
+@functools.lru_cache(maxsize=None)
+def linha_interacao(qual):
+    s, _, dest = EP["interacao"][qual]; w, h = LIN_W, 104
+    lay = grad_ret(w, h, 34, (16, 54, 128), (8, 34, 92), borda=(70, 130, 220), esp=2)
+    ic = icone(qual); lay.alpha_composite(ic, (22, (h - ic.height) // 2))
+    tl = linha(s, 700, IT_TAM, BRANCO, dest); lay.alpha_composite(tl, (OP_TX + 6, (h - tl.height) // 2)); return lay
+IT_TAM = corpo_que_cabe([EP["interacao"]["comenta"][0], EP["interacao"]["marca"][0]], 700, 46, LIN_W - OP_TX - 40)
+
+@functools.lru_cache(maxsize=None)
+def faixa_seguir(seguindo):
+    w, h = LIN_W, 150; lay = grad_ret(w, h, 40, (10, 30, 72), (4, 14, 40), borda=AZUL_CLARO, esp=3)
+    r = 50; av = aa(2 * r, 2 * r, lambda d, S: d.ellipse((0, 0, 2 * r * S - 1, 2 * r * S - 1), fill=AZUL + (255,), outline=BRANCO + (255,), width=3 * S))
+    s = simbolo(70); av.alpha_composite(s, (r - s.width // 2, r - s.height // 2)); lay.alpha_composite(av, (24, (h - 2 * r) // 2))
+    nome = linha("MinhaMoto", 800, 46, AZUL_CLARO); lay.alpha_composite(nome, (24 + 2 * r + 20, (h - nome.height) // 2))
+    bw, bh = 236, 84
+    if seguindo:
+        bt = grad_ret(bw, bh, bh // 2, (16, 40, 86), (10, 28, 64), borda=LIMAO, esp=3); tl = linha("Seguindo", 700, 34, LIMAO)
+    else:
+        bt = grad_ret(bw, bh, bh // 2, AZUL_CLARO, AZUL_ESC, borda=BRANCO, esp=2); tl = linha("Seguir", 800, 38, BRANCO)
+    bt.alpha_composite(tl, ((bw - tl.width) // 2, (bh - tl.height) // 2 - 2))
+    lay.alpha_composite(bt, (w - bw - 26, (h - bh) // 2)); return lay
+SEG_Y = 846                                                                           # centro da faixa "Seguir" (projeto)
+
+def tela_cta(cv, t):
+    C = T.C
+    for qual, t0, y in (("comenta", C.t_com, 600), ("marca", C.t_mar, 716)):
+        p = prog(t, t0, 0.35)
+        if p > 0: cc(cv, linha_interacao(qual), CX + (1 - ease(p)) * (-60 if qual == "comenta" else 60), y, clamp(p * 4), 0.95 + 0.05 * ease(p))
+    p = prog(t, C.t_seg, 0.4)
+    if p > 0:
+        seg = t >= C.t_toque + 0.12; kk = 0.9 + 0.1 * mola(p)
+        tq = t - C.t_toque
+        if 0 <= tq < 0.22: kk *= 1 - 0.03 * math.sin(tq / 0.22 * math.pi)
+        kk *= 1 + 0.01 * math.sin(max(0, t - C.t_toque - 0.5) * 4.5)                    # respira até o fim (nunca congela)
+        mm.brilho(cv, CX, SEG_Y, 420, AZUL_CLARO, 0.22 + 0.1 * math.sin(t * 3))
+        cc(cv, faixa_seguir(seg), CX, SEG_Y + (1 - ease(p)) * 30, clamp(p * 4), kk)
+        bx = CX + LIN_W / 2 - 26 - 118
+        if tq >= 0:
+            mm.toque(cv, bx, SEG_Y, tq); mm.particulas(cv, bx, SEG_Y, tq, n=16, raio=200, seed=5)
+        td = t - (C.t_toque - 0.5)
+        if 0 <= td < 1.3:                                                             # mão chega, toca e sai pela direita
+            if td < 0.5: q = ease(td / 0.5); dx, dy, ad = lerp(-40, 0, q), lerp(130, -26, q), clamp(td / 0.15)
+            elif td < 0.8: dx, dy, ad = 0, -26 - 8 * math.sin((td - 0.5) / 0.3 * math.pi), 1.0
+            else: q = ease((td - 0.8) / 0.5); dx, dy, ad = lerp(0, -40, q), lerp(-26, 130, q), (1 - q) ** 2
+            cola(cv, mm._dedo(110), bx + dx - 26, SEG_Y + dy - 8, ad)
+    # brilhos subindo dentro do telão (o fecho nunca fica parado)
+    if t >= C.t_seg:
+        tl = t - C.t_seg
+        for i in range(8):
+            f = (tl * (0.22 + 0.05 * (i % 3)) + i * 0.137) % 1.0; xb = LIN_X0 + 30 + (i * 97) % (LIN_W - 60)
+            mm.disco(cv, xb + 10 * math.sin(tl * 1.3 + i), 1040 - 560 * f, 4 + (i % 3) * 2, (120, 180, 255), 0.5 * math.sin(math.pi * f))
+
+def varredura(img, t, t0, dur=0.34):
     q = (t - t0) / dur
     if not (0 <= q < 1): return
     tw, th = TI[2] - TI[0], TI[3] - TI[1]; x = lerp(-120, tw + 120, ease_io(q))
@@ -1105,187 +1262,124 @@ def varredura(img, t, t0, dur=0.3):
     lay = lay.filter(ImageFilter.GaussianBlur(14)); lay.putalpha(ImageChops.multiply(lay.getchannel("A"), mascara_ti()))
     img.alpha_composite(lay, (TI[0], TI[1]))
 
+FLIP = 0.36
 def telao(img, t):
     base, pad = telao_base(); img.alpha_composite(base, (TE[0] - pad, TE[1] - pad))
-    if t < T.t_sai_gancho:
-        if T.g == "G1": abertura(img, t); carimbo(img, t); tela_gancho_g1(img, t)
-        else: tela_gancho_g2(img, t)
-    tela_moto(img, t)
-    bloco_pergunta(img, t)
-    recado(img, EP["pausa"], t, T.t_pausa, T.t_rel0, _pausa_icone())
-    (a_c, a_o, a_txt, _), (b_c, b_o, b_txt, _) = T.ver[ERRADAS[0]], T.ver[ERRADAS[1]]
-    recado(img, a_txt, t, a_o, b_c, xis(54))
-    recado(img, b_txt, t, b_o, T.r0, xis(54))
-    # opções
-    vis = t < T.tp0 - 0.05
-    foco = next((l for l in ERRADAS if T.ver[l][0] <= t < T.ver[l][1] + 0.25), None)
-    for i, l in enumerate("ABC"):
-        p = prog(t, T.t_op[i], 0.4)
-        if p <= 0 or not vis: continue
-        cy = LIN_Y[i] + LIN_H / 2 + (1 - ease(p)) * 26; k = 0.95 + 0.05 * ease(p); al = clamp(p * 4); dx = 0.0; estado = "normal"
-        if l != CERTA:
-            cit, off = T.ver[l][0], T.ver[l][1]
-            sai = prog(t, T.t_m, 0.16)
-            if sai >= 1: continue
-            if t >= off: estado = "apagada"
-            if cit <= t < off: k *= 1 + 0.03 * math.sin(clamp((t - cit) / 0.4) * math.pi) + 0.01 * math.sin((t - cit) * 9)
-            if 0 <= t - off < 0.3: dx = 8 * math.sin((t - off) * 60) * (1 - (t - off) / 0.3)
-            al *= 1 - sai; k *= 1 - 0.06 * sai
-            if foco and foco != l and estado == "normal": al *= 0.62
-        else:
-            if foco: al *= 0.62
-            if t >= T.r0:
-                estado = "certa"; q = prog(t, T.r0, 0.4); k *= 1 + 0.035 * math.sin(q * math.pi)
-                sob = ease_io(prog(t, T.t_m + 0.08, 0.26)); cy = lerp(cy, TOPO_C + LIN_H / 2, sob)
-                mm.brilho(img, CX, cy, 420, AZUL_CLARO, (0.34 + 0.12 * math.sin(t * 5)) * clamp((t - T.r0) / 0.15))
-            elif t > b_o + 0.5: k *= 1 + 0.01 * math.sin((t - b_o) * 8)
-        cola_centro(img, linha_opcao(l, estado), CX + dx, cy, al, k)
-        if estado == "certa":
-            ps = prog(t, T.t_m + 0.3, 0.3)
-            if ps > 0:
-                s = selo_certa(); cola_centro(img, s, LIN_X0 + LIN_W - 40 - s.width / 2, cy - LIN_H / 2, clamp(ps * 4), 0.7 + 0.3 * mola(ps))
-    # itens da resposta, um a um
-    for i in range(len(ITENS)):
-        p = prog(t, T.t_it[min(i, 2)], 0.4)
-        if p <= 0 or not vis: continue
-        k = 0.95 + 0.05 * ease(p); com_selo = i == DEST and t >= T.t_selo
-        if i == DEST and com_selo: k *= 1 + 0.05 * (1 - ease(prog(t, T.t_selo, 0.3))) + 0.01 * math.sin((t - T.t_selo) * 6)
-        cola_centro(img, item_telao(i, com_selo), CX, ITEM_Y[i] + ITEM_H[i] / 2 + (1 - ease(p)) * 26, clamp(p * 4), k)
-        if i == DEST and 0 <= t - T.t_selo < 0.6: mm.particulas(img, LIN_X0 + 200, ITEM_Y[i] + 34, t - T.t_selo, n=14, raio=150, seed=9, dur=0.6)
-    # "Comenta a letra que você chutou": a fala do CTA vira texto de cena no telão, com as letras
-    if T.k0 <= t < T.t_cta:
-        for s, y, t0 in ((EP["comenta"][0], 486, T.t_cel_sai + 0.2), (EP["comenta"][1], 560, T.t_cel_sai + 0.36)):
-            e = ease(prog(t, t0, 0.22))
-            if e > 0: texto(img, s, CX, y + (1 - e) * 18, 700, 62, BRANCO, e, EP["destaque_comenta"], LIMAO, sombra=False)
-        pecas_abc(img, t, T.t_cel_sai + 0.3, 850, ordem=(0, 1, 2), vel=0.3)
-    contagem(img, t)
-    varredura(img, t, T.t_sai_gancho - 0.12); varredura(img, t, T.k0 + 0.22)
+    cv = novo(); fs, k = fase(t)
+    if fs == "gancho": tela_gancho(cv, t)
+    elif fs == "q": tela_pergunta(cv, t, k)
+    elif fs == "placar": tela_placar(cv, t)
+    else: tela_cta(cv, t)
+    c = cv.crop(TI)
+    for tm, eixo in T.flips:                                                          # giro do telão na troca de fase
+        q = (t - (tm - FLIP / 2)) / FLIP
+        if 0 <= q < 1:
+            s = max(0.02, abs(math.cos(math.pi * q))); w, h = c.size
+            if eixo == "x": c2 = c.resize((max(1, int(w * s)), h), Image.BILINEAR); pos = ((w - c2.width) // 2, 0)
+            else: c2 = c.resize((w, max(1, int(h * s))), Image.BILINEAR); pos = (0, (h - c2.height) // 2)
+            c = novo(tam=(w, h)); c.alpha_composite(c2, pos)
+    c.putalpha(ImageChops.multiply(c.getchannel("A"), mascara_ti()))
+    img.alpha_composite(c, (TI[0], TI[1]))
+    for tm, _ in T.flips: varredura(img, t, tm - 0.05)
     img.alpha_composite(telao_vidro(), (TI[0], TI[1]))
     acende(img, LAMP_TELAO, lamp_forcas(t, len(LAMP_TELAO)), 11)
 
-
-@functools.lru_cache(maxsize=1)
-def _disco_conta():
-    return aa(380, 380, lambda d, S: d.ellipse((0, 0, 380 * S - 1, 380 * S - 1), fill=(4, 18, 50, 215), outline=AZUL_CLARO + (255,), width=6 * S))
-
-# ---------- contagem 3-2-1 no telão (sem pódio): o número salta grande no meio e encolhe pro relógio da faixa de baixo ----------
-def contagem(img, t):
-    """Coordenadas de projeto (dentro da camada do telão)."""
-    if not (T.t_rel0 <= t < T.t_rel1): return
-    kc = ease(prog(t, T.t_rel0, 0.25)) * (1 - ease(prog(t, T.t_rel1 - 0.2, 0.2)))
-    cy = FAIXA_Y - 6                                                               # relógio um pouco acima: o capacete fica livre
-    if t < T.t_buz:
-        i = max(0, sum(1 for x in T.n if t >= x) - 1); fr = clamp(1 - (t - T.n[0]) / max(0.01, T.t_buz - T.n[0]))
-        dig = 3 - i if t >= T.n[0] else 3
-        relogio(img, CX, cy, 38, dig, fr, (t - T.n[i]) / 0.28 if t >= T.n[0] else 1.0, kc, 0.7 + 0.3 * kc)
-        # número grande: salta no centro do telão a cada tique e desce encolhendo até o relógio
-        if t >= T.n[0]:
-            dt = t - T.n[i]
-            if dt < 0.5:
-                q = ease_io(clamp((dt - 0.22) / 0.28)); a = clamp(dt / 0.06) * (1 - q)
-                k = (0.6 + 0.4 * mola(clamp(dt / 0.22))) * lerp(1.0, 0.25, q)
-                y = lerp(800, cy, q)
-                mm.brilho(img, CX, y, int(260 * k) + 20, AZUL, 0.55 * a)
-                cola_centro(img, _disco_conta(), CX, y, a, k)
-                cola_centro(img, glifo(str(dig), 800, 250, BRANCO), CX, y + 4 * k, a, k)
-    else:
-        q = (t - T.t_buz) / (T.t_rel1 - T.t_buz); tr = 10 * math.sin((t - T.t_buz) * 70) * (1 - q)
-        relogio(img, CX + tr, cy, 38, 1, 0.0, 1.0, kc, 0.7 + 0.3 * kc)
-
-# ---------- confete e brilho (a certa acende) ----------
-def confete(img, t):
-    dt = t - T.r0
-    if not (0 <= dt < 2.4): return
-    rng = np.random.default_rng(21); d = ImageDraw.Draw(img, "RGBA"); cores = (AZUL_CLARO, BRANCO, AZUL, LIMAO, AZUL_CLARO)
-    a = int(255 * clamp((2.4 - dt) / 0.6))
-    for i in range(70):
-        lado = -1 if i % 2 else 1; x0 = CX + lado * rng.uniform(380, 470); vx = -lado * rng.uniform(40, 260); vy = -rng.uniform(900, 1500)
-        ph = rng.uniform(0, 6.28); w = rng.uniform(7, 13); tt = dt - rng.uniform(0, 0.25)
-        if tt < 0: continue
-        x = x0 + vx * tt + 26 * math.sin(tt * 4 + ph); y = AP_Y + vy * tt + 1100 * tt * tt
-        if y > H: continue
-        ang = ph + tt * 7; c = cores[i % 5]
-        dx, dy = math.cos(ang) * w, math.sin(ang) * w; ex, ey = -math.sin(ang) * w * 0.42 * math.cos(tt * 9 + ph), math.cos(ang) * w * 0.42
-        d.polygon([(x - dx - ex, y - dy - ey), (x + dx - ex, y + dy - ey), (x + dx + ex, y + dy + ey), (x - dx + ex, y - dy + ey)], fill=c + (a,))
-
-
-# ---------- palco inteiro ----------
-def palmas_forca(t):
-    f = 0.0
-    if T.g == "G1": f = max(f, ease(prog(t, 0.3, 0.25)) * (1 - ease_io(prog(t, 1.6, 0.45))))
-    f = max(f, ease(prog(t, T.r0 + 0.05, 0.25)) * (1 - ease_io(prog(t, T.r0 + 1.6, 0.45))))
-    f = max(f, ease(prog(t, T.k0 + 0.1, 0.25)) * (1 - ease_io(prog(t, T.t_cta - 0.2, 0.3))) * 0.8)
-    return f
-
-def afunda_forca(t):
-    f = 0.0
-    for l in ERRADAS:
-        o = T.ver[l][1]; f = max(f, ease(prog(t, o, 0.2)) * (1 - ease_io(prog(t, o + 0.9, 0.5))))
-    return f
-
 def poe_telao(img, t):
-    """Telão desenhado em coordenadas de projeto numa camada do tamanho do quadro, reduzido (K_T) e encaixado sob a vinheta."""
     cv = novo(); telao(cv, t)
     cv = cv.crop(CANV); w, h = cv.size
     cv = cv.resize((round(w * K_T), round(h * K_T)), Image.BICUBIC)
     x0, y0 = tq(CANV[0], CANV[1]); cola(img, cv, x0, y0)
 
+
+# ---------- confete, plateia, palco ----------
+def rajadas():
+    return [(Q.r0, 46, 2.0) for Q in T.Q] + [(T.P.lenda, 110, 2.6)]
+
+def confete(img, t):
+    d = ImageDraw.Draw(img, "RGBA"); cores = (AZUL_CLARO, BRANCO, AZUL, LIMAO, AZUL_CLARO)
+    for j, (t0, n, dur) in enumerate(rajadas()):
+        dt = t - t0
+        if not (0 <= dt < dur): continue
+        rng = np.random.default_rng(21 + j); a = int(255 * clamp((dur - dt) / 0.6))
+        for i in range(n):
+            lado = -1 if i % 2 else 1; x0 = CX + lado * rng.uniform(380, 470); vx = -lado * rng.uniform(40, 260); vy = -rng.uniform(900, 1500)
+            ph = rng.uniform(0, 6.28); w = rng.uniform(7, 13); tt = dt - rng.uniform(0, 0.25)
+            if tt < 0: continue
+            x = x0 + vx * tt + 26 * math.sin(tt * 4 + ph); y = AP_Y + vy * tt + 1100 * tt * tt
+            if y > H: continue
+            ang = ph + tt * 7; c = cores[i % 5]
+            dx, dy = math.cos(ang) * w, math.sin(ang) * w; ex, ey = -math.sin(ang) * w * 0.42 * math.cos(tt * 9 + ph), math.cos(ang) * w * 0.42
+            d.polygon([(x - dx - ex, y - dy - ey), (x + dx - ex, y + dy - ey), (x + dx + ex, y + dy + ey), (x - dx + ex, y - dy + ey)], fill=c + (a,))
+
+def palmas_forca(t):
+    f = ease(prog(t, 0.3, 0.25)) * (1 - ease_io(prog(t, 1.6, 0.45)))
+    for Q in T.Q: f = max(f, ease(prog(t, Q.r0 + 0.05, 0.25)) * (1 - ease_io(prog(t, Q.r0 + 1.4, 0.45))))
+    f = max(f, ease(prog(t, T.P.lenda, 0.25)) * (1 - ease_io(prog(t, T.P.lenda + 2.0, 0.5))))
+    f = max(f, 0.7 * ease(prog(t, T.C.t_toque + 0.1, 0.25)) * (1 - ease_io(prog(t, T.C.t_toque + 1.6, 0.4))))
+    return f
+
+def ap_estado(t):
+    """(x dos pés, alpha, escala) do apresentador; None = fora de cena (no zoom do app)."""
+    A = T.A
+    if A.tp0 - 0.12 <= t < A.t_cel_sai:
+        if t >= A.t_ap_sai + 0.3: return None
+        q = ease_io(prog(t, A.tp0 - 0.12, 0.45)); s = ease_io(prog(t, A.t_ap_sai, 0.3))
+        return lerp(AP_X, AP_X_APP, q), 1 - s, 1.0 - 0.15 * s
+    if A.t_cel_sai <= t < A.t_cel_sai + 0.45:
+        p = prog(t, A.t_cel_sai, 0.4); return AP_X, clamp(p * 4), 0.7 + 0.3 * mola(p)
+    p = prog(t, 0.0, 0.45)
+    return AP_X, clamp(p * 4 + 0.6), 0.8 + 0.2 * mola(p)
+
+@functools.lru_cache(maxsize=1)
+def mascara_fora_telao():
+    m = Image.new("L", (W, H), 255); ImageDraw.Draw(m).rounded_rectangle(tuple(int(v) for v in TEQ), 40, fill=0)
+    return m.filter(ImageFilter.GaussianBlur(18))
+
 def palco(t, com_apresentador=True):
-    img = fundo().copy()
+    img = fundo().copy(); ten = tensao(t)
     for i, x in enumerate(REFLETORES):
-        f = liga(t, i); mm.brilho(img, x, 207, 58, QUENTE, 0.95 * f); mm.disco(img, x, 205, 9, (255, 248, 230), 0.25 + 0.7 * f)
-    gl, gx, gy = brilho_plataforma()                                                # fita de LED da plataforma respira
-    festa = palmas_forca(t)
+        f = liga(t, i) * (1 - 0.6 * ten); mm.brilho(img, x, 207, 58, QUENTE, 0.95 * f); mm.disco(img, x, 205, 9, (255, 248, 230), 0.25 + 0.7 * f)
+    gl, gx, gy = brilho_plataforma(); festa = palmas_forca(t)
     cola(img, gl, gx, gy, 0.55 + 0.25 * math.sin(t * 2.2) + 0.2 * festa)
-    mm.brilho(img, PLAT[0], PLAT[1] - 6, 260, AZUL_CLARO, 0.16 + 0.1 * festa)       # poça de luz em cima da plataforma
+    mm.brilho(img, PLAT[0], PLAT[1] - 6, 260, AZUL_CLARO, 0.16 + 0.1 * festa)
     acende(img, LAMP_PLAT, lamp_forcas(t + 0.6, len(LAMP_PLAT), 3, 5.0), 11)
     acende(img, LAMP_RIBALTA, lamp_forcas(t + 0.3, len(LAMP_RIBALTA), 2, 4.0), 16)
+    if ten > 0.01:                                                                    # telão pulsa a cada tique
+        pul = max([math.exp(-max(0, t - x) * 5) for x in tiques() if t >= x] + [0.25])
+        mm.brilho(img, CX, 756, 620, AZUL, ten * (0.35 + 0.5 * pul))
     placa(img, t); poe_telao(img, t)
     if com_apresentador: apresentador(img, t)
-    poe_plateia(img, t, palmas_forca(t), afunda_forca(t))
+    poe_plateia(img, t, palmas_forca(t), 0.0)
     confete(img, t)
-    forca = 1 + 0.5 * max(0, 1 - abs(t - T.r0 - 0.15) / 0.5) + (0.45 * max(0, 1 - abs(t - 0.4) / 0.5) if T.g == "G1" else 0)
-    img = luzes(img, t, forca)
-    flash = 0.0
-    if 0 <= t - T.t_buz < 0.25: flash = 60 * (1 - (t - T.t_buz) / 0.25)
-    if 0 <= t - T.r0 < 0.3: flash = max(flash, 95 * (1 - (t - T.r0) / 0.3))
-    if T.g == "G1" and 0.3 <= t < 0.6: flash = max(flash, 80 * (1 - (t - 0.3) / 0.3))
+    forca = 1 + 0.45 * max(0, 1 - abs(t - 0.4) / 0.5)
+    for Q in T.Q: forca += 0.5 * max(0, 1 - abs(t - Q.r0 - 0.15) / 0.5)
+    forca += 0.7 * max(0, 1 - abs(t - T.P.lenda - 0.3) / 0.8)
+    img = luzes(img, t, forca * (1 - 0.65 * ten))
+    if ten > 0.01:                                                                    # luz baixa em volta do telão
+        lay = Image.new("RGBA", (W, H), (1, 5, 16, 0)); lay.putalpha(mascara_fora_telao().point(lambda v: int(v * 0.5 * ten)))
+        img.alpha_composite(lay)
+    flash = 80 * (1 - (t - 0.3) / 0.3) if 0.3 <= t < 0.6 else 0.0
+    for Q in T.Q:
+        if 0 <= t - Q.r0 < 0.3: flash = max(flash, 95 * (1 - (t - Q.r0) / 0.3))
+    if 0 <= t - T.P.lenda < 0.35: flash = max(flash, 110 * (1 - (t - T.P.lenda) / 0.35))
     if flash > 0: img.alpha_composite(novo((255, 240, 214, int(flash))))
     return img
 
 
 # ---------- celular com a tela real ----------
-def _sem_abas(nome):
-    """Tela sem a ilha de abas por cima do conteúdo (ERROS 15 e 16).
-    03: página de rolagem/ parada no topo, com o topo da captura.
-    32: a captura vale até acima da ilha; embaixo entra a mesma página de rolagem/ da Manutenção (mesmo layout, mesma posição)."""
-    rol = mm._rolagem("03-manutencao").crop((0, 0, mm.TELA_W, mm.TELA_H))
-    if nome == "03-manutencao":
-        im = rol.copy(); im.paste(mm._tela(nome).crop((0, 0, mm.TELA_W, mm.CAB_H)), (0, 0)); return im
-    corte = 2150
-    im = rol.copy(); im.paste(mm._tela(nome).crop((0, 0, mm.TELA_W, corte)), (0, 0)); return im
+def _app(): return PERG[T.A.qi]["app"]
+
+@functools.lru_cache(maxsize=2)
+def cel(nome, rolar, L): return mm.celular(mm.tela(nome, rolar), L)   # rolagem/ com topo fixo: sem a ilha de abas (ERROS 15/16)
 
 @functools.lru_cache(maxsize=1)
-def _confere_32():
-    """A faixa logo acima do corte tem que ser igual nas duas (senão a emenda apareceria)."""
-    a = np.asarray(mm._tela("32-chegando-a-hora").crop((0, 1950, mm.TELA_W, 2150)), float)
-    b = np.asarray(mm._rolagem("03-manutencao").crop((0, 1950, mm.TELA_W, 2150)), float)
-    return float(np.abs(a - b).mean())
-
-@functools.lru_cache(maxsize=4)
-def cel(nome): return mm.celular(_sem_abas(nome), PH_BIG)
-
-@functools.lru_cache(maxsize=1)
-def cel_entrada(): return mm.celular(_sem_abas(EP["tela_plano"]), PH_W)
-
-@functools.lru_cache(maxsize=1)
-def cel_sombra():
-    f = PH_BIG / PH_W; return mm.sombra_de(cel(EP["tela_plano"]), int(34 * f), 0.6, int(26 * f))
+def cel_sombra(nome, rolar):
+    f = PH_BIG / PH_W; return mm.sombra_de(cel(nome, rolar, PH_BIG), int(34 * f), 0.6, int(26 * f))
 
 _B = int(PH_BIG * 0.026); _TW = PH_BIG - 2 * _B
 Z_B = 2.1
-def zoom_celular(t): return 1 + (Z_B - 1) * ease_io(prog(t, T.t_zB, 0.6))
-def cx_celular(t): return lerp(PH_CX0, CX, ease_io(prog(t, T.t_zB, 0.6)))
+def zoom_celular(t): return 1 + (Z_B - 1) * ease_io(prog(t, T.A.t_zB, 0.6))
+def cx_celular(t): return lerp(PH_CX0, CX, ease_io(prog(t, T.A.t_zB, 0.6)))
 
 def tela_xy(sx, sy, z, cx):
     """Ponto da captura (px da tela 1179×2556) → quadro, com o celular preso pelo topo em PH_TOP e zoom z."""
@@ -1297,68 +1391,36 @@ def seta():
     return aa(50, 34, lambda d, S: d.polygon([(2 * S, 17 * S), (24 * S, 2 * S), (24 * S, 11 * S), (48 * S, 11 * S), (48 * S, 23 * S), (24 * S, 23 * S), (24 * S, 32 * S)],
                                              fill=LIMAO + (255,), outline=CONT + (255,), width=S), 3)
 
-ABAS_Y = 2180
 def cena_celular(img, t):
-    te = t - T.tp0
+    A = T.A; ap = _app(); te = t - A.tp0
     if te < 0: return
-    sai = ease_io(prog(t, T.t_cel_sai, 0.26))
+    sai = ease_io(prog(t, A.t_cel_sai, 0.26))
     if sai >= 0.999: return
     z = zoom_celular(t); k = PH_W * z / PH_BIG; cx = cx_celular(t)
-    aviso = t >= T.t_troca                                                    # corte seco no toque
-    lay = cel(EP["tela_aviso"]) if aviso else cel(EP["tela_plano"])
+    lay = cel(ap["tela"], ap["rolar"], PH_BIG)
     e = mm.entrada_celular(te); hh = lay.height * k; cy = PH_TOP + hh / 2 + e["dy"] + sai * 260; al = e["alpha"] * (1 - sai)
     if e["ang_y"] >= 0.3:
-        mm.poe_celular(img, cel_entrada(), cx, cy, al, e["k"], e["ang_y"])
+        mm.poe_celular(img, cel(ap["tela"], ap["rolar"], PH_W), cx, cy, al, e["k"], e["ang_y"])
     else:
-        kk = k * e["k"]; sh, pad, dy = cel_sombra(); w, h = lay.width * kk, lay.height * kk
+        kk = k * e["k"]; sh, pad, dy = cel_sombra(ap["tela"], ap["rolar"]); w, h = lay.width * kk, lay.height * kk
         shp = sh.resize((max(1, int(sh.width * kk)), max(1, int(sh.height * kk))), Image.BILINEAR)
         cola(img, shp, cx - w / 2 - pad * kk, cy - h / 2 - pad * kk + dy * kk, al)
         cola_centro(img, lay, cx, cy, al, kk)
     if sai > 0.01: return
-    # "seu modelo": seta limão ao lado de "CG 160 Titan · 2022" (nasce no tamanho final, 16 px de folga)
-    if T.t_seta <= t < T.t_toque:
-        a = ease(prog(t, T.t_seta, 0.18)) * (1 - prog(t, T.t_toque - 0.12, 0.12))
-        sx, sy = EP["ponto_modelo"]; x0, y0 = tela_xy(sx + 34, sy, z, cx)
+    if t >= A.t_anel:                                                              # anel por fora do cartão, no tamanho final
+        a = ease(prog(t, A.t_anel, 0.2)); b = ap["anel"]
+        x0, y0 = tela_xy(b[0], b[1], z, cx); x1, y1 = tela_xy(b[2], b[3], z, cx)
+        cola(img, anel(int(x1 - x0), int(y1 - y0), 30, LIMAO, 5), x0, y0, a * (0.85 + 0.15 * math.sin((t - A.t_anel) * 9)))
+    if t >= A.t_seta:
+        a = ease(prog(t, A.t_seta, 0.18)); sx, sy = ap["seta"]; x0, y0 = tela_xy(sx + 34, sy, z, cx)
         assert x0 - tela_xy(sx, sy, z, cx)[0] >= 14
         cola(img, seta(), x0 + 3 + 3 * math.sin(t * 7), y0 - seta().height / 2, a)
-    x, y = tela_xy(*EP["ponto_toque"], z, cx); mm.toque(img, x, y, t - T.t_toque)
-    # "avisa antes de vencer": anel em volta do balão, por fora (nasce no tamanho final; não encosta no texto)
-    if t >= T.t_anel:
-        a = ease(prog(t, T.t_anel, 0.2)); cxa = EP["caixa_aviso"]
-        x0, y0 = tela_xy(cxa[0], cxa[1], z, cx); x1, y1 = tela_xy(cxa[2], cxa[3], z, cx)
-        x0, y0, x1, y1 = x0 - 10, y0 - 10, x1 + 10, y1 + 10
-        cola(img, anel(int(x1 - x0), int(y1 - y0), 34, LIMAO, 5), x0, y0, a * (0.85 + 0.15 * math.sin((t - T.t_anel) * 9)))
 
 
-# ---------- cortina (transição pro CTA e fundo dele) ----------
-@functools.lru_cache(maxsize=1)
-def cortina_meia():
-    w = W // 2 + 60; xx = np.arange(w, dtype=float)[None, :]; yy = np.arange(H, dtype=float)[:, None]
-    dobra = 0.5 + 0.5 * np.sin(xx / 34.0) * (0.85 + 0.15 * np.sin(yy / 300.0))
-    base = np.array([10, 52, 140.]) * (1 - dobra[..., None]) + np.array([36, 110, 230.]) * dobra[..., None]
-    base *= (0.55 + 0.45 * np.clip(1 - yy / H, 0, 1))[..., None] + 0.2
-    arr = np.dstack([base.clip(0, 255), np.full((H, w), 255.)]).astype(np.uint8)
-    lay = Image.fromarray(arr, "RGBA"); d = ImageDraw.Draw(lay)
-    for y in range(0, 120, 4): d.line((0, y, w, y), fill=(4, 18, 52, 255 - y * 2))
-    return lay
-
-@functools.lru_cache(maxsize=1)
-def cortina_espelho(): return cortina_meia().transpose(Image.FLIP_LEFT_RIGHT)
-
-def cortina(img, t):
-    p = ease_io(prog(t, T.t_cta - 0.32, 0.34))
-    if p <= 0: return
-    c = cortina_meia(); sw = 6 * math.sin(t * 1.7)
-    xe = lerp(-c.width, -60, p) + sw; xd = lerp(W, W // 2, p) - sw
-    cola(img, c, xe, 0); cola(img, cortina_espelho(), xd, 0)
-    if p >= 1:
-        cola(img, novo((1, 6, 18, 150)), 0, 0)
-
-
-# ---------- legenda falada (blocos à mão; "MinhaMoto" azul claro, palavras-chave em limão) ----------
+# ---------- legenda falada (só na prova do app; blocos à mão) ----------
 def legenda(img, t, blocos, dest, fim_fase, y_leg=LEG_Y):
     for i, b in enumerate(blocos):
-        fim = min(blocos[i + 1][0]["t0"] - 0.04 if i + 1 < len(blocos) else 1e9, b[-1]["t1"] + 0.45, fim_fase)
+        fim = min(blocos[i + 1][0]["t0"] - 0.04 if i + 1 < len(blocos) else 1e9, b[-1]["t1"] + 0.6, fim_fase)
         if not (b[0]["t0"] - 0.04 <= t < fim): continue
         tam = T.leg_tam; x = W / 2 - larg(" ".join(p["w"] for p in b), 800, tam) / 2
         for p in b:
@@ -1370,40 +1432,22 @@ def legenda(img, t, blocos, dest, fim_fase, y_leg=LEG_Y):
             x += larg(p["w"] + " ", 800, tam)
         return
 
-
-# ---------- quadro ----------
 def desfoca(img, kb):
     f = 1 + 7 * kb; p = img.resize((max(1, int(W / f)), max(1, int(H / f))), Image.BILINEAR)
     if kb > 0.3: p = p.filter(ImageFilter.GaussianBlur(1.6 * kb))
     return p.resize((W, H), Image.BICUBIC)
 
 def desenha(t):
-    k_app = ease_io(prog(t, T.tp0, 0.35)) * (1 - ease_io(prog(t, T.t_cel_sai, 0.3)))
-    no_app = T.tp0 - 0.12 <= t < T.k0
+    A = T.A
+    k_app = ease_io(prog(t, A.tp0, 0.35)) * (1 - ease_io(prog(t, A.t_cel_sai, 0.3)))
+    no_app = A.tp0 - 0.12 <= t < A.t_cel_sai + 0.45
     img = palco(t, com_apresentador=not no_app)
     if k_app > 0.02:
         img = desfoca(img, k_app); img.alpha_composite(novo((1, 6, 18, int(118 * k_app))))
-        placa(img, t)                                                              # a placa do programa segue nítida no alto
+        placa(img, t)                                                              # a vinheta segue nítida no alto
     if no_app: apresentador(img, t)
-    if T.tp0 <= t < T.t_cel_sai + 0.3: cena_celular(img, t)
-    cortina(img, t)
-    if t >= T.t_cta:
-        # "MinhaMoto" em azul claro também no título do CTA (regra de 10/12): o mm.py pinta esse destaque com mm.LIMAO,
-        # então troca só durante a chamada (o cartão "7 dias grátis" já fica em cache em limão).
-        tl = t - T.t_cta
-        for i in range(10):                                                        # o CTA não congela: brilhos subindo nas laterais
-            f = (tl * (0.16 + 0.04 * (i % 3)) + i * 0.137) % 1.0
-            xb = (40 + (i * 37) % 70) if i % 2 else (970 + (i * 37) % 70)
-            mm.disco(img, xb + 12 * math.sin(tl * 1.3 + i), 1880 - 1500 * f, 5 + (i % 3) * 3, (90, 160, 250), 0.7 * math.sin(math.pi * f))
-        mm._cartao_oferta(); limao = mm.LIMAO
-        try:
-            mm.LIMAO = AZUL_CLARO; mm.cta(img, tl, oferta=True, fundo=False)
-        finally:
-            mm.LIMAO = limao
-    if t < T.t_sai_gancho:
-        legenda(img, t, T.leg_gancho, T.dest_gancho, T.t_sai_gancho, LEG_Y_GANCHO)
-    elif T.tp0 <= t < T.k0:
-        legenda(img, t, T.leg_app, T.dest_app, T.t_cel_sai)
+    cena_celular(img, t)
+    if A.tp0 <= t < A.t_cel_sai: legenda(img, t, T.leg_app, T.dest_app, A.t_cel_sai)
     return img
 
 
@@ -1415,14 +1459,12 @@ def sfx_fanfarra():
         n = int(dur * SR); tt = np.arange(n) / SR; x = np.zeros(n)
         for m in notas:
             for dt in (-0.08, 0.08): x += 2 * ((som.hz(m) * 2 ** (dt / 12) * tt) % 1) - 1
-        cut = 900 + 3500 * np.exp(-tt * 5)
-        y = np.zeros(n); blocos = 24; passo = n // blocos
+        cut = 900 + 3500 * np.exp(-tt * 5); y = np.zeros(n); passo = n // 24
         for i in range(0, n, passo):
             j = min(n, i + passo); y[i:j] = som.lp(x[i:j], float(cut[i]))
         return y * som.env(n, 0.012, 0.5, 0.65, 0.08) * g / len(notas)
     som.por(out, metal([67, 71, 74], 0.16, 0.5), 0.0); som.por(out, metal([67, 71, 74], 0.16, 0.5), 0.17)
-    som.por(out, metal([72, 76, 79, 84], 1.1, 0.6), 0.34)
-    som.por(out, som.grave() * 0.7, 0.34)
+    som.por(out, metal([72, 76, 79, 84], 1.1, 0.6), 0.34); som.por(out, som.grave() * 0.7, 0.34)
     return np.tanh(out * 1.4) * 0.7
 
 def sfx_liga():
@@ -1444,101 +1486,91 @@ def _vozes(dur, vogal, f0s, glide, seed):
     y += som.bp(np.random.default_rng(seed + 1).standard_normal(n), 300, 2500) * 0.25 * len(f0s) ** 0.5
     return y / (np.abs(y).max() + 1e-9)
 
-def sfx_ohh():
-    """Plateia fazendo 'ôôô' (decepção): vozes com 'o', tom caindo."""
-    rng = np.random.default_rng(5); f0s = list(rng.uniform(150, 290, 16))
-    y = _vozes(1.1, (460, 820), f0s, -0.22, 5); n = len(y)
-    return y * som.env(n, 0.12, 0.6, 0.55, 0.3) * 0.5
-
-def sfx_vibra():
-    """Plateia vibrando ('êê!') + palmas."""
+def sfx_vibra(dur=1.6):
     rng = np.random.default_rng(8); f0s = list(rng.uniform(190, 360, 18))
-    y = _vozes(1.6, (560, 1900), f0s, 0.10, 8); n = len(y)
+    y = _vozes(dur, (560, 1900), f0s, 0.10, 8); n = len(y)
     y = y * som.env(n, 0.06, 1.2, 0.5, 0.4) * 0.42
-    som.por(y, som.palmas(1.6, 13) * 0.9, 0.05); return y
+    som.por(y, som.palmas(dur, 13) * 0.9, 0.05); return y
 
-def sfx_rufar(dur):
-    n = int(dur * SR); out = np.zeros(n); rng = np.random.default_rng(4); t = 0.0
-    while t < dur - 0.03:
-        m = int(0.04 * SR); c = som.bp(rng.standard_normal(m), 1400, 6000) * np.exp(-np.arange(m) / SR * 70)
-        som.por(out, c, t, 0.25 + 0.6 * (t / dur)); t += 1 / 26
-    return out * 0.7
-
-def sfx_cortina():
-    n = int(0.45 * SR); x = som.lp(np.random.default_rng(6).standard_normal(n), 900)
-    return x * np.sin(np.linspace(0, np.pi, n)) ** 1.5 * 0.5
+def sfx_giro():
+    x = som.whoosh(0.36, True, 7) * 0.9; som.por(x, som.pop() * 0.6, 0.16); return x
 
 def audio(saida):
-    ev = []
-    if T.g == "G1":
-        ev += [(0.0, sfx_fanfarra(), -3)] + [(0.05 * k * 2.2, sfx_liga(), -10) for k in range(3)]
-        ev += [(0.32, sfx_brilho(), -8), (0.34, sfx_vibra(), -10), (T.t_voa, "whoosh", -10), (T.t_carimbo + 0.08, "pop", -3),
-               (T.t_carimbo + 0.1, "grave", -12), (T.t_fim_carimbo, "pop", -9)]
-    else:
-        ev += [(0.0, "clique", -4)] + [(float(x), "tique", -6) for x in np.arange(0.0, T.t_sai_gancho - 0.1, 0.5)]
-    ev += [(T.t_sai_gancho - 0.12, "whoosh", -10), (T.t_od1 - 0.1, "clique", -8), (T.t_q - 0.2, "whoosh", -13)]
-    ev += [(x, "pop", -5) for x in T.t_op] + [(T.t_pausa, "bip", -10)]
-    ev += [(x, "tique", -1) for x in T.n] + [(T.t_buz, "buzina", -4)]
-    for l in ERRADAS:
-        o = T.ver[l][1]; ev += [(o, "whoosh_desce", -8), (o + 0.05, sfx_ohh(), -9 if l == ERRADAS[0] else -11)]
-    b_o = T.ver[ERRADAS[1]][1]; rr0 = b_o + 0.55
-    if T.r0 - rr0 > 0.25: ev += [(rr0, sfx_rufar(T.r0 - rr0), -9)]
-    ev += [(T.r0, "acerto", -2), (T.r0 + 0.05, sfx_vibra(), -5), (T.r0 + 0.02, sfx_brilho(), -9), (T.t_m, "whoosh", -13)]
-    ev += [(T.t_it[0], "pop", -7), (T.t_it[2], "pop", -4), (T.t_selo, sfx_brilho(), -10)]
-    ev += [(T.tp0, "whoosh", -9), (T.t_zB, "whoosh", -14), (T.t_toque, "clique", -5), (T.t_troca + 0.05, "notificacao", -4), (T.t_anel, "bip", -13)]
-    ev += [(T.k0, "pop", -6), (T.k0 + 0.1, "palmas", -11), (T.t_cta - 0.32, sfx_cortina(), -8), (T.t_cta + 1.95, "clique", -5)]
-    sem = [(T.t_rel0, T.t_buz + 0.45)]
-    if T.r0 - rr0 > 0.25: sem.append((rr0, T.r0))
-    tr = som.trilha(T.dur, estilo="auditorio", calmo=[(T.tp0, T.k0)], sem_batida=sem, impactos=[T.r0] + ([0.34] if T.g == "G1" else []),
-                    subidas=[(T.t_rel0 - 0.3, T.t_buz)])
+    ev = [(0.0, sfx_fanfarra(), -3)] + [(0.11 * k, sfx_liga(), -10) for k in range(3)]
+    ev += [(0.32, sfx_brilho(), -8), (0.34, sfx_vibra(), -11), (T.t_voa, "whoosh", -10), (T.t_tres, "pop", -5), (T.t_conte, "pop", -9)]
+    for i, (tm, eixo) in enumerate(T.flips): ev += [(tm - FLIP / 2, sfx_giro() if eixo == "x" else som.whoosh(0.34, False, 11), -7)]
+    sem, sub, imp = [], [], [0.34]
+    for k, Q in enumerate(T.Q):
+        ev += [(Q.sw + 0.1, "pop", -6), (Q.t_q, "whoosh", -14)] + [(Q.t_op[l], "pop", -5) for l in "ABC"]
+        ev += [(x, "tique", 0) for x in Q.n] + [(Q.r0, "acerto", -2), (Q.r0 + 0.03, sfx_vibra(), -6), (Q.r0 + 0.02, sfx_brilho(), -9)]
+        ev += [(Q.t_sobe, "whoosh_desce", -12), (Q.t_exp, "pop", -9)]
+        if Q.t_ponto: ev += [(Q.t_ponto, "bip", -10)]
+        sem.append((Q.ten0, Q.r0)); sub.append((Q.ten0, Q.r0)); imp.append(Q.r0)
+    A = T.A; ev += [(A.tp0, "whoosh", -9), (A.t_zB, "whoosh", -14), (A.t_anel, "bip", -12), (A.t_seta, "pop", -12)]
+    P = T.P; ev += [(x, "pop", -5) for x in P.t_num] + [(P.lenda, sfx_fanfarra(), -4), (P.lenda + 0.05, sfx_vibra(2.2), -5)]
+    imp.append(P.lenda)
+    C = T.C; ev += [(C.t_com, "pop", -6), (C.t_mar, "pop", -6), (C.t_seg, "pop", -4), (C.t_toque, "clique", -4),
+                    (C.t_toque + 0.12, "notificacao", -5), (C.t_toque + 0.1, "palmas", -12)]
+    tr = som.trilha(T.dur, estilo="auditorio", calmo=[(A.tp0, A.t_cel_sai)], sem_batida=sem, impactos=imp, subidas=sub)
     return som.mixar(saida, T.dur, voz=T.tp.get("audio"), trilha_=tr, sfx=ev)
 
 
 # ---------- provas ----------
-def caixas_texto_telao(t):
-    """Caixas (no quadro) do texto do telão que o apresentador não pode cobrir no tempo t."""
-    cx = [(*tq(LIN_X0, TI[1]), *tq(LIN_X0 + LIN_W, 972))]                          # pergunta, opções, itens, "Comenta"
-    faixa = (T.t_pausa <= t < T.t_rel0) or any(T.ver[l][1] <= t < T.r0 for l in ERRADAS)
-    if faixa: cx.append((*tq(CX - 360, FAIXA_Y - 34), *tq(CX + 360, FAIXA_Y + 33)))   # caixa da letra (corpo 46)
-    if T.t_rel0 <= t < T.t_rel1: cx.append((*tq(CX - 46, FAIXA_Y - 52), *tq(CX + 46, FAIXA_Y + 40)))
-    return cx
+def caixas_telao(t):
+    """Caixas (no quadro) de tudo o que o telão escreveu no tempo t."""
+    global REG
+    REG = []
+    try:
+        cv = novo(); fs, k = fase(t)
+        if fs == "gancho": tela_gancho(cv, t)
+        elif fs == "q": tela_pergunta(cv, t, k)
+        elif fs == "placar": tela_placar(cv, t)
+        else: tela_cta(cv, t)
+        cx = REG
+    finally:
+        REG = None
+    out = []
+    for b in cx:
+        x0, y0 = max(b[0], TI[0]), max(b[1], TI[1]); x1, y1 = min(b[2], TI[2]), min(b[3], TI[3])
+        if x1 > x0 and y1 > y0: out.append((*tq(x0, y0), *tq(x1, y1)))
+    return out
 
-def confere_area():
-    """Apresentador inteiro dentro de x 90–990 / y 300–1500 (e fora da coluna do Reels, x ≤ 928) em todos os quadros
-    (passo de 1/15 s) e sem cobrir texto do telão (pixel a pixel)."""
+def confere_area(passo=10):
+    """Apresentador inteiro em x 90–990 / y 300–1500 (e x ≤ 928, fora da coluna do Reels) e sem cobrir texto do telão."""
     pior = None
-    for i in range(int(T.dur * 15)):
-        t = i / 15; r = mascara_apresentador(t)
-        if not r: continue
-        m, x0, y0 = r; b = m.getbbox()
+    for i in range(int(T.dur * passo)):
+        t = i / passo; c = camada_ap(t)
+        if not c: continue
+        lay, x0, y0, a, _ = c; m = lay.getchannel("A").point(lambda v: 255 if v > 40 else 0); b = m.getbbox()
         if not b: continue
         bb = (x0 + b[0], y0 + b[1], x0 + b[2], y0 + b[3])
         if mm.fora_da_area(bb) or bb[2] > 928: pior = (round(t, 2), bb); break
-        if T.tp0 - 0.12 <= t < T.k0: continue                                         # no app o telão está desfocado atrás
-        for c in caixas_texto_telao(t):
-            sx0, sy0 = max(0, int(c[0] - x0)), max(0, int(c[1] - y0)); sx1, sy1 = min(m.width, int(c[2] - x0)), min(m.height, int(c[3] - y0))
+        if T.A.tp0 - 0.12 <= t < T.A.t_cel_sai + 0.3: continue                  # no app o telão está desfocado atrás
+        for cb in caixas_telao(t):
+            sx0, sy0 = max(0, int(cb[0] - x0)), max(0, int(cb[1] - y0)); sx1, sy1 = min(m.width, int(cb[2] - x0)), min(m.height, int(cb[3] - y0))
             if sx1 > sx0 and sy1 > sy0 and m.crop((sx0, sy0, sx1, sy1)).getbbox():
-                pior = (round(t, 2), bb, "cobre texto do telão", c); break
+                pior = (round(t, 2), bb, "cobre texto do telão", tuple(int(v) for v in cb)); break
         if pior: break
-    assert pior is None, f"apresentador fora da área: {pior}"
-    assert _confere_32() < 6, f"emenda da tela 32 com a rolagem/ diferente demais ({_confere_32():.1f})"
+    assert pior is None, f"apresentador fora da área / cobrindo texto: {pior}"
 
 def momentos():
-    v0, v1 = ERRADAS
-    return [("1o quadro", 0.0), ("abertura", 0.4), ("titulo", 1.0), ("valendo", T.t_voa + 0.35), ("gancho", T.h0 + 3.6),
-            ("hodometro gira", T.t_od0 + 1.0), ("moto do quiz", T.t_od1 + 0.2), ("pergunta", T.t_q2 + 0.3), ("pausa", T.t_pausa + 0.6), ("conta pop", T.n[0] + 0.1),
-            ("conta 3", T.n[0] + 0.15), ("conta 2", T.n[1] + 0.15), ("conta 1", T.n[2] + 0.15), ("buzina", T.t_buz + 0.1),
-            ("A nao", T.ver[v0][1] + 0.5), ("B quase", T.ver[v1][1] + 0.45), ("C comemora", T.r0 + 0.3), ("C pulo", T.r0 + 0.75),
-            ("itens", T.t_it[2] + 0.6), ("selo", T.t_selo + 0.5), ("celular entra", T.tp0 + 0.3), ("celular inteiro", T.tp0 + 0.9),
-            ("app zoom", T.t_zB + 0.3), ("app modelo", T.t_seta + 0.3), ("app aviso", T.t_troca + 0.4), ("app anel", T.t_anel + 0.4),
-            ("celular sai", T.t_cel_sai + 0.12),
-            ("comenta", T.k0 + 1.0), ("tchau", T.t_cta - 0.15), ("cta entra", T.t_cta + 0.2), ("cta", T.t_cta + 3.2)]
+    m = [("1o quadro", 0.0), ("abertura", 0.5), ("tres perguntas", T.t_conte + 0.6)]
+    for k, Q in enumerate(T.Q):
+        n = k + 1
+        m += [(f"p{n} giro", Q.sw), (f"p{n} intertitulo", Q.sw + 0.45), (f"p{n} pergunta", Q.t_op["C"] + 0.5), (f"p{n} conta 2", Q.n[1] + 0.15),
+              (f"p{n} revela", Q.r0 + 0.3), (f"p{n} explica", Q.fim - 0.3)]
+        if k == T.A.qi:
+            A = T.A; m += [("app entra", A.tp0 + 0.3), ("app inteiro", A.tp0 + 0.95), ("app anel", A.t_anel + 0.3), ("app seta", A.t_seta + 0.3)]
+    P, C = T.P, T.C
+    m += [("placar 2", P.t_tit[2] + 0.4), ("placar lenda", P.lenda + 0.5), ("lenda festa", P.lenda + 1.2),
+          ("comenta", C.t_mar + 0.5), ("seguir", C.t_seg + 0.5), ("seguindo", C.t_toque + 0.6), ("ultimo", T.dur - 1 / FPS)]
+    return [(r, round(t, 3)) for r, t in m]
 
 
 def main():
     global T
     g = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("G1", "G2") else "G1"
-    T = linha_do_tempo(g)
+    T = linha_do_tempo(g, "--sintetico" in sys.argv)
     base = os.path.join(voz.PECAS, f"R1-{N} - {NOME} - {g}")
     if "--quadros" in sys.argv:
         pasta = os.path.join(TMP, g); os.makedirs(pasta, exist_ok=True)
@@ -1548,17 +1580,18 @@ def main():
         for i, (rot, t) in enumerate(momentos()):
             t0 = time.time(); im = desenha(t); dt = time.time() - t0
             p = os.path.join(pasta, f"{i:02d}_{t:05.2f}_{rot.replace(' ', '-')}.png"); im.convert("RGB").save(p); print(f"{p}  ({dt:.2f} s)")
-        print(f"duração {T.dur:.2f} s · CTA {T.t_cta:.2f}")
+        print(f"duração {T.dur:.2f} s")
         return
     confere_area()
     os.makedirs(voz.PECAS, exist_ok=True); os.makedirs(TMP, exist_ok=True)
     wav = audio(os.path.join(TMP, f"audio-{g}.wav"))
     mm.render(base + ".mp4", T.dur, desenha, audio=wav)
-    mm.folha_quadros(base + ".mp4", base + " - folha.jpg", fps=3, colunas=10)
-    chave = [("1º quadro", 0.0), ("abertura", 1.0), ("quiz", T.t_pausa + 0.6), ("apresentador", T.r0 + 0.75), ("celular inteiro", T.tp0 + 0.9),
-             ("app: aviso", T.t_anel + 0.4), ("comenta", T.k0 + 1.0), ("CTA", T.t_cta + 3.2)]
+    mm.folha_quadros(base + ".mp4", base + " - folha.jpg", fps=3, colunas=12)
+    Q = T.Q
+    chave = [("1º quadro", 0.0), ("pergunta 1", Q[0].t_op["C"] + 0.5), ("revelação 1", Q[0].r0 + 0.6), ("app", T.A.t_seta + 0.3),
+             ("pergunta 3", Q[2].t_op["C"] + 0.5), ("placar", T.P.lenda + 0.8), ("interação", T.dur - 0.5)]
     mm.folha_recortes([desenha(t) for _, t in chave], base + " - recortes.jpg", rotulos=[r for r, _ in chave])
-    print(f"{base}.mp4  {T.dur:.2f} s  ({'voz real' if T.tp['real'] else 'tempo estimado, sem voz'})")
+    print(f"{base}.mp4  {T.dur:.2f} s  ({'voz real' if T.tp['real'] else 'tempo sintético, sem voz'})")
 
 
 if __name__ == "__main__":
