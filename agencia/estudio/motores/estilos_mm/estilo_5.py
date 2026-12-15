@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """ESTILOS-MM-Leo · peça 5 · "Quiz do MinhaMoto" (Reels/TikTok ORGÂNICO, SÉRIE) · auditório 2D feito do zero.
-Episódio com 3 PERGUNTAS de temas variados, placar com título por acertos e fecho de INTERAÇÃO (comentar, marcar, seguir).
+Episódio com 5 PERGUNTAS em rampa de dificuldade (temas variados), prova do app no fim, placar com título por acertos e fecho de INTERAÇÃO (comentar, marcar, seguir).
 Não é anúncio: nada de "Baixe", preço ou mm.cta.
 
     python estilo_5.py G1               -> pecas/ESTILOS-MM-Leo/R1-5 - Quiz 01 - G1.mp4 (+ folha.jpg e recortes.jpg)
@@ -10,11 +10,10 @@ Não é anúncio: nada de "Baixe", preço ou mm.cta.
 
 COMO FAZER UM EPISÓDIO NOVO (série de 20 a 30 quizzes)
   1. No voz.py, ROTEIROS[5] (ou um número novo): 12 falas sempre na MESMA estrutura
-        0 gancho ("Quiz do MinhaMoto! Três perguntas. Conta quantas você acerta.")
-        1 pergunta 1 ("Primeira. <pergunta> A: … B: … C: …")   2 "3… 2… 1…"   3 revelação 1 (+ explicação)
-        4 pergunta 2                                            5 "3… 2… 1…"   6 revelação 2 (+ prova do app, opcional)
-        7 pergunta 3 ("Última, a mais difícil. …")              8 "3… 2… 1…"   9 revelação 3
-       10 placar ("Zero: … Uma: … Duas: … Acertou as três? …")  11 interação ("Comenta… marca… Segue o MinhaMoto…")
+        0 gancho ("Quiz do MinhaMoto! Cinco perguntas, da mais fácil até a mais cabulosa. Conta quantas você acerta.")
+        1+3k pergunta k ("Primeira, só pra aquecer. <pergunta> A: … B: … C: …")   2+3k "3… 2… 1…"   3+3k revelação + explicação
+        16 prova do app ("Errou alguma? No app MinhaMoto você vê o óleo…, a calibragem…, os documentos e cada revisão…")
+        17 placar ("Até uma: … Duas: … Três: … Quatro: … Acertou as cinco? …")  18 interação ("Comenta… marca… Segue o MinhaMoto…")
      Gere a voz (ElevenLabs, Gabriel) e rode `python alinhar.py 5 G1` (grava voz/R1-5-G1.json com o tempo de cada palavra).
   2. Troque SÓ o bloco EP logo abaixo: para cada pergunta, tema, linhas da pergunta (com a palavra que dispara cada linha),
      opções (cada item da lista = uma linha no telão), letra certa, linhas da explicação + gatilho, "ponto" opcional, e a tela
@@ -28,7 +27,7 @@ Estética FIXA da série (regra do Léo, 10/12; fica fora do EP): vinheta de vid
 "Quiz do MinhaMoto" embaixo, "MinhaMoto" azul claro, sem "#1"); telão com borda de LED azul (pergunta, opções, contagem
 3-2-1, placar e interação); embaixo dele um palco de verdade (piso com reflexo, plataforma iluminada, refletores, plateia de
 costas), sem pódio ABC; apresentador de capacete com viseira fechada, jaqueta azul com o logo no peito, luvas, sem pele.
-Retenção: "Pergunta n/3" + três bolinhas de progresso no telão (a respondida fica limão com a letra certa = o espectador
+Retenção: "Pergunta n/5" + nível + cinco bolinhas de progresso no telão (a respondida fica limão com a letra certa = o espectador
 confere e conta), opções entram quando são faladas, contagem com luz baixa / telão pulsando / tique, revelação com a certa
 acendendo e as erradas apagando, giro do telão entre as fases (horizontal e vertical alternados).
 Regra de texto: um texto por vez. O telão carrega a fala (sem legenda); a legenda falada só aparece na prova com o app.
@@ -51,34 +50,49 @@ NOME = voz.ROTEIROS[N]["nome"]
 # =====================================================================================================================
 EP = dict(
     numero=1,
-    gancho=dict(voa="Três",                                  # título grande voa pra vinheta; entra "3 perguntas"
+    gancho=dict(voa="Cinco",                                 # título grande voa pra vinheta; entra "5 perguntas"
+                rampa=("fácil", "cabulosa"),                 # as bolinhas acendem em rampa de dificuldade entre essas palavras
                 conte=("Conta", "Conte quantas você acerta", "acerta")),   # (gatilho, texto do telão, palavra em limão)
+    # nível: 1 Fácil, 2 Média, 3 Difícil, 4 Muito difícil (o palco esquenta com ele); reacao = gesto do boneco na revelação
     perguntas=[
-        dict(tema="grau",
+        dict(tema="grau", nivel=1, rotulo="Fácil", reacao="joinha",
              pergunta=[("Dar grau na rua é", "Dar"), ("infração de que tipo?", "infração")],
              opcoes=dict(A=["Leve"], B=["Média"], C=["Gravíssima"]), certa="C",
-             explicacao=dict(linhas=["Multa e suspensão", "da carteira"], gatilho="Multa", destaque="suspensão"),
-             ponto=dict(texto="Ponto pra quem marcou a C", gatilho="Ponto")),
-        dict(tema="blitz / documento",
-             pergunta=[("Na blitz, dá pra mostrar", "Na"), ("o documento da moto no celular?", "documento")],
-             opcoes=dict(A=["Não, só impresso"], B=["Sim, o CRLV digital"], C=["Só a nota fiscal"]), certa="B",
-             explicacao=dict(linhas=["O CRLV digital", "vale na blitz"], gatilho="CRLV", destaque="vale"),
-             # prova do app: tela REAL (v1.0.2) dentro do celular do mm.py; px da captura já rolada (rolar=30, como no estilo_8)
-             app=dict(tela="07-documentos", rolar=30, entra=("E", 0),
-                      anel=(30, 682, 1149, 974), gat_anel="guardado",          # cartão "CRLV digital" (por fora, 16 px de folga)
-                      seta=(504, 512), gat_seta="sua",                          # fim de "CG 160 Titan · 2022" (a sua moto)
-                      legenda="E no MinhaMoto|ele fica guardado|junto com a sua moto.", destaque="guardado")),
-        dict(tema="pneu", kicker="Última, a mais difícil",
-             pergunta=[("Calibrar o pneu:", "Calibrar"), ("qual é o jeito certo?", "qual")],
-             opcoes=dict(A=["Depois de rodar,", "com o pneu quente"], B=["Com o pneu frio"], C=["Tanto faz"]), certa="B",
-             explicacao=dict(linhas=["Quente, a pressão sobe", "e engana o calibrador"], gatilho="Quente", destaque="engana")),
+             explicacao=dict(linhas=["Multa e suspensão", "da carteira"], gatilho="Multa", destaque="suspensão")),
+        dict(tema="blitz / documento", nivel=1, rotulo="Fácil", reacao="soco_ar",
+             pergunta=[("Na blitz, vale o documento", "Na"), ("da moto no celular?", "da")],
+             opcoes=dict(A=["Só impresso"], B=["Vale, o CRLV digital"], C=["Só a nota fiscal"]), certa="B",
+             explicacao=dict(linhas=["O CRLV digital vale", "igual ao impresso"], gatilho="O CRLV", destaque="igual")),
+        dict(tema="freio", nivel=2, rotulo="Média", reacao="danca",
+             pergunta=[("Na freada, qual freio", "Na"), ("segura mais a moto?", "segura")],
+             opcoes=dict(A=["O dianteiro"], B=["O traseiro"], C=["Os dois igual"]), certa="A",
+             explicacao=dict(linhas=["Na freada, o peso da moto", "vai pra frente"], gatilho="Na", destaque="frente")),
+        dict(tema="pneu / TWI", nivel=3, rotulo="Difícil", reacao="ih",
+             pergunta=[("No pneu, o que a sigla", "No"), ("TWI mostra?", "TWI")],
+             opcoes=dict(A=["A pressão máxima"], B=["O ano de fabricação"], C=["O limite de desgaste"]), certa="C",
+             explicacao=dict(linhas=["Chegou nessa marca,", "é hora de trocar o pneu"], gatilho="Chegou", destaque="trocar")),
+        dict(tema="óleo / JASO", nivel=4, rotulo="Muito difícil", reacao="comemora",
+             pergunta=[("Embreagem banhada a óleo", "Embreagem"), ("pede óleo de qual norma?", "pede")],
+             opcoes=dict(A=["JASO MB"], B=["JASO MA"], C=["JASO FC"]), certa="B",
+             explicacao=dict(linhas=["Com a MB, a embreagem", "pode patinar"], gatilho="Com", destaque="patinar")),
     ],
-    # placar: (número, título, gatilho do número, gatilho do título); o último é a "festa"
-    placar=[("0", "Garupa profissional", "Zero", "garupa"), ("1", "Piloto de domingo", "Uma", "piloto"),
-            ("2", "Motoqueiro raiz", "Duas", "motoqueiro"), ("3", "Lenda do corredor", "Acertou", "Lenda")],
-    # interação (fala 11): (texto do telão, gatilho, palavra em limão); o botão Seguir recebe o toque no gatilho "toque"
-    interacao=dict(comenta=("Comente seu título", "Comenta", "título"), marca=("Marque o amigo que ia zerar", "marca", "zerar"),
-                   segue="Segue", toque="jogar"),
+    # prova do app (fala 16, depois da 5ª pergunta): o celular entra UMA vez e a tela REAL (v1.0.2) troca na palavra falada.
+    # cada tela: (gatilho, nome, rolar em px da página de rolagem/, anel em px da tela já rolada (por fora do cartão))
+    app=dict(fala=16,
+             telas=[("óleo", "10-lista-revisao", 1000, (30, 498, 1149, 806)),           # Óleo do motor: SAE 10W-30 API SL+ JASO MA
+                    ("calibragem", "10-lista-revisao", 2720, (30, 480, 1149, 1132)),    # Pneu diant. 25 psi / tras. 29 psi, pneu frio
+                    ("documentos", "07-documentos", 30, (30, 682, 1149, 974)),          # cartão CRLV digital
+                    ("revisão", "03-manutencao", 1, (30, 684, 1149, 1172))],            # Revisão da vez 30.000 km · faltam 200 km (topo do cartão)
+             legenda="Errou alguma?|No app MinhaMoto|você vê o óleo certo,|a calibragem do pneu,|os documentos|e cada revisão|pela quilometragem|da sua moto.",
+             destaque="óleo|calibragem|documentos|revisão"),
+    # placar: (número, título, gatilho do número, gatilho do título, gesto do boneco); o último é a "festa"
+    placar=[("0 ou 1", "Garupa profissional", "Até", "garupa", "ombros"), ("2", "Piloto de domingo", "Duas", "piloto", "maisoumenos"),
+            ("3", "Motoqueiro raiz", "Três", "motoqueiro", "joinha"), ("4", "Mecânico de calçada", "Quatro", "mecânico", "chave"),
+            ("5", "Lenda do corredor", "Acertou", "Lenda", "comemora")],
+    # interação (fala 18): (linhas do telão, gatilho, palavra em limão); o botão Seguir recebe o toque no gatilho "toque"
+    interacao=dict(comenta=(["Comente qual", "motoqueiro você é"], "Comenta", "motoqueiro"),
+                   marca=(["Marque o amigo", "que ia zerar"], "marca", "zerar"),
+                   segue="Segue", toque="perder"),
 )
 # =====================================================================================================================
 
@@ -106,7 +120,8 @@ TOPO_C = 486                        # topo da certa quando vira cabeçalho da re
 FAIXA_Y = 1016                      # faixa de recado do telão (pausa, vereditos, contagem)
 PAREDE, PISO = 1168, 1536           # fundo do palco (rodapé de LED) / borda da frente (ribalta, fora da área)
 PLAT = (540, 1484, 252, 34)         # plataforma redonda iluminada: centro e raios (o apresentador pisa no centro)
-AP_X, AP_Y, AP_X_APP = 540, 1482, 814
+AP_X, AP_Y, AP_X_APP = 540, 1482, 830
+AP_K_APP = 0.86                     # no app ele dá um passo pra trás (fica menor) ao lado do celular
 AP_ESC = 1.08                       # escala do boneco no quadro (pés em AP_Y; AP_X_APP = ao lado do celular)
 REFLETORES = (120, 215, 445, 635, 865, 960)
 PH_W, PH_TOP, PH_BIG, PH_CX0 = 440, 566, 924, 385
@@ -452,37 +467,124 @@ def luzes(img, t, forca=1.0):
 
 
 # ---------- plateia de costas (silhuetas, sem rosto) ----------
+# ---------- plateia de PROGRAMA de auditório (r2, pedido do Léo): gente sentada em poltronas de estúdio, em degraus ----------
+# Silhuetas de costas com luz de recorte azul (sem rosto, sem pele), encostos visíveis, corredor no meio, lugares vazios,
+# capacete pendurado em um encosto. Atentos na pergunta, inclinam na contagem, palmas no acerto, alguns de pé na Lenda.
+PLATEIA_MODO = "costas"            # "costas" (fileiras em degraus no 1º plano)  |  "blocos" (duas arquibancadas laterais em ângulo)
+SIL, ARO, ENCOSTO, ENC_LUZ = (9, 18, 40), (74, 140, 236), (22, 40, 80), (84, 140, 220)
+FILEIRAS = [(1606, 0.64), (1716, 0.82), (1850, 1.0)]     # (topo do encosto no quadro, escala), do fundo pra frente
+
 @functools.lru_cache(maxsize=4)
-def fila(seed, r, y_cab, n, cor, aro):
-    rng = np.random.default_rng(seed); passo = (W + 2 * r) / n
-    gente = [(-r + i * passo + rng.uniform(-0.18, 0.18) * passo, y_cab + rng.uniform(-14, 14), r * rng.uniform(0.9, 1.1), rng.random()) for i in range(n + 1)]
-    def corpos(d, S, c, dy):
-        for x, y, rr, q in gente:
-            y += dy
-            d.ellipse(((x - rr) * S, (y - rr * 1.08) * S, (x + rr) * S, (y + rr * 1.08) * S), fill=c)
-            if q > 0.62: d.pieslice(((x - rr * 1.12) * S, (y - rr * 1.2) * S, (x + rr * 1.12) * S, (y + rr * 0.9) * S), 180, 360, fill=c)
-            d.rounded_rectangle(((x - rr * 2.0) * S, (y + rr * 1.02) * S, (x + rr * 2.0) * S, (H + 60) * S), rr * 0.95 * S, fill=c)
-    def bracos(d, S, c, dy, par):
-        for i, (x, y, rr, q) in enumerate(gente):
-            if i % 2 != par or q < 0.2: continue
-            y += dy
-            for s in (-1, 1):
-                d.line(((x + s * rr * 1.5) * S, (y + rr * 1.6) * S, (x + s * rr * 0.85) * S, (y - rr * 1.9) * S), fill=c, width=int(rr * 0.56 * S))
-                d.ellipse(((x + s * rr * 0.85 - rr * 0.42) * S, (y - rr * 2.3) * S, (x + s * rr * 0.85 + rr * 0.42) * S, (y - rr * 1.46) * S), fill=c)
-    def monta(fn, *a):
-        return aa(W, H - 1380, lambda d, S: (fn(d, S, aro + (255,), -1380, *a), fn(d, S, cor + (255,), -1380 + 5, *a)))
-    return monta(corpos), monta(bracos, 0), monta(bracos, 1)
+def lugares(modo):
+    """[(fileira, x, escala, topo, tipo, fase, levanta)] tipo: -1 vazio, -2 vazio com capacete, 0..4 = cabelo/boné."""
+    rng = np.random.default_rng(17); out = []
+    for f, (yt, sc) in enumerate(FILEIRAS):
+        passo = 132 * sc; corredor = 116 * sc
+        xs = []
+        x = CX - corredor / 2 - passo / 2 + (f % 2) * 0.0
+        while x > -40: xs.append(x); x -= passo
+        x = CX + corredor / 2 + passo / 2
+        while x < W + 40: xs.append(x); x += passo
+        for x in sorted(xs):
+            r = rng.random()
+            tipo = -1 if r < 0.13 else (-2 if r < 0.17 else int(rng.integers(0, 5)))
+            out.append((f, x, sc, yt, tipo, rng.uniform(0, 6.28), rng.random() < 0.42))
+    return out
+
+def _pessoa(d, S, x, yh, sc, tipo, cor, mao=None):
+    r = 30 * sc
+    d.rounded_rectangle(((x - 56 * sc) * S, (yh + 26 * sc) * S, (x + 56 * sc) * S, (yh + 220 * sc) * S), int(34 * sc * S), fill=cor)   # ombros/tronco
+    d.rectangle(((x - 11 * sc) * S, (yh + 8 * sc) * S, (x + 11 * sc) * S, (yh + 26 * sc) * S), fill=cor)                              # pescoço
+    rr = r * (1.16 if tipo == 4 else 1.0)
+    d.ellipse(((x - rr) * S, (yh - rr * 1.08) * S, (x + rr) * S, (yh + rr * 1.0) * S), fill=cor)
+    if tipo == 1:                                                                     # boné (de costas: copa + fecho)
+        d.pieslice(((x - r * 1.08) * S, (yh - r * 1.2) * S, (x + r * 1.08) * S, (yh + r * 0.5) * S), 180, 360, fill=cor)
+        d.rectangle(((x - r * 1.1) * S, (yh - r * 0.36) * S, (x + r * 1.1) * S, (yh - r * 0.2) * S), fill=cor)
+    elif tipo == 2: d.ellipse(((x - r * 0.42) * S, (yh - r * 1.62) * S, (x + r * 0.42) * S, (yh - r * 0.82) * S), fill=cor)   # coque
+    elif tipo == 3: d.rounded_rectangle(((x - r * 1.02) * S, (yh - r * 0.3) * S, (x + r * 1.02) * S, (yh + r * 1.9) * S), int(r * 0.6 * S), fill=cor)  # cabelo comprido
+    if mao is not None:                                                               # palmas na altura do rosto (aparecem dos lados da cabeça)
+        ab = mao
+        for sg in (-1, 1):
+            hx = x + sg * (r * 0.75 + ab * r * 0.75); hy = yh - r * 0.15
+            d.line(((x + sg * r * 1.2) * S, (yh + r * 1.4) * S, hx * S, (hy + r * 0.3) * S), fill=cor, width=max(1, int(r * 0.42 * S)))   # antebraço
+            d.ellipse(((hx - r * 0.42) * S, (hy - r * 0.56) * S, (hx + r * 0.42) * S, (hy + r * 0.56) * S), fill=cor)
+
+def _encosto(d, S, x, yt, sc, capacete=False):
+    w, h, rr = 54 * sc, 170 * sc, int(20 * sc * S)
+    d.rounded_rectangle(((x - w) * S, yt * S, (x + w) * S, (yt + h) * S), rr, fill=ENCOSTO + (255,), outline=(6, 14, 32, 255), width=max(1, int(2 * sc * S)))
+    d.line(((x - w + 14 * sc) * S, (yt + 4 * sc) * S, (x + w - 14 * sc) * S, (yt + 4 * sc) * S), fill=ENC_LUZ + (255,), width=max(1, int(3 * sc * S)))
+    d.line(((x - 10 * sc) * S, (yt + 40 * sc) * S, (x + 10 * sc) * S, (yt + 40 * sc) * S), fill=(46, 80, 140, 255), width=max(1, int(3 * sc * S)))
+    if capacete:                                                                      # capacete pendurado no canto do encosto
+        cx_, cy_, r = x + w - 8 * sc, yt - 6 * sc, 22 * sc
+        d.ellipse(((cx_ - r) * S, (cy_ - r) * S, (cx_ + r) * S, (cy_ + r * 0.9) * S), fill=(150, 162, 186, 255), outline=(20, 30, 50, 255), width=max(1, int(2 * S)))
+        d.line((cx_ * S, (cy_ - r) * S, cx_ * S, (cy_ + r * 0.85) * S), fill=AZUL + (255,), width=max(1, int(6 * sc * S)))
+
+def _degrau(d, S, y, sc):
+    d.rectangle((0, y * S, W * S, (y + 30 * sc) * S), fill=(8, 18, 40, 255))
+    d.line((0, y * S, W * S, y * S), fill=(60, 110, 190, 200), width=max(1, int(2 * S)))
+    for i in range(int(W / (30 * sc)) + 1):                                          # degrau iluminado (LEDs de piso)
+        x = i * 30 * sc + 8
+        d.ellipse(((x - 2.2 * sc) * S, (y + 12 * sc) * S, (x + 2.2 * sc) * S, (y + 16 * sc) * S), fill=(120, 190, 255, 220))
+
+def _guarda_corpo(d, S, y):
+    for x in range(30, W, 150):
+        d.line((x * S, y * S, x * S, (y + 46) * S), fill=(40, 70, 120, 255), width=4 * S)
+    d.line((0, y * S, W * S, y * S), fill=(30, 56, 100, 255), width=7 * S)
+    d.line((0, (y - 2) * S, W * S, (y - 2) * S), fill=(110, 180, 255, 200), width=2 * S)
+
+def _camera_estudio(d, S):
+    """Câmera de estúdio em silhueta no canto esquerdo de baixo (pedestal, corpo, para-sol da lente virado pro palco, alça)."""
+    c, a = (5, 12, 28, 255), (90, 160, 250, 255)
+    for cor, o in ((a, -3), (c, 0)):
+        d.polygon([((-10 + o) * S, 1920 * S), ((40 + o) * S, 1760 * S), ((70 - o) * S, 1760 * S), ((130 - o) * S, 1920 * S)], fill=cor)   # pedestal
+        d.rounded_rectangle(((-20 + o) * S, (1660 + o) * S, (130 - o) * S, (1766 - o) * S), 16 * S, fill=cor)                     # corpo
+        d.polygon([((120 + o) * S, (1672 + o) * S), ((196 - o) * S, (1640 + o) * S), ((204 - o) * S, (1730 - o) * S), ((120 + o) * S, (1742 - o) * S)], fill=cor)  # para-sol
+        d.rounded_rectangle(((10 + o) * S, (1622 + o) * S, (78 - o) * S, (1664 - o) * S), 8 * S, fill=cor)                        # visor
+    d.line((-10 * S, 1700 * S, -40 * S, 1760 * S), fill=a, width=4 * S)
+
+def _estado_plateia(t):
+    """(inclina 0..1, palmas 0..1, de_pé 0..1)"""
+    ten = tensao(t); pal = palmas_forca(t)
+    pe = 0.0
+    if T is not None:
+        pe = ease(prog(t, T.P.lenda + 0.15, 0.5)) * (1 - ease(prog(t, T.C.sw + 0.3, 0.6)))
+    return ten, pal, pe
+
+def plateia_camada(t, modo=None):
+    modo = modo or PLATEIA_MODO; ten, pal, pe = _estado_plateia(t)
+    def f(d, S):
+        if modo == "costas": _guarda_corpo(d, S, 1566)
+        for fi, (yt, sc) in enumerate(FILEIRAS):
+            if fi > 0: _degrau(d, S, yt - 40 * sc, sc)
+            gente = [l for l in lugares(modo) if l[0] == fi]
+            for _, x, sc_, yt_, tipo, ph, lev in gente:                               # pessoas primeiro (o encosto fica na frente)
+                if tipo < 0: continue
+                yh = yt_ - 48 * sc_ + 1.6 * sc_ * math.sin(t * 2.2 + ph)               # respira
+                yh += 9 * sc_ * ten                                                    # inclina pra frente na contagem
+                if lev: yh -= 62 * sc_ * pe                                            # alguns se levantam na Lenda
+                mao = None
+                if pal > 0.05 and (ph * 10) % 10 < 7: mao = abs(math.sin(t * 17 + ph)) if pal > 0.3 else None
+                xx = x + 3 * sc_ * ten * (1 if x < CX else -1)
+                for cor, o in ((ARO + (255,), -2.2 * sc_), (SIL + (255,), 0)):
+                    _pessoa(d, S, xx + o * 0.5, yh + o, sc_, tipo, cor, mao)
+            for _, x, sc_, yt_, tipo, ph, lev in gente:
+                _encosto(d, S, x, yt_, sc_, capacete=tipo == -2)
+        if modo == "costas": _camera_estudio(d, S)
+    lay = aa(W, H, f)
+    if modo == "blocos":                                                              # duas arquibancadas laterais em ângulo, viradas pro palco
+        out = novo()
+        for lado in (-1, 1):
+            m = Image.new("L", (W, H), 0); ImageDraw.Draw(m).rectangle((0, 0, 470, H) if lado < 0 else (610, 0, W, H), fill=255)
+            b = lay.copy(); b.putalpha(ImageChops.multiply(b.getchannel("A"), m))
+            k = 0.34 * lado                                                            # inclina as fileiras: sobem pra fora
+            b = b.transform((W, H), Image.AFFINE, (1, 0, 0, -k * 0.5, 1, k * 0.5 * (CX + lado * 300) - 40), resample=Image.BICUBIC)
+            out.alpha_composite(b)
+        lay = out
+    return lay
 
 def poe_plateia(img, t, palmas=0.0, afunda=0.0):
-    for i, (seed, r, y, n, cor, aro) in enumerate(((3, 42, 1650, 8, (4, 12, 28), (26, 56, 104)), (8, 60, 1810, 6, (1, 5, 13), (16, 38, 76)))):
-        corpos, b0, b1 = fila(seed, r, y, n, cor, aro)
-        dy = 5 * math.sin(t * 6.5 + i * 1.7) + afunda * (16 + 8 * i)
-        if palmas > 0.01:
-            for j, b in enumerate((b0, b1)):
-                sobe = (1 - palmas) * 190 + 9 * math.sin(t * 21 + j * 2.1 + i)
-                cola(img, b, 0, 1380 + dy + sobe)
-        cola(img, corpos, 0, 1380 + dy)
-
+    mm.brilho(img, CX, 1720, 640, AZUL, 0.22)                                          # luz de estúdio sobre a plateia
+    img.alpha_composite(plateia_camada(t))
 
 # =====================================================================================================================
 # APRESENTADOR: capacete com viseira escura fechada (sem rosto), luvas, manga comprida, jaqueta azul com o logo MinhaMoto
@@ -529,15 +631,38 @@ def capacete():
         x = 54 + i * 8; d.rounded_rectangle((x * S, 108 * S, (x + 4) * S, 120 * S), 2 * S, fill=(120, 134, 160, 255))
     return lay, mv
 
-def capacete_vivo(t):
-    """Capacete + reflexo dos refletores correndo pela viseira."""
+OLHOS_LED = True     # CHAVE: False desliga os "olhos" de LED da viseira (volta aos dois reflexos quentes)
+LED = (150, 214, 255)
+
+def _olhos(lay, mv, t, olhos):
+    """Dois 'olhos' de LED azul-claro DENTRO da viseira escura (nenhum rosto): piscam, olham, sorriem, ficam atentos, fazem 'ih'."""
+    est, ox, oy = olhos or ("normal", 0.0, 0.0); S = 2
+    if est in ("normal", "atento") and ((t + 0.37) % 3.4) < 0.11: est = "pisca"
+    gl = Image.new("RGBA", lay.size, (0, 0, 0, 0)); d = ImageDraw.Draw(gl); c = LED + (255,)
+    for cx0 in (49, 79):
+        cx = cx0 + ox * 7; cy = 73 + oy * 5; sl = 1 if cx0 < 64 else -1
+        if est == "pisca": d.rounded_rectangle(((cx - 6.5) * S, (cy - 1.4) * S, (cx + 6.5) * S, (cy + 1.4) * S), int(1.4 * S), fill=c)
+        elif est == "feliz": d.arc(((cx - 7.5) * S, (cy - 4) * S, (cx + 7.5) * S, (cy + 10) * S), 200, 340, fill=c, width=int(3.4 * S))
+        elif est == "atento": d.ellipse(((cx - 6.2) * S, (cy - 8.2) * S, (cx + 6.2) * S, (cy + 8.2) * S), fill=c)
+        elif est == "ih":
+            d.ellipse(((cx - 4) * S, (cy - 2) * S, (cx + 4) * S, (cy + 6) * S), fill=c)
+            d.line(((cx - 6 * sl) * S, (cy - 5) * S, (cx + 5 * sl) * S, (cy - 9.5) * S), fill=c, width=int(2.6 * S))
+        else: d.rounded_rectangle(((cx - 5.2) * S, (cy - 7) * S, (cx + 5.2) * S, (cy + 7) * S), int(4.6 * S), fill=c)
+    halo = gl.filter(ImageFilter.GaussianBlur(4 * S))
+    for camada in (halo, gl):
+        camada.putalpha(ImageChops.multiply(camada.getchannel("A"), mv)); lay.alpha_composite(camada)
+
+def capacete_vivo(t, olhos=None):
+    """Capacete + olhos de LED + reflexo dos refletores correndo pela viseira."""
     base, mv = capacete(); lay = base.copy(); S = 2
+    if OLHOS_LED: _olhos(lay, mv, t, olhos)
     q = (t * 0.45) % 1.0; x = lerp(-10, 140, q)
     gl = Image.new("RGBA", lay.size, (0, 0, 0, 0)); dg = ImageDraw.Draw(gl)
-    dg.polygon([(x * S, 53 * S), ((x + 9) * S, 53 * S), ((x - 6) * S, 93 * S), ((x - 15) * S, 93 * S)], fill=(255, 255, 255, 70))
-    for k, (dx, dy) in enumerate(((84, 64), (96, 68))):                                            # dois pontinhos de luz quente
-        f = 0.6 + 0.4 * math.sin(t * 3 + k)
-        dg.ellipse(((dx - 3) * S, (dy - 2) * S, (dx + 3) * S, (dy + 2) * S), fill=QUENTE + (int(200 * f),))
+    dg.polygon([(x * S, 53 * S), ((x + 9) * S, 53 * S), ((x - 6) * S, 93 * S), ((x - 15) * S, 93 * S)], fill=(255, 255, 255, 60))
+    if not OLHOS_LED:
+        for k, (dx, dy) in enumerate(((84, 64), (96, 68))):                                        # dois pontinhos de luz quente
+            f = 0.6 + 0.4 * math.sin(t * 3 + k)
+            dg.ellipse(((dx - 3) * S, (dy - 2) * S, (dx + 3) * S, (dy + 2) * S), fill=QUENTE + (int(200 * f),))
     gl.putalpha(ImageChops.multiply(gl.getchannel("A"), mv)); lay.alpha_composite(gl)
     return lay
 
@@ -573,6 +698,8 @@ def _mao(d, S, P, wr, u, ts, forma, esc):
     elif forma in ("aberta", "relax"):
         dv = rot(ts * (62 if forma == "aberta" else 40)); b0 = Q(10, ts * 12); L = 19 * esc
         pecas.append(("l", b0, (b0[0] + dv[0] * L, b0[1] + dv[1] * L), 9))
+    elif forma == "joinha":                                                             # punho fechado, polegar pra cima (ao longo do antebraço)
+        pecas.append(("l", Q(14, ts * 12), Q(38, ts * 13), 9))
     elif forma == "aponta":                                                             # polegar curto pro lado (na contagem ele fica dobrado)
         dv = rot(ts * 30); b0 = Q(12, ts * 12); L = 8 * esc
         pecas.append(("l", b0, (b0[0] + dv[0] * L, b0[1] + dv[1] * L), 9))
@@ -682,7 +809,7 @@ def desenha_apresentador(p, t=0.0):
     d.ellipse(((x - 33) * S, (y - 11) * S, (x + 33) * S, (y + 11) * S), fill=NAVY + (255,), outline=CONT + (255,), width=2 * S)
     d.arc(((x - 29) * S, (y - 8) * S, (x + 29) * S, (y + 8) * S), 10, 170, fill=LIMAO + (255,), width=2 * S)
     # capacete
-    cap = capacete_vivo(t); g = p.get("cab", 0.0)
+    cap = capacete_vivo(t, p.get("olhos")); g = p.get("cab", 0.0)
     if abs(g) > 0.2: cap = cap.rotate(g, resample=Image.BICUBIC, expand=True)
     (x, y) = P(p.get("cab_dx", 0.0), CAB_Y + by + p.get("aceno_cab", 0.0))
     lay.alpha_composite(cap, (int(x * S - cap.width / 2), int(y * S - cap.height / 2)))
@@ -696,39 +823,68 @@ def desenha_apresentador(p, t=0.0):
         a0, a1 = (wr[0] - u[0] * 9, wr[1] - u[1] * 9), (wr[0] - u[0] * 6, wr[1] - u[1] * 6)
         vx, vy = -u[1], u[0]; (xa, ya), (xb, yb) = P(a0[0] + vx * 13, a0[1] + vy * 13), P(a0[0] - vx * 13, a0[1] - vy * 13)
         d.line((xa * S, ya * S, xb * S, yb * S), fill=AZUL_CLARO + (255,), width=3 * S)
-        forma = p["m" + lado]; esc = p.get("esc_" + lado, 1.0) * (1.25 if forma == "mic" else 1.5); wrp = P(*wr)
+        forma = p["m" + lado]; esc = MAO * p.get("esc_" + lado, 1.0); wrp = P(*wr)           # MESMA luva nos dois braços
         if forma == "mic":
             centro = (wrp[0] + u[0] * 14 * esc, wrp[1] + u[1] * 14 * esc)
             bola = _microfone(d, S, centro, p.get("mic_ang", 0.0))
             _mao(d, S, P, wrp, u, ts, "mic", esc); _bola_mic(d, S, bola)
+        elif forma == "chave":                                                       # chave de boca na mão (mecânico de calçada)
+            _mao(d, S, P, wrp, u, ts, "punho", esc); v = (-u[1], u[0]); c0 = (wrp[0] + u[0] * 15 * esc, wrp[1] + u[1] * 15 * esc)
+            a = (c0[0] - v[0] * ts * 10, c0[1] - v[1] * ts * 10); b = (c0[0] + v[0] * ts * 52, c0[1] + v[1] * ts * 52)
+            for cor, w_ in ((CONT, 13), ((170, 180, 198), 8)): d.line((a[0] * S, a[1] * S, b[0] * S, b[1] * S), fill=cor + (255,), width=w_ * S)
+            for cor, r in ((CONT, 13), ((170, 180, 198), 10)): d.ellipse(((b[0] - r) * S, (b[1] - r) * S, (b[0] + r) * S, (b[1] + r) * S), fill=cor + (255,))
+            e_ = (b[0] + v[0] * ts * 7, b[1] + v[1] * ts * 7); d.ellipse(((e_[0] - 5) * S, (e_[1] - 5) * S, (e_[0] + 5) * S, (e_[1] + 5) * S), fill=(14, 30, 62, 255))
+            _mao(d, S, P, wrp, u, ts, "punho", esc)
         else:
             _mao(d, S, P, wrp, u, ts, forma, esc)
     return _recorte(lay).resize((AP_LW, AP_LH), Image.LANCZOS)
 
 # --- poses (cada uma é função do tempo local u desde o seu início) ---
+# Proporção (r2): os dois braços têm os mesmos segmentos (L1, L2), a mesma grossura e a MESMA luva (MAO) em todas as poses;
+# nenhuma pose aumenta a mão. Se o braço não alcança, o corpo inclina (gira) ou dá um passo (dx).
+MAO = 1.06
 BASE = dict(e1=14, e2=6, me="relax", d1=14, d2=-128, md="mic", mic_ang=-6, cab=0.0, cab_dx=0.0, pula=0.0, abre=0.0, agacha=0.0,
-            esc_e=1.0, esc_d=1.0, aceno_cab=0.0)
+            esc_e=1.0, esc_d=1.0, aceno_cab=0.0, inclina=0.0, dx=0.0, gira=0.0)
 
 def _pose(nome, u, kw):
-    p = dict(BASE)
-    if nome == "acena":    p.update(e1=130, e2=164 + 20 * math.sin(u * 10), me="aberta", cab=-6, esc_e=1.1)
-    elif nome == "apresenta": p.update(e1=104, e2=118, me="aberta", cab=-4, esc_e=1.1)
-    elif nome == "fala":   p.update(e1=44 + 8 * math.sin(u * 3.2), e2=100 + 10 * math.sin(u * 3.2 + 1), me="aberta")
-    elif nome == "aponta": a = kw.get("ang", 140); p.update(e1=a - 8, e2=a + 4, me="aponta", cab=-6, esc_e=1.12)
+    p = dict(BASE); sn = math.sin
+    if nome == "acena":    p.update(e1=130, e2=164 + 20 * sn(u * 10), me="aberta", cab=-6)
+    elif nome == "entra":  p.update(e1=120, e2=150 + 22 * sn(u * 12), me="aberta", cab=-8, abre=0.5)
+    elif nome == "apresenta": p.update(e1=100, e2=116, me="aberta", cab=-4, gira=-2)
+    elif nome == "fala":   p.update(e1=44 + 8 * sn(u * 3.2), e2=100 + 10 * sn(u * 3.2 + 1), me="aberta")
+    elif nome == "aponta": a = kw.get("ang", 140); p.update(e1=a - 8, e2=a + 4, me="aponta", cab=-6, gira=-2.5)
     elif nome == "pensa":  p.update(e1=34, e2=-150, me="punho", cab=10, cab_dx=-3)
-    elif nome == "pausa":  p.update(e1=66, e2=158, me="aberta", cab=-4, esc_e=1.15)
-    elif nome == "conta":  p.update(e1=100, e2=172, me=kw["mao"], cab=-7, esc_e=1.18 + 0.3 * (1 - ease(clamp(u / 0.25))))
-    elif nome == "nao":    p.update(e1=58, e2=160 + 18 * math.sin(u * 15), me="aponta", cab_dx=8 * math.sin(u * 13), cab=8 * math.sin(u * 13), esc_e=1.12)
-    elif nome == "quase":  # "quase!": pinça grande perto do capacete, mão balançando (mais ou menos), corpo inclinado
-        p.update(e1=64, e2=138 + 10 * math.sin(u * 9), me="pinca", cab=13, cab_dx=-6, esc_e=1.32, agacha=0.35)
+    elif nome == "atento": p.update(e1=30 + 3 * sn(u * 7), e2=-120, me="punho", cab=-3, agacha=0.25)
+    elif nome == "conta":  p.update(e1=100, e2=172, me=kw["mao"], cab=-7, esc_e=1.0 + 0.08 * (1 - ease(clamp(u / 0.25))), agacha=0.2)
+    elif nome == "ombros": p.update(e1=30, e2=70 + 6 * sn(u * 6), me="aberta", cab=12, cab_dx=-4, agacha=0.15)
+    elif nome == "ih":     p.update(e1=40, e2=-160, me="aberta", cab=-12 + 3 * sn(u * 18), cab_dx=4, agacha=0.3)
+    elif nome == "maisoumenos": p.update(e1=74, e2=100 + 16 * sn(u * 15), me="aberta", cab=6 * sn(u * 7))
+    elif nome == "joinha":
+        pul = 10 * max(0.0, sn(math.pi * u / 0.35)) if u < 0.35 else 0.0
+        p.update(e1=60, e2=168, me="joinha", cab=-8, pula=pul, gira=-3)
+    elif nome == "soco_ar":
+        k = abs(sn(u * 8)) if u < 1.3 else 0.3
+        p.update(e1=146, e2=176 - 18 * k, me="punho", cab=-8, pula=12 * k if u < 1.3 else 0.0, abre=0.5)
+    elif nome == "danca":
+        a = sn(u * 9.5) if u < 1.6 else 0.0
+        p.update(e1=118 + 26 * a, e2=150 + 24 * a, me="punho", d1=40 - 22 * a, d2=-128, cab=9 * a, dx=13 * a, pula=7 * abs(a), abre=0.5, gira=3 * a)
+    elif nome == "chave":  p.update(e1=48, e2=96 + 30 * sn(u * 9), me="chave", cab=8, cab_dx=-3, agacha=0.2)
     elif nome == "comemora":
-        pulos = 17 * abs(math.sin(math.pi * u / 0.5)) if u < 1.0 else 0.0
-        p.update(e1=144 + 5 * math.sin(u * 14), e2=170, me="punho", d1=138 - 6 * math.sin(u * 14), d2=-174, md="mic", mic_ang=-4,
-                 pula=pulos, abre=1.0 if u < 1.0 else 0.4, agacha=0.5 * max(0, math.cos(math.pi * u / 0.5)) if u < 1.0 else 0.0)
-    elif nome == "aponta_cel": p.update(e1=96, e2=104, me="aponta", cab=-8, esc_e=1.1)
-    if nome not in ("comemora",):
-        p["d2"] += 3 * math.sin(u * 2.1)                         # microfone vivo
+        pulos = 12 * abs(sn(math.pi * u / 0.5)) if u < 1.0 else 0.0                   # braços em V aberto (não sobem no texto do telão)
+        p.update(e1=126 + 5 * sn(u * 14), e2=156, me="punho", d1=122 - 6 * sn(u * 14), d2=-158, md="mic", mic_ang=-4,
+                 pula=pulos * kw.get("forca", 1.0), abre=1.0 if u < 1.0 else 0.4, agacha=0.5 * max(0, math.cos(math.pi * u / 0.5)) if u < 1.0 else 0.0)
+    elif nome == "aponta_cel": p.update(e1=146, e2=158, me="aponta", cab=-8)                 # aponta pro alto do celular, sem invadir
+    elif nome == "apresenta_cel": p.update(e1=140, e2=150 + 4 * sn(u * 2.5), me="aberta", cab=-8)  # palma aberta no alto, ao lado do celular
+    if nome not in ("comemora", "danca"):
+        p["d2"] += 3 * sn(u * 2.1)                               # microfone vivo
+    p["inclina"] = kw.get("inclina", 0.0); p["cab"] += 5 * p["inclina"]; p["agacha"] += 0.4 * p["inclina"]
     return p
+
+# olhos de cada pose na folha de poses
+OLHOS_POSE = dict(comemora=("feliz", 0, 0), conta=("atento", 0, 0), ih=("ih", 0.6, -0.2), ombros=("ih", 0, 0), aponta=("normal", -0.6, -1),
+                  joinha=("feliz", 0, 0), danca=("feliz", 0, 0), soco_ar=("feliz", 0, 0), atento=("atento", 0, 0), aponta_cel=("normal", -1, 0.2))
+POSES_FOLHA = [("atento", 0.3, {}), ("ih", 0.2, {}), ("ombros", 0.2, {}), ("maisoumenos", 0.1, {}), ("joinha", 0.5, {}),
+               ("soco_ar", 0.15, {}), ("danca", 0.15, {}), ("chave", 0.1, {}), ("apresenta_cel", 0, {}), ("conta", 0.5, dict(mao="n3", inclina=1.0))]
 
 TRANS = 0.3                                                       # duração da troca de pose (com easing)
 def pose_ap(t):
@@ -746,7 +902,18 @@ def pose_ap(t):
     cur["agacha"] = cur.get("agacha", 0.0) + 0.12 * (0.5 + 0.5 * math.sin(t * 2.4 + 1.2))
     falando = any(w["t0"] <= t < w["t1"] for w in T.tp["palavras"])
     cur["aceno_cab"] = (2.2 * math.sin(t * 17) if falando else 0.0)
+    if t < ENTRADA:                                                    # entrada com personalidade: chega pulando pela direita
+        q = t / ENTRADA; cur["dx"] += 250 * (1 - ease(q)); cur["pula"] += 26 * abs(math.sin(math.pi * q * 2)) * (1 - q)
+    cur["olhos"] = olhos_em(t)
     return cur
+
+ENTRADA = 0.6
+def olhos_em(t):
+    """Olhos de LED: trilha (t, estado, dx, dy) montada na linha do tempo; muda com uma piscada rápida."""
+    ks = T.olhos; i = max(0, sum(1 for k in ks if k[0] <= t) - 1); t0, est, dx, dy = ks[i]
+    if i > 0 and t - t0 < 0.12:
+        _, _, px, py = ks[i - 1]; q = (t - t0) / 0.12; dx, dy = lerp(px, dx, q), lerp(py, dy, q)
+    return est, dx, dy
 
 def balanco(t):
     """Balanço contínuo do corpo (peso de um pé pro outro): deslocamento x e inclinação em graus."""
@@ -759,10 +926,15 @@ def camada_ap(t):
     e = ap_estado(t)
     if not e or e[1] <= 0.01: return None
     x, a, k = e; k *= AP_ESC; bx, ang = balanco(t)
-    lay = desenha_apresentador(pose_ap(t), t)
+    p = pose_ap(t); lay = desenha_apresentador(p, t)
+    bx += p.get("dx", 0.0); ang += p.get("gira", 0.0)                                  # passo / corpo que gira
+    k0 = k; k = k0 * (1 + 0.07 * p.get("inclina", 0.0))                              # inclina pra câmera: cresce a partir da cintura
     if abs(ang) > 0.05: lay = lay.rotate(ang, resample=Image.BICUBIC, center=(AP_OX, AP_OY))
     if abs(k - 1) > 0.003: lay = mm.escala(lay, k)
-    return lay, x + bx - AP_OX * k, AP_Y - AP_OY * k, a, x + bx
+    py = AP_Y - CINTURA * k0
+    return lay, x + bx - AP_OX * k, py - (AP_OY - CINTURA) * k, a, x + bx
+
+CINTURA = 120                                                                         # pivô da inclinação (px acima dos pés)
 
 @functools.lru_cache(maxsize=1)
 def _sombra_pes():
@@ -805,22 +977,22 @@ def _blocos_mao(pal, frases, rotulo):
 
 
 # =====================================================================================================================
-# QUIZ DE 3 PERGUNTAS (miolo novo, 15/12)
+# QUIZ DE 5 PERGUNTAS (rodada 2, 15/12)
 # =====================================================================================================================
 PERG = EP["perguntas"]; NQ = len(PERG)
-assert NQ == 3 and all(sorted(q["opcoes"]) == ["A", "B", "C"] and q["certa"] in "ABC" for q in PERG)
+assert NQ == 5 and all(sorted(q["opcoes"]) == ["A", "B", "C"] and q["certa"] in "ABC" for q in PERG)
 HDR_Y = 503                                  # centro do cabeçalho do telão (projeto)
-Q_Y0, OP_GAP, CONT_MAX = 556, 8, 972         # topo da pergunta; nada de texto abaixo de CONT_MAX (o capacete fica livre)
-OP_H = {1: 78, 2: 108}
+Q_Y0, OP_GAP, CONT_MAX = 562, 10, 1010        # topo da pergunta; nada de texto abaixo de CONT_MAX (o capacete fica livre)
+OP_H = {1: 92, 2: 122}                         # (r2: a contagem saiu do telão, o texto cresceu e ocupa o pé do telão)
 OP_TX = 112; OP_TW = LIN_W - OP_TX - 26
-Q_TAM = corpo_que_cabe([l for q in PERG for l, _ in q["pergunta"]], 700, 46, LIN_W)          # um corpo só pras perguntas
-OP_TAM = corpo_que_cabe([l for q in PERG for ls in q["opcoes"].values() for l in ls], 700, 42, OP_TW)  # e um pras opções
-Q_PASSO = int(Q_TAM * 1.24)
-EXP_TAM = corpo_que_cabe([l for q in PERG for l in q["explicacao"]["linhas"]], 700, 50, LIN_W)
+SELO_W = 128                                   # selo "Certa": DENTRO da barra da certa, encostado à direita (mesmo lugar sempre)
+Q_TAMS = [corpo_que_cabe([l for l, _ in q["pergunta"]], 700, 56, LIN_W) for q in PERG]      # corpo da pergunta (o maior que cabe)
+OP_TAM = corpo_que_cabe([l for q in PERG for ls in q["opcoes"].values() for l in ls], 700, 46, OP_TW - SELO_W - 24)  # sobra lugar pro selo  # um só pras opções
+EXP_TAM = corpo_que_cabe([l for q in PERG for l in q["explicacao"]["linhas"]], 700, 54, LIN_W)
 
 def _layout(qi):
     q = PERG[qi]; assert len(q["pergunta"]) <= 2, "pergunta com mais de 2 linhas não cabe no telão"
-    y = Q_Y0 + len(q["pergunta"]) * Q_PASSO + 14; out = {}
+    y = Q_Y0 + len(q["pergunta"]) * int(Q_TAMS[qi] * 1.22) + 16; out = {}
     for l in "ABC":
         h = OP_H[len(q["opcoes"][l])]; out[l] = (y, h); y += h + OP_GAP
     assert y - OP_GAP <= CONT_MAX, (qi, y)
@@ -859,8 +1031,8 @@ def linha_opcao(qi, letra, estado):
     if estado == "certa": lay = grad_ret(w, h, 34, (46, 132, 250), (0, 90, 214), borda=LIMAO, esp=5)
     elif estado == "apagada": lay = grad_ret(w, h, 34, (10, 26, 56), (6, 18, 42), borda=(38, 58, 94), esp=2)
     else: lay = grad_ret(w, h, 34, (22, 80, 176), (12, 54, 134), borda=AZUL_CLARO, esp=3)
-    lay.alpha_composite(peca_letra(letra, 66, estado), (16, (h - 66) // 2))
-    if estado == "apagada": lay.alpha_composite(xis(40), (16 + 66 - 28, (h - 66) // 2 + 66 - 28))
+    lay.alpha_composite(peca_letra(letra, 70, estado), (14, (h - 70) // 2))
+    if estado == "apagada": lay.alpha_composite(xis(40), (14 + 70 - 28, (h - 70) // 2 + 70 - 28))
     ls = PERG[qi]["opcoes"][letra]; cor = (118, 136, 166) if estado == "apagada" else BRANCO
     passo = int(OP_TAM * 1.18); alt = linha("Ag", 700, OP_TAM, cor).height
     y0 = (h - (passo * (len(ls) - 1) + alt)) // 2
@@ -868,6 +1040,9 @@ def linha_opcao(qi, letra, estado):
         assert larg(l, 700, OP_TAM) <= OP_TW, l
         lay.alpha_composite(linha(l, 700, OP_TAM, cor), (OP_TX - 6, y0 + i * passo))
     return lay
+
+@functools.lru_cache(maxsize=1)
+def selo_certa(): return mm._pilula("Certa", 700, 26, LIMAO, NAVY, (20, 6), None, "", AZUL, None)
 
 @functools.lru_cache(maxsize=None)
 def chip(s, dest=""):
@@ -882,7 +1057,28 @@ def bolinha(estado, txt, r=22):
     lay = aa(n, n, lambda d, S: d.ellipse((2 * S, 2 * S, (n - 2) * S, (n - 2) * S), fill=fill + (255,), outline=bor + (255,), width=3 * S))
     g = glifo(txt, 800, int(r * 1.1), ct); lay.alpha_composite(g, ((n - g.width) // 2, (n - g.height) // 2)); return lay
 
-DOT_X = [LIN_X0 + LIN_W - 24 - 58 * k for k in (2, 1, 0)]
+DOT_R = 19
+DOT_X = [LIN_X0 + LIN_W - 22 - 46 * k for k in range(NQ - 1, -1, -1)]
+
+def _barras(d, S, x0, cy, n, h=22, cor_on=LIMAO, cor_off=(40, 66, 110)):
+    for i in range(4):                                                               # 4 barrinhas de sinal: o nível
+        hh = h * (0.4 + 0.2 * i); x = x0 + i * 9
+        d.rounded_rectangle((x * S, (cy + h / 2 - hh) * S, (x + 6) * S, (cy + h / 2) * S), 2 * S, fill=(cor_on if i < n else cor_off) + (255,))
+
+@functools.lru_cache(maxsize=None)
+def pilula_nivel(qi, tam=26):
+    """Etiqueta de dificuldade: 4 barrinhas (acesas = nível) + 'Fácil'/'Média'/'Difícil'/'Muito difícil'. Sem vermelho/âmbar."""
+    q = PERG[qi]; tl = linha(q["rotulo"], 700, tam, BRANCO); hb = int(tam * 0.8); bw = int(tam * 1.4)
+    w = 18 + bw + 10 + tl.width + 20; h = int(tam * 1.7)
+    lay = grad_ret(w, h, h // 2, (16, 46, 104), (8, 28, 70), borda=(70, 130, 220), esp=2)
+    esc = tam / 28
+    def f(d, S):
+        for i in range(4):
+            hh = hb * (0.4 + 0.2 * i); x = 2 + i * 9 * esc
+            d.rounded_rectangle((x * S, (h / 2 + hb / 2 - hh) * S, (x + 6 * esc) * S, (h / 2 + hb / 2) * S), int(2 * S * esc),
+                                fill=(LIMAO if i < q["nivel"] else (40, 66, 110)) + (255,))
+    lay.alpha_composite(aa(bw + 4, h, f), (16, 0))
+    lay.alpha_composite(tl, (18 + bw + 10, (h - tl.height) // 2)); return lay
 
 @functools.lru_cache(maxsize=None)
 def numero_grande(k):
@@ -920,9 +1116,9 @@ def relogio(img, cx, cy, r, digito, frac, pulso, alpha=1.0, k=1.0):
 
 # ---------- linha do tempo (tudo vem do tempo das palavras) ----------
 class Tempo: pass
-_SINT = os.path.join(TMP, "sintetico-R1-5-G1.json")
+_SINT = os.path.join(TMP, "sintetico-R1-5-G1-r2.json")
 
-def gera_sintetico(g="G1", ritmo=2.6, pausa=0.35):
+def gera_sintetico(g="G1", ritmo=2.7, pausa=0.35):
     """Tempo SINTÉTICO no formato do alinhar.py: ~2,6 palavras/s, 0,35 s entre falas, '3… 2… 1…' com 1 s por número."""
     pal, fl, t = [], [], 0.2
     for k, f in enumerate(voz.falas(N, g)):
@@ -958,6 +1154,7 @@ def linha_do_tempo(g, sintetico=False):
     T.t_cta = 1e9                                                     # (a vinheta fica até o fim: não há CTA de loja)
     # gancho
     T.t_voa = pt(EP["gancho"]["voa"], 0); T.t_tres = T.t_voa + 0.12
+    T.t_rampa = (pt(EP["gancho"]["rampa"][0], 0), pt(EP["gancho"]["rampa"][1], 0))
     T.t_conte = pt(EP["gancho"]["conte"][0], 0)
     # perguntas
     T.Q = []
@@ -970,49 +1167,72 @@ def linha_do_tempo(g, sintetico=False):
         Q.r0 = ft(fr)[0] - 0.03                                        # revelação na 1ª palavra
         Q.ten0 = Q.n[0] - 0.35                                         # luz baixa
         ex = q["explicacao"]; Q.t_exp = pt(ex["gatilho"], fr) - 0.05; Q.t_sobe = max(Q.r0 + 0.55, Q.t_exp - 0.32); Q.t_exp = max(Q.t_exp, Q.t_sobe + 0.15)
-        Q.t_ponto = pt(q["ponto"]["gatilho"], fr) - 0.05 if q.get("ponto") else None
-        Q.fim = ft(fr + 1)[0] - 0.06                                   # = giro da fase seguinte
-        if q.get("app"):
-            ap = q["app"]; A = Tempo(); T.A = A; A.qi = k
-            A.tp0 = pt(ap["entra"], fr) - 0.05
-            A.t_zB = max(A.tp0 + 1.15, pt(ap["gat_anel"], fr) - 0.2); A.t_ap_sai = A.t_zB - 0.1
-            A.t_anel = A.t_zB + 0.62
-            A.t_seta = max(pt(ap["gat_seta"], fr), A.t_anel + 0.3)
-            A.t_cel_sai = Q.fim + 0.12
-            ws = [p for p in pal if p["fala"] == fr and p["t0"] >= A.tp0 - 0.01]
-            T.leg_app = _blocos_mao(ws, ap["legenda"], "app"); T.dest_app = set(ap["destaque"].split("|"))
-            assert ex and Q.t_exp < A.tp0 - 1.2, "a explicação precisa de tempo no telão antes do celular"
+        Q.t_ponto = None
+        Q.fim = ft(fr + 1)[0] - 0.06                                   # = giro da fase seguinte (ou o app, depois da 5ª)
         T.Q.append(Q)
-    assert hasattr(T, "A"), "o episódio precisa da prova com o app em uma das perguntas"
+    # prova do app (fala 16): o celular entra inteiro na 1ª palavra, zoom antes do "óleo", telas trocam na palavra falada
+    ap = EP["app"]; fa = ap["fala"]; A = Tempo(); T.A = A
+    A.t0 = ft(fa)[0] - 0.06; A.tp0 = A.t0 + 0.3
+    A.telas = []
+    for gat, nome, rolar, anel_ in ap["telas"]:
+        A.telas.append((pt(gat, fa) - 0.05, nome, rolar, anel_))
+    A.t_zB = max(A.tp0 + 1.15, pt("No", fa) - 0.1); A.t_ap_sai = 1e9
+    A.t_cel_sai = ft(fa + 1)[0] - 0.06 + 0.12
+    ws = [p for p in pal if p["fala"] == fa]
+    T.leg_app = _blocos_mao(ws, ap["legenda"], "app"); T.dest_app = set(_limpa(x) for x in ap["destaque"].split("|"))
+    assert A.telas[0][0] >= A.t_zB + 0.3, "o zoom tem que terminar perto da 1ª troca"
     # placar
-    P = Tempo(); T.P = P; P.sw = ft(10)[0] - 0.06
-    P.t_num = [pt(r[2], 10) - 0.05 for r in EP["placar"]]; P.t_tit = [pt(r[3], 10) - 0.05 for r in EP["placar"]]
+    fp, fc_ = fa + 1, fa + 2
+    P = Tempo(); T.P = P; P.sw = ft(fp)[0] - 0.06
+    P.t_num = [pt(r[2], fp) - 0.05 for r in EP["placar"]]; P.t_tit = [pt(r[3], fp) - 0.05 for r in EP["placar"]]
     P.lenda = P.t_tit[-1]
     # interação
-    C = Tempo(); T.C = C; C.sw = ft(11)[0] - 0.06; it = EP["interacao"]
-    C.t_com = pt(it["comenta"][1], 11) - 0.05; C.t_mar = pt(it["marca"][1], 11) - 0.05; C.t_seg = pt(it["segue"], 11) - 0.05
-    C.t_toque = max(pt(it["toque"], 11), C.t_seg + 0.7)
-    T.dur = round(max(tp["dur"] + 0.2, ft(11)[1] + 3.3), 2)
-    T.flips = [(T.Q[0].sw, "x"), (T.Q[1].sw, "y"), (T.Q[2].sw, "x"), (P.sw, "y"), (C.sw, "x")]
+    C = Tempo(); T.C = C; C.sw = ft(fc_)[0] - 0.06; it = EP["interacao"]
+    C.t_com = pt(it["comenta"][1], fc_) - 0.05; C.t_mar = pt(it["marca"][1], fc_) - 0.05; C.t_seg = pt(it["segue"], fc_) - 0.05
+    C.t_toque = max(pt(it["toque"], fc_), C.t_seg + 0.7)
+    T.dur = round(max(tp["dur"] + 0.2, ft(fc_)[1] + 3.6), 2)
+    T.flips = [(Q.sw, "xy"[k % 2]) for k, Q in enumerate(T.Q)] + [(P.sw, "y"), (C.sw, "x")]
     T.leg_tam = 74
     while max(larg(" ".join(p["w"] for p in b), 800, T.leg_tam) for b in T.leg_app) > mm.TX1 - mm.TX0 - 10: T.leg_tam -= 1
-    # apresentador: (início, pose, parâmetros)
-    ps = [(0.0, "acena", {}), (T.t_voa, "apresenta", {}), (T.t_conte, "fala", {})]
+    # apresentador: (início, pose, parâmetros) e olhos de LED: (início, estado, dx, dy)
+    ps = [(0.0, "entra", {}), (ENTRADA + 0.15, "acena", {}), (T.t_voa, "apresenta", {}), (T.t_conte, "fala", {})]
+    ol = [(0.0, "feliz", 0, 0), (ENTRADA + 0.6, "normal", 0, 0), (T.t_voa, "normal", -0.5, -0.8), (T.t_conte, "normal", 0, 0.1)]
+    OLHA = {"A": (-0.5, -1.0), "B": (-0.4, -0.75), "C": (-0.3, -0.5)}
     for k, Q in enumerate(T.Q):
+        q = PERG[k]; inc = (0.0, 0.0, 0.3, 0.6, 1.0)[k]
         ps += [(Q.sw, "apresenta", {}), (Q.t_q, "aponta", dict(ang=146))]
-        ps += [(Q.t_op[l], "aponta", dict(ang=a)) for l, a in zip("ABC", (148, 138, 126))]
-        ps += [(Q.t_op["C"] + 0.75, "pensa", {})]
-        ps += [(Q.n[i] - 0.06, "conta", dict(mao=m)) for i, m in enumerate(("n3", "n2", "n1"))]
-        ps += [(Q.r0, "comemora", {}), (Q.r0 + 1.15, "aponta", dict(ang=144))]
-        if k == T.A.qi: ps += [(T.A.tp0 - 0.12, "aponta_cel", {}), (T.A.t_cel_sai, "apresenta", {})]
-    ps += [(P.sw, "apresenta", {})] + [(x, "aponta", dict(ang=a)) for x, a in zip(P.t_num, (146, 140, 134, 128))]
-    ps += [(P.lenda, "comemora", {}), (C.sw, "apresenta", {}), (C.t_com, "aponta", dict(ang=146)), (C.t_mar, "aponta", dict(ang=138)),
-           (C.t_seg, "aponta", dict(ang=128)), (C.t_toque + 0.4, "acena", {})]
+        ol += [(Q.sw, "normal", 0, 0.1), (Q.t_q, "normal", -0.5, -1.0)]
+        ps += [(Q.t_op[l], "aponta", dict(ang=a)) for l, a in zip("ABC", (150, 140, 130))]
+        ol += [(Q.t_op[l],) + ("normal",) + OLHA[l] for l in "ABC"]
+        ps += [(Q.t_op["C"] + 0.75, "pensa" if k < 3 else "atento", dict(inclina=inc * 0.5))]
+        ol += [(Q.t_op["C"] + 0.75, "normal", 0.0, 0.15)]
+        ps += [(Q.n[i] - 0.06, "conta", dict(mao=m, inclina=inc)) for i, m in enumerate(("n3", "n2", "n1"))]
+        ol += [(Q.n[0] - 0.3, "atento", 0, 0)]
+        r = q["reacao"]
+        if r == "ih":                                                  # "aqui muita gente cai": ih! e depois o joinha
+            ps += [(Q.r0, "ih", {}), (Q.r0 + 0.7, "joinha", {})]; ol += [(Q.r0, "ih", -0.3, -0.6), (Q.r0 + 0.7, "feliz", 0, 0)]
+        else:
+            ps += [(Q.r0, r, {})]; ol += [(Q.r0, "feliz", 0, 0)]
+        ps += [(Q.t_exp - 0.1, "aponta", dict(ang=140))]
+        ol += [(Q.r0 + 1.05, "ih", -0.4, -0.7), (Q.r0 + 1.45, "normal", -0.4, -0.8), (Q.t_exp + 0.6, "normal", 0, 0.1)]
+    ps += [(A.t0 - 0.35, "apresenta_cel", {})] + [(x[0] + 0.05, "aponta_cel", {}) for x in A.telas]
+    ol += [(A.t0, "normal", 0.2, 0.2), (A.tp0 + 0.4, "normal", -1.0, 0.0)]
+    ps += [(A.t_cel_sai, "apresenta", {})]; ol += [(A.t_cel_sai, "normal", 0, 0.1)]
+    ps += [(P.sw, "apresenta", {})]
+    for i, r in enumerate(EP["placar"]):
+        ps += [(P.t_num[i], "aponta", dict(ang=150 - 5 * i))]; ol += [(P.t_num[i], "normal", -0.4, -1.0 + 0.12 * i)]
+        ps += [(P.t_tit[i] + 0.05, r[4], {})]
+        ol += [(P.t_tit[i] + 0.05, "feliz" if r[4] in ("joinha", "comemora") else ("ih" if r[4] == "ombros" else "normal"), 0, 0)]
+    ps += [(C.sw, "apresenta", {}), (C.t_com, "aponta", dict(ang=150)), (C.t_mar, "aponta", dict(ang=140)),
+           (C.t_seg, "aponta", dict(ang=124)), (C.t_toque + 0.4, "acena", {})]
+    ol += [(C.sw, "normal", 0, 0.1), (C.t_com, "normal", -0.5, -1.0), (C.t_mar, "normal", -0.4, -0.8), (C.t_seg, "normal", -0.3, -0.5),
+           (C.t_toque + 0.4, "feliz", 0, 0)]
+    T.olhos = sorted(ol, key=lambda x: x[0])
     T.poses = sorted(ps, key=lambda x: x[0])
-    ordem = [0, T.t_voa, T.t_conte]
+    ordem = [0, T.t_voa, T.t_rampa[0], T.t_rampa[1], T.t_conte]
     for Q in T.Q:
-        ordem += [Q.sw, Q.t_q] + Q.t_lin + [Q.t_op[l] for l in "ABC"] + Q.n + [Q.r0, Q.t_sobe, Q.t_exp] + ([Q.t_ponto] if Q.t_ponto else [])
-        if Q.k == T.A.qi: ordem += [T.A.tp0, T.A.t_zB, T.A.t_anel, T.A.t_seta, T.A.t_cel_sai - 0.12]
+        ordem += [Q.sw, Q.t_q] + Q.t_lin + [Q.t_op[l] for l in "ABC"] + Q.n + [Q.r0, Q.t_sobe, Q.t_exp]
+    ordem += [A.t0, A.tp0, A.t_zB] + [x[0] for x in A.telas] + [A.t_cel_sai - 0.12]
     ordem += [P.sw] + [x for ab in zip(P.t_num, P.t_tit) for x in ab] + [C.sw, C.t_com, C.t_mar, C.t_seg, C.t_toque, T.dur]
     assert all(a <= b + 1e-6 for a, b in zip(ordem, ordem[1:])), ordem
     assert T.A.t_zB - T.A.tp0 >= 1.1, "o celular tem que aparecer inteiro antes do zoom"
@@ -1027,14 +1247,25 @@ def fase(t):
     """('gancho' | 'q' | 'placar' | 'cta', índice)"""
     if t < T.Q[0].sw: return "gancho", -1
     for k in range(NQ - 1, -1, -1):
-        if t >= T.Q[k].sw and t < (T.Q[k + 1].sw if k + 1 < NQ else T.P.sw): return "q", k
+        if t >= T.Q[k].sw and t < (T.Q[k + 1].sw if k + 1 < NQ else T.P.sw): return "q", k   # (o app passa com o telão da 5ª atrás)
     return ("cta", -1) if t >= T.C.sw else ("placar", -1)
 
 def tensao(t):
     """Luz baixa da contagem (0..1)."""
     f = 0.0
-    for Q in T.Q: f = max(f, ease(prog(t, Q.ten0, 0.3)) * (1 - ease(prog(t, Q.r0, 0.12))))
+    for Q in T.Q: f = max(f, (0.8 + 0.05 * Q.k) * ease(prog(t, Q.ten0, 0.3)) * (1 - ease(prog(t, Q.r0, 0.12))))
     return f
+
+CALOR = {1: 0.0, 2: 0.4, 3: 0.72, 4: 1.0}
+def calor(t):
+    """Quanto o palco está 'quente' (0..1): sobe com o nível da pergunta; fica em 0,6 no app/placar/fecho."""
+    fs, k = fase(t)
+    if fs == "gancho": return 0.0
+    if fs == "q":
+        c = CALOR[PERG[k]["nivel"]]; Q = T.Q[k]
+        if k > 0: c = lerp(CALOR[PERG[k - 1]["nivel"]], c, ease(prog(t, Q.sw, 0.8)))
+        return c
+    return 0.6
 
 def tiques(): return [x for Q in T.Q for x in Q.n]
 
@@ -1043,9 +1274,9 @@ def lamp_forcas(t, n, passo=3, vel=7.0):
     if t < 0.35: return [1.0 if i < n * t / 0.35 else 0.0 for i in range(n)]
     if any(0 <= t - x < 0.14 for x in tiques()): return [1.0] * n
     if tensao(t) > 0.5: return [0.35] * n
-    festa = t < 1.6 or any(Q.r0 <= t < Q.r0 + 1.5 for Q in T.Q) or (T.P.lenda <= t < T.P.lenda + 2.2)
+    festa = t < 1.6 or any(Q.r0 <= t < Q.r0 + 1.5 for Q in T.Q) or (T.P.lenda <= t < T.P.lenda + 3.0)
     if festa: return [1.0 if (i + int(t * 8)) % 2 == 0 else 0.35 for i in range(n)]
-    f = int(t * vel)
+    f = int(t * (vel + 6 * calor(t)))
     return [1.0 if (i - f) % passo == 0 else (0.5 if (i - f) % passo == 1 else 0.0) for i in range(n)]
 
 
@@ -1071,21 +1302,28 @@ def tela_gancho(cv, t):
     abertura(cv, t)
     if t < T.t_tres: return
     p = prog(t, T.t_tres, 0.4); a = clamp(p * 4)
-    tres = glifo("3", 800, 190, BRANCO); per = glifo("perguntas", 700, 76, BRANCO)
+    tres = glifo(str(NQ), 800, 190, BRANCO); per = glifo("perguntas", 700, 76, BRANCO)
     wt = tres.width + 22 + per.width; x0 = CX - wt / 2; k = 0.75 + 0.25 * mola(p)
     mm.brilho(cv, CX, 640, 300, AZUL, 0.4 * a)
     cc(cv, tres, x0 + tres.width / 2, 640, a, k); cc(cv, per, x0 + tres.width + 22 + per.width / 2, 640 + 40, a, k)
-    for i in range(NQ):                                                               # as 3 bolinhas: uma por pergunta
-        pb = prog(t, T.t_tres + 0.15 + 0.1 * i, 0.35)
-        cc(cv, bolinha("pend", str(i + 1), 34), CX + (i - 1) * 104, 800 - 8 * math.sin(t * 4 + i), clamp(pb * 4), 0.6 + 0.4 * mola(pb))
+    for i in range(NQ):                                                               # as 5 bolinhas: uma por pergunta
+        pb = prog(t, T.t_tres + 0.15 + 0.1 * i, 0.35); x = CX + (i - (NQ - 1) / 2) * 112
+        ra = prog(t, lerp(T.t_rampa[0], T.t_rampa[1], i / (NQ - 1)), 0.3)             # rampa: "da mais fácil até a mais cabulosa"
+        kr = 1 + (0.06 * i) * ease(ra) + 0.25 * math.sin(math.pi * ra) * (ra < 1)
+        cc(cv, bolinha("atual" if ra > 0 else "pend", str(i + 1), 34), x, 790 - 8 * math.sin(t * 4 + i), clamp(pb * 4), (0.6 + 0.4 * mola(pb)) * kr)
+        if ra > 0: cc(cv, aa(44, 30, lambda d, S, n=PERG[i]["nivel"]: _barras(d, S, 4, 15, n, 24)), x, 852, clamp(ra * 4))
     s, dest = EP["gancho"]["conte"][1], EP["gancho"]["conte"][2]
     e = ease(prog(t, T.t_conte, 0.25))
-    if e > 0: tx(cv, s, CX, 890 + (1 - e) * 18, 700, 50, BRANCO, e, dest)
+    if e > 0: tx(cv, s, CX, 930 + (1 - e) * 18, 700, 54, BRANCO, e, dest)
 
-def cabecalho(cv, t, k, chip_txt=None, chip_a=1.0):
-    """'Pergunta n/3' à esquerda + 3 bolinhas de progresso à direita (a respondida fica limão com a letra certa)."""
+def cabecalho(cv, t, k, chip_txt=None, chip_a=1.0, nivel=None):
+    """'Pergunta n/5' + etiqueta de nível à esquerda, 5 bolinhas de progresso à direita (a respondida fica limão com a letra certa)."""
     if chip_txt and chip_a > 0.01:
         c = chip(*chip_txt); cc(cv, c, LIN_X0 + c.width / 2, HDR_Y, chip_a, 0.8 + 0.2 * chip_a)
+        if nivel is not None:
+            pn = pilula_nivel(nivel); x = LIN_X0 + c.width + 10 + pn.width / 2
+            assert x + pn.width / 2 < DOT_X[0] - DOT_R - 8, "nível encosta nas bolinhas"
+            cc(cv, pn, x, HDR_Y, chip_a, 0.8 + 0.2 * chip_a)
     for i, x in enumerate(DOT_X):
         Q = T.Q[i]
         if t >= Q.r0: est, s = "ok", PERG[i]["certa"]
@@ -1094,18 +1332,33 @@ def cabecalho(cv, t, k, chip_txt=None, chip_a=1.0):
         kk = 1.0
         if est == "atual": kk = 1 + 0.06 * math.sin(t * 6)
         if est == "ok" and t - Q.r0 < 0.5: kk = 1 + 0.5 * (1 - ease((t - Q.r0) / 0.5))
-        cc(cv, bolinha(est, s), x, HDR_Y, 1.0, kk)
+        cc(cv, bolinha(est, s, DOT_R), x, HDR_Y, 1.0, kk)
 
-def tela_pergunta(cv, t, k):
-    _tela_pergunta(cv, t, k)
-    Q = T.Q[k]                                                                         # por cima de tudo:
-    if Q.n[0] <= t < Q.r0:                                                             # número grande salta e encolhe pro relógio
-        i = max(0, sum(1 for x in Q.n if t >= x) - 1); dig = 3 - i; dt = t - Q.n[i]
-        if dt < 0.5:
-            qd = ease_io(clamp((dt - 0.2) / 0.3)); a = clamp(dt / 0.06) * (1 - qd)
-            kd = (0.6 + 0.4 * mola(clamp(dt / 0.2))) * lerp(1.0, 0.2, qd); y = lerp(780, HDR_Y, qd)
-            mm.brilho(cv, CX, y, int(240 * kd) + 20, AZUL, 0.55 * a)
-            cc(cv, _disco_conta(), CX, y, a, kd); cc(cv, glifo(str(dig), 800, 210, BRANCO), CX, y + 4 * kd, a, kd)
+def tela_pergunta(cv, t, k): _tela_pergunta(cv, t, k)
+
+CONT_X, CONT_Y, CONT_R = 812, 1236, 100                # contagem no PALCO, ao lado do boneco (nunca em cima das opções)
+@functools.lru_cache(maxsize=None)
+def disco_conta(frac100):
+    n = 2 * CONT_R + 24; r = CONT_R; frac = frac100 / 100
+    def f(d, S):
+        c = n * S / 2; e = 9
+        d.ellipse((c - r * S, c - r * S, c + r * S, c + r * S), fill=(4, 18, 50, 235), outline=(40, 84, 160, 255), width=e * S)
+        if frac > 0.002: d.arc((c - r * S, c - r * S, c + r * S, c + r * S), -90, -90 + 360 * frac, fill=LIMAO + (255,), width=e * S)
+    return aa(n, n, f)
+
+def contagem_palco(img, t):
+    """Número grande 3-2-1 flutuando no palco à direita do apresentador, com anel limão que esvazia até a revelação."""
+    fs, k = fase(t)
+    if fs != "q": return
+    Q = T.Q[k]
+    if not (Q.n[0] - 0.25 <= t < Q.r0 + 0.2): return
+    a = ease(prog(t, Q.n[0] - 0.25, 0.25)) * (1 - ease(prog(t, Q.r0 - 0.02, 0.2)))
+    i = max(0, sum(1 for x in Q.n if t >= x) - 1); dig = 3 - i if t >= Q.n[0] else 3; dt = t - Q.n[i] if t >= Q.n[0] else 1.0
+    frac = clamp(1 - (t - Q.n[0]) / max(0.01, Q.r0 - Q.n[0])) if t >= Q.n[0] else 1.0
+    pul = 1 + 0.22 * (1 - ease(clamp(dt / 0.3))); y = CONT_Y - 6 * math.sin(t * 3)
+    mm.brilho(img, CONT_X, y, 210, AZUL, 0.5 * a * (0.7 + 0.3 * (pul - 1) / 0.22))
+    cola_centro(img, disco_conta(int(frac * 100)), CONT_X, y, a, 0.9 + 0.1 * a)
+    cola_centro(img, glifo(str(dig), 800, 150, BRANCO), CONT_X, y + 4, a, pul * (0.9 + 0.1 * a))
 
 def _tela_pergunta(cv, t, k):
     Q, q = T.Q[k], PERG[k]
@@ -1116,21 +1369,15 @@ def _tela_pergunta(cv, t, k):
         tx(cv, "Pergunta", CX, 600 - 40 * sai, 700, 66, BRANCO, a)
         mm.brilho(cv, CX, 800, 260, AZUL, 0.45 * a)
         cc(cv, numero_grande(k), CX, 800 - 60 * sai, a, kk)
-        if q.get("kicker"):
-            pk = prog(t, Q.sw + 0.25, 0.35); cc(cv, pilula_limao(q["kicker"]), CX, 950 - 40 * sai, clamp(pk * 4) * (1 - sai), 0.7 + 0.3 * mola(pk))
+        pk = prog(t, Q.sw + 0.25, 0.35)                                              # nível grande no intertítulo
+        cc(cv, pilula_nivel(k, 40), CX, 960 - 40 * sai, clamp(pk * 4) * (1 - sai), 0.7 + 0.3 * mola(pk))
     cp = ease(prog(t, Q.t_q - 0.08, 0.3))
-    cabecalho(cv, t, k, (f"Pergunta {k + 1}/{NQ}", f"{k + 1}/{NQ}"), cp)
-    # contagem: relógio no centro do cabeçalho + número grande que salta e encolhe pra ele
-    if Q.n[0] - 0.2 <= t < Q.r0 + 0.1:
-        kc = ease(prog(t, Q.n[0] - 0.2, 0.2)) * (1 - ease(prog(t, Q.r0 - 0.05, 0.15)))
-        i = max(0, sum(1 for x in Q.n if t >= x) - 1); dig = 3 - i if t >= Q.n[0] else 3
-        fr = clamp(1 - (t - Q.n[0]) / max(0.01, Q.r0 - Q.n[0]))
-        relogio(cv, CX, HDR_Y, 26, dig, fr, (t - Q.n[i]) / 0.28 if t >= Q.n[0] else 1.0, kc, 0.7 + 0.3 * kc)
+    cabecalho(cv, t, k, (f"Pergunta {k + 1}/{NQ}", f"{k + 1}/{NQ}"), cp, nivel=k)
     # pergunta
-    some = ease(prog(t, Q.t_sobe, 0.22))
+    some = ease(prog(t, Q.t_sobe, 0.22)); qt = Q_TAMS[k]
     for i, (s, _) in enumerate(q["pergunta"]):
         e = ease(prog(t, Q.t_lin[i], 0.22))
-        if e > 0 and some < 1: tx(cv, s, CX, Q_Y0 + i * Q_PASSO + (1 - e) * 16 - 20 * some, 700, Q_TAM, BRANCO, e * (1 - some))
+        if e > 0 and some < 1: tx(cv, s, CX, Q_Y0 + i * int(qt * 1.22) + (1 - e) * 16 - 20 * some, 700, qt, BRANCO, e * (1 - some))
     # opções
     for l in "ABC":
         p = prog(t, Q.t_op[l], 0.35)
@@ -1152,10 +1399,11 @@ def _tela_pergunta(cv, t, k):
             ps_ = prog(t, Q.r0 + 0.1, 0.3); mm.particulas(cv, LIN_X0 + 60, cy, t - Q.r0, n=16, raio=220, seed=9 + k, dur=0.6)
             ps_ *= 1 - prog(t, Q.t_sobe, 0.15)                                       # o selo sai quando a certa sobe
             if ps_ > 0:
-                s = mm._pilula("Certa", 700, 28, LIMAO, NAVY, (22, 6), None, "", AZUL, None)
-                cc(cv, s, LIN_X0 + LIN_W - 30 - s.width / 2, cy - h / 2, clamp(ps_ * 4), 0.7 + 0.3 * mola(ps_))
+                s = selo_certa(); assert s.width <= SELO_W
+                assert LIN_X0 + OP_TX - 6 + larg(q["opcoes"][l][0], 700, OP_TAM) + 16 <= LIN_X0 + LIN_W - 18 - s.width, "selo encosta no texto"
+                cc(cv, s, LIN_X0 + LIN_W - 18 - s.width / 2, cy, clamp(ps_ * 4), 0.7 + 0.3 * mola(ps_))
     # explicação (+ ponto)
-    ex = q["explicacao"]; hc = LAY[k][q["certa"]][1]; y = Q_Y0 + hc + 36
+    ex = q["explicacao"]; hc = LAY[k][q["certa"]][1]; y = Q_Y0 + hc + 44
     for i, s in enumerate(ex["linhas"]):
         e = ease(prog(t, Q.t_exp + 0.12 * i, 0.25))
         if e > 0: tx(cv, s, CX, y + i * EXP_TAM * 1.22 + (1 - e) * 16, 700, EXP_TAM, BRANCO, e, ex["destaque"])
@@ -1163,18 +1411,20 @@ def _tela_pergunta(cv, t, k):
         pp = prog(t, Q.t_ponto, 0.35)
         if pp > 0: cc(cv, pilula_ponto(q["ponto"]["texto"], q["certa"]), CX, y + len(ex["linhas"]) * EXP_TAM * 1.22 + 64, clamp(pp * 4), 0.7 + 0.3 * mola(pp))
 
+PL_H, PL_GAP, PL_Y0, PL_NW = 74, 10, 556, 122          # 5 faixas; a etiqueta do número é larga ("0 ou 1")
+PL_TAM = corpo_que_cabe([r[1] for r in EP["placar"]], 700, 48, LIN_W - PL_NW - 60)
+
 @functools.lru_cache(maxsize=None)
 def linha_placar(i, com_titulo, festa):
-    n, tit = EP["placar"][i][0], EP["placar"][i][1]; w, h = LIN_W, 88; ult = i == len(EP["placar"]) - 1
+    n, tit = EP["placar"][i][0], EP["placar"][i][1]; w, h = LIN_W, PL_H; ult = i == len(EP["placar"]) - 1
     if ult and festa: lay = grad_ret(w, h, 34, (46, 132, 250), (0, 90, 214), borda=LIMAO, esp=5)
     else: lay = grad_ret(w, h, 34, (22, 80, 176), (12, 54, 134), borda=AZUL_CLARO, esp=3)
-    lay.alpha_composite(peca_letra(n, 66, "certa" if (ult and festa) else "normal"), (16, (h - 66) // 2))
-    if com_titulo:
-        lay.alpha_composite(linha(tit, 700, PL_TAM, BRANCO), (OP_TX - 6, (h - linha("Ag", 700, PL_TAM, BRANCO).height) // 2))
-    else:
-        lay.alpha_composite(linha("?", 700, PL_TAM, GELO), (OP_TX - 6, (h - linha("Ag", 700, PL_TAM, BRANCO).height) // 2))
-    return lay
-PL_TAM = corpo_que_cabe([r[1] for r in EP["placar"]], 700, 46, OP_TW)
+    on = ult and festa
+    pc = grad_ret(PL_NW, h - 20, int((h - 20) * 0.3), (220, 255, 84) if on else AZUL_CLARO, (176, 232, 0) if on else AZUL_ESC, borda=BRANCO, esp=3)
+    g = glifo(n, 800, 40 if len(n) < 3 else 32, NAVY if on else BRANCO); pc.alpha_composite(g, ((PL_NW - g.width) // 2, (pc.height - g.height) // 2))
+    lay.alpha_composite(pc, (12, 10))
+    s = tit if com_titulo else "?"; tl = linha(s, 700, PL_TAM, BRANCO if com_titulo else GELO)
+    lay.alpha_composite(tl, (12 + PL_NW + 24, (h - linha("Ag", 700, PL_TAM, BRANCO).height) // 2)); return lay
 
 def tela_placar(cv, t):
     P = T.P; p = prog(t, P.sw, 0.3)
@@ -1182,11 +1432,14 @@ def tela_placar(cv, t):
     for i in range(len(EP["placar"])):
         pn = prog(t, P.t_num[i], 0.35)
         if pn <= 0: continue
-        festa = i == len(EP["placar"]) - 1 and t >= P.lenda; y = 566 + i * 100 + 44
+        festa = i == len(EP["placar"]) - 1 and t >= P.lenda; y = PL_Y0 + i * (PL_H + PL_GAP) + PL_H / 2
+        pt_ = prog(t, P.t_tit[i], 0.3)
         kk = (0.95 + 0.05 * ease(pn)) * (1 + (0.06 * math.sin(prog(t, P.lenda, 0.5) * math.pi) if festa else 0))
+        kk *= 1 + 0.04 * math.sin(math.pi * pt_) * (pt_ < 1)
         if festa: mm.brilho(cv, CX, y, 460, LIMAO, 0.2 + 0.08 * math.sin(t * 6))
         cc(cv, linha_placar(i, t >= P.t_tit[i], festa), CX, y + (1 - ease(pn)) * 22, clamp(pn * 4), kk)
         if festa: mm.particulas(cv, CX, y, t - P.lenda, n=24, raio=480, seed=31, dur=0.8, tam=11)
+    assert PL_Y0 + 5 * (PL_H + PL_GAP) - PL_GAP <= CONT_MAX
 
 @functools.lru_cache(maxsize=None)
 def icone(tipo, cor=AZUL_CLARO, n=76):
@@ -1202,13 +1455,17 @@ def icone(tipo, cor=AZUL_CLARO, n=76):
             d.line((54 * S, 30 * S, 72 * S, 30 * S), fill=c, width=e); d.line((63 * S, 21 * S, 63 * S, 39 * S), fill=c, width=e)
     return aa(n, n, f, 3)
 
+IT_H = 140
+IT_TAM = corpo_que_cabe([l for k in ("comenta", "marca") for l in EP["interacao"][k][0]], 700, 48, LIN_W - OP_TX - 40)
+
 @functools.lru_cache(maxsize=None)
 def linha_interacao(qual):
-    s, _, dest = EP["interacao"][qual]; w, h = LIN_W, 104
+    ls, _, dest = EP["interacao"][qual]; w, h = LIN_W, IT_H
     lay = grad_ret(w, h, 34, (16, 54, 128), (8, 34, 92), borda=(70, 130, 220), esp=2)
     ic = icone(qual); lay.alpha_composite(ic, (22, (h - ic.height) // 2))
-    tl = linha(s, 700, IT_TAM, BRANCO, dest); lay.alpha_composite(tl, (OP_TX + 6, (h - tl.height) // 2)); return lay
-IT_TAM = corpo_que_cabe([EP["interacao"]["comenta"][0], EP["interacao"]["marca"][0]], 700, 46, LIN_W - OP_TX - 40)
+    passo = int(IT_TAM * 1.2); alt = linha("Ag", 700, IT_TAM, BRANCO).height; y0 = (h - (passo * (len(ls) - 1) + alt)) // 2
+    for i, l in enumerate(ls): lay.alpha_composite(linha(l, 700, IT_TAM, BRANCO, dest), (OP_TX + 6, y0 + i * passo))
+    return lay
 
 @functools.lru_cache(maxsize=None)
 def faixa_seguir(seguindo):
@@ -1223,11 +1480,11 @@ def faixa_seguir(seguindo):
         bt = grad_ret(bw, bh, bh // 2, AZUL_CLARO, AZUL_ESC, borda=BRANCO, esp=2); tl = linha("Seguir", 800, 38, BRANCO)
     bt.alpha_composite(tl, ((bw - tl.width) // 2, (bh - tl.height) // 2 - 2))
     lay.alpha_composite(bt, (w - bw - 26, (h - bh) // 2)); return lay
-SEG_Y = 846                                                                           # centro da faixa "Seguir" (projeto)
+SEG_Y = 916                                                                           # centro da faixa "Seguir" (projeto)
 
 def tela_cta(cv, t):
     C = T.C
-    for qual, t0, y in (("comenta", C.t_com, 600), ("marca", C.t_mar, 716)):
+    for qual, t0, y in (("comenta", C.t_com, 556), ("marca", C.t_mar, 708)):
         p = prog(t, t0, 0.35)
         if p > 0: cc(cv, linha_interacao(qual), CX + (1 - ease(p)) * (-60 if qual == "comenta" else 60), y, clamp(p * 4), 0.95 + 0.05 * ease(p))
     p = prog(t, C.t_seg, 0.4)
@@ -1293,7 +1550,7 @@ def poe_telao(img, t):
 
 # ---------- confete, plateia, palco ----------
 def rajadas():
-    return [(Q.r0, 46, 2.0) for Q in T.Q] + [(T.P.lenda, 110, 2.6)]
+    return [(Q.r0, 30 + 12 * PERG[Q.k]["nivel"], 2.0) for Q in T.Q] + [(T.P.lenda, 130, 2.8), (T.P.lenda + 0.9, 70, 2.4)]
 
 def confete(img, t):
     d = ImageDraw.Draw(img, "RGBA"); cores = (AZUL_CLARO, BRANCO, AZUL, LIMAO, AZUL_CLARO)
@@ -1314,21 +1571,18 @@ def confete(img, t):
 def palmas_forca(t):
     f = ease(prog(t, 0.3, 0.25)) * (1 - ease_io(prog(t, 1.6, 0.45)))
     for Q in T.Q: f = max(f, ease(prog(t, Q.r0 + 0.05, 0.25)) * (1 - ease_io(prog(t, Q.r0 + 1.4, 0.45))))
-    f = max(f, ease(prog(t, T.P.lenda, 0.25)) * (1 - ease_io(prog(t, T.P.lenda + 2.0, 0.5))))
+    f = max(f, ease(prog(t, T.P.lenda, 0.25)) * (1 - ease_io(prog(t, T.P.lenda + 2.6, 0.5))))
+
     f = max(f, 0.7 * ease(prog(t, T.C.t_toque + 0.1, 0.25)) * (1 - ease_io(prog(t, T.C.t_toque + 1.6, 0.4))))
     return f
 
 def ap_estado(t):
-    """(x dos pés, alpha, escala) do apresentador; None = fora de cena (no zoom do app)."""
+    """(x dos pés, alpha, escala) do apresentador. No app ele dá uns passos pro lado e apresenta o celular."""
     A = T.A
-    if A.tp0 - 0.12 <= t < A.t_cel_sai:
-        if t >= A.t_ap_sai + 0.3: return None
-        q = ease_io(prog(t, A.tp0 - 0.12, 0.45)); s = ease_io(prog(t, A.t_ap_sai, 0.3))
-        return lerp(AP_X, AP_X_APP, q), 1 - s, 1.0 - 0.15 * s
-    if A.t_cel_sai <= t < A.t_cel_sai + 0.45:
-        p = prog(t, A.t_cel_sai, 0.4); return AP_X, clamp(p * 4), 0.7 + 0.3 * mola(p)
-    p = prog(t, 0.0, 0.45)
-    return AP_X, clamp(p * 4 + 0.6), 0.8 + 0.2 * mola(p)
+    if A.t0 - 0.35 <= t < A.t_cel_sai + 0.5:                                        # sai andando antes de o celular entrar
+        q = ease_io(prog(t, A.t0 - 0.35, 0.5)) * (1 - ease_io(prog(t, A.t_cel_sai, 0.5)))
+        return lerp(AP_X, AP_X_APP, q), 1.0, 1.0 - (1 - AP_K_APP) * q
+    return AP_X, 1.0, 1.0                                                           # já em cena no 1º quadro (capa)
 
 @functools.lru_cache(maxsize=1)
 def mascara_fora_telao():
@@ -1336,14 +1590,15 @@ def mascara_fora_telao():
     return m.filter(ImageFilter.GaussianBlur(18))
 
 def palco(t, com_apresentador=True):
-    img = fundo().copy(); ten = tensao(t)
+    img = fundo().copy(); ten = tensao(t); cal = calor(t)
+    if cal > 0.01: mm.brilho(img, CX, 1180, 700, AZUL, 0.45 * cal * (0.85 + 0.15 * math.sin(t * 4)))   # fundo do palco esquenta
     for i, x in enumerate(REFLETORES):
-        f = liga(t, i) * (1 - 0.6 * ten); mm.brilho(img, x, 207, 58, QUENTE, 0.95 * f); mm.disco(img, x, 205, 9, (255, 248, 230), 0.25 + 0.7 * f)
+        f = liga(t, i) * (1 - 0.6 * ten); mm.brilho(img, x, 207, 58 + 14 * cal, QUENTE, 0.95 * f); mm.disco(img, x, 205, 9, (255, 248, 230), 0.25 + 0.7 * f)
     gl, gx, gy = brilho_plataforma(); festa = palmas_forca(t)
     cola(img, gl, gx, gy, 0.55 + 0.25 * math.sin(t * 2.2) + 0.2 * festa)
-    mm.brilho(img, PLAT[0], PLAT[1] - 6, 260, AZUL_CLARO, 0.16 + 0.1 * festa)
+    mm.brilho(img, PLAT[0], PLAT[1] - 6, 260, AZUL_CLARO, 0.16 + 0.1 * festa + 0.1 * cal)
     acende(img, LAMP_PLAT, lamp_forcas(t + 0.6, len(LAMP_PLAT), 3, 5.0), 11)
-    acende(img, LAMP_RIBALTA, lamp_forcas(t + 0.3, len(LAMP_RIBALTA), 2, 4.0), 16)
+    acende(img, LAMP_RIBALTA, [0.35 + 0.4 * festa] * len(LAMP_RIBALTA), 12)                 # ribalta suave (auditório, não show)
     if ten > 0.01:                                                                    # telão pulsa a cada tique
         pul = max([math.exp(-max(0, t - x) * 5) for x in tiques() if t >= x] + [0.25])
         mm.brilho(img, CX, 756, 620, AZUL, ten * (0.35 + 0.5 * pul))
@@ -1351,13 +1606,14 @@ def palco(t, com_apresentador=True):
     if com_apresentador: apresentador(img, t)
     poe_plateia(img, t, palmas_forca(t), 0.0)
     confete(img, t)
-    forca = 1 + 0.45 * max(0, 1 - abs(t - 0.4) / 0.5)
+    forca = 1 + 0.45 * max(0, 1 - abs(t - 0.4) / 0.5) + 0.6 * cal
     for Q in T.Q: forca += 0.5 * max(0, 1 - abs(t - Q.r0 - 0.15) / 0.5)
     forca += 0.7 * max(0, 1 - abs(t - T.P.lenda - 0.3) / 0.8)
     img = luzes(img, t, forca * (1 - 0.65 * ten))
     if ten > 0.01:                                                                    # luz baixa em volta do telão
         lay = Image.new("RGBA", (W, H), (1, 5, 16, 0)); lay.putalpha(mascara_fora_telao().point(lambda v: int(v * 0.5 * ten)))
         img.alpha_composite(lay)
+    contagem_palco(img, t)                                                            # por cima da luz baixa: o número fica aceso
     flash = 80 * (1 - (t - 0.3) / 0.3) if 0.3 <= t < 0.6 else 0.0
     for Q in T.Q:
         if 0 <= t - Q.r0 < 0.3: flash = max(flash, 95 * (1 - (t - Q.r0) / 0.3))
@@ -1366,10 +1622,8 @@ def palco(t, com_apresentador=True):
     return img
 
 
-# ---------- celular com a tela real ----------
-def _app(): return PERG[T.A.qi]["app"]
-
-@functools.lru_cache(maxsize=2)
+# ---------- celular com a tela real (uma entrada; as telas trocam na palavra falada) ----------
+@functools.lru_cache(maxsize=8)
 def cel(nome, rolar, L): return mm.celular(mm.tela(nome, rolar), L)   # rolagem/ com topo fixo: sem a ilha de abas (ERROS 15/16)
 
 @functools.lru_cache(maxsize=1)
@@ -1377,44 +1631,53 @@ def cel_sombra(nome, rolar):
     f = PH_BIG / PH_W; return mm.sombra_de(cel(nome, rolar, PH_BIG), int(34 * f), 0.6, int(26 * f))
 
 _B = int(PH_BIG * 0.026); _TW = PH_BIG - 2 * _B
-Z_B = 2.1
+Z_B, PH_CX1 = 1.26, 378                       # zoom final e centro final (o boneco fica à direita)
+TROCA = 0.28
 def zoom_celular(t): return 1 + (Z_B - 1) * ease_io(prog(t, T.A.t_zB, 0.6))
-def cx_celular(t): return lerp(PH_CX0, CX, ease_io(prog(t, T.A.t_zB, 0.6)))
+def cx_celular(t): return lerp(PH_CX0, PH_CX1, ease_io(prog(t, T.A.t_zB, 0.6)))
 
 def tela_xy(sx, sy, z, cx):
     """Ponto da captura (px da tela 1179×2556) → quadro, com o celular preso pelo topo em PH_TOP e zoom z."""
     k = PH_W * z / PH_BIG; s = _TW / mm.TELA_W
     return cx - PH_BIG * k / 2 + (_B + sx * s) * k, PH_TOP + (_B + sy * s) * k
 
-@functools.lru_cache(maxsize=1)
-def seta():
-    return aa(50, 34, lambda d, S: d.polygon([(2 * S, 17 * S), (24 * S, 2 * S), (24 * S, 11 * S), (48 * S, 11 * S), (48 * S, 23 * S), (24 * S, 23 * S), (24 * S, 32 * S)],
-                                             fill=LIMAO + (255,), outline=CONT + (255,), width=S), 3)
+def estado_tela(t):
+    """(i da tela atual, imagem do celular em PH_BIG, em_troca). Mesma tela = rola a página; tela nova = desliza da direita."""
+    ts = T.A.telas; i = max(0, sum(1 for x in ts if x[0] <= t) - 1)
+    _, nome, rolar, _ = ts[i]
+    if i == 0 or t - ts[i][0] >= TROCA or t < ts[0][0]: return i, cel(nome, rolar, PH_BIG), False
+    q = ease_io((t - ts[i][0]) / TROCA); _, n0, r0, _ = ts[i - 1]
+    if n0 == nome:
+        im = mm.tela(nome, lerp(r0, rolar, q))
+    else:
+        a, b = mm.tela(n0, r0), mm.tela(nome, rolar); im = a.copy(); dx = int(mm.TELA_W * (1 - q))
+        im.paste(a.crop((int(mm.TELA_W * q * 0.3), 0, mm.TELA_W, mm.TELA_H)), (0, 0))
+        if mm.TELA_W - dx > 0: im.paste(b.crop((0, 0, mm.TELA_W - dx, mm.TELA_H)), (dx, 0))
+        im.paste(b.crop((0, 0, mm.TELA_W, mm.CAB_H)), (0, 0))                  # o topo do app não desliza
+    return i, mm.celular(im, PH_BIG), True
 
 def cena_celular(img, t):
-    A = T.A; ap = _app(); te = t - A.tp0
+    A = T.A; te = t - A.tp0
     if te < 0: return
     sai = ease_io(prog(t, A.t_cel_sai, 0.26))
     if sai >= 0.999: return
     z = zoom_celular(t); k = PH_W * z / PH_BIG; cx = cx_celular(t)
-    lay = cel(ap["tela"], ap["rolar"], PH_BIG)
+    i, lay, troca = estado_tela(t); _, nome, rolar, b = A.telas[i]
     e = mm.entrada_celular(te); hh = lay.height * k; cy = PH_TOP + hh / 2 + e["dy"] + sai * 260; al = e["alpha"] * (1 - sai)
     if e["ang_y"] >= 0.3:
-        mm.poe_celular(img, cel(ap["tela"], ap["rolar"], PH_W), cx, cy, al, e["k"], e["ang_y"])
+        mm.poe_celular(img, cel(nome, rolar, PH_W), cx, cy, al, e["k"], e["ang_y"])
     else:
-        kk = k * e["k"]; sh, pad, dy = cel_sombra(ap["tela"], ap["rolar"]); w, h = lay.width * kk, lay.height * kk
+        kk = k * e["k"]; sh, pad, dy = cel_sombra(A.telas[0][1], A.telas[0][2]); w, h = lay.width * kk, lay.height * kk
         shp = sh.resize((max(1, int(sh.width * kk)), max(1, int(sh.height * kk))), Image.BILINEAR)
         cola(img, shp, cx - w / 2 - pad * kk, cy - h / 2 - pad * kk + dy * kk, al)
         cola_centro(img, lay, cx, cy, al, kk)
-    if sai > 0.01: return
-    if t >= A.t_anel:                                                              # anel por fora do cartão, no tamanho final
-        a = ease(prog(t, A.t_anel, 0.2)); b = ap["anel"]
+    t_an = A.telas[i][0] + (TROCA if i > 0 else -0.3)                             # o 1º anel já nasce no "vê o óleo"
+    if sai > 0.01 or troca or t < t_an: return                              # anel por fora do cartão, já no tamanho final
+    a = ease(prog(t, t_an, 0.18))
+    if i + 1 < len(A.telas): a *= 1 - ease(prog(t, A.telas[i + 1][0] - 0.08, 0.08))
+    if a > 0.01:
         x0, y0 = tela_xy(b[0], b[1], z, cx); x1, y1 = tela_xy(b[2], b[3], z, cx)
-        cola(img, anel(int(x1 - x0), int(y1 - y0), 30, LIMAO, 5), x0, y0, a * (0.85 + 0.15 * math.sin((t - A.t_anel) * 9)))
-    if t >= A.t_seta:
-        a = ease(prog(t, A.t_seta, 0.18)); sx, sy = ap["seta"]; x0, y0 = tela_xy(sx + 34, sy, z, cx)
-        assert x0 - tela_xy(sx, sy, z, cx)[0] >= 14
-        cola(img, seta(), x0 + 3 + 3 * math.sin(t * 7), y0 - seta().height / 2, a)
+        cola(img, anel(int(x1 - x0), int(y1 - y0), 26, LIMAO, 5), x0, y0, a * (0.85 + 0.15 * math.sin((t - t_an) * 9)))
 
 
 # ---------- legenda falada (só na prova do app; blocos à mão) ----------
@@ -1439,15 +1702,15 @@ def desfoca(img, kb):
 
 def desenha(t):
     A = T.A
-    k_app = ease_io(prog(t, A.tp0, 0.35)) * (1 - ease_io(prog(t, A.t_cel_sai, 0.3)))
-    no_app = A.tp0 - 0.12 <= t < A.t_cel_sai + 0.45
+    k_app = ease_io(prog(t, A.t0 - 0.22, 0.25)) * (1 - ease_io(prog(t, A.t_cel_sai, 0.3)))
+    no_app = A.t0 - 0.22 <= t < A.t_cel_sai + 0.5                                   # o telão já está desfocado quando a legenda entra
     img = palco(t, com_apresentador=not no_app)
     if k_app > 0.02:
         img = desfoca(img, k_app); img.alpha_composite(novo((1, 6, 18, int(118 * k_app))))
         placa(img, t)                                                              # a vinheta segue nítida no alto
-    if no_app: apresentador(img, t)
     cena_celular(img, t)
-    if A.tp0 <= t < A.t_cel_sai: legenda(img, t, T.leg_app, T.dest_app, A.t_cel_sai)
+    if no_app: apresentador(img, t)                                                # ao lado, apresentando o celular
+    if A.t0 <= t < A.t_cel_sai: legenda(img, t, T.leg_app, T.dest_app, A.t_cel_sai)
     return img
 
 
@@ -1504,13 +1767,14 @@ def audio(saida):
         ev += [(Q.sw + 0.1, "pop", -6), (Q.t_q, "whoosh", -14)] + [(Q.t_op[l], "pop", -5) for l in "ABC"]
         ev += [(x, "tique", 0) for x in Q.n] + [(Q.r0, "acerto", -2), (Q.r0 + 0.03, sfx_vibra(), -6), (Q.r0 + 0.02, sfx_brilho(), -9)]
         ev += [(Q.t_sobe, "whoosh_desce", -12), (Q.t_exp, "pop", -9)]
-        if Q.t_ponto: ev += [(Q.t_ponto, "bip", -10)]
         sem.append((Q.ten0, Q.r0)); sub.append((Q.ten0, Q.r0)); imp.append(Q.r0)
-    A = T.A; ev += [(A.tp0, "whoosh", -9), (A.t_zB, "whoosh", -14), (A.t_anel, "bip", -12), (A.t_seta, "pop", -12)]
+    A = T.A; ev += [(A.tp0, "whoosh", -9), (A.t_zB, "whoosh", -14)]
+    ev += [(x[0], "clique" if j else "bip", -12) for j, x in enumerate(A.telas)] + [(x[0] + TROCA, "pop", -14) for x in A.telas[1:]]
     P = T.P; ev += [(x, "pop", -5) for x in P.t_num] + [(P.lenda, sfx_fanfarra(), -4), (P.lenda + 0.05, sfx_vibra(2.2), -5)]
     imp.append(P.lenda)
     C = T.C; ev += [(C.t_com, "pop", -6), (C.t_mar, "pop", -6), (C.t_seg, "pop", -4), (C.t_toque, "clique", -4),
                     (C.t_toque + 0.12, "notificacao", -5), (C.t_toque + 0.1, "palmas", -12)]
+    ev += [(x + 0.05, "pop", -9) for x in T.P.t_tit[:-1]]
     tr = som.trilha(T.dur, estilo="auditorio", calmo=[(A.tp0, A.t_cel_sai)], sem_batida=sem, impactos=imp, subidas=sub)
     return som.mixar(saida, T.dur, voz=T.tp.get("audio"), trilha_=tr, sfx=ev)
 
@@ -1545,7 +1809,12 @@ def confere_area(passo=10):
         if not b: continue
         bb = (x0 + b[0], y0 + b[1], x0 + b[2], y0 + b[3])
         if mm.fora_da_area(bb) or bb[2] > 928: pior = (round(t, 2), bb); break
-        if T.A.tp0 - 0.12 <= t < T.A.t_cel_sai + 0.3: continue                  # no app o telão está desfocado atrás
+        if T.A.t0 <= t < T.A.t_cel_sai + 0.5:                                    # no app: telão desfocado atrás; mão nunca sobre o celular
+            if T.A.tp0 <= t < T.A.t_cel_sai:
+                z = zoom_celular(t); e_ = mm.entrada_celular(t - T.A.tp0)
+                borda = cx_celular(t) + PH_BIG * (PH_W * z / PH_BIG) * e_["k"] / 2
+                if bb[0] < borda + 4: pior = (round(t, 2), bb, "mão/boneco sobre o celular", round(borda)); break
+            continue
         for cb in caixas_telao(t):
             sx0, sy0 = max(0, int(cb[0] - x0)), max(0, int(cb[1] - y0)); sx1, sy1 = min(m.width, int(cb[2] - x0)), min(m.height, int(cb[3] - y0))
             if sx1 > sx0 and sy1 > sy0 and m.crop((sx0, sy0, sx1, sy1)).getbbox():
@@ -1554,15 +1823,15 @@ def confere_area(passo=10):
     assert pior is None, f"apresentador fora da área / cobrindo texto: {pior}"
 
 def momentos():
-    m = [("1o quadro", 0.0), ("abertura", 0.5), ("tres perguntas", T.t_conte + 0.6)]
+    m = [("1o quadro", 0.0), ("entrada", 0.3), ("abertura", 0.9), ("cinco perguntas", T.t_rampa[1] + 0.3), ("conte", T.t_conte + 0.6)]
     for k, Q in enumerate(T.Q):
         n = k + 1
-        m += [(f"p{n} giro", Q.sw), (f"p{n} intertitulo", Q.sw + 0.45), (f"p{n} pergunta", Q.t_op["C"] + 0.5), (f"p{n} conta 2", Q.n[1] + 0.15),
-              (f"p{n} revela", Q.r0 + 0.3), (f"p{n} explica", Q.fim - 0.3)]
-        if k == T.A.qi:
-            A = T.A; m += [("app entra", A.tp0 + 0.3), ("app inteiro", A.tp0 + 0.95), ("app anel", A.t_anel + 0.3), ("app seta", A.t_seta + 0.3)]
+        m += [(f"p{n} intertitulo", Q.sw + 0.6), (f"p{n} pergunta", Q.t_op["C"] + 0.5), (f"p{n} conta 2", Q.n[1] + 0.15),
+              (f"p{n} revela", Q.r0 + 0.35), (f"p{n} explica", Q.fim - 0.3)]
+    A = T.A
+    m += [("app entra", A.tp0 + 0.95), ("app zoom", A.t_zB + 0.6)] + [(f"app {x[1][:12]} {x[2]}", x[0] + (0.25 if j == 0 else 0.6)) for j, x in enumerate(A.telas)]
     P, C = T.P, T.C
-    m += [("placar 2", P.t_tit[2] + 0.4), ("placar lenda", P.lenda + 0.5), ("lenda festa", P.lenda + 1.2),
+    m += [(f"placar {i}", P.t_tit[i] + 0.4) for i in range(5)] + [("lenda festa", P.lenda + 1.2),
           ("comenta", C.t_mar + 0.5), ("seguir", C.t_seg + 0.5), ("seguindo", C.t_toque + 0.6), ("ultimo", T.dur - 1 / FPS)]
     return [(r, round(t, 3)) for r, t in m]
 
@@ -1572,6 +1841,16 @@ def main():
     g = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("G1", "G2") else "G1"
     T = linha_do_tempo(g, "--sintetico" in sys.argv)
     base = os.path.join(voz.PECAS, f"R1-{N} - {NOME} - {g}")
+    if "--clipe" in sys.argv:                                                     # clipe curto de uma pergunta (prova do boneco)
+        k = int(sys.argv[sys.argv.index("--clipe") + 1]); Q = T.Q[k]
+        t0 = float(sys.argv[sys.argv.index("--de") + 1]) if "--de" in sys.argv else Q.t_q - 0.3
+        t1 = min(T.dur, float(sys.argv[sys.argv.index("--ate") + 1]) if "--ate" in sys.argv else Q.fim)
+        os.makedirs(TMP, exist_ok=True); wav = audio(os.path.join(TMP, f"audio-{g}.wav"))
+        cort = os.path.join(TMP, f"clipe-p{k + 1}.wav")
+        import subprocess
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", wav, cort], check=True)
+        mm.render(os.path.join(TMP, f"clipe-p{k + 1}.mp4"), round(t1 - t0, 2), lambda t: desenha(t0 + t), audio=cort)
+        print(f"clipe {t0:.2f}–{t1:.2f}"); return
     if "--quadros" in sys.argv:
         pasta = os.path.join(TMP, g); os.makedirs(pasta, exist_ok=True)
         for f in os.listdir(pasta):
@@ -1588,8 +1867,8 @@ def main():
     mm.render(base + ".mp4", T.dur, desenha, audio=wav)
     mm.folha_quadros(base + ".mp4", base + " - folha.jpg", fps=3, colunas=12)
     Q = T.Q
-    chave = [("1º quadro", 0.0), ("pergunta 1", Q[0].t_op["C"] + 0.5), ("revelação 1", Q[0].r0 + 0.6), ("app", T.A.t_seta + 0.3),
-             ("pergunta 3", Q[2].t_op["C"] + 0.5), ("placar", T.P.lenda + 0.8), ("interação", T.dur - 0.5)]
+    chave = [("1º quadro", 0.0), ("pergunta 1", Q[0].t_op["C"] + 0.5), ("revelação 1", Q[0].r0 + 0.6), ("contagem 5", Q[4].n[1] + 0.2),
+             ("app pneu", T.A.telas[1][0] + 0.7), ("placar", T.P.lenda + 0.8), ("interação", T.dur - 0.5)]
     mm.folha_recortes([desenha(t) for _, t in chave], base + " - recortes.jpg", rotulos=[r for r, _ in chave])
     print(f"{base}.mp4  {T.dur:.2f} s  ({'voz real' if T.tp['real'] else 'tempo sintético, sem voz'})")
 
