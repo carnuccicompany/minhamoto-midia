@@ -182,3 +182,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 12/12; 17 conversas em 24h. 3 assuntos novos (Bezos: iOS 1.0.7 aprovada; Stark: pedido da CG 150 Start 2014/2015, rascunho pronto; Turing: acesso ao Mercado Pago por iPhone novo). Revisão da API do YouTube encerrada sem pendência (aberta em 18/11): registrada já resolvida. Fatura do Inter segue sem confirmação. Traxx Work 125 (09/12) segue sem resposta. 1 extra (lacuna CG 150 Start 2014–2015).
 - aprendi: Pix entre contas da própria empresa caindo no Inter no dia do vencimento não prova que a fatura foi paga; só baixo com o e-mail da fatura paga. Atraso de entrega temporário (caixa do cliente) não sobe.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); Traxx e CG 150 Start dependem do Stark.
+
+## 2026-12-15 07:55
+- fiz: resumo da caixa de 15/12, cobrindo também 13 e 14/12 (sem registro de rodada nesses dias; em 14/12 a plataforma caiu). 2 assuntos novos (Cardone: compradora sem o e-mail de primeiro acesso da Kavoo, pede acesso ou estorno; Stark: cliente sem acesso ao app), 2 rascunhos prontos. Atualizei 2 itens (Spedy na 6ª semana seguida; conta Google recuperada pela 4ª vez desde 30/11) e baixei 2 (iOS 1.0.7, já em produção; minutos do Codemagic de novembro). 1 extra (entrega dos Corretores depende de um único e-mail).
+- aprendi: depois de um dia sem rodada, buscar desde a última data da memória, não só 24h: o cliente sem acesso ao app só apareceu assim. O e-mail da Spedy chega toda segunda; atualizo o item, não abro outro.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); Traxx e CG 150 Start seguem com rascunho; fatura do Inter de 10/12 sem confirmação na caixa.
