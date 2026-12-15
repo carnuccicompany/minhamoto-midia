@@ -1,15 +1,15 @@
 {
- "rodada": "2026-12-14T21:45:00-03:00",
+ "rodada": "2026-12-15T08:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "plataforma voltou: depois do bloco ACCESS_DENIED (13/12 19h51 a 14/12 13h13) terminaram SUCCEEDED Conselho (14/12 19h23), Corretores placar, Posts do horário (21h02), Placar de trials (21h17) e Leitura UTMify. Ainda constam FAILED da janela antiga: Radar da carteira, Arquivista, Treino, Bilhete, Cobranças, Moneypenny, Relatório semanal, Plano da semana, Bezos, Respostas às avaliações. Re-disparada 1x: Bezos (Relatório das lojas). Bloqueadas pelo classificador do modo auto (não re-disparadas, sem contornar): Plano da semana, Relatório semanal de resultados, Vigia de cobranças. Diárias (Arquivista 22h47, Moneypenny 7h53, Bilhete 8h47, Respostas 13h13) rodam sozinhas nas próximas horas",
+  "resumo": "nenhuma falha nova desde a rodada de 14/12 21h45. SUCCEEDED depois dela: Arquivar posts antigos (02h41), Placar de trials (21h17), Corretores placar (20h34), Arquivista (22h47), Bezos (00h41, re-disparo de ontem deu certo), Moneypenny (07h53), Cobranças (08h13), Conselho (19h23). Últimas execuções ainda FAILED (ACCESS_DENIED, todas de 14/12 antes da volta da plataforma e já tratadas): Treino (próxima 17/12 05h47), Bilhete (roda hoje 8h47), Respostas às avaliações (roda hoje 13h13), Plano da semana e Relatório semanal (semanais; disparo negado pelo modo auto ontem, não contornado). Nenhum re-disparo nesta rodada: nada novo falhou",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
   ]
  },
  "publicacao_hoje": {
-  "slots": "publicar.yml segue DESLIGADO pelo Léo (11/12): não é falha, sem slot esperado",
+  "slots": "publicar.yml segue DESLIGADO pelo Léo (11/12): sem slot esperado, não é falha",
   "proximo": "nenhum automático até o Léo religar/definir o perfil novo"
  },
  "dias_de_fila": null,
@@ -17,15 +17,14 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Bezos re-disparado 1x (falhou 14/12 10h23 ACCESS_DENIED)",
-  "Plano da semana, Relatório semanal e Vigia de cobranças: fire_trigger negado pelo classificador do modo auto; não contornei",
-  "Publicador não re-disparado: workflow desligado pelo Léo (esperado)",
-  "Mesa não disparada: 2 P1 abertas (cria-1, trafego-1) são de 14/12 com prazo 15/12 20h, não atrasadas, e a Mesa rodou dentro do Conselho de 14/12"
+  "Nenhum re-disparo: sem falha nova desde 14/12 21h45",
+  "Mesa não disparada: 2 P1 abertas (cria-1, trafego-1) com prazo 15/12 20h, não atrasadas; nenhuma atrasada 2d+",
+  "Publicador não disparado: workflow desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada por decisão do Léo em 11/12; já avisado antes)",
-  "Plano da semana (segunda) e Vigia de cobranças (e-mail da empresa) não rodaram em 14/12 e não puderam ser re-disparados pelo Coordenador: Cobranças roda de novo amanhã 8h13, Plano só segunda 21/12; se o Léo quiser o Plano de 14/12, disparar pelo painel de rotinas",
-  "alcance 28d igual em 4 coletas seguidas (11 a 14/12): coleta ok, causa não achada; cron das 23h41 BRT decide"
+  "alcance 28d igual em 4 coletas seguidas (11 a 14/12): causa não achada, já registrada em 14/12 (D-20261214-dados-1)",
+  "insights de 15/12 ainda não saiu: o insights.yml agendado para 02:41 UTC vem rodando por volta das 17h a 18h UTC todo dia (últimas 5 execuções success, 14/12 17:59 UTC), então o alerta 'passou das 06h BRT' do vigia_insights.py é artefato do horário real do cron, não coleta quebrada; recheca 21h"
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-15",
@@ -35,7 +34,7 @@
   "dias_sem_arquivo_7d": [],
   "valor_repetido": 4,
   "valor_repetido_causa": "causa não achada: coleta ok (insights.yml success em 12, 13 e 14/12, erros vazio, outros campos da mesma chamada variam), então não é arquivo nem workflow travado; falta comparar com 1 leitura da API (META_TOKEN só no GitHub, não disparado). Hipótese não provada: atualização atrasada da Meta; mesmo padrão em 04 a 06/12 (3 coletas) soltou sozinho em 07/12",
-  "linha": "último insights-2026-12-14.json coletado 14/12 15h BRT · aguardando cron 23h41 BRT · ALERTA: alcance 28d igual em 4 coletas seguidas · erros vazio",
+  "linha": "último insights-2026-12-14.json coletado 14/12 15h BRT · arquivo de 15/12 ainda não saiu (insights.yml roda ~15h BRT, 5 execuções seguidas success) · alcance 28d igual em 4 coletas · erros vazio",
   "entrega": "agencia/demandas/entregas/D-20261214-dados-1.md"
  },
  "segredos": "vigia_segredos ok",
@@ -44,9 +43,9 @@
    "D-20261214-cria-1",
    "D-20261214-trafego-1"
   ],
-  "P1_bloqueadas_lider_qg": 25,
+  "P1_bloqueadas_lider": null,
   "atrasadas_2d+": [],
-  "mesa": "não disparada; rodou dentro do Conselho 14/12"
+  "mesa": "não disparada (P1 no prazo, vencem 15/12 20h)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
@@ -69,22 +68,5 @@
   ],
   "linha": "ec124592 presente: nao (coleta 2026-11-27T16:15Z, Play 0 avaliações; ainda presente em 2026-11-26T16:14Z). Saída ocorreu entre as duas coletas, idade 6d18h a 7d18h; compatível com janela de ~7 dias.",
   "regra": "a cada rodada, se coletado_em de ultimas.json for novo, acrescentar objeto em coletas; manter ate 28/11; nao responder avaliacao."
- },
- "origem": "auditoria D-20261214-master-2 (Ness); NÃO é rodada do Vigia. Blocos não citados abaixo ficaram como na rodada de 12/12 08h41 e não foram reverificados",
- "vigia_lacuna": {
-  "demanda": "D-20261214-master-2",
-  "ultima_rodada_com_commit": "2026-12-12T08:40-03:00 (130be23)",
-  "rodadas_sem_registro": [
-   "12/12 21h39",
-   "13/12 08h39",
-   "13/12 21h39",
-   "14/12 08h39"
-  ],
-  "14_12_08h39": "disparou e falhou em 44 s: ACCESS_DENIED (sessão cse_01GzJAJ8akU7frCA2qFQ6C6e)",
-  "outras_3": "sem commit, sem log e sem id de execução (a API guarda só a última); não provado se dispararam",
-  "causa": "ACCESS_DENIED da sessão da rotina na nuvem (plataforma), igual a 11 outras tarefas; causa raiz não provada",
-  "proximo_teste": "rodada de 14/12 21h39: com commit, F-006 fecha; sem commit, reabrir e perguntar ao Léo (D-20261214-master_auditor-de-entregas-1)",
-  "entrega": "agencia/demandas/entregas/D-20261214-master-2.md",
-  "fechamento": "rodada de 14/12 21h39 gerou commit: F-006 pode fechar"
  }
 }
