@@ -290,3 +290,8 @@
 ## 10. Ordem do feed (Léo, 08/12)
 - **Nunca dois posts do mesmo estilo visual seguidos.** · ❌ 05/12: A14 → B12 → A18 saíram em sequência (Dicas e hacks 1 e 2 são o mesmo estilo: foto + texto branco + "5 coisas") e ninguém avisou · ✅ o publicador alterna estilos sozinho (`scripts/publicar.py`, ESTILOS) e prioriza o estilo com mais posts sobrando · 08/12
 - **A fila não pode acabar.** Com menos de 12 posts (3 dias) na fila, avisar o Léo na hora e produzir mais dos estilos que estão acabando. · 08/12
+
+### Formato do post no feed (Léo, 14/12/2026)
+- O grid do perfil do Instagram mostra **3:4**. Post em 4:5 (1080×1350) ou quadrado aparece cortado no grid, e o Léo teve que ajustar a prévia na mão.
+- Regra: **todo post (imagem única e todos os cards do carrossel) sai em 3:4, 1080×1440.** A API não tem "ajustar prévia", então o formato já tem que sair certo.
+- Arte feita em 4:5: estender 90 px de fundo no lado que for liso (topo ou base), nunca esticar nem cortar.
