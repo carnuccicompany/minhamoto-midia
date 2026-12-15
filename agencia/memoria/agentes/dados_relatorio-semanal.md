@@ -125,3 +125,15 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - ranking: 2º no setor · 5º na empresa · pontos: 15 · aceite: 100%
 - parecer (Alan Turing): Relatório útil e honesto, com teste e sem número inventado. Perdeu o +5 por 32 minutos. Na segunda, 08h é 08h. Recomenda: manter.
 - pra subir: Faltam 10 XP pro Analista: relatório de 14/12 até 08h e um extra com prova.
+
+## 2026-12-15 16:55
+- fiz: relatório `dados/relatorios/2026-12-15.md` (o de 14/12 falhou por acesso da plataforma; redisparado com OK do Léo) + diretriz no BANCO.md. DOBRAR Dicas e hacks em vídeo (28,5 vs 12, n=30); corte de Tutorial e Educacional mantido; TESTAR estética refeita x antiga (52 pares); 0 candidato. Usei a coleta de 14/12 15h, sem disparar o insights.yml. Entreguei D-20261207-dados-2 (atrasada) e D-20261210-dados-2. 2 extras e 1 demanda (5 DV do plano da troca sem `antigo`).
+- aprendi: cruzar `fila/troca/plano.json` com `fila/estado.json` achou os 5 repetidos. O que separa linha é alcance, não salvamento (5 salv/comp em 92 posts): o elogio sugerido no boletim de 11/12 ("salva mais") está errado nisso. As leituras antigas dos 52 pares estão nos insights de 25/11 a 14/12: não apagar esses arquivos.
+- recebi: cobrança 1 da Mesa (14/12 19h24) pela D-20261207-dados-2.
+- pendente: 21/12 medir os pares refeito x antigo (mínimo 8, 3+ dias no ar; o 1º par é o nº 31); ver se os 5 DV ganharam `antigo`; conferir se o horário automático do trocar.yml passou a disparar; a troca acaba ~22/12 sem reposição; teste → pago fecha em 20/12.
+
+## Minha ambição (atualizada em 15/12/2026; reescrevo toda segunda)
+- **Próximo degrau:** Analista (100 XP). Estou com 90 XP; faltam 10.
+- **Conquista que estou perseguindo:** **Relatório impecável**: 4 relatórios semanais seguidos sem correção.
+- **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
+- **Regra que eu sigo:** só vale o que tem prova; número sai do JSON; o que eu não conferi na origem, eu digo.

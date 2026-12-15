@@ -1,0 +1,26 @@
+{
+  "id": "D-20261215-dados_relatorio-semanal-1",
+  "de": "dados:relatorio-semanal",
+  "para": "mkt",
+  "copia": [
+    "dados",
+    "master"
+  ],
+  "titulo": "Troca do perfil antigo: pôr o post antigo em DV06, DV18, DV23, DV24 e DV30 no plano",
+  "por_que": "Os 5 estão como inéditos em fila/troca/plano.json (sem 'antigo'), mas já saíram entre 08 e 11/12 (fila/estado.json) e seguiam no ar em dados/insights-2026-12-14.json. A tarefa de arquivar segue esse campo: sem ele, o perfil fica com 5 carrosséis repetidos. O perfil é o destino do anúncio pago do MinhaMoto.",
+  "pronto_quando": "Os 5 itens de fila/troca/plano.json (seq 85, 87, 91, 93 e 101) têm 'antigo' com o id de fila/estado.json: DV06 18033587528692422, DV18 18135667249837099, DV23 18150800212582440, DV24 18111518381198911, DV30 18072712709621993. Ou o Léo disse que quer manter as duas versões. Nenhum outro item do plano muda.",
+  "prioridade": "P2",
+  "prazo": "2026-12-18T17:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-15T16:55:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-15T16:55:00-03:00",
+      "quem": "dados:relatorio-semanal",
+      "o_que": "criou (relatório semanal de 15/12)"
+    }
+  ]
+}

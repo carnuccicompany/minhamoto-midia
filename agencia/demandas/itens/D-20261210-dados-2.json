@@ -8,16 +8,26 @@
   "pronto_quando": "Arquivo dados/relatorios/2026-12-17-reels.md (ou bloco no relatório de 14/12 se já houver 3 Reels medidos) com: mediana de alcance dos Reels contra a mediana do feed da mesma semana, 'x de n' e faixa de amostra (menos de 8 = sem veredito); se o coletor não trouxer Reels, dizer 'sem dado' com o campo que falta no insights.py e quem libera (Davi/Produto). Só %, sem número absoluto de assinante.",
   "prioridade": "P3",
   "prazo": "2026-12-17T20:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-10T20:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "dados/relatorios/2026-12-15.md",
+    "resumo": "0 Reels publicado e 0 medido: sem dado e sem veredito. O coletor já traz o tipo de mídia; falta Reels no ar, não campo.",
+    "quando": "2026-12-15T16:55:00-03:00"
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-10T20:00:00-03:00",
       "quem": "dados",
       "o_que": "criou (Conselho r1 10/12)"
+    },
+    {
+      "quando": "2026-12-15T16:55:00-03:00",
+      "quem": "dados:relatorio-semanal",
+      "o_que": "entregue no bloco de orgânico do relatório"
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-15T16:55:00-03:00"
 }

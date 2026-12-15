@@ -4,12 +4,12 @@
 > Formato: `- [ ] {LINHA} | {gancho} | ângulo: {diferencial} | prova no app: {tela, se linha produto}`
 
 ## Diretrizes da semana
-**07/12/2026 · Analista (relatório `dados/relatorios/2026-12-07.md`)** · substitui a de 30/11
-- DOBRAR: **Dicas e hacks (1 e 2)**. Mediana de 30 de alcance por post contra 11 do resto (23 posts, p < 0,001), acima da mediana nas 3 semanas e em todos os horários. Toda reposição começa por essa linha, nos dois estilos (restam 17 na fila).
-- CORTAR (novo): **Educacional, da reposição** (10 posts, mediana 9,5, abaixo da mediana nas 3 semanas). Não gerar pauta nova; as pautas Educacional abaixo ficam paradas. Volta se 2 posts novos passarem da mediana.
-- CORTAR (mantido): **Davi · Tutorial do app, da reposição** (19 posts, mediana 11, abaixo 3 semanas). Os 11 prontos seguem na fila (sem eles a fila cai para ~7 dias).
-- TESTAR (segue, travado sem reposição): capa com pergunta contra capa com afirmação, só em Dicas e hacks. Nas próximas Dicas, alternar os dois tipos. Única variável: a capa. Métrica: alcance por post.
-- O app continua no orgânico: toda Dicas termina com "Baixe agora o MinhaMoto". Fila: 41 restantes, último post em 17/12; nenhum carrossel novo entrou na semana (reposição sem dono, ponta 10 do CEREBRO).
+**15/12/2026 · Analista (relatório `dados/relatorios/2026-12-15.md`)** · substitui a de 07/12
+- DOBRAR: **Dicas e hacks, agora em vídeo** (Reels + TikTok; o carrossel com foto não se refaz, Léo 09/12). Mediana de 28,5 de alcance por post contra 12 do resto (30 posts, p < 0,001), na frente nas 4 semanas. Começar por A03, B11, B04, A12 e B15, os de maior alcance.
+- CORTAR (mantido): **Davi · Tutorial do app** (25 posts, mediana 11, abaixo da geral nas 4 semanas) e **Educacional** (10 posts, mediana 10), só de pauta nova. Os refeitos dessas linhas seguem na troca do perfil, aprovados pelo Léo.
+- TESTAR (novo): **estética refeita contra a antiga, no mesmo carrossel** (52 pares). Métrica: alcance por post, refeito com 3 dias ou mais no ar, mínimo de 8 pares. Não mudar tema nem texto dos refeitos enquanto o teste roda.
+- SUSPENSO: capa com pergunta contra afirmação (sem carrossel novo de Dicas).
+- Estoque: a troca tem 100 posts e acaba por volta de 22/12 a 15 por dia. Depois disso, nada pronto agendado.
 
 ## Pautas prontas
 

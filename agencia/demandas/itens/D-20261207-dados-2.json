@@ -10,10 +10,14 @@
  "pronto_quando": "dados/relatorios/2026-12-14.md abrindo com: (1) a linha 'isso aproxima do lucro diário?'; (2) 'Régua do teste' em % por plataforma (iOS e Android), com 'x de n' e faixa de amostra, contra 25,5% e 37,4% marcados como referência; (3) funil de 6 etapas em %, cada uma com fonte ou 'sem dado + quem libera'; (4) o bloco de orgânico reduzido a 5 linhas. Lê a ponte da D-20261207-dados-1 se existir; se não existir, escreve 'sem dado' e cita a demanda. Conferido por mim contra insights-*.json antes de entregar.",
  "prioridade": "P2",
  "prazo": "2026-12-14T08:00:00-03:00",
- "status": "em_andamento",
+ "status": "entregue",
  "criada_em": "2026-12-07T20:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "dados/relatorios/2026-12-15.md",
+  "resumo": "Régua do teste e funil no topo. Teste → pago só com as % públicas do CEREBRO (coorte 06/12 em 25%, parcial). Plataforma e 'x de n' saem como 'sem dado + quem libera'. Orgânico não coube em 5 linhas: ficou depois, porque o playbook pede a leitura por linha.",
+  "quando": "2026-12-15T16:55:00-03:00"
+ },
  "cobrancas": 1,
  "historico": [
   {
@@ -30,7 +34,12 @@
    "quando": "2026-12-14T19:24-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 11 h; cobrado Ernest Hemingway"
+  },
+  {
+   "quando": "2026-12-15T16:55:00-03:00",
+   "quem": "dados:relatorio-semanal",
+   "o_que": "entregue com 1 dia de atraso (a tarefa de 14/12 falhou por acesso da plataforma)"
   }
  ],
- "atualizada_em": "2026-12-14T19:24-03:00"
+ "atualizada_em": "2026-12-15T16:55:00-03:00"
 }
