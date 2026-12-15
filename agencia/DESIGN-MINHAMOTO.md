@@ -300,3 +300,15 @@
 - O perfil é um programa com quadros fixos: Quiz, Ronco do Motor e Só Motoqueiro Raiz Sabe (cultura de motoqueiro de todas as tribos: quebrada, motoboy, estrada, motoclube, oficina).
 - Aprovado (Léo): isca de comentário "E na sua quebrada, como chama isso?" no fim de todo episódio; gíria regional gera briga nos comentários e os comentários viram pergunta do próximo episódio.
 - Níveis do final: ~~"Lenda do corredor" pro 5/5~~ (Léo: "tá uma merda"). Nome novo do nível máximo: a definir com o Léo.
+
+### Quadro "Quiz do MinhaMoto" (Léo, 15/12/2026)
+- 5 perguntas por nível: 2 fáceis, 1 média, 1 difícil, 1 muito difícil. Nunca sobre uma marca específica.
+- Apresentador (boneco de capacete com olhos de LED) aprovado: "tá muito foda". Braços e mãos sempre do mesmo tamanho; não mexer no desenho.
+- O app só aparece no fim, num bloco único antes do CTA. ~~App no meio do quiz~~
+- A plateia é o que faz parecer programa de TV. ~~Plateia de show em volta do palco~~ · ~~silhuetas escuras de costas no rodapé~~ (Léo: "muito pouco notória"). Tem que ser grande, iluminada, reagir ao jogo e ficar acima de y 1500, fora da faixa que a interface do Reels cobre.
+
+### Quadro "Desafio do ronco" / Ronco do Motor (Léo, 15/12/2026)
+- Ronco sempre do modelo certo, de gravação com o modelo identificado pelo autor e uso liberado; guardar o link da fonte.
+- Durante o ronco, nada de voz nem música por cima.
+- Na abertura, "Aumenta o volume!". ~~"Coloca o fone!"~~
+- Narração de parceiro de moto, com brincadeira e emoção. ~~Locução só informativa~~
