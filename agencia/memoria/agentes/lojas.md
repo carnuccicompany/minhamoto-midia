@@ -227,3 +227,14 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: o guia que eu mantenho tinha resposta pública com plano que o app deixou de vender (04/12 e 08/12) e ninguém conferiu até o Stark; resposta de 28/11 "corrigido" está no ar (ultimas.json, resposta_atual). Regra nova: antes de liberar texto do guia, conferir preço/plano e promessa no código da versão publicada. Apple: stored page do requisito 31/01/2026 só cobre a atualização de classificação etária de 2026; o prazo de 12/01/2027 segue "a conferir" (developer.apple.com só devolveu cópia armazenada). support.google.com do cronograma de verificação não abriu.
 - recebi: D-20261211-produto-1 (cobrança 1) e D-20261211-ted-2 (cobrança 1, depende do Léo).
 - pendente: OK do Léo nos 2 textos antes de 15/12; versão em produção; IARC/registro Android com o Davi; produto-2 e cria-5 atrasadas.
+
+## 2026-12-14 noite · Relatório semanal
+- fiz: relatorio-2026-12-14.md; entreguei D-20261214-produto-2 (contagem por versão: Play 1.0.5 com 1 avaliação sem relação com carregando; iOS 2 de 2 citam, sem versão na API).
+- aprendi: nota Play 3,82 (Console 12/12; 3,93→3,75→3,82); iOS 4,3 na janela (2 de 6 são 3★ de "carregando"). iOS em produção 1.0.7 (vendas do App Store Connect 11–13/12); 1.0.8 sem dado. Coleta de avaliações parada desde 12/12 16h15Z (sem 13 e 14/12). carnucci-dados voltou e dá instalações/eventos por dia, não a nota da Apple.
+- pendente: OK do Léo (1★ Play c27bc698 sai da janela ~15/12; retirada do "corrigido" no iOS); coleta parada (Turing/Davi); IARC, registro Android e pagamento do comerciante no Play (24/12).
+
+## Minha ambição (atualizada em 14/12/2026)
+- **Próximo degrau:** Diretor do Mês (entregar limpo e conferir em 24 h).
+- **Conquista:** Nota subiu: hoje as duas notas caíram; só volta com resposta em 24 h e a correção do carregamento.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; versão em produção sem dado vira "a conferir".

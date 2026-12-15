@@ -103,3 +103,9 @@
 - Novas: D-20261214-lojas-1 (Shelby, 2 sim/não ao Léo, P1 15/12 18h), D-20261214-lojas-2 (Ted, conferir rascunhos, 17/12). Entregue: D-20261211-produto-1.
 - Calendário: c27bc698 sai da janela do Play ~15/12; pagamento do comerciante no Play 24/12; Apple descritores 12/01/2027 (lembrar 29/12); trader 01/02/2027. Pendências do Léo: 2 textos, versões em produção, IARC/registro Android (Davi).
 - Cobrar: D-20261211-produto-2 (mercado), D-20261210-cria-5 (Stark), D-20261207-lojas-1 (Shelby). Res. 049 (queda de cargo) é dos sócios; meu caminho é entregar limpo e conferir em 24 h.
+
+## Atualização 14/12 (relatório semanal)
+- Nota Play 3,82 (Console 12/12), iOS 4,3 na janela; as duas abaixo de 4,5. Bug repetido: "carregando" no iOS (2 de 6), demanda do Stark aceita; sem demanda nova.
+- Sem proposta de ASO pronta (sem texto vivo da ficha; prints variação A esperam arte da build 1.0.7).
+- Coleta de avaliações parada desde 12/12. Entregue D-20261214-produto-2.
+- Calendário: 15/12 18h resposta do Léo (D-20261214-lojas-1); IARC (venceu 11/12, Davi); pagamento do comerciante no Play 24/12 (Léo); Apple 12/01/2027 (a conferir, lembrar 29/12); trader 01/02/2027.
