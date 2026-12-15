@@ -296,6 +296,12 @@
 - Regra: **todo post (imagem única e todos os cards do carrossel) sai em 3:4, 1080×1440.** A API não tem "ajustar prévia", então o formato já tem que sair certo.
 - Arte feita em 4:5: estender 90 px de fundo no lado que for liso (topo ou base), nunca esticar nem cortar.
 
+### Quadro do mascote apresentador (Léo, 15/12/2026)
+- O 4º quadro dos Reels/TikTok tem o mascote do app (o das telas do onboarding/quiz, repo do app, branch `fix/codigo-amigo`) como apresentador: problemas e soluções de moto com o MinhaMoto, curiosidades do app e o que ele resolve. Briefing e prompt: `agencia/estudio/quadros/MASCOTE-APRESENTADOR.md`. · 15/12
+- Personalidade do mascote: malandro, debochado, entende de mecânica, um brother, um parceiro. Nunca institucional, nunca vendedor. Com voz (ElevenLabs). · 15/12
+- O mascote é sempre o oficial do GitHub: nunca redesenhar nem inventar outro. · 15/12
+- ~~Raio-X da Moto como 4º quadro~~ (Léo vetou em 15/12).
+
 ### Quadro "Só Motoqueiro Raiz Sabe" (Léo, 15/12/2026)
 - O perfil é um programa com quadros fixos: Quiz, Ronco do Motor e Só Motoqueiro Raiz Sabe (cultura de motoqueiro de todas as tribos: quebrada, motoboy, estrada, motoclube, oficina).
 - Aprovado (Léo): isca de comentário "E na sua quebrada, como chama isso?" no fim de todo episódio; gíria regional gera briga nos comentários e os comentários viram pergunta do próximo episódio.

@@ -1,0 +1,92 @@
+# Quadro do mascote apresentador (4º quadro dos Reels/TikTok) · Léo, 15/12/2026
+
+Status: ideia aprovada pelo Léo; nome do mascote e do quadro em aberto (o prompt usa "Limão" e "Papo de Garagem" até ele decidir). Nada vai ao ar sem OK dele.
+
+## O que o Léo pediu
+- O mascote que já existe no app (onboarding/quiz e comemoração do Pro) vira apresentador de Reels/TikTok.
+- Personalidade: malandro, debochado, entende de mecânica, um brother, um parceiro. Nunca institucional.
+- Fala de problemas e soluções de moto com o MinhaMoto, curiosidades do app e o que o app resolve.
+- Com voz "da hora".
+
+## Fonte oficial do mascote (GitHub)
+Repo `carnuccicompany/minhamotooficial`, branch `fix/codigo-amigo` (ainda não está na main em 15/12):
+- `src/assets/jornada/quiz-nome.webp` (joinha), `quiz-como.webp` (caderno de revisão), `quiz-gasto.webp` (cartão e dinheiro), `quiz-motivos.webp` (dúvida, "?"), `quiz-uso.webp` (pilotando), `quiz-virada.webp` (segurando celular com o app), `quiz-resumo.webp` (óculos, dedo pra cima, prancheta), `quiz-situacoes.webp` (agachado ao lado da moto fumaçando), `paywall-mascote.webp` (sentado, apontando), `src/assets/previa/mascote-festa.webp` (comemorando ao lado da moto).
+- Visual: personagem 3D, rosto verde-limão, capacete azul com faixa limão e viseira levantada, macacão preto/azul com detalhes limão e o logo MM no peito, luvas pretas, moto esportiva azul com MM.
+
+## Prompt pro Claude Code
+Ver a mensagem de 15/12 no chat do Léo; cópia fiel abaixo.
+
+**Tarefa: criar o 4º quadro fixo de Reels/TikTok do MinhaMoto, com o mascote do app como apresentador. Entrega agora: 1 episódio piloto pra aprovação do Léo. Nada de lote.**
+
+## 1. Leia antes, inteiros
+- `minhamoto-midia/agencia/CEREBRO.md`, `agencia/memoria/decisoes.md` (vale a mais nova), `agencia/estudio/ERROS-QUE-NAO-SE-REPETEM.md`
+- `agencia/estudio/ESTUDIO.md` e `agencia/DESIGN-MINHAMOTO.md` inteiro (regras de narração ElevenLabs, legenda palavra por palavra, zona segura 9:16, CTA, cores, o que nunca dizer)
+- `agencia/estudio/quadros/MASCOTE-APRESENTADOR.md` (este briefing) e `agencia/estudio/quadros/SO-MOTOQUEIRO-RAIZ-SABE.md` (o nível de acabamento esperado de um quadro)
+- `carnucci-dados/desempenho/CRIATIVOS.md` e `NOTAS.md`: o que já vendeu e por quê
+
+## 2. Por que este quadro existe
+O perfil do MinhaMoto é um programa com 4 quadros fixos (Quiz, Ronco do Motor, Só Motoqueiro Raiz Sabe e este). Os outros três trazem alcance com cultura de moto. Este é o que mostra o app, sem cara de propaganda. A meta da empresa é voltar a fazer lucro de 4 dígitos por dia, e este quadro existe pra transformar audiência em download e assinatura. Um personagem fixo faz a pessoa reconhecer, voltar pro próximo episódio e lembrar da marca. O app aparece como a solução da história, nunca como anúncio institucional.
+
+## 3. O personagem (fonte da verdade: GitHub)
+Repo `carnuccicompany/minhamotooficial`, branch **`fix/codigo-amigo`** (em 15/12 ainda não está na main; confira se já foi pra main e use a versão mais nova):
+- Poses oficiais: `src/assets/jornada/quiz-nome.webp` (joinha), `quiz-como.webp` (caderno de revisão), `quiz-gasto.webp` (cartão e dinheiro), `quiz-motivos.webp` (dúvida, "?"), `quiz-uso.webp` (pilotando), `quiz-virada.webp` (segurando o celular com o app), `quiz-resumo.webp` (óculos, dedo pra cima, prancheta), `quiz-situacoes.webp` (agachado do lado da moto fumaçando), `paywall-mascote.webp` (sentado, apontando), `src/assets/previa/mascote-festa.webp` (comemorando com a moto).
+- Visual: personagem 3D, rosto verde-limão, sobrancelha marcada e sorriso de canto, capacete azul com faixa limão e viseira levantada, macacão preto e azul com detalhes limão e o logo MM no peito, luvas pretas, moto esportiva azul com MM.
+- **Nunca redesenhar, nunca inventar outro mascote, nunca mudar cor, proporção, roupa ou logo.** Pose nova só se ficar idêntica às oficiais (mesmo rosto, capacete, macacão, render 3D). Se não ficar idêntica, não usa.
+- **Nome provisório: "Limão"** (o Léo ainda vai decidir; deixe o nome num lugar só do roteiro e da arte, fácil de trocar).
+
+**Personalidade (palavras do Léo):** malandro, debochado, entende de mecânica, um brother, um parceiro.
+- Fala como amigo motoqueiro que manja de oficina: tira sarro do erro do dono, mas sempre do lado dele.
+- Gíria de moto e de rua, sem palavrão, sem ofensa, sem humilhar ninguém.
+- Nunca fala como vendedor ("conheça", "solução completa", "a melhor ferramenta"). Fala como quem dá a letra pro amigo.
+- Público adulto (motoboy, quem vai trabalhar de moto, quem anda por hobby, iniciante). Revisão de 30/11: nada com cara de público infantil, ou seja, nada de voz fininha, cor doce, efeito sonoro de desenho de criança ou ritmo de vídeo infantil. O mascote é desenho 3D, mas o tom é de adulto.
+
+## 4. Voz
+- Narração gerada pelo próprio Claude no ElevenLabs (regra de 08/12). Escolha uma voz masculina brasileira, adulta, meio grave, com deboche e ginga de malandro gente boa. Nada de locutor de rádio nem voz de propaganda.
+- Teste 3 vozes no mesmo trecho de 10 s e mande as 3 pro Léo escolher antes de fechar o piloto. A escolhida vira a voz fixa do mascote; anote o nome e as configurações dela no briefing.
+- Tratamento de áudio pelo fluxo de narração do DESIGN (volume Reels/TikTok, compressão, EQ, sem "s" estourado). Música por baixo abaixando sozinha quando ele fala.
+- Se não houver acesso ao ElevenLabs nesta sessão, pare e avise; não troque por voz robótica.
+
+## 5. Formato do episódio
+- 1080×1920, 25 a 40 s, legenda palavra por palavra no tempo da voz, zona segura do DESIGN.
+- Estrutura:
+  1. **Gancho (0 a 2 s):** o mascote entra já falando e chamando o público pelo problema. Ex.: "Você trocou o óleo da sua moto quando? Mentira, né."
+  2. **O problema acontecendo (2 a 10 s):** ele conta, com deboche, o que acontece com quem esquece (com grafismo, ícone, a pose dele agachado ao lado da moto fumaçando etc.).
+  3. **A letra (10 a 20 s):** a dica de mecânica de verdade, curta e certa. Tem que ensinar algo útil, mesmo pra quem nunca baixar o app.
+  4. **O app (20 a 30 s):** ele puxa o celular (pose `quiz-virada`) e aparece a **tela real** do MinhaMoto que resolve exatamente aquilo.
+  5. **CTA:** "Baixe agora o MinhaMoto na App Store e no Google Play" + selos oficiais. Ele fecha com um bordão fixo dele (proponha 3 opções pro Léo).
+- 3 tipos de episódio que se revezam:
+  - **Problema e solução:** "Esqueceu a troca de óleo? Olha o que acontece…" → tela de manutenção.
+  - **Curiosidade do app:** "Sabia que o MinhaMoto te avisa antes da revisão vencer?" → tela que mostra isso.
+  - **Lenda da oficina:** um mito de moto que ele derruba com deboche e fecha mostrando o app.
+- Ele aparece no vídeo inteiro, com movimento: entrada, troca de pose no ritmo da fala, respiração, balanço, zoom e tremida na hora da piada, olhar pra câmera. Nunca imagem parada com voz por cima.
+- Boca e fala: se você conseguir animar a boca falando sem deformar o personagem, faça. Se não conseguir com qualidade, mostre ele falando com a viseira/câmera em movimento e as trocas de pose no tempo das frases, sem boca mexendo errada. Diga no relatório qual caminho tomou.
+
+## 6. Estética nova do quadro
+Crie uma identidade própria pra este quadro, diferente do Quiz, do Ronco e do Raiz, dentro das cores oficiais (azul da marca, preto, limão). Ideia de partida: "Papo de Garagem com o Limão", um cenário de garagem/oficina noturna com luz azul e limão, onde ele é o dono do pedaço. Crie vinheta de abertura de 1 s, lettering do nome do quadro, cartela de "a letra" e transição pra tela do app. Mostre 2 direções visuais em quadro estático (1 frame cada) antes de animar o piloto.
+
+## 7. Regras que não podem falhar
+- **Telas do app:** só as oficiais do GitHub (`agencia/designer/assets/telas-app/` e o código do `minhamotooficial`). Nunca gerar ou inventar tela. A tela mostra exatamente o que a fala diz.
+- **Afirmação sobre o app:** só o que o app faz de verdade hoje. Confira no código antes de dizer "o app avisa X". Na dúvida, corta a frase.
+- **Dado de mecânica e de dinheiro (R$, km, prazo):** só com fonte checada; link em `fontes.md`. Na dúvida, "confira no manual da sua moto".
+- **Preço, teste grátis e oferta:** só falar se o DESIGN mais recente mandar e do jeito que ele manda. Na dúvida, não fala.
+- Nunca citar app concorrente. Nunca palavrão. Nunca cortar no meio da fala (transição só depois da palavra e da frase terminarem).
+- Repo público: nada de número da empresa, assinantes, e-mail ou chave.
+- Nome de criativo aprovado: `K<n> - MinhaMoto - <nome>`, seguindo a numeração corrida.
+
+## 8. O que entregar agora (uma peça por vez)
+1. As 3 vozes de teste (10 s cada) e as 2 direções visuais em frame estático. Espera o Léo escolher.
+2. Com a escolha dele: 15 roteiros curtos (5 de cada tipo), cada um com tela do app usada, fonte da dica e qual pose do mascote entra em cada frase. Só o texto, pra ele aprovar a lista.
+3. Com a lista aprovada: **só o episódio piloto** pronto, em duas versões (com trilha livre e sem música), mais legenda de Instagram e de TikTok pensada pra viralizar, com CTA imperativo.
+4. O resto do lote só depois do piloto aprovado, usando o piloto como referência.
+
+## 9. Pronto e certo = conferir antes de mandar
+- [ ] O mascote é idêntico às poses oficiais em todos os frames (compare lado a lado).
+- [ ] Ele soa como brother malandro e não como vendedor; o vídeo não tem cara de infantil.
+- [ ] A dica de mecânica está certa e tem fonte.
+- [ ] Cada frase sobre o app bate com o código, e a tela mostrada é a oficial e mostra o que a fala diz.
+- [ ] Nenhum corte no meio da fala; legenda sincronizada; nada fora da zona segura; nenhuma palavra solta em linha.
+- [ ] Áudio no padrão do DESIGN; música abaixa quando ele fala.
+- [ ] Assista o vídeo inteiro em movimento (não só a folha de quadros) antes de mandar, e diga no relatório o que conferiu.
+
+Ao terminar: grave o que foi decidido em `agencia/estudio/quadros/MASCOTE-APRESENTADOR.md`, toda correção do Léo vira regra no `DESIGN-MINHAMOTO.md`, e dê push (`git pull --rebase` antes; nunca force-push nem stash).
+
