@@ -86,6 +86,22 @@ ROTEIROS = {
                    "Último. Se você acertar esse, eu tiro o capacete pra você.", "CB 400 VTEC! Acertou? Então você é viciado em moto, igual a gente.",
                    "E quando for a sua que fizer um barulho estranho? No app MinhaMoto você vê os sinais de problema e o que fazer."],
             cta="Comenta aí quantas você acertou, e marca aquele amigo que jura que conhece tudo pelo ronco. Segue o MinhaMoto, que o próximo vai ser pior!"),
+    10: dict(nome="Só Motoqueiro Raiz Sabe 01", estilo="rua à noite, série de Reels (cultura de motoqueiro), Edição Quebrada",
+            G1="Só motoqueiro raiz sabe! Edição Quebrada. Cinco perguntas. Errou? Volta pra garupa.",
+            G2="Só motoqueiro raiz sabe! Edição Quebrada. Cinco perguntas. Errou? Volta pra garupa.",
+            corpo=["Primeira. Você abriu espaço no corredor e o motoboy esticou a perna. O que ele falou?",
+                   "Valeu, parceiro! Sem buzina, sem briga. Educação de capacete.",
+                   "Segunda. O parceiro comprou um terreno com a moto. O que rolou?",
+                   "Caiu da moto! Terreno à vista, sem escritura e sem desconto.",
+                   "Terceira. A lendária Sete Galo é qual moto?",
+                   "CBX sete e cinquenta! Essa cantava antes do despertador.",
+                   "Quarta. Motoboy chamou pro bololô. O que vai rolar?",
+                   "Protesto com buzinaço! Mexeu com um, acordou o bairro inteiro.",
+                   "Agora, só os de verdade. Qual moto ganhou o apelido de Viúva Negra?",
+                   "RD 350! Acertou? Então sua primeira carteira era de papel.",
+                   "Até uma: garupa. Duas ou três: motoqueiro de domingo. Quatro: raiz. Acertou as cinco? Você nasceu de capacete!",
+                   "E na sua quebrada, como chama isso? Comenta seu nível, e marca o parceiro que se acha raiz e vai errar tudo."],
+            cta="Segue o MinhaMoto, que toda semana tem Raiz!"),
 }
 # Quiz (peça 5): opções tiradas do plano real do app pra CG 160 Titan 2022 aos 15.000 km
 # (minhamotooficial, src/data/models/honda-cg-160.ts, cronograma 2022–2024: óleo aos 1.000/6.000/12.000; vela e filtro de
