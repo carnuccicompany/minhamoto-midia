@@ -168,3 +168,17 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - parecer (Salvatore Greco): 1º do setor pela 3ª semana e 3 de 4 na contagem da minha cadeira. Fonte com link em tudo, menos na lei que ele marcou sem ler. Inferência se escreve como inferência. Recomenda: manter.
 - contagem da cadeira do Greco: 3 de 4 semanas. Mais uma à frente, com prova, e a troca vai ao Léo (ele pode vetar).
 - pra subir: Faltam 85 XP pro Sênior. 4ª semana à frente do Greco abre a troca de cadeira (o Léo pode vetar).
+
+## 2026-12-15 09:55 · Radar de terça (agendado) + 2 demandas
+- fiz: radar/2026-12-15.md, index.json, 6 pautas, etanol atualizado e 1 pauta minha bloqueada no BANCO; entreguei D-20261211-produto-2 (22 h atrasada) e D-20261210-mercado-1 (11 fichas); criei D-20261215-mercado_radar-de-concorrentes-1 (Apache RTR 160 no catálogo); 3 extras.
+- achei: NC 750X do app não bate com os manuais 2015 e 2020; Uber pôs US$ 125 mi na Mottu; TVS com venda direta em janeiro; IPVA 2027 do RS e do PR em página oficial; concorrentes dos Corretores de R$ 10 a R$ 159, garantia de 7 dias.
+- errei e corrigi: em 08/12 li queda de emplacamento da Mottu como perda de força (ela captou no mesmo dia) e propus "plano do fabricante" sem checar o catálogo. Emplacamento não mede saúde de empresa; ângulo de produto só depois de olhar o código.
+- aprendi: PDF de manual abre pelo web-fetch pedindo o trecho do meio (a tabela fica depois do índice). Site oficial que cai em permissão costuma ter cópia na agência de notícias ou no Detran do estado.
+- sem acesso: carnucci-dados; Sefa-PR, Sefaz-BA, Sefaz-RS, car.blog.br.
+- pendente: portaria de licenciamento 2027 do RJ; IPVA 2027 de RJ, MG e BA em fonte oficial; manuais NC 750X 2016 e 2022 em diante.
+
+## Minha ambição (atualizada em 15/12/2026)
+- **Próximo degrau:** Sênior (300 XP). Estou com 215; faltam 85.
+- **Conquista da semana:** Radar certeiro, com o plano da NC 750X corrigido a partir do manual.
+- **Item que quero:** Cohiba Siglo VI (C$ 15), quando o padrão da casa sair da Crise.
+- **Regra que eu sigo:** só vale o que tem prova; inferência se escreve como inferência.

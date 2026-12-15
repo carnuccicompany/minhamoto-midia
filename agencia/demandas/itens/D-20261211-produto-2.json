@@ -11,10 +11,13 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-produto-2.md com tabela por faixa de ano (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026): óleo, filtro, vela, válvulas e freio em km e meses, com link e página do manual Honda de cada uma; coluna 'o que o app planeja' (honda-nc-750x.ts); e veredito por linha: bate / não bate. Se não achar o PDF oficial de alguma faixa, escrever 'sem fonte' (não inventar). Nada é alterado no app.",
  "prioridade": "P2",
  "prazo": "2026-12-14T12:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-11T18:30:00-03:00",
  "fio": "F-005",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261211-produto-2.md",
+  "resumo": "Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
+ },
  "cobrancas": 1,
  "historico": [
   {
@@ -26,7 +29,13 @@
    "quando": "2026-12-14T19:24-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Sun Tzu"
+  },
+  {
+   "quando": "2026-12-15T09:55:00-03:00",
+   "quem": "mercado:radar-de-concorrentes",
+   "o_que": "entregou: Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
   }
  ],
- "atualizada_em": "2026-12-14T19:24-03:00"
+ "atualizada_em": "2026-12-15T09:55:00-03:00",
+ "bloqueio": null
 }
