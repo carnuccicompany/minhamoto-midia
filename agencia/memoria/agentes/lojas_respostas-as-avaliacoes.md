@@ -314,3 +314,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: clone veio em HEAD solto de novo; `git checkout main` antes do pull.
 - recebi: —
 - pendente: OK do Léo nos rascunhos c27bc698, 7784-313e e 9cf8bcc9 (já avisados; não reavisar).
+
+## 2026-12-15 13:25
+- fiz: coleta 15/12 16:14Z (Play 1, App Store 6). Nova sem resposta: Play 7b68d472 (1★, compra web "vitalícia" + cobrança no app). Escrevi rascunho. 7784-313e já era rascunho avisado. Nenhuma 4–5★ nova. 2 extras registrados.
+- aprendi: HEAD solto de novo; `git checkout main` antes do pull.
+- recebi: —
+- pendente: OK do Léo nos rascunhos 7b68d472 (novo, avisado hoje), c27bc698, 7784-313e, 74fd-7fc0 e 9cf8bcc9 (os quatro últimos já avisados; não reavisar).
