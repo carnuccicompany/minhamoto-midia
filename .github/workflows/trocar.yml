@@ -30,7 +30,7 @@ concurrency:
 jobs:
   trocar:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - run: git config user.name "minhamoto-bot" && git config user.email "minhamoto-bot@users.noreply.github.com"
