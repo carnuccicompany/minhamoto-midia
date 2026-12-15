@@ -796,7 +796,7 @@ def legenda_fixa(img, t, blocos, tam, y=330):
             dt = t - (p["t0"] - 0.04)
             if dt >= 0:
                 k = 0.86 + 0.14 * mola(clamp(dt / 0.22)); lw = mm.larg(p["w"], 800, tam)
-                mm.texto(img, p["w"], x + lw / 2, y + (1 - k) * tam * 0.5, 800, tam, mm.BRANCO, clamp(dt / 0.07), DEST[p["fala"]], mm.LIMAO, "m", True, k, 5)
+                mm.texto(img, p["w"], x + lw / 2, y + (1 - k) * tam * 0.5, 800, tam, mm.BRANCO, clamp(dt / 0.07), DEST[p["fala"]], AZc if p["w"].startswith("MinhaMoto") else mm.LIMAO, "m", True, k, 5)   # MinhaMoto sempre azul-claro
             x += mm.larg(p["w"] + " ", 800, tam)
         return
 
@@ -1132,7 +1132,7 @@ def cria(g):
             if ag > 0:
                 pul = 0.5 + 0.5 * math.sin(tl * 4.4)
                 poe_c(c, brilho_botao(), W / 2, 1140, 1.0 + 0.07 * pul, 0, ag * (0.3 + 0.6 * pul), esc=1.0)
-            mm.cta(c, tl, fundo=False)
+            mm.cta(c, tl, fundo=False, cor_marca=AZc)
             ag2 = prog(tl, 1.0, 0.5)                       # a metade de cima também não congela: faíscas piscando em volta do logo
             if ag2 > 0:
                 for i, (dx, dy) in enumerate(((-250, 420), (250, 360), (-300, 590), (300, 560), (-170, 320), (190, 640))):

@@ -337,7 +337,7 @@ def _dedo(tam):
     return im.resize((tam, int(im.height * tam / im.width)), Image.LANCZOS)
 
 CTA_DUR = 4.0
-def cta(img, t, oferta=True, fundo=True, frase=None):
+def cta(img, t, oferta=True, fundo=True, frase=None, cor_marca=None):
     """CTA de 4 s que nunca fica parado > 1,5 s. t = tempo desde o início do CTA.
     Ordem: logo → título em 2 linhas → cartão da oferta → botão que recebe o toque → selos (mais embaixo, separados)."""
     if fundo: img.alpha_composite(fundo_navy())
@@ -348,7 +348,7 @@ def cta(img, t, oferta=True, fundo=True, frase=None):
     texto(img, "MinhaMoto", W / 2, 520, 800, 84, BRANCO, prog(t, 0.12, 0.25), sombra=False)
     # título: frase obrigatória, 2 linhas equilibradas
     a1 = ease(prog(t, 0.35, 0.3)); a2 = ease(prog(t, 0.5, 0.3))
-    texto(img, "Baixe agora o MinhaMoto", W / 2, 668 + (1 - a1) * 26, 700, 58, BRANCO, a1, "MinhaMoto", LIMAO)
+    texto(img, "Baixe agora o MinhaMoto", W / 2, 668 + (1 - a1) * 26, 700, 58, BRANCO, a1, "MinhaMoto", cor_marca or LIMAO)
     texto(img, "na App Store e no Google Play", W / 2, 742 + (1 - a2) * 26, 600, 46, (214, 226, 246), a2)
     y_btn = 1000
     if oferta:
