@@ -12,6 +12,9 @@ on:
         description: "Só mostrar o próximo, sem publicar"
         type: boolean
         default: false
+      lote:
+        description: "Quantos publicar nesta rodada (um a cada 35 min)"
+        default: "1"
       forcar:
         description: "Publicar o próximo agora, fora do horário"
         type: boolean
@@ -27,8 +30,10 @@ concurrency:
 jobs:
   trocar:
     runs-on: ubuntu-latest
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
+      - run: git config user.name "minhamoto-bot" && git config user.email "minhamoto-bot@users.noreply.github.com"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -39,6 +44,7 @@ jobs:
           REDES: ig
           SIMULAR: ${{ inputs.simular && '1' || '0' }}
           FORCAR: ${{ inputs.forcar && '1' || '0' }}
+          LOTE: ${{ inputs.lote || '1' }}
         run: python scripts/trocar.py
       - name: Salvar estado
         if: always()
