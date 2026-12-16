@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-15T16:14:50.705779Z",
+ "coletado_em": "2026-12-16T16:15:37.269491Z",
  "status": {
   "google_play": "ok (1 avaliações)",
   "app_store": "ok (6 avaliações)"
@@ -8,13 +8,13 @@
   {
    "loja": "google_play",
    "id": "7b68d472-a0bc-44bd-88a3-7cac4b854886",
-   "nota": 1,
-   "texto": "Total o desprezo pelos compradores e usuários!!!! Comprei a versão web e vitalícia anunciada no Instagram. Agora não consigo acessar pela web e o app me cobra. Suporte não responde. Furada.",
-   "data": "2026-12-14T15:51:36Z",
+   "nota": 5,
+   "texto": "Meu problema foi solucionado 🙌🏾. App funciona perfeitamente.",
+   "data": "2026-12-16T01:56:11Z",
    "versao_app": "1.0.6",
    "aparelho": "iron (Redmi Note 13 5G)",
-   "respondida": false,
-   "resposta_atual": null
+   "respondida": true,
+   "resposta_atual": "Thiago, sua conta foi criada depois que a lista de vitalícios fechou, por isso o app pediu assinatura. Seu e-mail chegou às 23h25 e a avaliação veio no dia seguinte, antes da nossa resposta. Achamos precipitado. Já respondemos por e-mail para resolver. — Equipe MinhaMoto"
   },
   {
    "loja": "app_store",
