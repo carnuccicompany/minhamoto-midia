@@ -1,6 +1,24 @@
 # Dados e finanças: novidades (últimos 90 dias)
 
-Janela: 26/08/2026 a 07/12/2026. Pesquisado em 24/11, 30/11 e 07/12/2026. Em 07/12 não abriram: Apple Developer News, changelog da RevenueCat, PDF da Meta de 2025 (Apple e RevenueCat = "sem novidade confirmada"). Mais novo em cima.
+Janela: 26/08/2026 a 16/12/2026. Pesquisado em 24/11, 30/11, 07/12 e 16/12/2026. Em 07/12 não abriram: Apple Developer News, changelog da RevenueCat, PDF da Meta de 2025 (Apple e RevenueCat = "sem novidade confirmada"). Mais novo em cima.
+
+## 09/12/2026 · Senado aprova 10,5% de alíquota de referência da CBS pra 2027 (não os 11,3% do TCU) [OF]
+- O Plenário aprovou 10,5%; a CBS substitui PIS e Cofins. É projeto de resolução do Senado: não passa pela Câmara nem por sanção (JOTA). As páginas lidas não trazem o número do ato nem o motivo da diferença pro cálculo do TCU.
+- **Substitui** o "11,3%" dos itens de 04/12 e 07/12 abaixo em toda conta de 2027. Calculadoras de imposto de anúncio publicadas em novembro usam 11,2% a 11,4%: estão velhas.
+- **O que muda pra nós:** a alíquota cheia não é a da Carnucci, que é do Simples: o nosso % vem do contador. Na Meta, seguimos sem regra de 2027 publicada (busca de 16/12): manter o multiplicador da fatura e recalcular o equilíbrio na 1ª fatura de janeiro. Não inventar multiplicador novo somando 10,5%.
+- Fontes: https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada · https://www.jota.info/coberturas-especiais/pulso-da-reforma/senado-aprova-aliquota-de-105-para-a-cbs-em-2027
+
+## Conferência de 16/12/2026 · Simples e regime regular de IBS/CBS: cancelar até sexta, 18/12; não contar com a segunda, 21/12
+- Receita: opção de 01/09 a 30/10/2026, cancelamento de 03/11 a 20/12/2026, efeito em 01/01/2027. 20/12 é domingo e, segundo um blog contábil atualizado em 14/12, a resolução não fala em prorrogar pro dia útil seguinte [confirmar com o contador].
+- **Quem não fez a opção até 30/10 não precisa fazer nada:** segue com IBS/CBS dentro do DAS de janeiro a junho. A próxima janela seria de 01 a 31/03/2027, com efeito em 01/07/2027 (mesmo blog).
+- **Onde ver:** Portal do Simples Nacional, "Opção pelo regime regular de IBS e CBS"; o histórico mostra a situação e gera recibo em PDF. Quem entra é o Léo ou o contador.
+- **O que muda pra nós:** a 029 fica mais simples: "a opção foi marcada até 30/10? Se não, encerra."
+- Fontes: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade (lida em parte) · https://blog.esimplesauditoria.com.br/cancelar-regime-regular-ibs-cbs
+
+## Vigente (faltava) · Quando Google e Apple pagam
+- Google Play: vendas do mês saem por volta do dia 15 do mês seguinte; fim de semana vai pra segunda; o banco leva dias. Apple: até 45 dias depois do fim do mês fiscal, com contrato e dados bancários em dia e acima do mínimo.
+- **Divergência:** vendas de dezembro na App Store, 28/01/2027 (nossa planilha) × 04/02/2027 (tabela da RevenueCat). Conferir no calendário fiscal do App Store Connect; usar 04/02 no cenário ruim.
+- Fontes: https://support.google.com/googleplay/android-developer/answer/137997?hl=en · https://www.developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments · https://www.revenuecat.com/blog/app-store-fiscal-calendar-and-payment-dates
 
 ## 07/12/2026 · Google Ads fica 2,9% mais caro no Brasil em 2027; Meta ainda não publicou a regra de 2027 [confirmar no oficial]
 - Desde 01/01/2027 o Google cobra 2,9% de "ajuste local" sobre anúncio faturado no Brasil. A Meta repassa PIS/Cofins 9,25% + ISS 2,9% desde 01/01/2026 e não publicou o que muda com a CBS.

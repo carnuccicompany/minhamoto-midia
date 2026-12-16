@@ -3,6 +3,22 @@
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga. Mais novo em cima.
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 
+## Rodada de 16/12/2026 (professor-chefe) · lições de 08 a 15/12
+
+### Correções e decisões do Léo
+- **15/12 · Teste → pago = pagaram ÷ já resolvidos** (pagaram + não pagaram). Quem ainda está no teste fica fora da conta. O mesmo grupo dava ~26% por essa régua e ~20% contando pendentes, e a 043 decide em 26%. **Regra:** uma fórmula só, escrita ao lado do número, com a parte pendente em linha separada. **Prova:** CEREBRO.md 15/12 (Dados e rastreamento; Tráfego); D-20261215-master-2.
+- **15/12 16h40 · "Acesso negado" era pane da plataforma (13 a 14/12);** o acesso ao privado agora tenta três caminhos (add_repo, `gh repo clone`, `gh api` arquivo a arquivo). **Regra:** só escrever "sem acesso" depois dos três, com o erro exato. **Prova:** decisoes.md 15/12.
+- **07/12 23h40 · Caixa muito baixo;** quem paga as contas são os Corretores até o MinhaMoto receber das lojas. **Regra:** recomendação de verba passa a trazer a trava de caixa (aula de 16/12 §4). **Prova:** decisoes.md 07/12.
+
+### Lições da equipe
+- **08 a 14/12 · O fator Meta × UTMify não é fixo.** Em novembro a Meta contava ~1,4 vez as vendas da UTMify. Na semana do ABO foi o contrário: a Meta contou **~9% a menos**. **Regra:** recalcular o fator toda semana com os mesmos dias; nunca aplicar "÷ 1,4" de memória numa contingência. **Prova:** privado NOTAS.md 29/11, 14/12 e 15/12; conta de 16/12 em `dados/meta_ads/`.
+- **14 e 15/12 · "Sem dado" que existia no privado.** Três demandas pararam na Mesa, mas o dado estava em NOTAS.md e CATALOGO.md. Nesta rodada o `carnucci-dados` abriu normalmente. **Regra:** "sem dado" diz qual arquivo tentou abrir; quem tiver acesso fecha a demanda no mesmo dia. **Prova:** CEREBRO.md 15/12 (ponta 17); D-20261214-trafego-1, D-20261214-cria-1, D-20261215-mkt-1.
+- **24/11 a 16/12 · Kavoo coleta todo dia e traz zero linha.** O robô roda sem erro com "planilha vazia". **Regra:** receita por pedido vem da UTMify até a Kavoo ter linha; "ok" do robô não é dado (reincidência de 07/12). **Prova:** privado `dados/kavoo/ultimo.json` (16/12).
+- **15/12 · Devolvida: relatório com orgânico longo demais.** O pedido era 5 linhas; vieram duas seções. **Regra:** limite de tamanho é item do pronto; o excedente vai pra anexo, sem apagar. **Prova:** `itens/D-20261207-dados-2.json`.
+- **15/12 · Acerto: número parado foi investigado, não explicado por palpite.** O alcance de 28 dias repetiu 4 coletas e soltou em 15/12: era a Meta. **Regra:** valor idêntico 3 dias seguidos vira alerta de fonte, não leitura de desempenho. **Prova:** D-20261214-master_auditor-de-entregas-2; memoria/agentes/dados.md 15/12.
+- **15/12 · Acerto: "0 Reels medido" sem veredito.** **Regra:** menos de 8 = sem veredito. **Prova:** `itens/D-20261210-dados-2.json` (aceita).
+- **16/12 (treino) · Fluxo de caixa de 13 semanas.** Aula do dia. A conferência achou divergência na data da Apple (28/01 × 04/02/2027), a confirmar no App Store Connect.
+
 ## Rodada de 07/12/2026 (professor-chefe) · lições de 01 a 07/12
 
 ### Correções e decisões do Léo

@@ -1,6 +1,21 @@
 # Lojas: novidades (últimos 90 dias)
 
-Janela: 29/08/2026 a 07/12/2026. Pesquisado em 07/12/2026 (antes: 24/11 e 27/11). Mais novo em cima.
+Janela: 29/08/2026 a 16/12/2026. Pesquisado em 16/12/2026 (antes: 24/11, 27/11 e 07/12). Mais novo em cima.
+
+## 09/12/2026 · Google Play: limites de memória e de otimização de código até 15/02/2027 [OF]
+- **Código (DEX):** app com **mais de 10 MB de DEX** precisa de no mínimo **25%** de cobertura em otimização, redução e ofuscação. Tamanho no explorador de pacotes do Play Console.
+- **Memória:** celular e tablet abaixo dos limites do percentil 90 (memória anônima, swap e bitmap), no Android vitals.
+- **Quem não cumprir**, a partir de 15/02/2027, pode ter menos visibilidade, limite de atualização ou **novas instalações pausadas**. O Google avisa por e-mail.
+- Também em 09/12: selo de governo falso entra como exemplo de comportamento enganoso. Não usamos.
+- **O que muda pra nós:** no código do app (só leitura, `main` e `fix/codigo-amigo`, `android/app/build.gradle`), o build de release está com `minifyEnabled false`: a otimização do R8 está **desligada**. Se o DEX passar de 10 MB, o app não cumpre. Falta o tamanho, que só o Davi vê. Ligar o R8 mexe no comportamento do app (plugins do Capacitor, RevenueCat, AppsFlyer) e pede teste de compra e login: não deixar pra fevereiro. Demanda D-20261216-professor-3.
+- Fontes: https://support.google.com/googleplay/android-developer/answer/19029379?hl=en · prazos: https://support.google.com/googleplay/android-developer/table/12921780?hl=en
+
+## 16/12/2026 · Conferência de prazos (professor-chefe)
+- **Apple, classificação etária:** 12/01/2027, **faltam 27 dias**. O texto oficial não diz o que acontece com quem perder; exige a resposta ao enviar atualização ou mexer no questionário. "Localização compartilhada" é mostrar a localização real a outra pessoa ou grupo. Fonte (cópia de 30/11): https://developer.apple.com/news/?id=yxkh08us
+- **Google Play, 27/01/2027:** contatos, botão de localização, registro de chamadas, geofencing em serviço e assinatura com desconto por elegibilidade (ex.: estudante). Teste de 7 dias comum **não** é desse grupo. Se um dia o código de amigo virar desconto contínuo por condição, reler a regra.
+- **Trader (01/02/2027)** e **verificação de desenvolvedor (Brasil, desde 30/09/2026):** sem mudança achada.
+- **Mais adiante, 25/08/2027:** permissões de rede local e de gerenciar contatos. Não usamos, até onde o código mostra.
+- Experimento da página no Play: a ajuda atual diz até 2 variantes e parada automática em 6 meses (guias antigos dizem 3). Ver aula de 16/12.
 
 ## 07/12/2026 · Conferência de prazos (professor-chefe)
 - **Apple, classificação etária:** 12/01/2027, **faltam 36 dias**, segue **sem dono registrado** (demanda aberta hoje: D-20261207-professor-2). No Brasil, "Localização compartilhada" vira A16 e "Namoro" vira A18 (notas de versão do App Store Connect de 19/11). Fonte: https://developer.apple.com/news/?id=yxkh08us

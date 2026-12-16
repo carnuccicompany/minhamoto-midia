@@ -1,6 +1,14 @@
 # Infoprodutos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 09/12/2026. Pesquisado em 24/11, 25/11, 02/12, 04/12 e 09/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 16/12/2026. Pesquisado em 24/11, 25/11, 02/12, 04/12, 09/12 e 16/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 16/12/2026 (professor-chefe)
+> Janela 10/12 a 16/12: **nenhuma regra nova achada** pra infoproduto nas buscas feitas (Meta no Brasil, Pix/Banco Central, order bump, Procon/Senacon). Não é prova de que não existe: páginas de política da Meta não abrem aqui. 1 item de 09/12 saiu de [confirmar].
+
+### 02/02/2026 (vigente, texto atualizado em 14/04) · Pix MED 2.0: valor suspeito pode ficar bloqueado por até 11 dias [imprensa pública, página lida] [confirma o item de 09/12]
+- O que é: MED 2.0 obrigatório pra todos os bancos desde 02/02/2026. Rastreia o dinheiro também em contas intermediárias, bloqueia o valor suspeito "por até 11 dias" durante a análise, e a vítima contesta pelo app, sem atendente. Só vale pra fraude ou erro operacional, não pra quem digitou o destinatário errado.
+- **O que muda pra nós:** a conta que recebe é o Mercado Pago. Cliente que paga, não recebe o material e contesta como golpe pode travar o valor. Entrega provada (e-mail enviado, data, acesso) é a defesa; compradora sem acesso se resolve no mesmo dia. Se vale pro caso específico do Mercado Pago, confirmar na página deles.
+- Fonte: https://agenciabrasil.ebc.com.br/economia/noticia/2026-02/novas-regras-de-seguranca-do-pix-entram-em-vigor-veja-mudancas
 
 ## Rodada de 09/12/2026 (professor-chefe)
 > Janela 05/12 a 09/12: **0 item oficial lido**; 2 itens novos da janela por imprensa (Pix e Meta × bets no Brasil) e 2 que faltavam (Pix MED 2.0/bloqueio cautelar no Mercado Pago, guia Conar 2026). **Limitação desta rodada:** o proxy bloqueou a abertura de páginas; só deu pra ler título e endereço dos resultados de busca. Tudo abaixo está [confirmar] até alguém abrir a página. Nada novo achado em Kavoo, Hotmart, Kiwify, Eduzz, Senacon e Procon.

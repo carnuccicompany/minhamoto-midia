@@ -1,0 +1,27 @@
+{
+ "id": "D-20261216-professor-3",
+ "de": "professor",
+ "para": "produto",
+ "copia": [
+  "lojas",
+  "master"
+ ],
+ "titulo": "Google Play até 15/02/2027: tamanho do DEX, memória P90 e plano pra ligar a otimização de código (R8) no Android",
+ "por_que": "Anúncio oficial de 09/12/2026 (https://support.google.com/googleplay/android-developer/answer/19029379?hl=en): app com mais de 10 MB de DEX precisa de 25% de otimização, redução e ofuscação até 15/02/2027, e memória abaixo dos limites P90. Quem não cumprir pode ter novas instalações pausadas, o que para a venda do MinhaMoto no Android. No código (main e fix/codigo-amigo, android/app/build.gradle linha 71) o release está com minifyEnabled false, ou seja, otimização desligada.",
+ "pronto_quando": "Arquivo em entregas/D-20261216-professor-3.md com: (1) duas perguntas prontas pro Davi, com o caminho no Play Console (tamanho do DEX no explorador de pacotes; memória P90 no Android vitals); (2) resposta: se DEX passa de 10 MB, 'precisa agir'; se não, 'só acompanhar'; (3) proposta curta de ligar o R8 numa versão normal de janeiro, com regras pros plugins e roteiro de teste (login, compra, restauração, widget, AppsFlyer) antes de ir à loja; (4) data sugerida no Briefing. Só leitura no minhamotooficial: quem mexe e publica é o Davi.",
+ "prioridade": "P2",
+ "prazo": "2026-12-18T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-16T06:15:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-16T06:15:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 16/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-16T06:15:00-03:00"
+}

@@ -50,3 +50,9 @@
 - Banco Central, Guia do MED (versão futura 4.1): https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/Guia_MED-versao-4-1.pdf
 - Conar, guia de influenciadores 2026 (resumos; achar o PDF oficial em conar.org.br): https://www.meioemensagem.com.br/midia/conar-atualiza-guia-para-influenciadores-digitais
 - Observação de 09/12: o proxy desta rotina bloqueia abertura de páginas; quando acontecer, a rodada marca tudo [confirmar] e a próxima confere.
+
+## Acrescentadas em 16/12/2026 (professor-chefe)
+- HeroSpark, esteira de ofertas (bump, upsell, downsell; vendedor): https://herospark.com/guias/esteira-de-ofertas
+- Cakto, API de order bump (ordem e limites de texto): https://docs.cakto.com.br/api-reference/order-bumps/create
+- Agência Brasil, regras do Pix e MED 2.0: https://agenciabrasil.ebc.com.br/economia/noticia/2026-02/novas-regras-de-seguranca-do-pix-entram-em-vigor-veja-mudancas
+- Hotmart, ajuda do order bump: o corpo não abriu em 16/12; conferir no navegador: https://help.hotmart.com/pt-br/article/o-que-e-e-como-configurar-o-order-bump-/360019967392

@@ -1,0 +1,27 @@
+{
+ "id": "D-20261216-professor-1",
+ "de": "professor",
+ "para": "mkt",
+ "copia": [
+  "master",
+  "dados"
+ ],
+ "titulo": "Tirar o bump 'Kit Pós-Proposta' do pacote 032 até saber se 'Mapa Visual + Materiais Complementares' ainda é vendido",
+ "por_que": "O Kit (D-20261215-master-3, com recomendação SIM pro Léo) junta os 3 PDFs complementares. Na UTMify, 'Mapa Visual + Materiais Complementares' seguiu saindo depois do plano único de 03/12: ~2/3 dos pedidos na semana de 02 a 08/12 e no dia 08/12 (carnucci-dados/dados/utmify/2026-12-08.json e 2026-12-09.json). Esses compradores já recebem os PDFs (decisoes.md 08/12): seria cobrar duas vezes, com risco de CDC, devolução e contestação de Pix. Os outros 8 itens da 032 não dependem disso e mexem na página, que é o gargalo.",
+ "pronto_quando": "(1) entregas/D-20261215-master-3.md e a pergunta ao Léo atualizadas: 032 com 8 itens, sem o Kit; (2) uma pergunta sim/não no lugar: 'No checkout de hoje, Mapa Visual + Materiais Complementares ainda aparece pra escolher?'; (3) arquivo entregas/D-20261216-professor-1.md com a tabela 'quem já recebe isto?' da aula infoprodutos/aulas/2026-12-16-order-bump-em-plano-unico.md §2 e qual das 3 saídas vale pra cada resposta; (4) a linha de base escrita com a fonte: ~16% clique → início de checkout, 08 a 14/12, Meta (não UTMify). Sem R$ da empresa. Nada muda em página ou checkout sem o Léo.",
+ "prioridade": "P1",
+ "prazo": "2026-12-16T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-16T06:15:00-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-16T06:15:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 16/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-16T06:15:00-03:00"
+}

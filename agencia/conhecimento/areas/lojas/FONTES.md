@@ -35,3 +35,8 @@
 - Google, API de respostas às avaliações (só últimos 7 dias, só avaliação com texto, cotas, resposta até 350 caracteres): https://developers.google.com/android-publisher/reply-to-reviews · relatórios mensais no Cloud Storage (`reviews_<pacote>_AAAAMM.csv`): https://support.google.com/googleplay/android-developer/answer/6135870
 - Google Play, declaração de trader (prazo 01/02/2027): https://support.google.com/googleplay/android-developer/answer/17594752?hl=en
 - Play Age Signals, notas de versão: https://developer.android.com/google/play/age-signals/release-notes
+
+## Acrescentadas em 16/12/2026 (professor-chefe)
+- Google Play, anúncio de 09/12/2026: https://support.google.com/googleplay/android-developer/answer/19029379?hl=en · tabela de prazos (conferir toda rodada): https://support.google.com/googleplay/android-developer/table/12921780?hl=en
+- Apple, PPO: https://developer.apple.com/app-store/product-page-optimization/ · resultados e confiança: https://developer.apple.com/help/app-store-connect-analytics/acquisition/product-page-optimization/
+- Phiture, experimentos do Play (2022, só método): https://phiture.com/asostack/google-play-experiments-a-technical-deep-dive-into-the-new-updates/

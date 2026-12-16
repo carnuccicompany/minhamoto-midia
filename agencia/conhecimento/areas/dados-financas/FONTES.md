@@ -28,3 +28,11 @@
 - Senado Notícias, pauta da CAE (alíquota da CBS): https://www12.senado.leg.br/noticias/
 - Receita Federal, notícias (dez/2026, regulamento CBS/IBS): https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro
 - Pista: HeroSpark, taxas e prazos das plataformas de infoproduto (jul/2026): https://herospark.com/guias/taxas-e-margem
+
+## Acrescentadas em 16/12/2026 (professor-chefe)
+- Google, pagamento ao desenvolvedor: https://support.google.com/googleplay/android-developer/answer/137997?hl=en · calendário: https://support.google.com/paymentscenter/answer/7159355
+- Apple, recebimento (até 45 dias): https://www.developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments
+- RevenueCat, calendário fiscal da Apple (estimativa, conferir no App Store Connect): https://www.revenuecat.com/blog/app-store-fiscal-calendar-and-payment-dates
+- Receita, prazos do Simples 2027: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade
+- JOTA, Pulso da Reforma: https://www.jota.info/coberturas-especiais/pulso-da-reforma/
+- Fluxo de 13 semanas (vendedores; método): https://floatapp.com/blog/13-week-cash-flow-forecast · https://relayfi.com/blog/13-week-cash-flow-forecast/

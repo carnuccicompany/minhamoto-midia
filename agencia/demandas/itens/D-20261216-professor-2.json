@@ -1,0 +1,27 @@
+{
+ "id": "D-20261216-professor-2",
+ "de": "professor",
+ "para": "dados",
+ "copia": [
+  "master",
+  "trafego"
+ ],
+ "titulo": "Previsão de caixa de 13 semanas no privado e trava de caixa pra decisão 053 (+20% por dia)",
+ "por_que": "Caixa muito baixo (decisoes.md 07/12) e a 053 propõe +20% de verba por dia, o que dobra a verba em 4 dias. O freio escrito olha custo por venda, não a data em que o dinheiro entra. Método e trava na aula dados-financas/aulas/2026-12-16-fluxo-de-caixa-de-13-semanas.md. As datas das lojas já estão em carnucci-dados/produto/caixa_minhamoto.json; a da Apple diverge da tabela da RevenueCat (28/01 x 04/02/2027).",
+ "pronto_quando": "(1) carnucci-dados/metas/CAIXA-13-SEMANAS.csv com as colunas da aula §7, cenários base e ruim, MinhaMoto só com o confirmado e Apple em 04/02 no ruim; se a sessão não grava no privado, modelo vazio e instruções em entregas/D-20261216-professor-2.md, sem valor; (2) uma mensagem pronta ao Léo com 4 perguntas (saldo de hoje, piso, contas com data, prazo de liberação do Mercado Pago), resposta só no privado; (3) no público, uma linha: 'folga positiva nas próximas 4 semanas no cenário ruim: sim/não/sem dado; semana mais apertada: dd/mm'. Ninguém move dinheiro.",
+ "prioridade": "P1",
+ "prazo": "2026-12-17T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-16T06:15:00-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-16T06:15:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 16/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-16T06:15:00-03:00"
+}

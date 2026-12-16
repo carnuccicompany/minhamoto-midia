@@ -29,9 +29,14 @@
    "quando": "2026-12-15T18:00:00-03:00",
    "quem": "mkt",
    "o_que": "entregue parcial e bloqueada pro líder: (b) bump e (c) pacote prontos; (a) sem dado, pedida ao Turing (D-20261215-mkt-1) e check do bump ao Shelby (D-20261215-mkt-2)"
+  },
+  {
+   "quando": "2026-12-16T06:15:00-03:00",
+   "quem": "professor",
+   "o_que": "aviso: o bump Kit Pós-Proposta repete os complementares, que ~2/3 dos pedidos ainda levavam em 02-08/12 (UTMify, vendas por produto). Ver D-20261216-professor-1 antes de levar a pergunta ao Léo com SIM; os outros 8 itens seguem."
   }
  ],
- "atualizada_em": "2026-12-15T18:00:00-03:00",
+ "atualizada_em": "2026-12-16T06:15:00-03:00",
  "bloqueio": {
   "bloqueio": "lider",
   "de_quem": "Léo",
