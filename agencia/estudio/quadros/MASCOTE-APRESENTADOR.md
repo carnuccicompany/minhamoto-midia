@@ -2,6 +2,14 @@
 
 Status: ideia aprovada pelo Léo; nome do mascote e do quadro em aberto (o prompt usa "Limão" e "Papo de Garagem" até ele decidir). Nada vai ao ar sem OK dele.
 
+## Decisões (valem sobre o briefing)
+- **16/12 (Léo): visual A, "Balcão da oficina"** ("gostei demais"). Referência: `quadros/mascote/A-1.png`, `A-2.png` e `A-3.png`. ~~B, "Direto na câmera"~~
+- **16/12 (Léo): o mascote tem movimento suave e bem trabalhado, conversando com a câmera, tudo coerente.** Nada de recorte balançando.
+- Na cena do app, um celular só: o da mão dele vira o grande. (Estúdio, a confirmar no piloto)
+- Voz em teste: "Rafael - Carioca Accent", ElevenLabs v4, estabilidade 33%, similaridade 75%. **O Léo ainda não escolheu.** Também testadas: "Lax - Funny, Sarcastic and Smooth" e "Talis - Natural, Relaxed, Real".
+- Em aberto: nome do mascote, nome do quadro e bordão.
+- 16/12: 15 roteiros escritos em `quadros/mascote/ROTEIROS.md` (fontes em `quadros/mascote/fontes.md`), **aguardando o Léo aprovar a lista**. Bordões propostos: 1 “Quem cuida, roda. Quem enrola, empurra.” (recomendado), 2 “Tá dada a letra. Agora acelera.”, 3 “Cuida dela, que ela te leva e te traz.” Piloto sugerido: roteiro 1.
+
 ## O que o Léo pediu
 - O mascote que já existe no app (onboarding/quiz e comemoração do Pro) vira apresentador de Reels/TikTok.
 - Personalidade: malandro, debochado, entende de mecânica, um brother, um parceiro. Nunca institucional.
