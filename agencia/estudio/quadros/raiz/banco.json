@@ -1,0 +1,614 @@
+[
+  {
+    "edicao": "Quebrada",
+    "tipo": "giria",
+    "pergunta": "“Dar um grau” na moto é fazer o quê?",
+    "opcoes": [
+      "Medir a temperatura",
+      "Empinar a moto",
+      "Trocar o painel"
+    ],
+    "certa": "B",
+    "tirada": "Gíria a gente ensina. Manobra, não.",
+    "fonte_ou_conferencia": "https://blog.usezapay.com.br/multas/grau-de-moto confirma: levantar a roda dianteira; ilegal em via pública. Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma o mesmo.",
+    "status": "rascunho",
+    "dificuldade": 1,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "codigo_da_rua",
+    "pergunta": "Você abriu o corredor e o motoboy esticou a perna. É o quê?",
+    "opcoes": [
+      "Deu cãibra",
+      "Valeu, parceiro!",
+      "Vai virar à direita"
+    ],
+    "certa": "B",
+    "tirada": "Sem buzina e sem briga. Educação de capacete.",
+    "fonte_ou_conferencia": "https://oantagonista.com.br/brasil/motociclistas-o-que-significa-quando-eles-esticam-a-perna-durante-a-pilotagem/ confirma: perna esticada agradece quem abre espaço no corredor. O mesmo exemplo está no briefing do quadro.",
+    "status": "rascunho",
+    "dificuldade": 1,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "codigo_da_rua",
+    "pergunta": "Moto no sentido contrário piscou o farol. Qual é o recado?",
+    "opcoes": [
+      "Seu pneu furou",
+      "Gostei da sua moto",
+      "Atenção à frente"
+    ],
+    "certa": "C",
+    "tirada": "Mão leve no acelerador e olho na pista.",
+    "fonte_ou_conferencia": "https://www.nsctotal.com.br/auto/o-que-significa-quando-um-motorista-pisca-os-farois-para-voce-na-estrada confirma: o recado mais comum é atenção ao que vem pela frente. Também cita o costume de avisar blitz, uso que o CTB não prevê e pode dar multa (art. 251).",
+    "status": "rascunho",
+    "dificuldade": 1,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "situacao",
+    "pergunta": "Rolê rapidinho e a garupa sem capacete. O raiz faz o quê?",
+    "opcoes": [
+      "Vai bem devagar",
+      "Vai só no bairro",
+      "Só sai com capacete"
+    ],
+    "certa": "C",
+    "tirada": "Cabeça de garupa também não tem estepe.",
+    "fonte_ou_conferencia": "CTB, art. 244, II: levar passageiro sem capacete é infração gravíssima, com suspensão. Explicado em https://jus.com.br/artigos/63327/carona-sem-capacete-gera-multa",
+    "status": "rascunho",
+    "dificuldade": 1,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "giria",
+    "pergunta": "“Cinquentinha” é que tipo de moto?",
+    "opcoes": [
+      "De 50 cilindradas",
+      "De 50 anos de uso",
+      "De 50 parcelas"
+    ],
+    "certa": "A",
+    "tirada": "Pequena no motor, famosa no Nordeste.",
+    "fonte_ou_conferencia": "https://www.dicionarioinformal.com.br/cinquentinha/ confirma: ciclomotor de 50 cilindradas. https://motonline.com.br/noticia/o-iceberg-das-cinquentinhas-no-mercado-brasileiro/ usa o mesmo nome.",
+    "status": "rascunho",
+    "dificuldade": 1,
+    "regiao": "geral, mais forte no Nordeste",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "macete",
+    "pergunta": "Tempo de pipa. Como fica a antena da moto?",
+    "opcoes": [
+      "Recolhida no guidão",
+      "Bem esticada",
+      "Guardada no baú"
+    ],
+    "certa": "B",
+    "tirada": "Antena abaixada só protege o guidão.",
+    "fonte_ou_conferencia": "https://www.webmotors.com.br/wm1/motos/antena-corta-pipa-salva-vidas-dos-motociclistas/ confirma: precisa ficar sempre esticada. O Detran-MS recomenda o uso: https://www.campograndenews.com.br/cidades/capital/detran-recomenda-antena-corta-pipa-para-evitar-acidentes-com-cerol",
+    "status": "rascunho",
+    "dificuldade": 2,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "giria",
+    "pergunta": "“Zerinho” é a moto fazendo o quê?",
+    "opcoes": [
+      "Saindo nova da loja",
+      "Girando no mesmo lugar",
+      "Zerando o painel"
+    ],
+    "certa": "B",
+    "tirada": "Zero bom mesmo é o de multas.",
+    "fonte_ou_conferencia": "https://www.dicionarioinformal.com.br/zerinho/ confirma: o veículo roda em torno de si, no mesmo lugar. https://blog.usezapay.com.br/multas/grau-de-moto também lista.",
+    "status": "rascunho",
+    "dificuldade": 2,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "cultura",
+    "pergunta": "“Quer andar de Meiota?” Essa é qual moto?",
+    "opcoes": [
+      "XT 660",
+      "CG 160",
+      "Biz 125"
+    ],
+    "certa": "A",
+    "tirada": "Errou? Volta pra garupa e aumenta o som.",
+    "fonte_ou_conferencia": "https://motonline.com.br/noticia/3-momentos-que-marcaram-a-xt-660/ confirma: Meiota é o apelido da XT 660, famoso no funk. https://www.dicionarioinformal.com.br/meiota/ também registra a moto XT 660 em SP. RISCO: “meiota” também é gíria de droga e de arma. Fora do episódio 1.",
+    "status": "rascunho",
+    "dificuldade": 3,
+    "regiao": "geral, mais forte em SP",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "cultura",
+    "pergunta": "A lendária “Sete Galo” é qual moto?",
+    "opcoes": [
+      "CB 400",
+      "XT 600",
+      "CBX 750"
+    ],
+    "certa": "C",
+    "tirada": "Essa cantava antes do despertador.",
+    "fonte_ou_conferencia": "https://www.motoo.com.br/viuva-negra-sete-galo-veja-os-apelidos-de-motos-classicas-que-ficaram-para-a-historia/ e https://www.motoragora.com.br/nomes-e-apelidos-de-motos-que-marcaram-epoca/ confirmam: Sete Galo é a Honda CBX 750F.",
+    "status": "rascunho",
+    "dificuldade": 3,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "situacao",
+    "pergunta": "Parceiro caiu feio. O que fazer com o capacete dele?",
+    "opcoes": [
+      "Tirar bem rápido",
+      "Abrir e dar água",
+      "Deixar pro resgate"
+    ],
+    "certa": "C",
+    "tirada": "Ligue 192 e fique do lado. Isso é ser parceiro.",
+    "fonte_ou_conferencia": "https://www.correiobraziliense.com.br/aqui/?p=32981 confirma: só a equipe de resgate tira o capacete, que ajuda a estabilizar cabeça e pescoço; acionar 192 ou 193. https://www.portaldotransito.com.br/noticias/acidente-com-veiculo-2/ alerta para fratura no pescoço.",
+    "status": "rascunho",
+    "dificuldade": 3,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "codigo_da_rua",
+    "pergunta": "Moto parada com pano amarelo no guidão. Qual é o recado?",
+    "opcoes": [
+      "Está à venda",
+      "Acabou de lavar",
+      "Precisa de ajuda"
+    ],
+    "certa": "C",
+    "tirada": "Parceiro não passa reto.",
+    "fonte_ou_conferencia": "https://clickpetroleoegas.com.br/pano-amarelo-na-moto-entenda-o-sinal-de-socorro-que-pode-salvar-vidas-na-estrada-rss94/ confirma: sinal não oficial de emergência.",
+    "status": "rascunho",
+    "dificuldade": 4,
+    "regiao": "a conferir",
+    "confianca": "baixa"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "giria",
+    "pergunta": "No Rio, pediram um “pé pé” pra moto. O que é?",
+    "opcoes": [
+      "Empurrão com o pé",
+      "Carona até em casa",
+      "Pedal de partida"
+    ],
+    "certa": "A",
+    "tirada": "Parceria que se mede em sola de tênis.",
+    "fonte_ou_conferencia": "https://motonline.com.br/noticia/so-um-motoboy-entende-outro-motoboy/ confirma no RJ: empurrar com o pé a moto quebrada ou sem gasolina. Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf registra “pezinho” e “dar um bonde” para o mesmo socorro.",
+    "status": "rascunho",
+    "dificuldade": 4,
+    "regiao": "RJ; em outros lugares, “pezinho” ou “dar um bonde”",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "giria",
+    "pergunta": "No Rio, “quase fui de ralo” quer dizer o quê?",
+    "opcoes": [
+      "Quase fui assaltado",
+      "Quase fiquei sem óleo",
+      "Quase caí da moto"
+    ],
+    "certa": "C",
+    "tirada": "Pelo ralo, só água e orgulho.",
+    "fonte_ou_conferencia": "https://motonline.com.br/noticia/so-um-motoboy-entende-outro-motoboy/ confirma no RJ: quase cair. Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf repete.",
+    "status": "rascunho",
+    "dificuldade": 4,
+    "regiao": "RJ",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "cultura",
+    "pergunta": "Qual moto ganhou o apelido de “Viúva Negra”?",
+    "opcoes": [
+      "CB 400",
+      "RD 350",
+      "CG 125"
+    ],
+    "certa": "B",
+    "tirada": "Acertou? Sua primeira carteira era de papel.",
+    "fonte_ou_conferencia": "https://www.motoo.com.br/viuva-negra-sete-galo-veja-os-apelidos-de-motos-classicas-que-ficaram-para-a-historia/ e https://www.motoragora.com.br/nomes-e-apelidos-de-motos-que-marcaram-epoca/ confirmam: Viúva Negra é a Yamaha RD 350.",
+    "status": "rascunho",
+    "dificuldade": 5,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "giria",
+    "pergunta": "Motoqueiro “sem terra” é o quê?",
+    "opcoes": [
+      "Que nunca caiu",
+      "Que só anda no asfalto",
+      "Que vendeu a moto"
+    ],
+    "certa": "A",
+    "tirada": "Calma. O corretor ainda não passou.",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma: quem nunca comprou chão, ou seja, nunca caiu da moto.",
+    "status": "rascunho",
+    "dificuldade": 5,
+    "regiao": "a conferir",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "giria",
+    "pergunta": "Na moto, o que é o “protetor de cotovelo”?",
+    "opcoes": [
+      "Luva de cano longo",
+      "Capacete no braço",
+      "Retrovisor quebrado"
+    ],
+    "certa": "B",
+    "tirada": "Cotovelo salvo. E a cabeça, campeão?",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma: capacete carregado no braço.",
+    "status": "rascunho",
+    "dificuldade": 5,
+    "regiao": "a conferir",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "giria",
+    "pergunta": "No Nordeste, “rebolar a moto no mato” é fazer o quê?",
+    "opcoes": [
+      "Jogar a moto fora",
+      "Dançar em cima dela",
+      "Fazer trilha com ela"
+    ],
+    "certa": "A",
+    "tirada": "Calma! Antes do mato, tente a oficina.",
+    "fonte_ou_conferencia": "https://motonline.com.br/noticia/o-novo-sotaque-do-segmento-de-duas-rodas/ usa a expressão com a moto: jogar no lixo. https://www.dicionarioinformal.com.br/rebolar+no+mato/ confirma o sentido no Ceará e no Nordeste.",
+    "status": "rascunho",
+    "dificuldade": 5,
+    "regiao": "Nordeste",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Quebrada",
+    "tipo": "giria",
+    "pergunta": "Gaúcho falou que deu uma “pechada”. O que aconteceu?",
+    "opcoes": [
+      "Uma batida",
+      "Uma boa compra",
+      "Uma chuva forte"
+    ],
+    "certa": "A",
+    "tirada": "Bah! E nem era liquidação.",
+    "fonte_ou_conferencia": "https://blog.blablacar.com.br/dicas/girias-gauchas confirma: batida, colisão. https://www.dicionarioinformal.com.br/pechada/ confirma: batida de carros.",
+    "status": "rascunho",
+    "dificuldade": 5,
+    "regiao": "Sul (RS)",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "situacao",
+    "pergunta": "Rua alagada no meio da entrega. O raiz faz o quê?",
+    "opcoes": [
+      "Passa acelerando",
+      "Espera ou dá a volta",
+      "Segue atrás do ônibus"
+    ],
+    "certa": "B",
+    "tirada": "Moto não é jet ski, parceiro.",
+    "fonte_ou_conferencia": "https://motonline.com.br/noticia/pilotar-na-chuva-ou-locais-alagados/ confirma: melhor esperar a água baixar; a correnteza derruba e a água pode estragar o motor.",
+    "status": "rascunho",
+    "dificuldade": 1,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "“Enrolar o cabo” na moto é fazer o quê?",
+    "opcoes": [
+      "Acelerar a moto",
+      "Guardar o carregador",
+      "Amarrar a carga"
+    ],
+    "certa": "A",
+    "tirada": "Enrolou foi pra responder, hein?",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma: andar muito rápido na entrega. https://www.dicionarioinformal.com.br/enrolar+o+cabo/ confirma: acelerar.",
+    "status": "rascunho",
+    "dificuldade": 2,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "O parceiro “comprou um terreno” com a moto. O que rolou?",
+    "opcoes": [
+      "Trocou a moto num lote",
+      "Parou em vaga alheia",
+      "Caiu da moto"
+    ],
+    "certa": "C",
+    "tirada": "Terreno à vista, sem escritura e sem desconto.",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma: “comprar chão, comprar terreno” é cair da moto.",
+    "status": "rascunho",
+    "dificuldade": 2,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "A “aranha” do motoboy serve pra quê?",
+    "opcoes": [
+      "Travar a roda",
+      "Prender a carga",
+      "Segurar o celular"
+    ],
+    "certa": "B",
+    "tirada": "Essa não pica, mas o elástico estala.",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma: cordas elásticas que prendem objetos no banco da moto.",
+    "status": "rascunho",
+    "dificuldade": 2,
+    "regiao": "geral",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "macete",
+    "pergunta": "Na chuva, qual hora o asfalto escorrega mais?",
+    "opcoes": [
+      "Logo no começo",
+      "No meio do temporal",
+      "Depois que secou"
+    ],
+    "certa": "A",
+    "tirada": "Garoa fina derruba mais marrento que temporal.",
+    "fonte_ou_conferencia": "https://motonline.com.br/noticia/com-chuva-muda-tudo-o-piso-a-moto-voce/ e https://motonline.com.br/noticia/vamos-pilotar-na-chuva/ confirmam: no início, a água mistura com poeira e óleo e forma película escorregadia.",
+    "status": "rascunho",
+    "dificuldade": 2,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "situacao",
+    "pergunta": "Sirene de ambulância atrás de você. Qual é a atitude certa?",
+    "opcoes": [
+      "Colar atrás dela",
+      "Buzinar junto",
+      "Abrir passagem"
+    ],
+    "certa": "C",
+    "tirada": "Pedido atrasa. Vida, não.",
+    "fonte_ou_conferencia": "CTB, art. 29, VII (dar passagem) e art. 190 (não seguir o veículo de urgência): https://www.portaldotransito.com.br/noticias/o-que-fazer-quando-um-veiculo-de-socorro-se-aproxima-2/ e https://ctbdigital.com.br/comentario/comentario190/",
+    "status": "rascunho",
+    "dificuldade": 2,
+    "regiao": "geral",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "Entregador “na geladeira” está como?",
+    "opcoes": [
+      "Fazendo entrega gelada",
+      "De folga no frio",
+      "Sem receber chamada"
+    ],
+    "certa": "C",
+    "tirada": "Celular mudo e café esfriando.",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma: não recebe chamadas, mesmo sem estar bloqueado.",
+    "status": "rascunho",
+    "dificuldade": 3,
+    "regiao": "geral",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "macete",
+    "pergunta": "Esfriou de surpresa. Qual o macete antigo do motoqueiro?",
+    "opcoes": [
+      "Jornal sob a jaqueta",
+      "Motor sem carenagem",
+      "Banho antes de sair"
+    ],
+    "certa": "A",
+    "tirada": "Notícia velha, peito quente.",
+    "fonte_ou_conferencia": "https://motonline.com.br/noticia/inverno-4-dicas-para-andar-de-moto-no-frio/ confirma: jornal por baixo da roupa, no tórax, para quem foi pego sem agasalho.",
+    "status": "rascunho",
+    "dificuldade": 3,
+    "regiao": "geral, mais comum no Sul e Sudeste",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "situacao",
+    "pergunta": "Cliente gaúcho disse: “passe a sinaleira”. Passar o quê?",
+    "opcoes": [
+      "A banca de jornal",
+      "O semáforo",
+      "A caixa d'água"
+    ],
+    "certa": "B",
+    "tirada": "Em São Paulo é farol, no Rio é sinal. E aí?",
+    "fonte_ou_conferencia": "https://www.dicionarioinformal.com.br/sinaleira/ e https://blog.blablacar.com.br/dicas/girias-gauchas confirmam: semáforo no RS. A primeira também registra “sinaleiro” em Curitiba.",
+    "status": "rascunho",
+    "dificuldade": 3,
+    "regiao": "Sul (RS); PR “sinaleiro”, SP “farol”, RJ “sinal”",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "codigo_da_rua",
+    "pergunta": "A moto da frente apontou a perna pro chão. Por quê?",
+    "opcoes": [
+      "Perdeu o chinelo",
+      "Vai estacionar",
+      "Tem perigo no asfalto"
+    ],
+    "certa": "C",
+    "tirada": "Dedo-duro de buraco é herói.",
+    "fonte_ou_conferencia": "https://oantagonista.com.br/brasil/motociclistas-o-que-significa-quando-eles-esticam-a-perna-durante-a-pilotagem/ confirma: perna para o chão avisa buraco, óleo ou objeto na pista.",
+    "status": "rascunho",
+    "dificuldade": 3,
+    "regiao": "geral, mais comum em grupo",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "Motoboy carioca falou “isso é KO”. O que ele quis dizer?",
+    "opcoes": [
+      "Conversa fiada",
+      "Entrega feita",
+      "Moto quebrada"
+    ],
+    "certa": "A",
+    "tirada": "Igual “tô chegando” de quem nem saiu.",
+    "fonte_ou_conferencia": "https://motonline.com.br/noticia/so-um-motoboy-entende-outro-motoboy/ confirma no RJ: golpe, conversa fiada.",
+    "status": "rascunho",
+    "dificuldade": 3,
+    "regiao": "RJ",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "Motoboy chamou pro “bololô”. O que vai rolar?",
+    "opcoes": [
+      "Churrasco da firma",
+      "Sorteio de entrega",
+      "Protesto com buzinaço"
+    ],
+    "certa": "C",
+    "tirada": "Mexeu com um, acordou o bairro inteiro.",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma no glossário e no texto: reunião de motoboys em protesto contra agressão, com buzina e motor. A palavra imita o ronco das motos.",
+    "status": "rascunho",
+    "dificuldade": 4,
+    "regiao": "geral (cidades grandes)",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "cultura",
+    "pergunta": "Em São Paulo, quando é o Dia do Motoboy?",
+    "opcoes": [
+      "1º de maio",
+      "27 de julho",
+      "25 de agosto"
+    ],
+    "certa": "B",
+    "tirada": "Anote aí: caixinha nesse dia é obrigação moral.",
+    "fonte_ou_conferencia": "Lei estadual 16.200/2016: https://www.al.sp.gov.br/repositorio/legislacao/lei/2016/lei-16200-13.04.2016.html confirma 27 de julho.",
+    "status": "rascunho",
+    "dificuldade": 4,
+    "regiao": "SP (lei estadual)",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "situacao",
+    "pergunta": "Cliente no Nordeste mandou pegar o “giradouro”. É o quê?",
+    "opcoes": [
+      "O mirante",
+      "A rotatória",
+      "O carrossel"
+    ],
+    "certa": "B",
+    "tirada": "Errou? Dê mais três voltas e tente de novo.",
+    "fonte_ou_conferencia": "https://www.portaldotransito.com.br/noticias/mobilidade-e-tecnologia/curiosidades/veja-como-as-pessoas-chamam-a-rotatoria-nas-diferentes-regioes-do-brasil-e-como-usa-la-de-maneira-correta/ confirma: “giradouro” em estados do Nordeste, “rótula” no RS e “balão” no DF, CE e MA.",
+    "status": "rascunho",
+    "dificuldade": 4,
+    "regiao": "Nordeste (parte); RS “rótula”; DF, CE e MA “balão”",
+    "confianca": "alta"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "“Voltar batendo biela” é voltar como?",
+    "opcoes": [
+      "Com o motor fundido",
+      "Sem entrega na volta",
+      "Com a bag lotada"
+    ],
+    "certa": "B",
+    "tirada": "O tanque chora e o bolso acompanha.",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma: voltar de entrega distante sem corrida no retorno, no prejuízo.",
+    "status": "rascunho",
+    "dificuldade": 5,
+    "regiao": "a conferir",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "Motoboy saiu cedo pra “fazer inalação”. Ele vai fazer o quê?",
+    "opcoes": [
+      "Rodar na neblina",
+      "Passar no postinho",
+      "Limpar o carburador"
+    ],
+    "certa": "A",
+    "tirada": "Vapor grátis, cortesia da madrugada.",
+    "fonte_ou_conferencia": "https://motonline.com.br/noticia/so-um-motoboy-entende-outro-motoboy/ confirma como gíria de SP: rodar cedo, com sereno ou neblina. A UnB repete a definição, com o mesmo texto. Atenção: fora do contexto, “inalação” pode lembrar droga.",
+    "status": "rascunho",
+    "dificuldade": 5,
+    "regiao": "SP",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "Na rua, quem é o motoboy “Danone”?",
+    "opcoes": [
+      "O que entrega leite",
+      "O que só roda gelado",
+      "O novo na profissão"
+    ],
+    "certa": "C",
+    "tirada": "Todo raiz já foi iogurte um dia.",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma: motoboy novo na profissão.",
+    "status": "rascunho",
+    "dificuldade": 5,
+    "regiao": "a conferir",
+    "confianca": "media"
+  },
+  {
+    "edicao": "Motoboy",
+    "tipo": "giria",
+    "pergunta": "O que é “creme de lixo” no asfalto?",
+    "opcoes": [
+      "Chorume de caminhão",
+      "Resto de marmita",
+      "Tinta de faixa nova"
+    ],
+    "certa": "A",
+    "tirada": "O único creme que ninguém quer na pista.",
+    "fonte_ou_conferencia": "Glossário de motoboys (apêndice B), dissertação da UnB, 2025: https://repositorio.unb.br/bitstream/10482/54771/1/PedroRobsonPereiraNeiva_DISSERT.pdf confirma: chorume que cai do caminhão de lixo, muito perigoso para o motoboy.",
+    "status": "rascunho",
+    "dificuldade": 5,
+    "regiao": "a conferir",
+    "confianca": "media"
+  }
+]

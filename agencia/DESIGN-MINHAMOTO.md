@@ -310,11 +310,33 @@
 ### Quadro "Quiz do MinhaMoto" (Léo, 15/12/2026)
 - 5 perguntas por nível: 2 fáceis, 1 média, 1 difícil, 1 muito difícil. Nunca sobre uma marca específica.
 - Apresentador (boneco de capacete com olhos de LED) aprovado: "tá muito foda". Braços e mãos sempre do mesmo tamanho; não mexer no desenho.
-- O app só aparece no fim, num bloco único antes do CTA. ~~App no meio do quiz~~
+- No quiz, o app só aparece na chamada final (siga, baixe, selos). ~~App no meio do quiz~~ · ~~Bloco explicando o que o app mostra, antes do fecho~~ (Léo: "melhor não trazer nada")
+- Depois da última resposta: "Agora conta pra gente: qual é o seu nível?", lista dos níveis e pedido de comentário. ~~"Agora, o seu título"~~
 - A plateia é o que faz parecer programa de TV. ~~Plateia de show em volta do palco~~ · ~~silhuetas escuras de costas no rodapé~~ (Léo: "muito pouco notória"). Tem que ser grande, iluminada, reagir ao jogo e ficar acima de y 1500, fora da faixa que a interface do Reels cobre.
+- Toda a plateia fica entre a câmera e o palco, abaixo da borda da frente, em fileiras em arco, com cada capacete virado para o apresentador. ~~Gente ao lado do tablado olhando para o fundo~~ (Léo: "não tá olhando pro palco")
+- Plateia cheia e discreta: casa lotada (cerca de 20 pessoas), tom escuro azul-marinho, o olho vai primeiro à pergunta. ~~Só 8 pessoas~~ (Léo: "tem muito pouca gente") ~~14 capacetes coloridos e iluminados~~ (Léo: "tá chamando muita atenção")
+- Um só ponto de vista: a câmera está no meio do público, olhando para o palco. Plateia só de costas, no primeiro plano, de capacete. ~~Plateia atrás ou dos lados do palco, de frente para a câmera~~ (Léo: "não tá fazendo o menor sentido")
+- Contagem de 5 segundos (~~3 segundos~~, Léo 15/12), centralizada e integrada ao cenário, sem nenhuma linha cruzando o texto. Forma final em escolha. ~~Círculo com o número solto no canto direito~~ (Léo: "mó aleatório") · ~~Número gigante com contorno de neon por cima da pergunta~~ (Léo: "não gostei")
 
 ### Quadro "Desafio do ronco" / Ronco do Motor (Léo, 15/12/2026)
 - Ronco sempre do modelo certo, de gravação com o modelo identificado pelo autor e uso liberado; guardar o link da fonte.
 - Durante o ronco, nada de voz nem música por cima.
 - Na abertura, "Aumenta o volume!". ~~"Coloca o fone!"~~
 - Narração de parceiro de moto, com brincadeira e emoção. ~~Locução só informativa~~
+- Tempo para pensar: contagem de 5 segundos, com as opções já na tela. ~~3 segundos~~ (Léo: "não dá tempo da pessoa nem pensar"). Vale também no Raiz.
+- Toques de verde-limão em detalhes, um forte por vez, com o azul dominando.
+- O app entra como continuação do assunto do vídeo (o ronco mudou → vela, óleo, filtro na tela Motor). ~~App citado no fim sem ligação com o tema~~
+- Fecho: "Qual ronco você quer no próximo?" ~~"O próximo vai ser pior"~~
+
+### Selos das lojas no fim de todo vídeo (Léo, 15/12/2026)
+- Todo vídeo, orgânico ou anúncio, termina com os selos da App Store e do Google Play, para a pessoa saber onde baixar o MinhaMoto.
+- Os dois lado a lado, pequenos e centralizados na parte de baixo do quadro, com o pé em até y 1490 (abaixo disso a interface do Reels cobre). Mesmo tamanho nos dois, imagem oficial `agencia/designer/assets/selos-lojas.png`, sem redesenhar nem mudar a cor.
+- Selos soltos, sobre área escura e limpa da cena, com espaço próprio. ~~Dentro de uma placa branca por cima do cenário~~ (Léo: "não ficou maneiro")
+- Ficam na tela por pelo menos 2,5 s, até o último quadro, sem nada por cima.
+- Na tela, só "Baixe agora o MinhaMoto" e os selos. ~~Legenda "na App Store ou na Play Store!" em cima dos selos~~ (Léo, 15/12: "tá feio, nem precisa"; a voz continua dizendo)
+- Fecho do Desafio do ronco: "Segue o MinhaMoto e fala aí: qual é o ronco que você mais gosta?" ~~"qual ronco você quer no próximo?"~~ (Léo, 15/12)
+- Última fala de todo vídeo, depois de pedir para seguir: "E baixa agora o MinhaMoto, na App Store ou na Play Store!", com os selos entrando junto. ~~Quiz sem "Baixe"~~ (Léo mudou em 15/12; preço continua fora)
+
+### Quadro "Só Motoqueiro Raiz Sabe" (Léo, 15/12/2026)
+- Estilo de rua suave: muro quase liso em azul-marinho, luz de poste e farol, títulos em Poppins Black Italic e textos em Poppins reta (opção B, escolhida pelo Léo), um só toque de limão por cena. ~~Letra de estêncil~~ (Léo: "muito rua") · ~~Fonte condensada tipo placa~~ (Léo: "feia demais") · ~~Raízes desenhadas embaixo de "Raiz"~~ (Léo: "não gostei"). ~~Muro descascado com tijolo, manchas azul-elétrico, escorridos, cartazes rasgados e respingos~~ (Léo: "too much, tem que tirar um pouco")
+- Contagem de 5 segundos, com as opções já na tela.
