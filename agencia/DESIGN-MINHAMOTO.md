@@ -299,6 +299,7 @@
 ### Quadro do mascote apresentador (Léo, 15/12/2026)
 - O 4º quadro dos Reels/TikTok tem o mascote do app (o das telas do onboarding/quiz, repo do app, branch `fix/codigo-amigo`) como apresentador: problemas e soluções de moto com o MinhaMoto, curiosidades do app e o que ele resolve. Briefing e prompt: `agencia/estudio/quadros/MASCOTE-APRESENTADOR.md`. · 15/12
 - **Voz do mascote = voz de personagem (boneco), com timbre marcante e fictício.** ❌ voz de narrador/pessoa real (Rafael carioca, reprovada pelo Léo). ❌ monstro de garganta e malandro velho rouco (reprovados). ✅ alvo: **garotão adolescente de desenho animado**, bem personagem. · 16/12
+- **Voz oficial do mascote (Léo, 16/12): "Mascote MinhaMoto"** no ElevenLabs, adolescente skatista folgado de desenho animado. Usar sempre essa, em todo vídeo do mascote.
 - Personalidade do mascote: malandro, debochado, entende de mecânica, um brother, um parceiro. Nunca institucional, nunca vendedor. Com voz (ElevenLabs). · 15/12
 - Visual do quadro: "Balcão da oficina", ele atrás da bancada, placa com o nome na parede. ~~Direto na câmera, gráfico~~ (Léo escolheu a A) · 16/12
 - Movimento do mascote: suave e bem trabalhado, com gesto ligado à fala, conversando com a câmera. · 16/12
