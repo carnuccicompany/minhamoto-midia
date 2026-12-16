@@ -38,3 +38,8 @@ Regra do Léo (26/11): erro de design é inadmissível. O revisor aponta uma vez
 32. Vídeo: personagem com pele à mostra (mecânico de braço de fora). Capacete, viseira, máscara, luva e manga comprida.
 33. Vídeo: MP4 cortado por reinício ou queda no meio do render ("moov atom not found"). Depois de qualquer interrupção, conferir todos com `ffprobe` antes de revisar ou entregar. Não rodar mais de 3 renders ao mesmo tempo.
 34. Vídeo: legenda no topo (y 330) some no recorte 1:1 (y 420–1500). Legenda a partir de y 430 quando a peça também vai em 1:1.
+35. Vídeo do mascote: parte da arte que a mão ou o braço descobrem ao se mexer preenchida com borrão (faixa limão do ombro virando mancha, peito liso). Antes de render, ampliar cada região descoberta em várias poses e conferir textura, faixa e luz.
+36. Legenda: frase que não cabe numa linha e sobra uma palavra sozinha ("Vence por tempo / também!"). Mantenha a linha inteira e encolha só ela (`episodio.py` faz sozinho); nunca deixe palavra sozinha.
+37. Vídeo de IA (Seedance): no fim do clipe a IA inventa fala a mais depois do áudio real ("na POR ou na Play Store"), e a boca mexe sem som. Transcrever o fim de cada clipe com `ouvir.py` e cortar no fim da última palavra real; completar com o sorriso de boca fechada.
+38. Vídeo de IA: objetos inventados pela IA (painel vazio flutuando, moto, lanche). Ver a folha de quadros de cada cena; painel vazio fica sempre escondido pelo celular com a tela real; nada com marca ou placa legível.
+39. Roteiro: piada ou termo que só mecânico entende ("folga de válvula", "torque"). Falar pra todo mundo: problema do dia a dia com palavra simples ("o motor tá cantando diferente").

@@ -37,9 +37,37 @@ def traca(nome, lampX, spp, so_lamp=False):
     finally: tracador.np.frombuffer = arr
     z = guarda["l"][-1].reshape(H, W, 4)[::-1, :, 2] / spp
     np.savez(f"{SAI}/{nome}.npz", cor=cor.astype(np.float16), fr=fr.astype(np.float16), al=al.astype(np.float16), z=z.astype(np.float16)); print(nome, "ok", flush=True)
+def assa():
+    """Limpa o ruído e separa em fundo (parede) e frente (bancada), cada um com sua profundidade, prontos para a placa de vídeo."""
+    L = []; fr = z = None
+    for k in ("L0", "L1", "L2"):
+        if not os.path.exists(f"{SAI}/{k}.npz"): print("falta", k, "(uso L0 no lugar)"); L.append(L[0]); continue
+        d = np.load(f"{SAI}/{k}.npz"); L.append(q.limpa(q.limpa(d["cor"].astype(F32))).astype(F32))
+        if k == "L0": fr = d["fr"].astype(F32); z = d["z"].astype(F32)
+    br = np.stack([gaussian_filter(np.clip(L[0][..., i] - .9, 0, 5), 14) + .6 * gaussian_filter(np.clip(L[0][..., i] - .9, 0, 5), 60) for i in range(3)], -1); L = [l + br * .30 for l in L]
+    yy, xx = np.mgrid[0:H, 0:W]; zb, zf = -1.4, 1.03; f0 = fr > .5; z = median_filter(z, 5); zfr = np.where(f0, z, 0); zfu = np.where(f0, np.nan, z); cols = np.arange(W)
+    from scipy.ndimage import binary_dilation
+    ye = int(np.median(topo_ := np.where(f0.any(0), f0.argmax(0), H))) - 13; furo = binary_dilation(fr > .02, iterations=8); linhas = [y for y in range(ye) if furo[y].any()]
+    def tapa(a):      # o frasco sai do fundo: a parede continua de um lado ao outro, linha a linha; abaixo da borda repete a última linha
+        a = a.copy()
+        for y in linhas: b = ~furo[y]; ix = np.where(furo[y])[0]; a[y, ix] = np.interp(ix, np.where(b)[0], a[y, b]) if a.ndim == 2 else np.stack([np.interp(ix, np.where(b)[0], a[y, b, c]) for c in range(a.shape[2])], -1)
+        a[ye - 2:] = a[ye - 3]; return a
+    # frente: completa para fora da borda; fundo: continua para baixo da bancada
+    topo = np.where(f0.any(0), f0.argmax(0), H); zF = z.copy(); zB = z.copy(); w = gaussian_filter(f0.astype(F32), 4)
+    for x in range(W): t = int(topo[x]); zF[:t, x] = z[min(t + 3, H - 1), x]
+    zB = np.clip(tapa(zB), -1.45, -1.0); gy, gx = np.arange(0, H + 1, 8).clip(0, H - 1), np.arange(0, W + 1, 8).clip(0, W - 1); zB = gaussian_filter(zB, 3); zF = gaussian_filter(zF, 1); np.concatenate([zB[np.ix_(gy, gx)].ravel(), zF[np.ix_(gy, gx)].ravel()]).astype(F32).tofile(f"{SAI}/z.bin")
+    for i, l in enumerate(L):
+        f = tapa(l); g = l.copy()
+        for x in range(W): t = int(topo[x]); g[:min(t + 2, H), x] = l[min(t + 3, H - 1), x]
+        al = gaussian_filter(np.clip(fr, 0, 1), .4)
+        for n, a, b in (("f", f, np.ones_like(fr)), ("n", g, al)): np.dstack([a, b]).astype(np.float16).tofile(f"{SAI}/{n}{i}.bin")
+    d = np.load(f"{SAI}/lamp.npz"); a = np.clip(d["al"].astype(F32), 0, 1); c = d["cor"].astype(F32); lin = c / np.maximum(a, .02)[..., None]; t = tracador.tom(q.limpa(lin), 1.12); Image.fromarray((np.dstack([t, a])[:620] * 255 + .5).astype(np.uint8), "RGBA").save(f"{SAI}/lamp.png")
+    h = np.stack([gaussian_filter(np.clip(c[..., i] - .9, 0, 5), 14) + .6 * gaussian_filter(np.clip(c[..., i] - .9, 0, 5), 60) for i in range(3)], -1) * .30; h = h.reshape(H // 4, 4, W // 4, 4, 3).mean((1, 3)); np.dstack([h, np.ones(h.shape[:2])]).astype(np.float16).tofile(f"{SAI}/bri.bin")
+    t = np.asarray(tinta()).copy(); t[680:] = 0; Image.fromarray(t, "RGBA").save(f"{SAI}/tinta.png"); print("cenário pronto")
 if __name__ == "__main__":
     os.makedirs(SAI, exist_ok=True)
     if sys.argv[1] == "traca":
         n = int(sys.argv[2]) if len(sys.argv) > 2 else 200
         traca("lamp", .60, max(16, n // 2), True)
         for k, d in (("L0", 0.), ("L1", -DL), ("L2", DL)): traca(k, .60 + d, n)
+    if sys.argv[1] == "assa": assa()

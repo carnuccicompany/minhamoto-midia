@@ -300,6 +300,7 @@
 - O 4º quadro dos Reels/TikTok tem o mascote do app (o das telas do onboarding/quiz, repo do app, branch `fix/codigo-amigo`) como apresentador: problemas e soluções de moto com o MinhaMoto, curiosidades do app e o que ele resolve. Briefing e prompt: `agencia/estudio/quadros/MASCOTE-APRESENTADOR.md`. · 15/12
 - **Voz do mascote = voz de personagem (boneco), com timbre marcante e fictício.** ❌ voz de narrador/pessoa real (Rafael carioca, reprovada pelo Léo). ❌ monstro de garganta e malandro velho rouco (reprovados). ✅ alvo: **garotão adolescente de desenho animado**, bem personagem. · 16/12
 - **Voz oficial do mascote (Léo, 16/12): "Mascote MinhaMoto"** no ElevenLabs, adolescente skatista folgado de desenho animado. Usar sempre essa, em todo vídeo do mascote.
+- **Mascote = personagem de animação de verdade (Léo, 16/12):** movimento suave, mão proporcional ao braço, ao corpo e à cabeça, carismático e articulado; boca mexendo visível em cada sílaba; acabamento e cores no nível da arte oficial, nunca cara de boneco 3D genérico nem de recorte mal feito. Tela do app dentro do celular sempre excelente. Se o método não chegar nesse nível, fale antes de entregar.
 - Personalidade do mascote: malandro, debochado, entende de mecânica, um brother, um parceiro. Nunca institucional, nunca vendedor. Com voz (ElevenLabs). · 15/12
 - Visual do quadro: "Balcão da oficina", ele atrás da bancada, placa com o nome na parede. ~~Direto na câmera, gráfico~~ (Léo escolheu a A) · 16/12
 - Movimento do mascote: suave e bem trabalhado, com gesto ligado à fala, conversando com a câmera. · 16/12
@@ -307,6 +308,15 @@
 - Bordão do mascote: "Quem cuida, roda. Quem enrola, empurra." · 16/12
 - Personalidade do mascote (Léo, 16/12 17h43): brincalhão, zoa e "tira" o público, leva na esportiva ("não fica bravo, não"), hiper carismático, postura pra frente. Em vários episódios ele zoa como é burrice não ter o app comparando com gastos do dia a dia (Uber, iFood, Spotify, todos acima de 20 conto), como um dos pontos do vídeo, nunca o principal. Uso de "por mês" nessa comparação: em aberto com o Léo (regra atual: nunca "por mês"). · 16/12
 - ~~Raio-X da Moto como 4º quadro~~ (Léo vetou em 15/12).
+- **Papo de Garagem: vídeo-modelo (Léo, 16/12):** ~50–57 s, mascote animado por IA (Seedance) com a voz oficial; roteiro: tema do dia a dia → o app resolve (mínimo 3 funções, telas reais) → zoeira/preço → CTA falado. Guia completo em `estudio/quadros/mascote/COMO-ESCREVER-O-PAPO.md`.
+- **Falar pra todo mundo (Léo, 16/12):** nada de termo ou piada que só mecânico entende; assunto complicado fica simples. A graça é conectar com o máximo de gente.
+- **Celular no Papo (Léo, 16/12):** mascote à esquerda, celular flutuando à direita sem cobrir ele, grande e legível (~450 px de largura), tela real navegando (rolagem e troca de tela deslizando). ~~celular pequeno parado~~
+- **Câmera (Léo, 16/12):** variar zoom: empurrão lento na fala, punch-in nas piadas e nos cortes, plano aberto quando o celular aparece.
+- **Legenda do Papo (16/12):** Poppins 800 branca, palavra entra quicando quando é falada, pílula limão com texto azul-marinho desliza de palavra em palavra, "MinhaMoto" em azul claro; centro em y ~1390, nunca palavra sozinha.
+- **Cartão final do Papo (Léo, 16/12):** fundo escurece de baixo pra cima, ícone do app quica com brilho azul, "Baixe agora" / "o MinhaMoto" (MinhaMoto grande, azul claro, brilho passando e traço limão embaixo), selos App Store e Google Play aparecendo cada um quando ele fala a loja, pé em y 1488. ~~CTA só em texto~~
+- **CTA falado (Léo, 16/12):** jeito de brother: "Não fica de fora, hein! Baixa o MinhaMoto e acompanha tudo da sua moto, na App Store ou na Play Store!"
+- **Trilha do Papo (Léo, 16/12):** música com personalidade (funk instrumental chiclete, ElevenLabs Music, sem voz), abaixando sozinha quando ele fala. ~~lo-fi sintetizado~~
+- **Logo no capacete (Léo, 16/12):** logo MM branco pequeno na lateral do capacete na referência de IA.
 
 ### Quadro "Só Motoqueiro Raiz Sabe" (Léo, 15/12/2026)
 - O perfil é um programa com quadros fixos: Quiz, Ronco do Motor e Só Motoqueiro Raiz Sabe (cultura de motoqueiro de todas as tribos: quebrada, motoboy, estrada, motoclube, oficina).
