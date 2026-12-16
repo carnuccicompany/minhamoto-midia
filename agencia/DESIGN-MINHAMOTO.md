@@ -305,6 +305,7 @@
 - Movimento do mascote: suave e bem trabalhado, com gesto ligado à fala, conversando com a câmera. · 16/12
 - O mascote é sempre o oficial do GitHub: nunca redesenhar nem inventar outro. · 15/12
 - Bordão do mascote: "Quem cuida, roda. Quem enrola, empurra." · 16/12
+- Personalidade do mascote (Léo, 16/12 17h43): brincalhão, zoa e "tira" o público, leva na esportiva ("não fica bravo, não"), hiper carismático, postura pra frente. Em vários episódios ele zoa como é burrice não ter o app comparando com gastos do dia a dia (Uber, iFood, Spotify, todos acima de 20 conto), como um dos pontos do vídeo, nunca o principal. Uso de "por mês" nessa comparação: em aberto com o Léo (regra atual: nunca "por mês"). · 16/12
 - ~~Raio-X da Moto como 4º quadro~~ (Léo vetou em 15/12).
 
 ### Quadro "Só Motoqueiro Raiz Sabe" (Léo, 15/12/2026)

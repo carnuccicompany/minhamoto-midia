@@ -19,6 +19,27 @@ Status: ideia aprovada pelo Léo; nome do mascote e do quadro em aberto (o promp
 - Em aberto: nome do mascote e nome do quadro (bordão escolhido em 16/12). Léo pensou em "Motoko" (com acento no 1º O, Môtoko ou Mótoko) mas não fechou.
 - 16/12: 15 roteiros escritos em `quadros/mascote/ROTEIROS.md` (fontes em `quadros/mascote/fontes.md`), **os 15 aprovados pelo Léo em 16/12**. Bordões propostos: 1 “Quem cuida, roda. Quem enrola, empurra.” (recomendado), 2 “Tá dada a letra. Agora acelera.”, 3 “Cuida dela, que ela te leva e te traz.” **16/12 16h10 (Léo): bordão escolhido = 1, “Quem cuida, roda. Quem enrola, empurra.”**
 
+## Personalidade e ângulo de valor (Léo, chat 16/12 17h43)
+- **Personalidade:** brincalhão, zoa o público, "tira" as pessoas, leva na esportiva e solta um "não fica bravo, não" depois da zoeira. Boneco hiper carismático, postura pra frente, confiante. Zoa o dono vacilão, mas sempre do lado dele.
+- **Ângulo de valor (um dos pontos do vídeo, nunca o principal):** o mascote zoa como é burrice não ter o MinhaMoto, comparando com o que a pessoa já gasta sem pensar: uma corrida de Uber, um iFood, o Spotify do mês, todos acima de 20 conto. O app evita prejuízo e dor de cabeça (manutenção, documento, saber tudo da moto, vender mais fácil, guardar o histórico) por menos que isso.
+- ⚠️ **Em aberto com o Léo:** a regra fixa é preço só "por R$19,90" e **nunca "por mês"** (DESIGN, 16/11, 24/11 e 08/12). A comparação com gasto mensal pede "por mês". Até o Léo decidir, os roteiros usam a comparação sem "por mês" (ex.: "menos de 20 conto").
+- Ideias de episódios novos nessa linha: ver "Ideias 16 a 25" abaixo (só ideia; roteiro escrito só com OK do Léo, uma peça por vez).
+
+### Ideias 16 a 25 (chat, 16/12)
+- **Pilar "Na conta" (o preço contra o que a pessoa já gasta):**
+  - 16 "Vinte conto": "Você paga 20 conto num lanche que acaba em 10 minutos… e não paga isso pra cuidar da moto que te leva pro trampo?"
+  - 17 "Assinatura de quê?": ele lista as assinaturas do celular da pessoa (música, filme, jogo) e pergunta cadê a da moto, que é o que dá dinheiro.
+  - 18 "Uma corrida": "Uma corrida de app custa mais que o MinhaMoto. Uma."
+  - 19 "O prejuízo que ninguém posta": o conserto caro de quem esqueceu, contra o preço do app (valor da peça só com fonte).
+- **Pilar "Zoando o dono":**
+  - 20 "Caderninho": zoa quem anota revisão em caderno, nota amassada ou na cabeça.
+  - 21 "Na hora de vender": o comprador pede o histórico e o dono não tem; "moto com histórico vende mais fácil".
+  - 22 "Top desculpas": as desculpas de quem nunca faz revisão, e ele derruba uma por uma.
+- **Pilar "Mascote responde":**
+  - 23 "Respondendo comentário": pega um comentário real ("não preciso de app pra cuidar de moto") e responde zoando. Gera mais comentário, que é o que o algoritmo empurra.
+  - 24 "Não fica bravo": episódio todo de zoeira com o público e o "não fica bravo, não" como marca dele.
+  - 25 "Eu sei o que você fez": ele "adivinha" o vacilo da pessoa pela moto (corrente seca, pneu careca) e mostra o app.
+
 ## O que o Léo pediu
 - O mascote que já existe no app (onboarding/quiz e comemoração do Pro) vira apresentador de Reels/TikTok.
 - Personalidade: malandro, debochado, entende de mecânica, um brother, um parceiro. Nunca institucional.
