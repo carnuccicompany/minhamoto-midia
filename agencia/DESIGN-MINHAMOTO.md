@@ -304,12 +304,13 @@
 - Visual do quadro: "Balcão da oficina", ele atrás da bancada, placa com o nome na parede. ~~Direto na câmera, gráfico~~ (Léo escolheu a A) · 16/12
 - Movimento do mascote: suave e bem trabalhado, com gesto ligado à fala, conversando com a câmera. · 16/12
 - O mascote é sempre o oficial do GitHub: nunca redesenhar nem inventar outro. · 15/12
+- Bordão do mascote: "Quem cuida, roda. Quem enrola, empurra." · 16/12
 - ~~Raio-X da Moto como 4º quadro~~ (Léo vetou em 15/12).
 
 ### Quadro "Só Motoqueiro Raiz Sabe" (Léo, 15/12/2026)
 - O perfil é um programa com quadros fixos: Quiz, Ronco do Motor e Só Motoqueiro Raiz Sabe (cultura de motoqueiro de todas as tribos: quebrada, motoboy, estrada, motoclube, oficina).
 - Aprovado (Léo): isca de comentário "E na sua quebrada, como chama isso?" no fim de todo episódio; gíria regional gera briga nos comentários e os comentários viram pergunta do próximo episódio.
-- Níveis do final: ~~"Lenda do corredor" pro 5/5~~ (Léo: "tá uma merda"). Nome novo do nível máximo: a definir com o Léo.
+- Níveis do final: ~~"Lenda do corredor" pro 5/5~~ (Léo: "tá uma merda"). **Nome do nível máximo (5/5): "Nasceu de capacete"** (Léo, 16/12).
 
 ### Quadro "Quiz do MinhaMoto" (Léo, 15/12/2026)
 - 5 perguntas por nível: 2 fáceis, 1 média, 1 difícil, 1 muito difícil. Nunca sobre uma marca específica.
