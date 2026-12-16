@@ -54,6 +54,6 @@ O episódio 1 ("Trocou quando?") é o **vídeo-modelo**. Todo episódio novo cop
   - a tela real rola ou troca dentro do mockup.
 - Alternar plano aberto e plano fechado (zoom) para dar ritmo.
 - A boca tem que bater com a fala em todas as cenas. Cena que não bate é refeita.
-- Legenda marcante, palavra por palavra.
+- Legenda "Placa": marque uma palavra-chave por frase (fica verde-limão); prefira palavra com "o", que vira a porca. Regras completas no DESIGN-MINHAMOTO.md.
 - Trilha com personalidade, que abaixa durante a fala.
 - No fim, o cartão "Baixe agora o MinhaMoto" com os selos da App Store e da Google Play embaixo.
