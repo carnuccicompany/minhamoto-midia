@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-15T08:45:00-03:00",
+ "rodada": "2026-12-15T21:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "nenhuma falha nova desde a rodada de 14/12 21h45. SUCCEEDED depois dela: Arquivar posts antigos (02h41), Placar de trials (21h17), Corretores placar (20h34), Arquivista (22h47), Bezos (00h41, re-disparo de ontem deu certo), Moneypenny (07h53), Cobranças (08h13), Conselho (19h23). Últimas execuções ainda FAILED (ACCESS_DENIED, todas de 14/12 antes da volta da plataforma e já tratadas): Treino (próxima 17/12 05h47), Bilhete (roda hoje 8h47), Respostas às avaliações (roda hoje 13h13), Plano da semana e Relatório semanal (semanais; disparo negado pelo modo auto ontem, não contornado). Nenhum re-disparo nesta rodada: nada novo falhou",
+  "resumo": "sem falha nova. Todas as tarefas MM com SUCCEEDED recente (Bilhete 15/12 08h47, Respostas 13h13, Plano e Relatório semanal 15/12 16h39, Conselho 14/12, placar 15/12 21h17, Posts do horário 21h02). Único FAILED que sobra: Treino (ACCESS_DENIED de 14/12, antes da volta da plataforma), roda de novo 16/12 05h47 sozinho; não re-disparado",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,35 +17,31 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Nenhum re-disparo: sem falha nova desde 14/12 21h45",
-  "Mesa não disparada: 2 P1 abertas (cria-1, trafego-1) com prazo 15/12 20h, não atrasadas; nenhuma atrasada 2d+",
-  "Publicador não disparado: workflow desligado pelo Léo (esperado)"
+  "Mesa de Demandas disparada 1x: P1 abertas (cria-1, trafego-1 venceram 15/12 20h; master-1 vence 16/12 12h) e Mesa não rodou hoje",
+  "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada por decisão do Léo em 11/12; já avisado antes)",
-  "alcance 28d igual em 4 coletas seguidas (11 a 14/12): causa não achada, já registrada em 14/12 (D-20261214-dados-1)",
-  "insights de 15/12 ainda não saiu: o insights.yml agendado para 02:41 UTC vem rodando por volta das 17h a 18h UTC todo dia (últimas 5 execuções success, 14/12 17:59 UTC), então o alerta 'passou das 06h BRT' do vigia_insights.py é artefato do horário real do cron, não coleta quebrada; recheca 21h"
+  "alcance 28d: recheca na coleta de 15/12 (valor_repetido agora 1, deixou de repetir)"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-15",
-  "alerta": true,
-  "ultimo_arquivo": "dados/insights-2026-12-14.json",
+  "data_utc_hoje": "2026-12-16",
+  "alerta": false,
+  "ultimo_arquivo": "dados/insights-2026-12-15.json",
   "erros": [],
-  "dias_sem_arquivo_7d": [],
-  "valor_repetido": 4,
-  "valor_repetido_causa": "causa não achada: coleta ok (insights.yml success em 12, 13 e 14/12, erros vazio, outros campos da mesma chamada variam), então não é arquivo nem workflow travado; falta comparar com 1 leitura da API (META_TOKEN só no GitHub, não disparado). Hipótese não provada: atualização atrasada da Meta; mesmo padrão em 04 a 06/12 (3 coletas) soltou sozinho em 07/12",
-  "linha": "último insights-2026-12-14.json coletado 14/12 15h BRT · arquivo de 15/12 ainda não saiu (insights.yml roda ~15h BRT, 5 execuções seguidas success) · alcance 28d igual em 4 coletas · erros vazio",
-  "entrega": "agencia/demandas/entregas/D-20261214-dados-1.md"
+  "valor_repetido": 1,
+  "linha": "insights-2026-12-15.json coletado 15/12 19h11 BRT · erros vazio · alcance 28d voltou a variar (valor_repetido 1)"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [
    "D-20261214-cria-1",
-   "D-20261214-trafego-1"
+   "D-20261214-trafego-1",
+   "D-20261215-master-1"
   ],
   "P1_bloqueadas_lider": null,
   "atrasadas_2d+": [],
-  "mesa": "não disparada (P1 no prazo, vencem 15/12 20h)"
+  "mesa": "disparada 1x às 21h45 de 15/12"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
