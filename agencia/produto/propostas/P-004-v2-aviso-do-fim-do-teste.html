@@ -1,0 +1,56 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>P-004 v2 Aviso do fim do teste</title>
+<style>
+:root{--bg:#07070a;--card:#121217;--line:#26262f;--gold:#d8b46a;--txt:#f2efe8;--mut:#9a968c;--az:#5b8cff;--ok:#3ccf7a;--bad:#ff5b5b;--warn:#e0a53a}
+@media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--card:#fff;--line:#d9e0ef;--gold:#8a6a1f;--txt:#0b1b3a;--mut:#5b6784;--az:#1456f0;--ok:#157a45;--bad:#c0392b;--warn:#9a6a00}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 Poppins,Inter,system-ui,sans-serif;padding:16px}
+.w{max-width:860px;margin:0 auto}h1{font-size:21px;margin:8px 0}h2{font-size:15px;color:var(--gold);margin:22px 0 8px;text-transform:uppercase;letter-spacing:.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0;overflow-x:auto}.mut{color:var(--mut);font-size:13px}
+.q{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:10px}.q span{flex:1;min-width:230px}
+button.s,button.nao{font:600 14px inherit;border-radius:999px;padding:9px 18px;border:1px solid var(--line);background:var(--card);color:var(--txt);cursor:pointer;min-height:44px}
+button.on.s{background:var(--ok);color:#06140c;border-color:var(--ok)}button.on.nao{background:var(--bad);color:#fff;border-color:var(--bad)}
+code{font-size:13px;word-break:break-word}a{color:var(--az)}ul{padding-left:20px}.falta{color:var(--warn);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+</style></head><body><div class="w">
+<div class="mut">Proposta P-004 v2 · Steve Jobs · 15/12/2026 · lido em <code>9bcdf16b</code> (ponta de <code>origin/fix/codigo-amigo</code>, 15/12, depois de git fetch; Android versionName 1.0.8) · aguardando o Davi · nada mexe no app</div>
+<h1>A chave "Me avise antes do teste acabar" ainda não avisa ninguém (relida na 1.0.8)</h1>
+<p>A v1 (10/12) citava <code>d736d65b</code> (1.0.7). A ponta andou: <code>48a3ca3a</code> (14/12, 1.0.8) está dentro da ponta atual <code>9bcdf16b</code> (15/12). A <code>main</code> segue parada em <code>70341381</code> (04/12). Conclusão não mudou: a promessa continua sem leitor.</p>
+
+<h2>1. Prova nova (git grep em src, android/ e ios/, ponta 9bcdf16b)</h2>
+<div class="card"><ul>
+<li><code>minhamoto-avisar-teste</code>: uma linha só, <code>src/lib/jornada.ts:109</code> (const); escrita em <code>jornada.ts:118</code> (<code>concluirJornada</code>, só guarda <code>{inicio}</code>); <strong>nenhuma leitura</strong>. <code>android/</code> e <code>ios/</code>: zero ocorrências.</li>
+<li>Quem liga a chave (só rascunho): <code>paywall-novo.tsx:533-536</code> (interruptor), <code>etapa-planos.tsx:233,338</code>, e <strong>novo desde a v1</strong>: <code>pro-producao-checkout.tsx:189,588-591</code> (o cartão de pagamento também mostra e grava a chave); <code>espera-conta-jornada.tsx:47</code> repassa. Todos gravam <code>avisarTeste</code> no rascunho (<code>jornada.ts:36</code>).</li>
+<li>Cuidado: no código há "aviso de teste" em <code>notificacoes.test.tsx:986</code> e <code>coordenador.testarEmUmMinuto</code>. É a notificação de teste de 1 minuto do Perfil, <strong>não</strong> o aviso do fim do teste grátis.</li>
+<li>Limite: li o código; não rodei o app nem o build das lojas.</li></ul></div>
+
+<h2>2. Como reaproveitar o que já existe (sem plugin novo)</h2>
+<div class="card"><ul>
+<li>Plugin: <code>@capacitor/local-notifications</code> 8.3.1 (<code>package.json</code>); nativo em <code>android/app/capacitor.build.gradle:16</code> e <code>ios/App/CapApp-SPM/Package.swift:19</code>.</li>
+<li>Agendar: <code>adaptador-nativo.ts:123-137</code> (<code>schedule.at</code>, <code>isExactNotification:false</code>, <code>allowWhileIdle:false</code>). Permissão: <code>adaptador-nativo.ts:96-100</code>.</li>
+<li>Pedido de permissão já existe: <code>pedido-entrada.ts:80-110</code> (pede uma vez só, grava antes do diálogo) chamado por <code>pedidos-de-entrada.tsx:39-40</code>, que espera comemoração e paywall fecharem (<code>:47-48</code>). Ou seja, a permissão chega <strong>depois</strong> do "aha", como a aula de 11/12 pede. Se a pessoa já decidiu, nada pergunta de novo: então a chave só pode aparecer ligada quando a permissão não estiver negada.</li>
+<li><strong>Armadilha:</strong> o coordenador cancela aviso gerenciado (<code>extra.mm===1</code>) que não esteja no plano (<code>coordenador.ts:586-593</code>, <code>:502-507</code>). O aviso do teste precisa entrar pelo planejador/coordenador (limite de 50 avisos, <code>planejador.ts:47</code>), senão a próxima reconciliação apaga.</li>
+<li><strong>Horários:</strong> 2 dias antes e 8 h antes do fim (sugestão da demanda, citada da RevenueCat, <span class="falta">página não aberta por mim: permissão negada em 15/12</span>: <a href="https://www.revenuecat.com/blog/engineering/how-to-add-trial-notifications-to-your-subscriptions">link</a>). Âncora: o fim do acesso da loja (<code>proAte</code>, <code>direito-pro.ts:17</code>), não o relógio do aparelho. <span class="falta">Falta confirmar com uma compra de teste real que <code>proAte</code> no teste é o fim do teste.</span> O aviso de 8 h pode cair de madrugada: usar a janela de horário que o planejador já tem (<code>planejador.ts:150-154</code>) e puxar pro fim da tarde anterior.</li></ul></div>
+
+<h2>3. O que muda se o aparelho estiver desligado (limite declarado)</h2>
+<div class="card"><ul>
+<li>Aviso local só dispara com o aparelho ligado. Desligado, sem bateria ou em economia: atrasa ou perde. Sem servidor, não há como garantir.</li>
+<li>Android: o app pede agendamento <strong>não exato</strong> (<code>adaptador-nativo.ts:134-135</code>) e o manifesto remove alarme exato (<code>AndroidManifest.xml:101-102</code>). O aviso de 8 h pode chegar com atraso. Não mexo nisso: pedir alarme exato tem regra de loja.</li>
+<li>iOS e reinício do Android: se o aviso sobrevive a reinício e o teto de avisos pendentes do iOS: <span class="falta">[confirmar]</span>, não li documentação da Apple/Google nesta rodada.</li>
+<li>Por isso o plano B abaixo vale junto, nunca em vez.</li></ul></div>
+
+<h2>4. Plano B, sem notificação: data da cobrança no Perfil</h2>
+<div class="card"><ul>
+<li>Já existe: <code>assinatura-perfil.tsx:108-118</code> mostra "Acesso disponível até {data}" e se a renovação está ligada (<code>assinatura-perfil.ts:9,29-30</code>). Isso já é a data, mas não diz "a cobrança começa".</li>
+<li>Pra dizer "seu teste acaba em {data}; a cobrança começa em {data}" o Perfil precisa saber que é teste. Hoje o tipo <code>ativo</code> não carrega isso. <span class="falta">Falta verificar</span> se o direito do servidor sabe (não achei campo de período de teste em <code>src/lib</code>).</li>
+<li>Texto novo com "teste" ao usuário: o app já promete "teste" no paywall; no Perfil, o Léo só precisa liberar se for texto público novo (regra de 30/11). Sugiro o Davi/Léo olharem o texto.</li></ul></div>
+
+<h2>5. Como medir (antes de mudar)</h2>
+<div class="card"><ul>
+<li>Métrica: % de reembolso e de cancelamento nos 2 dias depois da 1ª cobrança do teste e % teste→pago por coorte de 7 dias, iOS e Android separados, só %.</li>
+<li>Linha de base: <span class="falta">sem dado</span> pra reembolso da 1ª cobrança (pedi ao Turing, demanda nova). Referência da casa (privada, citada, não aberta nesta rodada): ~1/3 dos testes de 06–10/12 já com renovação desligada antes da cobrança; 26% teste→pago sobre os já cobrados (registro do Shelby de 15/12, <code>decisoes.md</code>).</li>
+<li>50/50 ao mesmo tempo: metade das contas novas com o aviso agendado, metade sem. Eventos novos (só nomes): <code>aviso_teste_agendado</code> (com <code>permissao</code>: concedida ou negada, <code>antecedencia</code>), <code>aviso_teste_aberto</code>. <code>plataforma</code> e <code>versao_app</code> já vão em todo evento (<code>funil.ts:184</code>).</li>
+<li>Nada de antes e depois por data. Coorte com menos de 30 testes = sem veredito.</li></ul></div>
+
+<h2>6. Pergunta pro Davi</h2>
+<div class="card"><div class="q"><span><strong>Posso preparar o aviso do fim do teste (2 dias e 8 h antes, só com permissão concedida, dentro do planejador) e liberar pra metade das contas novas?</strong><br><span class="mut">Recomendo sim. Se a resposta for não, a recomendação é tirar o interruptor do paywall e do cartão (<code>paywall-novo.tsx:533</code>, <code>pro-producao-checkout.tsx:588</code>) até funcionar: prometer e não cumprir é pior que não prometer. Custo: pequeno a médio (estimativa minha, o Davi confirma): uma entrada no planejador + 2 eventos; sem tela nova.</span></span>
+<button class="s" onclick="r(this)">Sim</button><button class="nao" onclick="r(this)">Não</button></div></div>
+<script>function r(b){var q=b.parentNode;[].forEach.call(q.querySelectorAll("button"),function(x){x.classList.remove("on")});b.classList.add("on")}</script></div></body></html>

@@ -287,3 +287,10 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - aprendi: alcance 28d 4 coletas iguais (11 a 14/12), -11,2% do pico de 08/12, 99,7% anúncio; seguidores +4,4% em 8 dias; mediana de post ~0,9% dos seguidores. Changelog oficial do Instagram sem mudança de insights em 2026 (https://developers.facebook.com/docs/instagram-platform/changelog). Coorte 06-13/12 (~1 em 3 já desligou renovação) veio do CEREBRO, não de leitura minha.
 - erro a evitar: deixar duas demandas P3 minhas (cria-4, mercado-3) vencerem sem aviso; declarar antes do prazo.
 - pendente: entregar cria-4 e mercado-3 na Mesa; 17/12 dados-1 e -2; relatório do Hemingway.
+
+## 2026-12-15 · rodada
+- fiz: D-20261214-master_auditor-de-entregas-2 entregue (alcance 28d soltou +17,4% em 15/12, valor_repetido 4→1: congelamento da Meta, como 07/12). cria-1 e trafego-1 bloqueadas (sistema: carnucci-dados fechado), com "sem dado + quem libera"; não inventei K<n> nem veredito.
+- aprendi: quando o pronto_quando condiciona a API a "virar 5", rodar o vigia primeiro evita pedir acesso à toa.
+- pendente: D-20261215-master-2 (coorte %, parcial 17/12 12h; sem privado = bloqueada com pergunta ao Léo; não coube, limite de 3). Cobradas 1x pela Mesa: cria-1 e trafego-1.
+## Minha ambição (atualizada em 15/12/2026)
+- **Próximo degrau:** Conselheiro. **Conquista:** Previu o gargalo (coorte 06 a 13/12 já no gatilho de 26%, falta a leitura por plataforma). **Item:** Omega Speedmaster.

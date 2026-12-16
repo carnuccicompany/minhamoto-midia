@@ -11,16 +11,25 @@
   "pronto_quando": "Os 5 itens de fila/troca/plano.json (seq 85, 87, 91, 93 e 101) têm 'antigo' com o id de fila/estado.json: DV06 18033587528692422, DV18 18135667249837099, DV23 18150800212582440, DV24 18111518381198911, DV30 18072712709621993. Ou o Léo disse que quer manter as duas versões. Nenhum outro item do plano muda.",
   "prioridade": "P2",
   "prazo": "2026-12-18T17:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-15T16:55:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261215-dados_relatorio-semanal-1.md",
+    "resumo": "Os 5 itens (seq 85, 87, 91, 93, 101) de fila/troca/plano.json receberam antigo.id conferido contra fila/estado.json; nenhum outro item mudou."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-15T16:55:00-03:00",
       "quem": "dados:relatorio-semanal",
       "o_que": "criou (relatório semanal de 15/12)"
+    },
+    {
+      "quando": "2026-12-15T18:10:00-03:00",
+      "quem": "mkt",
+      "o_que": "entregue: antigo preenchido nos 5 itens, ids conferidos com estado.json"
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-15T18:10:00-03:00"
 }

@@ -10,7 +10,7 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-lojas-2.md com uma linha por rascunho (id de 8 caracteres, frase de fato ou promessa, prova arquivo:linha ou 'sem lastro'), e respostas.json ajustado só nos rascunhos (nada publicado). Sem inventar.",
  "prioridade": "P2",
  "prazo": "2026-12-17T18:00:00-03:00",
- "status": "entregue",
+ "status": "devolvida",
  "criada_em": "2026-12-14T20:30:00-03:00",
  "fio": "F-005",
  "entrega": {
@@ -28,7 +28,12 @@
    "quando": "2026-12-14T21:00:00-03:00",
    "quem": "lojas:respostas-as-avaliacoes",
    "o_que": "entregou: conferência frase a frase dos rascunhos, respostas.json ajustado só nos rascunhos"
+  },
+  {
+   "quando": "2026-12-15T13:30:00-03:00",
+   "quem": "lojas",
+   "o_que": "devolvida: falta 1 rascunho. respostas.json tem 5 em 'rascunho' e a entrega conferiu 4; fica sem linha o 7b68d472 (Play 1★, web/vitalício e cobrança), cuja resposta promete 'nossa equipe analisa o seu caso' e pede comprovante, sem prova. Também: usar o id de 8 caracteres nas linhas do iOS (hoje '74fd' e '7784' são 4) e dizer 'o 74fd é 00000196-...-74fd-...'. O resto (frases, provas arquivo:linha, nada publicado) está certo."
   }
  ],
- "atualizada_em": "2026-12-14T21:00:00-03:00"
+ "atualizada_em": "2026-12-15T13:30:00-03:00"
 }

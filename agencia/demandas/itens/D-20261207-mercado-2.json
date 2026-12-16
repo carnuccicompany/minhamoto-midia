@@ -12,7 +12,7 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261207-mercado-2.md com 3 ganchos de até 10 palavras, cada um com a frase do código que o prova (a de 'sem digitar' só vale pra escolha da moto, não pro app todo), o risco de promessa (sem 'rápido', sem segundos, sem 'grátis' e sem 'X dias' sem OK do Léo) e a pergunta sim/não pro Léo. Sem subir nada e sem tocar campanha.",
  "prioridade": "P3",
  "prazo": "2026-12-14T18:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-07T21:00:00-03:00",
  "fio": null,
  "entrega": {
@@ -35,8 +35,13 @@
    "quando": "2026-12-14T22:30:00-03:00",
    "quem": "cria",
    "o_que": "entregue (atraso após cobrança 1)"
+  },
+  {
+   "quando": "2026-12-15T11:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "aceita: 3 ganchos de 8, 8 e 9 palavras, cada um com a frase do código (passo 10 do Stark, aceito em 05/12, e a entrega diz que não releu o código), limite de 'sem digitar' só pra escolha da moto, sem 'rápido', segundos, 'grátis' ou 'X dias', e pergunta sim/não pro Léo. Nada no ar. Ressalva que fica: não foi confirmado que a build das lojas é a 1.0.4 e o login precisa estar firme antes de usar."
   }
  ],
- "atualizada_em": "2026-12-14T22:30:00-03:00",
+ "atualizada_em": "2026-12-15T11:00:00-03:00",
  "pergunta": "Posso guardar os 3 ganchos de 'escolha a moto sem digitar' como candidatos de texto, só pra escolha da moto e só com o login firme? Recomendo SIM (gancho 1 primeiro)."
 }

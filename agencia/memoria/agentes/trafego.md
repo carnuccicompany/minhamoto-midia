@@ -287,3 +287,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 115. Quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": gatilho de religação escrito antes da leitura da coorte.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-15 · Rodada de demandas
+- fiz: entreguei D-20261215-master-1 (escala +20% por dia, 5 dias, de LC8, C07 e AP-1; freio 70% do teto; C03 pausada e K-2 no lugar; agenda de leituras UTMify; sim/não pro Léo, recomendo SIM) e D-20261214-cria-3 (4 códigos aceitos, minúsculos, orgânico com source próprio). Nenhuma demanda nova.
+- aprendi: custo individual de cada conjunto não está no repo público (só a faixa 45% a 54%); sem o privado não separo o melhor dos 3, então o passo é igual. Decisão pelo dia fechado, parcial só alerta. Dia com 0 venda e gasto acima de 70% do teto conta como estouro.
+- pendente: sim do Léo (053/051); Turing pôr custo e vendas por conjunto na leitura de 16/12 09h; AP-4 e LC7 sem confirmação de 5+ vendas.
+
+## Minha ambição (atualizada em 15/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês.
+- **Conquista da semana:** "CPA no alvo": a escala dos Corretores com freio escrito antes do gasto; vale se o custo ficar até 70% do teto os 5 dias.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

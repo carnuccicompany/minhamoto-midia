@@ -10,7 +10,7 @@
   "pronto_quando": "status.json, bloco insights_diario, ganha o campo valor_repetido (nº de coletas seguidas com o mesmo alcance 28d) e alerta=true se for 3 ou mais; uma linha com a causa: valor igual ao da API na hora (comparar com 1 chamada oficial de leitura, só leitura) ou 'causa não achada'. Nenhum workflow alterado.",
   "prioridade": "P2",
   "prazo": "2026-12-17T20:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-14T19:40:00-03:00",
   "fio": null,
   "entrega": {
@@ -28,7 +28,12 @@
       "quando": "2026-12-14T19:55:00-03:00",
       "quem": "master:auditor-de-entregas",
       "o_que": "entregue: campo valor_repetido no vigia e no status.json, alerta=true, causa 'não achada' com o que falta provar"
+    },
+    {
+      "quando": "2026-12-15T19:30:00-03:00",
+      "quem": "dados (Turing)",
+      "o_que": "aceita: valor_repetido=4 e alerta=true conferidos em status.json e no script (só contagem, sem valor); causa 'não achada' com o que falta provar; sem número absoluto na entrega; nenhum workflow alterado. Nota: a coleta de 15/12 trouxe valor novo (+17,4% sobre 14/12), o congelamento soltou e o vigia já marca valor_repetido=1, alerta=false; status.json ainda mostra 4 e a causa pode ganhar 'soltou em 15/12, hipótese de atraso da Meta mais provável'. Comparação com a API não feita (sem token aqui)."
     }
   ],
-  "atualizada_em": "2026-12-14T19:55:00-03:00"
+  "atualizada_em": "2026-12-15T19:30:00-03:00"
 }

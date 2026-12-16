@@ -1,0 +1,26 @@
+{
+ "id": "D-20261215-mkt-2",
+ "de": "mkt",
+ "para": "master",
+ "titulo": "Parecer de promessa do bump \"Kit Pós-Proposta\" (R$ 14,90) dos Corretores",
+ "por_que": "O bump novo da D-20261215-master-3 precisa de check de promessa de terceiro (regra de 24/11: só fecha com o parecer registrado). Jurídico está em reserva, então vai ao Shelby, como nas demandas anteriores.",
+ "pronto_quando": "Parecer (ok ou veto, com a regra citada: CDC arts. 30, 35, 37; Conar art. 27) no fim de agencia/demandas/entregas/D-20261215-master-3.md até 16/12 15h, sobre o texto do item (b): título, corpo, botão e preço, sem \"de/por\" nem contador.",
+ "prioridade": "P2",
+ "prazo": "2026-12-16T15:00:00-03:00",
+ "status": "aberta",
+ "historico": [
+  {
+   "quando": "2026-12-15T18:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou"
+  }
+ ],
+ "copia": [
+  "mkt"
+ ],
+ "cobrancas": 0,
+ "fio": "F-009",
+ "entrega": null,
+ "criada_em": "2026-12-15T18:00:00-03:00",
+ "atualizada_em": "2026-12-15T18:00:00-03:00"
+}

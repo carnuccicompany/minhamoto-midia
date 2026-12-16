@@ -4,21 +4,22 @@
  "para": "mercado:radar-de-concorrentes",
  "copia": [
   "produto",
-  "lojas"
+  "lojas",
+  "master"
  ],
  "titulo": "Conferir os intervalos de óleo e vela da NC 750X no app contra o manual Honda de cada faixa de ano",
  "por_que": "O app planeja óleo a cada 6.000 km e vela a cada 12.000 km em todos os 8 perfis da NC 750X (honda-nc-750x.ts:1937-1939, d736d65b). O manual Honda Brasil NC 750X 2020, p. 47, diz óleo e filtro a cada 12.000 km (ou 1 ano), vela verificar a cada 24.000 e trocar a cada 48.000 km (https://www.honda.com.br/pos-venda/sites/customer_service_motos/files/manuais/MP%20NC750X%20(2020)%20D2203-MAN-1234_WEB_0.pdf). O 3★ iOS de 08/12 reclama que o plano não bate com o manual (D-20261210-lojas-1). Plano errado no catálogo gera 3★ e cancelamento justamente no recurso que o app vende.",
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-produto-2.md com tabela por faixa de ano (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026): óleo, filtro, vela, válvulas e freio em km e meses, com link e página do manual Honda de cada uma; coluna 'o que o app planeja' (honda-nc-750x.ts); e veredito por linha: bate / não bate. Se não achar o PDF oficial de alguma faixa, escrever 'sem fonte' (não inventar). Nada é alterado no app.",
  "prioridade": "P2",
  "prazo": "2026-12-14T12:00:00-03:00",
- "status": "entregue",
+ "status": "devolvida",
  "criada_em": "2026-12-11T18:30:00-03:00",
  "fio": "F-005",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261211-produto-2.md",
   "resumo": "Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
  },
- "cobrancas": 1,
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-12-11T18:30:00-03:00",
@@ -34,8 +35,18 @@
    "quando": "2026-12-15T09:55:00-03:00",
    "quem": "mercado:radar-de-concorrentes",
    "o_que": "entregou: Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
+  },
+  {
+   "quando": "2026-12-15T13:30:00-03:00",
+   "quem": "produto",
+   "o_que": "devolvida: falta (1) coluna de meses (óleo '1 ano' só aparece no texto; filtro de óleo, vela, filtro de ar, válvulas e freio sem meses, ou 'sem meses no manual'), (2) uma linha por faixa pedida na tabela, incluindo 2016, 2022-2025 MT, 2022-2025 DCT e 2026 com 'sem fonte' (hoje estão em lista à parte, e 2015 e 2017-2021 vêm juntas), (3) a conferência visual das células de óleo e vela no PDF 2020 p.47 e 2015 p.36, já que a leitura foi só de texto, ou escrever 'não conferido visualmente' no veredito. Os números e links citados estão com fonte; não perder o que já está certo."
+  },
+  {
+   "quando": "2026-12-15T21:50-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 33 h; cobrado Thomas Shelby"
   }
  ],
- "atualizada_em": "2026-12-15T09:55:00-03:00",
+ "atualizada_em": "2026-12-15T21:50-03:00",
  "bloqueio": null
 }

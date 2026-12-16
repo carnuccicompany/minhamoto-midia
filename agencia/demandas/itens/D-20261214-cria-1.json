@@ -11,11 +11,14 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-cria-1.md com 3 linhas: próximo K<n> livre, K<n> sugerido de F1-1 e de F2-1, cada um com a linha do catálogo que prova que o número não existe. Sem R$ e sem número absoluto. Se não conseguir ler o catálogo: 'sem dado + quem libera'.",
  "prioridade": "P1",
  "prazo": "2026-12-15T20:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-14T19:40:00-03:00",
  "fio": "F-008",
- "entrega": null,
- "cobrancas": 0,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261214-cria-1.md",
+  "resumo": "K<n> sem dado: CATALOGO.md privado fechado; não chuto número. Quem libera: abrir carnucci-dados ou o Cria colar 3 linhas."
+ },
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-14T19:40:00-03:00",
@@ -26,6 +29,18 @@
    "quando": "2026-12-14T22:00:00-03:00",
    "quem": "dados",
    "o_que": "aceita (Turing, r2): entrego 'sem dado + quem libera' em 15/12; não invento K<n> sem ler o CATALOGO.md privado"
+  },
+  {
+   "quando": "2026-12-15T21:41-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-15T22:00-03:00",
+   "quem": "dados",
+   "o_que": "bloqueada (sistema/acesso): catálogo privado fechado; entrega \"sem dado + quem libera\""
   }
- ]
+ ],
+ "atualizada_em": "2026-12-15T22:00-03:00",
+ "bloqueio": "sistema"
 }

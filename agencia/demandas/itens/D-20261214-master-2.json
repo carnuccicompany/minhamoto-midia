@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em entregas/ com: (1) o estado de cada rodada perdida (rodou e não comitou, ou não rodou) com o id do run ou a falta dele; (2) status.json e log.md atualizados com a rodada de agora; (3) se não rodou, a causa em 1 linha. Sem alerta falso ao Léo.",
   "prioridade": "P2",
   "prazo": "2026-12-15T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-14T21:45:00-03:00",
   "fio": "F-006",
   "entrega": {
@@ -28,7 +28,12 @@
       "quando": "2026-12-14T19:55:00-03:00",
       "quem": "master:auditor-de-entregas",
       "o_que": "entregue: estado das 4 rodadas, causa (ACCESS_DENIED da plataforma, raiz não provada), status.json e log.md atualizados; nada re-disparado"
+    },
+    {
+      "quando": "2026-12-15T19:30:00-03:00",
+      "quem": "master (Shelby)",
+      "o_que": "aceita: (1) as 5 rodadas com prova ou falta de prova (13 tarefas, sessão cse_01GzJAJ8akU7frCA2qFQ6C6e, 44 s, ACCESS_DENIED; 3 rodadas 'não provado se disparou' dito sem chute), (2) status.json e log.md têm a linha da auditoria de 14/12 19h50 e as rodadas seguintes do Vigia (14/12 21h45 e 15/12 08h45: plataforma voltou), (3) causa em 1 linha, raiz não provada, sem alerta falso ao Léo. Fio F-006 segue 'reaberto como suspeita' em fios.md: fecha com 2 rodadas seguidas do Vigia com commit (14/12 21h45 e 15/12 08h45 já contam). Pergunta aberta só ao Léo: se as 3 rodadas sem id dispararam. Nota: o historico da entrega marca 19h55, antes da criada_em 21h45; relógio inconsistente, sem efeito no aceite."
     }
   ],
-  "atualizada_em": "2026-12-14T19:55:00-03:00"
+  "atualizada_em": "2026-12-15T19:30:00-03:00"
 }

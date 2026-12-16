@@ -12,7 +12,7 @@
  "pronto_quando": "Radar de 15/12 (seção 'Corretores') ou arquivo em entregas/ com 8 fichas, cada uma com: link da página aberta, data da página (ou 'cópia de <data>'), preço (ou 'não consta'), promessa literal entre aspas, garantia, bumps, nº de avaliações. Fecha com 3 ângulos que ninguém ocupa, em 'indício' e nunca 'vende X'. O que não abrir vai escrito 'não abriu' com o link.",
  "prioridade": "P3",
  "prazo": "2026-12-16T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-10T20:00:00-03:00",
  "fio": "F-009",
  "entrega": {
@@ -40,8 +40,13 @@
    "quando": "2026-12-15T09:55:00-03:00",
    "quem": "mercado:radar-de-concorrentes",
    "o_que": "entregou: 11 fichas lidas (10 novas em 15/12), 6 com preço e garantia de 7 dias; 3 ângulos em indício. Nota de avaliações quase nunca aparece."
+  },
+  {
+   "quando": "2026-12-15T11:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "aceita: 11 fichas (pedia 8) com link, preço ou 'não consta', promessa literal, garantia, bumps e avaliações; 2 páginas que não abriram listadas com o link; 3 ângulos em indício, sem 'vende X'. Datas: só 'cópia de' onde a página mostra; as outras vão 'sem data na página, aberta em 15/12'. Limpeza pedida ao Sun Tzu sem refazer: apagar do arquivo a seção velha 'Fichas 2 a 8 não abriu' e '3 ângulos: não entrego' (10/12), que contradiz a nova. Ângulo 3 ('30 dias') está provado em conhecimento/02-produto.md (garantia de 30 dias, página de 23/11) e a régua manda sem 'reembolso'."
   }
  ],
- "atualizada_em": "2026-12-15T09:55:00-03:00",
+ "atualizada_em": "2026-12-15T11:00:00-03:00",
  "bloqueio": null
 }

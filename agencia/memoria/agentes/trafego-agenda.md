@@ -151,3 +151,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal: 1ª leitura de custo por pagante em % do teto até 20/12 (coorte 06–13/12). Hoje: sem número.
 - Aposta: gatilho de religação (teste→pago >= 80% do benchmark ~32%, hipótese minha) antes de qualquer verba do MinhaMoto.
 - Perguntas pro Léo: MinhaMoto pausado até 20/12; Chrome da UTMify (038); Arquivista grava resumo-pct (048).
+
+## Atualização 15/12/2026
+- Entregues: D-20261215-master-1 (P1, 16/12 12h) e D-20261214-cria-3. Sem demanda nova.
+- Meta pessoal: custo por venda dos 3 vencedores até 70% do teto nos 5 dias (16 a 20/12); leitura final 21/12 09h.
+- Aposta: custo por venda sobe com o passo; freio dispara em algum conjunto antes do dia 5 (hipótese minha).
+- Pergunta pro Léo: aprova a escala e a troca C03 por K-2? (recomendo sim).

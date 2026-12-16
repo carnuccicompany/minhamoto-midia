@@ -126,3 +126,8 @@
 - Devo hoje na Mesa: D-20261210-cria-4 e D-20261207-mercado-3 (vencidas, entregar "sem dado + quem libera"). Cobrar: Hemingway relatório 14/12 (D-20261207-dados-2, cobrança 1).
 - 17/12: dados-2 e -3 de 10/12 (Reels, CTA); 18/12 ted-1 (ler).
 - Esperar: Léo (048 Arquivista, MinhaMoto pausado ou não, bio com código).
+
+## Atualização 2026-12-15
+- Entregue: auditor-de-entregas-2 (congelamento da Meta). Bloqueadas (sistema): cria-1, trafego-1 (privado fechado).
+- Devo: D-20261215-master-2 parcial até 17/12 12h, final 20/12 20h; abrir como bloqueada com pergunta ao Léo se o privado seguir fechado no Conselho de 17/12.
+- Esperar: carnucci-dados aberto (ou ponte 048), Cria com 3 linhas do catálogo, Tráfego com vendas/gasto em múltiplo.

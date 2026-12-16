@@ -10,7 +10,7 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mercado-1.md com 3 ângulos (perder comissão; fechamento inteiro numa folha; papelada sem erro), cada um com: gancho literal de até 10 palavras, a frase da página dos Corretores que o prova (sem promessa nova), se já aparece nos criativos ativos (sim/não e qual) e a parte do lote (G/B/C) onde entra. Sem preço em R$, sem dado de cliente. Marca 'indício', nunca 'vende X'.",
  "prioridade": "P2",
  "prazo": "2026-12-17T18:00:00-03:00",
- "status": "entregue",
+ "status": "devolvida",
  "criada_em": "2026-12-14T21:00:00-03:00",
  "fio": "F-009",
  "entrega": {
@@ -28,7 +28,12 @@
    "quando": "2026-12-14T22:30:00-03:00",
    "quem": "mkt",
    "o_que": "entregue: 3 ângulos com gancho literal, prova na ficha/régua e situação nos criativos; escolhido o ângulo 1 pro G do lote. Greco confere em 24 h"
+  },
+  {
+   "quando": "2026-12-15T11:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "devolvida: faltam 2 itens do pronto_quando. (1) 'frase da página dos Corretores que o prova' vem como 'ficha do produto'/paráfrase; a citação literal está em agencia/estudio/produtos/corretores.md (ex.: linha 62, 'copys leo 2', e a régua do DESIGN-CORRETORES.md linha 73): trazer a frase entre aspas com arquivo e linha, nos 3 ângulos. (2) 'já aparece nos criativos ativos (sim/não e qual)' não foi respondido: 'sim como ideia' e 'não confirmo' não são sim/não. Dizer sim ou não e qual criativo (ex.: AP-4, K3) por ângulo; se só o catálogo privado responde, pedir ao Turing/dados em demanda própria e marcar 'não verificado: depende da demanda X', sem chutar. Mantém o que está bom: escolha do ângulo 1, ganchos de até 10 palavras, parte do lote, sem preço em R$ e 'indício'."
   }
  ],
- "atualizada_em": "2026-12-14T22:30:00-03:00"
+ "atualizada_em": "2026-12-15T11:00:00-03:00"
 }

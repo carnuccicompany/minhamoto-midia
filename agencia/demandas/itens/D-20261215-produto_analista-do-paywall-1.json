@@ -1,0 +1,32 @@
+{
+  "id": "D-20261215-produto_analista-do-paywall-1",
+  "de": "produto:analista-do-paywall",
+  "para": "dados",
+  "copia": [
+    "dados",
+    "produto"
+  ],
+  "titulo": "Linhas de base em % pras propostas P-004 v2 e P-005: renovação desligada por dia do teste e reembolso na 1ª cobrança, iOS e Android",
+  "por_que": "As duas páginas pro Davi (agencia/produto/propostas/P-004-v2 e P-005) estão com 'sem dado' na linha de base. Sem ela o Davi não consegue julgar o 50/50. Meta: mais teste virando pago.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ só com %: (1) % de testes com renovação desligada no D0–D1 e no D2–D7, por coorte diária de 06 a 13/12; (2) % de reembolso/cancelamento nos 2 dias depois da 1ª cobrança (coorte de 05/12 em diante); (3) % pago no D+7. iOS e Android separados; coorte com menos de 30 = 'sem veredito'; sem número absoluto nem R$. Sem acesso ao dado, bloqueia dizendo o quê.",
+  "prioridade": "P2",
+  "prazo": "2026-12-18T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-15T22:00:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-15T22:00:00-03:00",
+      "quem": "produto:analista-do-paywall",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-15T21:55:00-03:00",
+      "quem": "coordenador",
+      "o_que": "redirecionada de dados:analista-de-funil (reserva) para dados (Turing), que absorveu a área"
+    }
+  ],
+  "atualizada_em": "2026-12-15T22:00:00-03:00"
+}

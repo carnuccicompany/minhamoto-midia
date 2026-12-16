@@ -11,17 +11,30 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-3.md até 16/12 18h com: (a) a linha de base de clique → checkout em % (7 dias fechados até 14/12, vinda do Turing) e o que será comparado em 20/12; (b) 1 bump novo com texto e preço proposto, check de promessa do Jurídico (sem 'de/por' sem prova nem contador que reinicia); (c) o pacote da 032 em uma lista do que muda na página, para o Léo aplicar de uma vez. Nada vai ao ar: o Léo aplica.",
  "prioridade": "P2",
  "prazo": "2026-12-16T18:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-15T14:30:00-03:00",
  "fio": "F-009",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261215-master-3.md",
+  "resumo": "Bump novo (Kit Pós-Proposta, R$ 14,90, material já existente) e pacote da 032 em 9 itens prontos; a linha de base de clique → checkout dos 7 dias até 14/12 está sem dado (repositório privado fechado), pedida ao Turing."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-15T14:30:00-03:00",
    "quem": "master",
    "o_que": "criou (plano da semana 14 a 20/12, prioridade 3)"
+  },
+  {
+   "quando": "2026-12-15T18:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "entregue parcial e bloqueada pro líder: (b) bump e (c) pacote prontos; (a) sem dado, pedida ao Turing (D-20261215-mkt-1) e check do bump ao Shelby (D-20261215-mkt-2)"
   }
  ],
- "atualizada_em": "2026-12-15T14:30:00-03:00"
+ "atualizada_em": "2026-12-15T18:00:00-03:00",
+ "bloqueio": {
+  "bloqueio": "lider",
+  "de_quem": "Léo",
+  "pergunta": "Aplicar o pacote da 032 (9 itens, com o bump Kit Pós-Proposta a R$ 14,90) e colar o print da UTMify dos 7 dias de 08/12 a 14/12 (clique → início de checkout) antes de aplicar? Recomendo SIM."
+ }
 }

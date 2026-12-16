@@ -91,3 +91,7 @@
 - Criei D-20261214-mkt-1 (Bezos, chamados "não recebi" com prova de entrega, 17/12 18h) e -mkt-2 (Shelby, fundir 4 demandas da página, 17/12 18h).
 - Eu devo: D-20261211-cria-1 marcada bloqueada (catálogo privado). Conferir entregas no mesmo dia.
 - Cobrar: Turing mkt-2 e cria-4; Shelby/Léo 032 (mkt-1, mkt-3). Black Friday: NÃO. Pix: cancelado.
+
+## Atualização 2026-12-15
+- Iniciativa: "Pacote da 032 + bump Kit Pós-Proposta" (alavanca de ticket). Alvo: clique → início de checkout sobe, compra ÷ início não cai >5% relativo, taxa de bump por pedido sobe; leitura 20/12 só como pista sem linha de base de 7 dias. Depende do Léo (sim/não, rodapé, prints, quem aplica), do Turing (D-20261215-mkt-1) e do Shelby (D-20261215-mkt-2).
+- Eu devo: conferir mkt-1 e mkt-2 no dia da entrega. Cobrar: Turing (linha de base), Shelby/Léo (032). Black Friday: NÃO. Pix: cancelado.

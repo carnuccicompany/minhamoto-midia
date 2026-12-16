@@ -14,13 +14,18 @@
  "criada_em": "2026-12-14T22:30:00-03:00",
  "fio": "F-009",
  "entrega": null,
- "cobrancas": 0,
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-14T22:30:00-03:00",
    "quem": "mkt",
    "o_que": "criou (D-20261214-mercado-1)"
+  },
+  {
+   "quando": "2026-12-15T21:41-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 3 h; cobrado Thomas Shelby"
   }
  ],
- "atualizada_em": "2026-12-14T22:30:00-03:00"
+ "atualizada_em": "2026-12-15T21:41-03:00"
 }

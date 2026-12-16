@@ -173,3 +173,11 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 14/12/2026)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: tirar o Léo de 4 perguntas soltas pra 1 sim/não e conferir tudo no dia.
+
+## 2026-12-15 (Mesa de Demandas)
+- fiz: entreguei D-20261215-dados_relatorio-semanal-1 (antigo preenchido nos 5 itens de fila/troca/plano.json, ids conferidos com estado.json). D-20261215-master-3: bump novo (Kit Pós-Proposta, R$ 14,90, material já existente) e pacote da 032 em 9 itens prontos; linha de base clique → checkout dos 7 dias até 14/12 SEM DADO, deixei bloqueada pro líder (sim/não + print da UTMify). Criei D-20261215-mkt-1 (Turing, linha de base, 16/12 12h) e -mkt-2 (Shelby, parecer do bump, 16/12 15h).
+- aprendi: o plano único de 03/12 deixou 3 complementares (objeções, mensagens, guia de reunião) sem venda: dão um bump sem custo de produção. Conferir se o plano único já os entrega antes de subir. Demanda de troca de perfil usa `antigo` como objeto {ordem,id,link}.
+- pendente: sim/não do Léo (032 + bump); print UTMify 08 a 14/12; parecer do Shelby; conferir mkt-1/mkt-2 no mesmo dia da entrega.
+
+## Minha ambição (atualizada em 15/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: página + bump aplicados antes de 20/12 e linha de base em %, sem inventar número.

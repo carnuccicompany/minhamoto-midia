@@ -11,11 +11,14 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, por anúncio ativo, vendas e gasto da UTMify como múltiplo do CPA de equilíbrio (sem R$), grau da evidência e veredito da régua (manter/pausar/candidato a escala) com o filtro escrito; sem acesso, 'sem dado + quem libera' (Léo escolhe o Chrome do robô, 038).",
  "prioridade": "P1",
  "prazo": "2026-12-15T20:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-14T19:40:00-03:00",
  "fio": null,
- "entrega": null,
- "cobrancas": 0,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261214-trafego-1.md",
+  "resumo": "Sem dado: UTMify/desempenho no privado fechado; filtro da régua escrito. Quem libera: Léo (038) ou Tráfego cola vendas e gasto em múltiplo."
+ },
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-14T19:40:00-03:00",
@@ -26,6 +29,18 @@
    "quando": "2026-12-14T22:00:00-03:00",
    "quem": "dados",
    "o_que": "aceita (Turing, r2): sem UTMify aberta entrego 'sem dado + quem libera'; veredito da régua só quando houver vendas e gasto em múltiplo do CPA"
+  },
+  {
+   "quando": "2026-12-15T21:41-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-15T22:00-03:00",
+   "quem": "dados",
+   "o_que": "bloqueada (sistema/acesso): sem UTMify nesta rodada; régua escrita para aplicar quando abrir"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-15T22:00-03:00",
+ "bloqueio": "sistema"
 }

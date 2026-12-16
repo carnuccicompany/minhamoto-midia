@@ -5,7 +5,8 @@
  "copia": [
   "mercado",
   "produto",
-  "master"
+  "master",
+  "dados"
  ],
  "titulo": "Em que passo do cadastro as pessoas saem: queda por etapa do funil PostHog da 1.0.4, em % (da abertura do app até a tela do plano)",
  "por_que": "Stark listou 17 passos de abertura do app até a 1ª tela com o plano e o paywall depois do tour (D-20261203-mercado-1). A 1.0.4 tem funil PostHog com paywall_visto e compra_concluida (master de 03/12). Sem saber onde a coorte cai, o argumento de facilidade pode estar atacando a etapa errada (login do Android, confirmação por e-mail ou configuração). Mexe em instalação→cadastro→paywall, antes do assinante pago.",
@@ -16,7 +17,7 @@
  "criada_em": "2026-12-07T21:00:00-03:00",
  "fio": null,
  "entrega": null,
- "cobrancas": 1,
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-12-07T21:00:00-03:00",
@@ -32,7 +33,12 @@
    "quando": "2026-12-14T19:24-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-15T21:41-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 27 h; cobrado Alan Turing"
   }
  ],
- "atualizada_em": "2026-12-14T19:24-03:00"
+ "atualizada_em": "2026-12-15T21:41-03:00"
 }

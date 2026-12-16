@@ -11,17 +11,25 @@
  "pronto_quando": "Linha no fim de agencia/demandas/entregas/D-20261210-cria-2.md ou arquivo próprio: os 4 códigos utm_content aceitos ou corrigidos, iOS e Android separados, K<n> como 'a atribuir' até a D-20261214-cria-1.",
  "prioridade": "P2",
  "prazo": "2026-12-16T12:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-14T22:30:00-03:00",
  "fio": "F-008",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261214-cria-3.md",
+  "resumo": "4 códigos cr-f1-1 a cr-f4-1 aceitos, iOS e Android separados, K<n> a atribuir; 2 correções (caixa minúscula, orgânico com source próprio)."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-14T22:30:00-03:00",
    "quem": "cria",
    "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-15T19:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "entregou: 4 códigos cr-f1-1 a cr-f4-1 aceitos, iOS e Android separados, K<n> a atribuir; 2 correções"
   }
  ],
- "atualizada_em": "2026-12-14T22:30:00-03:00"
+ "atualizada_em": "2026-12-15T19:00:00-03:00"
 }

@@ -147,3 +147,18 @@ Setor: Produto · Cargo: Estagiário · Playbook: agencia/diretoria/06-produto.m
 - ranking: 2º no setor · 8º na empresa · pontos: 10 · aceite: 100%
 - parecer (Tony Stark): Semana limpa: duas entregas no prazo, zero devolução, e a prova do aviso que não existe saiu dele. É isso que eu quero toda semana. Recomenda: aumento.
 - pra subir: Faltam 55 XP pro Analista: um extra por semana com arquivo:linha e as entregas no prazo.
+
+## 2026-12-15 (entrega)
+- fiz: entreguei D-20261211-professor-6 (P-005, atrasada: prazo 14/12 12h) e D-20261214-produto-1 (P-004 v2). Ponta lida: `9bcdf16b` (15/12, Android 1.0.8) depois de `git fetch`. Evento `configuracao_concluida` em configurar-fluxo.tsx:760; chave do aviso ainda só grava (jornada.ts:109,118), agora também ligada pelo cartão (pro-producao-checkout.tsx:588). Criei D-20261215-produto_analista-do-paywall-1 (Turing: linhas de base em %).
+- aprendi: o coordenador cancela aviso `mm===1` fora do plano (coordenador.ts:586-593): aviso novo tem que entrar pelo planejador. "Aviso de teste" nos testes do app é a notificação de 1 min, não o do fim do teste. Ponta do branch muda a cada dia: citar commit com data.
+- pendente: sim/não do Davi nas duas páginas; conferência do Stark; RevenueCat (página dos horários) sem permissão de novo; carnucci-dados sem acesso nesta rodada, bases só como "citado".
+
+## Minha ambição (atualizada em 15/12/2026)
+- **Próximo degrau:** Analista (100 XP). Tenho 45 XP; faltam 55.
+- **Conquista:** Proposta lançada: P-005 é só medição (1 chamada no app); é o caminho mais curto.
+- **Item que quero:** Montblanc Meisterstück, quando chegar a Sênior.
+
+## Agenda
+1. P-005 e P-004 v2 na mão do Davi; acompanhar sim/não.
+2. Turing entregar as bases em % (D-20261215-produto_analista-do-paywall-1) e eu preencho nas páginas.
+3. Antes de cada página: `git fetch` e citar commit da ponta do dia; abrir a linha antes de afirmar.

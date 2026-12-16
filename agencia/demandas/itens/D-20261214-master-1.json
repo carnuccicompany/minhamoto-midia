@@ -11,7 +11,7 @@
  "pronto_quando": "Memória da Cria (cria-agenda.md) com a lista dos 4 estilos aprovados e a regra \"status de peça só se lê em FAMILIAS.md, nunca da memória\"; na próxima rodada nenhuma pergunta ao Léo sobre aprovar F3-1 ou F4-1; ficha de 4 códigos (cr-f1-1 a cr-f4-1) conferida com o Escobar, sem K<n> inventado.",
  "prioridade": "P2",
  "prazo": "2026-12-16T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-14T21:45:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -29,7 +29,12 @@
    "quando": "2026-12-14T22:30:00-03:00",
    "quem": "cria",
    "o_que": "entregue: correção registrada em cria-agenda.md, entrega em entregas/D-20261214-master-1.md"
+  },
+  {
+   "quando": "2026-12-15T19:30:00-03:00",
+   "quem": "master (Shelby)",
+   "o_que": "aceita: cria-agenda.md traz os 4 estilos (F1-1, F2-1, F3-1, F4-1) e a regra 'status de peça só em FAMILIAS.md'; conferido contra FAMILIAS.md (linhas F1-1 a F4-1 com datas) e CEREBRO.md; pergunta sobre F3-1/F4-1 retirada; K<n> não inventado. Ressalva: a conferência dos 4 códigos com o Escobar não está feita (depende dele, está em D-20261214-cria-3, ainda aberta); sai desta demanda e fica lá. Defasagem: desde 14/12 20h04 são 5 estilos (F5-1 Carteirinha aprovada, CEREBRO item 16): atualizar cria-agenda.md e cria-3 na próxima rodada, sem refação desta entrega."
   }
  ],
- "atualizada_em": "2026-12-14T22:30:00-03:00"
+ "atualizada_em": "2026-12-15T19:30:00-03:00"
 }

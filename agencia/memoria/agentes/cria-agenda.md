@@ -122,3 +122,7 @@
 - Entregues: D-20261214-master-1 (correção: 4 estilos aprovados F1-1, F2-1, F3-1, F4-1; só R1-8 pendente) e D-20261207-mercado-2 (3 ganchos "escolha a moto sem digitar", só com a frase do código; sem "rápido", "grátis" ou "X dias").
 - **Regra (Shelby, 14/12): status de peça só se lê em `estudio/pecas/ESTILOS-MM-Leo/FAMILIAS.md`, nunca da memória nem da r1 do dia anterior.** Antes de perguntar ao Léo sobre peça, abro FAMILIAS.md e cito a linha. Retirada a pergunta "R1-6 como 3º estilo". Códigos: cr-f1-1-antes-depois, cr-f2-1-acendeu-painel, cr-f3-1-custo-km, cr-f4-1-oficina; K<n> a atribuir (D-20261214-cria-1).
 - Criadas: D-20261214-cria-3 (Escobar, aceite dos 4 códigos, P2 16/12) e -4 (Shelby, sim/não dos ganchos pro Léo, P3 18/12, bloqueada pro líder).
+
+## 2026-12-15 · Rodada de demandas
+- Entregues: D-20261214-mkt-3 e D-20261210-dados-3 (aguardam aceite do Cardone e do Dados; CTA e link da bio precisam do OK do Léo via D-20261214-cria-2).
+- Aguardando: Léo (cria-2, cria-4), Turing (K<n>), aprovação dos ganchos G2/G3.

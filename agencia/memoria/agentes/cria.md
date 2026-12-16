@@ -272,3 +272,9 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - fiz: entreguei D-20261214-master-1 (4 estilos aprovados, regra de status só em FAMILIAS.md) e D-20261207-mercado-2 (3 ganchos "escolha a moto sem digitar", com a frase do código do Stark, passo 10, 1.0.4). Criei D-20261214-cria-3 (Escobar) e -4 (Shelby).
 - aprendi: errei ao carregar "só 2 estilos" e "R1-7 sobe pra aprovação" da memória de ontem; FAMILIAS.md já tinha F3-1 e F4-1. Regra: status de peça só lendo FAMILIAS.md. "Sem digitar" vale só pra escolha da moto; o km é digitado logo depois.
 - pendente: aceite do Escobar nos 4 códigos; K<n> (Turing, cria-1); OK do Léo nos ganchos; R1-8 sem aprovação.
+
+## 2026-12-15 · Rodada de demandas
+- fiz: entreguei D-20261214-mkt-3 (3 ganchos "perder comissão") e D-20261210-dados-3 (CTA único dos Reels, adaptado à grade de 15/12; precisa OK do Léo).
+- aprendi: a grade de Reels mudou em 15/12 (2/dia, 4 quadros); lista antiga por data não vale. Não inventar o que saiu de 11 a 15/12.
+## Minha ambição (15/12)
+- Próximo degrau: braço-direito/diretor pelo XP; conquista: Criativo campeão (1 criativo 7 dias no custo-alvo). Item: Nespresso. Prova: aceite sem devolução nas 2 entregas de hoje.

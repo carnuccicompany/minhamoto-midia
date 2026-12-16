@@ -1,0 +1,41 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>P-005 Medir a ativação no dia 0</title>
+<style>
+:root{--bg:#07070a;--card:#121217;--line:#26262f;--gold:#d8b46a;--txt:#f2efe8;--mut:#9a968c;--az:#5b8cff;--ok:#3ccf7a;--bad:#ff5b5b;--warn:#e0a53a}
+@media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--card:#fff;--line:#d9e0ef;--gold:#8a6a1f;--txt:#0b1b3a;--mut:#5b6784;--az:#1456f0;--ok:#157a45;--bad:#c0392b;--warn:#9a6a00}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 Poppins,Inter,system-ui,sans-serif;padding:16px}
+.w{max-width:860px;margin:0 auto}h1{font-size:21px;margin:8px 0}h2{font-size:15px;color:var(--gold);margin:22px 0 8px;text-transform:uppercase;letter-spacing:.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0;overflow-x:auto}.mut{color:var(--mut);font-size:13px}
+.q{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:10px}.q span{flex:1;min-width:230px}
+button.s,button.nao{font:600 14px inherit;border-radius:999px;padding:9px 18px;border:1px solid var(--line);background:var(--card);color:var(--txt);cursor:pointer;min-height:44px}
+button.on.s{background:var(--ok);color:#06140c;border-color:var(--ok)}button.on.nao{background:var(--bad);color:#fff;border-color:var(--bad)}
+code{font-size:13px;word-break:break-word}a{color:var(--az)}ul{padding-left:20px}.falta{color:var(--warn);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+</style></head><body><div class="w">
+<div class="mut">Proposta P-005 · Steve Jobs · 15/12/2026 · lido em <code>9bcdf16b</code> (<code>origin/fix/codigo-amigo</code>, 15/12, depois de git fetch; 1.0.8) · aguardando o Davi · nada mexe no app</div>
+<h1>Medir se quem configura a moto no dia 0 paga mais</h1>
+<p><strong>Etapa:</strong> compra (teste iniciado) → <strong>configuração concluída no D0</strong> → renovação desligada D0–D1 / D2–D7 → pago no D+7. Hoje o funil não tem o evento do meio (<code>funil.ts:20-60</code>: só <code>compra_concluida</code> e <code>configuracao_passo</code>), então ninguém separa quem configurou de quem não configurou. Sem isso, mexer na tela pós-compra é chute.</p>
+<p class="mut">Por quê agora: 64% dos cancelamentos de teste de 7 dias caem no dia 0–1 (RevenueCat, 19/03/2026, <a href="https://www.revenuecat.com/blog/growth/7-day-trial-subscription-app">link</a>, citado da aula de 11/12, não reaberto por mim hoje). Nas nossas coortes de 06–10/12, ~1/3 estava com renovação desligada antes da cobrança (privado, leitura de 10/12, só %, citado, não aberto nesta rodada).</p>
+
+<h2>O evento</h2>
+<div class="card"><table>
+<tr><th>Nome</th><td><code>configuracao_concluida</code></td></tr>
+<tr><th>Onde dispara</th><td><code>src/components/configurar-fluxo.tsx:760</code>, logo depois de <code>if (r.tipo === "confirmado") concluida.current = true;</code> (gravação confirmada pelo servidor, não só o toque no botão). Só na primeira configuração da moto: <code>primeiraConfiguracao.current</code> (<code>:221</code>). Tipo novo em <code>funil.ts</code> (lista <code>EventoFunil</code>, perto de <code>:44-46</code>).</td></tr>
+<tr><th>Propriedades</th><td><code>primeira</code> (bool), <code>no_onboarding</code> (bool). Nada de nome, placa, e-mail ou texto (<code>funil.ts:limparProps</code> barra). <code>plataforma</code> e <code>versao_app</code> já vão em todo evento (<code>funil.ts:184</code>).</td></tr>
+<tr><th>"D0"</th><td>Sem relógio novo no app: no PostHog, janela de 24 h entre <code>compra_concluida</code> (<code>funil-assinatura.ts:74</code>, já leva <code>com_teste_gratis</code>) e <code>configuracao_concluida</code> da mesma pessoa.</td></tr>
+<tr><th>Renovação desligada</th><td>Não é evento do app (o cancelamento acontece na loja). Leitura no RevenueCat por dia do teste (D0–D1 e D2–D7). O app só guarda <code>renova</code> (<code>direito-pro.ts:17</code>).</td></tr></table></div>
+
+<h2>A régua (coorte diária, iOS e Android separados, só %)</h2>
+<div class="card"><table>
+<tr><th>Medida</th><th>Fonte</th><th>Linha de base</th></tr>
+<tr><td>% dos testes iniciados que concluem a configuração no D0</td><td>PostHog (evento novo)</td><td class="falta">sem dado (o evento não existe)</td></tr>
+<tr><td>% com renovação desligada no D0–D1</td><td>RevenueCat</td><td class="falta">sem dado por dia; só o agregado ~1/3 antes da cobrança (citado)</td></tr>
+<tr><td>% com renovação desligada no D2–D7</td><td>RevenueCat</td><td class="falta">sem dado</td></tr>
+<tr><td>% pago no D+7, e % reembolso na 1ª cobrança</td><td>RevenueCat</td><td>26% teste→pago sobre os já cobrados, coorte 06–13/12 (<code>decisoes.md</code>, 15/12); reembolso: <span class="falta">sem dado</span></td></tr>
+<tr><td>Diferença de % pago no D+7: quem configurou no D0 × quem não</td><td>cruzamento Turing</td><td class="falta">sem dado; só vale com 30+ testes por grupo</td></tr></table>
+<p class="mut">Cuidado: quem configura no D0 já é, em geral, mais interessado. A leitura mostra associação, não causa. Só um 50/50 numa mudança de tela prova causa (próximo passo da ordem da aula: encurtar até o "aha").</p></div>
+
+<h2>Custo</h2>
+<div class="card"><p>Pequeno (estimativa minha; o Davi confirma): 1 chamada <code>registrarFunil</code> em 1 lugar + 1 linha no tipo. Sem tela nova, sem texto novo ao usuário, sem permissão nova. Falha no PostHog nunca afeta o app (<code>funil.ts:208-219</code>). Fora do alcance desta proposta: o PostHog só roda com chave e no app instalado (<code>funil.ts:funilHabilitado</code>).</p>
+<div class="q"><span><strong>Davi: posso preparar o evento <code>configuracao_concluida</code> (uma chamada, sem mudar tela) pra entrar na próxima versão?</strong><br><span class="mut">Recomendo sim: é a medida que falta pra decidir as próximas propostas do teste.</span></span>
+<button class="s" onclick="r(this)">Sim</button><button class="nao" onclick="r(this)">Não</button></div></div>
+<script>function r(b){var q=b.parentNode;[].forEach.call(q.querySelectorAll("button"),function(x){x.classList.remove("on")});b.classList.add("on")}</script></div></body></html>
