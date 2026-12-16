@@ -24,7 +24,7 @@ def back(u, s=1.7): u = min(max(u, 0.), 1.); u -= 1; return 1 + u * u * ((s + 1)
 INI = [0.0, 6.69, 15.08, 27.01, 34.38, 42.27, 49.24]
 SEG = {  # (início no clipe, fim no clipe, velocidade): emendas nas pausas, escondidas pelo punch-in
     1: [(0, 5.85, 1), (6.23, 7.07, 1)],
-    2: [(0, 7.26, 1), (7.61, 7.82, 1), (7.82, 8.80, 1.29), (8.80, 8.96, 1)],
+    2: [(0, 7.26, 1), (7.55, 7.76, 1), (7.76, 8.82, 1.432), (8.82, 9.00, 1)],  # "O que chegar primeiro?": a IA esticou a fala, comprime pro tempo da voz
     3: [(0, 11.93, 1)], 4: [(0, 7.37, 1)], 5: [(0, 7.89, 1)], 6: [(0, 6.97, 1)],
     7: [(0, 5.74, 1), (6.50, 7.07, 1), ("rev", 6.50, 7.07), (6.50, 7.07, 1)],
 }
@@ -101,7 +101,7 @@ def celular(fr, tn):
         f[Y0:Y1, X0:X1] = f[Y0:Y1, X0:X1] * (1 - A) + C * A
     mist(sa, 0., x0 - 6, y0 + 22)
     # brilho azul atrás do celular (luz da tela na parede)
-    mist(np.asarray(sh.resize((round(sh.width * 1.25), round(sh.height * 1.1))), F32) / 255 * .22 * min(e, 1), np.array([40, 110, 255], F32), x0 - round(sh.width * .125), y0 - round(sh.height * .05))
+    # (sem brilho azul: Léo achou que virava um retângulo em volta da tela)
     mist(al * min(e, 1) ** .5, np.asarray(lay.convert("RGB"), F32), x0, y0)
     return np.clip(f + .5, 0, 255).astype(np.uint8)
 
@@ -180,30 +180,19 @@ def legenda(fr, tn):
     for j, p in enumerate(ps):
         prox = ps[j + 1]["a"] if j + 1 < len(ps) else p["b"] + .25
         if p["a"] <= tn < max(prox, p["b"]): ativo = j
-    # pílula limão desliza de palavra em palavra
-    if ativo is not None and sai < 1:
-        p = ps[ativo]; ant = ps[ativo - 1] if ativo > 0 else p; u = eo((tn - p["a"]) / .10)
-        def caixa(q): m = q["m"]; return np.array([q["x"] - 13, q["y"] + m.shape[0] * .14, q["x"] + m.shape[1] + 13, q["y"] + m.shape[0] * .86])
-        c = caixa(ant) + (caixa(p) - caixa(ant)) * u if ant["y"] == p["y"] else caixa(p)
-        esc = .55 + .45 * back((tn - p["a"] + .03) / .16, 2.2)
-        cx, cy = (c[0] + c[2]) / 2, (c[1] + c[3]) / 2; hw, hh = (c[2] - c[0]) / 2 * esc, (c[3] - c[1]) / 2 * esc
-        pil = Image.new("L", (W, H)); ImageDraw.Draw(pil).rounded_rectangle((cx - hw, cy - hh, cx + hw, cy + hh), radius=int(hh * .55), fill=255)
-        A = np.asarray(pil, F32)[..., None] / 255 * (1 - sai) * min(1, (tn - ps[0]["a"] + .05) / .08)
-        f = f * (1 - A * .0)  # (sombra vem do texto)
-        f = f * (1 - A) + np.array(LIMAO, F32) * A
     for j, p in enumerate(ps):
         if tn < p["a"] - .03: continue
-        u = (tn - p["a"] + .03) / .16; sc = .55 + .45 * back(u, 2.2); al = min(1, u * 2.2) * (1 - sai)
+        u = (tn - p["a"] + .03) / .16; sc = (.55 + .45 * back(u, 2.2)) * (1.08 if j == ativo else 1.0); al = min(1, u * 2.2) * (1 - sai)
         if al <= 0: continue
         m = p["m"]
         if abs(sc - 1) > .01:
             mi = Image.fromarray((m * 255).astype(np.uint8)); mi = mi.resize((max(1, round(mi.width * sc)), max(1, round(mi.height * sc))), Image.BICUBIC); m2 = np.asarray(mi, F32) / 255
         else: m2 = m
         x = round(p["x"] + (m.shape[1] - m2.shape[1]) / 2); y = round(p["y"] + (m.shape[0] - m2.shape[0]) * .6 + sai * 18)
-        cor = np.array(NAVY if j == ativo else (CLARO if p["az"] else BRANCO), F32)
+        cor = np.array(CLARO if p["az"] else (LIMAO if j == ativo else BRANCO), F32)
         hh, ww = m2.shape; X0, Y0, X1, Y1 = max(x, 0), max(y, 0), min(x + ww, W), min(y + hh, H)
         A = m2[Y0 - y:Y1 - y, X0 - x:X1 - x, None] * al
-        if j != ativo:  # sombra macia pra ler em qualquer fundo
+        if True:  # sombra macia pra ler em qualquer fundo
             s = Image.fromarray((m2 * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(7)); S = np.asarray(s, F32)[Y0 - y:Y1 - y, X0 - x:X1 - x, None] / 255 * al * .85
             yy = min(Y1 + 4, H) - (Y0 + 4); f[Y0 + 4:Y0 + 4 + yy, X0:X1] *= (1 - S[:yy])
         f[Y0:Y1, X0:X1] = f[Y0:Y1, X0:X1] * (1 - A) + cor * A
@@ -258,10 +247,6 @@ def cta(fr, tn):
         if 0 < sx < 1:
             m = np.asarray(c["l2b"], F32) / 255; xs = np.arange(m.shape[1])[None, :] / m.shape[1]
             band = np.exp(-((xs - (sx * 1.4 - .2)) / .07) ** 2); poe(f, Image.fromarray((m * band * 255).astype(np.uint8)), x0 + c["l2a"].width + 26, y2, .8, (255, 255, 255))
-        tr = es((u - .85) / .35)
-        if tr > 0:
-            bx0 = x0 + c["l2a"].width + 26; bw = c["l2b"].width * tr; yy = y2 + c["l2b"].height * .80
-            pil = Image.new("L", (W, H)); ImageDraw.Draw(pil).rounded_rectangle((bx0, yy, bx0 + bw, yy + 9), 4, fill=255); poe(f, pil, 0, 0, 1, LIMAO)
     # selos (cada um quando a loja é citada), soltos, pé em y 1488
     tA, tP = 53.54 - CTA_T, 54.48 - CTA_T; gap = 22; sw = c["s1"].width + gap + c["s2"].width; sx0 = 540 - sw / 2
     for img, x, t in ((c["s1"], sx0, tA - .1), (c["s2"], sx0 + c["s1"].width + gap, tP - .1)):
