@@ -6,7 +6,14 @@ Status: ideia aprovada pelo Léo; nome do mascote e do quadro em aberto (o promp
 - **16/12 (Léo): visual A, "Balcão da oficina"** ("gostei demais"). Referência: `quadros/mascote/A-1.png`, `A-2.png` e `A-3.png`. ~~B, "Direto na câmera"~~
 - **16/12 (Léo): o mascote tem movimento suave e bem trabalhado, conversando com a câmera, tudo coerente.** Nada de recorte balançando.
 - Na cena do app, um celular só: o da mão dele vira o grande. (Estúdio, a confirmar no piloto)
-- Voz em teste: "Rafael - Carioca Accent", ElevenLabs v4, estabilidade 33%, similaridade 75%. **O Léo ainda não escolheu.** Também testadas: "Lax - Funny, Sarcastic and Smooth" e "Talis - Natural, Relaxed, Real".
+- ~~Voz em teste: "Rafael - Carioca Accent", ElevenLabs v4, estabilidade 33%, similaridade 75%. O Léo ainda não escolheu. Também testadas: "Lax - Funny, Sarcastic and Smooth" e "Talis - Natural, Relaxed, Real".~~ → reprovada em 16/12.
+- **16/12 (Léo): a voz do mascote é voz de PERSONAGEM, de boneco fictício, não de ser humano real.** "Essa voz não tá com cara de voz de mascote. Tá uma voz muito de ser humano." Continua adulto e malandro, sem voz fininha de desenho infantil.
+- 16/12: 5 vozes de personagem criadas no Voice Design v4 do ElevenLabs (inéditas, sem pessoa real) e enviadas pro Léo escolher: 1 Malandro rouco (3.1), 2 Monstrão gente boa (2.3), 3 Debochado elástico (1.1), 4 Malandro limpo (3.2), 5 Debochado acelerado (1.2). Só a escolhida é salva na conta. Descrições usadas:
+  - Tipo 1: "Animated movie mascot voice, a fictional cartoon creature… Raspy, slightly nasal, rubbery and squashed timbre, big exaggerated intonation, mischievous and sarcastic…"
+  - Tipo 2: "Big lovable cartoon monster mascot… Deep, thick, gravelly and growly throaty timbre with a rubbery cartoon bounce, playful teasing…"
+  - Tipo 3: "Cool sly cartoon trickster sidekick… Mid-low scratchy croaky timbre, hoarse and crackly, smug drawl, stretched vowels…"
+  - Todas: "Adult male, native Brazilian Portuguese, Rio street swagger… Perfect studio quality."
+- **Pronúncia do nome do app (16/12):** a voz Rafael engole o "Minha" quando o texto vem "MinhaMoto". Escrever no ElevenLabs `"MINHA Moto"`, entre aspas e com vírgula antes ("Aqui, no "MINHA Moto", eu vejo…"; "E baixa agora, o "MINHA Moto", na App Store…"), e conferir na transcrição se saiu "minha moto". Na tela continua "MinhaMoto".
 - Em aberto: nome do mascote, nome do quadro e bordão.
 - 16/12: 15 roteiros escritos em `quadros/mascote/ROTEIROS.md` (fontes em `quadros/mascote/fontes.md`), **os 15 aprovados pelo Léo em 16/12**. Bordões propostos: 1 “Quem cuida, roda. Quem enrola, empurra.” (recomendado), 2 “Tá dada a letra. Agora acelera.”, 3 “Cuida dela, que ela te leva e te traz.” Bordão ainda sem escolha dele; o piloto (roteiro 1) usa o 1 provisoriamente.
 
