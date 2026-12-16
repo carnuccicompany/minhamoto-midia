@@ -156,7 +156,9 @@
       "nota": 3,
       "avaliacao": "Mais está travando quando vou mudar as manutenção fica carregando infinitamente",
       "resposta": "Obrigado pelo retorno! Sentimos muito que a edição das manutenções fique carregando sem parar. Para investigarmos, escreva para suporte@carnucci.com com a versão do MinhaMoto, o modelo do iPhone e a versão do iOS. — Equipe MinhaMoto",
-      "status": "rascunho"
+      "status": "descartada",
+      "descartada_em": "2026-12-16",
+      "motivo_descarte": "Coleta 16/12 16:15Z: a avaliação já tem resposta publicada na loja (carregamento infinito corrigido); o rascunho ficou obsoleto."
     },
     {
       "loja": "google_play",
@@ -189,7 +191,9 @@
       "nota": 1,
       "avaliacao": "Total o desprezo pelos compradores e usuários!!!! Comprei a versão web e vitalícia anunciada no Instagram. Agora não consigo acessar pela web e o app me cobra. Suporte não responde. Furada.",
       "resposta": "Sentimos muito pelo transtorno! Queremos resolver o seu acesso pela web e a cobrança no app. Escreva para suporte@carnucci.com com o e-mail usado na compra e o comprovante, e nossa equipe analisa o seu caso. — Equipe MinhaMoto",
-      "status": "rascunho"
+      "status": "descartada",
+      "descartada_em": "2026-12-16",
+      "motivo_descarte": "Coleta 16/12 16:15Z: a avaliação virou 5★ (\"Meu problema foi solucionado\") e já tem resposta publicada na loja; o rascunho de 1★ ficou obsoleto."
     }
   ]
 }
