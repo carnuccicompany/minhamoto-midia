@@ -1,6 +1,6 @@
 # Roteiros do quadro do mascote · 15 episódios (16/12/2026)
 
-Status: **aguardando o Léo aprovar a lista.** Nada gravado. Gerado por `motores/mascote/roteiros.py` (mude lá).
+Status: **os 15 aprovados pelo Léo em 16/12/2026.** Gerado por `motores/mascote/roteiros.py` (mude lá).
 
 Todo episódio fecha com o bordão (provisório) **“Quem cuida, roda. Quem enrola, empurra.”** e a fala **“E baixa agora o MinhaMoto, na App Store ou na Play Store!”**, com os selos na tela.
 

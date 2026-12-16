@@ -127,7 +127,7 @@ def seg(ls):
     n=sum(len(x.split()) for _,x in ls)+len(BORDAO.split())+len(CTA.split()); return n, n/2.9
 if __name__=="__main__":
     d,h=sys.argv[1:3]
-    m=["# Roteiros do quadro do mascote · 15 episódios (16/12/2026)","","Status: **aguardando o Léo aprovar a lista.** Nada gravado. Gerado por `motores/mascote/roteiros.py` (mude lá).","",f"Todo episódio fecha com o bordão (provisório) **“{BORDAO}”** e a fala **“{CTA}”**, com os selos na tela.",""]
+    m=["# Roteiros do quadro do mascote · 15 episódios (16/12/2026)","","Status: **os 15 aprovados pelo Léo em 16/12/2026.** Gerado por `motores/mascote/roteiros.py` (mude lá).","",f"Todo episódio fecha com o bordão (provisório) **“{BORDAO}”** e a fala **“{CTA}”**, com os selos na tela.",""]
     f=["# Fontes dos 15 roteiros (checadas em 16/12/2026)","","Telas: `agencia/designer/assets/telas-app/v1.0.2/`. Código: repo do app, branch main (04/12).",""]
     H=[]; last=-1
     for i,(t,nome,tela,ls,fs) in enumerate(E,1):

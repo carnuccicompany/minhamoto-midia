@@ -8,7 +8,7 @@ Status: ideia aprovada pelo Léo; nome do mascote e do quadro em aberto (o promp
 - Na cena do app, um celular só: o da mão dele vira o grande. (Estúdio, a confirmar no piloto)
 - Voz em teste: "Rafael - Carioca Accent", ElevenLabs v4, estabilidade 33%, similaridade 75%. **O Léo ainda não escolheu.** Também testadas: "Lax - Funny, Sarcastic and Smooth" e "Talis - Natural, Relaxed, Real".
 - Em aberto: nome do mascote, nome do quadro e bordão.
-- 16/12: 15 roteiros escritos em `quadros/mascote/ROTEIROS.md` (fontes em `quadros/mascote/fontes.md`), **aguardando o Léo aprovar a lista**. Bordões propostos: 1 “Quem cuida, roda. Quem enrola, empurra.” (recomendado), 2 “Tá dada a letra. Agora acelera.”, 3 “Cuida dela, que ela te leva e te traz.” Piloto sugerido: roteiro 1.
+- 16/12: 15 roteiros escritos em `quadros/mascote/ROTEIROS.md` (fontes em `quadros/mascote/fontes.md`), **os 15 aprovados pelo Léo em 16/12**. Bordões propostos: 1 “Quem cuida, roda. Quem enrola, empurra.” (recomendado), 2 “Tá dada a letra. Agora acelera.”, 3 “Cuida dela, que ela te leva e te traz.” Bordão ainda sem escolha dele; o piloto (roteiro 1) usa o 1 provisoriamente.
 
 ## O que o Léo pediu
 - O mascote que já existe no app (onboarding/quiz e comemoração do Pro) vira apresentador de Reels/TikTok.
