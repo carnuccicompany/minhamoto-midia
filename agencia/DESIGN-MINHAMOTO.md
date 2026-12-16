@@ -314,7 +314,7 @@
 - Depois da última resposta: "Agora conta pra gente: qual é o seu nível?", lista dos níveis e pedido de comentário. ~~"Agora, o seu título"~~
 - A plateia é o que faz parecer programa de TV. ~~Plateia de show em volta do palco~~ · ~~silhuetas escuras de costas no rodapé~~ (Léo: "muito pouco notória"). Tem que ser grande, iluminada, reagir ao jogo e ficar acima de y 1500, fora da faixa que a interface do Reels cobre.
 - Toda a plateia fica entre a câmera e o palco, abaixo da borda da frente, em fileiras em arco, com cada capacete virado para o apresentador. ~~Gente ao lado do tablado olhando para o fundo~~ (Léo: "não tá olhando pro palco")
-- Plateia cheia e discreta: casa lotada (cerca de 20 pessoas), tom escuro azul-marinho, o olho vai primeiro à pergunta. ~~Só 8 pessoas~~ (Léo: "tem muito pouca gente") ~~14 capacetes coloridos e iluminados~~ (Léo: "tá chamando muita atenção")
+- Plateia cheia e discreta: casa lotada com 24 pessoas (Léo, 15/12; ~~17~~), tom escuro azul-marinho, o olho vai primeiro à pergunta. ~~Só 8 pessoas~~ (Léo: "tem muito pouca gente") ~~14 capacetes coloridos e iluminados~~ (Léo: "tá chamando muita atenção")
 - Um só ponto de vista: a câmera está no meio do público, olhando para o palco. Plateia só de costas, no primeiro plano, de capacete. ~~Plateia atrás ou dos lados do palco, de frente para a câmera~~ (Léo: "não tá fazendo o menor sentido")
 - Contagem de 5 segundos (~~3 segundos~~, Léo 15/12), centralizada e integrada ao cenário, sem nenhuma linha cruzando o texto. Forma final em escolha. ~~Círculo com o número solto no canto direito~~ (Léo: "mó aleatório") · ~~Número gigante com contorno de neon por cima da pergunta~~ (Léo: "não gostei")
 

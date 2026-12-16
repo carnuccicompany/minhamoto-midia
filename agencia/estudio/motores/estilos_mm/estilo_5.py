@@ -458,25 +458,26 @@ def luzes(img, t, forca=1.0):
     return ImageChops.screen(img.convert("RGB"), luz).convert("RGBA")
 
 
-# ---------- plateia v7 (Léo, 15/12): a câmera está no meio do público. O palco é largo, com a frente em arco; TODA a plateia fica
-# entre a câmera e o palco (abaixo da borda da frente), em 3 fileiras em arco (17 pessoas, número fechado pelo Léo), e cada pessoa olha para o apresentador:
+# ---------- plateia v8 (Léo, 15/12): a câmera está no meio do público. O palco é largo, com a frente em arco; TODA a plateia fica
+# entre a câmera e o palco (abaixo da borda da frente), em 4 fileiras em arco (24 pessoas, número fechado pelo Léo), e cada pessoa olha para o apresentador:
 # no meio, de costas retas; quem está à esquerda gira para a direita e quem está à direita gira para a esquerda (mais longe = mais giro).
 # O capacete é uma esfera projetada: faixa, viseira, queixeira, orelhas e aba do boné giram juntas. Ninguém cobre o telão nem o
 # apresentador da cintura pra cima (confere_area trava). Unidade: capacete = 104 px na escala 1; origem = centro do capacete.
 #        (y no centro, escala, distância até o apresentador em px, posições a partir do centro)
-FILAS = [(1452, 0.92, 330, (-480, -320, -160, 0, 160, 320, 480)), (1566, 1.22, 470, (-500, -300, -100, 100, 300, 500)), (1730, 1.74, 700, (-450, -150, 150, 450))]      # 7 + 6 + 4 = 17 pessoas
+FILAS = [(1442, 0.76, 310, (-479, -342, -205, -68, 68, 205, 342, 479)), (1526, 0.96, 400, (-416, -277, -138, 0, 138, 277, 416)),
+         (1640, 1.26, 540, (-505, -308, -103, 103, 308, 505)), (1792, 1.74, 740, (-400, 0, 400))]      # 8 + 7 + 6 + 3 = 24: cada fileira nos vãos da outra
 ARCO = 26                                                                                  # quanto as pontas sobem (mesmo arco da frente do palco)
 #        casco, detalhe, modelo (0 liso, 1 orelhinhas, 2 moicano, 3 boné por cima, 4 óculos com tira), estampa (0 faixa, 1 duas listras, 9 liso), jaqueta
 _AZ = [(82, 169, 254), (150, 170, 205), (60, 110, 190), (70, 120, 200), (110, 140, 190), (130, 156, 200), (80, 130, 210), (96, 128, 186)]
-_MOD = {1: 2, 5: 1, 8: 4, 11: 3, 14: 1}                  # só um óculos tem tira limão (apagada)
+_MOD = {1: 2, 6: 1, 10: 4, 13: 3, 16: 1, 19: 2}                  # só um óculos tem tira limão (apagada)
 _CL = ((34, 70, 140), (186, 208, 240), (34, 64, 124))
-GENTE = [(_AZ[(i * 5) % 8], _CL[i % 3], _MOD.get(i, 0), (9 if _MOD.get(i, 0) in (2, 3) else (0, 1, 0, 0, 1)[i % 5]), (0, 1, 3, 5, 0, 3, 5)[i % 7]) for i in range(17)]
+GENTE = [(_AZ[(i * 5) % 8], _CL[i % 3], _MOD.get(i, 0), (9 if _MOD.get(i, 0) in (2, 3) else (0, 1, 0, 0, 1)[i % 5]), (0, 1, 3, 5, 0, 3, 5)[i % 7]) for i in range(24)]
 C_JAQ = [((34, 48, 84), (110, 150, 220)), ((26, 84, 176), (190, 220, 255)), ((74, 88, 118), (206, 218, 238)), ((20, 34, 66), (82, 169, 254)),
          ((120, 136, 168), (30, 48, 88)), ((44, 104, 190), (12, 34, 80)), ((46, 56, 78), (198, 255, 0))]
-FIO = (0.66, 0.56, 0.40)                                             # força do fio de luz por fileira
+FIO = (0.66, 0.60, 0.52, 0.40)                                             # força do fio de luz por fileira
 VEL_POSE = dict(alto=13, festa=8, punho=9)
-SUPER = (1.7, 1.3, 0.8)                                  # superamostragem por fileira: as da frente são desfocadas, não precisam
-ALTURA = (520, 580, 430)                                 # altura útil do sprite por fileira (o resto fica escondido ou fora do quadro)
+SUPER = (1.9, 1.6, 1.2, 0.8)                                  # superamostragem por fileira: as da frente são desfocadas, não precisam
+ALTURA = (480, 650, 500, 430)                                 # altura útil do sprite por fileira (o resto fica escondido ou fora do quadro)
 PX, PY, PLARG, PALT = 170, 190, 340, 440                     # sprite da pessoa em unidades: origem (centro do capacete) e tamanho
 def _cor(c, k): return tuple(int(clamp(v * k, 0, 255)) for v in c)
 
@@ -488,7 +489,7 @@ def plateia_lugares():
             i = len(out); c, c2, mod, est, jq = GENTE[i]; x = CX + dx + float(rng.uniform(-5, 5)) * sc
             out.append(dict(id=i, fi=fi, x=x, y=y - ARCO * (dx / 540) ** 2 + float(rng.uniform(-3, 5)) * sc, sc=sc, c=c, c2=c2, modelo=mod, est=est, jaq=jq, giro=math.degrees(math.atan2(CX - x, dist)),
                             lado=1 if i % 2 else -1, ph=float(rng.uniform(0, 6.28)), vel=float(rng.uniform(0.85, 1.2)), atraso=float(rng.uniform(0, 0.5)), placa=-1))
-    for n, (i, lado) in enumerate(((0, 1), (4, -1), (2, 1), (6, -1), (8, 1), (11, -1))): out[i].update(placa=n, lado=lado)      # 6 plaquinhas (duas de cada letra)
+    for n, (i, lado) in enumerate(((0, 1), (9, -1), (2, 1), (7, -1), (13, 1), (5, -1))): out[i].update(placa=n, lado=lado)      # 6 plaquinhas (duas de cada letra)
     return out
 
 # ---- desenho de uma pessoa de costas ----
@@ -499,7 +500,7 @@ def _proj(v, giro):
     return 52 * x, -55 * (y * math.cos(INCL) - z * math.sin(INCL)), z * math.cos(INCL) + y * math.sin(INCL)
 def _esf(a, e, r=1.0): a, e = math.radians(a), math.radians(e); return r * math.cos(e) * math.sin(a), r * math.sin(e), r * math.cos(e) * math.cos(a)      # azimute 0 = nuca, 180 = rosto
 
-@functools.lru_cache(maxsize=50)
+@functools.lru_cache(maxsize=70)
 def _casco_costas(pid, vira, tom, S):
     """Capacete visto por trás, girado para o apresentador. Camada 200×210 un., centro em (100, 114)."""
     p = plateia_lugares()[pid]; c, c2, modelo, est = p["c"], p["c2"], p["modelo"], p["est"]; ox, oy = 100, 114; g = math.radians(clamp(p["giro"], -58, 58) + 3 * vira); sg = math.sin(g)
@@ -562,7 +563,7 @@ def plaquinha(letra, S, acesa):
     d.text((n * S / 2, n * S / 2), letra, font=fonte(800, int(54 * S)), fill=(NAVY if acesa else AZUL_ESC) + (255,), anchor="mm")
     return lay
 
-@functools.lru_cache(maxsize=80)
+@functools.lru_cache(maxsize=120)
 def _pessoa_sprite(pid, pa, pb, kq, oq, vira, tom, letra, acesa):
     """Pessoa de costas: braços, tronco, capacete. A luz do palco vem de cima e do centro (recorte azul claro)."""
     p = plateia_lugares()[pid]; sc = p["sc"]; S = sc * SUPER[p["fi"]]; PALT = ALTURA[p["fi"]]; k = kq / 5; o = oq / 4; lado = p["lado"]
@@ -591,11 +592,11 @@ def _pessoa_sprite(pid, pa, pb, kq, oq, vira, tom, letra, acesa):
                 for q, L, ab in ds: lin((m[0] + v[0] * q, m[1] + v[1] * q), (m[0] + u[0] * L + v[0] * (q + ab * .4), m[1] + u[1] * L + v[1] * (q + ab * .4)), w_, cor)
                 lin(m, (m[0] + u[0] * 10 - v[0] * 23 * s, m[1] + u[1] * 10 - v[1] * 23 * s), w_, cor)
         lin(m, m, 34, CONT); lin(m, m, 28, (70, 80, 108)); lin((m[0] - v[0] * 7, m[1] - v[1] * 7), (m[0] + v[0] * 7, m[1] + v[1] * 7), 4, (128, 142, 176))
-    pol([(-30, 56), (-56, 66), (-71, 92), (-66, 160), (-66, 400), (66, 400), (66, 160), (71, 92), (56, 66), (30, 56)], j, 5)
+    pol([(-30, 56), (-56, 66), (-71, 92), (-66, 160), (-66, 460), (66, 460), (66, 160), (71, 92), (56, 66), (30, 56)], j, 5)
     e = pid % 4; xo = -20 * sg                                                                 # detalhe das costas: vai pro lado oposto ao do olhar
     if e == 0: pol([(-67, 112), (67, 112), (66, 130), (-66, 130)], j2)
     elif e == 1: pol([(-34 + xo, 100), (xo, 118), (34 + xo, 100), (34 + xo, 114), (xo, 132), (-34 + xo, 114)], j2)
-    elif e == 2: pol([(-7 + xo, 66), (7 + xo, 66), (7 + xo, 400), (-7 + xo, 400)], j2)
+    elif e == 2: pol([(-7 + xo, 66), (7 + xo, 66), (7 + xo, 460), (-7 + xo, 460)], j2)
     cap = _casco_costas(pid, vira, tom, S); lay.alpha_composite(cap, (int((PX - 100) * S), int((PY - 114) * S)))
     fim = (int(PLARG * sc), int(PALT * sc)); R = min(S, sc)                                   # tom e fio de luz na menor resolução, só na área desenhada
     if S > sc: lay = lay.resize(fim, Image.LANCZOS)
@@ -603,7 +604,7 @@ def _pessoa_sprite(pid, pa, pb, kq, oq, vira, tom, letra, acesa):
     arr = np.asarray(lay.crop((x0, y0, x1, y1))).astype(np.float32); A = arr[..., 3] / 255; n = max(2, int(1.7 * R + 0.5)); w = 1 if p["x"] < CX else -1
     cima = A * (1 - np.roll(A, n, axis=0)); cen = A * (1 - np.roll(np.roll(A, -n * w, axis=1), n // 2, axis=0)); rim = np.clip(cima * 0.8 + cen, 0, 1)
     rim = np.asarray(Image.fromarray((rim * 255).astype(np.uint8), "L").filter(ImageFilter.GaussianBlur(0.6 * R)), np.float32)[..., None] * (FIO[p["fi"]] / 255) * (A > 0.5)[..., None]
-    yy = (np.arange(y0, y1, dtype=np.float32) / (440 * R))[:, None, None]; f = (0.98, 0.90, 0.79)[p["fi"]]; rgb = arr[..., :3]
+    yy = (np.arange(y0, y1, dtype=np.float32) / (440 * R))[:, None, None]; f = (0.98, 0.93, 0.87, 0.79)[p["fi"]]; rgb = arr[..., :3]
     lim = (rgb[..., 0] > rgb[..., 2] + 50) & (rgb[..., 1] > rgb[..., 2] + 60)
     L = np.clip((rgb @ np.array([0.30, 0.59, 0.11], np.float32))[..., None] * (f - 0.42 * np.clip((yy - 0.42) / 0.4, 0, 1)) / 255 + 0.1 * (1 - f), 0, 1)
     pen = np.array([7, 19, 46], np.float32) + (L ** 0.85) * np.array([40, 74, 128], np.float32)                              # tudo em azul-marinho
@@ -627,7 +628,7 @@ def _trilha(pid):
         elif (pid * 7 + k * 4) % 9 < 5: ev.append((Q.r0 + 0.05 + at, "punho" if um_braco or (pid + k) % 2 else "festa", "", False, 0.15, True))                    # só alguns braços
         else: ev.append((Q.r0 + 0.05 + at, "senta", "", False, 0.0, False))
         ev.append((Q.r0 + 1.75 + 2.2 * at, "senta", "", False, 0.0, False))
-    ev += [(T.P.lenda + 0.02 + at * 0.7, "punho" if um_braco or p["fi"] == 2 and pid % 2 else ("festa", "alto", "festa", "punho")[pid % 4], "", False, 0.7, True), (T.C.sw + 0.2 + 1.2 * at, "senta", "", False, 0.0, False)]
+    ev += [(T.P.lenda + 0.02 + at * 0.7, "punho" if um_braco or p["fi"] == 3 and pid % 2 else ("festa", "alto", "festa", "punho")[pid % 4], "", False, 0.7, True), (T.C.sw + 0.2 + 1.2 * at, "senta", "", False, 0.0, False)]
     return sorted(ev, key=lambda e: e[0])
 
 def _estado(p, t):
@@ -703,8 +704,8 @@ def _piso_plateia():
     m = np.repeat((np.clip((np.arange(H) - 1400) / 120, 0, 1) * 235)[:, None], W, axis=1).astype(np.uint8); lay = novo((3, 11, 30, 255)); lay.putalpha(Image.fromarray(m, "L"))
     return lay
 
-def plateia_camada(t):
-    lay = _piso_plateia().copy(); PLACAS_ACESAS.clear()
+def plateia_camada(t, piso=True):
+    lay = _piso_plateia().copy() if piso else novo(); PLACAS_ACESAS.clear()
     for fi in range(len(FILAS)):
         gente = [p for p in plateia_lugares() if p["fi"] == fi]; fila = novo()
         for p in gente:
@@ -712,7 +713,7 @@ def plateia_camada(t):
             fila.alpha_composite(*_dentro(_pessoa_sprite(p["id"], **e), int(round(x - PX * sc)), int(round(y - PY * sc)), lay.size))
             if e["letra"] and e["kq"] >= 3:
                 s = p["lado"]; PLACAS_ACESAS.append((x + s * 74 * sc, y - (30 + 64 * e["kq"] / 5) * sc, 34 * sc))
-        lay.alpha_composite(fila.filter(ImageFilter.GaussianBlur((0, 0, 2.2)[fi])) if fi > 1 else fila)          # a fileira da frente fica fora de foco
+        lay.alpha_composite(fila.filter(ImageFilter.GaussianBlur((0, 0, 0, 2.2)[fi])) if fi > 2 else fila)          # a fileira da frente fica fora de foco
     f = luz_plateia(t)
     if abs(f - 1) > 0.01:
         r, g, b, a = lay.split(); lay = Image.merge("RGBA", [c.point(lambda v: int(min(255, v * f))) for c in (r, g, b)] + [a])
@@ -2053,7 +2054,7 @@ def confere_area(passo=10):
         bb = (x0 + b[0], y0 + b[1], x0 + b[2], y0 + b[3])
         if mm.fora_da_area(bb) or bb[2] > 928: pior = (round(t, 2), bb); break
         if not (T.A.t0 <= t < T.A.t_cel_sai + 0.5):                              # plateia nunca na frente do telão nem dele da cintura pra cima
-            pl = plateia_camada(t).getchannel("A").point(lambda v: 255 if v > 40 else 0); cin = int(AP_Y + HIP_Y * AP_ESC)
+            pl = plateia_camada(t, piso=False).getchannel("A").point(lambda v: 255 if v > 40 else 0); cin = int(AP_Y + HIP_Y * AP_ESC)
             if t >= T.C.t_baixa and pl.crop(SELOS_CX).getbbox(): pior = (round(t, 2), "plateia nos selos"); break
             if pl.crop((0, 0, W, int(TEQ[3]))).getbbox(): pior = (round(t, 2), "plateia na frente do telão"); break
             if ImageChops.multiply(pl.crop((int(bb[0]), int(bb[1]), int(bb[2]), cin)), m.crop((b[0], b[1], b[0] + int(bb[2]) - int(bb[0]), b[1] + cin - int(bb[1])))).getbbox(): pior = (round(t, 2), "plateia na frente do apresentador"); break
