@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-15T21:45:00-03:00",
+ "rodada": "2026-12-16T08:50:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha nova. Todas as tarefas MM com SUCCEEDED recente (Bilhete 15/12 08h47, Respostas 13h13, Plano e Relatório semanal 15/12 16h39, Conselho 14/12, placar 15/12 21h17, Posts do horário 21h02). Único FAILED que sobra: Treino (ACCESS_DENIED de 14/12, antes da volta da plataforma), roda de novo 16/12 05h47 sozinho; não re-disparado",
+  "resumo": "sem falha. Todas as tarefas MM com SUCCEEDED na última execução (Treino 16/12 05h51 voltou ok, Moneypenny 07h53, Mesa 15/12 21h40, Respostas 15/12 13h13, Plano e Relatório semanal 15/12, Conselho 14/12, Posts do horário 21h02). Nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -10,19 +10,20 @@
  },
  "publicacao_hoje": {
   "slots": "publicar.yml segue DESLIGADO pelo Léo (11/12): sem slot esperado, não é falha",
-  "proximo": "nenhum automático até o Léo religar/definir o perfil novo"
+  "proximo": "nenhum automático até o Léo religar"
  },
  "dias_de_fila": null,
  "nao_publicados": 26,
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas disparada 1x: P1 abertas (cria-1, trafego-1 venceram 15/12 20h; master-1 vence 16/12 12h) e Mesa não rodou hoje",
-  "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
+  "Mesa de Demandas NÃO disparada: nenhuma P1 aberta/devolvida (cria-1 e trafego-1 bloqueadas por sistema, master-1 entregue aguardando conferência) e a Mesa agendada roda hoje 10h37 (qua)",
+  "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)",
+  "Clone local estava em HEAD solto; voltei pra main"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada por decisão do Léo em 11/12; já avisado antes)",
-  "alcance 28d: recheca na coleta de 15/12 (valor_repetido agora 1, deixou de repetir)"
+  "insights de 16/12 ainda não saiu (normal: coleta ~19h BRT); recheca 21h09"
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-16",
@@ -30,18 +31,16 @@
   "ultimo_arquivo": "dados/insights-2026-12-15.json",
   "erros": [],
   "valor_repetido": 1,
-  "linha": "insights-2026-12-15.json coletado 15/12 19h11 BRT · erros vazio · alcance 28d voltou a variar (valor_repetido 1)"
+  "linha": "insights-2026-12-15.json coletado 15/12 19h11 BRT · erros vazio · arquivo de 16/12 sai ~19h BRT (script acusa falta só por regra das 06h)"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": [
-   "D-20261214-cria-1",
-   "D-20261214-trafego-1",
-   "D-20261215-master-1"
-  ],
+  "P1_aberta": [],
   "P1_bloqueadas_lider": null,
-  "atrasadas_2d+": [],
-  "mesa": "disparada 1x às 21h45 de 15/12"
+  "atrasadas_2d+": [
+   "D-20261130-leo-1 (P2, entregue, aguardando conferência)"
+  ],
+  "mesa": "agendada 16/12 10h37; última execução 15/12 21h40"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
