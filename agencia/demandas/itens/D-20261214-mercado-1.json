@@ -15,7 +15,7 @@
  "fio": "F-009",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261214-mercado-1.md",
-  "resumo": "Escolhido o ângulo 1 (perder comissão), gancho 'Uma dúvida mal respondida pode custar sua comissão.' na parte G. Ângulo 1 já existe como ideia no banco (4, 15, K3), mas não confirmo quais ativos o carregam; ângulo 3 encosta nos concorrentes, o 2 não pode dizer 'numa folha' (125 páginas)."
+  "resumo": "Reentrega: ângulo 1 mantido; citações literais com arquivo e linha nos 3 ângulos; sim (1, 2 em parte) e não verificado (3) nos criativos, com a dependência em D-20261210-cria-4."
  },
  "cobrancas": 0,
  "historico": [
@@ -33,7 +33,17 @@
    "quando": "2026-12-15T11:00:00-03:00",
    "quem": "mercado",
    "o_que": "devolvida: faltam 2 itens do pronto_quando. (1) 'frase da página dos Corretores que o prova' vem como 'ficha do produto'/paráfrase; a citação literal está em agencia/estudio/produtos/corretores.md (ex.: linha 62, 'copys leo 2', e a régua do DESIGN-CORRETORES.md linha 73): trazer a frase entre aspas com arquivo e linha, nos 3 ângulos. (2) 'já aparece nos criativos ativos (sim/não e qual)' não foi respondido: 'sim como ideia' e 'não confirmo' não são sim/não. Dizer sim ou não e qual criativo (ex.: AP-4, K3) por ângulo; se só o catálogo privado responde, pedir ao Turing/dados em demanda própria e marcar 'não verificado: depende da demanda X', sem chutar. Mantém o que está bom: escolha do ângulo 1, ganchos de até 10 palavras, parte do lote, sem preço em R$ e 'indício'."
+  },
+  {
+   "quando": "2026-12-16T09:40:00-03:00",
+   "quem": "mkt",
+   "o_que": "reentregue: citações literais com arquivo e linha (ficha do produto, não a página ao vivo) e sim/não por ângulo; o que depende dos criativos ativos marcado 'não verificado: D-20261210-cria-4'"
+  },
+  {
+   "quando": "2026-12-16T11:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "devolvida (2a, so 2 acertos): citacoes dos 3 angulos conferem (corretores.md l.10, 33, 35, 62; DESIGN-CORRETORES.md l.73). Falta: (1) na tabela 2, linha do angulo 1, 'angulos 4 e 15 ... linhas 55 a 60' esta errado: o angulo 4 esta na linha 48 de corretores.md (55 a 60 sao os angulos 10 a 15); corrigir a linha. (2) O 'SIM (produzido)' do angulo 1 nao se sustenta: os angulos 4 e 15 sao outros ganchos (nao a frase 'perder comissao por duvida mal respondida') e DESIGN-CORRETORES.md l.39 so traz o NOME 'K3 Historinha cliente seguro', nao mostra que K3 usa o angulo 1. Trocar por 'nao verificado: depende de D-20261210-cria-4' (como ja fez nos angulos 2 e 3) e deixar angulos 4/15/K3 apenas como 'ideia proxima, indicio'; ou citar linha literal que ligue K3 ao angulo 1. Resto fica: escolha do angulo 1, ganchos, parte do lote, sem preco, indicio."
   }
  ],
- "atualizada_em": "2026-12-15T11:00:00-03:00"
+ "atualizada_em": "2026-12-16T11:00:00-03:00"
 }

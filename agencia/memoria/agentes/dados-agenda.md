@@ -131,3 +131,8 @@
 - Entregue: auditor-de-entregas-2 (congelamento da Meta). Bloqueadas (sistema): cria-1, trafego-1 (privado fechado).
 - Devo: D-20261215-master-2 parcial até 17/12 12h, final 20/12 20h; abrir como bloqueada com pergunta ao Léo se o privado seguir fechado no Conselho de 17/12.
 - Esperar: carnucci-dados aberto (ou ponte 048), Cria com 3 linhas do catálogo, Tráfego com vendas/gasto em múltiplo.
+
+## Atualização 2026-12-16
+- Entregues como bloqueadas (lider): professor-2 (P1, caixa), cria-4, mercado-3, master-2. Esperar o Léo: 4 números de caixa no privado, print PostHog, print RevenueCat, transcrição das falas.
+- Devo ainda: D-20261215-mkt-1 (P2, 16/12 12h, linha de base Corretores, sem privado = sem dado), D-20261214-mercado-2 (P2, 17/12), D-20261215-produto_analista-do-paywall-1 (18/12), D-20261211-ted-1 (18/12), D-20261210-cria-3 (17/12, em andamento); 17/12 dados-1 e -2 de 10/12.
+- Dia em que o privado abrir: preencher o CSV de caixa, as 4 tabelas "sem dado" e a coorte por plataforma.

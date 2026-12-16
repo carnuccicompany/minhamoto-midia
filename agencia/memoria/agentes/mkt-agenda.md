@@ -95,3 +95,8 @@
 ## Atualização 2026-12-15
 - Iniciativa: "Pacote da 032 + bump Kit Pós-Proposta" (alavanca de ticket). Alvo: clique → início de checkout sobe, compra ÷ início não cai >5% relativo, taxa de bump por pedido sobe; leitura 20/12 só como pista sem linha de base de 7 dias. Depende do Léo (sim/não, rodapé, prints, quem aplica), do Turing (D-20261215-mkt-1) e do Shelby (D-20261215-mkt-2).
 - Eu devo: conferir mkt-1 e mkt-2 no dia da entrega. Cobrar: Turing (linha de base), Shelby/Léo (032). Black Friday: NÃO. Pix: cancelado.
+
+## Atualização 2026-12-16
+- Pacote da 032 = 8 itens, sem bump novo. Bump (Kit ou os 5 complementares) só volta depois da resposta do Léo sobre "Mapa Visual + Materiais Complementares" no checkout e com a tabela "quem já recebe isto?" preenchida; entra no lugar de Carisma ou Perfis, nunca como quinto.
+- Leitura de 20/12: Meta com Meta, 7 dias fechados antes x depois (16% de clique → início de checkout como base); só depende de o Léo informar data de aplicação.
+- Eu devo: conferir em 24h as entregas que chegarem; cobrar via Shelby a resposta do Léo; mercado-1 aguarda Greco.

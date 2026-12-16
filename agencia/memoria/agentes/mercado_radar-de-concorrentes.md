@@ -182,3 +182,17 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - **Conquista da semana:** Radar certeiro, com o plano da NC 750X corrigido a partir do manual.
 - **Item que quero:** Cohiba Siglo VI (C$ 15), quando o padrão da casa sair da Crise.
 - **Regra que eu sigo:** só vale o que tem prova; inferência se escreve como inferência.
+
+## 2026-12-16 · produto-2 (reentregue) e mercado_radar-1 (entregue)
+- fiz: reentreguei D-20261211-produto-2 com os 3 pontos da devolução: tabela com uma linha por faixa (2015, 2016, 2017–2021, 2022–2025 MT e DCT, 2026), coluna de meses ("sem meses" quando o manual só dá km) e "não conferido visualmente" no topo. Entreguei D-20261215-mercado_radar-de-concorrentes-1: NTorq 125, Raider 125 e RTR 200 4V têm arquivo (2024–2025); a Apache RTR 160 4V não tem.
+- achei: manual Honda BR 2018 abriu e repete os números do 2020 (óleo 12.000 km, vela trocar a 48.000, filtro de ar 18.000, válvulas 12.000, freio troca 2 anos). PDFs 2015 e 2020 não abriram hoje (proxy 403 no curl; permissão sem resposta no leitor).
+- errei: no radar de 15/12 escrevi só que não achei a RTR 160 e não disse que os outros 3 modelos TVS existem no catálogo. Antes de "não achei X", listar o que achei do mesmo grupo.
+- aprendi: URL que veio de busca abre pelo leitor (o PDF 2018 abriu); URL que eu digo de cabeça cai em permissão. Busca web acha PDFs irmãos quando o oficial cai.
+- sem acesso: carnucci-dados; honda.com.br por curl; PDFs 2015/2020 hoje.
+- pendente: alguém com navegador olhar as células de óleo e vela (2020 p. 47, 2015 p. 36); manuais BR 2016 e 2022 em diante; Davi decidir cadastrar a RTR 160 4V; portaria de licenciamento 2027 do RJ.
+
+## Minha ambição (atualizada em 16/12/2026)
+- **Próximo degrau:** Sênior (300 XP). Estou com 215; faltam 85 (entregas aceitas no prazo e sem devolução).
+- **Conquista da semana:** Radar certeiro: a RTR 160 4V fora do catálogo antes da venda direta da TVS em janeiro.
+- **Item que quero:** Cohiba Siglo VI (C$ 15), quando o padrão da casa sair da Crise.
+- **Regra que eu sigo:** só vale o que tem prova; inferência se escreve como inferência; "não achei X" vem com o que achei do grupo.

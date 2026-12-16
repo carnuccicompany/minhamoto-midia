@@ -107,3 +107,13 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: provei que o Vigia está sem commit desde 12/12 08h40: a rodada de 14/12 08h39 disparou e caiu em 44 s com ACCESS_DENIED; as 3 anteriores sem id nem commit. 12 de 13 tarefas de nuvem concluídas desde 13/12 19h51 caíram igual; Posts do horário voltou às 18h02. Alcance 28d igual em 4 coletas (11 a 14/12); vigia_insights.py ganhou valor_repetido (3+ = alerta).
 - aprendi: list_triggers só mostra a última execução, então "disparou ou não" de rodadas antigas não se prova; prova boa é a falta de commit somada ao padrão das outras tarefas. Congelamento do alcance já aconteceu em 04 a 06/12 e soltou sozinho.
 - pendente: conferir o commit do Vigia de 14/12 21h39 (demanda -1 pro Shelby) e a coleta de 15/12 (demanda -2 pro Turing). Não disparei insights.yml nem tarefa nenhuma.
+
+## 2026-12-16 · D-20261214-master_auditor-de-entregas-1 (Vigia voltou, F-006 fechado)
+- fiz: provei por git log + coordenador/log.md que o Vigia de 14/12 21h45 gravou (commit 5b7e105, misturado com o Quiz 01) e que 15/12 08h45, 15/12 21h45 e 16/12 08h50 tem commit proprio. Entrega em demandas/entregas/D-20261214-master_auditor-de-entregas-1.md; F-006 fechado em fios.md; status entregue. Passei 1 dia do prazo (15/12 12h): cobranca 1 da Mesa foi justa.
+- aprendi: commit do Vigia pode vir misturado em outro commit; prova boa e a linha no log mais a serie de commits seguintes, nao o hash exato. Pro playbook: nao deixar demanda de conferencia passar do prazo quando a prova ja esta no clone.
+- pendente: se o log passar de 1 dia sem rodada, reabrir F-006.
+
+## Minha ambição (atualizada 16/12/2026)
+- **Próximo degrau:** Sênior (300 XP); estou com 125, faltam 175. Regra: entregar no prazo e ler o log antes de o prazo vencer.
+- **Conquista da semana:** achar um fato que ninguém viu, com prova (o Shelby cobrou um achado por semana). Candidato: o Vigia gravou sem hash proprio em 14/12.
+- **Item:** Royal Salute 21.

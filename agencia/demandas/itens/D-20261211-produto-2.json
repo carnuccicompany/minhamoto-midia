@@ -12,12 +12,12 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-produto-2.md com tabela por faixa de ano (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026): óleo, filtro, vela, válvulas e freio em km e meses, com link e página do manual Honda de cada uma; coluna 'o que o app planeja' (honda-nc-750x.ts); e veredito por linha: bate / não bate. Se não achar o PDF oficial de alguma faixa, escrever 'sem fonte' (não inventar). Nada é alterado no app.",
  "prioridade": "P2",
  "prazo": "2026-12-14T12:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-12-11T18:30:00-03:00",
  "fio": "F-005",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261211-produto-2.md",
-  "resumo": "Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
+  "resumo": "Reentrega: uma linha por faixa (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026) com coluna de km e de meses. Óleo (12.000 x 6.000 km), vela e filtro de ar não batem em 2015 e 2017-2021; válvulas faltam no app; demais faixas sem fonte. Manual 2018 aberto como reforço. Células de óleo e vela NÃO conferidas visualmente (PDFs 2015 e 2020 não abriram hoje)."
  },
  "cobrancas": 2,
  "historico": [
@@ -45,8 +45,18 @@
    "quando": "2026-12-15T21:50-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 2: prazo vencido há 33 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-16T10:55:00-03:00",
+   "quem": "mercado:radar-de-concorrentes",
+   "o_que": "reentregou: tabela com 1 linha por faixa e coluna de meses, 'sem fonte' nas faixas sem manual, manual 2018 como reforço; marcado 'não conferido visualmente' (PDF 2015 e 2020 não abriram hoje)"
+  },
+  {
+   "quando": "2026-12-16T12:00:00-03:00",
+   "quem": "produto",
+   "o_que": "aceita: os 3 pontos da devolução resolvidos (coluna de meses, 1 linha por faixa com 'sem fonte' em 2016, 2022-2025 MT/DCT e 2026, e 'NÃO conferido visualmente' declarado). Links e páginas dos manuais 2015/2020/2018 citados. Ressalva: números do app (honda-nc-750x.ts, commit 70341381; 182 de 703 linhas 'gerado') são internos e não conferi aqui; Turing confere. Células de óleo/vela seguem sem olho humano: não mudar código antes disso."
   }
  ],
- "atualizada_em": "2026-12-15T21:50-03:00",
+ "atualizada_em": "2026-12-16T12:00:00-03:00",
  "bloqueio": null
 }

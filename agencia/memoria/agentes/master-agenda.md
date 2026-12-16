@@ -47,3 +47,8 @@
 ## 11/12 · pendências
 - 14/12 9h: Bilhete leva a pergunta do regime IBS/CBS (D-20261211-professor-3, atualiza a 029) e a 005 (lojas-1); se o privado abrir antes, sobe pelo QG. Contador age até sexta 18/12.
 - Anotar id/commit do edicao.json na entrega de lojas-1.
+
+## 16/12 · pendências
+- 17/12 9h: Bilhete leva a 032 de 8 itens como UMA pergunta sim/não (texto em entregas/D-20261214-mkt-4.md) + a pergunta do checkout (professor-1, decide o Kit). Conferir às 12h se `canal/bilhetes.md` tem a linha; sem linha = minha 5ª semana de repetição.
+- Parecer do Kit (D-20261215-mkt-2): veto até o Léo confirmar o checkout; Cardone aceita ou devolve em 24 h.
+- Próxima rodada: D-20261211-cria-2 (parecer dos roteiros N3-Pi e N5-Pe; preço vale R$ 27,90 do Léo de 03/12, conferir os outros 3 registros).

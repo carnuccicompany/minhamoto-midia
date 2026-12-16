@@ -5,10 +5,13 @@
   "dados",
   "mkt"
  ],
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-10T23:30:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261210-cria-4.md",
+  "resumo": "Tabela com AP-4, DD7, LC9 e K4: fala e 'no ar' em 'sem dado + quem libera' (transcrições do Dia 2 e CRIATIVOS.md fora do alcance). K4 consta 'sem texto de gancho' no repo."
+ },
  "cobrancas": 2,
  "historico": [
   {
@@ -25,6 +28,11 @@
    "quando": "2026-12-15T16:45-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 2: prazo vencido há 28 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-16T12:40:00-03:00",
+   "quem": "dados (Turing)",
+   "o_que": "entregue como parcial e bloqueada (lider): sem dado + quem libera; não inventei fala"
   }
  ],
  "id": "D-20261210-cria-4",
@@ -34,5 +42,7 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-cria-4.md com uma linha por criativo: nome, primeira frase (só texto), no ar sim/não e o índice do grupo em % (sem R$ nem número absoluto). Sem dado: escrever 'sem dado + quem libera'.",
  "prioridade": "P3",
  "prazo": "2026-12-14T12:00:00-03:00",
- "atualizada_em": "2026-12-15T16:45-03:00"
+ "atualizada_em": "2026-12-16T12:40:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Léo ou Davi, vocês mandam a transcrição das falas de AP-4, DD7 e LC9 e a lista do que está no ar (ou abrem o carnucci-dados nesta sessão)? Recomendação: sim, pra fechar a checagem gancho x página."
 }

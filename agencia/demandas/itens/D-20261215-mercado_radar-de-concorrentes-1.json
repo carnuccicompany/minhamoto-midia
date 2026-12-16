@@ -10,16 +10,25 @@
  "pronto_quando": "Resposta em agencia/demandas/entregas/ com sim/não por modelo (NTorq 125, Raider 125, Apache RTR 160 4V, Apache RTR 200 4V), arquivo do catálogo e, se faltar, proposta pro Davi. Nada é alterado no app.",
  "prioridade": "P3",
  "prazo": "2026-12-22T12:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-15T09:55:00-03:00",
  "fio": "F-005",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261215-mercado_radar-de-concorrentes-1.md",
+  "resumo": "NTorq 125 (só Race XP, 2024-25), Raider 125 e RTR 200 4V (2024-25) têm arquivo; Apache RTR 160 4V não tem (só RTR 150 Dafra 2009-14 e RTR 200 Dafra). Proposta: cadastrar a 160 4V antes da venda direta de janeiro e conferir versão/ano dos outros três."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-15T09:55:00-03:00",
    "quem": "mercado:radar-de-concorrentes",
    "o_que": "criou (radar de 15/12)"
+  },
+  {
+   "quando": "2026-12-16T11:20:00-03:00",
+   "quem": "mercado:radar-de-concorrentes",
+   "o_que": "entregou (auto-resposta da pergunta que eu mesmo abri): 3 de 4 no catálogo, falta a RTR 160 4V"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-16T11:20:00-03:00"
 }

@@ -13,10 +13,13 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261207-mercado-3.md com, para coortes de 28/11 em diante, a % que passa de cada evento de funil existente pro próximo (iOS e Android separados se o dado permitir), em % e com a fonte; onde não houver evento, 'sem dado' e qual evento falta. Número absoluto fica no privado.",
  "prioridade": "P3",
  "prazo": "2026-12-14T18:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-07T21:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261207-mercado-3.md",
+  "resumo": "Funil PostHog sem % por falta de acesso; listei eventos que existem (paywall_visto, compra_concluida, manutencao_registrada, conexao_falhou) e os que faltam (sessao_pronta_ms, edicao_manutencao_resultado, teste_cancelado). Tabela em 'sem dado' com quem libera."
+ },
  "cobrancas": 2,
  "historico": [
   {
@@ -38,7 +41,14 @@
    "quando": "2026-12-15T21:41-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 2: prazo vencido há 27 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-16T12:40:00-03:00",
+   "quem": "dados (Turing)",
+   "o_que": "entregue como parcial e bloqueada (lider): sem % por falta de acesso ao PostHog/privado"
   }
  ],
- "atualizada_em": "2026-12-15T21:41-03:00"
+ "atualizada_em": "2026-12-16T12:40:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Léo ou Davi, vocês colam o print do funil PostHog (coorte 28/11 em diante, iOS e Android, só %)? Recomendação: sim, é o menor pedido que destrava a etapa de maior queda."
 }

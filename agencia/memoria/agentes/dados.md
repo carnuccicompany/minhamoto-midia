@@ -294,3 +294,11 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - pendente: D-20261215-master-2 (coorte %, parcial 17/12 12h; sem privado = bloqueada com pergunta ao Léo; não coube, limite de 3). Cobradas 1x pela Mesa: cria-1 e trafego-1.
 ## Minha ambição (atualizada em 15/12/2026)
 - **Próximo degrau:** Conselheiro. **Conquista:** Previu o gargalo (coorte 06 a 13/12 já no gatilho de 26%, falta a leitura por plataforma). **Item:** Omega Speedmaster.
+
+## 2026-12-16 · rodada
+- fiz: 4 demandas, todas parciais e bloqueadas (lider, sim/não): D-20261216-professor-2 (modelo do CSV de caixa, mensagem ao Léo com 4 perguntas, trava de caixa da 053, linha pública "sem dado"), D-20261210-cria-4, D-20261207-mercado-3 e D-20261215-master-2 (sem dado + quem libera). Nenhum número inventado.
+- aprendi: a aula de 16/12 resolve o método de caixa, mas Apple 28/01 x 04/02/2027 segue sem conferir (Apple e RevenueCat não abriram, rede sem aprovação). Cria-4 e mercado-3 venceram 2 cobranças: declarar o bloqueio no dia 1 teria evitado.
+- erro a evitar: deixar demanda vencer esperando o privado; entregar "sem dado + quem libera" no prazo.
+- pendente: respostas do Léo (4 perguntas de caixa; print PostHog; print RevenueCat); 17/12 dados-1 e -2 (Reels, CTA); ted-1 (18/12); mercado-2, mkt-1, produto_analista-do-paywall-1, cria-3 não coubem no limite de 4.
+## Minha ambição (atualizada em 16/12/2026)
+- **Próximo degrau:** Conselheiro. **Conquista:** Previu o gargalo (trava de caixa da 053 antes de a verba dobrar). **Item:** Omega Speedmaster.

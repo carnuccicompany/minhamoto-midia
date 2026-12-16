@@ -1,26 +1,44 @@
 {
- "id": "D-20261215-mkt-2",
- "de": "mkt",
- "para": "master",
- "titulo": "Parecer de promessa do bump \"Kit Pós-Proposta\" (R$ 14,90) dos Corretores",
- "por_que": "O bump novo da D-20261215-master-3 precisa de check de promessa de terceiro (regra de 24/11: só fecha com o parecer registrado). Jurídico está em reserva, então vai ao Shelby, como nas demandas anteriores.",
- "pronto_quando": "Parecer (ok ou veto, com a regra citada: CDC arts. 30, 35, 37; Conar art. 27) no fim de agencia/demandas/entregas/D-20261215-master-3.md até 16/12 15h, sobre o texto do item (b): título, corpo, botão e preço, sem \"de/por\" nem contador.",
- "prioridade": "P2",
- "prazo": "2026-12-16T15:00:00-03:00",
- "status": "aberta",
- "historico": [
-  {
-   "quando": "2026-12-15T18:00:00-03:00",
-   "quem": "mkt",
-   "o_que": "criou"
-  }
- ],
- "copia": [
-  "mkt"
- ],
- "cobrancas": 0,
- "fio": "F-009",
- "entrega": null,
- "criada_em": "2026-12-15T18:00:00-03:00",
- "atualizada_em": "2026-12-15T18:00:00-03:00"
+  "id": "D-20261215-mkt-2",
+  "de": "mkt",
+  "para": "master",
+  "titulo": "Parecer de promessa do bump \"Kit Pós-Proposta\" (R$ 14,90) dos Corretores",
+  "por_que": "O bump novo da D-20261215-master-3 precisa de check de promessa de terceiro (regra de 24/11: só fecha com o parecer registrado). Jurídico está em reserva, então vai ao Shelby, como nas demandas anteriores.",
+  "pronto_quando": "Parecer (ok ou veto, com a regra citada: CDC arts. 30, 35, 37; Conar art. 27) no fim de agencia/demandas/entregas/D-20261215-master-3.md até 16/12 15h, sobre o texto do item (b): título, corpo, botão e preço, sem \"de/por\" nem contador.",
+  "prioridade": "P2",
+  "prazo": "2026-12-16T15:00:00-03:00",
+  "status": "aceita",
+  "historico": [
+    {
+      "quando": "2026-12-15T18:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-16T09:35:00-03:00",
+      "quem": "mkt",
+      "o_que": "cancelada: o bump Kit Pós-Proposta saiu do pacote (D-20261216-professor-1); parecer fica pra quando a pergunta do checkout for respondida e o bump voltar com a tabela 'quem já recebe isto?'"
+    },
+    {
+      "quando": "2026-12-16T10:55:00-03:00",
+      "quem": "master",
+      "o_que": "entregou: parecer de promessa (veto condicional ao bump; texto com 3 ajustes)"
+    },
+    {
+      "quando": "2026-12-16T12:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita: parecer entregue no prazo com regra citada (CDC 30, 31, 35, 37; Conar 27) e texto do item (b) avaliado parte a parte. O cancelamento anterior foi indevido (a entrega já existia); o veto e os 3 ajustes seguem valendo pra quando o bump voltar, então o parecer é útil, não obsoleto. Ressalva registrada: textos oficiais não reabertos hoje (proxy), referências vêm de pareceres anteriores."
+    }
+  ],
+  "copia": [
+    "mkt"
+  ],
+  "cobrancas": 0,
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261215-mkt-2.md",
+    "resumo": "VETO ao Kit Pós-Proposta como oferta hoje: o comprador de \"Mapa Visual + Materiais Complementares\" já recebe os 3 PDFs (omissão de dado essencial, CDC art. 37 §1º e §3º, arts. 30 e 35). Texto liberável com 3 ajustes (tirar \"mais comuns\", \"3 PDFs, 32 páginas\", preço junto do botão). Parecer também no fim de D-20261215-master-3.md."
+  },
+  "criada_em": "2026-12-15T18:00:00-03:00",
+  "atualizada_em": "2026-12-16T12:00:00-03:00"
 }

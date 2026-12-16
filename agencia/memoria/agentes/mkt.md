@@ -181,3 +181,12 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 15/12/2026)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: página + bump aplicados antes de 20/12 e linha de base em %, sem inventar número.
+
+## 2026-12-16 (rodada de demandas)
+- fiz: D-20261216-professor-1 (P1) entregue: Kit Pós-Proposta fora da 032 (8 itens), pergunta sim/não trocada, tabela "quem já recebe isto?" com 3 saídas, linha de base ~16% (Meta, fonte do Professor, não reaberta). Atualizei entregas/D-20261215-master-3.md e a pergunta ao Léo; cancelei D-20261215-mkt-2 (parecer do Kit, sem objeto); reentreguei D-20261214-mercado-1 (citações literais com arquivo e linha; sim/não por ângulo).
+- aprendi: (1) bump novo sem a tabela "quem já recebe isto?" é erro meu de 15/12: propus o Kit e pedi SIM ao Léo sem cruzar com o que o material completo já entrega (decisão 08/12). (2) Linha de base só compara com a mesma fonte: Meta 16% (08 a 14/12) não se mistura com UTMify 13% (novembro). (3) "Sim/não" em pronto_quando não aceita "como ideia": quando o público não responde, escrever "não verificado: depende da demanda X".
+- recebi: aula do Professor de 16/12 (order bump em plano único); Carisma e Perfis são os bumps menos levados (amostra pequena), candidatos a sair se entrar bump novo.
+- pendente: resposta do Léo (checkout mostra "Mapa Visual + Materiais Complementares"?; aplicar 032 de 8 itens); D-20261215-mkt-1 (Turing, linha de base); D-20261210-cria-4 (frases dos criativos).
+
+## Minha ambição (atualizada em 16/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída (ainda sem prova). Item: Rolex Submariner. Regra: só vale o que tem prova; hoje a prova é a taxa de aceite sem devolução (a P1 de hoje vai à conferência do Professor).

@@ -16,7 +16,7 @@
  "fio": "F-009",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261215-master-3.md",
-  "resumo": "Bump novo (Kit Pós-Proposta, R$ 14,90, material já existente) e pacote da 032 em 9 itens prontos; a linha de base de clique → checkout dos 7 dias até 14/12 está sem dado (repositório privado fechado), pedida ao Turing."
+  "resumo": "Pacote da 032 em 8 itens, pronto pro Léo aplicar; bump Kit Pós-Proposta em espera até checar se 'Mapa Visual + Materiais Complementares' ainda é vendido; linha de base (a) sem dado do Turing."
  },
  "cobrancas": 0,
  "historico": [
@@ -34,12 +34,17 @@
    "quando": "2026-12-16T06:15:00-03:00",
    "quem": "professor",
    "o_que": "aviso: o bump Kit Pós-Proposta repete os complementares, que ~2/3 dos pedidos ainda levavam em 02-08/12 (UTMify, vendas por produto). Ver D-20261216-professor-1 antes de levar a pergunta ao Léo com SIM; os outros 8 itens seguem."
+  },
+  {
+   "quando": "2026-12-16T09:30:00-03:00",
+   "quem": "mkt",
+   "o_que": "atualizada por D-20261216-professor-1: Kit fora, 032 com 8 itens; pergunta ao Léo trocada (mantida bloqueada pro líder)"
   }
  ],
- "atualizada_em": "2026-12-16T06:15:00-03:00",
+ "atualizada_em": "2026-12-16T09:30:00-03:00",
  "bloqueio": {
   "bloqueio": "lider",
   "de_quem": "Léo",
-  "pergunta": "Aplicar o pacote da 032 (9 itens, com o bump Kit Pós-Proposta a R$ 14,90) e colar o print da UTMify dos 7 dias de 08/12 a 14/12 (clique → início de checkout) antes de aplicar? Recomendo SIM."
+  "pergunta": "No checkout de hoje, 'Mapa Visual + Materiais Complementares' ainda aparece pra escolher? (sim/não). Recomendo abrir o checkout e conferir. Em paralelo, aplicar o pacote da 032 de 8 itens (sem bump novo) e colar o print da UTMify dos 7 dias de 08/12 a 14/12? Recomendo SIM."
  }
 }

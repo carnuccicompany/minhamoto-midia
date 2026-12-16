@@ -11,17 +11,27 @@
  "pronto_quando": "(1) carnucci-dados/metas/CAIXA-13-SEMANAS.csv com as colunas da aula §7, cenários base e ruim, MinhaMoto só com o confirmado e Apple em 04/02 no ruim; se a sessão não grava no privado, modelo vazio e instruções em entregas/D-20261216-professor-2.md, sem valor; (2) uma mensagem pronta ao Léo com 4 perguntas (saldo de hoje, piso, contas com data, prazo de liberação do Mercado Pago), resposta só no privado; (3) no público, uma linha: 'folga positiva nas próximas 4 semanas no cenário ruim: sim/não/sem dado; semana mais apertada: dd/mm'. Ninguém move dinheiro.",
  "prioridade": "P1",
  "prazo": "2026-12-17T12:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-16T06:15:00-03:00",
  "fio": "F-009",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261216-professor-2.md",
+  "resumo": "Modelo vazio do CAIXA-13-SEMANAS.csv (base e ruim, Apple 28/01 e 04/02), mensagem pronta ao Léo com 4 perguntas e trava de caixa da 053 em 3 condições. Linha pública: folga e semana mais apertada = sem dado (privado fechado; sem saldo, sem R$)."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-16T06:15:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 16/12)"
+  },
+  {
+   "quando": "2026-12-16T12:40:00-03:00",
+   "quem": "dados (Turing)",
+   "o_que": "entregue como parcial e bloqueada (lider): modelo, mensagem e trava prontos; valores dependem dos 4 números do Léo no privado"
   }
  ],
- "atualizada_em": "2026-12-16T06:15:00-03:00"
+ "atualizada_em": "2026-12-16T12:40:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Léo, você responde no carnucci-dados (não no chat público) o saldo de hoje, o piso, as contas com data e o prazo de liberação do Mercado Pago, pra eu fechar a previsão de 13 semanas antes de dobrar a verba da 053? Recomendação: sim, hoje."
 }

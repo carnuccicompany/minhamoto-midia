@@ -10,7 +10,7 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: valor_repetido de scripts/vigia_insights.py depois da coleta de 15/12 (mudou ou virou 5) e, se virou 5, 1 leitura de ig_alcance_28d pela API em modo só leitura (ou 'sem acesso + quem libera') comparada ao arquivo. Fecha com 'congelamento da Meta' ou 'dado real' e a prova. Sem R$, sem valor absoluto de métrica no repositório público; nenhum workflow alterado.",
  "prioridade": "P2",
  "prazo": "2026-12-16T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-14T19:55:00-03:00",
  "fio": null,
  "entrega": {
@@ -28,7 +28,12 @@
    "quando": "2026-12-15T22:00-03:00",
    "quem": "dados",
    "o_que": "entregue: congelamento da Meta (valor_repetido 1; +17,4%)"
+  },
+  {
+   "quando": "2026-12-16T09:00:00-03:00",
+   "quem": "master:auditor-de-entregas",
+   "o_que": "aceita: valor_repetido 1 pos-coleta 15/12 (conferido nos insights 14 e 15/12, +17,4% confere), nao virou 5 entao API nao era exigida, fecha com congelamento da Meta e prova, sem R$/absoluto, nenhum workflow alterado"
   }
  ],
- "atualizada_em": "2026-12-15T22:00-03:00"
+ "atualizada_em": "2026-12-16T09:00:00-03:00"
 }

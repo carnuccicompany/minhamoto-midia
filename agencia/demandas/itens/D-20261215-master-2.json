@@ -12,17 +12,27 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-2.md, parcial até 17/12 12h e final até 20/12 20h: teste → pago em % por dia de coorte, por plataforma e total, sempre 'x de n' (nunca % sem n), o que ainda está marcado para converter e o que desligou a renovação, e a leitura do gatilho 043 (26%) em uma linha: passou, no limite ou não. Fonte: produto/caixa_minhamoto.json e RevenueCat (carnucci-dados). Sem acesso ao privado, não escrever 'sem dado': abrir D-20261215-master-2 como bloqueada com a pergunta pronta ao Léo.",
  "prioridade": "P2",
  "prazo": "2026-12-17T12:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-15T14:30:00-03:00",
  "fio": "F-001",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261215-master-2.md",
+  "resumo": "Régua em % por plataforma e por dia: sem dado (RevenueCat e privado fechados). Registrado só o que o público já tem: 26% teste→pago da coorte 06 a 13/12 e 72% dos testes vindos de 2 dias de anúncio (decisoes.md 15/12)."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-15T14:30:00-03:00",
    "quem": "master",
    "o_que": "criou (plano da semana 14 a 20/12, prioridade 2)"
+  },
+  {
+   "quando": "2026-12-16T12:40:00-03:00",
+   "quem": "dados (Turing)",
+   "o_que": "entregue como parcial e bloqueada (lider): sem acesso ao RevenueCat"
   }
  ],
- "atualizada_em": "2026-12-15T14:30:00-03:00"
+ "atualizada_em": "2026-12-16T12:40:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Léo, você cola o print do RevenueCat (trials por data de início, por loja, 06 a 13/12) pra eu fechar a régua em 'x de n' antes de 20/12? Recomendação: sim."
 }

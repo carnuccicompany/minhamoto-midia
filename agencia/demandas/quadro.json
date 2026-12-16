@@ -1,224 +1,13 @@
 {
- "atualizado": "2026-12-15T21:50-03:00",
+ "atualizado": "2026-12-16T10:50-03:00",
  "resumo": {
-  "abertas": 23,
-  "atrasadas": 5,
-  "entregues": 9,
-  "aceitas": 162,
-  "bloqueadas_lider": 34
+  "abertas": 16,
+  "atrasadas": 0,
+  "entregues": 10,
+  "aceitas": 167,
+  "bloqueadas_lider": 38
  },
  "demandas": [
-  {
-   "id": "D-20261211-produto-2",
-   "de": "produto",
-   "para": "mercado:radar-de-concorrentes",
-   "copia": [
-    "produto",
-    "lojas",
-    "master"
-   ],
-   "titulo": "Conferir os intervalos de óleo e vela da NC 750X no app contra o manual Honda de cada faixa de ano",
-   "por_que": "O app planeja óleo a cada 6.000 km e vela a cada 12.000 km em todos os 8 perfis da NC 750X (honda-nc-750x.ts:1937-1939, d736d65b). O manual Honda Brasil NC 750X 2020, p. 47, diz óleo e filtro a cada 12.000 km (ou 1 ano), vela verificar a cada 24.000 e trocar a cada 48.000 km (https://www.honda.com.br/pos-venda/sites/customer_service_motos/files/manuais/MP%20NC750X%20(2020)%20D2203-MAN-1234_WEB_0.pdf). O 3★ iOS de 08/12 reclama que o plano não bate com o manual (D-20261210-lojas-1). Plano errado no catálogo gera 3★ e cancelamento justamente no recurso que o app vende.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-produto-2.md com tabela por faixa de ano (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026): óleo, filtro, vela, válvulas e freio em km e meses, com link e página do manual Honda de cada uma; coluna 'o que o app planeja' (honda-nc-750x.ts); e veredito por linha: bate / não bate. Se não achar o PDF oficial de alguma faixa, escrever 'sem fonte' (não inventar). Nada é alterado no app.",
-   "prioridade": "P2",
-   "prazo": "2026-12-14T12:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-11T18:30:00-03:00",
-   "fio": "F-005",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261211-produto-2.md",
-    "resumo": "Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
-   },
-   "cobrancas": 2,
-   "historico": [
-    {
-     "quando": "2026-12-11T18:30:00-03:00",
-     "quem": "produto",
-     "o_que": "criou (entrega lojas-1 de 11/12)"
-    },
-    {
-     "quando": "2026-12-14T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Sun Tzu"
-    },
-    {
-     "quando": "2026-12-15T09:55:00-03:00",
-     "quem": "mercado:radar-de-concorrentes",
-     "o_que": "entregou: Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
-    },
-    {
-     "quando": "2026-12-15T13:30:00-03:00",
-     "quem": "produto",
-     "o_que": "devolvida: falta (1) coluna de meses (óleo '1 ano' só aparece no texto; filtro de óleo, vela, filtro de ar, válvulas e freio sem meses, ou 'sem meses no manual'), (2) uma linha por faixa pedida na tabela, incluindo 2016, 2022-2025 MT, 2022-2025 DCT e 2026 com 'sem fonte' (hoje estão em lista à parte, e 2015 e 2017-2021 vêm juntas), (3) a conferência visual das células de óleo e vela no PDF 2020 p.47 e 2015 p.36, já que a leitura foi só de texto, ou escrever 'não conferido visualmente' no veredito. Os números e links citados estão com fonte; não perder o que já está certo."
-    },
-    {
-     "quando": "2026-12-15T21:50-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 2: prazo vencido há 33 h; cobrado Thomas Shelby"
-    }
-   ],
-   "atualizada_em": "2026-12-15T21:50-03:00",
-   "bloqueio": null,
-   "_atrasada": true,
-   "_de_nome": "Tony Stark",
-   "_para_nome": "Sun Tzu"
-  },
-  {
-   "id": "D-20261214-master_auditor-de-entregas-1",
-   "de": "master:auditor-de-entregas",
-   "para": "master",
-   "copia": [
-    "dados"
-   ],
-   "titulo": "Conferir se o Vigia de 14/12 21h39 comitou; se falhar de novo, reabrir o F-006 com pergunta sim/não pro Léo",
-   "por_que": "O Vigia está sem commit desde 12/12 08h40 (4 rodadas) por ACCESS_DENIED da plataforma (agencia/demandas/entregas/D-20261214-master-2.md). Sem o Vigia ninguém checa fila, slot e P1 parada, e a Mesa só dispara por ele; Posts do horário voltou às 18h02 de 14/12, então 21h39 é o teste.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: commit do Vigia de 14/12 21h39 existe (hash) ou não; se não, o status da tarefa em list_triggers (last_run e failure_reason) e uma pergunta sim/não pro Léo olhar o painel de execuções das rotinas, com 'bloqueio': 'lider'. Se sim, F-006 fechado em agencia/memoria/fios.md com a prova.",
-   "prioridade": "P2",
-   "prazo": "2026-12-15T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-14T19:55:00-03:00",
-   "fio": "F-006",
-   "entrega": null,
-   "cobrancas": 1,
-   "historico": [
-    {
-     "quando": "2026-12-14T19:55:00-03:00",
-     "quem": "master:auditor-de-entregas",
-     "o_que": "criou (D-20261214-master-2)"
-    },
-    {
-     "quando": "2026-12-15T16:45-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 4 h; cobrado Thomas Shelby"
-    }
-   ],
-   "atualizada_em": "2026-12-15T16:45-03:00",
-   "_atrasada": true,
-   "_de_nome": "Eliot Ness",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261214-mkt-4",
-   "de": "mkt",
-   "para": "master",
-   "copia": [
-    "mkt"
-   ],
-   "titulo": "Provar no Bilhete de 15/12 que a 032 foi como UMA pergunta sim/não, com a linha do canal/bilhetes.md",
-   "por_que": "A 032 está sem resposta há 9 dias e é a única alavanca do Protocolo que depende só de um sim do Léo (ata de 14/12). Hoje canal/bilhetes.md termina em 10/12, então não há prova de que o Bilhete de 14/12 levou as decisões; sem o bilhete, a fusão da D-20261214-mkt-2 não destrava nada.",
-   "pronto_quando": "Linha de 15/12 em agencia/canal/bilhetes.md mostrando a 032 como uma pergunta sim/não com o pacote da D-20261210-mkt-1 (2 prints e rodapé dentro), ou o motivo concreto de não ter ido.",
-   "prioridade": "P2",
-   "prazo": "2026-12-15T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-14T22:30:00-03:00",
-   "fio": "F-009",
-   "entrega": null,
-   "cobrancas": 1,
-   "historico": [
-    {
-     "quando": "2026-12-14T22:30:00-03:00",
-     "quem": "mkt",
-     "o_que": "criou (D-20261214-mercado-1)"
-    },
-    {
-     "quando": "2026-12-15T21:41-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 3 h; cobrado Thomas Shelby"
-    }
-   ],
-   "atualizada_em": "2026-12-15T21:41-03:00",
-   "_atrasada": true,
-   "_de_nome": "Grant Cardone",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "de": "cria",
-   "copia": [
-    "cria",
-    "dados",
-    "mkt"
-   ],
-   "status": "aberta",
-   "criada_em": "2026-12-10T23:30:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 2,
-   "historico": [
-    {
-     "quando": "2026-12-10T23:30:00-03:00",
-     "quem": "cria",
-     "o_que": "criou (rodada de demandas 10/12)"
-    },
-    {
-     "quando": "2026-12-14T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Alan Turing"
-    },
-    {
-     "quando": "2026-12-15T16:45-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 2: prazo vencido há 28 h; cobrado Alan Turing"
-    }
-   ],
-   "id": "D-20261210-cria-4",
-   "para": "dados",
-   "titulo": "Primeira frase falada (gancho) de AP-4, DD7, LC9 e K4, copiada do catálogo, e quais estão no ar hoje",
-   "por_que": "D-20261210-mkt-2 só fechou 'sem dado' na fala de AP-4, DD7, LC9 e K4; sem ela não dá pra dizer se o anúncio que vende repete a headline da página (87% de quem clica não inicia checkout, NUCLEO/LICOES 02/12).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-cria-4.md com uma linha por criativo: nome, primeira frase (só texto), no ar sim/não e o índice do grupo em % (sem R$ nem número absoluto). Sem dado: escrever 'sem dado + quem libera'.",
-   "prioridade": "P3",
-   "prazo": "2026-12-14T12:00:00-03:00",
-   "atualizada_em": "2026-12-15T16:45-03:00",
-   "_atrasada": true,
-   "_de_nome": "Walt Disney",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261207-mercado-3",
-   "de": "mercado",
-   "para": "dados",
-   "copia": [
-    "mercado",
-    "produto",
-    "master",
-    "dados"
-   ],
-   "titulo": "Em que passo do cadastro as pessoas saem: queda por etapa do funil PostHog da 1.0.4, em % (da abertura do app até a tela do plano)",
-   "por_que": "Stark listou 17 passos de abertura do app até a 1ª tela com o plano e o paywall depois do tour (D-20261203-mercado-1). A 1.0.4 tem funil PostHog com paywall_visto e compra_concluida (master de 03/12). Sem saber onde a coorte cai, o argumento de facilidade pode estar atacando a etapa errada (login do Android, confirmação por e-mail ou configuração). Mexe em instalação→cadastro→paywall, antes do assinante pago.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261207-mercado-3.md com, para coortes de 28/11 em diante, a % que passa de cada evento de funil existente pro próximo (iOS e Android separados se o dado permitir), em % e com a fonte; onde não houver evento, 'sem dado' e qual evento falta. Número absoluto fica no privado.",
-   "prioridade": "P3",
-   "prazo": "2026-12-14T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-07T21:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 2,
-   "historico": [
-    {
-     "quando": "2026-12-07T21:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou (Conselho 07/12)"
-    },
-    {
-     "quando": "2026-12-07T19:00:00-03:00",
-     "quem": "dados",
-     "o_que": "aceitou (Conselho r2 07/12): fica atras da master-2; entrega ate 14/12"
-    },
-    {
-     "quando": "2026-12-14T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Alan Turing"
-    },
-    {
-     "quando": "2026-12-15T21:41-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 2: prazo vencido há 27 h; cobrado Alan Turing"
-    }
-   ],
-   "atualizada_em": "2026-12-15T21:41-03:00",
-   "_atrasada": true,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Alan Turing"
-  },
   {
    "id": "D-20261127-professor-2",
    "de": "professor",
@@ -1110,6 +899,46 @@
    "_para_nome": "Alan Turing"
   },
   {
+   "id": "D-20261216-professor-2",
+   "de": "professor",
+   "para": "dados",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Previsão de caixa de 13 semanas no privado e trava de caixa pra decisão 053 (+20% por dia)",
+   "por_que": "Caixa muito baixo (decisoes.md 07/12) e a 053 propõe +20% de verba por dia, o que dobra a verba em 4 dias. O freio escrito olha custo por venda, não a data em que o dinheiro entra. Método e trava na aula dados-financas/aulas/2026-12-16-fluxo-de-caixa-de-13-semanas.md. As datas das lojas já estão em carnucci-dados/produto/caixa_minhamoto.json; a da Apple diverge da tabela da RevenueCat (28/01 x 04/02/2027).",
+   "pronto_quando": "(1) carnucci-dados/metas/CAIXA-13-SEMANAS.csv com as colunas da aula §7, cenários base e ruim, MinhaMoto só com o confirmado e Apple em 04/02 no ruim; se a sessão não grava no privado, modelo vazio e instruções em entregas/D-20261216-professor-2.md, sem valor; (2) uma mensagem pronta ao Léo com 4 perguntas (saldo de hoje, piso, contas com data, prazo de liberação do Mercado Pago), resposta só no privado; (3) no público, uma linha: 'folga positiva nas próximas 4 semanas no cenário ruim: sim/não/sem dado; semana mais apertada: dd/mm'. Ninguém move dinheiro.",
+   "prioridade": "P1",
+   "prazo": "2026-12-17T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-16T06:15:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261216-professor-2.md",
+    "resumo": "Modelo vazio do CAIXA-13-SEMANAS.csv (base e ruim, Apple 28/01 e 04/02), mensagem pronta ao Léo com 4 perguntas e trava de caixa da 053 em 3 condições. Linha pública: folga e semana mais apertada = sem dado (privado fechado; sem saldo, sem R$)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-16T06:15:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 16/12)"
+    },
+    {
+     "quando": "2026-12-16T12:40:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue como parcial e bloqueada (lider): modelo, mensagem e trava prontos; valores dependem dos 4 números do Léo no privado"
+    }
+   ],
+   "atualizada_em": "2026-12-16T12:40:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo, você responde no carnucci-dados (não no chat público) o saldo de hoje, o piso, as contas com data e o prazo de liberação do Mercado Pago, pra eu fechar a previsão de 13 semanas antes de dobrar a verba da 053? Recomendação: sim, hoje.",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261215-mkt-1",
    "de": "mkt",
    "para": "dados",
@@ -1136,66 +965,6 @@
    "atualizada_em": "2026-12-15T18:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Grant Cardone",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261215-mkt-2",
-   "de": "mkt",
-   "para": "master",
-   "titulo": "Parecer de promessa do bump \"Kit Pós-Proposta\" (R$ 14,90) dos Corretores",
-   "por_que": "O bump novo da D-20261215-master-3 precisa de check de promessa de terceiro (regra de 24/11: só fecha com o parecer registrado). Jurídico está em reserva, então vai ao Shelby, como nas demandas anteriores.",
-   "pronto_quando": "Parecer (ok ou veto, com a regra citada: CDC arts. 30, 35, 37; Conar art. 27) no fim de agencia/demandas/entregas/D-20261215-master-3.md até 16/12 15h, sobre o texto do item (b): título, corpo, botão e preço, sem \"de/por\" nem contador.",
-   "prioridade": "P2",
-   "prazo": "2026-12-16T15:00:00-03:00",
-   "status": "aberta",
-   "historico": [
-    {
-     "quando": "2026-12-15T18:00:00-03:00",
-     "quem": "mkt",
-     "o_que": "criou"
-    }
-   ],
-   "copia": [
-    "mkt"
-   ],
-   "cobrancas": 0,
-   "fio": "F-009",
-   "entrega": null,
-   "criada_em": "2026-12-15T18:00:00-03:00",
-   "atualizada_em": "2026-12-15T18:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Grant Cardone",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261215-master-2",
-   "de": "master",
-   "para": "dados",
-   "copia": [
-    "trafego",
-    "produto",
-    "master"
-   ],
-   "titulo": "Régua do teste em %: coorte 06 a 13/12 por plataforma e por dia, com 'x de n' (parcial 17/12, final 20/12)",
-   "por_que": "Plano da semana 14 a 20/12, prioridade 2. A coorte 06 a 13/12 está em 17% pagos, 26% sobre os cobrados e até ~48% com os marcados, exatamente no gatilho de 26% da resolução 043 (produto/caixa_minhamoto.json, 15/12 09h06). Sem a conversão por plataforma (iOS e Android) e por dia, a decisão de religar o MinhaMoto sai por palpite. A entrada de testes secou desde 08/12 (72% da coorte veio dos dias 06 e 07).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-2.md, parcial até 17/12 12h e final até 20/12 20h: teste → pago em % por dia de coorte, por plataforma e total, sempre 'x de n' (nunca % sem n), o que ainda está marcado para converter e o que desligou a renovação, e a leitura do gatilho 043 (26%) em uma linha: passou, no limite ou não. Fonte: produto/caixa_minhamoto.json e RevenueCat (carnucci-dados). Sem acesso ao privado, não escrever 'sem dado': abrir D-20261215-master-2 como bloqueada com a pergunta pronta ao Léo.",
-   "prioridade": "P2",
-   "prazo": "2026-12-17T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-15T14:30:00-03:00",
-   "fio": "F-001",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-15T14:30:00-03:00",
-     "quem": "master",
-     "o_que": "criou (plano da semana 14 a 20/12, prioridade 2)"
-    }
-   ],
-   "atualizada_em": "2026-12-15T14:30:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
    "_para_nome": "Alan Turing"
   },
   {
@@ -1257,7 +1026,7 @@
    "fio": "F-009",
    "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261214-mercado-1.md",
-    "resumo": "Escolhido o ângulo 1 (perder comissão), gancho 'Uma dúvida mal respondida pode custar sua comissão.' na parte G. Ângulo 1 já existe como ideia no banco (4, 15, K3), mas não confirmo quais ativos o carregam; ângulo 3 encosta nos concorrentes, o 2 não pode dizer 'numa folha' (125 páginas)."
+    "resumo": "Reentrega: ângulo 1 mantido; citações literais com arquivo e linha nos 3 ângulos; sim (1, 2 em parte) e não verificado (3) nos criativos, com a dependência em D-20261210-cria-4."
    },
    "cobrancas": 0,
    "historico": [
@@ -1275,9 +1044,19 @@
      "quando": "2026-12-15T11:00:00-03:00",
      "quem": "mercado",
      "o_que": "devolvida: faltam 2 itens do pronto_quando. (1) 'frase da página dos Corretores que o prova' vem como 'ficha do produto'/paráfrase; a citação literal está em agencia/estudio/produtos/corretores.md (ex.: linha 62, 'copys leo 2', e a régua do DESIGN-CORRETORES.md linha 73): trazer a frase entre aspas com arquivo e linha, nos 3 ângulos. (2) 'já aparece nos criativos ativos (sim/não e qual)' não foi respondido: 'sim como ideia' e 'não confirmo' não são sim/não. Dizer sim ou não e qual criativo (ex.: AP-4, K3) por ângulo; se só o catálogo privado responde, pedir ao Turing/dados em demanda própria e marcar 'não verificado: depende da demanda X', sem chutar. Mantém o que está bom: escolha do ângulo 1, ganchos de até 10 palavras, parte do lote, sem preço em R$ e 'indício'."
+    },
+    {
+     "quando": "2026-12-16T09:40:00-03:00",
+     "quem": "mkt",
+     "o_que": "reentregue: citações literais com arquivo e linha (ficha do produto, não a página ao vivo) e sim/não por ângulo; o que depende dos criativos ativos marcado 'não verificado: D-20261210-cria-4'"
+    },
+    {
+     "quando": "2026-12-16T11:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "devolvida (2a, so 2 acertos): citacoes dos 3 angulos conferem (corretores.md l.10, 33, 35, 62; DESIGN-CORRETORES.md l.73). Falta: (1) na tabela 2, linha do angulo 1, 'angulos 4 e 15 ... linhas 55 a 60' esta errado: o angulo 4 esta na linha 48 de corretores.md (55 a 60 sao os angulos 10 a 15); corrigir a linha. (2) O 'SIM (produzido)' do angulo 1 nao se sustenta: os angulos 4 e 15 sao outros ganchos (nao a frase 'perder comissao por duvida mal respondida') e DESIGN-CORRETORES.md l.39 so traz o NOME 'K3 Historinha cliente seguro', nao mostra que K3 usa o angulo 1. Trocar por 'nao verificado: depende de D-20261210-cria-4' (como ja fez nos angulos 2 e 3) e deixar angulos 4/15/K3 apenas como 'ideia proxima, indicio'; ou citar linha literal que ligue K3 ao angulo 1. Resto fica: escolha do angulo 1, ganchos, parte do lote, sem preco, indicio."
     }
    ],
-   "atualizada_em": "2026-12-15T11:00:00-03:00",
+   "atualizada_em": "2026-12-16T11:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Grant Cardone"
@@ -1466,6 +1245,36 @@
    "_para_nome": "Alan Turing"
   },
   {
+   "id": "D-20261216-professor-3",
+   "de": "professor",
+   "para": "produto",
+   "copia": [
+    "lojas",
+    "master"
+   ],
+   "titulo": "Google Play até 15/02/2027: tamanho do DEX, memória P90 e plano pra ligar a otimização de código (R8) no Android",
+   "por_que": "Anúncio oficial de 09/12/2026 (https://support.google.com/googleplay/android-developer/answer/19029379?hl=en): app com mais de 10 MB de DEX precisa de 25% de otimização, redução e ofuscação até 15/02/2027, e memória abaixo dos limites P90. Quem não cumprir pode ter novas instalações pausadas, o que para a venda do MinhaMoto no Android. No código (main e fix/codigo-amigo, android/app/build.gradle linha 71) o release está com minifyEnabled false, ou seja, otimização desligada.",
+   "pronto_quando": "Arquivo em entregas/D-20261216-professor-3.md com: (1) duas perguntas prontas pro Davi, com o caminho no Play Console (tamanho do DEX no explorador de pacotes; memória P90 no Android vitals); (2) resposta: se DEX passa de 10 MB, 'precisa agir'; se não, 'só acompanhar'; (3) proposta curta de ligar o R8 numa versão normal de janeiro, com regras pros plugins e roteiro de teste (login, compra, restauração, widget, AppsFlyer) antes de ir à loja; (4) data sugerida no Briefing. Só leitura no minhamotooficial: quem mexe e publica é o Davi.",
+   "prioridade": "P2",
+   "prazo": "2026-12-18T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-16T06:15:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-16T06:15:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 16/12)"
+    }
+   ],
+   "atualizada_em": "2026-12-16T06:15:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Tony Stark"
+  },
+  {
    "id": "D-20261207-dados-2",
    "de": "dados",
    "para": "dados:relatorio-semanal",
@@ -1638,34 +1447,6 @@
    ],
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261215-mercado_radar-de-concorrentes-1",
-   "de": "mercado:radar-de-concorrentes",
-   "para": "produto",
-   "copia": [
-    "mercado"
-   ],
-   "titulo": "Confirmar se a TVS Apache RTR 160 4V está no catálogo e se Raider 125 e NTorq 125 cobrem as versões vendidas em 2027",
-   "por_que": "A TVS terá venda direta no Brasil a partir de janeiro de 2027 (Motor em Ação, 14/11/2026: https://www.motoremacao.com.br/noticia/mottu-e-tvs-apresentam-quatro-modelos-com-aluguel-a-partir-de-r-610-por-mes-e-opcao-de-compra). Não achei arquivo da Apache RTR 160 em src/data/models (commit 70341381). Quem compra e não acha a moto não assina.",
-   "pronto_quando": "Resposta em agencia/demandas/entregas/ com sim/não por modelo (NTorq 125, Raider 125, Apache RTR 160 4V, Apache RTR 200 4V), arquivo do catálogo e, se faltar, proposta pro Davi. Nada é alterado no app.",
-   "prioridade": "P3",
-   "prazo": "2026-12-22T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-15T09:55:00-03:00",
-   "fio": "F-005",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-15T09:55:00-03:00",
-     "quem": "mercado:radar-de-concorrentes",
-     "o_que": "criou (radar de 15/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Sun Tzu",
    "_para_nome": "Tony Stark"
   },
   {
@@ -4328,6 +4109,44 @@
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261216-professor-1",
+   "de": "professor",
+   "para": "mkt",
+   "copia": [
+    "master",
+    "dados"
+   ],
+   "titulo": "Tirar o bump 'Kit Pós-Proposta' do pacote 032 até saber se 'Mapa Visual + Materiais Complementares' ainda é vendido",
+   "por_que": "O Kit (D-20261215-master-3, com recomendação SIM pro Léo) junta os 3 PDFs complementares. Na UTMify, 'Mapa Visual + Materiais Complementares' seguiu saindo depois do plano único de 03/12: ~2/3 dos pedidos na semana de 02 a 08/12 e no dia 08/12 (carnucci-dados/dados/utmify/2026-12-08.json e 2026-12-09.json). Esses compradores já recebem os PDFs (decisoes.md 08/12): seria cobrar duas vezes, com risco de CDC, devolução e contestação de Pix. Os outros 8 itens da 032 não dependem disso e mexem na página, que é o gargalo.",
+   "pronto_quando": "(1) entregas/D-20261215-master-3.md e a pergunta ao Léo atualizadas: 032 com 8 itens, sem o Kit; (2) uma pergunta sim/não no lugar: 'No checkout de hoje, Mapa Visual + Materiais Complementares ainda aparece pra escolher?'; (3) arquivo entregas/D-20261216-professor-1.md com a tabela 'quem já recebe isto?' da aula infoprodutos/aulas/2026-12-16-order-bump-em-plano-unico.md §2 e qual das 3 saídas vale pra cada resposta; (4) a linha de base escrita com a fonte: ~16% clique → início de checkout, 08 a 14/12, Meta (não UTMify). Sem R$ da empresa. Nada muda em página ou checkout sem o Léo.",
+   "prioridade": "P1",
+   "prazo": "2026-12-16T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-16T06:15:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261216-professor-1.md",
+    "resumo": "Kit Pós-Proposta fora da 032 (8 itens); pergunta ao Léo agora é 'Mapa Visual + Materiais Complementares ainda aparece no checkout?'; tabela com as 3 saídas por resposta; linha de base ~16% clique → início de checkout (Meta, 08 a 14/12), sem R$."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-16T06:15:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 16/12)"
+    },
+    {
+     "quando": "2026-12-16T09:30:00-03:00",
+     "quem": "mkt",
+     "o_que": "entregue: Kit fora do pacote 032 (8 itens), pergunta sim/não trocada, tabela 'quem já recebe isto?' com as 3 saídas, linha de base ~16% Meta (fonte do Professor, não reaberta por mim)"
+    }
+   ],
+   "atualizada_em": "2026-12-16T09:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Grant Cardone"
   },
   {
    "id": "D-20261201-leo-2",
@@ -11444,6 +11263,71 @@
    "_para_nome": "Jeff Bezos"
   },
   {
+   "id": "D-20261211-produto-2",
+   "de": "produto",
+   "para": "mercado:radar-de-concorrentes",
+   "copia": [
+    "produto",
+    "lojas",
+    "master"
+   ],
+   "titulo": "Conferir os intervalos de óleo e vela da NC 750X no app contra o manual Honda de cada faixa de ano",
+   "por_que": "O app planeja óleo a cada 6.000 km e vela a cada 12.000 km em todos os 8 perfis da NC 750X (honda-nc-750x.ts:1937-1939, d736d65b). O manual Honda Brasil NC 750X 2020, p. 47, diz óleo e filtro a cada 12.000 km (ou 1 ano), vela verificar a cada 24.000 e trocar a cada 48.000 km (https://www.honda.com.br/pos-venda/sites/customer_service_motos/files/manuais/MP%20NC750X%20(2020)%20D2203-MAN-1234_WEB_0.pdf). O 3★ iOS de 08/12 reclama que o plano não bate com o manual (D-20261210-lojas-1). Plano errado no catálogo gera 3★ e cancelamento justamente no recurso que o app vende.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261211-produto-2.md com tabela por faixa de ano (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026): óleo, filtro, vela, válvulas e freio em km e meses, com link e página do manual Honda de cada uma; coluna 'o que o app planeja' (honda-nc-750x.ts); e veredito por linha: bate / não bate. Se não achar o PDF oficial de alguma faixa, escrever 'sem fonte' (não inventar). Nada é alterado no app.",
+   "prioridade": "P2",
+   "prazo": "2026-12-14T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-11T18:30:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261211-produto-2.md",
+    "resumo": "Reentrega: uma linha por faixa (2015, 2016, 2017-2021, 2022-2025 MT e DCT, 2026) com coluna de km e de meses. Óleo (12.000 x 6.000 km), vela e filtro de ar não batem em 2015 e 2017-2021; válvulas faltam no app; demais faixas sem fonte. Manual 2018 aberto como reforço. Células de óleo e vela NÃO conferidas visualmente (PDFs 2015 e 2020 não abriram hoje)."
+   },
+   "cobrancas": 2,
+   "historico": [
+    {
+     "quando": "2026-12-11T18:30:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (entrega lojas-1 de 11/12)"
+    },
+    {
+     "quando": "2026-12-14T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Sun Tzu"
+    },
+    {
+     "quando": "2026-12-15T09:55:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entregou: Óleo, vela e filtro de ar não batem com os manuais Honda BR 2015 e 2020 (óleo 12.000 x 6.000 km; troca de vela 48.000 x 12.000). Faixas 2016, 2022-2025 e 2026: sem fonte. Entregue 22 h depois do prazo."
+    },
+    {
+     "quando": "2026-12-15T13:30:00-03:00",
+     "quem": "produto",
+     "o_que": "devolvida: falta (1) coluna de meses (óleo '1 ano' só aparece no texto; filtro de óleo, vela, filtro de ar, válvulas e freio sem meses, ou 'sem meses no manual'), (2) uma linha por faixa pedida na tabela, incluindo 2016, 2022-2025 MT, 2022-2025 DCT e 2026 com 'sem fonte' (hoje estão em lista à parte, e 2015 e 2017-2021 vêm juntas), (3) a conferência visual das células de óleo e vela no PDF 2020 p.47 e 2015 p.36, já que a leitura foi só de texto, ou escrever 'não conferido visualmente' no veredito. Os números e links citados estão com fonte; não perder o que já está certo."
+    },
+    {
+     "quando": "2026-12-15T21:50-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 33 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-16T10:55:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "reentregou: tabela com 1 linha por faixa e coluna de meses, 'sem fonte' nas faixas sem manual, manual 2018 como reforço; marcado 'não conferido visualmente' (PDF 2015 e 2020 não abriram hoje)"
+    },
+    {
+     "quando": "2026-12-16T12:00:00-03:00",
+     "quem": "produto",
+     "o_que": "aceita: os 3 pontos da devolução resolvidos (coluna de meses, 1 linha por faixa com 'sem fonte' em 2016, 2022-2025 MT/DCT e 2026, e 'NÃO conferido visualmente' declarado). Links e páginas dos manuais 2015/2020/2018 citados. Ressalva: números do app (honda-nc-750x.ts, commit 70341381; 182 de 703 linhas 'gerado') são internos e não conferi aqui; Turing confere. Células de óleo/vela seguem sem olho humano: não mudar código antes disso."
+    }
+   ],
+   "atualizada_em": "2026-12-16T12:00:00-03:00",
+   "bloqueio": null,
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Sun Tzu"
+  },
+  {
    "id": "D-20261211-professor-1",
    "de": "professor",
    "para": "cria",
@@ -11658,6 +11542,58 @@
    "_para_nome": "Eliot Ness"
   },
   {
+   "id": "D-20261214-master_auditor-de-entregas-1",
+   "de": "master:auditor-de-entregas",
+   "para": "master",
+   "copia": [
+    "dados"
+   ],
+   "titulo": "Conferir se o Vigia de 14/12 21h39 comitou; se falhar de novo, reabrir o F-006 com pergunta sim/não pro Léo",
+   "por_que": "O Vigia está sem commit desde 12/12 08h40 (4 rodadas) por ACCESS_DENIED da plataforma (agencia/demandas/entregas/D-20261214-master-2.md). Sem o Vigia ninguém checa fila, slot e P1 parada, e a Mesa só dispara por ele; Posts do horário voltou às 18h02 de 14/12, então 21h39 é o teste.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: commit do Vigia de 14/12 21h39 existe (hash) ou não; se não, o status da tarefa em list_triggers (last_run e failure_reason) e uma pergunta sim/não pro Léo olhar o painel de execuções das rotinas, com 'bloqueio': 'lider'. Se sim, F-006 fechado em agencia/memoria/fios.md com a prova.",
+   "prioridade": "P2",
+   "prazo": "2026-12-15T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-14T19:55:00-03:00",
+   "fio": "F-006",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-master_auditor-de-entregas-1.md",
+    "resumo": "Sim: a rodada do Vigia de 14/12 21h45 gravou (commit 5b7e105, junto do Quiz 01) e as 3 seguintes tem commit proprio (d250fa5, e3a834d, b4c9924). F-006 fechado em fios.md, sem pergunta pro Leo."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-14T19:55:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "criou (D-20261214-master-2)"
+    },
+    {
+     "quando": "2026-12-15T16:45-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 4 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-16T10:40:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "entregou: Vigia voltou, 4 rodadas gravadas; F-006 fechado"
+    },
+    {
+     "quando": "2026-12-16T10:50:00-03:00",
+     "quem": "master",
+     "o_que": "conferi a prova do Ness (commits, log, list_triggers) e confirmei: F-006 fechado, sem pergunta ao Léo"
+    },
+    {
+     "quando": "2026-12-16T10:52:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "aceita: conferi no git log e no coordenador/log.md; d250fa5 (15/12 08:41), e3a834d (15/12 21:40) e b4c9924 (16/12 08:41) são commits do Vigia só de log.md e status.json, e as 4 linhas (14/12 21h45, 15/12 08h45, 15/12 21h45, 16/12 08h50) existem; 5b7e105 (15/12 00:51) é commit do Quiz 01 que carrega o log, ressalva já dita na entrega. Corrigi o horário do evento 'entregou' de 13:30 de 16/12 (futuro, erro) para 10:40 do mesmo dia."
+    }
+   ],
+   "atualizada_em": "2026-12-16T10:52:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Eliot Ness",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "id": "D-20261209-professor-3",
    "de": "professor",
    "para": "mercado",
@@ -11696,6 +11632,53 @@
    "_atrasada": false,
    "_de_nome": "professor",
    "_para_nome": "Salvatore Greco"
+  },
+  {
+   "id": "D-20261214-mkt-4",
+   "de": "mkt",
+   "para": "master",
+   "copia": [
+    "mkt"
+   ],
+   "titulo": "Provar no Bilhete de 15/12 que a 032 foi como UMA pergunta sim/não, com a linha do canal/bilhetes.md",
+   "por_que": "A 032 está sem resposta há 9 dias e é a única alavanca do Protocolo que depende só de um sim do Léo (ata de 14/12). Hoje canal/bilhetes.md termina em 10/12, então não há prova de que o Bilhete de 14/12 levou as decisões; sem o bilhete, a fusão da D-20261214-mkt-2 não destrava nada.",
+   "pronto_quando": "Linha de 15/12 em agencia/canal/bilhetes.md mostrando a 032 como uma pergunta sim/não com o pacote da D-20261210-mkt-1 (2 prints e rodapé dentro), ou o motivo concreto de não ter ido.",
+   "prioridade": "P2",
+   "prazo": "2026-12-15T18:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-14T22:30:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-mkt-4.md",
+    "resumo": "Não provado: bilhetes.md registra só ids; a 032 está nas linhas de 15 e 16/12 como \"atualizada\" e não há linha de 14/12. Pacote mudou (9 para 8 itens). Entrego a pergunta única pronta pro Bilhete de 17/12 9h e a conferência de 17/12 12h."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-14T22:30:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou (D-20261214-mercado-1)"
+    },
+    {
+     "quando": "2026-12-15T21:41-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 3 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-16T10:55:00-03:00",
+     "quem": "master",
+     "o_que": "entregou: sem prova de forma no registro público, motivo concreto e pergunta pronta pro Bilhete de 17/12"
+    },
+    {
+     "quando": "2026-12-16T12:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "aceita: o pronto_quando admite 'ou o motivo concreto de não ter ido'; o Shelby provou o que o registro público mostra (sem linha de 14/12, 032 só como id em 15 e 16/12), explicou por que a forma não é verificável (Briefing privado) e entregou a pergunta única de 8 itens pro Bilhete de 17/12. Bloqueio real de fonte, não falta de esforço. Fica a conferência de 17/12 12h na linha de bilhetes.md."
+    }
+   ],
+   "atualizada_em": "2026-12-16T12:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261214-cria-3",
@@ -11790,7 +11773,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: valor_repetido de scripts/vigia_insights.py depois da coleta de 15/12 (mudou ou virou 5) e, se virou 5, 1 leitura de ig_alcance_28d pela API em modo só leitura (ou 'sem acesso + quem libera') comparada ao arquivo. Fecha com 'congelamento da Meta' ou 'dado real' e a prova. Sem R$, sem valor absoluto de métrica no repositório público; nenhum workflow alterado.",
    "prioridade": "P2",
    "prazo": "2026-12-16T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-14T19:55:00-03:00",
    "fio": null,
    "entrega": {
@@ -11808,12 +11791,64 @@
      "quando": "2026-12-15T22:00-03:00",
      "quem": "dados",
      "o_que": "entregue: congelamento da Meta (valor_repetido 1; +17,4%)"
+    },
+    {
+     "quando": "2026-12-16T09:00:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "aceita: valor_repetido 1 pos-coleta 15/12 (conferido nos insights 14 e 15/12, +17,4% confere), nao virou 5 entao API nao era exigida, fecha com congelamento da Meta e prova, sem R$/absoluto, nenhum workflow alterado"
     }
    ],
-   "atualizada_em": "2026-12-15T22:00-03:00",
+   "atualizada_em": "2026-12-16T09:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Eliot Ness",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261215-mkt-2",
+   "de": "mkt",
+   "para": "master",
+   "titulo": "Parecer de promessa do bump \"Kit Pós-Proposta\" (R$ 14,90) dos Corretores",
+   "por_que": "O bump novo da D-20261215-master-3 precisa de check de promessa de terceiro (regra de 24/11: só fecha com o parecer registrado). Jurídico está em reserva, então vai ao Shelby, como nas demandas anteriores.",
+   "pronto_quando": "Parecer (ok ou veto, com a regra citada: CDC arts. 30, 35, 37; Conar art. 27) no fim de agencia/demandas/entregas/D-20261215-master-3.md até 16/12 15h, sobre o texto do item (b): título, corpo, botão e preço, sem \"de/por\" nem contador.",
+   "prioridade": "P2",
+   "prazo": "2026-12-16T15:00:00-03:00",
+   "status": "aceita",
+   "historico": [
+    {
+     "quando": "2026-12-15T18:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-16T09:35:00-03:00",
+     "quem": "mkt",
+     "o_que": "cancelada: o bump Kit Pós-Proposta saiu do pacote (D-20261216-professor-1); parecer fica pra quando a pergunta do checkout for respondida e o bump voltar com a tabela 'quem já recebe isto?'"
+    },
+    {
+     "quando": "2026-12-16T10:55:00-03:00",
+     "quem": "master",
+     "o_que": "entregou: parecer de promessa (veto condicional ao bump; texto com 3 ajustes)"
+    },
+    {
+     "quando": "2026-12-16T12:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "aceita: parecer entregue no prazo com regra citada (CDC 30, 31, 35, 37; Conar 27) e texto do item (b) avaliado parte a parte. O cancelamento anterior foi indevido (a entrega já existia); o veto e os 3 ajustes seguem valendo pra quando o bump voltar, então o parecer é útil, não obsoleto. Ressalva registrada: textos oficiais não reabertos hoje (proxy), referências vêm de pareceres anteriores."
+    }
+   ],
+   "copia": [
+    "mkt"
+   ],
+   "cobrancas": 0,
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261215-mkt-2.md",
+    "resumo": "VETO ao Kit Pós-Proposta como oferta hoje: o comprador de \"Mapa Visual + Materiais Complementares\" já recebe os 3 PDFs (omissão de dado essencial, CDC art. 37 §1º e §3º, arts. 30 e 35). Texto liberável com 3 ajustes (tirar \"mais comuns\", \"3 PDFs, 32 páginas\", preço junto do botão). Parecer também no fim de D-20261215-master-3.md."
+   },
+   "criada_em": "2026-12-15T18:00:00-03:00",
+   "atualizada_em": "2026-12-16T12:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261215-master-3",
@@ -11833,7 +11868,7 @@
    "fio": "F-009",
    "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261215-master-3.md",
-    "resumo": "Bump novo (Kit Pós-Proposta, R$ 14,90, material já existente) e pacote da 032 em 9 itens prontos; a linha de base de clique → checkout dos 7 dias até 14/12 está sem dado (repositório privado fechado), pedida ao Turing."
+    "resumo": "Pacote da 032 em 8 itens, pronto pro Léo aplicar; bump Kit Pós-Proposta em espera até checar se 'Mapa Visual + Materiais Complementares' ainda é vendido; linha de base (a) sem dado do Turing."
    },
    "cobrancas": 0,
    "historico": [
@@ -11846,13 +11881,23 @@
      "quando": "2026-12-15T18:00:00-03:00",
      "quem": "mkt",
      "o_que": "entregue parcial e bloqueada pro líder: (b) bump e (c) pacote prontos; (a) sem dado, pedida ao Turing (D-20261215-mkt-1) e check do bump ao Shelby (D-20261215-mkt-2)"
+    },
+    {
+     "quando": "2026-12-16T06:15:00-03:00",
+     "quem": "professor",
+     "o_que": "aviso: o bump Kit Pós-Proposta repete os complementares, que ~2/3 dos pedidos ainda levavam em 02-08/12 (UTMify, vendas por produto). Ver D-20261216-professor-1 antes de levar a pergunta ao Léo com SIM; os outros 8 itens seguem."
+    },
+    {
+     "quando": "2026-12-16T09:30:00-03:00",
+     "quem": "mkt",
+     "o_que": "atualizada por D-20261216-professor-1: Kit fora, 032 com 8 itens; pergunta ao Léo trocada (mantida bloqueada pro líder)"
     }
    ],
-   "atualizada_em": "2026-12-15T18:00:00-03:00",
+   "atualizada_em": "2026-12-16T09:30:00-03:00",
    "bloqueio": {
     "bloqueio": "lider",
     "de_quem": "Léo",
-    "pergunta": "Aplicar o pacote da 032 (9 itens, com o bump Kit Pós-Proposta a R$ 14,90) e colar o print da UTMify dos 7 dias de 08/12 a 14/12 (clique → início de checkout) antes de aplicar? Recomendo SIM."
+    "pergunta": "No checkout de hoje, 'Mapa Visual + Materiais Complementares' ainda aparece pra escolher? (sim/não). Recomendo abrir o checkout e conferir. Em paralelo, aplicar o pacote da 032 de 8 itens (sem bump novo) e colar o print da UTMify dos 7 dias de 08/12 a 14/12? Recomendo SIM."
    },
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
@@ -11901,6 +11946,47 @@
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261215-master-2",
+   "de": "master",
+   "para": "dados",
+   "copia": [
+    "trafego",
+    "produto",
+    "master"
+   ],
+   "titulo": "Régua do teste em %: coorte 06 a 13/12 por plataforma e por dia, com 'x de n' (parcial 17/12, final 20/12)",
+   "por_que": "Plano da semana 14 a 20/12, prioridade 2. A coorte 06 a 13/12 está em 17% pagos, 26% sobre os cobrados e até ~48% com os marcados, exatamente no gatilho de 26% da resolução 043 (produto/caixa_minhamoto.json, 15/12 09h06). Sem a conversão por plataforma (iOS e Android) e por dia, a decisão de religar o MinhaMoto sai por palpite. A entrada de testes secou desde 08/12 (72% da coorte veio dos dias 06 e 07).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-2.md, parcial até 17/12 12h e final até 20/12 20h: teste → pago em % por dia de coorte, por plataforma e total, sempre 'x de n' (nunca % sem n), o que ainda está marcado para converter e o que desligou a renovação, e a leitura do gatilho 043 (26%) em uma linha: passou, no limite ou não. Fonte: produto/caixa_minhamoto.json e RevenueCat (carnucci-dados). Sem acesso ao privado, não escrever 'sem dado': abrir D-20261215-master-2 como bloqueada com a pergunta pronta ao Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-17T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-15T14:30:00-03:00",
+   "fio": "F-001",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261215-master-2.md",
+    "resumo": "Régua em % por plataforma e por dia: sem dado (RevenueCat e privado fechados). Registrado só o que o público já tem: 26% teste→pago da coorte 06 a 13/12 e 72% dos testes vindos de 2 dias de anúncio (decisoes.md 15/12)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-15T14:30:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana 14 a 20/12, prioridade 2)"
+    },
+    {
+     "quando": "2026-12-16T12:40:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue como parcial e bloqueada (lider): sem acesso ao RevenueCat"
+    }
+   ],
+   "atualizada_em": "2026-12-16T12:40:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo, você cola o print do RevenueCat (trials por data de início, por loja, 06 a 13/12) pra eu fechar a régua em 'x de n' antes de 20/12? Recomendação: sim.",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261214-mkt-2",
@@ -14185,6 +14271,57 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "de": "cria",
+   "copia": [
+    "cria",
+    "dados",
+    "mkt"
+   ],
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T23:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-cria-4.md",
+    "resumo": "Tabela com AP-4, DD7, LC9 e K4: fala e 'no ar' em 'sem dado + quem libera' (transcrições do Dia 2 e CRIATIVOS.md fora do alcance). K4 consta 'sem texto de gancho' no repo."
+   },
+   "cobrancas": 2,
+   "historico": [
+    {
+     "quando": "2026-12-10T23:30:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada de demandas 10/12)"
+    },
+    {
+     "quando": "2026-12-14T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-15T16:45-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 28 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-16T12:40:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue como parcial e bloqueada (lider): sem dado + quem libera; não inventei fala"
+    }
+   ],
+   "id": "D-20261210-cria-4",
+   "para": "dados",
+   "titulo": "Primeira frase falada (gancho) de AP-4, DD7, LC9 e K4, copiada do catálogo, e quais estão no ar hoje",
+   "por_que": "D-20261210-mkt-2 só fechou 'sem dado' na fala de AP-4, DD7, LC9 e K4; sem ela não dá pra dizer se o anúncio que vende repete a headline da página (87% de quem clica não inicia checkout, NUCLEO/LICOES 02/12).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261210-cria-4.md com uma linha por criativo: nome, primeira frase (só texto), no ar sim/não e o índice do grupo em % (sem R$ nem número absoluto). Sem dado: escrever 'sem dado + quem libera'.",
+   "prioridade": "P3",
+   "prazo": "2026-12-14T12:00:00-03:00",
+   "atualizada_em": "2026-12-16T12:40:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo ou Davi, vocês mandam a transcrição das falas de AP-4, DD7 e LC9 e a lista do que está no ar (ou abrem o carnucci-dados nesta sessão)? Recomendação: sim, pra fechar a checagem gancho x página.",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261207-lojas-2",
    "de": "lojas",
    "para": "cria",
@@ -14269,6 +14406,63 @@
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261207-mercado-3",
+   "de": "mercado",
+   "para": "dados",
+   "copia": [
+    "mercado",
+    "produto",
+    "master",
+    "dados"
+   ],
+   "titulo": "Em que passo do cadastro as pessoas saem: queda por etapa do funil PostHog da 1.0.4, em % (da abertura do app até a tela do plano)",
+   "por_que": "Stark listou 17 passos de abertura do app até a 1ª tela com o plano e o paywall depois do tour (D-20261203-mercado-1). A 1.0.4 tem funil PostHog com paywall_visto e compra_concluida (master de 03/12). Sem saber onde a coorte cai, o argumento de facilidade pode estar atacando a etapa errada (login do Android, confirmação por e-mail ou configuração). Mexe em instalação→cadastro→paywall, antes do assinante pago.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261207-mercado-3.md com, para coortes de 28/11 em diante, a % que passa de cada evento de funil existente pro próximo (iOS e Android separados se o dado permitir), em % e com a fonte; onde não houver evento, 'sem dado' e qual evento falta. Número absoluto fica no privado.",
+   "prioridade": "P3",
+   "prazo": "2026-12-14T18:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-07T21:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261207-mercado-3.md",
+    "resumo": "Funil PostHog sem % por falta de acesso; listei eventos que existem (paywall_visto, compra_concluida, manutencao_registrada, conexao_falhou) e os que faltam (sessao_pronta_ms, edicao_manutencao_resultado, teste_cancelado). Tabela em 'sem dado' com quem libera."
+   },
+   "cobrancas": 2,
+   "historico": [
+    {
+     "quando": "2026-12-07T21:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (Conselho 07/12)"
+    },
+    {
+     "quando": "2026-12-07T19:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceitou (Conselho r2 07/12): fica atras da master-2; entrega ate 14/12"
+    },
+    {
+     "quando": "2026-12-14T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-15T21:41-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 27 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-16T12:40:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue como parcial e bloqueada (lider): sem % por falta de acesso ao PostHog/privado"
+    }
+   ],
+   "atualizada_em": "2026-12-16T12:40:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo ou Davi, vocês colam o print do funil PostHog (coorte 28/11 em diante, iOS e Android, só %)? Recomendação: sim, é o menor pedido que destrava a etapa de maior queda.",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Alan Turing"
   },
   {
    "de": "cria",
@@ -14702,6 +14896,43 @@
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Jeff Bezos"
+  },
+  {
+   "id": "D-20261215-mercado_radar-de-concorrentes-1",
+   "de": "mercado:radar-de-concorrentes",
+   "para": "produto",
+   "copia": [
+    "mercado"
+   ],
+   "titulo": "Confirmar se a TVS Apache RTR 160 4V está no catálogo e se Raider 125 e NTorq 125 cobrem as versões vendidas em 2027",
+   "por_que": "A TVS terá venda direta no Brasil a partir de janeiro de 2027 (Motor em Ação, 14/11/2026: https://www.motoremacao.com.br/noticia/mottu-e-tvs-apresentam-quatro-modelos-com-aluguel-a-partir-de-r-610-por-mes-e-opcao-de-compra). Não achei arquivo da Apache RTR 160 em src/data/models (commit 70341381). Quem compra e não acha a moto não assina.",
+   "pronto_quando": "Resposta em agencia/demandas/entregas/ com sim/não por modelo (NTorq 125, Raider 125, Apache RTR 160 4V, Apache RTR 200 4V), arquivo do catálogo e, se faltar, proposta pro Davi. Nada é alterado no app.",
+   "prioridade": "P3",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-15T09:55:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261215-mercado_radar-de-concorrentes-1.md",
+    "resumo": "NTorq 125 (só Race XP, 2024-25), Raider 125 e RTR 200 4V (2024-25) têm arquivo; Apache RTR 160 4V não tem (só RTR 150 Dafra 2009-14 e RTR 200 Dafra). Proposta: cadastrar a 160 4V antes da venda direta de janeiro e conferir versão/ano dos outros três."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-15T09:55:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "criou (radar de 15/12)"
+    },
+    {
+     "quando": "2026-12-16T11:20:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "entregou (auto-resposta da pergunta que eu mesmo abri): 3 de 4 no catálogo, falta a RTR 160 4V"
+    }
+   ],
+   "atualizada_em": "2026-12-16T11:20:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Sun Tzu",
+   "_para_nome": "Tony Stark"
   }
  ]
 }
