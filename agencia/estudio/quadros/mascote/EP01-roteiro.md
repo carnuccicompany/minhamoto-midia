@@ -1,5 +1,7 @@
 # Papo de Garagem 01 · "Trocou quando?" · vídeo-modelo (~50 s)
 
+**Status: v4 aprovada pelo Léo em 17/12. É o modelo da série. Ainda não publicada.**
+
 ## O que o quadro é (vale para todos os episódios)
 - O mascote do MinhaMoto troca uma ideia com o motoqueiro sobre um problema real do dia a dia da moto.
 - Ele zoa, com carinho, quem ainda não tem o app: chama de "barbeiro", diz que tá "moscando" e pergunta se "ficou bravinho".
