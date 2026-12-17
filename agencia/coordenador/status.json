@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-16T08:50:00-03:00",
+ "rodada": "2026-12-16T21:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha. Todas as tarefas MM com SUCCEEDED na última execução (Treino 16/12 05h51 voltou ok, Moneypenny 07h53, Mesa 15/12 21h40, Respostas 15/12 13h13, Plano e Relatório semanal 15/12, Conselho 14/12, Posts do horário 21h02). Nada re-disparado.",
+  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Posts do horário 21h02, Arquivar posts 19h41, Troca perfil antigo 15h17, Caixa 15h23, Corretores placar 20h34, Mesa 16/12 10h37, Respostas 13h13). Nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,30 +17,26 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: nenhuma P1 aberta/devolvida (cria-1 e trafego-1 bloqueadas por sistema, master-1 entregue aguardando conferência) e a Mesa agendada roda hoje 10h37 (qua)",
+  "Mesa NÃO disparada: nenhuma P1 aberta/devolvida, nenhuma atrasada (Mesa já rodou hoje 10h37)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)",
-  "Clone local estava em HEAD solto; voltei pra main"
+  "Voltei o clone de HEAD solto pra main"
  ],
  "alertas": [
-  "fila parada em 26 posts (publicação automática desligada por decisão do Léo em 11/12; já avisado antes)",
-  "insights de 16/12 ainda não saiu (normal: coleta ~19h BRT); recheca 21h09"
+  "fila parada em 26 posts (publicação automática desligada por decisão do Léo em 11/12; já avisado antes)"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-16",
+  "data_utc_hoje": "2026-12-17",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-15.json",
+  "ultimo_arquivo": "dados/insights-2026-12-16.json",
   "erros": [],
   "valor_repetido": 1,
-  "linha": "insights-2026-12-15.json coletado 15/12 19h11 BRT · erros vazio · arquivo de 16/12 sai ~19h BRT (script acusa falta só por regra das 06h)"
+  "linha": "insights-2026-12-16.json coletado 16/12 · erros vazio · aguardando cron 23h41 BRT"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [],
-  "P1_bloqueadas_lider": null,
-  "atrasadas_2d+": [
-   "D-20261130-leo-1 (P2, entregue, aguardando conferência)"
-  ],
-  "mesa": "agendada 16/12 10h37; última execução 15/12 21h40"
+  "atrasadas_2d+": [],
+  "mesa": "rodou 16/12 10h37; próxima agendada 23/12"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
