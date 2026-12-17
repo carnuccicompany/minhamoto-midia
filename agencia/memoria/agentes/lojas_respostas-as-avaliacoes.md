@@ -326,3 +326,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: clone veio em HEAD solto, `git checkout main` resolveu; coleta pronta em ~100s; a nota de uma avaliação pode mudar depois do rascunho: conferir nota e respondida antes de avisar.
 - recebi: —
 - pendente: OK do Léo nos rascunhos 7784-313e, c27bc698 e 9cf8bcc9 (já avisados; não reavisar).
+
+## 2026-12-17 13:30
+- fiz: coleta 17/12 16:15Z (Play 1, App Store 6). Nenhuma avaliação nova sem resposta na loja (a única não respondida é a 7784-313e, já rascunho e já avisada). Nada escrito nem publicado. Sem extra novo.
+- aprendi: HEAD solto de novo; `git checkout main` antes do pull. Coleta pronta em ~100s.
+- recebi: —
+- pendente: OK do Léo nos rascunhos 7784-313e, c27bc698 e 9cf8bcc9 (já avisados; não reavisar).
