@@ -322,11 +322,13 @@
 
 ### Quadro "Só Motoqueiro Raiz Sabe" (Léo, 15/12/2026)
 - O perfil é um programa com quadros fixos: Quiz, Ronco do Motor e Só Motoqueiro Raiz Sabe (cultura de motoqueiro de todas as tribos: quebrada, motoboy, estrada, motoclube, oficina).
+- (Léo, 17/12) Roteiro com gíria e conversa de parceiro com quem assiste, pra prender do início ao fim: o objetivo de todos os quadros é viralizar. Antes do fecho, uma ponte curta que joga o problema na cara e mostra que o MinhaMoto é barato perto do que a pessoa já gasta (lanche, corrida de app). ~~App só de leve no fim~~
 - Aprovado (Léo): isca de comentário "E na sua quebrada, como chama isso?" no fim de todo episódio; gíria regional gera briga nos comentários e os comentários viram pergunta do próximo episódio.
 - Níveis do final: ~~"Lenda do corredor" pro 5/5~~ (Léo: "tá uma merda"). **Nome do nível máximo (5/5): "Nasceu de capacete"** (Léo, 16/12).
 
 ### Quadro "Quiz do MinhaMoto" (Léo, 15/12/2026)
 - 5 perguntas por nível: 2 fáceis, 1 média, 1 difícil, 1 muito difícil. Nunca sobre uma marca específica.
+- (Léo, 17/12) Perguntas **variadas**, coisas que o motoqueiro sabe e curte (pilotagem, lei, equipamento, tipos de moto, corrida, curiosidade), não só manutenção. Nada de marca: quem não tem a marca não sabe e larga o vídeo.
 - Apresentador (boneco de capacete com olhos de LED) aprovado: "tá muito foda". Braços e mãos sempre do mesmo tamanho; não mexer no desenho.
 - No quiz, o app só aparece na chamada final (siga, baixe, selos). ~~App no meio do quiz~~ · ~~Bloco explicando o que o app mostra, antes do fecho~~ (Léo: "melhor não trazer nada")
 - Depois da última resposta: "Agora conta pra gente: qual é o seu nível?", lista dos níveis e pedido de comentário. ~~"Agora, o seu título"~~

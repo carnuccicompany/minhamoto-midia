@@ -1,4 +1,4 @@
-# Só Motoqueiro Raiz Sabe · 15 roteiros de janeiro/2027 (rascunho, 17/12/2026)
+# Só Motoqueiro Raiz Sabe · 15 roteiros de janeiro/2027 (rascunho v2, 17/12/2026)
 
 Pedido do Léo (17/12): 15 episódios de cada quadro pra janeiro, pra lapidar e depois produzir em massa. **Nenhuma pergunta entra em vídeo sem a conferência do Léo, do Davi ou de um motoboy de confiança** (regra do briefing: gíria errada mata o quadro). Os eps. 1 a 7 usam o banco já pesquisado (`banco.json`, com fonte de cada uma). Os eps. 8 a 14 são perguntas novas, escritas agora, que ainda precisam de fonte e conferência.
 
@@ -10,9 +10,35 @@ Pedido do Léo (17/12): 15 episódios de cada quadro pra janeiro, pra lapidar e 
 5. **Placar:** 0–1 Garupa · 2–3 Motoqueiro de domingo · 4 Raiz · 5 **Nasceu de capacete**.
 6. **Fecho:** "Comenta seu nível, marca o parceiro que se acha raiz e vai errar tudo, e segue o MinhaMoto."
 7. **Isca (todo episódio):** "E na sua quebrada, como chama isso?"
-8. **Última fala:** "E baixa agora o MinhaMoto, na App Store ou na Play Store!" + selos. Sem preço.
+8. **Ponte pro app (v2, Léo 17/12):** antes do fecho, uma fala curta que joga o problema na cara e mostra que o MinhaMoto é barato perto do que a pessoa já gasta (lanche, corrida de app, pizza). Valor em número só depois que o Léo decidir o "por mês" (em aberto); até lá, comparação sem número.
+9. **Última fala:** "E baixa agora o MinhaMoto, na App Store ou na Play Store!" + selos.
 - Grau, zerinho e racha só como gíria, nunca em imagem. Bebida só como cultura, nunca junto de pilotar. Nada de facção, crime ou brasão "1%".
 - A posição da resposta certa varia na produção (não deixar sempre B).
+
+## Como o apresentador fala (v2, Léo 17/12: "tem que prender do início ao fim, o intuito é viralizar")
+- Fala de parceiro de rua, curta, com gíria e zoeira, como quem desafia o amigo no grupo. Nada de locutor.
+- Entre as perguntas, uma ponte de 1 s que sobe a tensão (sortear, nunca repetir na mesma edição):
+  "Próxima, segura essa." · "Essa separa o raiz do nutella." · "Tá esquentando, hein?" · "Errou a anterior? Essa é a chance." · "Agora quero ver." · "Fácil demais? Calma."
+- Antes da 5ª: "Agora a dos de verdade. Se acertar, pode se chamar de raiz."
+- Depois do placar, a ponte pro app (tabela abaixo) e o fecho.
+
+| Ep | Abertura (0–2 s, depois da vinheta) | Ponte pro app (antes do fecho) |
+|---|---|---|
+| 1 | "Aí, parceiro. Hoje separa quem é raiz de quem só tem moto. Cinco perguntas. Bora?" | "Raiz conhece a rua de olho fechado. Mas a última troca de óleo, você lembra? O MinhaMoto lembra por você, por menos que um lanche." |
+| 2 | "Edição Quebrada. Quem é da viela gabarita. Quem é de condomínio... boa sorte." | "Quebrada ensina a se virar. Moto quebrada no meio do rolê não tem jeitinho. O MinhaMoto avisa antes." |
+| 3 | "Quebrada, parte dois. Tem gíria aqui que até o seu tio erra." | "Parceiro de verdade avisa. O MinhaMoto avisa revisão, corrente e documento. Custa menos que uma pizza e acaba com o susto." |
+| 4 | "Quebrada, parte três. Errou a primeira? Desliga o celular." | "Muito tombo e muito prejuízo começam na moto fora do prazo. Deixar no prazo é com o MinhaMoto." |
+| 5 | "Edição Motoboy. Quem vive de entrega responde de olho fechado." | "Moto parada é dia sem ganhar. Uma corrida de app já passa do preço do MinhaMoto, e ele te avisa antes da moto te deixar na mão." |
+| 6 | "Motoboy, parte dois. Bag nas costas e atenção aqui." | "Você roda o dia inteiro. Sabe quando trocou a corrente? O MinhaMoto sabe." |
+| 7 | "Motoboy, parte três. Essa é pra quem tá na pista desde antes do app de entrega." | "Raiz cuida da ferramenta de trabalho. E com o histórico no MinhaMoto, a moto ainda vende mais fácil." |
+| 8 | "Edição Estrada. BR, posto e caminhão. Bora ver quem já pegou estrada de verdade." | "Pegar a BR com a revisão vencida é pedir pra ficar no acostamento. O MinhaMoto te lembra antes da viagem." |
+| 9 | "Estrada, parte dois. Quem já viajou de moto sabe essas." | "Pneu, óleo e corrente em dia antes de sair. O MinhaMoto mostra o que tá vencendo." |
+| 10 | "Edição Oficina. Graxa na mão e ouvido no motor." | "Mecânico pergunta: quando foi a última troca? Com o MinhaMoto você responde na hora e não paga serviço repetido." |
+| 11 | "Oficina, parte dois. Essa é pra quem já sujou a mão." | "Gambiarra resolve hoje. Manutenção no prazo resolve sempre. O MinhaMoto avisa o prazo." |
+| 12 | "Edição Motoclube. Respeito ao colete, e bora." | "Irmão de estrada cuida do outro e cuida da moto. MinhaMoto pra deixar tudo em dia." |
+| 13 | "Rodada Geral: um pouco de tudo. Aqui não tem desculpa." | "Você paga um lanche que acaba em dez minutos. E a moto que te leva todo dia? O MinhaMoto cuida dela por menos." |
+| 14 | "Rodada Geral, parte dois. Última chance de provar que é raiz." | "Pane seca, a reserva avisa. O resto da moto, quem avisa é o MinhaMoto." |
+| 15 | "Vocês mandaram nos comentários. Agora aguenta." | "Comunidade raiz se ajuda. E quem cuida da moto, cuida com o MinhaMoto." |
 
 ## Mapa dos 15
 | Ep | Edição | Origem das perguntas |

@@ -1,297 +1,145 @@
-# Quiz do MinhaMoto · 15 roteiros de janeiro/2027 (rascunho, 17/12/2026)
+# Quiz do MinhaMoto · 15 roteiros de janeiro/2027 (rascunho v2, 17/12/2026)
 
-Pedido do Léo (17/12): 15 episódios de cada quadro pra janeiro, pra lapidar e depois produzir em massa. **Tudo aqui é rascunho até o OK do Léo, um episódio por vez.**
+Pedido do Léo (17/12): 15 episódios de cada quadro pra janeiro. **v2 (17/12, 20h28):** o Léo pediu quiz **variado**, com coisa que o motoqueiro sabe e curte ("que brisa"), não só manutenção. Por isso a v1 (toda tirada do manual do app) virou 4 episódios de manutenção dentro de uma série mais variada: pilotagem, lei, equipamento, tipos de moto, corrida, curiosidades. **Tudo rascunho até o OK do Léo, um episódio por vez.**
 
-## Regras que este arquivo segue (DESIGN-MINHAMOTO, quadro "Quiz do MinhaMoto")
-- 5 perguntas por episódio, nesta ordem: 2 fáceis, 1 média, 1 difícil, 1 muito difícil. Nunca sobre uma marca específica.
-- Todo fato vem do conteúdo do próprio app (`minhamotooficial/src/data/content.ts`: luzes do painel, sintomas, checklists e glossário). A coluna "fonte" diz de onde.
-- 3 opções por pergunta, contagem de 5 segundos com as opções já na tela, pausa real sem voz pra pessoa responder.
-- O app só aparece na chamada final. Nada de bloco explicando o app.
-- Fecho de todo episódio: "Agora conta pra gente: qual é o seu nível?" + níveis + pedido de comentário → "Segue o MinhaMoto" → "E baixa agora o MinhaMoto, na App Store ou na Play Store!" com os selos. Sem preço.
-- Estética fixa: título "Quiz do MinhaMoto" com a moto do logo acima do texto, apresentador de capacete com olhos de LED, plateia de 24 de costas, sem número de episódio na tela.
-- A explicação depois de cada resposta é curta (uma frase), dita pelo apresentador.
-- Aqui a certa está marcada em negrito; na produção, a posição da certa varia (não deixar sempre B).
+## Regras deste quadro (DESIGN-MINHAMOTO + Léo 17/12)
+- 5 perguntas: 2 fáceis, 1 média, 1 difícil, 1 muito difícil.
+- **Nunca pergunta de marca ou modelo específico:** quem não tem aquela marca não sabe responder e larga o vídeo.
+- Pergunta que conecta com motoqueiro: o que ele vive na rua, o que ele curte, o que ele discute no grupo.
+- 3 opções, contagem de 5 s com as opções na tela, pausa real sem voz. A posição da certa varia na produção.
+- Explicação de uma frase depois de cada resposta, com uma zoeira leve quando couber.
+- O app só aparece na chamada final. Fecho: "Agora conta pra gente: qual é o seu nível?" + níveis + comentário → "Segue o MinhaMoto" → "E baixa agora o MinhaMoto, na App Store ou na Play Store!" + selos. Sem preço.
+- Fonte: "app" = conteúdo do próprio MinhaMoto (`content.ts`). "conferir" = fato geral que precisa de link antes de gravar (lei, física, história). Nada vai pro vídeo sem fonte.
 
-## Mapa dos 15
-| Ep | Tema | Gancho de abertura |
+## Mapa
+| Ep | Tema | Gancho |
 |---|---|---|
 | 1 | Peças da moto | "Você sabe o nome das peças da sua moto? Vamos ver." |
-| 2 | Luzes do painel | "Acendeu uma luz no painel. Você sabe o que ela quer dizer?" |
-| 3 | Freios | "Freio não é lugar pra chute. Bora testar." |
-| 4 | Corrente e relação | "A corrente da sua moto tá pedindo socorro e você nem sabe." |
-| 5 | Chuva e lavagem | "Choveu? Lavou a moto? Então presta atenção." |
-| 6 | Moto parada | "Deixou a moto parada um mês? Responde essa." |
-| 7 | Barulhos e fumaça | "Sua moto fala. Você entende?" |
-| 8 | Siglas | "ABS, CBS, CVT... você sabe o que é ou só finge?" |
-| 9 | O motor por dentro | "Quem abre o motor sabe. E você?" |
-| 10 | Checklist antes de rodar | "Dez segundos antes de sair salvam o seu dia." |
-| 11 | Parte elétrica | "Moto que não pega também tem culpado. Adivinha qual." |
-| 12 | Scooter e embreagem | "Quem anda de scooter acha que sabe tudo. Será?" |
-| 13 | E agora, o que eu faço? | "Deu problema no meio do caminho. Qual é a atitude certa?" |
+| 2 | Pilotagem de verdade | "Pilotar todo mundo pilota. Saber pilotar é outra coisa." |
+| 3 | Luzes do painel | "Acendeu uma luz no painel. Você sabe o que ela quer?" |
+| 4 | Lei e trânsito | "Essa aqui livra você de multa. Ou não." |
+| 5 | Tipos de moto | "Naked, trail, custom... você sabe a diferença ou só finge?" |
+| 6 | Chuva | "Choveu. Quem sabe chega, quem não sabe cai." |
+| 7 | Equipamento | "Seu capacete te protege mesmo? Responde aí." |
+| 8 | Freios | "Freio não é lugar pra chute. Bora." |
+| 9 | Motor sem segredo | "Cilindrada, torque, cavalo... bora ver se você manja." |
+| 10 | Pneus | "Pneu é a única coisa que encosta no chão. E você cuida?" |
+| 11 | Corrida e pista | "Quem assiste corrida de moto vai gabaritar. Será?" |
+| 12 | Corrente e manutenção | "A corrente da sua moto tá pedindo socorro e você nem sabe." |
+| 13 | Curiosidades da moto | "Coisa de moto que nem motoqueiro velho sabe." |
 | 14 | Verdade ou mito | "Seu tio te falou. Mas é verdade?" |
-| 15 | Especial Mestre da Oficina | "Só pergunta difícil. Hoje separa o mecânico do curioso." |
+| 15 | Especial Mestre | "Só pergunta casca grossa. Hoje separa o raiz do curioso." |
 
 ---
 
 ## Ep 1 · Peças da moto
-1. **Fácil:** Qual peça solta a faísca que faz o motor funcionar?
-   A) **Vela** · B) Bateria · C) Retentor
-   Explica: "A vela é a faísca. Gasta, a moto pega mal e bebe mais." (glossário: Vela)
-2. **Fácil:** Acendeu a luz do ABS. O freio parou de funcionar?
-   A) Sim, parou tudo · B) **Não, só perdeu o antitravamento** · C) Só o de trás parou
-   Explica: "Freio continua, só sem a ajuda do ABS. Vai com calma." (luzes: ABS)
-3. **Média:** Corrente, coroa e pinhão gastos. Como é o certo trocar?
-   A) Só a corrente · B) Só a coroa · C) **Os três juntos, em kit**
-   Explica: "Peça nova com peça gasta acaba com a nova rapidinho." (glossário: Relação)
-4. **Difícil:** Tem óleo escorrendo no tubo da suspensão da frente. Qual peça deu problema?
-   A) **Retentor** · B) Pastilha · C) Cárter
-   Explica: "Óleo na bengala é retentor pedindo troca." (glossário: Bengala, Retentor)
-5. **Muito difícil:** Os dentes da coroa estão "em gancho". O que isso quer dizer?
-   A) Coroa nova, ainda amaciando · B) **A coroa chegou no fim da vida** · C) A corrente está frouxa demais
-   Explica: "Dente em gancho é coroa no fim. Troca o kit." (glossário: Coroa)
+1. **Fácil:** Qual peça solta a faísca que faz o motor funcionar? · A) **Vela** · B) Bateria · C) Retentor · "Vela gasta: moto pega mal e bebe mais." (app)
+2. **Fácil:** Acendeu a luz do ABS. O freio parou de funcionar? · A) Sim, parou tudo · B) **Não, só perdeu o antitravamento** · C) Só o de trás parou · "Freio continua, só sem a ajuda. Vai na calma." (app)
+3. **Média:** Corrente, coroa e pinhão gastos. Como é o certo trocar? · A) Só a corrente · B) Só a coroa · C) **Os três juntos, em kit** · "Peça nova com peça gasta acaba com a nova rapidinho." (app)
+4. **Difícil:** Óleo escorrendo no tubo da suspensão da frente. Qual peça deu problema? · A) **Retentor** · B) Pastilha · C) Cárter · "Óleo na bengala é retentor pedindo troca." (app)
+5. **Muito difícil:** Os dentes da coroa estão "em gancho". O que quer dizer? · A) Coroa nova amaciando · B) **A coroa chegou no fim da vida** · C) Corrente frouxa demais · "Dente em gancho, troca o kit." (app)
 
-## Ep 2 · Luzes do painel
-1. **Fácil:** Acendeu a luz com a letra "N" no painel. O que é?
-   A) **Moto em ponto morto** · B) Nível de óleo baixo · C) Modo noturno
-   Explica: "N é neutro, o jeito seguro de dar a partida." (luzes: Ponto morto)
-2. **Fácil:** Acendeu a luz da reserva. O que fazer?
-   A) Rodar até a moto morrer · B) **Abastecer na próxima chance** · C) Desligar a moto na hora
-   Explica: "E não vive na reserva: a sujeira do fundo do tanque circula." (luzes: Reserva; uso cotidiano: Combustível)
-3. **Média:** A luz da pressão do óleo acendeu andando. Primeira atitude?
-   A) Acelerar até em casa · B) **Parar em lugar seguro e desligar o motor** · C) Ignorar se a moto estiver andando bem
-   Explica: "Pressão de óleo não se discute. Para, desliga e confere o nível." (luzes: Pressão do óleo)
-4. **Difícil:** A luz de injeção (FI) acendeu, mas a moto anda normal. O que fazer?
-   A) Parar na hora e chamar guincho · B) **Seguir com cuidado e agendar a leitura com scanner** · C) Desligar e ligar até apagar
-   Explica: "A central achou falha num sensor. Scanner diz qual." (luzes: Injeção/FI)
-5. **Muito difícil:** A luz de reserva acende mesmo com o tanque cheio. Qual é o provável culpado?
-   A) Gasolina adulterada · B) **Sensor de nível do tanque** · C) Bateria fraca
-   Explica: "Tanque cheio e luz acesa é o sensor mentindo." (luzes: Reserva, quando ir à oficina)
+## Ep 2 · Pilotagem de verdade
+1. **Fácil:** Na curva, pra onde você deve olhar? · A) Pro chão, perto da roda · B) **Pra onde você quer ir, a saída da curva** · C) Pro painel · "A moto vai pra onde o olho vai." (conferir)
+2. **Fácil:** Qual freio segura mais a moto numa freada forte? · A) **O da frente** · B) O de trás · C) Os dois igualzinho · "O peso vai pra frente: a roda da frente faz a maior parte." (conferir)
+3. **Média:** Distância segura do veículo da frente, no seco. Qual é a regra? · A) Um carro de distância · B) **Pelo menos 2 segundos** · C) Colado, pra ninguém entrar na frente · "Conta 'mil e um, mil e dois' depois que ele passar de um ponto." (conferir)
+4. **Difícil:** Reduzir a marcha pra ajudar a moto a perder velocidade tem nome. Qual? · A) **Freio motor** · B) Contragiro · C) Embreagem seca · "Ajuda, mas não substitui o freio." (conferir)
+5. **Muito difícil:** Em velocidade, pra moto inclinar pra direita, você empurra qual lado do guidão? · A) **O direito** · B) O esquerdo · C) Nenhum, só o corpo · "É o contraesterço. Parece errado, mas é assim que a moto deita." (conferir)
 
-## Ep 3 · Freios
-1. **Fácil:** Antes de sair, como testar o freio rapidinho?
-   A) **Apertar os dois freios com a moto parada** · B) Frear forte na primeira esquina · C) Olhar a cor do disco
-   Explica: "Aperta e sente a firmeza. Leva dois segundos." (checklist: Freios)
-2. **Fácil:** Ouviu barulho de metal contra metal ao frear. E agora?
-   A) Rodar mais uns dias · B) Passar óleo no disco · C) **Parar de rodar e ver as pastilhas**
-   Explica: "Metal com metal é pastilha no fim comendo o disco." (cuidados: Freios, Ruído metálico)
-3. **Média:** O manete do freio ficou "esponjoso", vai quase até o fim. O que pode ser?
-   A) **Ar no sistema, fluido velho ou pastilha no fim** · B) Pneu murcho · C) Corrente frouxa
-   Explica: "Freio mole não é confiável. Sangria e revisão." (sintomas: Freio esponjoso)
-4. **Difícil:** O guidão treme quando você freia. Qual é a causa mais comum?
-   A) Pneu careca · B) **Disco empenado** · C) Óleo do motor velho
-   Explica: "Disco empenado faz trepidar. Também pode ser rolamento com folga." (sintomas: Trepidação)
-5. **Muito difícil:** Freio a tambor não tem pastilha. Que peça faz o atrito lá dentro?
-   A) Rotor · B) **Sapata** · C) Pinça
-   Explica: "A sapata trabalha por dentro do cubo da roda." (glossário: Sapata)
+## Ep 3 · Luzes do painel
+1. **Fácil:** Acendeu a luz com a letra "N". O que é? · A) **Moto em ponto morto** · B) Nível de óleo baixo · C) Modo noturno · "N é neutro, o jeito seguro de dar a partida." (app)
+2. **Fácil:** Acendeu a luz da reserva. O que fazer? · A) Rodar até morrer · B) **Abastecer na próxima chance** · C) Desligar a moto na hora · "E não vive na reserva: a sujeira do fundo do tanque circula." (app)
+3. **Média:** A luz da pressão do óleo acendeu andando. Primeira atitude? · A) Acelerar até em casa · B) **Parar em lugar seguro e desligar** · C) Ignorar se estiver andando bem · "Pressão de óleo não se discute." (app)
+4. **Difícil:** Luz de injeção acesa, moto andando normal. E aí? · A) Parar e chamar guincho · B) **Seguir com cuidado e agendar leitura com scanner** · C) Liga e desliga até apagar · "A central achou falha num sensor. O scanner diz qual." (app)
+5. **Muito difícil:** A luz de reserva acende com o tanque cheio. Culpado? · A) Gasolina adulterada · B) **Sensor de nível do tanque** · C) Bateria fraca · "Tanque cheio e luz acesa é o sensor mentindo." (app)
 
-## Ep 4 · Corrente e relação
-1. **Fácil:** O que a corrente da moto faz?
-   A) Segura o motor no quadro · B) **Leva a força do motor pra roda de trás** · C) Liga o freio traseiro
-   Explica: "Corrente, coroa e pinhão: a relação que faz a moto andar." (glossário: Relação)
-2. **Fácil:** Choveu muito. O que acontece com a corrente?
-   A) Fica mais lubrificada · B) Nada · C) **A chuva lava o lubrificante**
-   Explica: "Depois da chuva: limpa e lubrifica." (depois da chuva: Corrente)
-3. **Média:** De quanto em quanto tempo limpar e lubrificar a corrente?
-   A) **A cada 500 a 1.000 km** · B) Só na revisão de 10 mil · C) Uma vez por ano
-   Explica: "E com produto próprio, nada de óleo queimado." (cuidados: Corrente e relação)
-4. **Difícil:** Corrente apertada demais. O que pode acontecer?
-   A) A moto fica mais rápida · B) **Pode quebrar** · C) Gasta menos pneu
-   Explica: "Apertada demais quebra, folgada demais pula. Vale a folga do manual." (cuidados: Folga)
-5. **Muito difícil:** Entre coroa e pinhão, qual desgasta mais rápido?
-   A) A coroa, porque é maior · B) Os dois igual · C) **O pinhão, porque é menor e gira mais**
-   Explica: "Menor, gira mais vezes e gasta antes." (glossário: Pinhão)
+## Ep 4 · Lei e trânsito
+1. **Fácil:** De moto, o farol tem que ficar aceso de dia? · A) **Sim, dia e noite** · B) Só à noite · C) Só na estrada · "Farol baixo aceso o tempo todo. Multa boba de tomar." (conferir: CTB)
+2. **Fácil:** Capacete é obrigatório pra quem? · A) Só pro piloto · B) **Piloto e garupa** · C) Só na estrada · "Cabeça de garupa também não tem estepe." (conferir: CTB)
+3. **Média:** Andar no corredor entre os carros é proibido pelo Código de Trânsito? · A) Sim, dá multa sempre · B) **Não tem proibição específica** · C) Só é liberado pra motoboy · "O artigo que proibia foi vetado. Mas corredor exige juízo." (conferir: CTB, veto)
+4. **Difícil:** Garupa criança: a partir de que idade pode? · A) 5 anos · B) 7 anos · C) **10 anos** · "Abaixo de 10 é infração gravíssima." (conferir: CTB art. 244)
+5. **Muito difícil:** Viseira fumê, à noite. Pode? · A) Pode, se for original · B) **Não pode** · C) Só na cidade · "Fumê é só de dia. À noite, viseira clara." (conferir: resolução do Contran)
 
-## Ep 5 · Chuva e lavagem
-1. **Fácil:** Primeiras freadas depois da chuva. Como o freio responde?
-   A) Mais forte · B) **Mais fraco, o disco molhado responde menos** · C) Igual
-   Explica: "Freia antes e com calma nos primeiros metros." (depois da chuva: Freios)
-2. **Fácil:** Lavar a moto: com o motor quente ou frio?
-   A) Quente, sai mais sujeira · B) **Frio** · C) Tanto faz
-   Explica: "Água no motor quente mancha e pode trincar." (lavagem: Motor frio)
-3. **Média:** Pode mirar a lavadora de alta pressão nos rolamentos?
-   A) Pode, limpa melhor · B) Só no inverno · C) **Não, tira a graxa e força os retentores**
-   Explica: "Lava-jato em rolamento é peça trocada antes da hora." (lavagem: Sem alta pressão)
-4. **Difícil:** Onde NÃO jogar jato d'água depois da chuva ou na lavagem?
-   A) No banco · B) **Conectores, painel e chave** · C) Nos pneus
-   Explica: "Água na parte elétrica é pane esperando acontecer." (depois da chuva: Elétrica)
-5. **Muito difícil:** Acabou de lavar. Qual é o certo antes de guardar?
-   A) **Rodar uns metros, secar os freios e lubrificar a corrente** · B) Guardar molhada mesmo · C) Ligar e deixar acelerando parada
-   Explica: "Três passos e a moto não amanhece reclamando." (lavagem: Depois)
+## Ep 5 · Tipos de moto
+1. **Fácil:** Moto "naked" é a que... · A) **Não tem carenagem** · B) Não tem placa · C) Vem sem banco · "Pelada mesmo: motor à mostra." (conferir)
+2. **Fácil:** Scooter troca de marcha como? · A) Pedal no pé · B) **Sozinha, é automática** · C) Botão no guidão · "Acelera e vai. O câmbio é por correia." (app: CVT)
+3. **Média:** Moto "trail" foi feita pra quê? · A) Só pista de corrida · B) **Asfalto e terra** · C) Só entrega · "Encara buraco, terra e estrada." (conferir)
+4. **Difícil:** O que diferencia uma "big trail"? · A) **Motor grande pra viajar longe, no asfalto ou na terra** · B) Ser só de terra · C) Ter três rodas · "A moto de quem quer sumir no mapa." (conferir)
+5. **Muito difícil:** Moto "custom" tem qual característica clássica? · A) Guidão baixo e pilotagem deitada · B) **Banco baixo, pés à frente e postura relaxada** · C) Pneu de trilha · "Sem pressa, com estilo." (conferir)
 
-## Ep 6 · Moto parada
-1. **Fácil:** Moto parada há muito tempo. Qual peça mais sofre?
-   A) Retrovisor · B) **Bateria** · C) Banco
-   Explica: "Bateria descarrega parada. Mantenedor resolve." (glossário: Bateria)
-2. **Fácil:** Qual é o primeiro sinal de que a bateria está no fim?
-   A) Farol mais forte · B) **Partida lenta** · C) Pneu murcho
-   Explica: "Se o motor demora pra girar, a bateria tá avisando." (bateria e elétrica: Partida lenta)
-3. **Média:** Vai deixar a moto parada mais de um mês. O que fazer com a bateria?
-   A) Nada · B) Tirar e lavar · C) **Desconectar ou usar carregador mantenedor**
-   Explica: "Depois de uns 30 dias, desconecta ou mantém carregada." (moto parada: Bateria)
-4. **Difícil:** E os pneus da moto que vai ficar parada?
-   A) Esvaziar um pouco · B) **Calibrar um pouco acima e mudar a moto de lugar às vezes** · C) Deixar no chão sem mexer
-   Explica: "Assim o pneu não deforma no mesmo ponto." (moto parada: Pneus)
-5. **Muito difícil:** Moto vai ficar parada. Tanque cheio ou vazio?
-   A) **Cheio** · B) Vazio · C) Na reserva
-   Explica: "Etanol velho oxida o sistema. Tanque cheio ajuda." (moto parada: Combustível)
+## Ep 6 · Chuva
+1. **Fácil:** Primeiras freadas depois da chuva. O freio responde... · A) Mais forte · B) **Mais fraco, disco molhado responde menos** · C) Igual · "Freia antes e com calma." (app)
+2. **Fácil:** Na chuva, o que escorrega mais? · A) Asfalto liso · B) **Faixa pintada e tampa de bueiro** · C) Paralelepípedo seco · "Pintura e metal molhados viram sabão." (conferir)
+3. **Média:** Quando a chuva começa, a pista fica pior... · A) **Nos primeiros minutos** · B) No meio do temporal · C) Depois que para · "A garoa mistura com o óleo da pista. Por isso derruba mais." (conferir)
+4. **Difícil:** O pneu perde contato com o chão por causa da água. Nome disso? · A) **Aquaplanagem** · B) Derrapagem seca · C) Empeno · "Por isso sulco de pneu importa." (conferir)
+5. **Muito difícil:** Depois de pegar chuva, o que a corrente precisa? · A) Nada · B) **Limpar e lubrificar: a chuva lava o lubrificante** · C) Ficar no sol · "Chuva tira a proteção. Corrente seca gasta o kit." (app)
 
-## Ep 7 · Barulhos e fumaça
-1. **Fácil:** Apareceu um barulho novo na moto. O que fazer?
-   A) Aumentar o som do fone · B) **Anotar e ficar de olho, barulho novo é informação** · C) Esperar sumir sozinho
-   Explica: "Todo som novo vai pro histórico da moto." (uso cotidiano: Ruídos novos)
-2. **Fácil:** Barulho metálico vindo da corrente. Causa mais comum?
-   A) **Falta de lubrificação ou folga errada** · B) Pneu careca · C) Gasolina ruim
-   Explica: "Limpa, lubrifica e confere a folga." (sintomas: Barulho na corrente)
-3. **Média:** Fumaça branca ou azulada saindo do escapamento pode ser o quê?
-   A) Motor novo amaciando · B) **Queima de óleo ou água no motor** · C) Gasolina de qualidade
-   Explica: "Confere o nível do óleo. Fumaça constante é caso de oficina." (sintomas: Fumaça)
-4. **Difícil:** Folga de válvulas fora do especificado. O que a moto mostra?
-   A) Mais força · B) **Barulho, perda de força e desgaste** · C) Nada, só na revisão
-   Explica: "Válvula desregulada fala alto no cabeçote." (glossário: Folga de válvulas)
-5. **Muito difícil:** Barulho e folga nas rodas ou na direção apontam pra qual peça?
-   A) **Rolamento** · B) Vela · C) Embreagem
-   Explica: "Rolamento com folga pede troca, e na direção é segurança." (glossário: Rolamento)
+## Ep 7 · Equipamento
+1. **Fácil:** Qual capacete protege o queixo? · A) Aberto · B) **Fechado (integral)** · C) Os dois igual · "Numa queda de frente, o queixo é o primeiro a bater." (conferir)
+2. **Fácil:** Pilotar de chinelo é seguro? · A) Pode, se for perto · B) **Não, o pé fica sem proteção nenhuma** · C) Só de dia · "Chinelo não segura nem a sua dignidade." (conferir: CTB proíbe calçado que não se firma no pé)
+3. **Média:** Seu capacete caiu feio no chão. E agora? · A) Se não trincou por fora, tá ok · B) **Pode ter perdido a proteção por dentro: o ideal é trocar** · C) É só lixar · "O isopor de dentro amassa e não volta." (conferir)
+4. **Difícil:** Numa queda, a luva protege principalmente o quê? · A) Esquentar a mão · B) **A palma, que é a primeira a tocar o chão** · C) O celular · "O instinto é pôr a mão no chão." (conferir)
+5. **Muito difícil:** O selo do Inmetro no capacete serve pra quê? · A) Enfeite · B) **Mostrar que ele foi certificado, como a lei exige** · C) Mostrar a cor original · "Sem selo é multa e é risco." (conferir: CTB/Contran)
 
-## Ep 8 · Siglas
-1. **Fácil:** O que o ABS faz?
-   A) Aumenta a velocidade · B) **Evita travar a roda na freada forte** · C) Liga o farol sozinho
-   Explica: "Freada forte ou chão liso: a roda não trava." (glossário: ABS)
-2. **Fácil:** Moto com "injeção eletrônica" não tem qual peça?
-   A) Vela · B) **Carburador** · C) Corrente
-   Explica: "Central e sensores fazem o serviço do carburador." (glossário: Injeção eletrônica)
-3. **Média:** CBS (ou UBS) é o quê?
-   A) Câmbio automático · B) **Freio combinado: um manete freia as duas rodas** · C) Controle de tração
-   Explica: "Um manete divide a frenagem entre frente e trás." (glossário: CBS/UBS)
-4. **Difícil:** Scooter com CVT usa o quê no lugar das marchas?
-   A) **Correia e variador** · B) Corrente dupla · C) Embreagem no pé
-   Explica: "CVT é câmbio automático de correia." (glossário: CVT)
-5. **Muito difícil:** Luz "FI" acesa no painel indica problema onde?
-   A) Freio · B) Farol · C) **Sistema de injeção ou algum sensor**
-   Explica: "FI é a injeção avisando. Scanner lê o código." (luzes: Injeção/FI)
+## Ep 8 · Freios
+1. **Fácil:** Como testar o freio rapidinho antes de sair? · A) **Apertar os dois com a moto parada** · B) Frear forte na primeira esquina · C) Olhar a cor do disco · "Aperta e sente a firmeza." (app)
+2. **Fácil:** Barulho de metal contra metal ao frear. E agora? · A) Roda mais uns dias · B) Passa óleo no disco · C) **Para de rodar e vê as pastilhas** · "Pastilha no fim come o disco." (app)
+3. **Média:** O manete ficou "esponjoso", vai quase até o fim. O que pode ser? · A) **Ar no sistema, fluido velho ou pastilha no fim** · B) Pneu murcho · C) Corrente frouxa · "Freio mole não é confiável." (app)
+4. **Difícil:** O guidão treme quando você freia. Causa mais comum? · A) Pneu careca · B) **Disco empenado** · C) Óleo velho · "Ou rolamento com folga. Leva pra medir." (app)
+5. **Muito difícil:** Freio a tambor não tem pastilha. Que peça faz o atrito? · A) Rotor · B) **Sapata** · C) Pinça · "Trabalha por dentro do cubo da roda." (app)
 
-## Ep 9 · O motor por dentro
-1. **Fácil:** Onde fica o óleo do motor?
-   A) No tanque · B) **No cárter, embaixo do motor** · C) No guidão
-   Explica: "O cárter guarda o óleo, e o dreno fica nele." (glossário: Cárter)
-2. **Fácil:** Filtro de ar sujo faz o quê com a moto?
-   A) Nada · B) Deixa mais rápida · C) **Rouba força e aumenta o consumo**
-   Explica: "Motor respira mal e bebe mais." (glossário: Filtro de ar)
-3. **Média:** O filtro de óleo é trocado quando?
-   A) **Junto com o óleo ou em trocas alternadas** · B) Nunca · C) Só quando a moto fumaçar
-   Explica: "Segue o manual: junto ou de uma troca sim, outra não." (glossário: Filtro de óleo)
-4. **Difícil:** Toda moto tem radiador?
-   A) Sim, todas · B) **Não, só as refrigeradas a líquido** · C) Só as de 50 cc
-   Explica: "Radiador é coisa de moto líquido-refrigerada, e tem que ficar limpo." (glossário: Radiador)
-5. **Muito difícil:** Luz de temperatura acendeu e repete toda semana. O que pode ser?
-   A) Pneu velho · B) **Fluido, ventoinha ou bomba d'água** · C) Corrente seca
-   Explica: "Motor quente que se repete tem causa no arrefecimento." (luzes: Temperatura)
+## Ep 9 · Motor sem segredo
+1. **Fácil:** O "cc" da moto quer dizer o quê? · A) **Centímetros cúbicos, o tamanho do motor** · B) Cavalos de corrida · C) Consumo na cidade · "Cilindrada é o volume que o motor respira." (conferir)
+2. **Fácil:** O ponteiro que mostra o giro do motor se chama? · A) Velocímetro · B) **Conta-giros** · C) Hodômetro · "RPM é rotação por minuto." (conferir)
+3. **Média:** E qual mostra quantos quilômetros a moto já rodou? · A) Conta-giros · B) Velocímetro · C) **Hodômetro** · "É ele que diz a hora da troca de óleo." (conferir)
+4. **Difícil:** Potência é medida em cavalos. E a "força de giro", que te arranca no farol? · A) **Torque** · B) Cilindrada · C) Compressão · "Cavalo é velocidade. Torque é tranco." (conferir)
+5. **Muito difícil:** Por que moto dois tempos solta fumaça? · A) **Queima óleo misturado com a gasolina** · B) Motor sempre com defeito · C) Gasolina ruim · "O óleo vai junto pra dentro do motor." (conferir)
 
-## Ep 10 · Checklist antes de rodar
-1. **Fácil:** De quanto em quanto tempo conferir a calibragem do pneu?
-   A) Uma vez por ano · B) **A cada 7 a 15 dias** · C) Só quando furar
-   Explica: "Olha o pneu e calibra com frequência." (antes de rodar: Pneus)
-2. **Fácil:** Quanto tempo leva conferir farol, lanterna, freio e setas?
-   A) **Uns 10 segundos** · B) Meia hora · C) Só a oficina consegue
-   Explica: "Dez segundos e você sai visto na rua." (antes de rodar: Luzes)
-3. **Média:** Como conferir o nível do óleo do jeito certo?
-   A) Com a moto no descanso lateral · B) **Com a moto no nível, pelo visor ou vareta** · C) Com o motor ligado
-   Explica: "Inclinada, a leitura engana." (antes de rodar: Óleo)
-4. **Difícil:** Nos primeiros minutos depois de ligar, como pilotar?
-   A) Giro alto pra esquentar logo · B) **Sem exigir giro alto** · C) Deixar ligada parada 20 minutos
-   Explica: "Roda leve no começo e o motor agradece." (uso cotidiano: Aquecimento)
-5. **Muito difícil:** Qual é a hora certa de dar a partida com segurança?
-   A) **Com o câmbio em ponto morto** · B) Engatada em primeira · C) Com o farol alto ligado
-   Explica: "Luz do N acesa, partida segura." (luzes: Ponto morto)
+## Ep 10 · Pneus
+1. **Fácil:** De quanto em quanto tempo conferir a calibragem? · A) Uma vez por ano · B) **A cada 7 a 15 dias** · C) Só quando furar · "Pneu murcho é moto pesada e pneu gasto." (app)
+2. **Fácil:** Calibrar com o pneu frio ou quente? · A) **Frio** · B) Quente · C) Tanto faz · "Quente, o ar dilata e a leitura engana." (conferir)
+3. **Média:** Pra que serve a marquinha no fundo do sulco do pneu (TWI)? · A) Enfeite · B) **Mostrar o limite de desgaste** · C) Mostrar o lado de montar · "Chegou no TWI, trocou." (conferir)
+4. **Difícil:** Pneu "sem câmara" também é chamado de? · A) Radial · B) **Tubeless** · C) Slick · "Furou, segura o ar por mais tempo." (conferir)
+5. **Muito difícil:** Moto vai ficar parada um tempão. E o pneu? · A) Esvaziar um pouco · B) **Calibrar um pouco acima e mudar a moto de lugar às vezes** · C) Nada · "Assim ele não deforma no mesmo ponto." (app)
 
-## Ep 11 · Parte elétrica
-1. **Fácil:** Qual peça alimenta partida, painel e luzes?
-   A) **Bateria** · B) Vela · C) Filtro de ar
-   Explica: "É ela que segura a parte elétrica toda." (glossário: Bateria)
-2. **Fácil:** O pisca ficou mais rápido que o normal. O que costuma ser?
-   A) Pisca turbo · B) **Lâmpada queimada** · C) Bateria nova
-   Explica: "Pisca acelerado é lâmpada pedindo troca." (luzes: Seta)
-3. **Média:** Nenhuma seta funciona. Por onde começar?
-   A) Trocar o guidão · B) **Relé ou fusível** · C) Trocar a bateria
-   Explica: "Tudo apagado de uma vez aponta pra relé ou fusível." (luzes: Seta)
-4. **Difícil:** Luz de bateria/carga acesa andando. O que evitar?
-   A) **Desligar o motor longe de casa** · B) Usar o farol baixo · C) Andar devagar
-   Explica: "A bateria pode não estar recarregando. Desliga os extras e vai pra casa." (luzes: Bateria)
-5. **Muito difícil:** Falha elétrica que vai e volta. Qual é o culpado mais comum?
-   A) Pneu · B) **Terminais da bateria sujos ou frouxos** · C) Óleo velho
-   Explica: "Terminal limpo e apertado evita falha intermitente." (bateria e elétrica: Terminais)
+## Ep 11 · Corrida e pista
+1. **Fácil:** Bandeira quadriculada significa? · A) Largada · B) **Fim da corrida** · C) Pista molhada · "Viu ela, acabou." (conferir)
+2. **Fácil:** E a bandeira vermelha? · A) **Corrida interrompida** · B) Volta mais rápida · C) Último colocado · "Parou tudo." (conferir)
+3. **Média:** Bandeira amarela no trecho. O que o piloto não pode fazer? · A) Frear · B) **Ultrapassar** · C) Trocar de marcha · "Amarela é perigo à frente." (conferir)
+4. **Difícil:** A peça no joelho do macacão que raspa no chão na curva se chama? · A) **Slider** · B) Spoiler · C) Patim · "Joelho no chão, e o slider paga a conta." (conferir)
+5. **Muito difícil:** O "quick shifter" faz o quê? · A) Liga a moto sem chave · B) **Troca marcha sem usar a embreagem** · C) Desliga o ABS · "Troca de corrida, em milésimos." (conferir)
 
-## Ep 12 · Scooter, embreagem e partida
-1. **Fácil:** Scooter automática troca marcha com o quê?
-   A) Pedal no pé esquerdo · B) **Sozinha, com correia e variador** · C) Botão no guidão
-   Explica: "É o CVT trabalhando." (glossário: CVT)
-2. **Fácil:** O que a embreagem faz?
-   A) **Liga e desliga o motor do câmbio** · B) Freia a roda da frente · C) Esfria o motor
-   Explica: "Acopla motor e câmbio na hora certa." (glossário: Embreagem)
-3. **Média:** Você acelera, o giro sobe e a moto não anda junto. O que é?
-   A) **Embreagem patinando** · B) Pneu cheio demais · C) Freio preso
-   Explica: "Acelera e não anda na mesma proporção: embreagem." (glossário: Embreagem)
-4. **Difícil:** Moto ruim de pegar de manhã. Quais são os suspeitos?
-   A) Retrovisor e banco · B) **Bateria fraca, vela gasta ou combustível velho** · C) Corrente e coroa
-   Explica: "Testa a bateria e vê a idade da vela e do combustível." (sintomas: Partida difícil)
-5. **Muito difícil:** Bateria boa e a moto continua ruim de pegar. Próximo passo?
-   A) Trocar a corrente · B) Calibrar o pneu · C) **Avaliar ignição e injeção**
-   Explica: "Se não é bateria, o problema mora na ignição ou na injeção." (sintomas: Partida difícil)
+## Ep 12 · Corrente e manutenção
+1. **Fácil:** O que a corrente faz? · A) Segura o motor · B) **Leva a força do motor pra roda de trás** · C) Liga o freio · "Corrente, coroa e pinhão: a relação." (app)
+2. **Fácil:** Choveu muito. O que acontece com a corrente? · A) Fica mais lubrificada · B) Nada · C) **A chuva lava o lubrificante** · "Depois da chuva: limpa e lubrifica." (app)
+3. **Média:** De quanto em quanto tempo limpar e lubrificar a corrente? · A) **A cada 500 a 1.000 km** · B) Só na revisão de 10 mil · C) Uma vez por ano · "Com produto próprio, nada de óleo queimado." (app)
+4. **Difícil:** Corrente apertada demais. O que pode acontecer? · A) Moto mais rápida · B) **Pode quebrar** · C) Gasta menos pneu · "Apertada quebra, folgada pula. Vale a do manual." (app)
+5. **Muito difícil:** Coroa ou pinhão: quem gasta mais rápido? · A) A coroa, é maior · B) Igual · C) **O pinhão, é menor e gira mais** · "Menor, gira mais e gasta antes." (app)
 
-## Ep 13 · E agora, o que eu faço?
-1. **Fácil:** Pastilha de freio chegou no limite. O que acontece se continuar rodando?
-   A) Nada · B) **Ela começa a comer o disco** · C) Freia melhor
-   Explica: "Pastilha é barata. Disco não." (glossário: Pastilha)
-2. **Fácil:** Na cidade, atrás de outro carro, qual farol usar?
-   A) Alto, pra ver melhor · B) **Baixo** · C) Desligado
-   Explica: "Farol alto ofusca quem tá na frente." (luzes: Farol alto)
-3. **Média:** Luz do óleo acesa, você parou e o nível está normal. E agora?
-   A) Seguir viagem · B) Completar o óleo mesmo assim · C) **Não rodar e levar à oficina**
-   Explica: "Nível ok e luz acesa é problema de pressão. Não arrisca." (luzes: Pressão do óleo)
-4. **Difícil:** Luz do ABS acendeu e não apagou nem depois de religar a moto. O que fazer?
-   A) **Rodar com calma e levar pra diagnóstico** · B) Ignorar · C) Desligar o ABS no fusível
-   Explica: "O freio funciona, mas o ABS precisa ser visto." (luzes: ABS)
-5. **Muito difícil:** Fluido de freio escurecido. Quer dizer o quê?
-   A) Fluido novo · B) **Hora de manutenção no freio** · C) Moto bem cuidada
-   Explica: "Fluido escuro ou baixo é sinal de manutenção." (cuidados: Freios, Fluido)
+## Ep 13 · Curiosidades da moto
+1. **Fácil:** O "mata-cachorro" da moto é o quê? · A) **Protetor do motor e da carenagem** · B) Buzina alta · C) Escapamento esportivo · "Nome feio, função boa: segura o tombo." (conferir)
+2. **Fácil:** Pedaleira é? · A) **Onde você apoia o pé** · B) O pedal de freio · C) O descanso lateral · "A garupa também tem a dela." (conferir)
+3. **Média:** A primeira moto a gasolina da história surgiu em que século? · A) **Século 19** · B) Século 20 · C) Século 21 · "Foi em 1885. Mais velha que o seu bisavô." (conferir)
+4. **Difícil:** Qual tipo de moto mais vende no Brasil há décadas? · A) Esportiva · B) **Street pequena, de 125 a 160** · C) Custom · "A moto do trabalho, do dia a dia." (conferir)
+5. **Muito difícil:** Por que algumas motos têm dois discos de freio na frente? · A) Enfeite · B) **Mais área de frenagem pra moto pesada ou rápida** · C) Um é reserva · "Mais disco, mais freio." (conferir)
 
 ## Ep 14 · Verdade ou mito
-(Formato igual: afirmação na tela, três opções. "Depende" só quando o app diz que depende.)
-1. **Fácil:** "Rodar sempre na reserva não faz mal."
-   A) Verdade · B) **Mito** · C) Depende da moto
-   Explica: "A sujeira do fundo do tanque circula." (uso cotidiano: Combustível)
-2. **Fácil:** "Com a luz do ABS acesa, a moto fica sem freio."
-   A) Verdade · B) **Mito** · C) Só na chuva
-   Explica: "Fica sem o ABS, não sem o freio." (luzes: ABS)
-3. **Média:** "Dá pra trocar só a corrente e manter a coroa e o pinhão velhos."
-   A) Verdade · B) **Mito** · C) Só em moto pequena
-   Explica: "A troca certa é em kit." (cuidados: Troca em kit)
-4. **Difícil:** "Toda moto precisa de água no radiador."
-   A) Verdade · B) **Mito** · C) Só as importadas
-   Explica: "Radiador é só pra moto refrigerada a líquido." (glossário: Radiador)
-5. **Muito difícil:** "Corrente apertada é melhor que corrente folgada."
-   A) Verdade · B) **Mito: apertada demais quebra** · C) Tanto faz
-   Explica: "Nem apertada, nem folgada: a do manual." (cuidados: Folga)
+1. **Fácil:** "Rodar sempre na reserva não faz mal." · A) Verdade · B) **Mito** · C) Depende · "A sujeira do fundo do tanque circula." (app)
+2. **Fácil:** "Usar só o freio de trás é o jeito mais seguro de parar rápido." · A) Verdade · B) **Mito** · C) Só na terra · "Na freada forte, quem segura é o da frente." (conferir)
+3. **Média:** "Deixar a moto ligada parada muito tempo é o melhor jeito de esquentar." · A) Verdade · B) **Mito** · C) Só no inverno · "Liga e sai rodando leve, sem giro alto." (app: aquecimento)
+4. **Difícil:** "Toda moto precisa de água no radiador." · A) Verdade · B) **Mito** · C) Só as importadas · "Radiador é só pra refrigerada a líquido." (app)
+5. **Muito difícil:** "Corrente apertada é melhor que folgada." · A) Verdade · B) **Mito: apertada demais quebra** · C) Tanto faz · "Nem uma, nem outra: a do manual." (app)
 
-## Ep 15 · Especial Mestre da Oficina (todas difíceis, mesma ordem de dificuldade crescente)
-1. **Fácil (do especial):** Disco de freio tem uma espessura mínima. Onde ela está?
-   A) Só no manual da concessionária · B) **Gravada no próprio disco** · C) Não existe mínimo
-   Explica: "O limite vem gravado no disco." (glossário: Disco)
-2. **Fácil (do especial):** Puxada elétrica mal instalada pra acessório causa o quê?
-   A) **Pane e falha elétrica** · B) Mais força no motor · C) Nada
-   Explica: "Acessório mal ligado é problema garantido." (bateria e elétrica: Acessórios)
-3. **Média:** O guidão treme na freada e o disco está bom. Qual é o próximo suspeito?
-   A) **Rolamento de roda ou de direção com folga** · B) Vela · C) Filtro de ar
-   Explica: "Disco ok? Mede os rolamentos." (sintomas: Trepidação)
-4. **Difícil:** Luz de bateria acesa. O que a oficina vai testar?
-   A) Pastilhas e disco · B) **Regulador/retificador e alternador** · C) Corrente e coroa
-   Explica: "O sistema de carga é quem recarrega a bateria." (luzes: Bateria/carga)
-5. **Muito difícil:** Luz "N" acesa com a moto engatada. O que está com defeito?
-   A) **O sensor de ponto morto** · B) A embreagem · C) A bateria
-   Explica: "N acesa em marcha é o sensor errando." (luzes: Ponto morto)
+## Ep 15 · Especial Mestre (só pergunta casca grossa, em ordem de dificuldade)
+1. Disco de freio tem espessura mínima. Onde ela está? · A) Só no manual · B) **Gravada no próprio disco** · C) Não existe · (app)
+2. Luz de bateria acesa. O que a oficina vai testar? · A) Pastilhas · B) **Regulador/retificador e alternador** · C) Corrente · (app)
+3. Pra que serve a embreagem deslizante? · A) **Evitar que a roda de trás trave ao reduzir marcha forte** · B) Trocar marcha sem pé · C) Economizar gasolina · (conferir)
+4. Guidão treme na freada e o disco está bom. Próximo suspeito? · A) **Rolamento de roda ou de direção com folga** · B) Vela · C) Filtro de ar · (app)
+5. Luz "N" acesa com a moto engatada. O que está com defeito? · A) **O sensor de ponto morto** · B) A embreagem · C) A bateria · (app)
 
 ---
 
 ## Para o Léo lapidar
-- Os temas 12 e 13 misturam assuntos porque o conteúdo do app sobre scooter é curto. Se quiser outro tema no lugar, troco.
-- Ep 14 (Verdade ou mito) usa "Verdade / Mito / Depende" como as três opções. Se preferir manter sempre A, B e C com frases, reescrevo.
-- Os níveis do placar final do quiz seguem os do episódio aprovado (Quiz 01).
+- Na v2 ficaram só 4 episódios de manutenção pura (1, 3, 8, 12). Os outros 11 misturam pilotagem, lei, equipamento, tipos de moto, corrida e curiosidade.
+- Nenhuma pergunta cita marca ou modelo.
+- As perguntas "conferir" precisam de link de fonte antes de virar vídeo (as de lei, no CTB e nas resoluções do Contran).
