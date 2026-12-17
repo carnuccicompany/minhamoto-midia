@@ -6,7 +6,7 @@ Segue a régua do DESIGN-MINHAMOTO.md:
 - Poppins; azuis oficiais + verde-limão só em detalhe; vermelho/laranja só em alerta;
 - o app só aparece como tela REAL (telas-app/v1.0.2) inteira dentro de UM mockup de celular;
 - CTA: "Baixe agora o MinhaMoto na App Store e no Google Play", selos mais embaixo e separados, botão que recebe o toque;
-- oferta (Léo, 08/12): "7 dias grátis" + "R$ 19,90", NUNCA "por mês".
+- oferta (Léo, 08/12): "7 dias grátis" + "R$ 19,90", NUNCA "por mês". [OFERTA MUDOU pra 3 dias (Davi, 17/12), prazo só com OK do Léo]
 Só Python + PIL + numpy + scipy + ffmpeg (mesma pilha do motor do K6).
 """
 import os, math, subprocess, json, functools

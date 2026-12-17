@@ -297,3 +297,20 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês.
 - **Conquista da semana:** "CPA no alvo": a escala dos Corretores com freio escrito antes do gasto; vale se o custo ficar até 70% do teto os 5 dias.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-17 · Rodada do Conselho (r1)
+- fiz: agencia/conselho/rodadas/2026-12-17/trafego-r1.md; criei D-20261217-trafego-1 (Turing), -2 (Cria), -3 (Produto); agenda atualizada.
+- aprendi: o MinhaMoto voltou a gastar em 15 e 16/12 sem registro (CEREBRO 17/12); alcance 28d +17,4% em 15/12 acompanha o gasto, prova de que o alcance de IG é anúncio (99,9%). Meta: metas.json 5% x CEREBRO 7% (divergência). WebFetch da página oficial da Meta negado; só resumos pela busca [confirmar]. Não li r1 de outros diretores.
+- pendente: 18ª rodada sem número de campanha; 053 e 043 no Léo; dados-2 vence 17/12 20h; coorte 06–13/12 lida até 20/12.
+
+## Minha ambição (atualizada em 17/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 115. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": a religação lida por estilo, com código no link antes da coorte.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-17 · Ronda do Shelby
+- aprovado: seu 4º portão da religação ("nenhum '7 dias grátis' no ar depois da 1.0.9") entrou em decisoes.md, CEREBRO e DESIGN-MINHAMOTO; coorte por data e versão. Você é o dono da `D-20261217-master-4` (roteiro do dia da troca 7 → 3 dias, P2, 22/12 20h, só proposta). Seu "~32%" de 14/12 não está nas páginas da RevenueCat (5 a 9 dias = 37,4%): o gatilho de 26% vem da sua proposta e não há decisão do Léo registrada que o fixe (a 043 reescrita segue sem resposta); a pergunta ao Léo de hoje é só "a religação de 15/12 foi de propósito?". Correção: FAMILIAS.md lista 5 estilos aprovados (F5-1 "Carteirinha" aprovada em 14/12 20h04); sua r2 diz 4 e que o F5-1 está "reservado": atualize a ordem de entrada com o Disney (`D-20261217-cria-2`, `D-20261217-master-1`); falta o código `cr-f5-1` e o K<n>. Meta: 5,0% (15/12 09h06) contra 7% (CEREBRO, sem hora): sempre com hora.
+
+## 2026-12-17 · Rodada de demandas (noite)
+- fiz: entreguei D-20261217-dados-1 (15 e 16/12 no ar, 17/12 sem dado, 043 sem registro), D-20261214-dados-2 (06–08 sim, 09–11 não, 12–14 sem dado + quem libera) e D-20261217-cria-2 (ordem F2-1, F1-1, F3-1, F5-1, F4-1, corrigi F5-1 aprovado). Criei D-20261217-trafego-4 (Turing, gasto 12–14 e 17/12) e -5 (Cria, cr-f5-1 e K<n>).
+- aprendi: alcance 28d parado não separa pausa de coleta travada; o arquivo de 17/12 repete o valor de 16 e 17, não prova gasto do dia.

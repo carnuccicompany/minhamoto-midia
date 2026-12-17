@@ -9,7 +9,7 @@ Para: Thomas Shelby, Moneypenny, Eliot Ness (e Hamilton/Jurídico em reserva). R
 - **08/12:** suporte Corretores: achar a compra na Kavoo, mandar o material certo, nunca pedir comprovante; estorno das compras repetidas de 05/11 é pendência fixa.
 - **04/12:** Apple e Google pagam em real; não há receita em dólar.
 - **03/12:** ferramenta que segura venda tem vencimento com dono e aviso 7 dias antes; checkout testado antes de ligar campanha.
-- "7 dias grátis" liberado nos criativos do MinhaMoto (09/12). Preço "R$19,90", nunca "por mês"; App Store sem preço; nunca "vitalício" no app. "Garantia de 30 dias" sem "reembolso" até o Léo confirmar.
+- "7 dias grátis" liberado nos criativos do MinhaMoto (09/12); **vale só até a 1.0.9 chegar na loja (Davi, 17/12: teste de 3 dias, "assinar na hora"): depois disso "7 dias" é promessa falsa e sai do ar no mesmo dia.** Preço "R$19,90", nunca "por mês"; App Store sem preço; nunca "vitalício" no app. "Garantia de 30 dias" sem "reembolso" até o Léo confirmar.
 - Campanha só pela conta da Ana Paula; automação só pela via oficial da Meta, ritmo calmo. Nunca anunciar função fora da versão das lojas. Norte: vender fora do Brasil.
 - Público: nada de R$ da empresa, nº absoluto, chave, e-mail ou dado de cliente. Aos sócios só dinheiro, preço, campanha, publicação, app, chaves, cadeira e irreversível.
 

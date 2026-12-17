@@ -1,0 +1,30 @@
+{
+  "id": "D-20261217-dados-3",
+  "de": "dados",
+  "para": "master",
+  "copia": [
+    "mkt",
+    "mercado",
+    "trafego",
+    "dados"
+  ],
+  "titulo": "1 print da UTMify/Gerenciador (08 a 17/12, só %) destrava 3 demandas paradas em 'sem dado'",
+  "por_que": "D-20261215-mkt-1, D-20261214-mercado-2 e D-20261217-trafego-1 estão sem número há dias por falta de leitura do privado; sem linha de base 08 a 14/12 a prova da 032 e do bump em 20/12 não vale, e sem o placar da religação 'mantém ou pausa' o MinhaMoto fica sem base (F-008 e F-009).",
+  "pronto_quando": "Léo cola (ou o QG grava resumo-pct.json com) as 3 razões dos Corretores 08 a 14/12 em %, % por criativo/ângulo e custo por teste do MinhaMoto 15 a 17/12 em % do teto; eu entrego as tabelas no mesmo dia, em % e sem R$.",
+  "prioridade": "P1",
+  "prazo": "2026-12-18T12:00:00-03:00",
+  "status": "bloqueada",
+  "bloqueio": "lider",
+  "pergunta": "Léo, você cola 1 print da UTMify (funil e criativos 08 a 14/12) e 1 do Gerenciador do MinhaMoto (15 a 17/12)? sim/não",
+  "criada_em": "2026-12-17T22:00:00-03:00",
+  "fio": "F-009",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (mesa 17/12): consolida o pedido das 3 demandas em uma pergunta só"
+    }
+  ]
+}

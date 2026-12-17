@@ -1,6 +1,6 @@
 # Quadro do mascote apresentador (4º quadro dos Reels/TikTok) · Léo, 15/12/2026
 
-Status: ideia aprovada pelo Léo; nome do mascote e do quadro em aberto (o prompt usa "Limão" e "Papo de Garagem" até ele decidir). Nada vai ao ar sem OK dele.
+Status: ideia aprovada pelo Léo; nome do quadro = **Papo de Garagem** (em uso no guia, no DESIGN e no EP01 que o Léo aprovou em 17/12 como modelo da série); **nome do mascote em aberto** (o prompt usa "Limão" até ele decidir). Nada vai ao ar sem OK dele.
 
 ## Decisões (valem sobre o briefing)
 - **16/12 (Léo): visual A, "Balcão da oficina"** ("gostei demais"). Referência: `quadros/mascote/A-1.png`, `A-2.png` e `A-3.png`. ~~B, "Direto na câmera"~~
@@ -16,7 +16,7 @@ Status: ideia aprovada pelo Léo; nome do mascote e do quadro em aberto (o promp
 - 16/12, 2ª leva (6 vozes, orientação 75%): 1, 2 e 3 = garotão (4.1 a 4.3, "Teenage boy hero of an animated cartoon series, around 17… bright, youthful, slightly cracking and nasal, bouncy pitch jumps, cheeky, cool and cocky…"); 4, 5 e 6 = skatista folgado (5.1 a 5.3, "Laid-back teenage skater dude from a 2D cartoon… hollow, nasal, stoked and lazy, voice cracks, stretched vowels…").
 - **✅ 16/12: VOZ OFICIAL escolhida pelo Léo = voz 4 da 2ª leva (5.1, skatista folgado).** Salva no ElevenLabs como "Mascote MinhaMoto", português; narração no Text to Speech, Eleven v4, estabilidade 33%, similaridade 75%. Vale pra todos os episódios; substitui a seção 4 deste briefing.
 - **Pronúncia do nome do app (16/12):** a voz Rafael engole o "Minha" quando o texto vem "MinhaMoto". Escrever no ElevenLabs `"MINHA Moto"`, entre aspas e com vírgula antes ("Aqui, no "MINHA Moto", eu vejo…"; "E baixa agora, o "MINHA Moto", na App Store…"), e conferir na transcrição se saiu "minha moto". Na tela continua "MinhaMoto".
-- Em aberto: nome do mascote e nome do quadro (bordão escolhido em 16/12). Léo pensou em "Motoko" (com acento no 1º O, Môtoko ou Mótoko) mas não fechou.
+- Em aberto: nome do mascote (bordão escolhido em 16/12). Nome do quadro: Papo de Garagem (EP01 aprovado em 17/12). Léo pensou em "Motoko" (com acento no 1º O, Môtoko ou Mótoko) mas não fechou.
 - 16/12: 15 roteiros escritos em `quadros/mascote/ROTEIROS.md` (fontes em `quadros/mascote/fontes.md`), **os 15 aprovados pelo Léo em 16/12**. Bordões propostos: 1 “Quem cuida, roda. Quem enrola, empurra.” (recomendado), 2 “Tá dada a letra. Agora acelera.”, 3 “Cuida dela, que ela te leva e te traz.” **16/12 16h10 (Léo): bordão escolhido = 1, “Quem cuida, roda. Quem enrola, empurra.”**
 
 ## Personalidade e ângulo de valor (Léo, chat 16/12 17h43)

@@ -1,0 +1,32 @@
+{
+  "id": "D-20261217-produto-2",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Linha de base do teste de 7 dias em % antes da 1.0.9 chegar às lojas: teste→pago por plataforma, coorte 06 a 13/12",
+  "por_que": "A 1.0.9 troca o teste de 7 para 3 dias e põe 'cobra na hora' como padrão; sem a linha de base antiga em % não dá pra julgar se piorou ou melhorou (benchmark de mercado: teste→pago 22% a 25% em testes de até 9 dias, RevenueCat https://www.revenuecat.com/blog/growth/free-trial-length). Bloqueia D-20261215-produto_analista-do-paywall-1 e D-20261203-produto-1; funde com D-20261217-lojas-2 (iOS x Android), não repete.",
+  "pronto_quando": "Entrega em agencia/demandas/entregas/ só com % e 'x de n': teste→pago, cancelamento no D0-D1 e % com renovação desligada, por plataforma, coorte 06 a 13/12; coorte com menos de 30 = 'sem veredito'. Sem acesso ao dado: bloquear dizendo o quê e de quem.",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-17T10:30:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T10:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (r1 do Conselho 17/12)"
+    },
+    {
+      "quando": "2026-12-17T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceita (Turing, r2): coorte 06-13/12 em % por plataforma, régua 25,5% (≤4 dias) vs 37,4% (5-9 dias); sem acesso ao privado entrego \"sem dado + quem libera\" até 20/12 18h; funde com lojas-2"
+    }
+  ],
+  "atualizada_em": "2026-12-17T21:00:00-03:00"
+}

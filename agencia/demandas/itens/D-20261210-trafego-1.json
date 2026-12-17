@@ -11,14 +11,9 @@
  "prioridade": "P1",
  "prazo": "2026-12-11T09:30:00-03:00",
  "fio": "F-008",
- "bloqueio": {
-  "bloqueio": "lider",
-  "de_quem": "Léo",
-  "pergunta": "O MinhaMoto segue ligado no mínimo atual até a coorte de 13 a 20/12? Recomendo SIM."
- },
  "pergunta": "Léo, o MinhaMoto continua ligado no teste atual (sim/não)? Recomendo sim, sem subir verba, até a leitura de coorte de 13/12.",
- "atualizada_em": "2026-12-10T19:45:00-03:00",
- "status": "bloqueada",
+ "atualizada_em": "2026-12-17T19:50:00-03:00",
+ "status": "cancelada",
  "criada_em": "2026-12-10T09:30:00-03:00",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261210-trafego-1.md",
@@ -35,6 +30,11 @@
    "quando": "2026-12-10T19:45:00-03:00",
    "quem": "master",
    "o_que": "entregue e bloqueada pro líder: pergunta em entregas/D-20261210-trafego-1.md; resolução 043"
+  },
+  {
+   "quando": "2026-12-17T19:50:00-03:00",
+   "quem": "master",
+   "o_que": "cancelada (ronda do Shelby 17/12): fundida na D-20261214-trafego-2 (a 043 reescrita: religação por gatilho em %), que é a pergunta de hoje ao Léo (religação de 15/12 foi de propósito?). Mesma resposta fecha as duas."
   }
  ]
 }

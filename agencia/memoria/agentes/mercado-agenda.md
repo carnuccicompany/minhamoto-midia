@@ -110,3 +110,9 @@
 - Assumi da Friedman (reserva): mercado-5 cancelada (Portugal atrás dos Corretores); mercado-3 movida pra 22/12.
 - Prova de que errei: anúncio de concorrente ocupando "perder comissão" ou "fechamento numa folha"; ou clique→checkout por ângulo não diferir.
 - Pendente: professor-3 vence 15/12 18h (minha); Sun Tzu produto-2 (NC 750X) vencida; Biblioteca da Meta, `carnucci-dados` e entrevistas de troca (Léo); radar 15/12.
+
+## Atualização 17/12/2026 (rodada 1)
+- Iniciativa nova que escolhi: **"30 dias contra 7"** (garantia dos Corretores + gancho "perder comissão"; 6 de 6 páginas de concorrente dão 7 dias). Demandas: D-20261217-mercado-1 (Cardone, P2 20/12 18h), -2 (Sun Tzu, recheque no radar de 22/12), -3 (Sun Tzu, cc Disney, IPVA 2027 RJ na Sefaz-RJ, 22/12). O mapa de ângulos (D-20261214-mercado-1/-2) segue: Cardone devolvida 2x, Turing sem dado.
+- Fatos novos: RJ divulgou IPVA 2027 em 15/12 (Correio da Manhã, secundária): moto 2%, 3% à vista, placa 0 em 19/01; oficial a conferir. Dezembro até o dia 13 (car.blog.br, Fenabrave): CG 160 +3,8%, Pop 110i +10,7%, Biz +17,9%, NXR160 +33,5% sobre novembro.
+- Prova de que errei: concorrente passa a dar 30 dias ou ocupar "perder comissão"; clique→checkout não diferir entre variantes.
+- Pendente: carnucci-dados fechado de novo hoje (add_repo/clone/gh api recusados); Biblioteca da Meta; garantia de 30 dias a confirmar com o Léo; radar 22/12.

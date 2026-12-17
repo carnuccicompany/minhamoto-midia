@@ -11,7 +11,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-3.md: tabela por concorrente com cada versão dos últimos 60 dias (nº, data, o que as notas dizem, link da loja), uma coluna de tema (cadastro, IA, preço, plano por modelo, outro) e a contagem final por tema. Só o que as notas escrevem; página que não abrir fica 'não abriu', sem preencher de memória.",
   "prioridade": "P3",
   "prazo": "2026-12-22T18:00:00-03:00",
-  "status": "aberta",
+  "status": "em_andamento",
   "criada_em": "2026-12-03T10:30:00-03:00",
   "fio": null,
   "entrega": null,
@@ -41,7 +41,12 @@
       "quando": "2026-12-14T21:00:00-03:00",
       "quem": "mercado",
       "o_que": "prazo movido pra 22/12 18h por mim (assumi da Friedman; Corretores passam na frente; se a App Store não abrir, entrego 'não abriu')."
+    },
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "rascunho parcial em entregas/D-20261203-mercado-3.md: Drivvo, MotorManage e MotoMainte lidos (cópias de 29/11 a 05/12, datas sem ano); KyroTune sem página; contagem por tema não fechada; prazo 22/12 mantido"
     }
   ],
-  "atualizada_em": "2026-12-11T18:00:00-03:00"
+  "atualizada_em": "2026-12-17T22:00:00-03:00"
 }

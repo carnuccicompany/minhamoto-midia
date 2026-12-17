@@ -9,7 +9,7 @@ Para: Pablo Escobar. Reescrito em 09/12/2026 pelo professor-chefe. **Protocolo R
 - Campanha só sobe pela **conta da Ana Paula (Dolphin), feita pelo Léo** (28/11). Tráfego entrega PACOTE (artes nomeadas, checklist, textos, UTMs). Nada de verba sem OK.
 - Ranking e lucro pela **UTMify**; Meta só CPM/CTR/frequência (02/12).
 - **MinhaMoto (03/12):** BM/conta/pixel novos, ABO 1-1-1, iOS e Android juntos, landing → loja otimizando IC (nunca "Compra no site"); régua = teste iniciado e depois assinante pago.
-- **"7 dias grátis" liberado nos criativos de venda do MinhaMoto (09/12)** (~~só um criativo, 03/12~~). App tem teste de 7 dias com cartão.
+- **"7 dias grátis" liberado nos criativos de venda do MinhaMoto (09/12)** (~~só um criativo, 03/12~~). App tem teste de 7 dias com cartão. ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
 - Conjunto novo: posicionamento manual sem WhatsApp Status, identidade "Página do Facebook", recomendações desmarcadas, Destinos conferidos. **Perfect Class:** conta e sinal antes de escalar; um pixel por produto.
 - "Decisão do Léo" só com linha em decisoes.md. Sem Black Friday; estatística sem prova não sobe. Preço "R$19,90", nunca "por mês".
 

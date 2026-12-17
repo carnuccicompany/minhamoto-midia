@@ -109,3 +109,10 @@
 - Sem proposta de ASO pronta (sem texto vivo da ficha; prints variação A esperam arte da build 1.0.7).
 - Coleta de avaliações parada desde 12/12. Entregue D-20261214-produto-2.
 - Calendário: 15/12 18h resposta do Léo (D-20261214-lojas-1); IARC (venceu 11/12, Davi); pagamento do comerciante no Play 24/12 (Léo); Apple 12/01/2027 (a conferir, lembrar 29/12); trader 01/02/2027.
+
+## Atualização 17/12 (r1)
+- Iniciativa: "1★ de entrada vira 5★" (retomada). Prova nova: Play 7b68d472, 1★→5★ (1.0.6) após e-mail e resposta pública (ultimas.json, coleta 17/12 16h15Z). Barra: Play +0,2 em 30 dias sobre 3,82 (com histórico), 1–3★ com rascunho em 24 h. Mato em 24/12 sem outro 1–3★ virando 4–5★.
+- Risco: texto público do caso diz "Achamos precipitado" e "lista de vitalícios" (NUCLEO: nunca vitalício). Pergunta ao Léo na r1.
+- Novas: D-20261217-lojas-1 (Ted, 20/12) e -2 (Turing, % por loja, 24/12). Entregue: D-20261214-mkt-1 (sem dado + quem libera; cobrar o Turing sobre provas-entrega em 24/12).
+- Calendário: Play pagamento do comerciante 24/12 (Léo); Apple descritores 12/01/2027 (lembrar 29/12); trader Play 01/02/2027; Play DEX/otimização 15/02/2027 (D-20261216-professor-3). Folha de 18/12: 049 (cargo) é dos sócios; meu caminho é conferir em 24 h.
+- Cobrar: Ted (lojas-2 reentrega), Stark (ted-1/ted-2), Davi (IARC, registro Android).

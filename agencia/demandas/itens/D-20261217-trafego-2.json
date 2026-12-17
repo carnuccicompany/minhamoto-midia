@@ -1,0 +1,34 @@
+{
+ "id": "D-20261217-trafego-2",
+ "de": "trafego",
+ "para": "cria",
+ "copia": [
+  "cria"
+ ],
+ "titulo": "Qual estilo (F1-1 a F5-1) está em cada uma das 2 campanhas do MinhaMoto no ar e qual código cr-fN-1 vai no link",
+ "por_que": "Sem código no link a coorte 15–22/12 não separa estilo; CEREBRO 17/12: 5 estilos aprovados, falta o K<n> de cada, campanhas '3 coisas' e 'Se você não quer se piii' no ar. Códigos já aceitos em D-20261214-cria-3.",
+ "pronto_quando": "Tabela em agencia/demandas/entregas/ com campanha → estilo → código cr-fN-1 → K<n> real (lido do catálogo, nunca inventado) → plataforma; o que estiver sem código marcado 'sem código' com quem põe.",
+ "prioridade": "P2",
+ "prazo": "2026-12-20T20:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-17T20:10:00-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261217-trafego-2.md",
+  "resumo": "Nenhum dos 5 estilos (F1-1 a F5-1) está no ar: as 2 campanhas ('3 coisas', 'Se você não quer se piii') são criativos legados, sem código cr-fN-1; K<n> e plataforma 'sem dado' (catálogo fechado). 5 códigos prontos pra entrar."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-17T20:10:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou (Conselho r1 17/12)"
+  },
+  {
+   "quando": "2026-12-17T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "entregue: tabela campanha → estilo → código"
+  }
+ ],
+ "atualizada_em": "2026-12-17T22:30:00-03:00"
+}

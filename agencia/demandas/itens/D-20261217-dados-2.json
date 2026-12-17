@@ -1,0 +1,17 @@
+{
+  "id": "D-20261217-dados-2",
+  "de": "dados",
+  "para": "dados:relatorio-semanal",
+  "copia": ["dados", "master"],
+  "titulo": "Relatório de 22/12: bloco 'Sinal de anúncio' com a série diária do alcance 28d de 01 a 21/12, marcando congelamento da Meta, e a coorte 06 a 13/12 fechada",
+  "por_que": "Série dos insights (dados/insights-2026-12-*.json): +50,2% em 07/12, +14,1% em 08/12, queda até 11/12, igual por 3 dias (12 a 14/12), +17,4% em 15/12. O relatório de 15/12 (dados/relatorios/2026-12-15.md) trata o número como placar do orgânico, mas 99,9% é anúncio e a série é o único sinal público de dia com anúncio no ar. Sem isso o relatório de segunda não separa orgânico de pago, e a coorte 06 a 13/12 (fecha 20/12) fica solta da data de entrada.",
+  "pronto_quando": "dados/relatorios/2026-12-22.md (até 08h) com: (1) tabela de 01 a 21/12 com alcance 28d em variação % por dia e a marca 'repetido' ou 'queda de posts' quando valer; (2) coorte 06 a 13/12 em % com 'x de n' se o Arquivista gravou a ponte, senão 'sem dado + quem libera'; (3) no máximo 25 linhas no total. Sem número absoluto de assinante ou R$.",
+  "prioridade": "P3",
+  "prazo": "2026-12-22T08:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-17T10:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [{"quando": "2026-12-17T10:00:00-03:00", "quem": "dados", "o_que": "criou (Conselho r1 17/12)"}]
+}

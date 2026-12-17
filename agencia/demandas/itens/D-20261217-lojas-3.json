@@ -1,0 +1,25 @@
+{
+  "id": "D-20261217-lojas-3",
+  "de": "lojas",
+  "para": "master",
+  "copia": [
+    "lojas"
+  ],
+  "titulo": "Registrar quem publicou a resposta pública do 1★→5★ (7b68d472) e abrir no fluxo do respostas.json toda resposta a 1–3★ feita pelo Console",
+  "por_que": "A resposta do caso 7b68d472 foi ao ar entre as coletas de 15 e 16/12 sem 'publicada_em' nem OK no respostas.json; o guia exige OK do Léo em 1–3★ e o texto no ar contraria o guia e o NUCLEO (lojas). Sem registro, não dá pra aprender o que funcionou nem cobrar a regra (Play 3,82 contra meta 4,7+).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-3.md com a regra proposta (campo quem/quando/OK no respostas.json para resposta feita fora do robô) e a pergunta sim/não pro Léo; nada publicado.",
+  "prioridade": "P3",
+  "prazo": "2026-12-24T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-17T22:00:00-03:00",
+  "fio": "F-005",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (viu na D-20261217-lojas-1)"
+    }
+  ]
+}

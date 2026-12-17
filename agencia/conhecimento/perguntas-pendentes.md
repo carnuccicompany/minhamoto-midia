@@ -57,3 +57,8 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - Léo: MinhaMoto fica pausado até a leitura da coorte de 20/12 e só religa no mínimo pelo gatilho em % de 3 portões (D-20261214-trafego-2)? Sim/não, recomendação sim.
 - Léo: o Arquivista grava todo dia um arquivo público só com % e faixa de amostra (048)? E escolher o Chrome certo do robô da UTMify (038)? Sim/não, recomendação sim (D-20261210-master-2).
 - Léo/Davi, loja: trocar a resposta do 3★ iOS de 28/11 ("corrigido") pelo texto de retirada? Usar o texto novo (plano anual) no 1★ do Play c27bc698? Qual versão está no ar no iOS e no Android, e o "All Renewals" da Apple está ligado? (D-20261214-lojas-1)
+
+## Aprovadas pelo Shelby, Conselho 17/12/2026
+- Léo: a religação do MinhaMoto de 15/12 (2 campanhas) foi de propósito, com teto por dia e leitura em 20/12? Sim/não; se não, o Escobar pausa (Escobar, Turing, Disney; 043).
+- Léo: posso trocar as 2 respostas públicas das lojas pelo texto do guia (Play 7b68d472 "Achamos precipitado"/"lista de vitalícios" e o "corrigido" do 3★ iOS de 28/11)? Sim/não, recomendação sim (Bezos; 050).
+- Léo/Davi: a versão em produção é 1.0.7 no iOS e 1.0.6 no Android? Sim/não (Bezos, Stark, Escobar).

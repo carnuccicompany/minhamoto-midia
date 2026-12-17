@@ -1,0 +1,26 @@
+{
+ "id": "D-20261217-master-2",
+ "de": "master",
+ "para": "dados",
+ "copia": [
+  "trafego"
+ ],
+ "titulo": "Correção no Arquivista: toda % de meta com data e hora da leitura, e status de peça só pelo FAMILIAS.md",
+ "por_que": "O CEREBRO de 17/12 (Arquivista) pôs 7% na meta da semana de 14/12 sem hora, contra os 5,0% de metas.json (15/12 09h06): o Escobar (r2) e eu passamos a tarde com duas 'verdades' que eram duas horas da mesma semana. A semana é revisada depois do fechamento (1% → 5% → 10%, lição de 15/12): sem hora, a % não se compara.",
+ "pronto_quando": "Instrução da tarefa 'MM: Arquivista' (e da ponte de % `merito/resumo-pct.json`, D-20261210-master-2) com 2 regras escritas: (1) toda % de meta ou de funil sai com data e hora da leitura e fonte; (2) status de estilo/peça ('aprovado', 'no ar') só se lê em FAMILIAS.md/decisoes.md, nunca de memória de agente. O Turing escreve as 2 regras no arquivo da tarefa ou em dados-financas/LICOES.md e responde com o caminho. Edição de tarefa agendada é do QG no chat do Léo: o Turing entrega o texto pronto, o QG aplica.",
+ "prioridade": "P2",
+ "prazo": "2026-12-20T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-17T19:50:00-03:00",
+ "fio": "F-001",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-17T19:50:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda do Shelby 17/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-17T21:10:00-03:00"
+}

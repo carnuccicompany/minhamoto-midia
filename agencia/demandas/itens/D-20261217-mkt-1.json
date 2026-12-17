@@ -1,0 +1,40 @@
+{
+ "id": "D-20261217-mkt-1",
+ "de": "mkt",
+ "para": "cria",
+ "copia": [
+  "cria",
+  "mkt"
+ ],
+ "titulo": "3 roteiros de 15 a 30 s do lote G (ângulo 'perder comissão'), um por gancho aprovado na D-20261214-mkt-3, só texto",
+ "por_que": "Regra de reposição do NUCLEO (>=5 criativos novos por semana) e Corretores é o que paga o Protocolo; os 3 ganchos (8, 9 e 8 palavras) estão aceitos e parados em texto. Custo por venda dos Corretores em ~60% do teto (UTMify, 08 a 16/12, CEREBRO) com C03 no prejuízo: o lote novo repõe criativo cansado sem mexer na página parada na 032.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-mkt-1.md com 3 roteiros (1 por gancho), cada um de 15 a 30 s, fala só da Ana Paula, 'Clique em Saiba Mais' no fim, sem preço, sem número inventado, sem promessa de renda (DESIGN-CORRETORES §2), com a frase da ficha que sustenta cada fala. B e C iguais nos 3 (G contra G). Nada produzido nem subido.",
+ "prioridade": "P2",
+ "prazo": "2026-12-20T20:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-17T20:00:00-03:00",
+ "fio": "F-009",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261217-mkt-1.md",
+  "resumo": "3 roteiros de ~26 s (um por gancho aceito), B e C iguais nos 3, fala só da Ana Paula, CTA 'Clique em Saiba Mais', sem preço/número; frase da ficha por fala. Só texto, aguarda o Léo."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-17T20:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou (Conselho 17/12)"
+  },
+  {
+   "quando": "2026-12-17T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "entregue: 3 roteiros do lote G em texto"
+  },
+  {
+   "quando": "2026-12-17T23:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "aceita: 3 roteiros de ~26 s (15 a 30 s), B e C iguais nos 3, só Ana Paula, CTA 'Clique em Saiba Mais', sem preço/número/promessa de renda; cada fala com frase da ficha (corretores.md §1/§2, DESIGN-CORRETORES §2/§4b) conferida. Observação não bloqueante: 'Mapa' aparece no B2/B3 antes do nome completo no CTA; tempos são estimativa e fecham na gravação; sim/não do Léo (G1 primeiro) segue aberto."
+  }
+ ],
+ "atualizada_em": "2026-12-17T23:00:00-03:00"
+}

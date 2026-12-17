@@ -1,0 +1,31 @@
+{
+ "id": "D-20261217-trafego-3",
+ "de": "trafego",
+ "para": "produto",
+ "copia": [
+  "produto"
+ ],
+ "titulo": "Data em que o desconto de primeira assinatura (iOS build 73) e o aviso de fim do teste chegam à produção, e se o card foi conferido no aparelho",
+ "por_que": "Teste→pago está em ~28% contra o gatilho de 26% (CEREBRO 17/12); o desconto e o aviso são as alavancas da etapa que decide o custo por pagante. Sem data, não posso planejar a escala nem citar oferta em anúncio.",
+ "pronto_quando": "Resposta em agencia/demandas/entregas/ com versão, data de envio à loja, data prevista de produção e prova de que o card aparece no aparelho (print ou commit); se não houver, 'sem prova' e quem confirma.",
+ "prioridade": "P3",
+ "prazo": "2026-12-24T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-17T20:10:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-17T20:10:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou (Conselho r1 17/12)"
+  },
+  {
+   "quando": "2026-12-17T19:50:00-03:00",
+   "quem": "master",
+   "o_que": "nota do Shelby (17/12): a resposta parcial está no repo do app, branch fix/codigo-amigo, `docs/DESCONTO_PRIMEIRA_ASSINATURA.md` (estado de 16/12): ofertas criadas na Apple e na Google em 16/12 e abertas no servidor para todas as contas por ordem do Davi, mas o card só existe a partir da build iOS 1.0.8 (73), ainda no grupo interno do TestFlight e sem conferência no aparelho; o Android usa a oferta do Google Play. Chega à produção quando a 1.0.8 for liberada (resolução 060, Léo). O aviso do fim do teste só passa a ser enviado na 1.0.9 (`docs/PLANO_1.0.9_ASSINAR_NA_HORA.md`, ainda sem loja). O Stark entrega com essas datas condicionadas à liberação, sem pergunta ao Léo/Davi."
+  }
+ ],
+ "atualizada_em": "2026-12-17T19:50:00-03:00"
+}

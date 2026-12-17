@@ -11,7 +11,7 @@
   "pronto_quando": "P-004 v2 em agencia/produto/propostas/ e resumo em agencia/demandas/entregas/D-20261214-produto-1.md com: (1) versão e commit lidos depois de git fetch origin; (2) git grep novo da chave minhamoto-avisar-teste em src, android/ e ios/, com arquivo:linha; (3) como reaproveitar notificacoes/adaptador-nativo.ts e o pedido de permissão existente, com os horários 2 dias e 8 h antes, e o que muda se o aparelho estiver desligado (limite declarado); (4) plano B sem notificação (data da cobrança no Perfil); (5) 1 sim/não pro Davi, métrica em % antes de mudar, 50/50; nada marcado como lido sem abrir; repo do app só leitura.",
   "prioridade": "P2",
   "prazo": "2026-12-17T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-14T20:00:00-03:00",
   "fio": "F-001",
   "entrega": {
@@ -29,6 +29,11 @@
       "quando": "2026-12-15T22:00:00-03:00",
       "quem": "produto:analista-do-paywall",
       "o_que": "entregue: P-004 v2 em agencia/produto/propostas/"
+    },
+    {
+      "quando": "2026-12-17T10:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita (Stark conferiu o git em 17/12): a P-004 v2 foi feita na 9bcdf16b; a 1.0.9 (bcd65f18, 17/12) já agenda o aviso (pro-producao-checkout.tsx:658 guardarAvisoTeste), então a proposta vira histórico e a medição passa a ser a nova iniciativa."
     }
   ],
   "atualizada_em": "2026-12-15T22:00:00-03:00"

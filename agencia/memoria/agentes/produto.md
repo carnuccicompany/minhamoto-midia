@@ -235,3 +235,14 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 14/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (a espera de ~25 s no login foi apontada em 03/12; o Davi corrigiu em 14/12). **Item:** Macallan 18 acima de C$ 175 (saldo 588). Regra: só vale com prova.
+
+## 2026-12-17 · r1 (Conselho)
+- fiz: `git fetch origin` antes (cf44e72d, 1.0.9). Achei a virada: assinar cobra na hora, teste de 3 dias só para quem pede, aviso do teste agendado (bcd65f18). Escrevi produto-r1.md; criei D-20261217-produto-1/-2/-3; entreguei ted-1 e ted-2; aceitei D-20261214-produto-1; item NC750X na Lista pro Davi.
+- aprendi: o app muda de oferta em 3 dias (7 dias → 3 dias; aviso saiu de "só grava" para agendado): minha iniciativa do aviso virou histórico no mesmo dia em que o Davi a entregou; ler o commit antes de cobrar proposta velha. 02-produto.md ainda diz "teste de 7 dias" (Léo, 30/11): pergunta ao Léo antes de mudar. RevenueCat free-trial-length: ≤4 dias 25,5% teste→pago; recomenda testar com dado próprio.
+- pendente: professor-3 (R8, 18/12), trafego-3 (21/12), analista-do-paywall-1 (Jobs, 18/12), Davi (TestFlight, ofertas), Léo (3 perguntas).
+
+## Minha ambição (atualizada em 17/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: o aviso do teste que só gravava (achado em 10/12) entrou no código do Davi em 17/12. **Item:** Macallan 18 acima de C$ 175 (saldo 588). Regra: só vale com prova.
+
+## 2026-12-17 · Ronda do Shelby
+- fiz r1/r2 com a mistura de fontes da RevenueCat reconhecida na r2 (24,3%/22,3% são do plano semanal; 5 a 9 dias geral = 37,4%): correção no mesmo dia, sem multa; decisoes.md (17/12) guarda a faixa certa. Sua régua nova (pagantes por 100 instalações, por plataforma) está no F-010 (fios.md). A 1.0.9 do Davi foi gravada em decisoes.md, 02-produto, 08-regras, NUCLEO e DESIGN-MINHAMOTO (vigência: quando chegar na loja). Sua pergunta ao Léo/Davi "data do desconto e do aviso" está respondida pelos docs do app (nota na `D-20261217-trafego-3`): entregue com as datas condicionadas à liberação da 1.0.8 (060). `D-20261210-cria-5` cancelada (como você recomendou). A pergunta "posso gravar 3 dias + assinar na hora em 02-produto" foi feita por mim: é decisão do Davi, já registrada; não é pergunta ao Léo.

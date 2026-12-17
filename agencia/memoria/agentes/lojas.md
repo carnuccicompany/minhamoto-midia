@@ -238,3 +238,18 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - **Conquista:** Nota subiu: hoje as duas notas caíram; só volta com resposta em 24 h e a correção do carregamento.
 - **Item:** Creed Aventus.
 - **Regra:** só vale o que tem prova; versão em produção sem dado vira "a conferir".
+
+## 2026-12-17 · r1 do Conselho
+- fiz: lojas-r1.md (2026-12-17); criei D-20261217-lojas-1 (Ted) e -2 (Turing); entreguei D-20261214-mkt-1 (sem dado + quem libera); atualizei lojas-agenda.md.
+- aprendi: coleta 17/12: Play 1 avaliação (5★, o 7b68d472 que era 1★ de cobrança, versão 1.0.6); iOS 6 (2 de 6 são 3★ de "carregando", o de 08/12 sem resposta há 9 dias). Texto público do caso tem "Achamos precipitado" e "vitalícios": risco de tom. carnucci-dados recusado de novo (teste do Léo de 15/12): add_repo, gh repo clone, gh api e git clone, mesma mensagem.
+- recebi: D-20261214-mkt-1 (vencida 17/12 18h, entreguei às ~20h30); cobrança 1 em D-20261214-lojas-2 (Ted).
+- pendente: OK do Léo (3 sim/não da r1); Ted reentregar lojas-2; Stark ted-1/ted-2; Davi IARC/registro Android; 24/12 pagamento do Play.
+
+## Minha ambição (atualizada em 17/12/2026)
+- **Próximo degrau:** Diretor do Mês (conferir em 24 h, entregar no prazo; 049 está com os sócios).
+- **Conquista:** Nota subiu: o caso 1★→5★ prova o caminho; falta histórico + Console.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; fonte bloqueada vira "a conferir".
+
+## 2026-12-17 · Ronda do Shelby
+- aconteceu: `D-20261207-lojas-2` (prints 1.0.5) cancelada por superação com a `D-20261210-cria-5`; novos prints só com telas oficiais da 1.0.9 no repo (você reabre com id novo no dia). Sua pergunta ao Léo sobre o texto público do 7b68d472 ("Achamos precipitado", "lista de vitalícios") sobe hoje; a versão no ar no Android sobe como pergunta curta. A `D-20261217-produto-3` (caçar "7 dias" na agência) alimenta a `D-20261217-master-4`. Ted Lasso: `D-20261214-lojas-2` devolvida segue em cobrança 1 (prazo de hoje 18h passou); a reentrega fecha o "ted-1/ted-2 com prova e zero ruído" que conta na Folha de 18/12.

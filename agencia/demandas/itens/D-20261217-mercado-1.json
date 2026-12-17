@@ -1,0 +1,25 @@
+{
+  "id": "D-20261217-mercado-1",
+  "de": "mercado",
+  "para": "mkt",
+  "copia": [
+    "master"
+  ],
+  "titulo": "1 variante de anúncio dos Corretores que ataca a garantia de 7 dias dos concorrentes com a nossa de 30 dias",
+  "por_que": "Caixa curto: Corretores pagam as contas (decisoes.md 07/12, 15/12 resolução 053 de escala). No radar de 15/12 (D-20261210-mercado-1, aceita): das 6 páginas de concorrente que informam garantia, 6 dão 7 dias; a nossa é 30 (corretores.md). Nenhuma das 10 páginas lidas fala em 'perder comissão'. Hipótese: garantia de 30 dias dita junto do gancho 'perder comissão' sobe o clique→checkout; o número a medir é % por variante, via Turing.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261217-mercado-1.md com 1 gancho de até 10 palavras e 1 legenda curta, cada um com a frase da página dos Corretores (arquivo e linha) que prova os 30 dias; sem comparar o concorrente pelo nome; sem preço em R$; marcado 'indício, não prova de venda'; pedido de parecer ao Shelby (promessa/CDC) anexado. Nada vai pro ar sem o OK do Léo.",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-17T21:00:00-03:00",
+  "fio": "F-009",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 17/12)"
+    }
+  ]
+}

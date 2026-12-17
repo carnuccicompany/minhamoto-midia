@@ -63,7 +63,7 @@ Mire em menos de 0,4 s por quadro.
   (a placa fictícia da tela do app pode aparecer na tela do app).
 - Mecânico é parceiro, nunca vilão. Sem palavrão. Português com "você" (nunca "tu", nunca imperativo de tu).
 - Nunca prometer o que o app não faz; nunca citar outro app; número em R$ só o que está na tela real.
-- Preço só "R$ 19,90", **nunca "por mês"/"/mês"**. "7 dias grátis" só no cartão do CTA.
+- Preço só "R$ 19,90", **nunca "por mês"/"/mês"**. "7 dias grátis" só no cartão do CTA. ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
 - Ícone é apoio (pequeno, discreto). Um tratamento de cor por peça. Painel de moto só em km/h.
 - Causa técnica crível pra quem entende de moto.
 - **Feito do zero:** não copie o visual dos vídeos antigos do Davi (3D low-poly de moto azul na cidade à noite com

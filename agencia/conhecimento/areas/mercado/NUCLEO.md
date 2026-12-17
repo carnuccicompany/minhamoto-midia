@@ -4,7 +4,7 @@ Para: Salvatore Greco e Sun Tzu. Reescrito em 09/12/2026 pelo professor-chefe. *
 
 ## 1. Correções do Léo (nunca repetir)
 - **Caixa curto (07/12):** pesquisa que ajuda os Corretores (ângulo, concorrente, oferta) passa na frente de MinhaMoto e expansão.
-- **"7 dias grátis" liberado nos criativos de venda do MinhaMoto (09/12)** (~~"grátis/teste/X dias" só com OK do Léo~~). App TEM teste de 7 dias com cartão (30/11).
+- **"7 dias grátis" liberado nos criativos de venda do MinhaMoto (09/12)** (~~"grátis/teste/X dias" só com OK do Léo~~). App TEM teste de 7 dias com cartão (30/11). ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
 - **Instagram do MinhaMoto vende no orgânico (08/12):** radar entrega pautas prontas, "Dicas e hacks" primeiro.
 - Preço "R$19,90", nunca "por mês"; asset da App Store sem preço. Nunca "vitalício". Sem Black Friday. Estatística sem prova não sobe (01/12).
 - MinhaMoto anuncia pra **landing → loja (IC)**; landing por modelo só com fato provado e sim do Léo.

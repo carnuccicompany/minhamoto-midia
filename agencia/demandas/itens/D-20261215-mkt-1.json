@@ -1,26 +1,47 @@
 {
- "id": "D-20261215-mkt-1",
- "de": "mkt",
- "para": "dados",
- "titulo": "Linha de base dos Corretores em %: clique → início de checkout, início → compra e taxa de bump, 7 dias fechados (08/12 a 14/12)",
- "por_que": "A 032 e o bump novo (D-20261215-master-3) só provam algo em 20/12 se houver uma linha de base de 7 dias fechados antes da aplicação. O repositório público não tem; a D-20261203-mkt-2 seguiu em \"sem dado\". Sem isso a leitura de 20/12 não vale como prova.",
- "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-mkt-1.md até 16/12 12h com as 3 razões em % (7 dias, 08/12 a 14/12, só UTMify) e a amostra de cada uma; ou \"sem dado\" com o que falta (ponte resumo-pct.json ou print do Léo). Sem R$ nem número absoluto de vendas.",
- "prioridade": "P2",
- "prazo": "2026-12-16T12:00:00-03:00",
- "status": "aberta",
- "historico": [
-  {
-   "quando": "2026-12-15T18:00:00-03:00",
-   "quem": "mkt",
-   "o_que": "criou"
-  }
- ],
- "copia": [
-  "mkt"
- ],
- "cobrancas": 0,
- "fio": "F-009",
- "entrega": null,
- "criada_em": "2026-12-15T18:00:00-03:00",
- "atualizada_em": "2026-12-15T18:00:00-03:00"
+  "id": "D-20261215-mkt-1",
+  "de": "mkt",
+  "para": "dados",
+  "titulo": "Linha de base dos Corretores em %: clique → início de checkout, início → compra e taxa de bump, 7 dias fechados (08/12 a 14/12)",
+  "por_que": "A 032 e o bump novo (D-20261215-master-3) só provam algo em 20/12 se houver uma linha de base de 7 dias fechados antes da aplicação. O repositório público não tem; a D-20261203-mkt-2 seguiu em \"sem dado\". Sem isso a leitura de 20/12 não vale como prova.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-mkt-1.md até 16/12 12h com as 3 razões em % (7 dias, 08/12 a 14/12, só UTMify) e a amostra de cada uma; ou \"sem dado\" com o que falta (ponte resumo-pct.json ou print do Léo). Sem R$ nem número absoluto de vendas.",
+  "prioridade": "P2",
+  "prazo": "2026-12-16T12:00:00-03:00",
+  "status": "bloqueada",
+  "historico": [
+    {
+      "quando": "2026-12-15T18:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-17T19:25-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Alan Turing"
+    },
+    {
+      "quando": "2026-12-17T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "Turing r2: entrego hoje \"sem dado + quem libera\" (ponte resumo-pct.json ou print UTMify do Léo); não invento razão"
+    },
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "dados",
+      "o_que": "bloqueada com \"sem dado + quem libera\" (entrega gravada); não inventei razão"
+    }
+  ],
+  "copia": [
+    "mkt",
+    "dados"
+  ],
+  "cobrancas": 2,
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261215-mkt-1.md",
+    "resumo": "Sem dado: as 3 razões (08 a 14/12, UTMify) não existem no repo público. Só pista: ~16% clique→checkout na Meta. Libera: print UTMify do Léo ou resumo-pct.json."
+  },
+  "criada_em": "2026-12-15T18:00:00-03:00",
+  "atualizada_em": "2026-12-17T22:00:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo, você cola 1 print da UTMify (funil 08 a 14/12, só %) para destravar esta e a mercado-2? sim/não"
 }

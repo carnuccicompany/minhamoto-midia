@@ -1,0 +1,26 @@
+{
+  "id": "D-20261217-lojas-4",
+  "de": "lojas",
+  "para": "cria",
+  "copia": [
+    "lojas",
+    "produto"
+  ],
+  "titulo": "Inventário das peças já renderizadas com '7 dias grátis' (cartão do CTA do motor mm.py) e plano de troca para o dia da 1.0.9",
+  "por_que": "mm.py:395 desenha '7 dias grátis' dentro do vídeo; depois da 1.0.9 (teste de 3 dias, Davi 17/12) peça no ar vira promessa falsa (D-20261217-produto-3). A busca por texto não lê imagem nem vídeo pronto.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-4.md com a lista das peças K<n> com o cartão, onde estão no ar (sem subir nada) e o passo de troca; nada publicado nem refeito sem OK do Léo.",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-17T22:00:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (viu na D-20261217-produto-3)"
+    }
+  ]
+}

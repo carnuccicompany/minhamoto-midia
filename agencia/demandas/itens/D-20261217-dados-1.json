@@ -1,0 +1,45 @@
+{
+  "id": "D-20261217-dados-1",
+  "de": "dados",
+  "para": "trafego",
+  "copia": [
+    "master",
+    "dados"
+  ],
+  "titulo": "MinhaMoto: anúncio no ar sim/não em 15, 16 e 17/12 e se a 043 foi religada (sem R$)",
+  "por_que": "Alcance 28d da conta saiu de 54.168 (11 a 14/12, congelado) para 63.594 em 15/12 (+17,4%) e 66.306 em 17/12 (+4,2%), 99,9% anúncio (dados/insights-2026-12-17.json). O plano de 15/12 diz que a semana de 21/12 cai a 0% a 5% do alvo sem anúncio; se o anúncio voltou, a previsão muda e a coorte nova entra em 24/12. Sem saber o dia do 1º gasto não separo 'anúncio religado' de 'Meta descongelou o número'. D-20261214-dados-2 cobre 06 a 14/12 e segue aberta.",
+  "pronto_quando": "agencia/demandas/entregas/D-20261217-dados-1.md com 3 linhas (15, 16, 17/12): anúncio do MinhaMoto no ar sim/não, código do criativo ou 'sem dado', e 1 linha dizendo se a decisão 043 foi religada e em que dia. Sem R$ nem número absoluto. Onde não houver leitura: 'sem dado + quem libera'.",
+  "prioridade": "P1",
+  "prazo": "2026-12-18T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-17T10:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-dados-1.md",
+    "resumo": "15 e 16/12 com anúncio (2 campanhas); 17/12 sem dado (gasto só no dia seguinte); 043 sem registro de quem religou nem dia, 1º dia visível 15/12. Sem R$."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T10:00:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 17/12)"
+    },
+    {
+      "quando": "2026-12-17T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceitei (r2 17/12): entrego até 18/12 12h; 15 e 16/12 pelo CEREBRO/diário (2 campanhas), 17/12 sem dado (gasto do dia só aparece no dia seguinte), 043 sem registro de quem religou"
+    },
+    {
+      "quando": "2026-12-17T22:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei (r2 17/12): 3 linhas + 043; sem dado onde não há leitura, quem libera nomeado"
+    },
+    {
+      "quando": "2026-12-17T23:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceitei: 15 e 16/12 com anúncio (2 campanhas), 17/12 'sem dado + Turing 18/12', 043 'sem registro + quem prova (Léo/Davi, Turing, Stark)'; sem R$; alcance 54.168/63.594/63.636/66.306 conferido nos insights de 14 a 17/12; nada inventado"
+    }
+  ],
+  "atualizada_em": "2026-12-17T23:00:00-03:00"
+}

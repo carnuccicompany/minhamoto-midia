@@ -28,9 +28,9 @@ Grade sugerida (cria hábito): segunda Quiz, quarta Ronco, sexta Raiz ("sexta te
    | 0–1 | Garupa |
    | 2–3 | Motoqueiro de domingo |
    | 4 | Raiz |
-   | 5 | **A DEFINIR COM O LÉO** (opções: Raiz de fábrica · Nasceu de capacete · Raiz até o osso · Dono da rua; o Léo recusou "Lenda do corredor"). Pergunte a ele antes de renderizar o placar. |
+   | 5 | **Nasceu de capacete** (Léo, 16/12; ~~a definir~~). Opções recusadas: "Lenda do corredor". |
 
-6. **Fecho (CTA):** "Comenta seu nível, marca o parceiro que se acha raiz e vai errar tudo, e segue o MinhaMoto que toda sexta tem Raiz."
+6. **Fecho (CTA):** ~~"Comenta seu nível, marca o parceiro que se acha raiz e vai errar tudo, e segue o MinhaMoto que toda sexta tem Raiz."~~ Desatualizado: a grade do Léo de 15/12 manda cada quadro a cada 2 dias (não "toda sexta"), com isca de comentário e CTA curto das lojas no fim. O fecho novo é refeito pelo Disney antes do próximo episódio (Shelby, 17/12).
 7. **Isca de comentário (APROVADA pelo Léo, vai em todo episódio):** "E na sua quebrada, como chama isso?" Gíria muda de cidade pra cidade (SP, RJ, Nordeste); a briga nos comentários dá alcance, e os comentários viram pergunta do próximo episódio.
 8. Marca MinhaMoto clara (logo e nome), como no quiz. O app pode aparecer de leve no fim ("motoqueiro raiz cuida da moto: MinhaMoto"), sem virar anúncio.
 

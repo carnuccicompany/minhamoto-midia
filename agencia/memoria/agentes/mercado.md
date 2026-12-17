@@ -151,3 +151,11 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - fiz: escrevi conselho/rodadas/2026-12-14/mercado-r1.md; criei D-20261214-mercado-1 (Cardone, 3 ângulos) e -2 (Turing, % por ângulo); desbloqueei a D-20261210-mercado-1; cancelei a D-20261203-mercado-5 e movi a -3 pra 22/12; atualizei a agenda.
 - aprendi: WebSearch e WebFetch abrem páginas da Hotmart (nome, promessa, às vezes nota), mas sem preço, garantia ou bump; uma veio de cópia de 03/10. car.blog.br 09/12 (Fenabrave até dia 8): CG 160 11.822, Biz 7.030, Pop 110i 6.896, NXR160 5.781. Detran-PR não cita moto.
 - pendente: professor-3 (15/12 18h); respostas do Léo (Biblioteca, carnucci-dados, entrevistas).
+
+## 2026-12-17 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-17/mercado-r1.md; criei D-20261217-mercado-1 (Cardone, garantia 30 dias, cc Shelby), -2 (Sun Tzu, recheque Corretores 22/12) e -3 (Sun Tzu, cc Disney, IPVA RJ oficial); atualizei a agenda.
+- aprendi: RJ divulgou o IPVA 2027 em 15/12 (Correio da Manhã): moto 2%, 3% à vista, placa 0 em 19/01; só secundária, pauta travada até a Sefaz-RJ. Página car.blog.br com dia 12, 13 e 14 em lugares diferentes: usar só a tabela e dizer isso. Meta 14/12 em 5,0% (leitura de 15/12).
+- pendente: Cardone reentrega (2ª devolução), Turing sem dado por ângulo, garantia de 30 dias a confirmar com o Léo, carnucci-dados fechado.
+
+## 2026-12-17 · Correção do Shelby (ronda)
+- aconteceu: a iniciativa "30 dias contra 7" partia de clique → checkout 13% → 15%; o CEREBRO (Meta, 08 a 14/12) registra ~16% e os 13% são de novembro, fonte diferente. Abri `D-20261217-master-3` (P2, 20/12 12h): reescrever com a linha de base certa. Seu prazo da `D-20261203-mercado-3` (22/12) fica aprovado pelo Shelby (a dívida era da Friedman). Garantia de 30 dias dos Corretores: vale (DESIGN-CORRETORES e pacote 032), sem "reembolso" até o Léo confirmar a Kavoo; não precisa de pergunta. As perguntas da Biblioteca da Meta e do cadastro da TVS RTR 160 4V saem da pauta do Léo (cortadas: a primeira já foi cortada em 10/12 e 14/12; a segunda é mudança de catálogo do app, só depois da 1.0.8).

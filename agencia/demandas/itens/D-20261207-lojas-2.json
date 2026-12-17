@@ -1,33 +1,38 @@
 {
-  "id": "D-20261207-lojas-2",
-  "de": "lojas",
-  "para": "cria",
-  "copia": [
-    "lojas",
-    "master"
-  ],
-  "titulo": "Refazer os 3 prints da variação A com tela da 1.0.5 (iOS), legenda sem 'grátis/teste/dias'",
-  "por_que": "O rascunho de 24/11 (D-20261123-lojas-3, aceita) usa telas de 18/11; o iOS publicado agora é a 1.0.5 (aprovada em 05/12). Print 1 = promessa do anúncio é a hipótese de conversão visita→download da página; sem rascunho atualizado não há o que levar ao OK do Léo. Regra de 03/12: só UM criativo de anúncio testa o teste de 7 dias.",
-  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 prints (arquivo, tela de origem com versão, legenda de até 8 palavras), no padrão agencia/DESIGN-MINHAMOTO.md, sem 'grátis', 'teste' nem 'dias', sem promessa de preço. Nada sobe na loja: vai pro OK do Léo.",
-  "prioridade": "P3",
-  "prazo": "2026-12-14T18:00:00-03:00",
-  "status": "bloqueada",
-  "criada_em": "2026-12-07T21:00:00-03:00",
-  "fio": null,
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-07T21:00:00-03:00",
-      "quem": "lojas",
-      "o_que": "criou (r1 do Conselho de 07/12)"
-    },
-    {
-      "quando": "2026-12-10T23:30:00-03:00",
-      "quem": "cria",
-      "o_que": "bloqueada: não há telas da 1.0.5 no repositório (só designer/assets/telas-app/v1.0.2) e a regra do Léo de 10/12 12h56 manda usar só as telas oficiais do repo; sem captura nova, os 3 prints de 1.0.5 seriam inventados. Pergunta ao Léo abaixo; ou Davi/Stark sobem a captura da 1.0.5."
-    }
-  ],
-  "bloqueio": "lider",
-  "pergunta": "Léo: sim ou não, posso refazer os 3 prints da variação A (legenda sem 'grátis/teste/dias') com as telas oficiais do repo v1.0.2 e marcar no arquivo que a tela de origem é v1.0.2, não 1.0.5, até o Davi/Stark subirem a captura da 1.0.5?"
+ "id": "D-20261207-lojas-2",
+ "de": "lojas",
+ "para": "cria",
+ "copia": [
+  "lojas",
+  "master"
+ ],
+ "titulo": "Refazer os 3 prints da variação A com tela da 1.0.5 (iOS), legenda sem 'grátis/teste/dias'",
+ "por_que": "O rascunho de 24/11 (D-20261123-lojas-3, aceita) usa telas de 18/11; o iOS publicado agora é a 1.0.5 (aprovada em 05/12). Print 1 = promessa do anúncio é a hipótese de conversão visita→download da página; sem rascunho atualizado não há o que levar ao OK do Léo. Regra de 03/12: só UM criativo de anúncio testa o teste de 7 dias.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 3 prints (arquivo, tela de origem com versão, legenda de até 8 palavras), no padrão agencia/DESIGN-MINHAMOTO.md, sem 'grátis', 'teste' nem 'dias', sem promessa de preço. Nada sobe na loja: vai pro OK do Léo.",
+ "prioridade": "P3",
+ "prazo": "2026-12-14T18:00:00-03:00",
+ "status": "cancelada",
+ "criada_em": "2026-12-07T21:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-07T21:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou (r1 do Conselho de 07/12)"
+  },
+  {
+   "quando": "2026-12-10T23:30:00-03:00",
+   "quem": "cria",
+   "o_que": "bloqueada: não há telas da 1.0.5 no repositório (só designer/assets/telas-app/v1.0.2) e a regra do Léo de 10/12 12h56 manda usar só as telas oficiais do repo; sem captura nova, os 3 prints de 1.0.5 seriam inventados. Pergunta ao Léo abaixo; ou Davi/Stark sobem a captura da 1.0.5."
+  },
+  {
+   "quando": "2026-12-17T19:50:00-03:00",
+   "quem": "master",
+   "o_que": "cancelada (ronda do Shelby 17/12): superada junto com a D-20261210-cria-5: prints com tela da 1.0.5 não serão capturados (1.0.5 passou; a 1.0.9 muda o paywall). Prints novos entram quando houver telas oficiais da 1.0.9 no repo; Bezos reabre com id novo nesse dia. Sem multa pra Disney nem pro Bezos: bloqueio por falta de captura, não por falha de agente."
+  }
+ ],
+ "pergunta": "Léo: sim ou não, posso refazer os 3 prints da variação A (legenda sem 'grátis/teste/dias') com as telas oficiais do repo v1.0.2 e marcar no arquivo que a tela de origem é v1.0.2, não 1.0.5, até o Davi/Stark subirem a captura da 1.0.5?",
+ "atualizada_em": "2026-12-17T19:50:00-03:00"
 }

@@ -1,34 +1,39 @@
 {
- "id": "D-20261214-mkt-3",
- "de": "mkt",
- "para": "cria",
- "copia": [
-  "mkt"
- ],
- "titulo": "3 ganchos de até 10 palavras do ângulo 'perder comissão' pro próximo lote dos Corretores, cada um com a frase da régua que o sustenta",
- "por_que": "Escolhi o ângulo 'perder comissão' pro G do próximo lote (entregas/D-20261214-mercado-1.md); caixa curto e Corretores pagam as contas (decisoes.md, 07/12). O gancho 1 já está escrito; faltam variações pra testar G contra G com B e C iguais, que é como o Léo mede por partes (decisoes 30/11).",
- "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mkt-3.md com 3 ganchos (um pode ser o 'Uma dúvida mal respondida pode custar sua comissão.'), cada um de até 10 palavras, com 'você', sem estatística, sem preço e sem promessa de renda (DESIGN-CORRETORES §2), e a frase da régua ou da ficha que o sustenta. Nada produzido nem subido: só texto pra o Léo aprovar.",
- "prioridade": "P2",
- "prazo": "2026-12-17T18:00:00-03:00",
- "status": "entregue",
- "criada_em": "2026-12-14T22:30:00-03:00",
- "fio": "F-009",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261214-mkt-3.md",
-  "resumo": "3 ganchos (8, 9 e 8 palavras) do ângulo perder comissão, cada um com a frase da ficha/régua; só texto"
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-14T22:30:00-03:00",
-   "quem": "mkt",
-   "o_que": "criou (D-20261214-mercado-1)"
+  "id": "D-20261214-mkt-3",
+  "de": "mkt",
+  "para": "cria",
+  "copia": [
+    "mkt"
+  ],
+  "titulo": "3 ganchos de até 10 palavras do ângulo 'perder comissão' pro próximo lote dos Corretores, cada um com a frase da régua que o sustenta",
+  "por_que": "Escolhi o ângulo 'perder comissão' pro G do próximo lote (entregas/D-20261214-mercado-1.md); caixa curto e Corretores pagam as contas (decisoes.md, 07/12). O gancho 1 já está escrito; faltam variações pra testar G contra G com B e C iguais, que é como o Léo mede por partes (decisoes 30/11).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mkt-3.md com 3 ganchos (um pode ser o 'Uma dúvida mal respondida pode custar sua comissão.'), cada um de até 10 palavras, com 'você', sem estatística, sem preço e sem promessa de renda (DESIGN-CORRETORES §2), e a frase da régua ou da ficha que o sustenta. Nada produzido nem subido: só texto pra o Léo aprovar.",
+  "prioridade": "P2",
+  "prazo": "2026-12-17T18:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-14T22:30:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-mkt-3.md",
+    "resumo": "3 ganchos (8, 9 e 8 palavras) do ângulo perder comissão, cada um com a frase da ficha/régua; só texto"
   },
-  {
-   "quando": "2026-12-15T21:00:00-03:00",
-   "quem": "cria",
-   "o_que": "entregue: 3 ganchos (8, 9 e 8 palavras) do ângulo perder comissão, cada um com a frase da ficha/régua; só texto"
-  }
- ],
- "atualizada_em": "2026-12-15T21:00:00-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-14T22:30:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou (D-20261214-mercado-1)"
+    },
+    {
+      "quando": "2026-12-15T21:00:00-03:00",
+      "quem": "cria",
+      "o_que": "entregue: 3 ganchos (8, 9 e 8 palavras) do ângulo perder comissão, cada um com a frase da ficha/régua; só texto"
+    },
+    {
+      "quando": "2026-12-17T20:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita: 3 ganchos de 8, 9 e 8 palavras, com \"você\", sem número/preço/renda, cada um com a frase da ficha/régua (conferi corretores.md l.33 e DESIGN-CORRETORES l.73). Conferência com ~46 h de atraso (entregue 15/12 21h); erro meu, regra: conferir em 24 h."
+    }
+  ],
+  "atualizada_em": "2026-12-15T21:00:00-03:00"
 }

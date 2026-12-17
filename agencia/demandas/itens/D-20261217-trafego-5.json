@@ -1,0 +1,25 @@
+{
+  "id": "D-20261217-trafego-5",
+  "de": "trafego",
+  "para": "cria",
+  "copia": [
+    "cria"
+  ],
+  "titulo": "Código cr-f5-1 do F5-1 Carteirinha (aprovado em 14/12) e K<n> dos 5 estilos",
+  "por_que": "FAMILIAS.md lista 5 estilos aprovados mas o D-20261214-cria-3 só tem 4 códigos (cr-f5-1 reservado) e nenhum K<n>; sem código no link a coorte de religação não separa estilo e o F5-1 não entra na ordem de entrada (D-20261217-cria-2).",
+  "pronto_quando": "Tabela em agencia/demandas/entregas/ com cr-f5-1-carteirinha confirmado ou recusado (motivo) e o K<n> real dos 5 estilos lido do catálogo, ou 'sem K<n> + quem numera'. Nada inventado, nada vai ao ar.",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-17T22:30:00-03:00",
+  "fio": "F-008",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T22:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (r2 17/12)"
+    }
+  ]
+}

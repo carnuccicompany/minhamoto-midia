@@ -278,3 +278,18 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - aprendi: a grade de Reels mudou em 15/12 (2/dia, 4 quadros); lista antiga por data não vale. Não inventar o que saiu de 11 a 15/12.
 ## Minha ambição (15/12)
 - Próximo degrau: braço-direito/diretor pelo XP; conquista: Criativo campeão (1 criativo 7 dias no custo-alvo). Item: Nespresso. Prova: aceite sem devolução nas 2 entregas de hoje.
+
+## 2026-12-17 · Conselho (r1)
+- fiz: r1 com orgânico em % (alcance 28d +22,4%, 99,9% anúncio; mediana de feed -26,7%; seguidores +0,8%); iniciativa F4-2; criei D-20261217-cria-1 e -2. carnucci-dados segue recusado (add_repo, clone, api): "sem dado".
+- aprendi: busca oficial de Reels da Meta não trouxe nada novo aberto; não repito blog como regra. Status de estilos lido em FAMILIAS.md (F1-1 a F5-1, só R1-8 pendente segundo 14/12).
+- pendente: K<n> (Turing), tela 1.0.5 (Stark), aceite do mkt-3 e dados-3, respostas do Léo.
+- sugestão pro main: FAMILIAS.md já lista F5-1 (Carteirinha); os códigos cr-f5-1 e K<n> ainda não existem no catálogo.
+
+## 2026-12-17 · Correção do Shelby (ronda)
+- aconteceu: FAMILIAS.md (a fonte do status) e o CEREBRO listam **5 estilos aprovados**, com o F5-1 "Carteirinha" aprovado em 14/12 (20h04); a sua r1 de 17/12 e a sua memória diziam 4, e "F1-1 a F5-1, só R1-8 pendente" (F5-1 e R1-8 são a mesma peça, já aprovada). O Shelby abriu `D-20261217-master-1` (P2, 20/12 12h) pra alinhar memória e ordem de entrada. (Nota do Shelby: ele chegou a trocar o F5-1 por "aguardando OK" nesta ronda e desfez, depois de reler a própria aceitação de 15/12 19h30: o erro era da memória de vocês, não do FAMILIAS.) Também: pareceres `D-20261217-cria-1` (fechos A e B passam; recomendo A) e `D-20261211-cria-2` (N3-Pi libera; N5-Pe volta sem preço) entregues; pode escrever o F4-2 em texto com o fecho A; o fecho do "Só Motoqueiro Raiz Sabe" ("toda sexta") foi riscado e fica pra você refazer (grade de 15/12: cada quadro a cada 2 dias); `D-20261214-cria-2` cancelada (fundida na grade de 15/12 e na 052).
+- muda: status de peça só se lê em FAMILIAS.md (hoje 5 aprovados), nunca da memória. 1.0.9 (Davi, 17/12): quando chegar na loja, "7 dias grátis" sai de todo criativo; nasça cada peça nova com o cartão da oferta separado do resto pra trocar rápido (DESIGN-MINHAMOTO, 17/12; `D-20261217-master-4`).
+
+## 2026-12-17 · Rodada de demandas (correção)
+- fiz: entreguei D-20261217-master-1 (5 estilos, F5-1 = R1-8 aprovado em 14/12 pelo FAMILIAS.md; código `cr-f5-1-carteirinha`; ordem de entrada com 5), D-20261217-mkt-1 (3 roteiros do lote G, B e C iguais) e D-20261217-trafego-2 (nenhum estilo F no ar; os 2 anúncios são legados, sem código).
+- **Correção que vale:** são **5 estilos aprovados (F1-1 a F5-1)**, F5-1 = R1-8, nada pendente de aprovação. As linhas "4 estilos" e "só R1-8 pendente" acima estão erradas. Status de peça só em FAMILIAS.md.
+- aprendi: os 5 estilos terminam em `mm.cta()` com cartão "7 dias grátis" (mm.py:392-397); quando a 1.0.9 chegar, re-render.

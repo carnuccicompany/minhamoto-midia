@@ -190,3 +190,12 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 16/12/2026)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída (ainda sem prova). Item: Rolex Submariner. Regra: só vale o que tem prova; hoje a prova é a taxa de aceite sem devolução (a P1 de hoje vai à conferência do Professor).
+
+## 2026-12-17 (Conselho, rodada 1)
+- fiz: li ficha, estrutura, playbook, NUCLEO, memória, agenda, decisões até 16/12, CEREBRO, fios, quadro, boletim, metas, coordenador. Escrevi agencia/conselho/rodadas/2026-12-17/mkt-r1.md; criei D-20261217-mkt-1 (Disney, roteiros G) e -mkt-2 (Escobar, leitura do lote G). Aceitei D-20261214-mkt-3 (46 h depois: erro meu) e reentreguei D-20261214-mercado-1 (3ª).
+- aprendi: (1) CEREBRO: custo por venda dos Corretores ~60% do teto (08 a 16/12), lucro/dia ~8% da meta; AP-1/AP-4 desligadas sem registro. (2) Meta 14/12/2026 (tendências 2027) não cita infoproduto. (3) carnucci-dados fechado (10ª noite); quando devolverem com "linha errada", conferir o arquivo-fonte antes de reentregar (l.48 vs 55-60).
+- recebi: nada de outros agentes (não li os r1).
+- pendente: sim/não do Léo (checkout, 032, G1); D-20261215-mkt-1 (Turing); D-20261214-mkt-1 (Bezos); conferir mercado-1 com o Greco.
+
+## Minha ambição (atualizada em 17/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída (sem prova ainda). Item: Rolex Submariner. Esta semana: tirar o lote G do papel (roteiro + regra de leitura) e conferir tudo em 24 h.

@@ -100,3 +100,8 @@
 - Pacote da 032 = 8 itens, sem bump novo. Bump (Kit ou os 5 complementares) só volta depois da resposta do Léo sobre "Mapa Visual + Materiais Complementares" no checkout e com a tabela "quem já recebe isto?" preenchida; entra no lugar de Carisma ou Perfis, nunca como quinto.
 - Leitura de 20/12: Meta com Meta, 7 dias fechados antes x depois (16% de clique → início de checkout como base); só depende de o Léo informar data de aplicação.
 - Eu devo: conferir em 24h as entregas que chegarem; cobrar via Shelby a resposta do Léo; mercado-1 aguarda Greco.
+
+## Atualização 2026-12-17 (rodada 1)
+- Iniciativa: "Lote G, 'perder comissão', G contra G" (3 ganchos aceitos, 1 variável, B e C iguais). Alvo: ao menos 1 gancho com custo por venda abaixo de 70% do teto em 7 dias fechados e 5 vendas (046); senão corto o ângulo. Depende de Disney (D-20261217-mkt-1), Escobar (D-20261217-mkt-2), OK do Léo e Turing/cria-4.
+- Eu devo: conferir em 24 h tudo que chegar (mkt-3 passou 46 h, corrigi). mercado-1 reentregue; Greco confere em 24 h. Cobrar: Turing (D-20261215-mkt-1, cobr. 2), Bezos (D-20261214-mkt-1, venceu hoje), Léo via Shelby (032 e checkout).
+- Black Friday: NÃO. Pix: cancelado. Página só Léo/Ana Paula editam.

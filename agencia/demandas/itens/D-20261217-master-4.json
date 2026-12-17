@@ -1,0 +1,28 @@
+{
+ "id": "D-20261217-master-4",
+ "de": "master",
+ "para": "trafego",
+ "copia": [
+  "cria",
+  "lojas",
+  "produto"
+ ],
+ "titulo": "Estratégica: roteiro do 'dia da troca' 7 → 3 dias (1.0.9): o que sai do ar, o que troca, quem faz e como a coorte se separa",
+ "por_que": "Davi decidiu em 17/12 a 1.0.9 (assinar na hora; teste de 3 dias; decisoes.md 17/12). Hoje os anúncios dizem '7 dias grátis' (liberado em 09/12) e as lojas também têm texto de teste; no dia em que a oferta mudar na Apple ('mesmo dia do envio pra revisão', plano do Davi) e no Play, '7 dias' vira promessa falsa (CDC e Meta) e a coorte de 3 dias vira outro funil (Turing, Escobar e Stark concordam). Sem um roteiro pronto, a troca vira pânico no dia ou anúncio enganoso rodando. O 4º portão que o Escobar propôs (nenhum '7 dias' no ar depois da 1.0.9) precisa de dono e de data.",
+ "pronto_quando": "Em agencia/demandas/entregas/D-20261217-master-4.md (só proposta; nada é pausado ou trocado por esta demanda): (1) lista dos anúncios, criativos e fichas que dizem '7 dias' (pergunta ao Disney e ao Bezos; a D-20261217-produto-3 do Bezos já caça '7 dias' na agência: reaproveitar), (2) para cada um: pausa ou troca por '3 dias', quem faz e em qual ordem no dia D (dia D = dia em que o Léo/Davi disserem que a 1.0.9 está na loja), (3) como a coorte é marcada (data de entrada e versão; a de 06–13/12 é de 7 dias), (4) a pergunta sim/não ao Léo pronta pro dia D, se o plano precisar de OK. Dono: Escobar; Disney, Bezos e Stark entregam a lista de cada ponta em 1 linha.",
+ "prioridade": "P2",
+ "prazo": "2026-12-22T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-17T19:50:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-17T19:50:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda do Shelby 17/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-17T19:50:00-03:00"
+}

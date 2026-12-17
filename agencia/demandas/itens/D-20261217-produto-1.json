@@ -1,0 +1,25 @@
+{
+  "id": "D-20261217-produto-1",
+  "de": "produto",
+  "para": "produto:analista-do-paywall",
+  "copia": [
+    "produto"
+  ],
+  "titulo": "Mapa de medição da 1.0.9: quais eventos já separam 'Assinar' (cobra na hora) de '3 dias grátis' e o que falta",
+  "por_que": "A 1.0.9 (bcd65f18, 17/12) passou a cobrar na hora no botão principal e o teste passou de 7 para 3 dias, só para quem pede (docs/PLANO_1.0.9_ASSINAR_NA_HORA.md). Sem evento por modo, a meta (assinantes pagos novos; semana de 14/12 em 5% do alvo, esperado 15% a 25%) não diz se a mudança ajudou. Só achei o campo modo_pedido em compra_resultado (pro-producao-checkout.tsx:577-581).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-produto-1.md com: (1) por evento (arquivo:linha na ponta lida, com commit): o que registra clique em Assinar, clique em 3 dias grátis, compra_resultado por modo, aviso ligado; (2) o que falta pra calcular em % 'pago direto' e 'teste→pago' por plataforma; (3) a P-004 v2 marcada como superada pela 1.0.9; (4) 1 sim/não pro Davi com a recomendação. Só leitura do repo do app; sem R$ nem absoluto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-17T10:30:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T10:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (r1 do Conselho 17/12)"
+    }
+  ]
+}

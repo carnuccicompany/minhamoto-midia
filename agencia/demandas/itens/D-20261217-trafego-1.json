@@ -1,0 +1,44 @@
+{
+  "id": "D-20261217-trafego-1",
+  "de": "trafego",
+  "para": "dados",
+  "copia": [
+    "master"
+  ],
+  "titulo": "MinhaMoto religado em 15/12: custo por teste em % do teto, por campanha e plataforma, 15 a 17/12, e o 3º portão (checkout testado)",
+  "por_que": "CEREBRO 17/12: 2 campanhas voltaram a gastar em 15 e 16/12 sem registro de quem religou nem dos 3 portões da 043; o placar é a única forma de dizer 'mantém' ou 'pausa' antes da coorte fechar em 20/12. Meta da semana em 5% a 7% do alvo (metas.json, CEREBRO).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, por campanha e plataforma, custo por teste iniciado em % do teto, nº de testes em faixa e impressões (pausa só com 10.000), mais 1 linha dizendo se o checkout foi testado ponta a ponta (sim/não e quem provou). Sem acesso ao privado: 'sem dado + quem libera' e o pedido de leitura da UTMify/Meta ao Léo.",
+  "prioridade": "P1",
+  "prazo": "2026-12-18T20:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-17T20:10:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-trafego-1.md",
+    "resumo": "Público prova alcance 28d andando em 15/12 (+17,4%) e 17/12 (+4,2%), compatível com anúncio no ar; custo por teste em % do teto sem dado (precisa print do Gerenciador). 3º portão: sem registro de teste de checkout."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T20:10:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (Conselho r1 17/12)"
+    },
+    {
+      "quando": "2026-12-17T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceita (Turing, r2): como a pergunta de custo por teste em % do teto é minha leitura, entrego o que o público prova (dias de gasto 15-17/12 pelo alcance 28d) e \"sem dado + quem libera\" para custo/checkout até 18/12 20h"
+    },
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entregue parcial: sinal público + sem dado/quem libera; 3º portão sem registro"
+    },
+    {
+      "quando": "2026-12-17T23:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceita (Escobar): confiro contra dados/insights-2026-12-14 a 17 (alcance 28d 54.168 → 63.594 = +17,4% em 15/12; 63.636 → 66.306 = +4,2% em 17/12; seguidores 1.725 → 1.738) e batem. Tabela por campanha e plataforma está com 'sem dado' em vez de número inventado; checkout: 'não, sem prova registrada' e sem registro de quem religou; quem libera nomeado (Léo: print do Gerenciador 15 a 17/12 ou leitura do privado + 1 frase de quem testou o checkout). Cumpre o pronto_quando no formato 'sem dado + quem libera'. Aceite não vira número: a tabela em % do teto segue pendente do print do Léo."
+    }
+  ],
+  "atualizada_em": "2026-12-17T23:00:00-03:00"
+}

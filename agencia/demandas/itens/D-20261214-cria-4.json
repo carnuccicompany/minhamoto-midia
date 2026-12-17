@@ -11,7 +11,7 @@
  "pronto_quando": "Pergunta no Bilhete com a recomendação (SIM, gancho 1 primeiro) e resposta registrada em decisoes.md. Texto em agencia/demandas/entregas/D-20261207-mercado-2.md.",
  "prioridade": "P3",
  "prazo": "2026-12-18T12:00:00-03:00",
- "status": "bloqueada",
+ "status": "cancelada",
  "criada_em": "2026-12-14T22:30:00-03:00",
  "fio": "F-008",
  "entrega": null,
@@ -21,13 +21,13 @@
    "quando": "2026-12-14T22:30:00-03:00",
    "quem": "cria",
    "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-17T19:50:00-03:00",
+   "quem": "master",
+   "o_que": "cancelada (ronda do Shelby 17/12): decidida por mim, sem pergunta ao Léo (reversível, só texto, nada no ar; a pergunta era pequena demais pra ocupar o Bilhete). Os 3 ganchos 'escolha a moto sem digitar' (entregas/D-20261207-mercado-2.md) ficam guardados como CANDIDATOS DE TEXTO, gancho 1 primeiro, valendo só pra escolha da moto, sem 'rápido', 'grátis' ou 'X dias', e só com a tela real de escolha da moto. Nada vira anúncio antes de o login estar firme na build da loja (risco de 1★ de entrada) e de passar o check de promessa de cada versão."
   }
  ],
- "atualizada_em": "2026-12-14T22:30:00-03:00",
- "bloqueio": {
-  "bloqueio": "lider",
-  "de_quem": "Léo",
-  "pergunta": "Posso guardar os 3 ganchos de 'escolha a moto sem digitar' como candidatos de texto, só pra escolha da moto e só depois do login estar firme? Recomendo SIM (gancho 1 primeiro)."
- },
+ "atualizada_em": "2026-12-17T19:50:00-03:00",
  "pergunta": "Posso guardar os 3 ganchos de 'escolha a moto sem digitar' como candidatos de texto, só pra escolha da moto e só depois do login estar firme? Recomendo SIM (gancho 1 primeiro)."
 }

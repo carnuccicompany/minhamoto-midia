@@ -1,0 +1,25 @@
+{
+  "id": "D-20261217-trafego-4",
+  "de": "trafego",
+  "para": "dados",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Gasto sim/não por dia 12, 13 e 14/12 e 17/12 do MinhaMoto, lido do diário privado (sem R$)",
+  "por_que": "Alcance 28d ficou congelado em 54.168 de 11 a 14/12 e o público não separa 'sem anúncio' de 'coleta travada'; sem isso a lacuna de 12 a 14/12 (D-20261214-dados-2) e o 17/12 (D-20261217-dados-1) ficam 'sem dado', e a previsão da semana de 21/12 (0% a 5% sem anúncio) não pode ser confirmada ou refeita.",
+  "pronto_quando": "4 linhas (12, 13, 14, 17/12) em agencia/demandas/entregas/ com anúncio no ar sim/não e fonte, sem R$ nem número absoluto; se o privado não abrir, 'sem dado + quem libera'.",
+  "prioridade": "P2",
+  "prazo": "2026-12-19T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-17T22:30:00-03:00",
+  "fio": "F-008",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T22:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (r2 17/12)"
+    }
+  ]
+}

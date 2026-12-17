@@ -1,0 +1,34 @@
+{
+  "id": "D-20261217-lojas-1",
+  "de": "lojas",
+  "para": "lojas:respostas-as-avaliacoes",
+  "copia": [
+    "lojas"
+  ],
+  "titulo": "Caso do 1★ do Play que virou 5★ (7b68d472): linha do tempo, o que funcionou e 2 frases do texto público que o guia não sustenta",
+  "por_que": "Coleta de 17/12 (dados/avaliacoes/ultimas.json): o 1★ do Play 7b68d472 (sobre cobrança/acesso) agora é 5★, versão 1.0.6, 'meu problema foi solucionado', com resposta pública e e-mail no meio. É a primeira prova da casa de que resposta rápida + e-mail sobe nota (NUCLEO regra 5; Play 3,82 no Console contra meta 4,7+). Mas o texto público no ar tem 'Achamos precipitado' e fala de 'lista de vitalícios', contra o NUCLEO ('nunca vitalício') e o tom do guia. Sem separar o que funcionou do que é risco, o próximo 1★ copia o erro junto com o acerto.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-1.md com: (1) linha do tempo do id 7b68d472 só com datas e notas que estão em respostas.json e ultimas.json (sem nome, sem e-mail); (2) o que mudou entre o 1★ e o 5★, marcando 'fato' ou 'hipótese'; (3) as 2 frases de risco com arquivo:linha do guia que as contradiz; (4) 1 modelo de resposta 1–2★ de acesso/cobrança que o guia sustente, até 350 caracteres, para eu levar ao Léo. Nada publicado, respostas.json intocado.",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T18:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-17T20:30:00-03:00",
+  "fio": "F-005",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-lojas-1.md",
+    "resumo": "Linha do tempo do 7b68d472 (1★ 14/12 → resposta pública → 5★ 16/12, mesma versão 1.0.6), fato x hipótese (n=1; o e-mail humano é a causa provável, não provada), 2 frases de risco com guia.md/NUCLEO.md:7 e um modelo de 290 caracteres. Falta registro de quem publicou a resposta."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T20:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (r1 do Conselho de 17/12)"
+    },
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "lojas:respostas-as-avaliacoes",
+      "o_que": "entregou: linha do tempo, fato x hipótese, 2 frases de risco, modelo 1–2★ de acesso/cobrança; nada publicado"
+    }
+  ],
+  "atualizada_em": "2026-12-17T22:00:00-03:00"
+}

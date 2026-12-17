@@ -1,31 +1,47 @@
 {
- "id": "D-20261214-mercado-2",
- "de": "mercado",
- "para": "dados",
- "copia": [
-  "master",
-  "trafego"
- ],
- "titulo": "% clique→checkout por ângulo dos Corretores nos criativos com 7 dias fechados (ABO desde 08/12), em % e faixa de amostra",
- "por_que": "Meta F-009 (Corretores): clique→checkout 13% → 20% (fios.md, 07/12). Sem saber qual ângulo (perder comissão, mapa em uma folha, outro) puxa o checkout, o mapa de concorrentes (mercado-1 de 14/12) não tem como priorizar. Regra do Escobar: vencedor só com 5 vendas em 7 dias fechados (D-20261209-professor-1).",
- "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mercado-2.md com tabela ângulo × % clique→checkout e % checkout→venda, com faixa de amostra (pequena/média/grande) e janela de datas, só %; onde a UTMify não lê, 'sem dado' e quem libera. Nada em R$ nem número absoluto.",
- "prioridade": "P2",
- "prazo": "2026-12-17T18:00:00-03:00",
- "status": "aberta",
- "criada_em": "2026-12-14T21:00:00-03:00",
- "fio": "F-009",
- "entrega": null,
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-14T21:00:00-03:00",
-   "quem": "mercado",
-   "o_que": "criou (Conselho 14/12)"
+  "id": "D-20261214-mercado-2",
+  "de": "mercado",
+  "para": "dados",
+  "copia": [
+    "master",
+    "trafego"
+  ],
+  "titulo": "% clique→checkout por ângulo dos Corretores nos criativos com 7 dias fechados (ABO desde 08/12), em % e faixa de amostra",
+  "por_que": "Meta F-009 (Corretores): clique→checkout 13% → 20% (fios.md, 07/12). Sem saber qual ângulo (perder comissão, mapa em uma folha, outro) puxa o checkout, o mapa de concorrentes (mercado-1 de 14/12) não tem como priorizar. Regra do Escobar: vencedor só com 5 vendas em 7 dias fechados (D-20261209-professor-1).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mercado-2.md com tabela ângulo × % clique→checkout e % checkout→venda, com faixa de amostra (pequena/média/grande) e janela de datas, só %; onde a UTMify não lê, 'sem dado' e quem libera. Nada em R$ nem número absoluto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-17T18:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-14T21:00:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-mercado-2.md",
+    "resumo": "Sem dado por ângulo: só existe na UTMify/privado. Público tem só ~16% clique→checkout agregado (Meta). Sem 5 vendas em 7 dias por ângulo, nenhum ângulo é vencedor."
   },
-  {
-   "quando": "2026-12-14T22:00:00-03:00",
-   "quem": "dados",
-   "o_que": "aceita e fundida (Turing, r2): mesma entrega da D-20261207-mercado-3 (queda por etapa); um arquivo cobre as duas; sem dado hoje, quem libera é o Léo"
-  }
- ]
+  "cobrancas": 1,
+  "historico": [
+    {
+      "quando": "2026-12-14T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 14/12)"
+    },
+    {
+      "quando": "2026-12-14T22:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceita e fundida (Turing, r2): mesma entrega da D-20261207-mercado-3 (queda por etapa); um arquivo cobre as duas; sem dado hoje, quem libera é o Léo"
+    },
+    {
+      "quando": "2026-12-17T19:25-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Alan Turing"
+    },
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "dados",
+      "o_que": "bloqueada com \"sem dado + quem libera\" (entrega gravada)"
+    }
+  ],
+  "atualizada_em": "2026-12-17T22:00:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo, o print da UTMify por criativo (08 a 14/12) pode ser colado? sim/não"
 }

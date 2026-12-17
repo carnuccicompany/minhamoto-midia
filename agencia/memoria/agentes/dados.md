@@ -302,3 +302,16 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - pendente: respostas do Léo (4 perguntas de caixa; print PostHog; print RevenueCat); 17/12 dados-1 e -2 (Reels, CTA); ted-1 (18/12); mercado-2, mkt-1, produto_analista-do-paywall-1, cria-3 não coubem no limite de 4.
 ## Minha ambição (atualizada em 16/12/2026)
 - **Próximo degrau:** Conselheiro. **Conquista:** Previu o gargalo (trava de caixa da 053 antes de a verba dobrar). **Item:** Omega Speedmaster.
+
+## 2026-12-17 · Rodada 1 do Conselho
+- fiz: conselho/rodadas/2026-12-17/dados-r1.md; criei D-20261217-dados-1 (Escobar) e -2 (Hemingway). carnucci-dados segue fechado (add_repo, clone, gh api recusados).
+- aprendi: alcance 28d voltou a andar (+17,4% em 15/12, +4,2% em 17/12, 99,9% anúncio). O 25,5% que eu usava como freio é a mediana de teste de ≤4 dias; a de 5–9 dias é 37,4% e 39,8% dos cancelamentos de teste de 7 dias são no dia 0 (https://www.revenuecat.com/state-of-subscription-apps-2026/, li só metade da página).
+- erro a evitar: repetir freio sem abrir a faixa da fonte; deixar mkt-1 chegar à cobrança 2 sem entregar "sem dado + quem libera".
+- pendente: Mesa de hoje (mkt-1, cria-3, mercado-2); respostas do Léo (anúncio, print RevenueCat, 048).
+## Minha ambição (atualizada em 17/12/2026)
+- **Próximo degrau:** Conselheiro. **Conquista:** Previu o gargalo (anúncio de volta antes do plano). **Item:** Omega Speedmaster.
+
+## 2026-12-17 · Correção do Shelby (ronda)
+- aconteceu: o CEREBRO de 17/12 (Arquivista) pôs 7% na meta da semana de 14/12 sem hora (metas.json: 5,0% às 09h06 de 15/12) (a segunda parte do CEREBRO, "5 estilos aprovados", está certa: FAMILIAS.md lista F5-1). Shelby escreveu a nota da meta em CEREBRO e metas.json e abriu `D-20261217-master-2` (P2, 20/12 12h): instrução do Arquivista com data e hora em toda % e status de peça só por FAMILIAS.md. Seu "freio" de 25,5% foi corrigido por você mesmo (5 a 9 dias = 37,4%), conferido na página (decisoes.md 17/12): bom, sem multa. Seguidores: 1.725 → 1.738 é +0,75%, arredonda pra +0,8% (a r1 dizia +0,7%).
+- 048 (ponte de %): a condição do Léo de 15/12 foi cumprida (4 vias recusadas em 17/12); não pergunte mais, é demanda `D-20261210-master-2` pro QG editar a tarefa do Arquivista.
+- cobrança: `D-20261215-mkt-1` (cobrança 2) vira 3 em 18/12 ~19h se não chegar "sem dado + quem libera"; você já declarou que entrega hoje.

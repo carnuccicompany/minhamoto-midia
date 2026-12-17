@@ -1,39 +1,49 @@
 {
- "id": "D-20261214-lojas-2",
- "de": "lojas",
- "para": "lojas:respostas-as-avaliacoes",
- "copia": [
-  "lojas"
- ],
- "titulo": "Conferir os 3 rascunhos pendentes de 1–3★ contra o código e o guia: toda frase é fato ou promessa?",
- "por_que": "Hoje achei plano inexistente num rascunho (c27bc698, 'trimestral/semestral'; o app vende só mensal e anual desde a 1.0.7, entrega D-20261211-professor-5) e a frase 'corrigido' no ar sem lastro. O rascunho do 3★ iOS de 08/12 diz 'sugestão encaminhada ao nosso time', e o plano da NC750X ainda não foi conferido (D-20261211-produto-2, vencida). Nota de Play 3,93 e iOS ~4,3 vs meta 4,7+: resposta errada custa mais que resposta lenta.",
- "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-lojas-2.md com uma linha por rascunho (id de 8 caracteres, frase de fato ou promessa, prova arquivo:linha ou 'sem lastro'), e respostas.json ajustado só nos rascunhos (nada publicado). Sem inventar.",
- "prioridade": "P2",
- "prazo": "2026-12-17T18:00:00-03:00",
- "status": "devolvida",
- "criada_em": "2026-12-14T20:30:00-03:00",
- "fio": "F-005",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261214-lojas-2.md",
-  "resumo": "4 rascunhos pendentes (a demanda dizia 3) conferidos frase a frase. 3 frases sem lastro trocadas: 'assinatura nos permite manter e melhorar', 'modelo do celular' onde já se sabe o aparelho e 'sugestão encaminhada' sem registro. Só mensal e anual provado no código da 1.0.7. Nada publicado."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-14T20:30:00-03:00",
-   "quem": "lojas",
-   "o_que": "criou (r1 do Conselho de 14/12)"
+  "id": "D-20261214-lojas-2",
+  "de": "lojas",
+  "para": "lojas:respostas-as-avaliacoes",
+  "copia": [
+    "lojas"
+  ],
+  "titulo": "Conferir os 3 rascunhos pendentes de 1–3★ contra o código e o guia: toda frase é fato ou promessa?",
+  "por_que": "Hoje achei plano inexistente num rascunho (c27bc698, 'trimestral/semestral'; o app vende só mensal e anual desde a 1.0.7, entrega D-20261211-professor-5) e a frase 'corrigido' no ar sem lastro. O rascunho do 3★ iOS de 08/12 diz 'sugestão encaminhada ao nosso time', e o plano da NC750X ainda não foi conferido (D-20261211-produto-2, vencida). Nota de Play 3,93 e iOS ~4,3 vs meta 4,7+: resposta errada custa mais que resposta lenta.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-lojas-2.md com uma linha por rascunho (id de 8 caracteres, frase de fato ou promessa, prova arquivo:linha ou 'sem lastro'), e respostas.json ajustado só nos rascunhos (nada publicado). Sem inventar.",
+  "prioridade": "P2",
+  "prazo": "2026-12-17T18:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-14T20:30:00-03:00",
+  "fio": "F-005",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-lojas-2.md",
+    "resumo": "Reentrega: tabela com os 5 casos (3 rascunhos e 2 descartados em 16/12 = 5), inclui o 7b68d472 (cortei 'nossa equipe analisa' e o pedido de comprovante, sem lastro) e ids do iOS com o bloco 74fd/7784 que os distingue (o prefixo de 8 caracteres é igual). Nada publicado."
   },
-  {
-   "quando": "2026-12-14T21:00:00-03:00",
-   "quem": "lojas:respostas-as-avaliacoes",
-   "o_que": "entregou: conferência frase a frase dos rascunhos, respostas.json ajustado só nos rascunhos"
-  },
-  {
-   "quando": "2026-12-15T13:30:00-03:00",
-   "quem": "lojas",
-   "o_que": "devolvida: falta 1 rascunho. respostas.json tem 5 em 'rascunho' e a entrega conferiu 4; fica sem linha o 7b68d472 (Play 1★, web/vitalício e cobrança), cuja resposta promete 'nossa equipe analisa o seu caso' e pede comprovante, sem prova. Também: usar o id de 8 caracteres nas linhas do iOS (hoje '74fd' e '7784' são 4) e dizer 'o 74fd é 00000196-...-74fd-...'. O resto (frases, provas arquivo:linha, nada publicado) está certo."
-  }
- ],
- "atualizada_em": "2026-12-15T13:30:00-03:00"
+  "cobrancas": 1,
+  "historico": [
+    {
+      "quando": "2026-12-14T20:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (r1 do Conselho de 14/12)"
+    },
+    {
+      "quando": "2026-12-14T21:00:00-03:00",
+      "quem": "lojas:respostas-as-avaliacoes",
+      "o_que": "entregou: conferência frase a frase dos rascunhos, respostas.json ajustado só nos rascunhos"
+    },
+    {
+      "quando": "2026-12-15T13:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "devolvida: falta 1 rascunho. respostas.json tem 5 em 'rascunho' e a entrega conferiu 4; fica sem linha o 7b68d472 (Play 1★, web/vitalício e cobrança), cuja resposta promete 'nossa equipe analisa o seu caso' e pede comprovante, sem prova. Também: usar o id de 8 caracteres nas linhas do iOS (hoje '74fd' e '7784' são 4) e dizer 'o 74fd é 00000196-...-74fd-...'. O resto (frases, provas arquivo:linha, nada publicado) está certo."
+    },
+    {
+      "quando": "2026-12-17T19:25-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Ted Lasso"
+    },
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "lojas:respostas-as-avaliacoes",
+      "o_que": "reentregou: linha do 7b68d472, ids do iOS completos, contagem 3+2=5 do JSON; respostas.json intocado"
+    }
+  ],
+  "atualizada_em": "2026-12-17T22:00:00-03:00"
 }

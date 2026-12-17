@@ -157,3 +157,10 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal: custo por venda dos 3 vencedores até 70% do teto nos 5 dias (16 a 20/12); leitura final 21/12 09h.
 - Aposta: custo por venda sobe com o passo; freio dispara em algum conjunto antes do dia 5 (hipótese minha).
 - Pergunta pro Léo: aprova a escala e a troca C03 por K-2? (recomendo sim).
+
+## Atualização 17/12/2026 (r1)
+- Criadas: D-20261217-trafego-1 (Turing, P1 18/12 20h: custo por teste em % do teto das 2 campanhas religadas e checkout testado), -2 (Cria, P2 20/12: estilo→código cr-fN-1→K<n>), -3 (Produto, P3 24/12: desconto iOS 73 e aviso do fim do teste).
+- Devo: D-20261214-trafego-2 (sim/não no Léo), -3 (Stark, 21/12). Me devem: Turing (dados-2 vence hoje 20h; trafego-1/-2/-3 e 20261207-trafego-1 bloqueadas pelo acesso).
+- Meta pessoal: 1ª leitura de custo por teste e por pagante em % até 20/12 (coorte 06–13/12) e coorte 15–22/12 por estilo até 29/12. Hoje: sem número.
+- Aposta: 1 dos 2 estilos no ar passa de 26% teste→pago na coorte 15–22/12 (hipótese minha); freio da escala dos Corretores dispara antes do dia 5.
+- Perguntas pro Léo: religação de 15/12 foi de propósito; aprova 053; checkout testado.

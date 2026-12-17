@@ -1,0 +1,28 @@
+{
+ "id": "D-20261217-cria-4",
+ "de": "cria",
+ "para": "trafego",
+ "copia": [
+  "master",
+  "produto",
+  "cria"
+ ],
+ "titulo": "4º portão da 1.0.9: os 5 estilos aprovados têm o cartão '7 dias grátis' no CTA (mm.cta); listar o que precisa re-render no dia da loja",
+ "por_que": "CEREBRO 17/12: com a 1.0.9 na loja, '7 dias' vira promessa falsa e o anúncio sai ou troca no mesmo dia. Leitura do código: estilo_1, 2, 6, 7 e 8 chamam mm.cta() com oferta=True, e mm.py:392-397 escreve '7 dias grátis' + 'Depois, apenas R$ 19,90'. Pausar os 5 deixa o teste de estilos vazio; trocar exige re-render (Léo).",
+ "pronto_quando": "Em agencia/demandas/entregas/: (1) conferir nos 5 mp4 aprovados, quadro do CTA, se o cartão está (o Escobar ou o Léo abre; eu li só o código); (2) para cada estilo, 'tem cartão' ou 'não tem' e quem dispara o re-render; (3) a regra do dia da loja: pausar o anúncio ou subir o novo, escolha do Léo. Nada gerado, nada sobe.",
+ "prioridade": "P2",
+ "prazo": "2026-12-20T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-17T22:30:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-17T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (rodada de demandas 17/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-17T22:30:00-03:00"
+}

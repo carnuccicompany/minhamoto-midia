@@ -11,7 +11,7 @@
  "pronto_quando": "1 pergunta sim/não pro Léo no Bilhete (Reels 18h com CTA falado único + troca do link da bio do @minhamoto.app para o link com código org-ig-bio), com a recomendação e o custo zero; resposta registrada em decisoes.md.",
  "prioridade": "P2",
  "prazo": "2026-12-17T12:00:00-03:00",
- "status": "bloqueada",
+ "status": "cancelada",
  "criada_em": "2026-12-14T19:40:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -29,13 +29,13 @@
    "quando": "2026-12-14T21:45:00-03:00",
    "quem": "master",
    "o_que": "corrigida na ronda de 14/12: o 3º estilo já está aprovado (F3-1 10/12, F4-1 14/12), a pergunta do teste de estilos junta na 043/trafego-2. Fica 1 sim/não, bloqueada pro líder, vai no Bilhete de 15/12 depois das 3 decisões"
+  },
+  {
+   "quando": "2026-12-17T19:50:00-03:00",
+   "quem": "master",
+   "o_que": "cancelada (ronda do Shelby 17/12): fundida. O CTA único dos Reels já vale pela grade do Léo de 15/12 18h35 (todo vídeo termina com CTA curto das lojas) e o link da bio com código é a resolução 052, que já está no Briefing; não precisa de pergunta nova ao Léo."
   }
  ],
- "bloqueio": {
-  "bloqueio": "lider",
-  "de_quem": "Léo",
-  "pergunta": "Os 7 Reels das 18h podem ir com o mesmo CTA falado e o link da bio do @minhamoto.app pode trocar para o link com código org-ig-bio? Recomendo SIM (custo zero; sem o código nenhum Reels prova pagante)."
- },
  "pergunta": "Os 7 Reels das 18h podem ir com o mesmo CTA falado e o link da bio do @minhamoto.app pode trocar para o link com código org-ig-bio? Recomendo SIM (custo zero; sem o código nenhum Reels prova pagante).",
- "atualizada_em": "2026-12-14T21:45:00-03:00"
+ "atualizada_em": "2026-12-17T19:50:00-03:00"
 }

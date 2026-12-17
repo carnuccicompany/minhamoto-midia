@@ -85,7 +85,7 @@ Achou novidade com fonte ou lição nova? Proponha a inclusão via Mesa de Deman
 
 
 ## Lapidado com o Léo em 20/11/2026 (Tony Stark e Steve Jobs)
-**Como o app funciona hoje:** o cliente faz o onboarding, cadastra a moto e só então chega no paywall, que inicia um teste de 7 dias com cartão e depois cobra (decisão do Léo, 30/11; ~~"pago direto, sem teste grátis"~~ superada). "Grátis/teste/7 dias" em comunicação ao público só com OK do Léo.
+**Como o app funciona hoje:** o cliente faz o onboarding, cadastra a moto e só então chega no paywall, que inicia um teste de 7 dias com cartão e depois cobra (decisão do Léo, 30/11; ~~"pago direto, sem teste grátis"~~ superada). "Grátis/teste/7 dias" em comunicação ao público só com OK do Léo. ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
 **Paywall:** NÃO mexer agora (nem preço, nem teste grátis, nem ordem dos planos). Só voltar a propor quando houver dado de funil.
 **Onde o app perde gente:** ainda sem dado. Stark e Jobs acompanham o funil desde o início (instalação → onboarding → cadastro da moto → paywall → pagante → renovação) e são os primeiros a apontar o gargalo quando AppsFlyer + RevenueCat estiverem cruzados.
 **Número principal dos dois:** % de instalação que vira pagante. É o que faz o CPA-alvo do Escobar virar realidade.

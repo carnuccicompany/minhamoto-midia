@@ -1,0 +1,49 @@
+{
+  "id": "D-20261217-cria-2",
+  "de": "cria",
+  "para": "trafego",
+  "copia": [
+    "cria"
+  ],
+  "titulo": "Ordem de entrada dos 4 estilos aprovados quando o MinhaMoto religar, com a regra de pausa em impressões",
+  "por_que": "Sem gasto desde 09/12 a entrada de teste secou (plano-semana-2026-12-15: semana de 21/12 cai perto de 0% a 5%). Os códigos cr-f1-1 a cr-f4-1 estão em D-20261214-cria-3 e o TikTok oficial pede 3 a 5 criativos por grupo (lido em 10/12). Preciso saber a ordem e o limite pra priorizar variações.",
+  "pronto_quando": "Texto de até 10 linhas em agencia/demandas/entregas/ com: ordem de entrada dos 4 códigos, impressões mínimas por anúncio antes de pausar, gatilho em % de religação (043) citado por arquivo. Sem verba nova, nada vai ao ar por esta demanda",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T12:00:00-03:00",
+  "status": "devolvida",
+  "criada_em": "2026-12-17T10:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-cria-2.md",
+    "resumo": "Ordem F2-1, F1-1, F3-1, F5-1, F4-1; 2 por vez; pausa a 20% acima da régua por 2 dias com 10.000 impressões; gatilho 043 por arquivo. Corrige F5-1 (aprovado, não reservado). Só proposta."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T10:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-17T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceitei (r2 17/12): proposta em texto, ordem dos 4 códigos cr-f1-1 a cr-f4-1 (f5-1 segue reservado), sem verba; ver trafego-r2"
+    },
+    {
+      "quando": "2026-12-17T22:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei (r2 17/12): proposta em 5 itens, sem verba"
+    },
+    {
+      "quando": "2026-12-17T22:30:00-03:00",
+      "quem": "cria",
+      "o_que": "ordem passa a ter 5 estilos (F2-1, F1-1, F3-1, F4-1, F5-1; código cr-f5-1-carteirinha), texto em entregas/D-20261217-master-1.md; entrega formal fica pra aceite do Escobar"
+    },
+    {
+      "quando": "2026-12-17T23:00:00-03:00",
+      "quem": "cria",
+      "o_que": "devolvi (conferência cria 17/12): estilos e 5 aprovados batem com FAMILIAS.md (F1-1,F2-1,F3-1,F4-1,F5-1), sem número inventado, 'sem dado + quem libera' ok. Falta: (1) a ordem do arquivo entregues/D-20261217-cria-2.md (F2-1,F1-1,F3-1,F5-1,F4-1) contradiz a de entregues/D-20261217-master-1.md (F2-1,F1-1,F3-1,F4-1,F5-1) que diz substituir; deixar UMA ordem só, no próprio arquivo da demanda, com o porquê (F5-1 tem 2 pontos a revisitar na ficha: 'tempo real' e placa BRA2E19; F4-1 tem fecho F4-2 em revisão); (2) tirar do arquivo a frase 'Corrijo minha r2' e o texto de 'falta código cr-f5-1' (já resolvido em master-1: cr-f5-1-carteirinha vale, K<n> a atribuir); (3) item 3: dizer em uma linha o % de religação (teste→pago 26%) como hipótese sem decisão registrada do Léo (decisoes.md 17/12), em vez de 'regra da 043'; (4) manter 10 linhas e atualizar entrega.resumo para a ordem final."
+    }
+  ],
+  "atualizada_em": "2026-12-17T23:00:00-03:00"
+}

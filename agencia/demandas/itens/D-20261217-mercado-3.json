@@ -1,0 +1,25 @@
+{
+  "id": "D-20261217-mercado-3",
+  "de": "mercado",
+  "para": "mercado:radar-de-concorrentes",
+  "copia": [
+    "cria"
+  ],
+  "titulo": "IPVA 2027 do RJ na fonte oficial (Sefaz-RJ): datas por placa, moto 2%, desconto à vista",
+  "por_que": "Em 17/12 o Correio da Manhã (15/12, secundária) diz que o RJ divulgou o calendário: moto 2%, cota única com 3% de desconto, placa final 0 em 19/01; as outras placas não estão no texto. Pauta sazonal só com fonte oficial (NUCLEO §2.7); o radar de 15/12 dizia 'RJ não achei'. É pauta orgânica de alto interesse pro público moto, janela de 4 semanas (Instagram vende no orgânico, decisão de 08/12).",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261217-mercado-3.md: página oficial da Sefaz-RJ aberta (link e data de dentro da página) com a alíquota de moto, o desconto e as datas por final de placa, cada número com a frase copiada; se a oficial não abrir, escrever 'não achei até <data>' e manter a pauta travada. Avisar o Disney se liberar.",
+  "prioridade": "P3",
+  "prazo": "2026-12-22T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-17T21:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 17/12)"
+    }
+  ]
+}

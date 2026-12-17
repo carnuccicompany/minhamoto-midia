@@ -120,3 +120,10 @@
 - Criadas: D-20261214-produto-1 (Jobs, P-004 v2, 17/12 18h), -2 (Lojas, "carregando" por versão, 21/12). D-20261210-cria-5 passou a bloqueada (pergunta ao Davi).
 - Pendências: Jobs (professor-6); Bezos (produto-1 de 11/12); Radar (produto-2 de 11/12); Turing (acesso ao dado); Léo (3 perguntas); coorte de 06 a 13/12 lê-se de 13 a 20/12.
 - Pesquisa: RevenueCat trial notifications (2 dias e 8 h antes; local falha com aparelho desligado; sem número).
+
+## Rodada 17/12 (Conselho, r1)
+- Fato novo do app: origin/fix/codigo-amigo cf44e72d = 1.0.9 (bcd65f18, 17/12): assinar cobra na hora, 3 dias grátis só para quem pede (teste de 7→3 dias), aviso do teste agenda de verdade (pro-producao-checkout.tsx:658), desconto de 1ª assinatura. Prova da cobrança no iPhone pendente no TestFlight; não vi nas lojas.
+- Iniciativa nova (F-010): "Assinar na hora sem perder o teste"; "Aviso do teste" (P-004) vira histórico (entrou no código). "Dia 0 que não trava" em vigia.
+- Criadas: D-20261217-produto-1 (Jobs, mapa de eventos, 20/12), -2 (Turing, linha de base %, 20/12), -3 (Bezos, "7 dias" na agência, 20/12). Entregues: ted-1, ted-2. Aceita: D-20261214-produto-1. Lista pro Davi: item NC750X.
+- Pendências: Léo (3 perguntas); Davi (TestFlight, ofertas de 3 dias no Play/App Store); Turing (acesso ao dado); Jobs (analista-do-paywall-1, 18/12); trafego-3 (21/12) e professor-3 (R8, 18/12) são minhas: fazer até 18/12.
+- Pesquisa: RevenueCat free-trial-length (≤4 dias 25,5%; 5–9 dias maior em semanal/mensal; sem trial tem renovação menor em semanal e mensal).

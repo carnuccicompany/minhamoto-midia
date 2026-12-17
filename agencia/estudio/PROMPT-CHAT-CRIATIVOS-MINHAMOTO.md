@@ -88,7 +88,7 @@ O mesmo vídeo vai pra **Reels, feed e Stories** (e TikTok). Nada importante pod
 - **Linguagem:** português com "você" (nunca "tu", nunca "te" misturado). Gíria de moto à vontade; palavrão nunca.
 - **Ganchos proibidos (clichê):** "Ninguém te conta…", "vale mais que…", "como ela merece", "em boas mãos".
 - **Ângulos:** "quanto custa a revisão" foi reprovado. Nunca citar outro app; comparar só com caderninho, planilha ou "lembrar de cabeça". Número em R$ só com fonte séria guardada.
-- **Oferta (liberada pelo Léo em 09/12):** no final, "7 dias grátis" em destaque + "Depois, apenas R$ 19,90", no molde dos vencedores do Davi, **sem "por mês"** (~~"Depois, apenas R$19,90 por mês pra deixar sua moto sempre em dia"~~, regra do Léo de 08/12 no DESIGN-MINHAMOTO.md; alinhado pelo Shelby em 10/12).
+- **Oferta (liberada pelo Léo em 09/12):** no final, "7 dias grátis" em destaque + "Depois, apenas R$ 19,90", no molde dos vencedores do Davi, **sem "por mês"** (~~"Depois, apenas R$19,90 por mês pra deixar sua moto sempre em dia"~~, regra do Léo de 08/12 no DESIGN-MINHAMOTO.md; alinhado pelo Shelby em 10/12). ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
 - **Corte de fala:** nunca no meio da fala; a palavra e a frase terminam antes do corte.
 
 ## 7. Jeito de trabalhar com o Léo (inegociável)

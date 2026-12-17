@@ -126,3 +126,12 @@
 ## 2026-12-15 · Rodada de demandas
 - Entregues: D-20261214-mkt-3 e D-20261210-dados-3 (aguardam aceite do Cardone e do Dados; CTA e link da bio precisam do OK do Léo via D-20261214-cria-2).
 - Aguardando: Léo (cria-2, cria-4), Turing (K<n>), aprovação dos ganchos G2/G3.
+
+## 2026-12-17 · Rodada 1 do Conselho
+- Iniciativa: "Fecho que diz o que trocar" (F4-2, mesmo estilo do F4-1, só o fecho muda; adendo do Léo de 14/12). Critério escrito antes: vencedor só com teste → pago de 7 dias, iOS e Android separados; sem baseline, sem % prometido.
+- Criadas: D-20261217-cria-1 (Shelby, parecer dos 2 fechos, 20/12 12h), D-20261217-cria-2 (Escobar, ordem dos 4 estilos, 20/12 12h).
+- Aguardando: Turing (cria-1 K<n>, cria-4 frases, cria-3 leitura), Stark (cria-5), Léo (2 sim/não), religar do MinhaMoto. Devo: lojas-2 e radar-1 (bloqueadas).
+
+## Atualização 17/12 (rodada de demandas)
+- **Correção:** 5 estilos aprovados (F1-1 a F5-1), F5-1 = R1-8 aprovado em 14/12 (FAMILIAS.md). Ordem de entrada proposta: F2-1, F1-1, F3-1, F4-1, F5-1; código `cr-f5-1-carteirinha`. Ignorar "4 estilos" e "R1-8 pendente" acima.
+- Entregues: master-1, mkt-1 (3 roteiros, aguarda o Léo), trafego-2. Abertas por mim: D-20261217-cria-3 (Léo, sim/não) e -4 (Escobar, cartão "7 dias grátis" nos 5 estilos).

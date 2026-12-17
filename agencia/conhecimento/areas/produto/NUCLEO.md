@@ -3,7 +3,7 @@
 Para: Tony Stark e Steve Jobs. Reescrito em 11/12/2026 pelo professor-chefe. Curto de propósito: o resto está na biblioteca (índice no fim). Antes de propor, busque o tema: `grep -ril "<tema>" agencia/conhecimento/areas/produto/`. Antes de falar do app: `git fetch origin` + `git log origin/fix/codigo-amigo` no minhamotooficial (só leitura; build viva só nesse branch: 1.0.7 = `d736d65b`; a `main` parou em 04/12). Ler com `git show`/`git grep` no commit remoto, nunca no checkout local. O app é Capacitor + RevenueCat.
 
 ## 1. Correções do Léo (nunca repetir)
-- **TEM teste de 7 dias com cartão** (30/11). "Grátis", "teste", "7 dias" em público só com OK do Léo (liberado em UM criativo, 03/12).
+- **TEM teste de 7 dias com cartão** (30/11). "Grátis", "teste", "7 dias" em público só com OK do Léo (liberado em UM criativo, 03/12). ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
 - **Régua:** entrada = teste iniciado; manter/escalar só com **teste→pago por coorte de 7 dias** (03/12). Coortes de 06–13/12: conversão só se lê de 13 a 20/12 (07/12); antes disso, só pista.
 - **Preço:** "R$19,90", nunca "por mês" em anúncio/post/vídeo; carrossel e App Store sem preço; nunca "vitalício". Preço e plano são do Léo/Davi.
 - **Paywall e app não se mexem** sem OK do Léo/Davi; código é só leitura.

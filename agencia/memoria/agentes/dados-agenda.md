@@ -136,3 +136,11 @@
 - Entregues como bloqueadas (lider): professor-2 (P1, caixa), cria-4, mercado-3, master-2. Esperar o Léo: 4 números de caixa no privado, print PostHog, print RevenueCat, transcrição das falas.
 - Devo ainda: D-20261215-mkt-1 (P2, 16/12 12h, linha de base Corretores, sem privado = sem dado), D-20261214-mercado-2 (P2, 17/12), D-20261215-produto_analista-do-paywall-1 (18/12), D-20261211-ted-1 (18/12), D-20261210-cria-3 (17/12, em andamento); 17/12 dados-1 e -2 de 10/12.
 - Dia em que o privado abrir: preencher o CSV de caixa, as 4 tabelas "sem dado" e a coorte por plataforma.
+
+## Atualização 2026-12-17 (rodada 1 do Conselho)
+- Iniciativa nova: "Sinal de anúncio" (alcance 28d é 99,9% anúncio; subiu +22,4% de 14 a 17/12). Hipótese: anúncio voltou e a semana de 21/12 não cai a 0–5%. Precisa: Escobar (dias no ar), Hemingway (série no relatório de 22/12).
+- Criadas: D-20261217-dados-1 (Escobar, P1 18/12 12h), D-20261217-dados-2 (Hemingway, P3 22/12 08h).
+- Corrigi meu freio de 25,5%: é a faixa de teste de 4 dias ou menos; para teste de 7 dias a referência é 37,4% (RevenueCat 2026).
+- Devo hoje na Mesa (como "sem dado + quem libera"): D-20261215-mkt-1 (venceu 16/12), D-20261210-cria-3 (12h), D-20261214-mercado-2 (18h). 18/12: produto_analista-do-paywall-1 e ted-1.
+- 20/12: coorte 06 a 13/12 fecha; 22/12 relatório do Hemingway.
+- Esperar: Léo (print RevenueCat, 048, anúncio religado ou não), Escobar (dados-2 de 14/12, vence hoje 20h).

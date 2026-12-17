@@ -1,0 +1,34 @@
+{
+  "id": "D-20261217-master-3",
+  "de": "master",
+  "para": "mercado",
+  "copia": [
+    "mkt"
+  ],
+  "titulo": "Correção: linha de base do clique → início de checkout na iniciativa '30 dias contra 7' (13% é de novembro; o dado de 08 a 14/12 é ~16%)",
+  "por_que": "A r1 de 17/12 do Greco parte de 13% → 15% numa variante; o CEREBRO (Meta, 08 a 14/12) registra ~16% e o Cardone (r1) avisa que os 13% de novembro são de outra fonte e 'não se compara'. Meta de 15% abaixo da linha de base atual não prova nada: o teste nasceria com o resultado já feito. A decisão da variante (D-20261217-mercado-1, Cardone, 20/12 18h) usa esse número.",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261217-master-3.md: a iniciativa reescrita com a linha de base certa (~16%, Meta 08 a 14/12, com a fonte e a janela), a meta que faz sentido contra ela (ou 'sem meta numérica até a linha de base de 7 dias da D-20261215-mkt-1') e o critério de erro. Só texto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-17T19:50:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-master-3.md",
+    "resumo": "Iniciativa reescrita com a linha de base ~16% (Meta, 08 a 14/12); 13% e 15% saem. Sem meta numérica até a base de 7 dias da D-20261215-mkt-1; variante contra controle simultâneo; 4 critérios de erro."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T19:50:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby 17/12)"
+    },
+    {
+      "quando": "2026-12-17T22:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "entregou (assumo o erro dos 13%)"
+    }
+  ],
+  "atualizada_em": "2026-12-17T22:00:00-03:00"
+}
