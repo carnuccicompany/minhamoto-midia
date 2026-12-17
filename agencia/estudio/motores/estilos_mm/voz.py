@@ -158,11 +158,11 @@ def _chave():
         except OSError: k = None
     return k
 
-def tem_chave(): return bool(_chave())
+def tem_chave(): return bool(_chave()) or os.environ.get("CLAUDE_CODE_REMOTE") == "true"  # nuvem: segredo de rede
 
 def _api(caminho, corpo=None):
     req = urllib.request.Request("https://api.elevenlabs.io" + caminho, data=json.dumps(corpo).encode() if corpo else None,
-                                 headers={"xi-api-key": _chave(), "Content-Type": "application/json"})
+                                 headers={**({"xi-api-key": _chave()} if _chave() else {}), "Content-Type": "application/json"})  # na nuvem a chave entra pelo proxy (segredo de rede)
     return json.load(urllib.request.urlopen(req, timeout=180))
 
 def vozes():
