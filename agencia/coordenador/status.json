@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-16T21:45:00-03:00",
+ "rodada": "2026-12-17T08:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Posts do horário 21h02, Arquivar posts 19h41, Troca perfil antigo 15h17, Caixa 15h23, Corretores placar 20h34, Mesa 16/12 10h37, Respostas 13h13). Nada re-disparado.",
+  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Posts do horário 21h02, Arquivar 23h41, Troca perfil antigo 08h17, Caixa 15h23, placar trials 21h17, Corretores placar 20h34, Mesa 16/12 10h37, Respostas 13h13, Arquivista 22h47, Resumo caixa 07h53, Vigia cobranças 08h13). Nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,9 +17,8 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa NÃO disparada: nenhuma P1 aberta/devolvida, nenhuma atrasada (Mesa já rodou hoje 10h37)",
-  "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)",
-  "Voltei o clone de HEAD solto pra main"
+  "Mesa NÃO disparada: sem P1 aberta/devolvida; nenhuma demanda atrasada há 2+ dias (a mais velha venceu 16/12 12h); Mesa agendada 23/12",
+  "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada por decisão do Léo em 11/12; já avisado antes)"
@@ -27,10 +26,9 @@
  "insights_diario": {
   "data_utc_hoje": "2026-12-17",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-16.json",
+  "ultimo_arquivo": "dados/insights-2026-12-17.json",
   "erros": [],
-  "valor_repetido": 1,
-  "linha": "insights-2026-12-16.json coletado 16/12 · erros vazio · aguardando cron 23h41 BRT"
+  "linha": "insights-2026-12-17.json coletado 17/12 05h54 BRT · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
