@@ -318,7 +318,8 @@
 - **Cartão final do Papo (Léo, 16/12):** fundo escurece de baixo pra cima, ícone do app quica com brilho azul, "Baixe agora" / "o MinhaMoto" (MinhaMoto grande, azul claro, brilho passando; ~~traço limão embaixo~~ sem linha, Léo 16/12), selos App Store e Google Play aparecendo cada um quando ele fala a loja, pé em y 1488. ~~CTA só em texto~~
 - **CTA falado (Léo, 16/12):** jeito de brother: "Não fica de fora, hein! Baixa o MinhaMoto e acompanha tudo da sua moto, na App Store ou na Play Store!"
 - **Trilha do Papo (Léo, 16/12):** música com personalidade (funk instrumental chiclete, ElevenLabs Music, sem voz), abaixando sozinha quando ele fala. ~~lo-fi sintetizado~~
-- **Logo no capacete (Léo, 16/12):** logo MM branco pequeno na lateral do capacete na referência de IA.
+- ~~**Logo no capacete (Léo, 16/12):** logo MM branco pequeno na lateral do capacete na referência de IA.~~
+- **Capacete sem logo e bochecha lisa (Léo, 18/12):** tirar o MM da lateral do capacete e a covinha (buraco) da bochecha do mascote. O MM do peito do macacão continua. Referência limpa nova: `agencia/estudio/quadros/mascote/referencia-ia-limpa.png`.
 
 ### Quadro "Só Motoqueiro Raiz Sabe" (Léo, 15/12/2026)
 - O perfil é um programa com quadros fixos: Quiz, Ronco do Motor e Só Motoqueiro Raiz Sabe (cultura de motoqueiro de todas as tribos: quebrada, motoboy, estrada, motoclube, oficina).

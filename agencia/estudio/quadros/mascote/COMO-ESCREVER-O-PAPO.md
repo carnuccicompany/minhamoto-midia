@@ -46,7 +46,7 @@ O episódio 1 ("Trocou quando?") é o **vídeo-modelo**. Todo episódio novo cop
 
 ## Montagem (padrão do vídeo-modelo)
 - Cerca de 50 s, 1080×1920.
-- O mascote é sempre a arte oficial, com o logo MM pequeno na lateral do capacete.
+- O mascote é sempre a arte oficial. ~~Com o logo MM pequeno na lateral do capacete.~~ Desde 18/12: **capacete sem logo e bochecha sem covinha**. Referência: `referencia-ia-limpa.png`.
 - O mascote é animado por IA (Seedance 2.5): imagem e voz entram como referência, nunca como "quadro inicial".
 - Uma cena por pausa da fala.
 - Na hora do app:
