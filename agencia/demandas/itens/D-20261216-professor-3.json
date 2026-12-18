@@ -11,17 +11,25 @@
  "pronto_quando": "Arquivo em entregas/D-20261216-professor-3.md com: (1) duas perguntas prontas pro Davi, com o caminho no Play Console (tamanho do DEX no explorador de pacotes; memória P90 no Android vitals); (2) resposta: se DEX passa de 10 MB, 'precisa agir'; se não, 'só acompanhar'; (3) proposta curta de ligar o R8 numa versão normal de janeiro, com regras pros plugins e roteiro de teste (login, compra, restauração, widget, AppsFlyer) antes de ir à loja; (4) data sugerida no Briefing. Só leitura no minhamotooficial: quem mexe e publica é o Davi.",
  "prioridade": "P2",
  "prazo": "2026-12-18T18:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-16T06:15:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261216-professor-3.md",
+  "resumo": "R8 está desligado (build.gradle:71, proguard-rules só comentários); DEX e memória P90 só o Davi vê (2 perguntas com caminho e alternativa pelo .aab); regra: DEX>10 MB precisa agir; proposta de R8 com regras por plugin, roteiro de 8 testes e datas (09/01 build interna, 23/01 produção gradual); página do Google não abriu, números vêm do registro do Lojas"
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-16T06:15:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 16/12)"
+  },
+  {
+   "quando": "2026-12-18T10:00:00-03:00",
+   "quem": "produto",
+   "o_que": "entregue: R8 está desligado (build.gradle:71, proguard-rules só comentários); DEX e memória P90 só o Davi vê (2 perguntas com caminho e alternativa pelo .aab); regra: DEX"
   }
  ],
- "atualizada_em": "2026-12-16T06:15:00-03:00"
+ "atualizada_em": "2026-12-18T10:00:00-03:00"
 }

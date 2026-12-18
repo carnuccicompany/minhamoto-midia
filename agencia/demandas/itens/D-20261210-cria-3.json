@@ -11,10 +11,13 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-cria-3.md com uma linha por estilo: custo por teste iniciado em % do melhor, teste→pago em % da coorte (quando houver 7 dias), plataforma, 'sem dado + quem libera' onde faltar e a regra de veredito (sem veredito antes de 30 testes, como na régua de 07/12). Só %, sem R$ e sem número absoluto.",
  "prioridade": "P3",
  "prazo": "2026-12-17T12:00:00-03:00",
- "status": "em_andamento",
+ "status": "bloqueada",
  "criada_em": "2026-12-10T10:00:00-03:00",
  "fio": "F-008",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261210-cria-3.md",
+  "resumo": "Tabela dos 5 estilos com código e plataforma; custo por teste e teste→pago \"sem dado\": nenhum link no ar carrega código de estilo. Regra de veredito escrita (30 testes por estilo e plataforma, coorte de 7 dias fechada, 10.000 impressões)."
+ },
  "cobrancas": 1,
  "historico": [
   {
@@ -31,7 +34,14 @@
    "quando": "2026-12-17T19:25-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-18T10:00:00-03:00",
+   "quem": "dados (Turing)",
+   "o_que": "entregue como bloqueada (lider): sem código de estilo nos anúncios no ar, não existe dado por estilo; regra de veredito fechada"
   }
  ],
- "atualizada_em": "2026-12-17T19:25-03:00"
+ "atualizada_em": "2026-12-18T10:00:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Léo, posso contar com os anúncios do MinhaMoto voltando com o código cr-f*-1 no link (2 estilos por vez, ordem da D-20261217-cria-2) assim que você aprovar a religação (043)? Sem isso nunca haverá leitura por estilo. Recomendação: sim."
 }

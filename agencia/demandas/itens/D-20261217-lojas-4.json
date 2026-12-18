@@ -1,26 +1,39 @@
 {
-  "id": "D-20261217-lojas-4",
-  "de": "lojas",
-  "para": "cria",
-  "copia": [
-    "lojas",
-    "produto"
-  ],
-  "titulo": "Inventário das peças já renderizadas com '7 dias grátis' (cartão do CTA do motor mm.py) e plano de troca para o dia da 1.0.9",
-  "por_que": "mm.py:395 desenha '7 dias grátis' dentro do vídeo; depois da 1.0.9 (teste de 3 dias, Davi 17/12) peça no ar vira promessa falsa (D-20261217-produto-3). A busca por texto não lê imagem nem vídeo pronto.",
-  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-4.md com a lista das peças K<n> com o cartão, onde estão no ar (sem subir nada) e o passo de troca; nada publicado nem refeito sem OK do Léo.",
-  "prioridade": "P2",
-  "prazo": "2026-12-20T18:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-17T22:00:00-03:00",
-  "fio": "F-010",
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-17T22:00:00-03:00",
-      "quem": "lojas",
-      "o_que": "criou (viu na D-20261217-produto-3)"
-    }
-  ]
+ "id": "D-20261217-lojas-4",
+ "de": "lojas",
+ "para": "cria",
+ "copia": [
+  "lojas",
+  "produto"
+ ],
+ "titulo": "Inventário das peças já renderizadas com '7 dias grátis' (cartão do CTA do motor mm.py) e plano de troca para o dia da 1.0.9",
+ "por_que": "mm.py:395 desenha '7 dias grátis' dentro do vídeo; depois da 1.0.9 (teste de 3 dias, Davi 17/12) peça no ar vira promessa falsa (D-20261217-produto-3). A busca por texto não lê imagem nem vídeo pronto.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-4.md com a lista das peças K<n> com o cartão, onde estão no ar (sem subir nada) e o passo de troca; nada publicado nem refeito sem OK do Léo.",
+ "prioridade": "P2",
+ "prazo": "2026-12-20T18:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-17T22:00:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261217-lojas-4.md",
+  "resumo": "5 peças de anúncio (F1-1 a F5-1) desenham \"7 dias grátis\" via mm.py:395 (2 conferidas por frame, 3 por código); quizzes/mascote/lotes não têm; sem registro de que estão no ar; plano de troca em 5 passos, recomendação re-render sem o cartão, só com OK do Léo."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-17T22:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou (viu na D-20261217-produto-3)"
+  },
+  {
+   "quando": "2026-12-18T09:00:00-03:00",
+   "quem": "cria",
+   "o_que": "entregou"
+  },
+  {
+   "quando": "2026-12-18T10:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "aceitou: mm.py:392-397 (7 dias grátis em l.395) e chamadas mm.cta em estilo_1:1135, 2:1027, 6:892, 7:761, 8:503 conferidas; frames F1-1 e F5-1 (~2,5 s do fim) mostram o cartão; sem K<n> MinhaMoto no repo; sem registro de peça no ar (Escobar confirma no Gerenciador). Ressalva: ~6,5 min de render é número de 24/11, não refeito."
+  }
+ ]
 }

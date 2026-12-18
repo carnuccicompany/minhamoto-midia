@@ -144,3 +144,8 @@
 - Devo hoje na Mesa (como "sem dado + quem libera"): D-20261215-mkt-1 (venceu 16/12), D-20261210-cria-3 (12h), D-20261214-mercado-2 (18h). 18/12: produto_analista-do-paywall-1 e ted-1.
 - 20/12: coorte 06 a 13/12 fecha; 22/12 relatório do Hemingway.
 - Esperar: Léo (print RevenueCat, 048, anúncio religado ou não), Escobar (dados-2 de 14/12, vence hoje 20h).
+
+## Atualização 2026-12-18
+- Entregues: master-2 (regras do Arquivista). Bloqueadas (lider): cria-3, paywall-1, trafego-4. Criada D-20261218-dados-1 (Shelby).
+- 20/12: coorte 06 a 13/12 fecha: preencher paywall-1 e master-2 de 15/12 no dia em que o print/privado chegar. 22/12: relatório do Hemingway.
+- Esperar: Léo (print RevenueCat; gasto por dia 12–14 e 17/12; religação 043 e códigos cr-f*-1 nos links).

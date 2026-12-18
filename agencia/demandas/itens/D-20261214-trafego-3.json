@@ -11,16 +11,25 @@
  "pronto_quando": "Arquivo em entregas/ com a versão em produção no Play e no iOS (com prova do código ou print do Léo) e, por plataforma, sim/não: compra_concluida chega ao AppsFlyer com valor? Sem R$.",
  "prioridade": "P3",
  "prazo": "2026-12-21T20:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-14T19:40:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261214-trafego-3.md",
+  "resumo": "App não manda compra ao AppsFlyer (só af_complete_registration); compra chega por RevenueCat S2S (rc_*); compra_concluida é só funil interno; SDK está nas 1.0.6/1.0.7; iOS sim sem prova de valor, Android sem prova (versão e chave não confirmadas); 3 conferências pedidas"
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-14T19:40:00-03:00",
    "quem": "trafego",
    "o_que": "criou (Conselho r1 14/12)"
+  },
+  {
+   "quando": "2026-12-18T10:00:00-03:00",
+   "quem": "produto",
+   "o_que": "entregue: App não manda compra ao AppsFlyer (só af_complete_registration); compra chega por RevenueCat S2S (rc_*); compra_concluida é só funil interno; SDK está nas 1.0.6"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-18T10:00:00-03:00"
 }

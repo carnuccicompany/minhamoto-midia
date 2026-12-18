@@ -135,3 +135,8 @@
 ## Atualização 17/12 (rodada de demandas)
 - **Correção:** 5 estilos aprovados (F1-1 a F5-1), F5-1 = R1-8 aprovado em 14/12 (FAMILIAS.md). Ordem de entrada proposta: F2-1, F1-1, F3-1, F4-1, F5-1; código `cr-f5-1-carteirinha`. Ignorar "4 estilos" e "R1-8 pendente" acima.
 - Entregues: master-1, mkt-1 (3 roteiros, aguarda o Léo), trafego-2. Abertas por mim: D-20261217-cria-3 (Léo, sim/não) e -4 (Escobar, cartão "7 dias grátis" nos 5 estilos).
+
+## 2026-12-18 · Rodada de demandas
+- Entregues: D-20261217-trafego-5 e D-20261217-lojas-4 (aguardam aceite); D-20261218-professor-1 parte (1) entregue, parte (2) bloqueada pro Léo (rótulo de IA do mascote, recomendo sim).
+- Criada: D-20261218-cria-1 (Escobar, P2 21/12 12h).
+- Aguardando: Léo (rótulo de IA; re-render dos 5 estilos sem cartão "7 dias grátis" antes da 1.0.9; regravar fecho dos pilotos R1-5/9/10), Dados (K<n>).

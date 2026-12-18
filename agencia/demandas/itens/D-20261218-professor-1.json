@@ -11,16 +11,26 @@
  "pronto_quando": "(1) legendas.md do piloto e os ROTEIROS-JANEIRO.md dos 4 quadros sem 'marque/marca o amigo', 'curte se', 'compartilha' ou 'comenta EU QUERO': cada isca vira pergunta aberta do próprio episódio, com arquivo:linha de cada troca num arquivo agencia/demandas/entregas/D-20261218-professor-1.md; (2) no mesmo arquivo, a pergunta sim/não pro Léo: 'Ligamos o rótulo de conteúdo de IA do Instagram e do TikTok em todo episódio do mascote?', com 2 linhas de prós e contras e a fonte; status 'bloqueada' pro líder só na parte (2). Nada vai ao ar; nada de R$.",
  "prioridade": "P1",
  "prazo": "2026-12-19T07:30:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-18T07:30:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261218-professor-1.md",
+  "resumo": "(1) 5 iscas trocadas em legendas.md do piloto e nos roteiros de janeiro (raiz, quiz), 0 ocorrências de \"marque/curte/compartilha\" depois; sobra voz/vídeo R1-5, R1-9, R1-10 e lotes antigos pra re-render. (2) pergunta sim/não do rótulo de IA do mascote, recomendação: sim."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-18T07:30:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 18/12)"
+  },
+  {
+   "quando": "2026-12-18T09:00:00-03:00",
+   "quem": "cria",
+   "o_que": "entreguei a parte (1) e bloqueei a parte (2) pro Léo (sim/não)"
   }
- ]
+ ],
+ "bloqueio": "lider",
+ "pergunta": "Ligamos o rótulo de conteúdo de IA do Instagram e do TikTok em todo episódio do mascote (Papo de Garagem)? Recomendação: sim (não tira alcance; a reincidência sem rótulo pode derrubar o perfil inteiro)."
 }

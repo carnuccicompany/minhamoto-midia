@@ -164,3 +164,7 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal: 1ª leitura de custo por teste e por pagante em % até 20/12 (coorte 06–13/12) e coorte 15–22/12 por estilo até 29/12. Hoje: sem número.
 - Aposta: 1 dos 2 estilos no ar passa de 26% teste→pago na coorte 15–22/12 (hipótese minha); freio da escala dos Corretores dispara antes do dia 5.
 - Perguntas pro Léo: religação de 15/12 foi de propósito; aprova 053; checkout testado.
+
+## 2026-12-18 · r3
+- Entregues (aguardam aceite): D-20261217-cria-2 (reentrega), D-20261217-mkt-2, D-20261218-professor-2, D-20261217-cria-4.
+- Próximos: sim/não do Léo (lote G; 4º portão A ou B); D-20261217-master-4 (roteiro 7→3 dias, prazo 22/12 20h); 08/01/2027: conferir fatura de janeiro (Léo abre, Turing recalcula); responder devolução se a Cria devolver de novo.

@@ -8,7 +8,7 @@ Pedido do Léo (17/12): 15 episódios de cada quadro pra janeiro. **v2 (17/12, 2
 - Pergunta que conecta com motoqueiro: o que ele vive na rua, o que ele curte, o que ele discute no grupo.
 - 3 opções, contagem de 5 s com as opções na tela, pausa real sem voz. A posição da certa varia na produção.
 - Explicação de uma frase depois de cada resposta, com uma zoeira leve quando couber.
-- O app só aparece na chamada final. Fecho: "Agora conta pra gente: qual é o seu nível?" + níveis + comentário → "Segue o MinhaMoto" → "E baixa agora o MinhaMoto, na App Store ou na Play Store!" + selos. Sem preço.
+- O app só aparece na chamada final. Fecho: "Agora conta pra gente: qual é o seu nível?" + níveis (a pergunta é o convite; sem pedir "comenta", "curte" ou "marca") → "Segue o MinhaMoto" → "E baixa agora o MinhaMoto, na App Store ou na Play Store!" + selos. Sem preço.
 - Fonte: "app" = conteúdo do próprio MinhaMoto (`content.ts`). "conferir" = fato geral que precisa de link antes de gravar (lei, física, história). Nada vai pro vídeo sem fonte.
 
 ## Mapa

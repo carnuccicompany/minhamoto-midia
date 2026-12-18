@@ -1,0 +1,25 @@
+{
+ "id": "D-20261218-cria-1",
+ "de": "cria",
+ "para": "trafego",
+ "copia": [
+  "cria"
+ ],
+ "titulo": "Aceite do código cr-f5-1-carteirinha e confirmar se algum dos 5 estilos F1-1 a F5-1 já está no ar",
+ "por_que": "A D-20261214-cria-3 aceitou 4 códigos e deixou o F5-1 como reservado, mas o FAMILIAS.md (l.11) prova aprovação em 14/12; sem aceite o F5-1 não entra na ordem de entrada. E os 5 vídeos desenham '7 dias grátis' (mm.py:395): se algum já roda, vira promessa falsa no dia da 1.0.9 (D-20261217-lojas-4).",
+ "pronto_quando": "2 linhas em agencia/demandas/entregas/: (1) cr-f5-1-carteirinha aceito ou recusado com motivo; (2) 'nenhum dos 5 no ar' ou a lista dos que estão (lida no Gerenciador, sem R$ nem número absoluto). Nada sobe, nada mexe em campanha.",
+ "prioridade": "P2",
+ "prazo": "2026-12-21T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-18T09:00:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-18T09:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (rodada 18/12)"
+  }
+ ]
+}

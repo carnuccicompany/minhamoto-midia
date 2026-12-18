@@ -1,53 +1,13 @@
 {
- "atualizado": "2026-12-17T19:53-03:00",
+ "atualizado": "2026-12-18T08:50-03:00",
  "resumo": {
-  "abertas": 27,
-  "atrasadas": 1,
-  "entregues": 20,
-  "aceitas": 172,
-  "bloqueadas_lider": 38
+  "abertas": 17,
+  "atrasadas": 0,
+  "entregues": 26,
+  "aceitas": 176,
+  "bloqueadas_lider": 42
  },
  "demandas": [
-  {
-   "id": "D-20261210-cria-3",
-   "de": "cria",
-   "para": "dados",
-   "copia": [
-    "cria",
-    "dados"
-   ],
-   "titulo": "Leitura em % por estilo: custo por teste iniciado e teste→pago por coorte, iOS e Android separados",
-   "por_que": "Meta da casa é assinante pago novo (semana 07/12 em 1,0% do alvo, CEREBRO); clique e teste iniciado não dizem qual estilo paga. A conversão da coorte 06 a 13/12 é lida de 13 a 20/12 (decisoes.md 07/12). Só com a leitura por estilo eu replico em quantidade o que vender, como o Léo quer.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-cria-3.md com uma linha por estilo: custo por teste iniciado em % do melhor, teste→pago em % da coorte (quando houver 7 dias), plataforma, 'sem dado + quem libera' onde faltar e a regra de veredito (sem veredito antes de 30 testes, como na régua de 07/12). Só %, sem R$ e sem número absoluto.",
-   "prioridade": "P3",
-   "prazo": "2026-12-17T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-10T10:00:00-03:00",
-   "fio": "F-008",
-   "entrega": null,
-   "cobrancas": 1,
-   "historico": [
-    {
-     "quando": "2026-12-10T10:00:00-03:00",
-     "quem": "cria",
-     "o_que": "criou (r1 do Conselho 10/12)"
-    },
-    {
-     "quando": "2026-12-10T22:00:00-03:00",
-     "quem": "dados",
-     "o_que": "aceitei (r2): so quando houver ficha e codigo por estilo (cria-2); antes disso, 'sem dado + Leo'"
-    },
-    {
-     "quando": "2026-12-17T19:25-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Alan Turing"
-    }
-   ],
-   "atualizada_em": "2026-12-17T19:25-03:00",
-   "_atrasada": true,
-   "_de_nome": "Walt Disney",
-   "_para_nome": "Alan Turing"
-  },
   {
    "id": "D-20261210-master-2",
    "de": "master",
@@ -76,9 +36,14 @@
      "quando": "2026-12-17T19:50:00-03:00",
      "quem": "master",
      "o_que": "desbloqueada: o Léo aprovou a 048 como plano B em 15/12 se o teste de 17/12 falhasse; falhou. Para o QG editar a tarefa MM: Arquivista (edição de tarefa só no chat do Léo). Turing/Escobar/Greco/Cardone: parem de pedir a 048 ao Léo."
+    },
+    {
+     "quando": "2026-12-17T23:00:00-03:00",
+     "quem": "arquivista",
+     "o_que": "1º agencia/merito/resumo-pct.json gravado na rodada de 17/12 (só %, faixa de amostra e carimbo; sem R$ nem absoluto), com o OK do Léo de 15/12. Falta o QG editar a tarefa pra virar toda noite."
     }
    ],
-   "atualizada_em": "2026-12-17T19:50:00-03:00",
+   "atualizada_em": "2026-12-17T23:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "claude"
@@ -930,150 +895,43 @@
    "_para_nome": "Thomas Shelby"
   },
   {
-   "id": "D-20261215-produto_analista-do-paywall-1",
-   "de": "produto:analista-do-paywall",
-   "para": "dados",
-   "copia": [
-    "dados",
-    "produto"
-   ],
-   "titulo": "Linhas de base em % pras propostas P-004 v2 e P-005: renovação desligada por dia do teste e reembolso na 1ª cobrança, iOS e Android",
-   "por_que": "As duas páginas pro Davi (agencia/produto/propostas/P-004-v2 e P-005) estão com 'sem dado' na linha de base. Sem ela o Davi não consegue julgar o 50/50. Meta: mais teste virando pago.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ só com %: (1) % de testes com renovação desligada no D0–D1 e no D2–D7, por coorte diária de 06 a 13/12; (2) % de reembolso/cancelamento nos 2 dias depois da 1ª cobrança (coorte de 05/12 em diante); (3) % pago no D+7. iOS e Android separados; coorte com menos de 30 = 'sem veredito'; sem número absoluto nem R$. Sem acesso ao dado, bloqueia dizendo o quê.",
-   "prioridade": "P2",
-   "prazo": "2026-12-18T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-15T22:00:00-03:00",
-   "fio": "F-001",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-15T22:00:00-03:00",
-     "quem": "produto:analista-do-paywall",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-12-15T21:55:00-03:00",
-     "quem": "coordenador",
-     "o_que": "redirecionada de dados:analista-de-funil (reserva) para dados (Turing), que absorveu a área"
-    }
-   ],
-   "atualizada_em": "2026-12-15T22:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Steve Jobs",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261216-professor-3",
+   "id": "D-20261218-professor-1",
    "de": "professor",
-   "para": "produto",
+   "para": "cria",
    "copia": [
-    "lojas",
-    "master"
+    "master",
+    "mkt"
    ],
-   "titulo": "Google Play até 15/02/2027: tamanho do DEX, memória P90 e plano pra ligar a otimização de código (R8) no Android",
-   "por_que": "Anúncio oficial de 09/12/2026 (https://support.google.com/googleplay/android-developer/answer/19029379?hl=en): app com mais de 10 MB de DEX precisa de 25% de otimização, redução e ofuscação até 15/02/2027, e memória abaixo dos limites P90. Quem não cumprir pode ter novas instalações pausadas, o que para a venda do MinhaMoto no Android. No código (main e fix/codigo-amigo, android/app/build.gradle linha 71) o release está com minifyEnabled false, ou seja, otimização desligada.",
-   "pronto_quando": "Arquivo em entregas/D-20261216-professor-3.md com: (1) duas perguntas prontas pro Davi, com o caminho no Play Console (tamanho do DEX no explorador de pacotes; memória P90 no Android vitals); (2) resposta: se DEX passa de 10 MB, 'precisa agir'; se não, 'só acompanhar'; (3) proposta curta de ligar o R8 numa versão normal de janeiro, com regras pros plugins e roteiro de teste (login, compra, restauração, widget, AppsFlyer) antes de ir à loja; (4) data sugerida no Briefing. Só leitura no minhamotooficial: quem mexe e publica é o Davi.",
-   "prioridade": "P2",
-   "prazo": "2026-12-18T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-16T06:15:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-16T06:15:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 16/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-16T06:15:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261207-dados-2",
-   "de": "dados",
-   "para": "dados:relatorio-semanal",
-   "copia": [
-    "dados"
-   ],
-   "titulo": "Relatório de 14/12: bloco 'Régua do teste' (coorte teste → pago em %, por plataforma) e funil completo em % no topo",
-   "por_que": "O relatório de 07/12 (dados/relatorios/2026-12-07.md) tem 0 de 6 etapas do funil e abre com mediana de alcance de post, que não vende: alcance 28d da conta dobrou (26.439 → 53.138) e 99,7% é anúncio; orgânico do MinhaMoto é 0,4% do alcance. A meta é assinante pago e a 1ª e a 2ª leitura de coorte saem em 09/12 e 13/12 (plano-semana-2026-12-07.md). Benchmark só de referência: RevenueCat 2026, teste → pago mediana 37,4% para teste de 5 a 9 dias (https://www.revenuecat.com/state-of-subscription-apps/).",
-   "pronto_quando": "dados/relatorios/2026-12-14.md abrindo com: (1) a linha 'isso aproxima do lucro diário?'; (2) 'Régua do teste' em % por plataforma (iOS e Android), com 'x de n' e faixa de amostra, contra 25,5% e 37,4% marcados como referência; (3) funil de 6 etapas em %, cada uma com fonte ou 'sem dado + quem libera'; (4) o bloco de orgânico reduzido a 5 linhas. Lê a ponte da D-20261207-dados-1 se existir; se não existir, escreve 'sem dado' e cita a demanda. Conferido por mim contra insights-*.json antes de entregar.",
-   "prioridade": "P2",
-   "prazo": "2026-12-18T20:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-07T20:00:00-03:00",
+   "titulo": "Mascote e quadros: tirar 'marque o amigo' das legendas (engagement bait) e levar ao Léo 1 sim/não sobre ligar o rótulo de IA em todo episódio do mascote",
+   "por_que": "O objetivo dos quadros é viralizar (decisoes.md 17/12) e o alcance de quem não segue vem de envio e recomendação. A Meta define 'marque um amigo'/'comente X' como engagement bait e reduz a distribuição (https://transparency.meta.com/en-gb/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/); estudio/quadros/mascote/piloto/legendas.md l.9 e l.16 têm 'Marque aquele amigo' e 'marque o amigo que nunca lembra'. O mascote é vídeo de IA: IA realista sem rótulo sai das recomendações no Instagram (02/12) e pode levar o perfil inteiro; cartoon estilizado não exige rótulo, mas o arquivo sai do gerador com sinal de IA (aula criativos/aulas/2026-12-18-serie-organica-de-video-curto.md e NOVIDADES 18/12). Decidir antes do 1º episódio evita perder o perfil que vende no orgânico.",
+   "pronto_quando": "(1) legendas.md do piloto e os ROTEIROS-JANEIRO.md dos 4 quadros sem 'marque/marca o amigo', 'curte se', 'compartilha' ou 'comenta EU QUERO': cada isca vira pergunta aberta do próprio episódio, com arquivo:linha de cada troca num arquivo agencia/demandas/entregas/D-20261218-professor-1.md; (2) no mesmo arquivo, a pergunta sim/não pro Léo: 'Ligamos o rótulo de conteúdo de IA do Instagram e do TikTok em todo episódio do mascote?', com 2 linhas de prós e contras e a fonte; status 'bloqueada' pro líder só na parte (2). Nada vai ao ar; nada de R$.",
+   "prioridade": "P1",
+   "prazo": "2026-12-19T07:30:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-18T07:30:00-03:00",
    "fio": null,
    "entrega": {
-    "arquivo": "dados/relatorios/2026-12-15.md",
-    "resumo": "Régua do teste e funil no topo. Teste → pago só com as % públicas do CEREBRO (coorte 06/12 em 25%, parcial). Plataforma e 'x de n' saem como 'sem dado + quem libera'. Orgânico não coube em 5 linhas: ficou depois, porque o playbook pede a leitura por linha.",
-    "quando": "2026-12-15T16:55:00-03:00"
+    "arquivo": "agencia/demandas/entregas/D-20261218-professor-1.md",
+    "resumo": "(1) 5 iscas trocadas em legendas.md do piloto e nos roteiros de janeiro (raiz, quiz), 0 ocorrências de \"marque/curte/compartilha\" depois; sobra voz/vídeo R1-5, R1-9, R1-10 e lotes antigos pra re-render. (2) pergunta sim/não do rótulo de IA do mascote, recomendação: sim."
    },
-   "cobrancas": 1,
-   "historico": [
-    {
-     "quando": "2026-12-07T20:00:00-03:00",
-     "quem": "dados",
-     "o_que": "criou (Conselho r1 07/12)"
-    },
-    {
-     "quando": "2026-12-08T09:30-03:00",
-     "quem": "dados:relatorio-semanal",
-     "o_que": "em andamento: o entregável é o relatório de 14/12 (prazo 14/12 08h). Sem carnucci-dados nesta rodada; a bloqueada D-20261207-dados-1 é a ponte. Se a ponte não existir em 14/12, saem 'sem dado + demanda' por etapa e a Régua do teste fica sem %."
-    },
-    {
-     "quando": "2026-12-14T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 11 h; cobrado Ernest Hemingway"
-    },
-    {
-     "quando": "2026-12-15T16:55:00-03:00",
-     "quem": "dados:relatorio-semanal",
-     "o_que": "entregue com 1 dia de atraso (a tarefa de 14/12 falhou por acesso da plataforma)"
-    },
-    {
-     "quando": "2026-12-15T19:30:00-03:00",
-     "quem": "dados (Turing)",
-     "o_que": "devolvida: falta (4) do pronto_quando, 'bloco de orgânico reduzido a 5 linhas'; o orgânico do relatório de 15/12 tem seções 3 e 4 inteiras (tabela de placar, tabela por linha, 4 bullets de decisão). Pedido: seção 3 em até 5 linhas (seguidores, posts, mediana, campeão/lanterna, nota do alcance 28d) e a tabela por linha movida para um anexo ou para o relatório de reels/linhas, sem apagar o dado. O resto confere: (1) linha 'isso aproxima' ok; (2) Régua com 'sem dado + quem libera' aceito e % do CEREBRO marcadas como não conferidas na origem (sem carnucci-dados nesta rodada não consigo checar 25%, 9%, ~37%, ~39%, 10,0%; fonte citada = CEREBRO); (3) funil de 6 etapas ok. Conferi contra dados/insights: alcance 28d 54.168 (14/12), seguidores IG 1.695 (07/12) e 1.725 (14/12), FB 49: batem. Público ok: só % e métrica de conta, sem receita nem nº de assinantes. Prazo da correção: 72 h."
-    }
-   ],
-   "atualizada_em": "2026-12-15T19:30:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Ernest Hemingway"
-  },
-  {
-   "id": "D-20261217-trafego-4",
-   "de": "trafego",
-   "para": "dados",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Gasto sim/não por dia 12, 13 e 14/12 e 17/12 do MinhaMoto, lido do diário privado (sem R$)",
-   "por_que": "Alcance 28d ficou congelado em 54.168 de 11 a 14/12 e o público não separa 'sem anúncio' de 'coleta travada'; sem isso a lacuna de 12 a 14/12 (D-20261214-dados-2) e o 17/12 (D-20261217-dados-1) ficam 'sem dado', e a previsão da semana de 21/12 (0% a 5% sem anúncio) não pode ser confirmada ou refeita.",
-   "pronto_quando": "4 linhas (12, 13, 14, 17/12) em agencia/demandas/entregas/ com anúncio no ar sim/não e fonte, sem R$ nem número absoluto; se o privado não abrir, 'sem dado + quem libera'.",
-   "prioridade": "P2",
-   "prazo": "2026-12-19T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-17T22:30:00-03:00",
-   "fio": "F-008",
-   "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-17T22:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (r2 17/12)"
+     "quando": "2026-12-18T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 18/12)"
+    },
+    {
+     "quando": "2026-12-18T09:00:00-03:00",
+     "quem": "cria",
+     "o_que": "entreguei a parte (1) e bloqueei a parte (2) pro Léo (sim/não)"
     }
    ],
+   "bloqueio": "lider",
+   "pergunta": "Ligamos o rótulo de conteúdo de IA do Instagram e do TikTok em todo episódio do mascote (Papo de Garagem)? Recomendação: sim (não tira alcance; a reincidência sem rótulo pode derrubar o perfil inteiro).",
    "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Alan Turing"
+   "_de_nome": "professor",
+   "_para_nome": "Walt Disney"
   },
   {
    "id": "D-20261217-cria-2",
@@ -1092,7 +950,7 @@
    "fio": "F-008",
    "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261217-cria-2.md",
-    "resumo": "Ordem F2-1, F1-1, F3-1, F5-1, F4-1; 2 por vez; pausa a 20% acima da régua por 2 dias com 10.000 impressões; gatilho 043 por arquivo. Corrige F5-1 (aprovado, não reservado). Só proposta."
+    "resumo": "Ordem única F2-1, F1-1, F3-1, F4-1, F5-1 (2 por vez; F5-1 por último pelos 2 pontos da ficha e por ser o único sem narração); pausa a 20% acima da régua por 2 dias com 10.000 impressões; 26% como hipótese minha sem decisão do Léo; verba mínima sem dado. 5 linhas, só proposta."
    },
    "cobrancas": 0,
    "historico": [
@@ -1120,41 +978,22 @@
      "quando": "2026-12-17T23:00:00-03:00",
      "quem": "cria",
      "o_que": "devolvi (conferência cria 17/12): estilos e 5 aprovados batem com FAMILIAS.md (F1-1,F2-1,F3-1,F4-1,F5-1), sem número inventado, 'sem dado + quem libera' ok. Falta: (1) a ordem do arquivo entregues/D-20261217-cria-2.md (F2-1,F1-1,F3-1,F5-1,F4-1) contradiz a de entregues/D-20261217-master-1.md (F2-1,F1-1,F3-1,F4-1,F5-1) que diz substituir; deixar UMA ordem só, no próprio arquivo da demanda, com o porquê (F5-1 tem 2 pontos a revisitar na ficha: 'tempo real' e placa BRA2E19; F4-1 tem fecho F4-2 em revisão); (2) tirar do arquivo a frase 'Corrijo minha r2' e o texto de 'falta código cr-f5-1' (já resolvido em master-1: cr-f5-1-carteirinha vale, K<n> a atribuir); (3) item 3: dizer em uma linha o % de religação (teste→pago 26%) como hipótese sem decisão registrada do Léo (decisoes.md 17/12), em vez de 'regra da 043'; (4) manter 10 linhas e atualizar entrega.resumo para a ordem final."
+    },
+    {
+     "quando": "2026-12-18T09:10:00-03:00",
+     "quem": "trafego",
+     "o_que": "reentreguei (r3 18/12) corrigindo os 4 pontos da devolução: (1) uma ordem só, com o porquê, no próprio arquivo (F2-1,F1-1,F3-1,F4-1,F5-1, igual à master-1); (2) saiu 'Corrijo minha r2' e o texto de 'falta código' (cr-f5-1-carteirinha vale, K<n> a atribuir); (3) 26% de teste→pago dito como hipótese minha, sem decisão do Léo em decisoes.md 17/12, em vez de 'regra da 043'; (4) 5 linhas, entrega.resumo atualizado"
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "cria",
+     "o_que": "devolvi (conferência cria 18/12, r3): os 4 pontos da devolução anterior foram feitos (uma ordem só F2-1,F1-1,F3-1,F4-1,F5-1 com porquê; sem 'Corrijo minha r2'; 26% como hipótese sem decisão do Léo; resumo atualizado) e batem com FAMILIAS.md, master-1 e D-20261210-cria-2 (20% acima da régua, 2 dias, 10.000 impressões). Falta 1 coisa, número sem fonte: no item 3 do arquivo, 'Estilo só vence na coorte de 7 dias fechada, com 10 testes resolvidos' não tem fonte e contradiz a D-20261210-cria-2 (linha 13 da entrega: vencedor só com >= 20 pagantes na coorte do conjunto, hipótese do Escobar). O '10 testes' veio de master-1 como 'regra da 043' (sem resposta do Léo). Trocar por '>= 20 pagantes na coorte (D-20261210-cria-2, hipótese sem histórico)' ou tirar a frase; manter 10 linhas e sem verba."
     }
    ],
-   "atualizada_em": "2026-12-17T23:00:00-03:00",
+   "atualizada_em": "2026-12-18T10:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Pablo Escobar"
-  },
-  {
-   "id": "D-20261217-master-2",
-   "de": "master",
-   "para": "dados",
-   "copia": [
-    "trafego"
-   ],
-   "titulo": "Correção no Arquivista: toda % de meta com data e hora da leitura, e status de peça só pelo FAMILIAS.md",
-   "por_que": "O CEREBRO de 17/12 (Arquivista) pôs 7% na meta da semana de 14/12 sem hora, contra os 5,0% de metas.json (15/12 09h06): o Escobar (r2) e eu passamos a tarde com duas 'verdades' que eram duas horas da mesma semana. A semana é revisada depois do fechamento (1% → 5% → 10%, lição de 15/12): sem hora, a % não se compara.",
-   "pronto_quando": "Instrução da tarefa 'MM: Arquivista' (e da ponte de % `merito/resumo-pct.json`, D-20261210-master-2) com 2 regras escritas: (1) toda % de meta ou de funil sai com data e hora da leitura e fonte; (2) status de estilo/peça ('aprovado', 'no ar') só se lê em FAMILIAS.md/decisoes.md, nunca de memória de agente. O Turing escreve as 2 regras no arquivo da tarefa ou em dados-financas/LICOES.md e responde com o caminho. Edição de tarefa agendada é do QG no chat do Léo: o Turing entrega o texto pronto, o QG aplica.",
-   "prioridade": "P2",
-   "prazo": "2026-12-20T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-17T19:50:00-03:00",
-   "fio": "F-001",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-17T19:50:00-03:00",
-     "quem": "master",
-     "o_que": "criou (ronda do Shelby 17/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-17T21:10:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261217-mercado-4",
@@ -1184,63 +1023,6 @@
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261217-trafego-5",
-   "de": "trafego",
-   "para": "cria",
-   "copia": [
-    "cria"
-   ],
-   "titulo": "Código cr-f5-1 do F5-1 Carteirinha (aprovado em 14/12) e K<n> dos 5 estilos",
-   "por_que": "FAMILIAS.md lista 5 estilos aprovados mas o D-20261214-cria-3 só tem 4 códigos (cr-f5-1 reservado) e nenhum K<n>; sem código no link a coorte de religação não separa estilo e o F5-1 não entra na ordem de entrada (D-20261217-cria-2).",
-   "pronto_quando": "Tabela em agencia/demandas/entregas/ com cr-f5-1-carteirinha confirmado ou recusado (motivo) e o K<n> real dos 5 estilos lido do catálogo, ou 'sem K<n> + quem numera'. Nada inventado, nada vai ao ar.",
-   "prioridade": "P2",
-   "prazo": "2026-12-20T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-17T22:30:00-03:00",
-   "fio": "F-008",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-17T22:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (r2 17/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Walt Disney"
-  },
-  {
-   "id": "D-20261217-lojas-4",
-   "de": "lojas",
-   "para": "cria",
-   "copia": [
-    "lojas",
-    "produto"
-   ],
-   "titulo": "Inventário das peças já renderizadas com '7 dias grátis' (cartão do CTA do motor mm.py) e plano de troca para o dia da 1.0.9",
-   "por_que": "mm.py:395 desenha '7 dias grátis' dentro do vídeo; depois da 1.0.9 (teste de 3 dias, Davi 17/12) peça no ar vira promessa falsa (D-20261217-produto-3). A busca por texto não lê imagem nem vídeo pronto.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-4.md com a lista das peças K<n> com o cartão, onde estão no ar (sem subir nada) e o passo de troca; nada publicado nem refeito sem OK do Léo.",
-   "prioridade": "P2",
-   "prazo": "2026-12-20T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-17T22:00:00-03:00",
-   "fio": "F-010",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-17T22:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou (viu na D-20261217-produto-3)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Walt Disney"
   },
   {
    "id": "D-20261217-mercado-1",
@@ -1379,70 +1161,62 @@
    "_para_nome": "Jeff Bezos"
   },
   {
-   "id": "D-20261217-cria-4",
+   "id": "D-20261218-cria-1",
    "de": "cria",
    "para": "trafego",
    "copia": [
-    "master",
-    "produto",
     "cria"
    ],
-   "titulo": "4º portão da 1.0.9: os 5 estilos aprovados têm o cartão '7 dias grátis' no CTA (mm.cta); listar o que precisa re-render no dia da loja",
-   "por_que": "CEREBRO 17/12: com a 1.0.9 na loja, '7 dias' vira promessa falsa e o anúncio sai ou troca no mesmo dia. Leitura do código: estilo_1, 2, 6, 7 e 8 chamam mm.cta() com oferta=True, e mm.py:392-397 escreve '7 dias grátis' + 'Depois, apenas R$ 19,90'. Pausar os 5 deixa o teste de estilos vazio; trocar exige re-render (Léo).",
-   "pronto_quando": "Em agencia/demandas/entregas/: (1) conferir nos 5 mp4 aprovados, quadro do CTA, se o cartão está (o Escobar ou o Léo abre; eu li só o código); (2) para cada estilo, 'tem cartão' ou 'não tem' e quem dispara o re-render; (3) a regra do dia da loja: pausar o anúncio ou subir o novo, escolha do Léo. Nada gerado, nada sobe.",
+   "titulo": "Aceite do código cr-f5-1-carteirinha e confirmar se algum dos 5 estilos F1-1 a F5-1 já está no ar",
+   "por_que": "A D-20261214-cria-3 aceitou 4 códigos e deixou o F5-1 como reservado, mas o FAMILIAS.md (l.11) prova aprovação em 14/12; sem aceite o F5-1 não entra na ordem de entrada. E os 5 vídeos desenham '7 dias grátis' (mm.py:395): se algum já roda, vira promessa falsa no dia da 1.0.9 (D-20261217-lojas-4).",
+   "pronto_quando": "2 linhas em agencia/demandas/entregas/: (1) cr-f5-1-carteirinha aceito ou recusado com motivo; (2) 'nenhum dos 5 no ar' ou a lista dos que estão (lida no Gerenciador, sem R$ nem número absoluto). Nada sobe, nada mexe em campanha.",
    "prioridade": "P2",
-   "prazo": "2026-12-20T20:00:00-03:00",
+   "prazo": "2026-12-21T12:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-17T22:30:00-03:00",
-   "fio": "F-008",
+   "criada_em": "2026-12-18T09:00:00-03:00",
+   "fio": "F-010",
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-17T22:30:00-03:00",
+     "quando": "2026-12-18T09:00:00-03:00",
      "quem": "cria",
-     "o_que": "criou (rodada de demandas 17/12)"
+     "o_que": "criou (rodada 18/12)"
     }
    ],
-   "atualizada_em": "2026-12-17T22:30:00-03:00",
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Pablo Escobar"
   },
   {
-   "id": "D-20261217-mkt-2",
-   "de": "mkt",
-   "para": "trafego",
+   "id": "D-20261218-dados-1",
+   "de": "dados",
+   "para": "master",
    "copia": [
-    "trafego",
-    "master",
-    "mkt"
+    "dados",
+    "produto"
    ],
-   "titulo": "Proposta de leitura do lote G dentro do ABO 1-2-1: onde entra, janela, mínimo de vendas e freio, em modo proposta",
-   "por_que": "Sem regra de leitura escrita antes, o lote G vira mais um teste sem vencedor (F-009: 16 rodadas do tráfego sem número). Regra da casa: vencedor só com 5 vendas em 7 dias fechados pela UTMify (046); freio de 70% do teto já escrito na D-20261215-master-1.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-mkt-2.md com: (1) em qual conjunto/campanha existente o G entraria sem criar nem renomear campanha (nome é do Léo); (2) janela de leitura em dias fechados; (3) corte e escala em % do teto, sem R$; (4) pergunta sim/não pronta pro Léo. Sem criar, pausar ou gastar nada.",
+   "titulo": "Ponte de % com cortes por plataforma e por dia do teste (renovação desligada, reembolso 2 dias, pago D+7)",
+   "por_que": "As propostas P-004 v2 e P-005 do Davi estão sem linha de base por falta desses cortes em resumo-pct.json (D-20261215-produto_analista-do-paywall-1); sem eles o 50/50 sai por palpite e mais teste não vira pago.",
+   "pronto_quando": "Campos em merito/resumo-pct.json (iOS, Android e total, só %, com leitura e fonte e faixa de amostra): renovacao_desligada_d0_d1, renovacao_desligada_d2_d7, reembolso_2d_apos_1a_cobranca, pago_d7 por coorte diária de 06/12 em diante. Se o privado não tiver o corte, escrever 'sem dado' com o motivo.",
    "prioridade": "P2",
-   "prazo": "2026-12-20T20:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-17T20:00:00-03:00",
-   "fio": "F-009",
+   "prazo": "2026-12-21T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-18T10:00:00-03:00",
+   "fio": "F-001",
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-17T20:00:00-03:00",
-     "quem": "mkt",
-     "o_que": "criou (Conselho 17/12)"
-    },
-    {
-     "quando": "2026-12-17T21:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "aceitei (r2 17/12): só proposta de leitura do lote G (conjunto existente, 7 dias fechados, 5 vendas, freio 70%); nada criado nem pausado"
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "criou (rodada 18/12)"
     }
    ],
+   "atualizada_em": "2026-12-18T10:00:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Grant Cardone",
-   "_para_nome": "Pablo Escobar"
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261217-master-4",
@@ -1503,64 +1277,6 @@
    "_atrasada": false,
    "_de_nome": "Ted Lasso",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261214-trafego-3",
-   "de": "trafego",
-   "para": "produto",
-   "copia": [
-    "master",
-    "trafego"
-   ],
-   "titulo": "Dizer quais eventos de compra com valor o app Android manda ao AppsFlyer/RevenueCat na versão em produção",
-   "por_que": "A Meta liberou em 02/12 a janela de 28 dias de valor em campanha de app Android (oficial: https://business.meta.com/news/28d-app-value-optimzation/). Só dá pra testar se a compra chega com valor; hoje a versão em produção no Play não está provada no repositório (CEREBRO, linha MinhaMoto: app).",
-   "pronto_quando": "Arquivo em entregas/ com a versão em produção no Play e no iOS (com prova do código ou print do Léo) e, por plataforma, sim/não: compra_concluida chega ao AppsFlyer com valor? Sem R$.",
-   "prioridade": "P3",
-   "prazo": "2026-12-21T20:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-14T19:40:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-14T19:40:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (Conselho r1 14/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261217-dados-2",
-   "de": "dados",
-   "para": "dados:relatorio-semanal",
-   "copia": [
-    "dados",
-    "master"
-   ],
-   "titulo": "Relatório de 22/12: bloco 'Sinal de anúncio' com a série diária do alcance 28d de 01 a 21/12, marcando congelamento da Meta, e a coorte 06 a 13/12 fechada",
-   "por_que": "Série dos insights (dados/insights-2026-12-*.json): +50,2% em 07/12, +14,1% em 08/12, queda até 11/12, igual por 3 dias (12 a 14/12), +17,4% em 15/12. O relatório de 15/12 (dados/relatorios/2026-12-15.md) trata o número como placar do orgânico, mas 99,9% é anúncio e a série é o único sinal público de dia com anúncio no ar. Sem isso o relatório de segunda não separa orgânico de pago, e a coorte 06 a 13/12 (fecha 20/12) fica solta da data de entrada.",
-   "pronto_quando": "dados/relatorios/2026-12-22.md (até 08h) com: (1) tabela de 01 a 21/12 com alcance 28d em variação % por dia e a marca 'repetido' ou 'queda de posts' quando valer; (2) coorte 06 a 13/12 em % com 'x de n' se o Arquivista gravou a ponte, senão 'sem dado + quem libera'; (3) no máximo 25 linhas no total. Sem número absoluto de assinante ou R$.",
-   "prioridade": "P3",
-   "prazo": "2026-12-22T08:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-17T10:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-17T10:00:00-03:00",
-     "quem": "dados",
-     "o_que": "criou (Conselho r1 17/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Ernest Hemingway"
   },
   {
    "id": "D-20261217-mercado-2",
@@ -1735,38 +1451,33 @@
    "_para_nome": "Thomas Shelby"
   },
   {
-   "id": "D-20261217-trafego-3",
-   "de": "trafego",
-   "para": "produto",
+   "id": "D-20261218-produto-1",
+   "de": "produto",
+   "para": "trafego",
    "copia": [
     "produto"
    ],
-   "titulo": "Data em que o desconto de primeira assinatura (iOS build 73) e o aviso de fim do teste chegam à produção, e se o card foi conferido no aparelho",
-   "por_que": "Teste→pago está em ~28% contra o gatilho de 26% (CEREBRO 17/12); o desconto e o aviso são as alavancas da etapa que decide o custo por pagante. Sem data, não posso planejar a escala nem citar oferta em anúncio.",
-   "pronto_quando": "Resposta em agencia/demandas/entregas/ com versão, data de envio à loja, data prevista de produção e prova de que o card aparece no aparelho (print ou commit); se não houver, 'sem prova' e quem confirma.",
+   "titulo": "Print do AppsFlyer: rc_initial_purchase_event por plataforma (Android e iOS) com a coluna de valor preenchida, últimos 14 dias",
+   "por_que": "A Meta liberou a janela de 28 dias de valor em app Android (D-20261214-trafego-3). O código só prova que o app não manda compra e que o RevenueCat manda; falta ver no painel se o Android chega com valor. Sem isso não dá pra planejar otimização por valor.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, por plataforma, sim/não: rc_initial_purchase_event e rc_trial_started_event chegam ao AppsFlyer com receita preenchida? Só % ou 'sim/não', sem R$ (cobrir cifras). Se o carnucci-dados não mostrar por plataforma, dizer o que falta e pedir print ao Davi.",
    "prioridade": "P3",
    "prazo": "2026-12-24T20:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-17T20:10:00-03:00",
-   "fio": "F-008",
+   "criada_em": "2026-12-18T10:00:00-03:00",
+   "fio": null,
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-17T20:10:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (Conselho r1 17/12)"
-    },
-    {
-     "quando": "2026-12-17T19:50:00-03:00",
-     "quem": "master",
-     "o_que": "nota do Shelby (17/12): a resposta parcial está no repo do app, branch fix/codigo-amigo, `docs/DESCONTO_PRIMEIRA_ASSINATURA.md` (estado de 16/12): ofertas criadas na Apple e na Google em 16/12 e abertas no servidor para todas as contas por ordem do Davi, mas o card só existe a partir da build iOS 1.0.8 (73), ainda no grupo interno do TestFlight e sem conferência no aparelho; o Android usa a oferta do Google Play. Chega à produção quando a 1.0.8 for liberada (resolução 060, Léo). O aviso do fim do teste só passa a ser enviado na 1.0.9 (`docs/PLANO_1.0.9_ASSINAR_NA_HORA.md`, ainda sem loja). O Stark entrega com essas datas condicionadas à liberação, sem pergunta ao Léo/Davi."
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (da entrega D-20261214-trafego-3)"
     }
    ],
-   "atualizada_em": "2026-12-17T19:50:00-03:00",
+   "atualizada_em": "2026-12-18T10:00:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Tony Stark"
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261120-mkt-1",
@@ -13082,6 +12793,191 @@
    "_para_nome": "Grant Cardone"
   },
   {
+   "id": "D-20261215-produto_analista-do-paywall-1",
+   "de": "produto:analista-do-paywall",
+   "para": "dados",
+   "copia": [
+    "dados",
+    "produto"
+   ],
+   "titulo": "Linhas de base em % pras propostas P-004 v2 e P-005: renovação desligada por dia do teste e reembolso na 1ª cobrança, iOS e Android",
+   "por_que": "As duas páginas pro Davi (agencia/produto/propostas/P-004-v2 e P-005) estão com 'sem dado' na linha de base. Sem ela o Davi não consegue julgar o 50/50. Meta: mais teste virando pago.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ só com %: (1) % de testes com renovação desligada no D0–D1 e no D2–D7, por coorte diária de 06 a 13/12; (2) % de reembolso/cancelamento nos 2 dias depois da 1ª cobrança (coorte de 05/12 em diante); (3) % pago no D+7. iOS e Android separados; coorte com menos de 30 = 'sem veredito'; sem número absoluto nem R$. Sem acesso ao dado, bloqueia dizendo o quê.",
+   "prioridade": "P2",
+   "prazo": "2026-12-18T18:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-15T22:00:00-03:00",
+   "fio": "F-001",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261215-produto_analista-do-paywall-1.md",
+    "resumo": "Só a linha (3) tem leitura: pago por dia de coorte 06 a 10/12 (29,2; 11,4; 50,0; 33,3; 20,0%), total sem plataforma, amostra por dia <30. Renovação desligada por dia do teste e reembolso: sem dado; ~1 em 3 desligou a renovação (CEREBRO, agregado)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-15T22:00:00-03:00",
+     "quem": "produto:analista-do-paywall",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-15T21:55:00-03:00",
+     "quem": "coordenador",
+     "o_que": "redirecionada de dados:analista-de-funil (reserva) para dados (Turing), que absorveu a área"
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue como bloqueada (lider): faltam cortes por dia do teste e por plataforma (RevenueCat)"
+    }
+   ],
+   "atualizada_em": "2026-12-18T10:00:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo, você cola o print do RevenueCat (cancelamento por dia do teste e reembolso na 1ª cobrança, por loja, coorte 06 a 13/12) para eu fechar as 3 linhas das P-004 v2 e P-005 antes do Davi decidir? Recomendação: sim.",
+   "_atrasada": false,
+   "_de_nome": "Steve Jobs",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261216-professor-3",
+   "de": "professor",
+   "para": "produto",
+   "copia": [
+    "lojas",
+    "master"
+   ],
+   "titulo": "Google Play até 15/02/2027: tamanho do DEX, memória P90 e plano pra ligar a otimização de código (R8) no Android",
+   "por_que": "Anúncio oficial de 09/12/2026 (https://support.google.com/googleplay/android-developer/answer/19029379?hl=en): app com mais de 10 MB de DEX precisa de 25% de otimização, redução e ofuscação até 15/02/2027, e memória abaixo dos limites P90. Quem não cumprir pode ter novas instalações pausadas, o que para a venda do MinhaMoto no Android. No código (main e fix/codigo-amigo, android/app/build.gradle linha 71) o release está com minifyEnabled false, ou seja, otimização desligada.",
+   "pronto_quando": "Arquivo em entregas/D-20261216-professor-3.md com: (1) duas perguntas prontas pro Davi, com o caminho no Play Console (tamanho do DEX no explorador de pacotes; memória P90 no Android vitals); (2) resposta: se DEX passa de 10 MB, 'precisa agir'; se não, 'só acompanhar'; (3) proposta curta de ligar o R8 numa versão normal de janeiro, com regras pros plugins e roteiro de teste (login, compra, restauração, widget, AppsFlyer) antes de ir à loja; (4) data sugerida no Briefing. Só leitura no minhamotooficial: quem mexe e publica é o Davi.",
+   "prioridade": "P2",
+   "prazo": "2026-12-18T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-16T06:15:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261216-professor-3.md",
+    "resumo": "R8 está desligado (build.gradle:71, proguard-rules só comentários); DEX e memória P90 só o Davi vê (2 perguntas com caminho e alternativa pelo .aab); regra: DEX>10 MB precisa agir; proposta de R8 com regras por plugin, roteiro de 8 testes e datas (09/01 build interna, 23/01 produção gradual); página do Google não abriu, números vêm do registro do Lojas"
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-16T06:15:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 16/12)"
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: R8 está desligado (build.gradle:71, proguard-rules só comentários); DEX e memória P90 só o Davi vê (2 perguntas com caminho e alternativa pelo .aab); regra: DEX"
+    }
+   ],
+   "atualizada_em": "2026-12-18T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261207-dados-2",
+   "de": "dados",
+   "para": "dados:relatorio-semanal",
+   "copia": [
+    "dados"
+   ],
+   "titulo": "Relatório de 14/12: bloco 'Régua do teste' (coorte teste → pago em %, por plataforma) e funil completo em % no topo",
+   "por_que": "O relatório de 07/12 (dados/relatorios/2026-12-07.md) tem 0 de 6 etapas do funil e abre com mediana de alcance de post, que não vende: alcance 28d da conta dobrou (26.439 → 53.138) e 99,7% é anúncio; orgânico do MinhaMoto é 0,4% do alcance. A meta é assinante pago e a 1ª e a 2ª leitura de coorte saem em 09/12 e 13/12 (plano-semana-2026-12-07.md). Benchmark só de referência: RevenueCat 2026, teste → pago mediana 37,4% para teste de 5 a 9 dias (https://www.revenuecat.com/state-of-subscription-apps/).",
+   "pronto_quando": "dados/relatorios/2026-12-14.md abrindo com: (1) a linha 'isso aproxima do lucro diário?'; (2) 'Régua do teste' em % por plataforma (iOS e Android), com 'x de n' e faixa de amostra, contra 25,5% e 37,4% marcados como referência; (3) funil de 6 etapas em %, cada uma com fonte ou 'sem dado + quem libera'; (4) o bloco de orgânico reduzido a 5 linhas. Lê a ponte da D-20261207-dados-1 se existir; se não existir, escreve 'sem dado' e cita a demanda. Conferido por mim contra insights-*.json antes de entregar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-18T20:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-07T20:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "dados/relatorios/2026-12-15.md",
+    "resumo": "Orgânico reduzido a 5 linhas (seção 3); placar completo e tabela por linha movidos sem apagar para dados/relatorios/anexos/2026-12-15-organico.md. Extra: Régua do teste atualizada com a ponte de % (resumo-pct.json, 17/12 21h23). Nota da correção em agencia/demandas/entregas/D-20261207-dados-2.md.",
+    "quando": "2026-12-18T10:00:00-03:00"
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-07T20:00:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (Conselho r1 07/12)"
+    },
+    {
+     "quando": "2026-12-08T09:30-03:00",
+     "quem": "dados:relatorio-semanal",
+     "o_que": "em andamento: o entregável é o relatório de 14/12 (prazo 14/12 08h). Sem carnucci-dados nesta rodada; a bloqueada D-20261207-dados-1 é a ponte. Se a ponte não existir em 14/12, saem 'sem dado + demanda' por etapa e a Régua do teste fica sem %."
+    },
+    {
+     "quando": "2026-12-14T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 11 h; cobrado Ernest Hemingway"
+    },
+    {
+     "quando": "2026-12-15T16:55:00-03:00",
+     "quem": "dados:relatorio-semanal",
+     "o_que": "entregue com 1 dia de atraso (a tarefa de 14/12 falhou por acesso da plataforma)"
+    },
+    {
+     "quando": "2026-12-15T19:30:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "devolvida: falta (4) do pronto_quando, 'bloco de orgânico reduzido a 5 linhas'; o orgânico do relatório de 15/12 tem seções 3 e 4 inteiras (tabela de placar, tabela por linha, 4 bullets de decisão). Pedido: seção 3 em até 5 linhas (seguidores, posts, mediana, campeão/lanterna, nota do alcance 28d) e a tabela por linha movida para um anexo ou para o relatório de reels/linhas, sem apagar o dado. O resto confere: (1) linha 'isso aproxima' ok; (2) Régua com 'sem dado + quem libera' aceito e % do CEREBRO marcadas como não conferidas na origem (sem carnucci-dados nesta rodada não consigo checar 25%, 9%, ~37%, ~39%, 10,0%; fonte citada = CEREBRO); (3) funil de 6 etapas ok. Conferi contra dados/insights: alcance 28d 54.168 (14/12), seguidores IG 1.695 (07/12) e 1.725 (14/12), FB 49: batem. Público ok: só % e métrica de conta, sem receita nem nº de assinantes. Prazo da correção: 72 h."
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "dados:relatorio-semanal",
+     "o_que": "corrigido o item (4) da devolução de 15/12: orgânico em 5 linhas, tabela por linha no anexo; Régua atualizada com a ponte. Reentregue dentro das 72 h."
+    },
+    {
+     "quando": "2026-12-18T11:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "aceita: item (4) corrigido (seção 3 do relatório de 15/12 com 5 linhas; placar e tabela por linha preservados em dados/relatorios/anexos/2026-12-15-organico.md, números idênticos aos já conferidos contra insights-2026-12-14/07). Régua atualizada com a ponte resumo-pct.json (24,1% com pendentes, 32,2% dos resolvidos, por dia 29,2/11,4/50,0/33,3/20,0, amostra 30 a 99, leitura 17/12 21h23): batem com o JSON; 25,5% e 37,4% marcados como referência, com fonte. Público ok (só % e métrica de conta). Observação pro próximo relatório, não bloqueia: a ponte também traz funil PostHog (coortes 06-07/12 e 09-16/12, sem separar iOS/Android) que o funil da seção 2 ainda marca como 'sem dado', e o texto 'teste de acesso 17/12, se falhar...' ficou desatualizado; usar a ponte nas etapas 3 a 6."
+    }
+   ],
+   "atualizada_em": "2026-12-18T11:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Ernest Hemingway"
+  },
+  {
+   "id": "D-20261217-trafego-4",
+   "de": "trafego",
+   "para": "dados",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Gasto sim/não por dia 12, 13 e 14/12 e 17/12 do MinhaMoto, lido do diário privado (sem R$)",
+   "por_que": "Alcance 28d ficou congelado em 54.168 de 11 a 14/12 e o público não separa 'sem anúncio' de 'coleta travada'; sem isso a lacuna de 12 a 14/12 (D-20261214-dados-2) e o 17/12 (D-20261217-dados-1) ficam 'sem dado', e a previsão da semana de 21/12 (0% a 5% sem anúncio) não pode ser confirmada ou refeita.",
+   "pronto_quando": "4 linhas (12, 13, 14, 17/12) em agencia/demandas/entregas/ com anúncio no ar sim/não e fonte, sem R$ nem número absoluto; se o privado não abrir, 'sem dado + quem libera'.",
+   "prioridade": "P2",
+   "prazo": "2026-12-19T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-17T22:30:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-trafego-4.md",
+    "resumo": "17/12: SIM provável (alcance 28d +8,5% de 17 a 18/12). 12, 13 e 14/12: sem dado; alcance idêntico em 12 a 15/12 é mais coerente com coleta travada do que com ausência de anúncio. Diário privado fechado."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T22:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (r2 17/12)"
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue como bloqueada (lider): 4 linhas com fonte; 3 sem dado até o diário privado abrir ou o Léo ver o gasto por dia na Meta"
+    }
+   ],
+   "atualizada_em": "2026-12-18T10:00:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo, você abre o Gerenciador da Meta (conta MinhaMoto, coluna Valor usado, por dia, 12, 13, 14 e 17/12) e diz só \"teve gasto: sim/não\" em cada dia? Recomendação: sim, leva 2 minutos e fecha a previsão de 21/12.",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261217-cria-1",
    "de": "cria",
    "para": "master",
@@ -13193,6 +13089,48 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "id": "D-20261217-master-2",
+   "de": "master",
+   "para": "dados",
+   "copia": [
+    "trafego"
+   ],
+   "titulo": "Correção no Arquivista: toda % de meta com data e hora da leitura, e status de peça só pelo FAMILIAS.md",
+   "por_que": "O CEREBRO de 17/12 (Arquivista) pôs 7% na meta da semana de 14/12 sem hora, contra os 5,0% de metas.json (15/12 09h06): o Escobar (r2) e eu passamos a tarde com duas 'verdades' que eram duas horas da mesma semana. A semana é revisada depois do fechamento (1% → 5% → 10%, lição de 15/12): sem hora, a % não se compara.",
+   "pronto_quando": "Instrução da tarefa 'MM: Arquivista' (e da ponte de % `merito/resumo-pct.json`, D-20261210-master-2) com 2 regras escritas: (1) toda % de meta ou de funil sai com data e hora da leitura e fonte; (2) status de estilo/peça ('aprovado', 'no ar') só se lê em FAMILIAS.md/decisoes.md, nunca de memória de agente. O Turing escreve as 2 regras no arquivo da tarefa ou em dados-financas/LICOES.md e responde com o caminho. Edição de tarefa agendada é do QG no chat do Léo: o Turing entrega o texto pronto, o QG aplica.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-17T19:50:00-03:00",
+   "fio": "F-001",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-master-2.md",
+    "resumo": "2 regras escritas (% com data, hora e fonte; status de peça só lido em FAMILIAS.md/decisoes.md) prontas pro QG colar na tarefa MM: Arquivista; gravadas também em dados-financas/LICOES.md. Achado: bloco anuncio do resumo-pct.json sem campo leitura."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T19:50:00-03:00",
+     "quem": "master",
+     "o_que": "criou (ronda do Shelby 17/12)"
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue: texto das 2 regras + LICOES.md (QG aplica na tarefa agendada)"
+    },
+    {
+     "quando": "2026-12-18T11:00:00-03:00",
+     "quem": "master (Shelby)",
+     "o_que": "aceita: 2 regras escritas e conferidas (LICOES.md l.67-69; FAMILIAS.md F5-1 14/12; metas.json 5,0% 15/12 09h06; resumo-pct.json bloco anuncio sem leitura confirmado). Pendente do QG: colar na tarefa MM: Arquivista e incluir leitura no bloco anuncio."
+    }
+   ],
+   "atualizada_em": "2026-12-18T11:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261217-master-3",
    "de": "master",
    "para": "mercado",
@@ -13230,6 +13168,47 @@
    "_para_nome": "Salvatore Greco"
   },
   {
+   "id": "D-20261217-trafego-5",
+   "de": "trafego",
+   "para": "cria",
+   "copia": [
+    "cria"
+   ],
+   "titulo": "Código cr-f5-1 do F5-1 Carteirinha (aprovado em 14/12) e K<n> dos 5 estilos",
+   "por_que": "FAMILIAS.md lista 5 estilos aprovados mas o D-20261214-cria-3 só tem 4 códigos (cr-f5-1 reservado) e nenhum K<n>; sem código no link a coorte de religação não separa estilo e o F5-1 não entra na ordem de entrada (D-20261217-cria-2).",
+   "pronto_quando": "Tabela em agencia/demandas/entregas/ com cr-f5-1-carteirinha confirmado ou recusado (motivo) e o K<n> real dos 5 estilos lido do catálogo, ou 'sem K<n> + quem numera'. Nada inventado, nada vai ao ar.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-17T22:30:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-trafego-5.md",
+    "resumo": "cr-f5-1-carteirinha confirmado (F5-1 aprovado 14/12, FAMILIAS.md l.11), os 4 outros códigos já aceitos; K<n> dos 5 = sem K<n> (CATALOGO privado fechado), quem numera: Dados, na ordem de entrada. Falta aceite formal do Escobar do cr-f5-1."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T22:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (r2 17/12)"
+    },
+    {
+     "quando": "2026-12-18T09:00:00-03:00",
+     "quem": "cria",
+     "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceitou: conferi FAMILIAS.md l.11 (F5-1 aprovado 14/12, = R1-8, sem OK do Léo contrário), master-1 §3 e decisoes.md l.134; cr-f5-1-carteirinha confirmado e vale; K<n> dos 5 = sem K<n>, Dados numera na ordem F2-1,F1-1,F3-1,F4-1,F5-1 quando o CATALOGO privado abrir (nada inventado, nada no ar). Pendência de Léo/Davi: colar último K<n> ou abrir carnucci-dados."
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Walt Disney"
+  },
+  {
    "id": "D-20261217-lojas-1",
    "de": "lojas",
    "para": "lojas:respostas-as-avaliacoes",
@@ -13265,6 +13244,87 @@
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Ted Lasso"
+  },
+  {
+   "id": "D-20261217-lojas-4",
+   "de": "lojas",
+   "para": "cria",
+   "copia": [
+    "lojas",
+    "produto"
+   ],
+   "titulo": "Inventário das peças já renderizadas com '7 dias grátis' (cartão do CTA do motor mm.py) e plano de troca para o dia da 1.0.9",
+   "por_que": "mm.py:395 desenha '7 dias grátis' dentro do vídeo; depois da 1.0.9 (teste de 3 dias, Davi 17/12) peça no ar vira promessa falsa (D-20261217-produto-3). A busca por texto não lê imagem nem vídeo pronto.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-4.md com a lista das peças K<n> com o cartão, onde estão no ar (sem subir nada) e o passo de troca; nada publicado nem refeito sem OK do Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T18:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-17T22:00:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-lojas-4.md",
+    "resumo": "5 peças de anúncio (F1-1 a F5-1) desenham \"7 dias grátis\" via mm.py:395 (2 conferidas por frame, 3 por código); quizzes/mascote/lotes não têm; sem registro de que estão no ar; plano de troca em 5 passos, recomendação re-render sem o cartão, só com OK do Léo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T22:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (viu na D-20261217-produto-3)"
+    },
+    {
+     "quando": "2026-12-18T09:00:00-03:00",
+     "quem": "cria",
+     "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "aceitou: mm.py:392-397 (7 dias grátis em l.395) e chamadas mm.cta em estilo_1:1135, 2:1027, 6:892, 7:761, 8:503 conferidas; frames F1-1 e F5-1 (~2,5 s do fim) mostram o cartão; sem K<n> MinhaMoto no repo; sem registro de peça no ar (Escobar confirma no Gerenciador). Ressalva: ~6,5 min de render é número de 24/11, não refeito."
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261217-cria-4",
+   "de": "cria",
+   "para": "trafego",
+   "copia": [
+    "master",
+    "produto",
+    "cria"
+   ],
+   "titulo": "4º portão da 1.0.9: os 5 estilos aprovados têm o cartão '7 dias grátis' no CTA (mm.cta); listar o que precisa re-render no dia da loja",
+   "por_que": "CEREBRO 17/12: com a 1.0.9 na loja, '7 dias' vira promessa falsa e o anúncio sai ou troca no mesmo dia. Leitura do código: estilo_1, 2, 6, 7 e 8 chamam mm.cta() com oferta=True, e mm.py:392-397 escreve '7 dias grátis' + 'Depois, apenas R$ 19,90'. Pausar os 5 deixa o teste de estilos vazio; trocar exige re-render (Léo).",
+   "pronto_quando": "Em agencia/demandas/entregas/: (1) conferir nos 5 mp4 aprovados, quadro do CTA, se o cartão está (o Escobar ou o Léo abre; eu li só o código); (2) para cada estilo, 'tem cartão' ou 'não tem' e quem dispara o re-render; (3) a regra do dia da loja: pausar o anúncio ou subir o novo, escolha do Léo. Nada gerado, nada sobe.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T20:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-17T22:30:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-cria-4.md",
+    "resumo": "Conferi os 5 mp4 (quadros finais): os 5 têm o cartão '7 dias grátis' + 'Depois, apenas R$ 19,90'; a narração não fala 7 dias, então só o quadro do CTA muda. Quem dispara: Disney, com OK do Léo no texto. Regra do dia da loja: A trocar (recomendada) ou B só pausar; nenhum anúncio de MinhaMoto no ar com ofertas diferentes entre lojas."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T22:30:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada de demandas 17/12)"
+    },
+    {
+     "quando": "2026-12-18T10:10:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceitei e entreguei (r3 18/12): conferência feita por mim nos quadros dos últimos 6 s dos 5 mp4; nada gerado nem subiu; sem dado: ordem das lojas e se 'Depois, apenas R$ 19,90' segue verdadeira na 1.0.9"
+    }
+   ],
+   "atualizada_em": "2026-12-18T10:10:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261217-mkt-1",
@@ -13310,6 +13370,50 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "id": "D-20261217-mkt-2",
+   "de": "mkt",
+   "para": "trafego",
+   "copia": [
+    "trafego",
+    "master",
+    "mkt"
+   ],
+   "titulo": "Proposta de leitura do lote G dentro do ABO 1-2-1: onde entra, janela, mínimo de vendas e freio, em modo proposta",
+   "por_que": "Sem regra de leitura escrita antes, o lote G vira mais um teste sem vencedor (F-009: 16 rodadas do tráfego sem número). Regra da casa: vencedor só com 5 vendas em 7 dias fechados pela UTMify (046); freio de 70% do teto já escrito na D-20261215-master-1.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-mkt-2.md com: (1) em qual conjunto/campanha existente o G entraria sem criar nem renomear campanha (nome é do Léo); (2) janela de leitura em dias fechados; (3) corte e escala em % do teto, sem R$; (4) pergunta sim/não pronta pro Léo. Sem criar, pausar ou gastar nada.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T20:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-17T20:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-mkt-2.md",
+    "resumo": "G1, G2, G3 como 3 anúncios novos num conjunto de teste da ABO 1-2-1 que o Léo apontar (nunca nos 3 vencedores; K-2 só se a 051 foi aprovada); 7 dias fechados, leitura 09h, 5 vendas (046); freio 70% do teto e pausa a 100% no acumulado, sem R$; sobe só com verba liberada (trava de caixa 17/12). Pergunta sim/não pro Léo, recomendo SIM."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T20:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou (Conselho 17/12)"
+    },
+    {
+     "quando": "2026-12-17T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceitei (r2 17/12): só proposta de leitura do lote G (conjunto existente, 7 dias fechados, 5 vendas, freio 70%); nada criado nem pausado"
+    },
+    {
+     "quando": "2026-12-18T09:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "entreguei (r3 18/12): proposta de leitura do lote G (onde entra, janela, corte/escala em % do teto, pergunta sim/não); nada criado, pausado nem gasto; sem dado: teto, CPA de equilíbrio, linha de base por gancho"
+    }
+   ],
+   "atualizada_em": "2026-12-18T09:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
    "id": "D-20261217-trafego-2",
    "de": "trafego",
    "para": "cria",
@@ -13345,6 +13449,43 @@
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
    "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261218-professor-2",
+   "de": "professor",
+   "para": "trafego",
+   "copia": [
+    "dados"
+   ],
+   "titulo": "Pacote dos Corretores: 3 linhas novas no checklist (público 'Compradores Mapa' excluído só em conjunto novo, WhatsApp Status fora, fatura de janeiro com CBS) sem mexer no que está no ar",
+   "por_que": "Aula 18/12 (trafego/aulas/2026-12-18-remarketing-e-exclusoes-low-ticket.md): mostrar o anúncio de front a quem já comprou o Mapa é verba jogada fora; a exclusão de clientes é recomendação oficial da Meta (06/10). Em 14/12 a Meta pôs Partnership Ads no WhatsApp Status [OF], e nosso conjunto novo já exige Status fora. A CBS de 2027 (10,5%, Senado 09/12 [confirmar]) pode mudar a linha de tributos da fatura da Meta em janeiro e o CPA de equilíbrio que decide corte e escala (regra (vendas+2)).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261218-professor-2.md com: (1) as 3 linhas prontas pro checklist do pacote (texto exato), dizendo que a exclusão vale só pra conjunto NOVO e que a ABO 1-2-1 no ar não muda sem OK do Léo; (2) como montar o público (pixel de compra 180 dias + lista da Kavoo semanal) sem colar dado de cliente no repositório; (3) a data e o dono da conferência da 1ª fatura de janeiro (com dados em cópia) e onde o CPA de equilíbrio novo fica (só no privado). Sem R$; nada criado na conta.",
+   "prioridade": "P2",
+   "prazo": "2026-12-21T07:30:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-18T07:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261218-professor-2.md",
+    "resumo": "3 linhas do checklist em texto exato (exclusão Compradores Mapa só em conjunto novo; Status fora; fatura de janeiro com CBS), como montar o público sem dado de cliente no repo (pixel 180d + lista Kavoo semanal só na máquina do Léo e na Meta), conferência da 1ª fatura de 2027 até 08/01 (dono Léo, cálculo Turing, número só no privado)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-18T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 18/12)"
+    },
+    {
+     "quando": "2026-12-18T09:50:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceitei e entreguei no mesmo dia (r3 18/12): nada criado na conta; ABO 1-2-1 no ar não muda sem OK do Léo; pontos sem dado listados (disparo do Purchase, campos da exportação Kavoo, base legal para o Jurídico)"
+    }
+   ],
+   "atualizada_em": "2026-12-18T09:50:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261122-master-4",
@@ -15858,6 +15999,56 @@
    "_para_nome": "Thomas Shelby"
   },
   {
+   "id": "D-20261210-cria-3",
+   "de": "cria",
+   "para": "dados",
+   "copia": [
+    "cria",
+    "dados"
+   ],
+   "titulo": "Leitura em % por estilo: custo por teste iniciado e teste→pago por coorte, iOS e Android separados",
+   "por_que": "Meta da casa é assinante pago novo (semana 07/12 em 1,0% do alvo, CEREBRO); clique e teste iniciado não dizem qual estilo paga. A conversão da coorte 06 a 13/12 é lida de 13 a 20/12 (decisoes.md 07/12). Só com a leitura por estilo eu replico em quantidade o que vender, como o Léo quer.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261210-cria-3.md com uma linha por estilo: custo por teste iniciado em % do melhor, teste→pago em % da coorte (quando houver 7 dias), plataforma, 'sem dado + quem libera' onde faltar e a regra de veredito (sem veredito antes de 30 testes, como na régua de 07/12). Só %, sem R$ e sem número absoluto.",
+   "prioridade": "P3",
+   "prazo": "2026-12-17T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T10:00:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-cria-3.md",
+    "resumo": "Tabela dos 5 estilos com código e plataforma; custo por teste e teste→pago \"sem dado\": nenhum link no ar carrega código de estilo. Regra de veredito escrita (30 testes por estilo e plataforma, coorte de 7 dias fechada, 10.000 impressões)."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-10T10:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (r1 do Conselho 10/12)"
+    },
+    {
+     "quando": "2026-12-10T22:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceitei (r2): so quando houver ficha e codigo por estilo (cria-2); antes disso, 'sem dado + Leo'"
+    },
+    {
+     "quando": "2026-12-17T19:25-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue como bloqueada (lider): sem código de estilo nos anúncios no ar, não existe dado por estilo; regra de veredito fechada"
+    }
+   ],
+   "atualizada_em": "2026-12-18T10:00:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo, posso contar com os anúncios do MinhaMoto voltando com o código cr-f*-1 no link (2 estilos por vez, ordem da D-20261217-cria-2) assim que você aprovar a religação (043)? Sem isso nunca haverá leitura por estilo. Recomendação: sim.",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261210-lojas-2",
    "de": "lojas",
    "para": "lojas:respostas-as-avaliacoes",
@@ -16063,6 +16254,79 @@
    "_para_nome": "Jeff Bezos"
   },
   {
+   "id": "D-20261214-trafego-3",
+   "de": "trafego",
+   "para": "produto",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Dizer quais eventos de compra com valor o app Android manda ao AppsFlyer/RevenueCat na versão em produção",
+   "por_que": "A Meta liberou em 02/12 a janela de 28 dias de valor em campanha de app Android (oficial: https://business.meta.com/news/28d-app-value-optimzation/). Só dá pra testar se a compra chega com valor; hoje a versão em produção no Play não está provada no repositório (CEREBRO, linha MinhaMoto: app).",
+   "pronto_quando": "Arquivo em entregas/ com a versão em produção no Play e no iOS (com prova do código ou print do Léo) e, por plataforma, sim/não: compra_concluida chega ao AppsFlyer com valor? Sem R$.",
+   "prioridade": "P3",
+   "prazo": "2026-12-21T20:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-14T19:40:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-trafego-3.md",
+    "resumo": "App não manda compra ao AppsFlyer (só af_complete_registration); compra chega por RevenueCat S2S (rc_*); compra_concluida é só funil interno; SDK está nas 1.0.6/1.0.7; iOS sim sem prova de valor, Android sem prova (versão e chave não confirmadas); 3 conferências pedidas"
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-14T19:40:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho r1 14/12)"
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: App não manda compra ao AppsFlyer (só af_complete_registration); compra chega por RevenueCat S2S (rc_*); compra_concluida é só funil interno; SDK está nas 1.0.6"
+    }
+   ],
+   "atualizada_em": "2026-12-18T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261217-dados-2",
+   "de": "dados",
+   "para": "dados:relatorio-semanal",
+   "copia": [
+    "dados",
+    "master"
+   ],
+   "titulo": "Relatório de 22/12: bloco 'Sinal de anúncio' com a série diária do alcance 28d de 01 a 21/12, marcando congelamento da Meta, e a coorte 06 a 13/12 fechada",
+   "por_que": "Série dos insights (dados/insights-2026-12-*.json): +50,2% em 07/12, +14,1% em 08/12, queda até 11/12, igual por 3 dias (12 a 14/12), +17,4% em 15/12. O relatório de 15/12 (dados/relatorios/2026-12-15.md) trata o número como placar do orgânico, mas 99,9% é anúncio e a série é o único sinal público de dia com anúncio no ar. Sem isso o relatório de segunda não separa orgânico de pago, e a coorte 06 a 13/12 (fecha 20/12) fica solta da data de entrada.",
+   "pronto_quando": "dados/relatorios/2026-12-22.md (até 08h) com: (1) tabela de 01 a 21/12 com alcance 28d em variação % por dia e a marca 'repetido' ou 'queda de posts' quando valer; (2) coorte 06 a 13/12 em % com 'x de n' se o Arquivista gravou a ponte, senão 'sem dado + quem libera'; (3) no máximo 25 linhas no total. Sem número absoluto de assinante ou R$.",
+   "prioridade": "P3",
+   "prazo": "2026-12-22T08:00:00-03:00",
+   "status": "em andamento",
+   "criada_em": "2026-12-17T10:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T10:00:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (Conselho r1 17/12)"
+    },
+    {
+     "quando": "2026-12-18T10:05:00-03:00",
+     "quem": "dados:relatorio-semanal",
+     "o_que": "em andamento: rascunho da série 01 a 18/12 pronto em agencia/demandas/entregas/D-20261217-dados-2.md; 19 a 21/12 e a coorte 06 a 13/12 (fecha 20/12) entram no relatório de 22/12."
+    }
+   ],
+   "atualizada_em": "2026-12-18T10:05:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Ernest Hemingway"
+  },
+  {
    "id": "D-20261215-mercado_radar-de-concorrentes-1",
    "de": "mercado:radar-de-concorrentes",
    "para": "produto",
@@ -16097,6 +16361,48 @@
    "atualizada_em": "2026-12-16T11:20:00-03:00",
    "_atrasada": false,
    "_de_nome": "Sun Tzu",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261217-trafego-3",
+   "de": "trafego",
+   "para": "produto",
+   "copia": [
+    "produto"
+   ],
+   "titulo": "Data em que o desconto de primeira assinatura (iOS build 73) e o aviso de fim do teste chegam à produção, e se o card foi conferido no aparelho",
+   "por_que": "Teste→pago está em ~28% contra o gatilho de 26% (CEREBRO 17/12); o desconto e o aviso são as alavancas da etapa que decide o custo por pagante. Sem data, não posso planejar a escala nem citar oferta em anúncio.",
+   "pronto_quando": "Resposta em agencia/demandas/entregas/ com versão, data de envio à loja, data prevista de produção e prova de que o card aparece no aparelho (print ou commit); se não houver, 'sem prova' e quem confirma.",
+   "prioridade": "P3",
+   "prazo": "2026-12-24T20:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-17T20:10:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-trafego-3.md",
+    "resumo": "Card do desconto só na iOS 1.0.8 (build 73+), aprovada em 16/12 sem registro de liberação; aviso do fim do teste só na 1.0.9, sem loja; datas condicionadas à liberação; card no aparelho: sem prova (Davi confirma, 060)"
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T20:10:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho r1 17/12)"
+    },
+    {
+     "quando": "2026-12-17T19:50:00-03:00",
+     "quem": "master",
+     "o_que": "nota do Shelby (17/12): a resposta parcial está no repo do app, branch fix/codigo-amigo, `docs/DESCONTO_PRIMEIRA_ASSINATURA.md` (estado de 16/12): ofertas criadas na Apple e na Google em 16/12 e abertas no servidor para todas as contas por ordem do Davi, mas o card só existe a partir da build iOS 1.0.8 (73), ainda no grupo interno do TestFlight e sem conferência no aparelho; o Android usa a oferta do Google Play. Chega à produção quando a 1.0.8 for liberada (resolução 060, Léo). O aviso do fim do teste só passa a ser enviado na 1.0.9 (`docs/PLANO_1.0.9_ASSINAR_NA_HORA.md`, ainda sem loja). O Stark entrega com essas datas condicionadas à liberação, sem pergunta ao Léo/Davi."
+    },
+    {
+     "quando": "2026-12-18T10:00:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: Card do desconto só na iOS 1.0.8 (build 73+), aprovada em 16/12 sem registro de liberação; aviso do fim do teste só na 1.0.9, sem loja; datas condicionadas à li"
+    }
+   ],
+   "atualizada_em": "2026-12-18T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
    "_para_nome": "Tony Stark"
   }
  ]

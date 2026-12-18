@@ -10,10 +10,13 @@
  "pronto_quando": "Resposta em agencia/demandas/entregas/ com versão, data de envio à loja, data prevista de produção e prova de que o card aparece no aparelho (print ou commit); se não houver, 'sem prova' e quem confirma.",
  "prioridade": "P3",
  "prazo": "2026-12-24T20:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-17T20:10:00-03:00",
  "fio": "F-008",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261217-trafego-3.md",
+  "resumo": "Card do desconto só na iOS 1.0.8 (build 73+), aprovada em 16/12 sem registro de liberação; aviso do fim do teste só na 1.0.9, sem loja; datas condicionadas à liberação; card no aparelho: sem prova (Davi confirma, 060)"
+ },
  "cobrancas": 0,
  "historico": [
   {
@@ -25,7 +28,12 @@
    "quando": "2026-12-17T19:50:00-03:00",
    "quem": "master",
    "o_que": "nota do Shelby (17/12): a resposta parcial está no repo do app, branch fix/codigo-amigo, `docs/DESCONTO_PRIMEIRA_ASSINATURA.md` (estado de 16/12): ofertas criadas na Apple e na Google em 16/12 e abertas no servidor para todas as contas por ordem do Davi, mas o card só existe a partir da build iOS 1.0.8 (73), ainda no grupo interno do TestFlight e sem conferência no aparelho; o Android usa a oferta do Google Play. Chega à produção quando a 1.0.8 for liberada (resolução 060, Léo). O aviso do fim do teste só passa a ser enviado na 1.0.9 (`docs/PLANO_1.0.9_ASSINAR_NA_HORA.md`, ainda sem loja). O Stark entrega com essas datas condicionadas à liberação, sem pergunta ao Léo/Davi."
+  },
+  {
+   "quando": "2026-12-18T10:00:00-03:00",
+   "quem": "produto",
+   "o_que": "entregue: Card do desconto só na iOS 1.0.8 (build 73+), aprovada em 16/12 sem registro de liberação; aviso do fim do teste só na 1.0.9, sem loja; datas condicionadas à li"
   }
  ],
- "atualizada_em": "2026-12-17T19:50:00-03:00"
+ "atualizada_em": "2026-12-18T10:00:00-03:00"
 }

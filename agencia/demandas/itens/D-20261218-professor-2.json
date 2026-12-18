@@ -10,16 +10,25 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261218-professor-2.md com: (1) as 3 linhas prontas pro checklist do pacote (texto exato), dizendo que a exclusão vale só pra conjunto NOVO e que a ABO 1-2-1 no ar não muda sem OK do Léo; (2) como montar o público (pixel de compra 180 dias + lista da Kavoo semanal) sem colar dado de cliente no repositório; (3) a data e o dono da conferência da 1ª fatura de janeiro (com dados em cópia) e onde o CPA de equilíbrio novo fica (só no privado). Sem R$; nada criado na conta.",
  "prioridade": "P2",
  "prazo": "2026-12-21T07:30:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-18T07:30:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261218-professor-2.md",
+  "resumo": "3 linhas do checklist em texto exato (exclusão Compradores Mapa só em conjunto novo; Status fora; fatura de janeiro com CBS), como montar o público sem dado de cliente no repo (pixel 180d + lista Kavoo semanal só na máquina do Léo e na Meta), conferência da 1ª fatura de 2027 até 08/01 (dono Léo, cálculo Turing, número só no privado)."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-18T07:30:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 18/12)"
+  },
+  {
+   "quando": "2026-12-18T09:50:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceitei e entreguei no mesmo dia (r3 18/12): nada criado na conta; ABO 1-2-1 no ar não muda sem OK do Léo; pontos sem dado listados (disparo do Purchase, campos da exportação Kavoo, base legal para o Jurídico)"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-18T09:50:00-03:00"
 }

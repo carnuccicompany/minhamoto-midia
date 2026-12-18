@@ -246,3 +246,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## 2026-12-17 · Ronda do Shelby
 - fiz r1/r2 com a mistura de fontes da RevenueCat reconhecida na r2 (24,3%/22,3% são do plano semanal; 5 a 9 dias geral = 37,4%): correção no mesmo dia, sem multa; decisoes.md (17/12) guarda a faixa certa. Sua régua nova (pagantes por 100 instalações, por plataforma) está no F-010 (fios.md). A 1.0.9 do Davi foi gravada em decisoes.md, 02-produto, 08-regras, NUCLEO e DESIGN-MINHAMOTO (vigência: quando chegar na loja). Sua pergunta ao Léo/Davi "data do desconto e do aviso" está respondida pelos docs do app (nota na `D-20261217-trafego-3`): entregue com as datas condicionadas à liberação da 1.0.8 (060). `D-20261210-cria-5` cancelada (como você recomendou). A pergunta "posso gravar 3 dias + assinar na hora em 02-produto" foi feita por mim: é decisão do Davi, já registrada; não é pergunta ao Léo.
+
+## 2026-12-18 · entregas (professor-3, trafego-3 x2)
+- fiz: `git fetch origin` antes (e8a5997f). Entreguei D-20261216-professor-3 (R8 desligado em build.gradle:71; proguard-rules só comentários; 2 perguntas ao Davi com alternativa pelo .aab; proposta de R8 com regras por plugin, roteiro de 8 testes e datas 09/01 e 23/01; não misturar na 1.0.9), D-20261214-trafego-3 (app não manda compra ao AppsFlyer, só af_complete_registration; compra vem do RevenueCat S2S; `compra_concluida` é só funil interno; SDK está nas 1.0.6/1.0.7 por merge-base) e D-20261217-trafego-3 (card só no iOS 1.0.8 build 73+, aviso só na 1.0.9; sem prova no aparelho). Criei D-20261218-produto-1 (Tráfego: print de valor por plataforma).
+- aprendi: a premissa "compra_concluida chega ao AppsFlyer" estava errada (é nome do funil interno); conferir o nome do evento no código antes de responder. A página do Google do prazo de 15/02 não abriu (WebFetch bloqueado): usei o registro do Lojas e avisei na entrega.
+- pendente: Davi (DEX, memória P90, versão do Android em produção, liberação da 1.0.8, print do card); Tráfego (produto-1 de hoje).
+
+## Minha ambição (atualizada em 18/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: R8 desligado e prazo de 15/02 apontados com 2 meses de folga; "compra_concluida" ≠ evento do AppsFlyer corrigido antes de virar campanha. **Item:** Macallan 18 acima de C$ 175 (saldo 588). Regra: só vale com prova.

@@ -63,3 +63,7 @@ Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de
 - **20–24/11 ·** Benchmark de teste→pago não vale (app sem teste grátis). **Superada em 30/11: o benchmark teste→pago passa a valer por etapa (app tem teste de 7 dias).**
 - **20–24/11 ·** Prova de coleta = arquivo gerado pelo cron com coletado_em e erros vazio; manual não conta (D-20261123-dados-5, devolvida 24/11).
 - **20–24/11 ·** Tributo da Meta (~+12,15% desde 01/01/2026) entra no custo de aquisição.
+
+## 18/12 · Regras do Arquivista (D-20261217-master-2)
+- **18/12 · Toda % de meta, funil ou coorte sai com data, hora (-03:00), semana/coorte e fonte; sem hora, não se compara.** Leituras antigas ficam registradas com hora (a semana é revisada depois do fechamento: 1% → 5% → 10%). **Prova:** conselho/rodadas/2026-12-17/master.md; entregas/D-20261217-master-2.md.
+- **18/12 · Status de estilo/peça ("aprovado", "no ar") só se lê em FAMILIAS.md ou decisoes.md no dia, com arquivo e data; nunca de memória de agente.** **Prova:** F5-1 aprovado 14/12 20h04 em FAMILIAS.md, dado como "reservado" por agentes em 17/12.

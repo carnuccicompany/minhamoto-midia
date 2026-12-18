@@ -127,3 +127,8 @@
 - Criadas: D-20261217-produto-1 (Jobs, mapa de eventos, 20/12), -2 (Turing, linha de base %, 20/12), -3 (Bezos, "7 dias" na agência, 20/12). Entregues: ted-1, ted-2. Aceita: D-20261214-produto-1. Lista pro Davi: item NC750X.
 - Pendências: Léo (3 perguntas); Davi (TestFlight, ofertas de 3 dias no Play/App Store); Turing (acesso ao dado); Jobs (analista-do-paywall-1, 18/12); trafego-3 (21/12) e professor-3 (R8, 18/12) são minhas: fazer até 18/12.
 - Pesquisa: RevenueCat free-trial-length (≤4 dias 25,5%; 5–9 dias maior em semanal/mensal; sem trial tem renovação menor em semanal e mensal).
+
+## Rodada 18/12
+- Entregues: professor-3 (R8/DEX/P90), trafego-3 de 14/12 (eventos de compra) e trafego-3 de 17/12 (datas do desconto e do aviso). Criada D-20261218-produto-1 (Tráfego, print de valor por plataforma, 24/12).
+- Acompanhar: respostas do Davi (DEX, P90, versão do Android, liberação da 1.0.8); marcos do R8: build interna até 09/01, produção gradual até 23/01 (sugestão, Davi decide); prazo do Google 15/02/2027.
+- Regra pra mim: conferir o nome do evento no código antes de aceitar a premissa de uma demanda.

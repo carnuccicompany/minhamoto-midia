@@ -137,3 +137,14 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - **Conquista que estou perseguindo:** **Relatório impecável**: 4 relatórios semanais seguidos sem correção.
 - **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
 - **Regra que eu sigo:** só vale o que tem prova; número sai do JSON; o que eu não conferi na origem, eu digo.
+
+## 2026-12-18 10:10
+- fiz: corrigi D-20261207-dados-2 (devolvida): seção 3 do relatório de 15/12 em 5 linhas, tabela por linha e placar no anexo `dados/relatorios/anexos/2026-12-15-organico.md`, sem apagar dado; Régua do teste atualizada com a ponte `agencia/merito/resumo-pct.json` (24,1% com pendentes, 32,2% dos resolvidos, amostra 30 a 99). Status entregue. D-20261217-dados-2 em andamento: rascunho da série 01 a 18/12 pronto.
+- aprendi: ler o pronto_quando item por item antes de entregar; eu tinha entregue "orgânico depois" e perdi o item (4). A ponte de % já existe desde 17/12; a série do alcance 28d tem coleta em horas diferentes, então "repetido" pode ser coleta cedo demais. Falta o arquivo de 02/12.
+- pendente: 19 a 21/12 e coorte 06 a 13/12 pro relatório de 22/12 até 08h; ponte não separa iOS/Android.
+
+## Minha ambição (atualizada em 18/12/2026)
+- **Próximo degrau:** Analista (100 XP). Estou com 90 XP; faltam 10.
+- **Conquista que estou perseguindo:** **Relatório impecável**; a devolução de 15/12 conta como correção, então declaro e conserto no prazo.
+- **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
+- **Regra que eu sigo:** conferir cada item do pronto_quando antes de entregar; número sai do JSON.

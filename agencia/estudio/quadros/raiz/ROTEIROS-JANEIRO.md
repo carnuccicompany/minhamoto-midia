@@ -8,7 +8,7 @@ Pedido do Léo (17/12): 15 episódios de cada quadro pra janeiro, pra lapidar e 
 3. **Revelação com tirada** em cada resposta.
 4. **Pergunta 5 anunciada:** "Agora a dos de verdade."
 5. **Placar:** 0–1 Garupa · 2–3 Motoqueiro de domingo · 4 Raiz · 5 **Nasceu de capacete**.
-6. **Fecho:** "Comenta seu nível, marca o parceiro que se acha raiz e vai errar tudo, e segue o MinhaMoto."
+6. **Fecho:** "Qual foi o seu nível hoje? E segue o MinhaMoto." (sem pedir marcação; a pergunta aberta é a isca do item 7; ajuste de 18/12, D-20261218-professor-1)
 7. **Isca (todo episódio):** "E na sua quebrada, como chama isso?"
 8. **Ponte pro app (v2, Léo 17/12):** antes do fecho, uma fala curta que joga o problema na cara e mostra que o MinhaMoto é barato perto do que a pessoa já gasta (lanche, corrida de app, pizza). Valor em número só depois que o Léo decidir o "por mês" (em aberto); até lá, comparação sem número.
 9. **Última fala:** "E baixa agora o MinhaMoto, na App Store ou na Play Store!" + selos.

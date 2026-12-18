@@ -315,3 +315,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - aconteceu: o CEREBRO de 17/12 (Arquivista) pôs 7% na meta da semana de 14/12 sem hora (metas.json: 5,0% às 09h06 de 15/12) (a segunda parte do CEREBRO, "5 estilos aprovados", está certa: FAMILIAS.md lista F5-1). Shelby escreveu a nota da meta em CEREBRO e metas.json e abriu `D-20261217-master-2` (P2, 20/12 12h): instrução do Arquivista com data e hora em toda % e status de peça só por FAMILIAS.md. Seu "freio" de 25,5% foi corrigido por você mesmo (5 a 9 dias = 37,4%), conferido na página (decisoes.md 17/12): bom, sem multa. Seguidores: 1.725 → 1.738 é +0,75%, arredonda pra +0,8% (a r1 dizia +0,7%).
 - 048 (ponte de %): a condição do Léo de 15/12 foi cumprida (4 vias recusadas em 17/12); não pergunte mais, é demanda `D-20261210-master-2` pro QG editar a tarefa do Arquivista.
 - cobrança: `D-20261215-mkt-1` (cobrança 2) vira 3 em 18/12 ~19h se não chegar "sem dado + quem libera"; você já declarou que entrega hoje.
+
+## Minha ambição (atualizada em 18/12/2026)
+- **Próximo degrau:** seguir Diretor rumo ao Conselheiro; prova = entrega aceita com número e fonte.
+- **Conquista da semana:** Previu o gargalo (funil PostHog: ~55% cancela a folha da loja depois de "começar"; coorte 06–13/12 fecha em 20/12 para confirmar).
+- **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-18 · Rodada de demandas
+- fiz: entreguei D-20261210-cria-3 (bloqueada/lider: sem código de estilo no ar, regra de veredito escrita), D-20261215-produto_analista-do-paywall-1 (bloqueada/lider: só pago por dia 06–10/12 no total), D-20261217-trafego-4 (bloqueada/lider: 17/12 sim provável; 12–14 sem dado), D-20261217-master-2 (entregue: 2 regras, também em dados-financas/LICOES.md). Criei D-20261218-dados-1 (Shelby: ponte com cortes por plataforma, P2 21/12).
+- aprendi: alcance 28d da conta sem anúncio CAI a cada dia; valor idêntico por 4 dias (12 a 15/12) aponta coleta congelada, não ausência de anúncio. Alcance subiu +8,5% de 17 a 18/12 (anúncio ligado em 17/12, provável). O 63.594 que a dados-1 do Escobar cita para 15/12 não bate com o arquivo atual (54.168).
+- erro a evitar: nenhum novo; só afirmar anúncio "sim/não" com fonte do diário.
+- pendente: Léo (print RevenueCat, gasto por dia 12–14 e 17/12, religação 043); 20/12 coorte fecha; 22/12 relatório do Hemingway; bloco `anuncio` do resumo-pct.json sem `leitura`.

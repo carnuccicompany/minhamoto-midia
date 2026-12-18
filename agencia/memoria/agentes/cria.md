@@ -293,3 +293,14 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - fiz: entreguei D-20261217-master-1 (5 estilos, F5-1 = R1-8 aprovado em 14/12 pelo FAMILIAS.md; código `cr-f5-1-carteirinha`; ordem de entrada com 5), D-20261217-mkt-1 (3 roteiros do lote G, B e C iguais) e D-20261217-trafego-2 (nenhum estilo F no ar; os 2 anúncios são legados, sem código).
 - **Correção que vale:** são **5 estilos aprovados (F1-1 a F5-1)**, F5-1 = R1-8, nada pendente de aprovação. As linhas "4 estilos" e "só R1-8 pendente" acima estão erradas. Status de peça só em FAMILIAS.md.
 - aprendi: os 5 estilos terminam em `mm.cta()` com cartão "7 dias grátis" (mm.py:392-397); quando a 1.0.9 chegar, re-render.
+
+## 2026-12-18 · Rodada de demandas
+- fiz: D-20261218-professor-1 (P1): troquei 5 iscas ("marque o amigo", "comenta seu nível, marca o parceiro") em `quadros/mascote/piloto/legendas.md`, `raiz/` e `quiz/ROTEIROS-JANEIRO.md`; busca final = 0 ocorrências. Parte (2) bloqueada pro Léo: rótulo de IA em todo episódio do mascote (recomendo sim). D-20261217-trafego-5: `cr-f5-1-carteirinha` confirmado (FAMILIAS.md l.11); K<n> = sem K<n>, CATALOGO privado fechado, o Dados numera. D-20261217-lojas-4: os 5 estilos de anúncio (F1-1 a F5-1) desenham "7 dias grátis" via `mm.py:395` (frames de F1-1 e F5-1 conferidos); quizzes, mascote e lotes não.
+- aprendi: (1) a mesma isca estava gravada em voz (`voz.py:55,88,104`, JSON R1-5/9/10) e na tela (`estilo_5.py:87`, `estilo_9.py:608`): corrigir só o roteiro não basta, tem re-render; (2) a Meta define engajamento-isca pra Facebook; no Instagram o @Creators disse que pergunta aberta vale, então o critério é "pergunta do episódio, nunca pedido de marcação/curtida/compartilhamento"; (3) peça aprovada vive em FAMILIAS.md, não na cria-3 do Escobar.
+- criei: D-20261218-cria-1 (trafego: aceite do cr-f5-1 e confirmar se algum dos 5 está no ar).
+- pendente: Léo (rótulo de IA do mascote; OK pra re-render dos 5 sem cartão e das falas de fecho dos 3 pilotos); Dados/Escobar (K<n>, aceite).
+
+## Minha ambição (atualizada em 18/12/2026)
+- **Próximo degrau:** Diretor da Semana; 3 entregas desta rodada com prova (arquivo:linha, frames, busca).
+- **Conquista:** Criativo campeão (1 criativo 7 dias no custo-alvo, 10+ assinantes); depende do religar e do K<n>.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.

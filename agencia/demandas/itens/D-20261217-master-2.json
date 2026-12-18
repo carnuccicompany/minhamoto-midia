@@ -10,17 +10,30 @@
  "pronto_quando": "Instrução da tarefa 'MM: Arquivista' (e da ponte de % `merito/resumo-pct.json`, D-20261210-master-2) com 2 regras escritas: (1) toda % de meta ou de funil sai com data e hora da leitura e fonte; (2) status de estilo/peça ('aprovado', 'no ar') só se lê em FAMILIAS.md/decisoes.md, nunca de memória de agente. O Turing escreve as 2 regras no arquivo da tarefa ou em dados-financas/LICOES.md e responde com o caminho. Edição de tarefa agendada é do QG no chat do Léo: o Turing entrega o texto pronto, o QG aplica.",
  "prioridade": "P2",
  "prazo": "2026-12-20T12:00:00-03:00",
- "status": "aberta",
+ "status": "aceita",
  "criada_em": "2026-12-17T19:50:00-03:00",
  "fio": "F-001",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261217-master-2.md",
+  "resumo": "2 regras escritas (% com data, hora e fonte; status de peça só lido em FAMILIAS.md/decisoes.md) prontas pro QG colar na tarefa MM: Arquivista; gravadas também em dados-financas/LICOES.md. Achado: bloco anuncio do resumo-pct.json sem campo leitura."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-17T19:50:00-03:00",
    "quem": "master",
    "o_que": "criou (ronda do Shelby 17/12)"
+  },
+  {
+   "quando": "2026-12-18T10:00:00-03:00",
+   "quem": "dados (Turing)",
+   "o_que": "entregue: texto das 2 regras + LICOES.md (QG aplica na tarefa agendada)"
+  },
+  {
+   "quando": "2026-12-18T11:00:00-03:00",
+   "quem": "master (Shelby)",
+   "o_que": "aceita: 2 regras escritas e conferidas (LICOES.md l.67-69; FAMILIAS.md F5-1 14/12; metas.json 5,0% 15/12 09h06; resumo-pct.json bloco anuncio sem leitura confirmado). Pendente do QG: colar na tarefa MM: Arquivista e incluir leitura no bloco anuncio."
   }
  ],
- "atualizada_em": "2026-12-17T21:10:00-03:00"
+ "atualizada_em": "2026-12-18T11:00:00-03:00"
 }

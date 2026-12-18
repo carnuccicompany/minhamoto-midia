@@ -314,3 +314,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 ## 2026-12-17 · Rodada de demandas (noite)
 - fiz: entreguei D-20261217-dados-1 (15 e 16/12 no ar, 17/12 sem dado, 043 sem registro), D-20261214-dados-2 (06–08 sim, 09–11 não, 12–14 sem dado + quem libera) e D-20261217-cria-2 (ordem F2-1, F1-1, F3-1, F5-1, F4-1, corrigi F5-1 aprovado). Criei D-20261217-trafego-4 (Turing, gasto 12–14 e 17/12) e -5 (Cria, cr-f5-1 e K<n>).
 - aprendi: alcance 28d parado não separa pausa de coleta travada; o arquivo de 17/12 repete o valor de 16 e 17, não prova gasto do dia.
+
+## 2026-12-18 · Rodada de demandas (r3)
+- fiz: reentreguei D-20261217-cria-2 (devolvida pela Cria: uma ordem só, F2-1, F1-1, F3-1, F4-1, F5-1, com o porquê; 26% dito como hipótese minha sem decisão do Léo; 5 linhas) e entreguei D-20261217-mkt-2 (lote G em conjunto de teste existente, 7 dias fechados, 5 vendas, freio 70%/pausa 100% do teto, pergunta sim/não), D-20261218-professor-2 (3 linhas do checklist, público sem dado de cliente, fatura de janeiro até 08/01 com dono Léo e cálculo do Turing) e D-20261217-cria-4. Nenhuma demanda nova (evitei ruído).
+- aprendi: o mp4 está no repositório, então conferi de verdade (ffmpeg, quadros dos últimos 6 s): os 5 estilos têm "7 dias grátis" no CTA; a voz não fala "7 dias", só o quadro muda. Erro meu da r2 que a Cria devolveu: entreguei duas ordens e chamei de "regra da 043" um número que era hipótese minha. Regra: antes de entregar, 1 ordem só e hipótese escrita como hipótese.
+- pendente: sim/não do Léo (lote G, 4º portão, 051/053); trava de caixa de 17/12 segura verba nova; sem `carnucci-dados` (teto, CPA de equilíbrio, linha de base); Jurídico sobre lista de clientes na Meta; ordem das lojas na 1.0.9.
+
+## Minha ambição (atualizada em 18/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; XP 115. Quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": 4º portão e fatura de janeiro escritos antes do dia.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

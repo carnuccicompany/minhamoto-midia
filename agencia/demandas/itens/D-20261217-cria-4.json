@@ -12,17 +12,25 @@
  "pronto_quando": "Em agencia/demandas/entregas/: (1) conferir nos 5 mp4 aprovados, quadro do CTA, se o cartão está (o Escobar ou o Léo abre; eu li só o código); (2) para cada estilo, 'tem cartão' ou 'não tem' e quem dispara o re-render; (3) a regra do dia da loja: pausar o anúncio ou subir o novo, escolha do Léo. Nada gerado, nada sobe.",
  "prioridade": "P2",
  "prazo": "2026-12-20T20:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-17T22:30:00-03:00",
  "fio": "F-008",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261217-cria-4.md",
+  "resumo": "Conferi os 5 mp4 (quadros finais): os 5 têm o cartão '7 dias grátis' + 'Depois, apenas R$ 19,90'; a narração não fala 7 dias, então só o quadro do CTA muda. Quem dispara: Disney, com OK do Léo no texto. Regra do dia da loja: A trocar (recomendada) ou B só pausar; nenhum anúncio de MinhaMoto no ar com ofertas diferentes entre lojas."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-17T22:30:00-03:00",
    "quem": "cria",
    "o_que": "criou (rodada de demandas 17/12)"
+  },
+  {
+   "quando": "2026-12-18T10:10:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceitei e entreguei (r3 18/12): conferência feita por mim nos quadros dos últimos 6 s dos 5 mp4; nada gerado nem subiu; sem dado: ordem das lojas e se 'Depois, apenas R$ 19,90' segue verdadeira na 1.0.9"
   }
  ],
- "atualizada_em": "2026-12-17T22:30:00-03:00"
+ "atualizada_em": "2026-12-18T10:10:00-03:00"
 }

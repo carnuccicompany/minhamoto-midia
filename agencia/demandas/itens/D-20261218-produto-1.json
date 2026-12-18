@@ -1,0 +1,26 @@
+{
+ "id": "D-20261218-produto-1",
+ "de": "produto",
+ "para": "trafego",
+ "copia": [
+  "produto"
+ ],
+ "titulo": "Print do AppsFlyer: rc_initial_purchase_event por plataforma (Android e iOS) com a coluna de valor preenchida, últimos 14 dias",
+ "por_que": "A Meta liberou a janela de 28 dias de valor em app Android (D-20261214-trafego-3). O código só prova que o app não manda compra e que o RevenueCat manda; falta ver no painel se o Android chega com valor. Sem isso não dá pra planejar otimização por valor.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, por plataforma, sim/não: rc_initial_purchase_event e rc_trial_started_event chegam ao AppsFlyer com receita preenchida? Só % ou 'sim/não', sem R$ (cobrir cifras). Se o carnucci-dados não mostrar por plataforma, dizer o que falta e pedir print ao Davi.",
+ "prioridade": "P3",
+ "prazo": "2026-12-24T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-18T10:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-18T10:00:00-03:00",
+   "quem": "produto",
+   "o_que": "criou (da entrega D-20261214-trafego-3)"
+  }
+ ],
+ "atualizada_em": "2026-12-18T10:00:00-03:00"
+}

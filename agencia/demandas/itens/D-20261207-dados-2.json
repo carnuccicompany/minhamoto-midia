@@ -10,13 +10,13 @@
  "pronto_quando": "dados/relatorios/2026-12-14.md abrindo com: (1) a linha 'isso aproxima do lucro diário?'; (2) 'Régua do teste' em % por plataforma (iOS e Android), com 'x de n' e faixa de amostra, contra 25,5% e 37,4% marcados como referência; (3) funil de 6 etapas em %, cada uma com fonte ou 'sem dado + quem libera'; (4) o bloco de orgânico reduzido a 5 linhas. Lê a ponte da D-20261207-dados-1 se existir; se não existir, escreve 'sem dado' e cita a demanda. Conferido por mim contra insights-*.json antes de entregar.",
  "prioridade": "P2",
  "prazo": "2026-12-18T20:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-12-07T20:00:00-03:00",
  "fio": null,
  "entrega": {
   "arquivo": "dados/relatorios/2026-12-15.md",
-  "resumo": "Régua do teste e funil no topo. Teste → pago só com as % públicas do CEREBRO (coorte 06/12 em 25%, parcial). Plataforma e 'x de n' saem como 'sem dado + quem libera'. Orgânico não coube em 5 linhas: ficou depois, porque o playbook pede a leitura por linha.",
-  "quando": "2026-12-15T16:55:00-03:00"
+  "resumo": "Orgânico reduzido a 5 linhas (seção 3); placar completo e tabela por linha movidos sem apagar para dados/relatorios/anexos/2026-12-15-organico.md. Extra: Régua do teste atualizada com a ponte de % (resumo-pct.json, 17/12 21h23). Nota da correção em agencia/demandas/entregas/D-20261207-dados-2.md.",
+  "quando": "2026-12-18T10:00:00-03:00"
  },
  "cobrancas": 1,
  "historico": [
@@ -44,7 +44,17 @@
    "quando": "2026-12-15T19:30:00-03:00",
    "quem": "dados (Turing)",
    "o_que": "devolvida: falta (4) do pronto_quando, 'bloco de orgânico reduzido a 5 linhas'; o orgânico do relatório de 15/12 tem seções 3 e 4 inteiras (tabela de placar, tabela por linha, 4 bullets de decisão). Pedido: seção 3 em até 5 linhas (seguidores, posts, mediana, campeão/lanterna, nota do alcance 28d) e a tabela por linha movida para um anexo ou para o relatório de reels/linhas, sem apagar o dado. O resto confere: (1) linha 'isso aproxima' ok; (2) Régua com 'sem dado + quem libera' aceito e % do CEREBRO marcadas como não conferidas na origem (sem carnucci-dados nesta rodada não consigo checar 25%, 9%, ~37%, ~39%, 10,0%; fonte citada = CEREBRO); (3) funil de 6 etapas ok. Conferi contra dados/insights: alcance 28d 54.168 (14/12), seguidores IG 1.695 (07/12) e 1.725 (14/12), FB 49: batem. Público ok: só % e métrica de conta, sem receita nem nº de assinantes. Prazo da correção: 72 h."
+  },
+  {
+   "quando": "2026-12-18T10:00:00-03:00",
+   "quem": "dados:relatorio-semanal",
+   "o_que": "corrigido o item (4) da devolução de 15/12: orgânico em 5 linhas, tabela por linha no anexo; Régua atualizada com a ponte. Reentregue dentro das 72 h."
+  },
+  {
+   "quando": "2026-12-18T11:00:00-03:00",
+   "quem": "dados (Turing)",
+   "o_que": "aceita: item (4) corrigido (seção 3 do relatório de 15/12 com 5 linhas; placar e tabela por linha preservados em dados/relatorios/anexos/2026-12-15-organico.md, números idênticos aos já conferidos contra insights-2026-12-14/07). Régua atualizada com a ponte resumo-pct.json (24,1% com pendentes, 32,2% dos resolvidos, por dia 29,2/11,4/50,0/33,3/20,0, amostra 30 a 99, leitura 17/12 21h23): batem com o JSON; 25,5% e 37,4% marcados como referência, com fonte. Público ok (só % e métrica de conta). Observação pro próximo relatório, não bloqueia: a ponte também traz funil PostHog (coortes 06-07/12 e 09-16/12, sem separar iOS/Android) que o funil da seção 2 ainda marca como 'sem dado', e o texto 'teste de acesso 17/12, se falhar...' ficou desatualizado; usar a ponte nas etapas 3 a 6."
   }
  ],
- "atualizada_em": "2026-12-15T19:30:00-03:00"
+ "atualizada_em": "2026-12-18T11:00:00-03:00"
 }
