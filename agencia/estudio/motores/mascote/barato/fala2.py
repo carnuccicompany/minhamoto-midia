@@ -6,7 +6,12 @@ os.chdir(AQ)
 if not os.path.exists('banco.npz'): subprocess.run([sys.executable,'banco.py'],check=True)  # gera o banco na primeira vez (~10 min)
 from PIL import Image
 from banco import *
-Z=np.load('banco.npz'); ok=Z['ER']<27; P=Z['P'][ok].astype(np.float32); ID=Z['ID'][ok]; AU=Z['AU'][ok]; N=len(P)
+LISO=os.environ.get('LISO','1')=='1'  # padrão desde 18/12: rosto liso
+if LISO: from liso import liso
+if LISO and not os.path.exists('banco_liso.npz'):  # gera o banco de bocas liso na primeira vez
+    _Z=dict(np.load('banco.npz')); _Z['P']=np.array([liso(q) for q in _Z['P']]); np.savez('banco_liso.npz',**_Z)
+if LISO: os.environ.setdefault('BANCO','banco_liso.npz')
+Z=np.load(os.environ.get('BANCO','banco.npz')); ok=Z['ER']<27; P=Z['P'][ok].astype(np.float32); ID=Z['ID'][ok]; AU=Z['AU'][ok]; N=len(P)
 # forma de cada boca do banco
 lim=(P[...,1]>105)&(P[...,2]<P[...,1]*.62)&(P[...,0]>P[...,1]*.55)
 area=lim.mean(0)>.25; area[:112]=0; area[180:]=0; area[:,:45]=0; area[:,155:]=0
@@ -75,7 +80,12 @@ for t in range(n):
     q=np.clip(q+np.median((can[t]-q)[anel],0),0,255)
     A=AB[t]; I=np.linalg.inv(np.array([[A[0],A[1],A[2]],[A[3],A[4],A[5]],[0,0,1]])); u=I[0,0]*X+I[0,1]*Y+I[0,2]; v=I[1,0]*X+I[1,1]*Y+I[1,2]
     al=map_coordinates(m,[v,u],order=1,mode='constant')[...,None]; r=np.stack([map_coordinates(q[...,c_],[v,u],order=1,mode='nearest') for c_ in range(3)],-1)
-    fr=np.clip(V[t]*(1-al)+r*al,0,255).astype(np.uint8); p.stdin.write(fr.tobytes())
+    fr=V[t]*(1-al)+r*al
+    if LISO:  # alisa a pele do próprio quadro (some covinha e pinta), sem trocar olho nem boca
+        cl=liso(can[t].astype(np.uint8)).astype(np.float32); dm=gaussian_filter((np.abs(cl-can[t]).max(-1)>1.5).astype(np.float32),2)
+        w2=map_coordinates(dm,[v,u],order=1,mode='constant')[...,None]*(1-al); r2=np.stack([map_coordinates(cl[...,c_],[v,u],order=1,mode='nearest') for c_ in range(3)],-1)
+        fr=fr*(1-w2)+r2*w2
+    fr=np.clip(fr,0,255).astype(np.uint8); p.stdin.write(fr.tobytes())
     if t%2==0: x0,y0,x1,y1=R[t][:4]; z=Image.fromarray(fr).crop((x0-10,y0+20,x1+10,y1+35)).resize((200,170)); ImageDraw.Draw(z).text((5,3),f'{t/24:.2f} {lab[t]}',fill='black'); folha.append(z)
 p.stdin.close(); p.wait()
 S=Image.new('RGB',(12*200,((len(folha)+11)//12)*170))
