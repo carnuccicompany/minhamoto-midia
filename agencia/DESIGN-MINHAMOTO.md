@@ -330,6 +330,7 @@
 ### Quadro "Quiz do MinhaMoto" (Léo, 15/12/2026)
 - 5 perguntas por nível: 2 fáceis, 1 média, 1 difícil, 1 muito difícil. Nunca sobre uma marca específica.
 - (Léo, 17/12) Perguntas **variadas**, coisas que o motoqueiro sabe e curte (pilotagem, lei, equipamento, tipos de moto, corrida, curiosidade), não só manutenção. Nada de marca: quem não tem a marca não sabe e larga o vídeo.
+- (Léo, 18/12) Temas e perguntas dos 15 roteiros de janeiro aprovados. Regra: tudo certo e coerente, nada de pergunta mirabolante ou impossível; a "muito difícil" é o que motoqueiro experiente sabe. Roteiro do apresentador bem trabalhado: fala antes de cada pergunta, revelação com emoção e fecho/CTA caprichado (modelo: Quiz 01).
 - Apresentador (boneco de capacete com olhos de LED) aprovado: "tá muito foda". Braços e mãos sempre do mesmo tamanho; não mexer no desenho.
 - No quiz, o app só aparece na chamada final (siga, baixe, selos). ~~App no meio do quiz~~ · ~~Bloco explicando o que o app mostra, antes do fecho~~ (Léo: "melhor não trazer nada")
 - Depois da última resposta: "Agora conta pra gente: qual é o seu nível?", lista dos níveis e pedido de comentário. ~~"Agora, o seu título"~~
