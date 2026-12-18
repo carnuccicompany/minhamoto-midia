@@ -197,3 +197,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 17/12; 19 conversas em 24h. 3 assuntos novos (Turing: guia mensal de imposto chegou; Bezos: iOS 1.0.8 aprovada; Stark: pedido de modelo que já existe no app, rascunho pronto). Atualizei 4 itens (robô da troca repetiu outra peça, a U021; verificação do Google Play até 24/12; Codemagic; aviso no WhatsApp). Correspondência atualizada no repositório privado. Nenhum extra: a causa e a correção do robô já estão em PENDENCIAS.
 - aprendi: a Pop 110i de 2025 em diante só aparece no app como "Pop 110i ES"; quem procura pelo nome simples para em 2024. Lembrete do TikTok sobre criação de campanha por API segue sem nos afetar (nosso script só lê relatório).
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); compradora da Kavoo de 14/12 segue sem resposta por e-mail; correção do robô da troca espera o OK do Léo.
+
+## 2026-12-18 07:55
+- fiz: resumo da caixa de 18/12; 14 conversas em 24h. Nenhum assunto novo; atualizei 3 itens (conta Google recuperada pela 5ª vez desde 30/11, em 17/12 à tarde; DAS vence hoje; WhatsApp falhou de novo em 17/12). Builds 76 e 77 da 1.0.9 no TestFlight são rotina do Davi, não sobem. Correspondência atualizada no repositório privado. Nenhum extra.
+- aprendi: login novo no PostHog logo depois de uma recuperação da conta Google é o mesmo movimento do Léo; vai junto no item da conta, não abre outro.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); conta Google instável antes da viagem de 23/12.
