@@ -1,3 +1,5 @@
+> ⚠️ **NÃO PRODUZIR A PARTIR DESTE ARQUIVO (Léo, 18/12).** O quadro virou **"Piloto ou Garupa?"**, com formato próprio, diferente do Quiz (regra no DESIGN, seção "Diferença entre o Quiz e o quadro de cultura"). A dinâmica nova ("Traduz aí" + carimbo PILOTO/GARUPA) está em aprovação com o Léo, e os 15 roteiros vão ser reescritos nela. As gírias deste arquivo serão reaproveitadas; as perguntas de técnica, lei e manutenção saem daqui e são do Quiz.
+
 # Só Motoqueiro Raiz Sabe · 15 roteiros de janeiro/2027 (rascunho v2, 17/12/2026)
 
 Pedido do Léo (17/12): 15 episódios de cada quadro pra janeiro, pra lapidar e depois produzir em massa. **Nenhuma pergunta entra em vídeo sem a conferência do Léo, do Davi ou de um motoboy de confiança** (regra do briefing: gíria errada mata o quadro). Os eps. 1 a 7 usam o banco já pesquisado (`banco.json`, com fonte de cada uma). Os eps. 8 a 14 são perguntas novas, escritas agora, que ainda precisam de fonte e conferência.
