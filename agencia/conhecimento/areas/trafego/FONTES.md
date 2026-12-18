@@ -57,3 +57,10 @@ Fonte oficial primeiro. Blog de agência só como pista, nunca como regra.
 - Jon Loomer sobre amostra pequena e acaso (base da aula de 09/12): https://www.jonloomer.com/qvt/problem-with-small-sample-size-results/ · https://www.jonloomer.com/results-identical-ad-sets/ · efeito de detalhamento: https://www.jonloomer.com/breakdown-effect/
 - Estatística de eventos raros (regra de três): Hanley e Lippman-Hand, JAMA, 1983, "If nothing goes wrong, is everything all right?"
 - Obs. (09/12): rodada só com busca (sem leitura de página); abrir as pistas acima na próxima.
+
+
+## Acrescentadas em 18/12/2026 (professor-chefe)
+- AppsFlyer Newsroom (relatórios com dado de mercado de app, oficial da AppsFlyer): https://www.appsflyer.com/company/newsroom/pr/
+- Meta Brasil, notícias para empresas em português (abre aqui; preferir à versão em inglês quando houver): https://about.fb.com/br/news/
+- Reforma Tributária (portal especializado; acompanha CBS/IBS e comunicados de Meta/Google; pista, conferir no gov.br e na fatura): https://www.reformatributaria.com/
+- Baymard Institute, abandono de checkout com motivos medidos (atualizado 28/10/2026): https://baymard.com/lists/cart-abandonment-rate

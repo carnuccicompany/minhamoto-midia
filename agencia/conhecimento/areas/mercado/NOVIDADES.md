@@ -1,7 +1,90 @@
 # Mercado: novidades (últimos 90 dias)
 
-Janela: 26/08/2026 a 09/12/2026. Pesquisado em 24/11, 30/11 e 09/12/2026. Mais novo em cima. Números de mercado são públicos (Fenabrave), não da Carnucci.
+Janela: 26/08/2026 a 18/12/2026. Pesquisado em 24/11, 30/11, 09/12/2026 e 18/12/2026. Mais novo em cima. Números de mercado são públicos (Fenabrave), não da Carnucci.
 
+
+
+## Rodada de 18/12/2026 (professor-chefe) · 08/12 a 18/12
+
+> Leitura de páginas funcionou nesta rodada (WebFetch). Marcas: **[OF]** = página oficial aberta e frase copiada dela · **[OF*]** = página secundária aberta que cita a oficial com número e norma (oficial não abriu ou não foi achada) · **[confirmar]** = secundária sem norma, ou só parcial/título. Pergunta-guia (Protocolo 02/12): o que aproxima a gente do lucro diário vem primeiro → os itens dos **Corretores** (juros, crédito, MCMV) e o **IPVA de janeiro** (pauta do MinhaMoto) estão marcados como prioridade.
+
+## 15/12/2026 · Minas Gerais publica o IPVA 2027: escala começa em 15/02, 3% de desconto na cota única, moto 2% [OF]
+- SEF-MG (Resolução 6.097, de 14/12/2026, DOE de 15/12): "a escala começa em 15 de fevereiro"; cota única "terão o desconto de 3%"; "pode ser pago em cota única ou em três parcelas". Alíquota de "motocicleta/similar": 2%. Isenção pra veículo com 20 anos ou mais (4.662.463 veículos); "a Taxa de Licenciamento continua devida". Frota tributável do IPVA 2027: 8.836.219.
+- A tabela de datas por final de placa **não está no texto** da notícia (fica no site da SEF/MG App com Renavam).
+- **O que muda pra nós:** MG é o único dos grandes que vence em **fevereiro**, não em janeiro → pauta "IPVA" pra MG vai pra fevereiro. Moto de 20+ anos isenta de IPVA mas paga licenciamento: ângulo "moto velha não paga IPVA, mas paga a manutenção" (sem número de economia).
+- Link: https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/
+
+## 15/12/2026 · Rio de Janeiro publica o IPVA 2027: 1ª cota de 19/01 a 03/02 por final de placa, 3% à vista, moto 2% [OF*]
+- Diário do Rio (15/12, cita decreto do governador em exercício e resolução da Sefaz-RJ no DOE): cota única/1ª parcela do final 0 em 19/01 até o final 9 em 03/02; "poderá ser pago à vista, com desconto de 3%" ou em 3 parcelas sem desconto (última de 22/03 a 07/04). Alíquotas: "carros flex 4%; motocicletas 2%".
+- O portal da Sefaz-RJ bloqueou a leitura (aviso de IP) → número oficial não aberto.
+- **O que muda pra nós:** destrava a pauta de IPVA no RJ pra janeiro, **só depois de abrir a resolução no portal da Sefaz-RJ ou no DOE** (regra §2.7 do NÚCLEO).
+- Links: https://diariodorio.com/rio-de-janeiro/mobilidade/2026/12/15/ipva-2027-no-rj-veja-quando-comeca-o-pagamento-e-as-datas-de-vencimento-por-placa.html · https://www.correiodamanha.com.br/estado-do-rio/2026/12/343610-ipva-2027-rj-divulga-calendario-de-pagamento-com-desconto-a-vista-de-3.html · oficial a abrir: https://portal.fazenda.rj.gov.br/ipva/
+
+## 14/12/2026 · Rio Grande do Sul: IPVA 2027 começou em 16/12, até 26,21% de desconto, Pix Automático, moto 2% [OF]
+- Governo do RS (14/12, 13h11): pagamento a partir de "quarta-feira (16/12)"; cota única com 3% e sem variação da UPF até "30 de dezembro de 2026"; 1ª parcela até "29 de janeiro de 2027"; 2% até 26/02, 1% até 31/03; vencimento final "30 de abril de 2027". "A redução total pode chegar a 26,21% para pessoas físicas" (Bom Motorista + Bom Cidadão). "2% para motocicletas". "48,6% são isentos" da frota. Pix Automático pra quem parcelar em 6 vezes.
+- **O que muda pra nós:** no RS o motoqueiro **já está pagando IPVA em dezembro** (bolso apertado agora, não só em janeiro). Ângulo honesto: "Bom Motorista dá até 15% de desconto pra quem não levou multa" → moto em dia e pilotagem cuidadosa têm valor em R$ (sem prometer que o app dá desconto).
+- Links: https://estado.rs.gov.br/pagamento-do-ipva-2027-comeca-na-quarta-feira-16-com-estreia-do-pix-automatico-e-descontos-de-ate-26-21 · apresentação: https://estado.rs.gov.br/upload/arquivos/202612/apresentacao-ipva-2027.pdf
+
+## 10–11/12/2026 · Bahia: IPVA 2027 com 15% de desconto pra quem quitar até 12/02/2027 [OF*]
+- A Tarde (11/12, 10h13, cita portaria da Sefaz-BA no DOE de quinta, 10/12): 15% pra quem "quitar o imposto integralmente até 12 de fevereiro de 2027, independentemente do final da placa"; 8% na cota única até o vencimento da 1ª parcela (data por placa só em imagem). **A página não fala de moto.**
+- **O que muda pra nós:** BA concentra o pagamento em **janeiro–início de fevereiro** (desconto alto puxa todo mundo pra pagar antes de 12/02). Pauta BA só depois de abrir a portaria (Sefaz-BA, https://www.sefaz.ba.gov.br/inspetoria-eletronica/ipva/informacoes/).
+- Link: https://atarde.com.br/bahia/bahia-divulga-calendario-do-ipva-2027-com-desconto-de-15-confira-1412358
+
+## 07/12/2026 · Paraná: IPVA 2027 vence de 12 a 18/01, 6% à vista; moto até 170 cc segue isenta [OF]
+- Sefa-PR (07/12, 11h26): cota única ou 1ª cota "entre 12 e 18 de janeiro de 2027" (finais 1-2 em 12/01 … 9-0 em 18/01); "6% para quem paga à vista"; até 5 cotas (jan–mai). "A alíquota de 1,9% incide sobre motos acima de 170 cilindradas"; as de até 170 cc "continuam isentas do imposto".
+- Fora da janela por 1 dia, mas **não estava** no NOVIDADES de 09/12 (lá só entrou o licenciamento do Detran-PR).
+- **O que muda pra nós:** confirma pela Sefa-PR o que o mapa da Motonline (27/11) dizia pro PR. No PR, quem tem CG/Pop/Biz/Bros 160 **não paga IPVA**: o custo fixo de janeiro é licenciamento e manutenção → ângulo "sem IPVA, o dinheiro vai pra moto" só pro PR, com esta fonte.
+- Link: https://www.fazenda.pr.gov.br/Noticia/Estado-divulga-calendario-de-vencimentos-do-IPVA-2027-confira-datas
+
+## 10/12/2026 · Abraciclo: produção de motos passa de 2 milhões até novembro (+8,7%); projeção de 2,1 milhões em 2026 [OF*]
+- AutoData (10/12, cita a Abraciclo): "Em novembro as fabricantes produziram 180 mil 743 unidades"; jan–nov "2 milhões 10 mil 978, crescimento de 8,7%"; emplacamentos "Em novembro os emplacamentos somaram 192 mil 847 unidades" e jan–nov "2 milhões 178 mil 677"; "A Abraciclo estima que a produção de motocicletas alcance 2,1 milhões de unidades em 2026".
+- ⚠️ Emplacamento de novembro: Abraciclo 192.847 x Fenabrave 192.795 (diferença de 52; bases diferentes). Na peça, usar **um** e dizer de quem é.
+- **O que muda pra nós:** fecha a pendência "Abraciclo novembro" do NOVIDADES de 09/12. Pauta "mais de 2 milhões de motos fabricadas no ano" liberada com "segundo a Abraciclo". PDF oficial "Fechamento do mês – Novembro de 2026" não achado até 18/12.
+- Links: https://www.autodata.com.br/noticias/2026/12/10/producao-de-motocicletas-supera-2-milhoes-de-unidades-ate-novembro/142544/ · oficial a abrir: https://abraciclo.com.br/
+
+## 16/12/2026 · Fenabrave parcial de dezembro (até dia 15): CG 160 com 22.991; Mottu Sport cai pra 7º [confirmar]
+- car.blog.br (16/12, "Fonte: Fenabrave"): CG 160 22.991 · Pop 110i 13.577 · Biz 13.316 · NXR 160 Bros 10.862 · CB 300F 3.298 · Mottu Sport 110i em 7º, 3.054 (−4,8% na comparação com novembro que a página mostra; acumulado do ano 106.001). Página **não** dá total do mercado.
+- **O que muda pra nós:** dezembro anda forte nos 4 modelos do plano de revisão (CG, Pop, Biz, Bros); Mottu segue esfriando (4º mês seguido). Nada vai pra peça até a Fenabrave fechar dezembro (~05/01/2027).
+- Link: https://www.car.blog.br/2026/12/motos-mais-vendidas-dezembro-2026-dia-16.html
+
+## 08/12/2026 · Mottu vira unicórnio: US$ 125 mi liderados pela Uber; ~250 mil motos; plano de +110 mil em 2027 [confirmar]
+- NC News (08/12): rodada de "US$ 125 milhões liderada pela Uber", avaliação US$ 1,2 bi; frota de "cerca de 250 mil motocicletas no Brasil e no México"; acordo pra facilitar aluguel de moto por profissionais da Uber; meta de "superar a marca de 1 milhão de motos"; 2027: "adicionar 110 mil motocicletas".
+- **O que muda pra nós:** a Mottu (aluguel com manutenção inclusa) ganha dinheiro e canal (Uber) → o entregador que **aluga** não precisa de app de manutenção; o que tem **moto própria** precisa. Reforça o foco do MinhaMoto em "moto própria" e não em "entregador em geral". Abrir comunicado da Mottu/Uber antes de citar número.
+- Links: https://ncnews.com.br/2026/12/08/mottu-vira-unicornio-us-125-mi-uber-mira-1-milhao-motos/ · https://startups.com.br/negocios/rodada-de-investimento/mottu-vira-unicornio-com-rodada-de-us-125m-liderada-pela-uber/
+
+## 09/12/2026 · Copom mantém a Selic em 13,75% na última reunião de 2026 [OF]
+- Banco Central, reunião de "8 e 9 de dezembro de 2026": "O Copom decidiu manter a taxa Selic em 13,75% a.a." Próxima reunião só em 2027.
+- **O que muda pra nós (Corretores):** juro alto e parado = financiamento caro em janeiro; o corretor vai precisar **fechar com mais técnica** (objeção de parcela, simulação, FGTS). Ângulo do Mapa: "com juro em 13,75%, quem fecha é quem conduz a negociação" (dado oficial, sem prometer resultado).
+- Link: https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf
+
+## 09–11/12/2026 · Poupança tem retirada de R$ 10,9 bi em novembro; Abecip confirma outubro em R$ 15,1 bi [OF] (Abecip) · [OF*] (BC)
+- Abecip (informativo mensal, título): "Em outubro, os financiamentos imobiliários do SBPE somaram R$ 15,1 bilhões" → **resolve a divergência 15,1 x 14,8 do NOVIDADES de 09/12: vale R$ 15,1 bi.**
+- Portas (09/12, cita BC): "registrou retirada líquida de R$ 10,9 bilhões em novembro de 2026"; saldo "caiu para R$ 746,7 bilhões, o menor desde abril de 2024"; jan–out financiamentos "R$ 161,3 bilhões" (Registro de Imóveis, 11/12: "montante 27% maior" que jan–out/2025).
+- Abecip de **novembro**: não achei publicado até 18/12 (o de outubro saiu no fim de novembro).
+- **O que muda pra nós:** crédito do ano em recorde (+27%), mas a fonte (poupança) está secando → 2027 pode ter crédito SBPE mais apertado. Ângulo Corretores: "ano de crédito recorde; quem não fechou, perdeu comissão" (com fonte Abecip). Não prometer "crédito fácil em 2027".
+- Links: https://www.abecip.org.br/imprensa/informativos-mensais · https://portas.com.br/noticias/poupanca-imobiliaria-retirada-recorde-novembro-2026/ · https://www.registrodeimoveis.org.br/poupanca-imobiliaria-registra-pior-novembro-desde-1995
+
+## 07/12 e 15/12/2026 · Minha Casa Minha Vida chega a ~2,9 milhões de moradias contratadas; meta de 3 milhões até o fim de 2026 [OF] (07/12) · [confirmar] (15/12)
+- Agência Gov (07/12): "O Minha Casa, Minha Vida já se aproxima das 2,9 milhões de moradias contratadas em todo o Brasil." "A meta é chegar a 3 milhões de casas até o fim de 2026."
+- A Crítica (15/12, balanço do Ministério das Cidades): "2,9 milhões de moradias contratadas em 5.328 municípios"; Faixa 4 (renda acima de R$ 9,6 mil até R$ 13 mil) financia até R$ 600 mil a 10% ao ano, e o ministro diz que a faixa "não atingiu o desempenho esperado".
+- **O que muda pra nós:** MCMV é o motor do corretor de imóvel econômico (boa parte do nosso público). Ângulo: "o cliente MCMV existe aos milhões; o que trava é o fechamento" (com fonte Agência Gov). Faixa 4 fraca = cliente de classe média indeciso → conteúdo de objeção.
+- Links: https://agenciagov.ebc.com.br/noticias/202612/minha-casa-minha-vida-rural-preve-mais-2-080-moradias-em-oito-estados · https://acritica.net/cidades/minha-casa-minha-vida-chega-a-29-milhoes-de-moradias-contratadas-no-brasil/
+
+## 25/11/2026 (lido em 18/12) · "Cerca de 654 mil" corretores registrados no Brasil, segundo o Cofeci [confirmar]
+- Paraíba Business (25/11): "Com cerca de 654 mil profissionais registrados" (Cofeci); PB "15.137 profissionais ativos" (Creci-PB) e PE "14.815 corretores" (Creci-PE).
+- Fora da janela, mas **resolve o "650 mil [confirmar: só título]"** do NOVIDADES de 09/12: a página aberta diz ~654 mil e atribui ao Cofeci. Página do Cofeci com o número: não achei até 18/12.
+- ⚠️ Conflito: Diário de Pernambuco (nov/26) diz "mais de 156 mil registros ativos" em PE; o Creci-PE aqui diz 14.815 corretores. Provável diferença entre "registros" (inclui PJ/inativos/cancelados?) e "corretores ativos". Não usar número de PE.
+- **O que muda pra nós:** "mais de 650 mil corretores no Brasil" pode ir pra peça **com "segundo o Cofeci, citado pelo Paraíba Business"** até abrir o Cofeci. Tamanho de público confirma espaço pra escalar verba.
+- Link: https://paraibabusiness.com.br/corretores-de-imoveis-triplicam-na-paraiba-e-superam-pernambuco/
+
+## Não achei até 18/12/2026 (buscado nesta rodada)
+- **Licenciamento 2027 de SP e RJ:** portaria do Detran não achada (o RJ publicou o de 2026 em 15/12/2025; ficar de olho até o fim do mês).
+- **IPVA 2027 SP:** nada novo além do Decreto 70.960/2026 (11 a 22/01, 3% em janeiro; NOVIDADES de 09/11). Lembrete: a isenção de moto até 180 cc (Lei 18.386/2025) exige moto "em situação regular" em 01/01/2027 (Gazeta SP, 04/11, cita a lei) → pauta "regularize antes de 1º de janeiro" **só com a Sefaz-SP/Detran-SP aberta**.
+- **Regulação dos entregadores (PLP 152/2025):** nenhuma votação ou norma nova datada entre 08 e 18/12 nas fontes lidas (as notícias achadas eram de 2025 e abril/2026).
+- **iFood/99 entregas:** nada novo datado na janela nas buscas.
+- **Concorrentes de app de manutenção (Drivvo, MotorManage):** nada datado na janela. Drivvo na App Store (cópia lida em 30/11): versão 14.3 com "scanner" de abastecimento e CarPlay, nota 4,9, ~8,6 mil avaliações, planos de R$ 1,90 a R$ 49,90 (https://apps.apple.com/BR/app/id1206041425). Concorrente segue barato e focado em carro/abastecimento.
+- **Abecip novembro/2026** e **Fenabrave dezembro fechado**: ainda não saíram.
+- **Senatran frota nova:** último dado lido = 38,4 milhões de motos em junho/2026 (AutoData 27/07, Senatran via Abraciclo); nada novo na janela.
 
 > **Rodada de 09/12/2026 (professor-chefe).** Nesta rodada a leitura de páginas estava indisponível (só busca). Por isso: o que veio do radar de 08/12 e das entregas de 07/12 foi lido pelo Sun Tzu nas páginas (link dele); o resto só tem o **título da página na busca** e vai marcado **[confirmar: só título]**. Não usar em peça sem abrir a fonte.
 

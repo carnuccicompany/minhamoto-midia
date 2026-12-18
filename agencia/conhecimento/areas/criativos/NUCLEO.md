@@ -1,46 +1,46 @@
 # Criativos · NÚCLEO (ler em TODA tarefa)
 
-Para: Walt Disney, Phileas Fogg, Estúdio Audiovisual e agentes de conteúdo. Reescrito em 11/12/2026 pelo professor-chefe. A régua do Léo é `agencia/DESIGN-MINHAMOTO.md` e `agencia/DESIGN-CORRETORES.md` (valem acima disto). Antes de produzir: `grep -ril "<tema>" agencia/conhecimento/areas/criativos/` e o catálogo `carnucci-dados/criativos/CATALOGO.md`. Protocolo (02/12): "isso aproxima a gente do lucro diário?"
+Para: Walt Disney, Phileas Fogg, Estúdio Audiovisual e agentes de conteúdo. Reescrito em 18/12/2026 pelo professor-chefe. A régua do Léo é `agencia/DESIGN-MINHAMOTO.md` e `agencia/DESIGN-CORRETORES.md` (valem acima disto). Antes de produzir: `grep -ril "<tema>" agencia/conhecimento/areas/criativos/`, `estudio/ERROS-QUE-NAO-SE-REPETEM.md` e o catálogo privado. Protocolo: "isso aproxima a gente do lucro diário?"
 
 ## 1. Correções do Léo (nunca repetir)
-- **Corretores pagam o Protocolo:** ABO 1-2-1, um criativo por campanha (07/12). Ranking pela **UTMify**, nunca pela compra da Meta. Código (K<n> Léo, C<n> Davi) e ficha no catálogo antes de sugerir o que subir.
-- **Motor (30/11):** criar → ler cada parte (G, B, C) → variar vencedores e abrir família nova → escalar; nome por partes. Nas 2 primeiras semanas, todo criativo passa pelo OK do Léo.
-- **Corretores:** "R$27,90" + order bumps, preço só onde liberado; nada de "De R$…", "só hoje" ou contador. Voz e rosto só da Ana Paula (takes reais), nunca IA; 15–30 s; "Clique em Saiba Mais"; ganho equilibrado com perda. Nunca corte no meio da fala.
-- **Estatística proibida:** número só com fonte que prova a frase (C02 reprovado, 01/12).
-- **MinhaMoto (09/12):** "7 dias grátis" **liberado** em criativo de venda; CTA "7 dias grátis" + "Depois, apenas R$ 19,90", **nunca "por mês"**; carrossel orgânico sem preço; asset da App Store sem preço; nunca "vitalício". ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
-- **MinhaMoto, régua de 08–10/12:** testar ESTILOS, um por criativo (animação de verdade); pausa 3-2-1 depois de pergunta; nada abstrato "esperando" na tela; "rodando na sorte", nunca "no chute"; mostrar o que precisa ser feito E o que já foi feito; aprovado vira família F<n>-<v>.
-- **Telas e material só do repo (10/12):** `agencia/designer/assets/telas-app/` (v1.0.2); nunca versão paralela. Faltou tela: mesmo gerador, moto e data, e sobe pro repo; sem isso, bloqueia.
-- **Visual MinhaMoto:** azuis oficiais + limão `#C9F03D`; Poppins 700/800; nunca tudo maiúsculo; um mockup, status bar perfeita. "Você", tom premium, nunca depoimento inventado. Erro que chega no Léo é falha do revisor.
+- **Corretores pagam o Protocolo:** ABO 1-2-1, ranking pela **UTMify**. Voz e rosto só da Ana Paula (takes reais), 15–30 s, "Clique em Saiba Mais", sem renda, sem "De R$…"/"só hoje"/contador; preço só onde liberado.
+- **Oferta do MinhaMoto vai de 7 pra 3 dias na 1.0.9 (Davi, 17/12).** Hoje vale "7 dias grátis" + "Depois, apenas R$ 19,90" (nunca "por mês", nunca "vitalício"). Prazo novo não vai pra peça sem OK do Léo; inventário do que re-renderiza no dia da loja (D-20261217-cria-4).
+- **Mascote (16–18/12):** personagem de animação de verdade; fala nova = vídeo de IA com a voz oficial a partir de `estudio/quadros/mascote/referencia-ia-limpa.png` (~~motor `barato/`~~ reprovado 18/12); **capacete sem logo MM, bochecha sem covinha** (18/12); brincalhão, brother, fala pra todo mundo (nada de termo de mecânico).
+- **Papo de Garagem 01 v4 = modelo da série (17/12):** episódio novo muda tema, roteiro, cenas e telas; montagem, legenda Placa, celular grande com tela real, câmera, trilha e cartão final iguais.
+- **Roteiros de janeiro (17/12):** objetivo de todos os quadros é **viralizar**. Quiz variado e **sem marca**; Raiz com gíria e ponte de valor; Ronco: só achar motos de ronco diferente.
+- **Telas e material só do repo (10/12):** `agencia/designer/assets/telas-app/`; nunca versão paralela. **Status de peça só em FAMILIAS.md** (5 estilos aprovados, F1-1 a F5-1).
+- **Estatística proibida** sem fonte que prova a frase. Visual: azuis oficiais + limão `#C9F03D`, Poppins 700/800, nunca tudo maiúsculo. Mapa de conteúdo atualizado na hora (15/12).
 
 ## 2. As regras que mais mexem em venda
-1. **Conceito = nível de consciência × persona × ângulo** (aula 11/12). Iteração muda a execução do mesmo trio; diversificação muda um eixo E a abertura visual (a Meta agrupa o que é parecido). Ficha leva nível, persona e ângulo.
-2. **A abertura segue o nível:** 1 história/quiz · 2 dor nas palavras do cliente · 3 mecanismo (mapa visual × curso longo) · 4 prova (o material, a tela) · 5 oferta seca. Um nível por peça. Corretor = mercado sofisticado: fura com mecanismo e identificação (a Ana Paula), nunca promessa maior.
-3. **Vencedor que vende não se mexe:** volta pelo mesmo post/campanha (religar > ressubir, 07–10/12); mudar de campanha = publicação existente. Cópia não herda veredito.
-4. **Fadiga se lê por vídeo contra ele mesmo, em 7 dias** (custo ~2× o próprio passado, ou CTR caindo com CPM subindo). Frequência sozinha não decide.
-5. **Refresh em escada, uma parte por vez:** ganchos novos → formato → família nova (nível ou persona nova + cenário novo) a cada ~2 semanas. Gravar a reposição enquanto o vencedor vende.
-6. **Teste justo:** novato sem gasto não foi testado; 3 dias sem mexer; corte em 2× o ticket sem venda; 2–4 vendas = pista (046 de 5+ espera o Léo). Nível 1–2 lido também por gancho e retenção.
-7. **Cadência:** lote de 3–5 peças/semana; pelo menos 1 num nível ou persona que não está no ar.
+1. **Conceito = nível × persona × ângulo** (aula 11/12). Iteração muda a execução; diversificação muda um eixo E a abertura visual.
+2. **A abertura segue o nível:** 1 história/quiz · 2 dor · 3 mecanismo · 4 prova · 5 oferta seca.
+3. **Vencedor que vende não se mexe:** religar > ressubir; mudar de campanha = publicação existente. Cópia não herda veredito.
+4. **Fadiga por vídeo contra ele mesmo, 7 dias**; refresh em escada (ganchos → formato → família nova).
+5. **Teste justo:** novato sem gasto não foi testado; 3 dias sem mexer; 2–4 vendas = pista.
+6. **Orgânico em série (aula 18/12):** cada roteiro diz numa linha **pra quem a pessoa vai mandar o vídeo** (envio por alcance é o sinal que mais leva a quem não segue); gancho visual + falado no 1º segundo; isca = pergunta aberta do episódio (proibido "curte se", "marca 3 amigos", "comenta EU QUERO": engagement bait); quadro julgado contra a própria mediana depois de 6 episódios, uma mudança por vez; link de campanha por quadro (App Store `ct=`, Play UTM) criado pelo Léo/Davi.
+7. **Originalidade e IA:** reação/repost de terceiros não domina a grade (perfil inteiro perde recomendação); rótulo de IA do mascote é decisão do Léo antes do 1º episódio.
 8. **Gancho em 3 s**, texto no 1º frame, legenda queimada; 9:16 na zona segura + 4:5.
-9. **Promessa = o que o produto entrega:** sem renda; "Garantia de 30 dias" sem "reembolso"; gancho = headline da 1ª tela = preço da página.
-10. **Roteiro entregue completo:** fala inteira, tempos por bloco, duração total. Check de terceiro registrado quando pedido.
+9. **Promessa = o que o produto entrega**; gancho = headline da 1ª tela = preço da página.
+10. **Roteiro completo:** fala inteira, tempos por bloco, duração; frase de origem citada (arquivo:linha).
 
-## 3. Novidades que mudam a forma de trabalhar (NOVIDADES.md)
-- 07–11/12: nenhuma mudança oficial de formato/ferramenta de criativo (Meta, TikTok, YouTube). Instagram lançou "ReelTalk" (algoritmo explicado pelo próprio Instagram) e o Muse for Small Business cresce (Austrália, UE): IA da Meta só com OK do Léo.
-- 02/12 [confirmar]: Instagram tira das recomendações IA realista sem rótulo → IA só em B-roll genérico e rotulada.
-- 03/12 [confirmar]: UE contra a Meta por anúncio-golpe → revisão mais dura; régua de promessa firme.
-- 06/10 e ~16/11: vídeo na busca do Instagram e fim da escolha de posicionamento → 9:16 e 4:5 sempre. 19/10: idade/gênero por criativo → famílias por persona.
+## 3. Novidades que mudam o trabalho (NOVIDADES.md)
+- 16/12 [OF]: **Muse Video 2 / Image 2** (Meta): clipes de até 30 s com áudio, vão alimentar Advantage+ creative e Ads Creative Studio, com marca d'água invisível de IA. IA da Meta só com OK do Léo.
+- 02/12 (esclarecido 18/12): IA **realista** sem rótulo sai das recomendações; cartoon estilizado (nosso mascote) não exige rótulo, mas o arquivo carrega sinal de IA → decisão do Léo.
+- 10–18/12: nenhuma mudança oficial no algoritmo do Reels, TikTok ou Shorts.
+- 03/12 e 14–16/12 [confirmar]: pressão na Meta por anúncio-golpe (UE, EUA, França) → régua de promessa firme.
 
-## 4. Lições recentes da casa (LICOES.md)
-- 10/12: ficha de estilo antes de subir (cria-2 aceita) fecha a reincidência de 30/11 e 03/12.
-- 10/12: roteiro sem tempos e sem fala voltou (mkt-3).
-- 09–10/12: briefing com "por mês" divergia do DESIGN; telas regeradas fora do repo.
-- 08/12: AP-LC8, na lista de "deixar desligada", foi a melhor do dia: leitura de 7 dias manda.
-- 06/12: cópia de vencedor foi mal; novato sem gasto não é perdedor.
+## 4. Lições recentes (LICOES.md)
+- 18/12: motor barato reprovado; capacete e bochecha corrigidos.
+- 14–17/12: estilos aprovados contados errado 2 vezes → FAMILIAS.md na hora.
+- 14–17/12: ganchos e roteiros do lote G aceitos de primeira com frase de origem citada.
+- 16/12: Papo de Garagem: ERROS nº 35–40 (borrão, palavra sozinha, fala inventada, objeto inventado, termo de mecânico, boca atrasada).
+- 10/12: roteiro sem tempos e sem fala voltou.
 
 ## 5. Índice da biblioteca
 - `FUNDAMENTOS.md` §1 gancho, corpo, CTA · §2 ângulos · §3 formatos · §4 orgânico · §5 copy · §6 qualidade · §7 publicação · §8 rotina.
-- `aulas/2026-11-25-retencao-de-video-hook-e-hold-rate.md` · métricas e iteração de gancho.
+- `aulas/2026-11-25-retencao-de-video-hook-e-hold-rate.md` · métricas e gancho.
 - `aulas/2026-12-02-criativo-modular-direcao-de-gravacao-da-expert.md` · blocos G/B/C.
-- `aulas/2026-12-07-fadiga-e-refresh-de-criativo-vencedor.md` · fadiga, publicação existente, teste justo.
-- `aulas/2026-12-11-niveis-de-consciencia-e-mapa-de-angulos.md` · Schwartz, mapa nível × persona × ângulo, buracos dos Corretores.
-- `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: DESIGN-*, `estudio/ESTUDIO.md`, `corretores-aprendizados.md`, `carnucci-dados/desempenho/`.
+- `aulas/2026-12-07-fadiga-e-refresh-de-criativo-vencedor.md` · fadiga, publicação existente.
+- `aulas/2026-12-11-niveis-de-consciencia-e-mapa-de-angulos.md` · Schwartz, mapa de ângulos.
+- `aulas/2026-12-18-serie-organica-de-video-curto.md` · quadro, envios, isca sem bait, IA/originalidade, leitura por quadro.
+- `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: DESIGN-*, `estudio/ESTUDIO.md`, `estudio/quadros/`, `carnucci-dados/desempenho/`.

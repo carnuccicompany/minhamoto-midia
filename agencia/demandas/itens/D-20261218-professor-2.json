@@ -1,0 +1,25 @@
+{
+ "id": "D-20261218-professor-2",
+ "de": "professor",
+ "para": "trafego",
+ "copia": [
+  "dados"
+ ],
+ "titulo": "Pacote dos Corretores: 3 linhas novas no checklist (público 'Compradores Mapa' excluído só em conjunto novo, WhatsApp Status fora, fatura de janeiro com CBS) sem mexer no que está no ar",
+ "por_que": "Aula 18/12 (trafego/aulas/2026-12-18-remarketing-e-exclusoes-low-ticket.md): mostrar o anúncio de front a quem já comprou o Mapa é verba jogada fora; a exclusão de clientes é recomendação oficial da Meta (06/10). Em 14/12 a Meta pôs Partnership Ads no WhatsApp Status [OF], e nosso conjunto novo já exige Status fora. A CBS de 2027 (10,5%, Senado 09/12 [confirmar]) pode mudar a linha de tributos da fatura da Meta em janeiro e o CPA de equilíbrio que decide corte e escala (regra (vendas+2)).",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261218-professor-2.md com: (1) as 3 linhas prontas pro checklist do pacote (texto exato), dizendo que a exclusão vale só pra conjunto NOVO e que a ABO 1-2-1 no ar não muda sem OK do Léo; (2) como montar o público (pixel de compra 180 dias + lista da Kavoo semanal) sem colar dado de cliente no repositório; (3) a data e o dono da conferência da 1ª fatura de janeiro (com dados em cópia) e onde o CPA de equilíbrio novo fica (só no privado). Sem R$; nada criado na conta.",
+ "prioridade": "P2",
+ "prazo": "2026-12-21T07:30:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-18T07:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-18T07:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 18/12)"
+  }
+ ]
+}

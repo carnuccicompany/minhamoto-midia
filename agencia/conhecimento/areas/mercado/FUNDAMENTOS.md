@@ -44,3 +44,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 |---|---|---|
 | 30/11/2026 | `aulas/2026-11-30-jtbd-do-motoqueiro-com-avaliacoes.md` | Jobs to be Done: 4 forças, entrevista de troca, mineração de avaliações com etiquetas, histórias de trabalho do motoqueiro |
 | 09/12/2026 | `aulas/2026-12-09-inteligencia-de-concorrencia-infoproduto-corretor.md` | Inteligência de concorrência pra infoproduto low ticket de corretor: Biblioteca de Anúncios (sinais de vencedor), ficha de oferta, mapa de ângulos, tamanho e perfil do público |
+| 18/12/2026 | `aulas/2026-12-18-calendario-de-demanda-e-sazonalidade.md` | Calendário de demanda e sazonalidade: IPVA/licenciamento por estado, 13º, chuva, Fenabrave mês a mês, crédito imobiliário (Abecip: vale jan–fev, pico em março), calendário de pautas e verba de jan–mar/2027 |

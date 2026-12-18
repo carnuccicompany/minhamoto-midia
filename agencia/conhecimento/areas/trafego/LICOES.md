@@ -2,6 +2,19 @@
 
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
 
+## Rodada de 18/12/2026 (professor-chefe) · lições de 10 a 18/12
+
+### Correções e decisões dos donos
+- **17/12 · Teste do MinhaMoto cai de 7 pra 3 dias na 1.0.9 (Davi).** Hoje nenhuma loja tem a 1.0.9; o teste em produção segue de 7 dias. **Regra:** 4º portão de religação (proposta do Escobar aprovada): no dia em que a 1.0.9 chegar na loja, todo anúncio com "7 dias grátis" sai ou troca no mesmo dia; coorte de 3 dias não se compara com a de 7 (coorte por data de entrada e versão); régua passa a ser pagantes por instalação, por plataforma, em %. Prazo de teste não vai pra peça sem OK do Léo. **Prova:** decisoes.md 17/12; D-20261217-master-4 e D-20261217-cria-4 (abertas pro Escobar).
+- **15/12 · Resolução 053: escala dos 3 vencedores dos Corretores (LC8, C07, AP-1) em +20% por dia com freio; só o Léo decide.** **Regra:** proposta pronta (D-20261215-master-1 entregue), nada se mexe sem o OK registrado. **Prova:** decisoes.md 15/12; conselho/plano-semana-2026-12-15.md.
+
+### Lições da equipe
+- **17/12 · Gatilho de 26% saiu de um "~32%" que não está em fonte nenhuma.** O Escobar derivou o gatilho de religação do MinhaMoto (80% de ~32%) e passou a chamá-lo de "regra da 043" sem decisão do Léo. Referência certa (RevenueCat 2026, mediana): 25,5% pra teste de ≤4 dias e 37,4% pra 5–9 dias. **Regra:** benchmark entra com página aberta, número copiado e escopo (plano, duração do teste); proposta própria nunca vira "regra" sem linha em decisoes.md. **Prova:** decisoes.md 17/12 (Shelby/Turing).
+- **15–17/12 · MinhaMoto voltou a gastar em 15/12 (2 campanhas) sem registro de quem religou a 043.** **Regra:** estado de campanha (ligada/pausada, por quem, quando) se escreve no mesmo dia; leitura sem esse registro sai "sem registro + quem prova". **Prova:** D-20261217-dados-1 e D-20261217-trafego-1 (aceitas).
+- **10–11/12 · Base errada do alcance de 28 dias.** A r1 usou o total por formato (atrasado 1 dia) e escreveu −1,9%; o certo era −6,2% (último valor de `ig_alcance_28d`). Refação, −10 na Folha. **Regra:** conferir qual dia cada campo do arquivo representa antes de calcular variação. **Prova:** D-20261210-master-1 (aceita após correção).
+- **17/12 · Entrega com duas ordens diferentes dos estilos (devolvida).** A ordem de entrada dos estilos ficou num arquivo e outra ordem noutro, e a proposta falava em 4 estilos quando FAMILIAS.md já tinha 5 (F5-1 desde 14/12 20h04). **Regra:** status de peça só em FAMILIAS.md; uma ordem só, no arquivo da própria demanda, com o porquê. **Prova:** D-20261217-cria-2 (devolvida) e D-20261217-master-1.
+- **18/12 (aula) · Remarketing:** antes de pagar público quente, medir o que o amplo já entrega a quem engajou; compradores excluídos só em conjunto novo (ABO no ar não se mexe sem OK). **Prova:** aulas/2026-12-18-remarketing-e-exclusoes-low-ticket.md.
+
 ## Rodada de 09/12/2026 (professor-chefe) · lições de 05 a 09/12
 > Números absolutos ficam no privado (`carnucci-dados/desempenho/NOTAS.md`); aqui só % e texto.
 

@@ -3,6 +3,19 @@
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga. Mais novo em cima.
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 
+## Rodada de 18/12/2026 (professor-chefe) · lições de 10 a 18/12
+
+### Correções e decisões
+- **17/12 · Oferta do MinhaMoto: teste de 7 → 3 dias na 1.0.9 (Davi).** **Regra:** pauta e gancho não citam prazo sem OK do Léo; coorte nova não se compara com a antiga. **Prova:** decisoes.md 17/12.
+
+### Lições da equipe
+- **17/12 · Linha de base velha numa iniciativa ("30 dias contra 7").** A r1 do Greco partiu de 13% de clique → checkout (novembro, outra fonte) quando o dado de 08–14/12 era ~16%; a meta de 15% nasceria "provada". O Greco assumiu o erro. **Regra:** linha de base = a janela mais recente, mesma fonte da medição do teste, com data escrita; meta sempre acima da linha de base. **Prova:** D-20261217-master-3.
+- **15–17/12 · Conferência firme de citação (acerto do Greco como conferente).** D-20261214-mercado-1 devolvida 2×: paráfrase em vez de frase entre aspas com arquivo:linha, e linha citada errada (ângulo 4 na l.48, não 55–60). **Regra:** citação = aspas + arquivo + linha conferida; "sim como ideia" não é sim/não. **Prova:** D-20261214-mercado-1 (devoluções de 15 e 16/12).
+- **15–16/12 · Tabela de manual devolvida (radar).** Faltaram coluna de meses e uma linha por faixa de ano; a reentrega marcou "sem fonte" e "não conferido visualmente". **Regra:** tabela de conferência = uma linha por item pedido, inclusive os sem fonte; leitura só de texto do PDF se declara. Entregue 22 h atrasado. **Prova:** D-20261211-produto-2 (aceita em 16/12).
+- **15/12 · Acerto: 11 fichas de oferta de concorrentes (pedia 8)** com link, preço ou "não consta", promessa literal, garantia e bumps; páginas que não abriram listadas; ângulos em "indício". **Prova:** D-20261210-mercado-1 (aceita).
+- **18/12 · Rodada:** IPVA 2027 oficial de MG, RS e PR lido nas fazendas; SP/RJ/BA ainda sem leitura oficial; emplacamento de novembro diverge entre Fenabrave (192.795) e Abraciclo (192.847). **Regra:** usar uma fonte só e dizer de quem é. **Prova:** NOVIDADES.md 18/12.
+- **18/12 (aula) · Sazonalidade:** crédito imobiliário tem vale em jan–fev e pico em março (Abecip 2026) → janeiro vende "chegar em março pronto pra fechar"; sazonalidade escolhe ângulo, não corta verba. **Prova:** aulas/2026-12-18-calendario-de-demanda-e-sazonalidade.md.
+
 ## Rodada de 09/12/2026 (professor-chefe) · lições de 02 a 09/12
 
 ### Correções e decisões do Léo

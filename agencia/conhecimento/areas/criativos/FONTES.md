@@ -42,3 +42,10 @@
 - Copy clássico, níveis de consciência e sofisticação (Schwartz, *Breakthrough Advertising*, 1966); resumos: https://www.copyblogger.com/stages-of-awareness · https://personalmba.com/levels-of-awareness/
 - Motion, níveis de consciência aplicados a anúncio (pista de especialista): https://motionapp.com/blog/five-customer-awareness-stages-advertising
 - Obs. (11/12): neste ambiente nenhum leitor de página funcionou; rodada feita só com títulos de busca. Na próxima, abrir primeiro os oficiais de 12/2026 acima.
+
+
+## Acrescentadas em 18/12/2026 (professor-chefe)
+- **Meta, lista de notícias paginada** (dá a data de cada post e pega o que a categoria não mostra): https://about.fb.com/News/page/13 (a página "13" estava mostrando 03/2026 a 16/12/2026; o número muda com o tempo).
+- **Releasebot, notas de versão do TikTok** (agregador com link pro newsroom oficial e data): https://releasebot.io/updates/tiktok
+- **Meta Transparency, "Engagement bait"** (definição oficial; diz "no Facebook"): https://transparency.meta.com/en-gb/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/
+- Pista útil (especialista, atualizado em 07/12/2026): rótulo de IA em TikTok, Meta e YouTube, pago e orgânico, com links oficiais: https://billo.app/blog/ai-labeling/

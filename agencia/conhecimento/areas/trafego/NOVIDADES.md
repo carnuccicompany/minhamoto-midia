@@ -1,6 +1,60 @@
 # Tráfego: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 09/12/2026. Pesquisado em 24/11, 25/11, 30/11, 04/12 e 09/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+Janela coberta: 26/08/2026 a 18/12/2026. Pesquisado em 24/11, 25/11, 30/11, 04/12, 09/12/2026 e 18/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+
+## Rodada de 18/12/2026 (professor-chefe) · 10/12 a 18/12
+> Cobre também 05/12 a 09/12, porque a rodada de 09/12 não confirmou nada. **Leitura desta rodada:** abri a Meta Brasil (about.fb.com/br), a documentação de developers.facebook.com/documentation (cópias guardadas) e o newsroom da AppsFlyer. **Não abriram aqui** (pedido de permissão sem resposta / proxy bloqueia): facebook.com/business (news e Central de Ajuda), developers.facebook.com (changelog v27 e mudanças fora de ciclo 2026), engineering.fb.com, a página de preços do WhatsApp, o changelog da RevenueCat, JXT (pista de 09/12) e AdAdvisor (pista de 09/12). Por isso quase tudo de produto da Meta fica [OF*] ou [confirmar].
+> **TikTok:** nenhuma novidade oficial de 05/12 a 18/12 nas fontes lidas. O preview do 4º tri (https://ads.tiktok.com/business/en-US/blog/tiktok-product-preview-4q26) segue sendo a página de produto mais nova.
+> **Conclusão honesta:** nada desta janela muda regra de campanha dos Corretores. Duas coisas pedem atenção: o imposto do anúncio em janeiro de 2027 (decisão/conferência dos donos) e o WhatsApp Status entrando como lugar de Partnership Ads (checklist de posicionamento).
+
+### 14/12/2026 · Meta Brasil: "Tendências de marketing digital para 2027" (Partnership Ads no WhatsApp Status, Business Agent, campanha por prompt em teste) [OF]
+- Texto oficial da Meta Brasil. Diz que os Partnership Ads chegam ao **Status do WhatsApp**; que o Meta Business Agent atende 24/7 com a voz da marca; que campanhas criadas por prompt (com tarefas agendadas e alertas) estão **em teste**; que o servidor MCP de anúncios entrega o trabalho como rascunho para aprovação. Cita "Ads Super Burst" (janela concentrada de 3 a 24 horas) e Live Video Ads (11 estudos no Brasil, mediana de +19% em compras incrementais; dado da própria Meta).
+- **O que muda pra nós:** a regra do NÚCLEO "posicionamento manual sem WhatsApp Status" fica mais importante: conferir no rascunho de todo conjunto novo dos Corretores e do MinhaMoto se o Status não voltou marcado. "Super Burst" é ferramenta de pico de evento; não combina com "sem urgência falsa" e não entra em proposta sem pedido do Léo.
+- Fonte: https://about.fb.com/br/news/2026/12/tendencias-de-marketing-digital-para-negocios-no-brasil-em-2027/
+
+### 09/12/2026 · Senado fixa a CBS de 2027 em 10,5%; Google repassa CBS + 2,9% a partir de 01/01/2027 [confirmar]
+- O Senado aprovou (09/12) a alíquota de referência da CBS para 2027 em 10,5% (o TCU tinha calculado 11,3%). Em 2027 a CBS substitui o PIS/Cofins. O Google avisou que, a partir de 01/01/2027, cobra um "ajuste local" de 2,9% e repassa a CBS (imprensa fala em até ~14,5% a mais no pós-pago; pré-pago: sobra menos verba por depósito). **Da Meta não achei comunicado novo para 2027**: hoje ela repassa PIS/Cofins (9,25%) + ISS (2,9%) desde jan/2026 (comunicado de 2025 já no FONTES).
+- **O que muda pra nós:** risco de o mesmo orçamento comprar menos mídia em janeiro se a Meta trocar PIS/Cofins por CBS com alíquota maior. Conferir a **primeira fatura/recibo de janeiro da conta da Ana Paula** (linha de tributos) e recalcular o CPA de equilíbrio com o custo real (a conta é privada, em `carnucci-dados`). Quem tem crédito tributário é questão de contador: decisão dos donos.
+- Fontes: Senado (via imprensa especializada, 09/12/2026) https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/senado-aprova-aliquota-e-cbs-sera-de-105-em-2027/ · Google 2027 (FolhaPress, 07/12/2026) https://abcdoabc.com.br/google-reajusta-preco-anuncios-14-em-2027/ · contexto Meta 2026: https://canaltech.com.br/apps/anunciar-no-instagram-e-facebook-ficara-mais-caro-no-brasil-entenda/ · oficial a conferir: https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria/
+
+### 08/12/2026 · AppsFlyer: gasto com retargeting de app sobe 51% (US$40,3 bi) e o custo por instalação sobe 26% [OF]
+- Relatório anual de tendências (67 bi de instalações pagas, 45 mil apps, jan–out 2025 x 2026; parte de 2026 projetada): aquisição US$102 bi (+20%), retargeting US$40,3 bi (+51%; iOS +98%), CPI médio de US$1,12 para US$1,41 (+26%). Apps de software com aquisição +43%.
+- **O que muda pra nós:** confirma a tendência (aula de hoje): mercado gasta mais pra "trazer de volta" porque instalar ficou mais caro. Pro MinhaMoto (pausado/no mínimo pelo caixa) nada muda hoje; quando voltar, o retargeting de quem instalou e não iniciou o teste é campanha de app com evento vindo de um remetente só (aula de 30/11), com OK do Léo.
+- Fonte: https://www.appsflyer.com/company/newsroom/pr/app-ad-spend-chatgpt/
+
+### 10/12/2026 · Meta: Muse for Small Business ganha 7 integrações (Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, Zendesk) [OF*]
+- Expansão do agente de IA da Meta para pequenas empresas; disponibilidade varia por mercado e conta. Não é recurso de anúncio.
+- **O que muda pra nós:** nada operacional. Não ligar integração na BM da Ana Paula sem OK (é acesso de terceiro a dado da conta).
+- Fontes: oficial (não abriu aqui) https://www.facebook.com/business/news/more-ways-to-grow-your-small-business-with-muse · resumo (16/12/2026) https://margabagus.com/meta-ads-december-2026-update/
+
+### 04/12/2026 (registro tardio) · Meta Engineering: "Long Memory Search" usa histórico longo de interações no ranqueamento de anúncios [OF*]
+- Artigo de engenharia: arquitetura que busca interações antigas relevantes do usuário para ranquear anúncios; em produção desde 2025. Não é configuração que o anunciante liga.
+- **O que muda pra nós:** reforça a aula de hoje: o leilão já usa o histórico de quem viu, clicou e iniciou checkout. Conjunto separado de remarketing tem menos a acrescentar do que antes.
+- Fontes: oficial (não abriu aqui) https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/ · resumo https://margabagus.com/meta-ads-december-2026-update/
+
+### 16/12/2026 · TikTok testa "Promi", assistente de IA no Promote (perguntas, desempenho, orçamento, motivo de reprovação) [confirmar]
+- Visto por pesquisador de app; a TikTok não publicou anúncio. Mercados não informados.
+- **O que muda pra nós:** nada (não anunciamos no TikTok agora). Se aparecer, sugestão de orçamento da IA é pista, nunca decisão.
+- Fonte: MediaPost (16/12/2026) https://www.mediapost.com/publications/article/420150/tiktok-releases-campaign-assistant-for-advertisers.html
+
+### 15/12/2026 · UE aprova regras de pagamentos (PSR/PSD3): plataforma que não derruba golpe avisado reembolsa o banco; anunciante financeiro verificado antes de rodar [confirmar]
+- Parlamento Europeu aprovou. Maior parte vale 21 meses depois da publicação (PPC Land estima out/2028–jan/2029). No mesmo dia, a França multou a Meta em €275 mi (ferramenta de checagem de anúncios).
+- **O que muda pra nós:** nada no Brasil. Tendência que se soma à de 03/12: revisão de anúncio e verificação de anunciante cada vez mais duras. Check de promessa dos Corretores segue obrigatório (sem "ganho garantido", sem estatística sem prova).
+- Fonte: PPC Land (16/12/2026) https://ppc.land/france-fines-meta-eur275m-over-an-ad-checker-as-eu-makes-platforms-repay-scams/
+
+### 09/12/2026 · Tribunal Geral da UE: Meta só pode usar dado de Facebook/Instagram para anúncio comportamental com consentimento (EEE) [confirmar]
+- Recurso da Meta contra a decisão urgente do EDPB (2023) negado. Cabe recurso só em questão de direito.
+- **O que muda pra nós:** nada (vale para o EEE). Fica de contexto: a pressão por privacidade é a razão de públicos de site estarem menos completos (ver aula de hoje, exclusões com furos).
+- Fonte: PPC Land (10/12/2026) https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/
+
+### Calendário a vigiar (sem página oficial aberta) [confirmar]
+- 01/01/2027: tabelas de preço do WhatsApp mudam; 30/06/2027: cobrança do WhatsApp no Brasil passa para reais (BRL). Pesa em qualquer recuperação por WhatsApp (hoje cancelada pelo Léo, 09/12).
+- ~02/02/2027: padrões da v27 (inclusive "outros dispositivos") chegam a todas as versões da API (já no NÚCLEO).
+- 11/12/2026: carrossel de coleção rodando em Reels (uma agência só; pista fraca).
+- Fonte: AdMakeAI (07/12/2026) https://admakeai.com/blog/meta-ads-updates-december-2026
+
+### Pistas de 09/12, situação
+- AdMakeAI dezembro: aberta (acima). JXT 01–07/12 e AdAdvisor: não abriram (permissão). Adsuploader: não reaberta. Projeção de vídeo 72% até 2031: só contexto, sem ação.
 
 ## Rodada de 09/12/2026 (professor-chefe) · 05/12 a 09/12
 > Nesta rodada o ambiente só tinha a busca na web (título e link), sem leitura das páginas: nenhuma página oficial nem de imprensa foi aberta. **Nenhum item novo virou regra.** Abaixo, só o que os títulos confirmam e as pistas pra próxima rodada abrir.

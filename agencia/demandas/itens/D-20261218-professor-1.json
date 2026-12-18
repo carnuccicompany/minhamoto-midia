@@ -1,0 +1,26 @@
+{
+ "id": "D-20261218-professor-1",
+ "de": "professor",
+ "para": "cria",
+ "copia": [
+  "master",
+  "mkt"
+ ],
+ "titulo": "Mascote e quadros: tirar 'marque o amigo' das legendas (engagement bait) e levar ao Léo 1 sim/não sobre ligar o rótulo de IA em todo episódio do mascote",
+ "por_que": "O objetivo dos quadros é viralizar (decisoes.md 17/12) e o alcance de quem não segue vem de envio e recomendação. A Meta define 'marque um amigo'/'comente X' como engagement bait e reduz a distribuição (https://transparency.meta.com/en-gb/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/); estudio/quadros/mascote/piloto/legendas.md l.9 e l.16 têm 'Marque aquele amigo' e 'marque o amigo que nunca lembra'. O mascote é vídeo de IA: IA realista sem rótulo sai das recomendações no Instagram (02/12) e pode levar o perfil inteiro; cartoon estilizado não exige rótulo, mas o arquivo sai do gerador com sinal de IA (aula criativos/aulas/2026-12-18-serie-organica-de-video-curto.md e NOVIDADES 18/12). Decidir antes do 1º episódio evita perder o perfil que vende no orgânico.",
+ "pronto_quando": "(1) legendas.md do piloto e os ROTEIROS-JANEIRO.md dos 4 quadros sem 'marque/marca o amigo', 'curte se', 'compartilha' ou 'comenta EU QUERO': cada isca vira pergunta aberta do próprio episódio, com arquivo:linha de cada troca num arquivo agencia/demandas/entregas/D-20261218-professor-1.md; (2) no mesmo arquivo, a pergunta sim/não pro Léo: 'Ligamos o rótulo de conteúdo de IA do Instagram e do TikTok em todo episódio do mascote?', com 2 linhas de prós e contras e a fonte; status 'bloqueada' pro líder só na parte (2). Nada vai ao ar; nada de R$.",
+ "prioridade": "P1",
+ "prazo": "2026-12-19T07:30:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-18T07:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-18T07:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 18/12)"
+  }
+ ]
+}

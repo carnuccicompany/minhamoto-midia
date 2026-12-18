@@ -2,6 +2,21 @@
 
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. A régua completa do Léo está em `agencia/DESIGN-MINHAMOTO.md` e `agencia/DESIGN-CORRETORES.md` (estas lições resumem, não substituem). Nada se apaga. Mais novo em cima.
 
+## Rodada de 18/12/2026 (professor-chefe) · lições de 12 a 18/12
+
+### Correções do Léo (nunca repetir)
+- **18/12 · Motor "barato" de boca trocada reprovado.** Boca sem o som certo e bochecha esquisita; alisar piorou. **Regra:** fala nova do mascote = vídeo de IA com a voz oficial como referência, a partir de `estudio/quadros/mascote/referencia-ia-limpa.png`. **Prova:** ERROS-QUE-NAO-SE-REPETEM nº 41; CLAUDE.md do repo (18/12).
+- **18/12 · Mascote sem logo MM no capacete e sem covinha na bochecha** (~~logo no capacete, 16/12~~); MM do peito continua. **Prova:** DESIGN-MINHAMOTO.md (commit 18/12).
+- **17/12 · Papo de Garagem 01 v4 aprovado = modelo da série.** Episódio novo sai dele (montagem, legenda Placa, celular, câmera, trilha e cartão final iguais); muda tema, roteiro, cenas e telas. **Prova:** DESIGN-MINHAMOTO.md 17/12.
+- **17/12 · Roteiros de janeiro:** Quiz variado (o que o motoqueiro vive e curte, **nunca marca**); Raiz com gíria e conversa que prende do início ao fim + ponte de valor (MinhaMoto barato perto do que ele já gasta); objetivo de todos os quadros: **viralizar**. **Prova:** decisoes.md 17/12 20h28.
+- **16/12 · Papo de Garagem:** falar pra todo mundo (nada de termo de mecânico); celular grande à direita com tela real; legenda Placa sem palavra sozinha; CTA falado de brother; trilha com personalidade. **Prova:** DESIGN-MINHAMOTO.md 16/12; ERROS nº 35–40.
+- **17/12 · Oferta de teste vai cair de 7 pra 3 dias (1.0.9).** Os estilos aprovados têm o cartão "7 dias grátis" no CTA (mm.py). **Regra:** inventário do que re-renderiza no dia da loja; prazo novo só com OK do Léo. **Prova:** decisoes.md 17/12; D-20261217-cria-4 e D-20261217-lojas-4 (abertas).
+
+### Lições da equipe
+- **14–17/12 · Contagem errada de estilos aprovados duas vezes** ("2", depois "4"; eram 5 desde 14/12 20h04, F5-1 Carteirinha). **Regra:** status de peça se lê só em FAMILIAS.md, na hora; memória não serve de fonte. **Prova:** D-20261214-master-1 e D-20261217-master-1.
+- **14–17/12 · Acerto:** 3 ganchos do ângulo "perder comissão" (8–9 palavras, com "você", sem número/renda) e 3 roteiros de ~26 s do lote G aceitos de primeira, cada fala com a frase da ficha. **Regra:** gancho com a frase de origem citada (arquivo e linha) passa sem devolução. **Prova:** D-20261214-mkt-3 e D-20261217-mkt-1 (aceitas).
+- **18/12 (aula) · Orgânico:** cada roteiro diz pra quem a pessoa vai mandar o vídeo; isca de comentário é pergunta aberta do episódio (nunca "marca 3 amigos"/"comenta EU QUERO"); quadro se julga contra a própria mediana depois de 6 episódios. **Prova:** aulas/2026-12-18-serie-organica-de-video-curto.md.
+
 ## Rodada de 11/12/2026 (professor-chefe) · lições de 07 a 11/12
 - **09/12 · Léo: "7 dias grátis" LIBERADO nos criativos de venda do MinhaMoto** (supera a regra de 03/12 "só em UM criativo"). CTA novo: "7 dias grátis" + "Depois, apenas R$ 19,90", **sem "por mês"** (08/12); carrossel orgânico segue sem preço. **Regra:** grátis/7 dias só em anúncio de venda; nunca "por mês"; briefing derivado (ESTILOS-MM) tem que bater com o DESIGN (divergência pega pelo Disney e corrigida na ronda do Shelby de 10/12). **Prova:** decisoes.md 09/12; DESIGN-MINHAMOTO linhas de 08–09/12; memoria/agentes/cria.md 10/12.
 - **10/12 · Léo: telas e material só do repositório, nunca versão paralela.** Erro de 09/12: telas regeradas com outra moto; o Léo pediu 2 vezes. **Regra:** telas = `agencia/designer/assets/telas-app/` (hoje v1.0.2, "Minha Titan"); faltou tela, gera com o mesmo gerador, moto e data, e sobe pro repo. Sem tela oficial nova, a demanda fica bloqueada (D-20261207-lojas-2, 10/12) em vez de improvisar. **Prova:** decisoes.md 10/12 12h56; itens/D-20261207-lojas-2.json.

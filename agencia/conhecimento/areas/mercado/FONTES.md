@@ -37,3 +37,9 @@
 - Motonline (mapa de isenção de IPVA por estado; secundária, conferir na Sefaz): https://motonline.com.br/
 - Abraciclo, PDF "Fechamento do mês" (oficial, produção e vendas): https://abraciclo.com.br/ (ex.: https://abraciclo.com.br/wp-content/uploads/2025/12/Fechamento_do_mes_-_Novembro_de_2025-Motocicleta.pdf)
 - Cuidado: títulos de notícia sobre Abecip divergem (R$ 15,1 bi x R$ 14,8 bi em out/2026): sempre abrir a coletiva da Abecip.
+
+
+## Acrescentadas em 18/12/2026 (professor-chefe)
+- Abecip, informativos mensais (série mensal do SBPE em uma página; oficial): https://www.abecip.org.br/imprensa/informativos-mensais
+- Fazendas estaduais com IPVA 2027 oficial: SEF-MG https://www.fazenda.mg.gov.br/noticias/ · Governo do RS https://estado.rs.gov.br/ · Sefa-PR https://www.fazenda.pr.gov.br/ (todas abriram sem bloqueio; a Sefaz-RJ bloqueia leitura automática).
+- Banco Central, comunicados do Copom em PDF (juros oficiais): https://www.bcb.gov.br/ (ex.: https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf) · DIEESE notas à imprensa (13º): https://www.dieese.org.br/notaaimprensa/2026/decimoTerceiroSalario2026.html
