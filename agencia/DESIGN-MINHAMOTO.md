@@ -327,6 +327,12 @@
 - Aprovado (Léo): isca de comentário "E na sua quebrada, como chama isso?" no fim de todo episódio; gíria regional gera briga nos comentários e os comentários viram pergunta do próximo episódio.
 - Níveis do final: ~~"Lenda do corredor" pro 5/5~~ (Léo: "tá uma merda"). **Nome do nível máximo (5/5): "Nasceu de capacete"** (Léo, 16/12).
 
+### Diferença entre o Quiz e o quadro de cultura (ex-"Só Motoqueiro Raiz Sabe") (Léo, 18/12/2026)
+- **Quiz = aprender.** A pessoa joga achando que vai errar, mas aprende algo e acerta umas. Assunto: o que é **certo** (técnica, lei, manutenção, segurança, curiosidade), com fonte. Formato: estúdio de TV, apresentador, plateia, 5 perguntas A/B/C, contagem de 5 s, "qual é o seu nível?".
+- **Quadro de cultura = pertencer.** A pessoa se sente parte da tribo que manja de moto. Assunto: como a **rua fala e vive** (gíria, costume, apelido de moto, situação, região). Formato próprio, diferente do quiz já no 1º segundo: ritmo rápido, a gíria gigante na tela ("Traduz aí!"), cenário de rua, narrador parceiro de quebrada; episódios de "X ou Y?" (situação que o público julga nos comentários). Fecho com a isca "E na sua quebrada, como chama isso?".
+- Nunca repetir assunto entre os dois: técnica, lei e manutenção só no Quiz; gíria e costume só no quadro de cultura.
+- ~~"Raiz ou Nutella"~~ (Léo: termo "Nutella" não é da hora). Vai ter um termo novo do mundo da moto, que vira o **nome do quadro** (em escolha).
+
 ### Quadro "Quiz do MinhaMoto" (Léo, 15/12/2026)
 - 5 perguntas por nível: 2 fáceis, 1 média, 1 difícil, 1 muito difícil. Nunca sobre uma marca específica.
 - (Léo, 17/12) Perguntas **variadas**, coisas que o motoqueiro sabe e curte (pilotagem, lei, equipamento, tipos de moto, corrida, curiosidade), não só manutenção. Nada de marca: quem não tem a marca não sabe e larga o vídeo.
