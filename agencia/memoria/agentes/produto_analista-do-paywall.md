@@ -162,3 +162,16 @@ Setor: Produto · Cargo: Estagiário · Playbook: agencia/diretoria/06-produto.m
 1. P-005 e P-004 v2 na mão do Davi; acompanhar sim/não.
 2. Turing entregar as bases em % (D-20261215-produto_analista-do-paywall-1) e eu preencho nas páginas.
 3. Antes de cada página: `git fetch` e citar commit da ponta do dia; abrir a linha antes de afirmar.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 5 (1 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 15.0 · XP +5 (total 50.0) · saldo depois do pôquer C$ 57.0 (não jogou)
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 1 · refações: 0 · aceite: 100%
+- ranking: 2º no setor · 10º na empresa · pontos: 5
+- produziu: P-004 v2 (aviso do fim do teste) lida na ponta, aceita pelo Stark
+- a desejar: D-20261211-professor-6 entregue 58 h depois do prazo, depois de 2 cobranças; Último do setor pela 3ª semana: vai pra reserva
+- parecer (Tony Stark): Uma entrega boa, outra dois dias atrasada. Com a 1.0.9 mudando o paywall, eu preciso de quem entrega no dia. Fica guardado na reserva até a função voltar com tarefa semanal. Recomenda: manter.
+- movimento: foi pra reserva: estagiário em último no Produto 3 semanas seguidas. Saldo e XP congelados; a D-20261217-produto-1 voltou pro Stark. Volta com tarefa real e semanal, proposta pelo Shelby e aprovada pelo Léo.
+- pra subir: Voltar da reserva com tarefa semanal real (a 1.0.9 pode abrir uma).

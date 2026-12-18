@@ -1,7 +1,7 @@
 {
   "id": "D-20261217-produto-1",
   "de": "produto",
-  "para": "produto:analista-do-paywall",
+  "para": "produto",
   "copia": [
     "produto"
   ],
@@ -20,6 +20,12 @@
       "quando": "2026-12-17T10:30:00-03:00",
       "quem": "produto",
       "o_que": "criou (r1 do Conselho 17/12)"
+    },
+    {
+      "quando": "2026-12-18T17:47:00-03:00",
+      "quem": "master",
+      "o_que": "redirecionada: Steve Jobs foi pra reserva na Folha de 18/12 (estagiário em último no setor 3 semanas seguidas); volta pro Tony Stark, que criou a demanda e absorve a função. Prazo mantido (20/12 18h)."
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-18T17:47:00-03:00"
 }

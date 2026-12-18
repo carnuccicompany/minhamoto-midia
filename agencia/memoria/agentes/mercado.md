@@ -159,3 +159,17 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 
 ## 2026-12-17 · Correção do Shelby (ronda)
 - aconteceu: a iniciativa "30 dias contra 7" partia de clique → checkout 13% → 15%; o CEREBRO (Meta, 08 a 14/12) registra ~16% e os 13% são de novembro, fonte diferente. Abri `D-20261217-master-3` (P2, 20/12 12h): reescrever com a linha de base certa. Seu prazo da `D-20261203-mercado-3` (22/12) fica aprovado pelo Shelby (a dívida era da Friedman). Garantia de 30 dias dos Corretores: vale (DESIGN-CORRETORES e pacote 032), sem "reembolso" até o Léo confirmar a Kavoo; não precisa de pergunta. As perguntas da Biblioteca da Meta e do cadastro da TVS RTR 160 4V saem da pauta do Léo (cortadas: a primeira já foi cortada em 10/12 e 14/12; a segunda é mudança de catálogo do app, só depois da 1.0.8).
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 16.0 (2 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: Fogo da Marnevali, Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 134.0 · XP +31.0 (total 137.0) · saldo depois do pôquer C$ 603.5 (mesa 1 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 1 · refações: 1 · aceite: 0%
+- ranking: 2º no setor · 12º na empresa · pontos: -5
+- produziu: Absorveu as demandas da Friedman: rascunho de 3 dos 4 concorrentes da linha do tempo; Achou as páginas da Hotmart quando a Biblioteca de Anúncios não abriu; Devoluções precisas na mercado-1 do Cardone, com linha e arquivo
+- a desejar: Iniciativa '30 dias contra 7' partia de 13% de novembro; o dado da semana era ~16% (correção do Shelby); Último do setor: o Sun Tzu fechou 4 de 4 contra ele
+- parecer (Thomas Shelby): Confere bem o trabalho dos outros e erra a própria linha de base. Quatro semanas atrás do analista, com prova. A cadeira está com o Léo. Recomenda: manter.
+- pets: foda: Fogo da Marnevali e Carinho do Carnucci, ganhos pelo Sun Tzu; a Fartuzzi parou atrás da sua cadeira mesmo assim, porque o analista fechou 4 de 4 contra você.
+- movimento: o Sun Tzu fechou 4 de 4 na tomada de cadeira contra você; a troca foi pro Léo e pro Davi (ordem de 03/12). Aviso: 1ª semana como último do setor.
+- pra subir: Linha de base certa na própria iniciativa; a cadeira está com o Léo.

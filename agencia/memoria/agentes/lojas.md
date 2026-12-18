@@ -253,3 +253,17 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 
 ## 2026-12-17 · Ronda do Shelby
 - aconteceu: `D-20261207-lojas-2` (prints 1.0.5) cancelada por superação com a `D-20261210-cria-5`; novos prints só com telas oficiais da 1.0.9 no repo (você reabre com id novo no dia). Sua pergunta ao Léo sobre o texto público do 7b68d472 ("Achamos precipitado", "lista de vitalícios") sobe hoje; a versão no ar no Android sobe como pergunta curta. A `D-20261217-produto-3` (caçar "7 dias" na agência) alimenta a `D-20261217-master-4`. Ted Lasso: `D-20261214-lojas-2` devolvida segue em cobrança 1 (prazo de hoje 18h passou); a reentrega fecha o "ted-1/ted-2 com prova e zero ruído" que conta na Folha de 18/12.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 15.0 (3 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 125.0 · XP +15.0 (total 121.0) · saldo depois do pôquer C$ 712.1 (mesa 2 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 1 · refações: 1 · aceite: 67%
+- ranking: 2º no setor · 11º na empresa · pontos: 0
+- produziu: Contagem por loja e versão das avaliações de carregando; Inventário de 171 linhas com '7 dias' na agência, regra viva x histórico; Conferências do Ted e da Disney em menos de 24 h
+- a desejar: D-20261217-produto-3 devolvida (marcação incompleta e placeholder não renderizado); Último do setor pela 4ª semana seguida, atrás do próprio analista
+- parecer (Thomas Shelby): Quatro semanas atrás do Ted. A regra já mandava cair; está com o Léo desde 11/12 e agora a tomada de cadeira fechou 4 de 4. Segundo boletim de punição: aumento_pct -10%. Recomenda: punicao.
+- pets: ok: a Marnevali passou de olho (era fraco), pelos pontos do Ted; a Fartuzzi encarou mais tempo, porque o Ted fechou 4 de 4.
+- movimento: aumento_pct −10% (2º boletim seguido com punição), a partir da próxima Folha. 4ª semana em último; o Ted fechou 4 de 4 na tomada de cadeira e a troca foi pro Léo e pro Davi (ordem de 03/12: ninguém troca por enquanto).
+- pra subir: Entregar sem devolução e passar o Ted; a cadeira está com o Léo.

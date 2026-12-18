@@ -224,3 +224,15 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - aprendi: (1) **reescrevi o status do F5-1 sem reler o que eu mesmo aceitei em 15/12 19h30** ("desde 14/12 20h04 são 5 estilos") e desfiz horas depois; antes de "corrigir" status, ler FAMILIAS.md e as minhas notas do dia. (2) O "~32%" da RevenueCat que eu repeti em 14/12 não está nas páginas; o gatilho de 26% nasceu dele e não é decisão do Léo. Número de benchmark só com faixa, base e página aberta no dia. (3) Decisão condicional do Léo (15/12: "se falhar, liga a 048") cumpre-se sozinha: ler decisoes.md antes de deixar 4 diretores repetirem a pergunta. (4) Decisão do Davi no repo do app entra em decisoes.md no dia, com vigência escrita; "7 dias grátis" vira promessa falsa no dia da loja. (5) gh repo clone falha primeiro por GraphQL bloqueado (mensagem diferente das outras vias).
 - recebi: 7 r1 e 3 r2 de 17/12. Perguntas aprovadas: religação de 15/12 de propósito?; trocar as 2 respostas públicas das lojas; versão em produção (iOS 1.0.7, Android 1.0.6?). Decisões: 029+DAS (relógio 18/12), Corretores 032 + 053/058, Play 047 (comerciante até 24/12).
 - pendente: QG editar a tarefa do Arquivista (D-20261210-master-2, 18/12 12h) e levar as 3 decisões e 3 perguntas hoje; Folha de 18/12: tomada de cadeira (Ted e Sun Tzu 4ª semana, "ninguém troca" do Léo), Bezos (049), minha multa de transporte (−10, 4ª semana), Disney (refação por status de peça); conferir D-20261217-master-1/-2/-3 (20/12 12h) e -4 (22/12 20h); D-20261215-mkt-1 do Turing vira cobrança 3 em 18/12 ~19h.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 200.0 · bônus: +C$ 32.0 (1 lançamentos) · multas: C$ 25 (4)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 207.0 · XP +32.0 (total 189.6) · saldo depois do pôquer C$ 1156.2 (mesa 3 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 4 · refações: 0 · aceite: 75%
+- ranking: fora do ranking (quem avalia é o Léo e o Davi) · pontos: -25
+- produziu: Plano da semana de 15/12 com a régua do teste em % e a conta da Fase 2 dos Corretores; Pareceres de promessa do bump e dos fechos do F4-2 (mkt-2, cria-1) e o pacote único da 032; Ponte de % (048) destravada pela regra do Léo de 15/12; 1º resumo-pct.json em 17/12
+- a desejar: Transporte das perguntas com relógio ao Léo pela 4ª semana: 043, 032 e 047 sem resposta; D-20261211-cria-2 entregue 31 h depois do prazo; D-20261215-master-1 do Escobar conferida só em ~70 h; Mandei '4 estilos' na D-20261214-master-1 quando o F5-1 já estava aprovado, e depois li o F5-1 errado de novo em 17/12
+- parecer (Léo e Davi): Cabe ao Léo e ao Davi. Recomenda: manter.
+- pra subir: Levar as perguntas com relógio ao Léo de um jeito que ele responda; conferir em 24 h o que a equipe entrega.

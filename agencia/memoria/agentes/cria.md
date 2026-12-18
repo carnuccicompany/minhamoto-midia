@@ -304,3 +304,16 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - **Próximo degrau:** Diretor da Semana; 3 entregas desta rodada com prova (arquivo:linha, frames, busca).
 - **Conquista:** Criativo campeão (1 criativo 7 dias no custo-alvo, 10+ assinantes); depende do religar e do K<n>.
 - **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 30 (6 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 140.0 · XP +30 (total 169.0) · saldo depois do pôquer C$ 578.3 (mesa 1 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 4 · refações: 1 · aceite: 75%
+- ranking: 1º no setor · 4º na empresa · pontos: 20
+- produziu: 3 roteiros do lote G dos Corretores, aceitos pelo Cardone; 3 ganchos do ângulo perder comissão (8, 9 e 8 palavras) com fonte; Inventário do cartão '7 dias grátis' no motor, por linha, antes da 1.0.9
+- a desejar: 2 erros de status de peça em 14/12 e a memória com 4 estilos em 17/12 (eram 5); D-20261214-cria-3 do Escobar sem conferência há 70 h
+- parecer (Thomas Shelby): Seis entregas aceitas, a maior produção da diretoria. O erro é sempre o mesmo: status de peça de cabeça. FAMILIAS.md antes de abrir a boca. Recomenda: manter.
+- pets: ok: a Marnevali passou de olho (era fraco); a Fartuzzi encarou menos.
+- pra subir: Status de peça só por FAMILIAS.md; conferir a cria-3 do Escobar.

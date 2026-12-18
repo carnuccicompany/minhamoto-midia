@@ -254,3 +254,16 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 18/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: R8 desligado e prazo de 15/02 apontados com 2 meses de folga; "compra_concluida" ≠ evento do AppsFlyer corrigido antes de virar campanha. **Item:** Macallan 18 acima de C$ 175 (saldo 588). Regra: só vale com prova.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 16.0 (4 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 136.0 · XP +16.0 (total 129.0) · saldo depois do pôquer C$ 704.0 (mesa 3 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 1 · refações: 0 · aceite: 100%
+- ranking: 1º no setor · 6º na empresa · pontos: 15
+- produziu: Leu a 1.0.9 no código: cobra na hora, teste de 3 dias e aviso do fim do teste enviado de verdade; Android: o app não manda compra ao AppsFlyer; a compra chega por RevenueCat S2S; Conferências da equipe e do Lojas em até 36 h, com devolução precisa da NC 750X
+- a desejar: Misturou a referência do plano semanal com a de todos os planos da RevenueCat (corrigiu na mesma reunião); 5 entregas de 18/12 ainda sem conferência de quem pediu
+- parecer (Thomas Shelby): Produto leu o código e achou o que mexe no teste → pago. A autópsia aponta a etapa dele, e a 1.0.9 é a resposta. Fonte certa na primeira. Recomenda: manter.
+- pets: ok: a Marnevali passou de olho; o Carnucci deu uma volta na mesa e não parou.
+- pra subir: Fonte certa na primeira; tocar o mapa de medição da 1.0.9 (produto-1) até 20/12, agora sem o Jobs.

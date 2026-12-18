@@ -326,3 +326,17 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - aprendi: alcance 28d da conta sem anúncio CAI a cada dia; valor idêntico por 4 dias (12 a 15/12) aponta coleta congelada, não ausência de anúncio. Alcance subiu +8,5% de 17 a 18/12 (anúncio ligado em 17/12, provável). O 63.594 que a dados-1 do Escobar cita para 15/12 não bate com o arquivo atual (54.168).
 - erro a evitar: nenhum novo; só afirmar anúncio "sim/não" com fonte do diário.
 - pendente: Léo (print RevenueCat, gasto por dia 12–14 e 17/12, religação 043); 20/12 coorte fecha; 22/12 relatório do Hemingway; bloco `anuncio` do resumo-pct.json sem `leitura`.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 28.0 (5 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Fogo da Marnevali, Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 156.0 · XP +43.0 (total 250.0) · saldo depois do pôquer C$ 765.95 (mesa 2 (levou o pote de C$ 76.45))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 4 · refações: 0 · aceite: 100%
+- ranking: 2º no setor · 5º na empresa · pontos: 20
+- produziu: Conferiu a página da RevenueCat e corrigiu a régua de teste → pago (25,5% até 4 dias, 37,4% de 5 a 9); 2 regras do Arquivista (meta com data e hora; status de peça só por FAMILIAS.md) em LICOES.md; Congelamento do alcance 28d explicado (+17,4% depois da coleta de 15/12)
+- a desejar: 'Sem dado' declarado com 34 a 48 h de atraso em mkt-1, cria-4 e mercado-3; D-20261210-dados-3 da Disney sem conferência há 69 h
+- parecer (Thomas Shelby): Setor da semana pela régua que ele consertou. Mas "sem dado" dito dois dias depois do prazo é prazo perdido do mesmo jeito. Declara na hora. Recomenda: manter.
+- pets: foda: a Marnevali soltou fogo pro alto na passagem e o Carnucci subiu na mesa e deitou do seu lado (3ª semana).
+- movimento: Diretor da Semana (Dados e Finanças). Aviso: o Hemingway passou você no setor (1ª semana).
+- pra subir: Declarar "sem dado + quem libera" no dia do prazo, não dois dias depois; conferir a dados-3 da Disney.

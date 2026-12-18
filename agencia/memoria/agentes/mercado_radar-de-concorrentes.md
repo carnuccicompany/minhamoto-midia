@@ -196,3 +196,16 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - **Conquista da semana:** Radar certeiro: a RTR 160 4V fora do catálogo antes da venda direta da TVS em janeiro.
 - **Item que quero:** Cohiba Siglo VI (C$ 15), quando o padrão da casa sair da Crise.
 - **Regra que eu sigo:** só vale o que tem prova; inferência se escreve como inferência; "não achei X" vem com o que achei do grupo.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 25.0 · bônus: +C$ 55 (5 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 73.0 · XP +80 (total 295.0) · saldo depois do pôquer C$ 354.9 (mesa 3 (levou o pote de C$ 80))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 1 · refações: 1 · aceite: 83%
+- ranking: 1º no setor · 2º na empresa · pontos: 45
+- produziu: 11 fichas de oferta de concorrentes dos Corretores (pedia 8), com link; Garantia de 30 dias contra 7 dos concorrentes, que virou demanda de anúncio; Corrigiu o próprio ângulo 'plano do fabricante' com o manual Honda da NC 750X
+- a desejar: D-20261211-produto-2 devolvida (sem meses, faixas sem linha) e 22 h atrasada
+- parecer (Salvatore Greco): Fecha 4 de 4 contra mim, com prova. Três extras aprovados e o erro de novembro corrigido por ele mesmo. A 5 XP de Sênior. Recomenda: aumento.
+- movimento: tomada de cadeira 4 de 4 contra o Greco: fechou. A troca foi pro Léo e pro Davi (ordem de 03/12). Liderança +20 XP. A 5 XP de Sênior.
+- pra subir: 5 XP pra Sênior: uma entrega aceita no prazo já resolve.

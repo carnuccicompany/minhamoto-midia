@@ -338,3 +338,16 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: HEAD solto de novo; `git checkout main` antes do pull. Coleta pronta em ~110s.
 - recebi: —
 - pendente: OK do Léo nos rascunhos 7784-313e, c27bc698 e 9cf8bcc9 (já avisados; não reavisar).
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 27.5 · bônus: +C$ 25 (3 lançamentos) · multas: C$ 15 (2)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 40.5 · XP +50 (total 215.0) · saldo depois do pôquer C$ 227.9 (mesa 3 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 1 · refações: 1 · aceite: 60%
+- ranking: 1º no setor · 8º na empresa · pontos: 10
+- produziu: Caso do 1★ do Play que virou 5★: linha do tempo, fato x hipótese e modelo de resposta; Tempo de resposta por 1–3★ com a conta conferida; Abriu ted-1 e ted-2 pro Stark com prova
+- a desejar: D-20261214-lojas-2 devolvida: faltou 1 dos 5 rascunhos; Extra repetido do travamento (já pago em 10/12); Aceite 60%, 2ª semana abaixo de 70%
+- parecer (Jeff Bezos): Ele me passou pela 4ª semana e o caso do 1★→5★ é dele. Mas conta até 5 antes de entregar: a devolução foi por um rascunho que faltou. Recomenda: manter.
+- movimento: tomada de cadeira 4 de 4 contra o Bezos: fechou. A troca foi pro Léo e pro Davi (ordem de 03/12). Liderança +20 XP. Aceite 60%: 2ª semana abaixo de 70%, em risco.
+- pra subir: Contar antes de entregar (o rascunho que faltou) e não repetir extra já pago.

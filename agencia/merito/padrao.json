@@ -43,8 +43,10 @@
   }
  },
  "empresa": "crise",
- "semana": "2026-12-11",
- "setores_rebaixados": {},
+ "semana": "2026-12-18",
+ "setores_rebaixados": {
+  "produto": "crise"
+ },
  "historico": [
   {
    "semana": "2026-11-20",
@@ -73,6 +75,15 @@
    "meta": "3,0% do alvo (semana de 30/11 a 06/12), abaixo do degrau 1",
    "setores_rebaixados": {},
    "nota": "1ª avaliação por meta (prometida desde o Conselho de 30/11). 3,0% < 80% → Crise. Autópsia sem número em nenhuma etapa: nenhum setor desce a mais. Os dias sem anúncio (01 a 05/12) foram decisão do Léo; o teste de 7 dias já permitia pagante desde 05/12. Compras só até C$ 100 enquanto durar."
+  },
+  {
+   "semana": "2026-12-18",
+   "empresa": "crise",
+   "meta": "10,0% do alvo (semana de 07 a 13/12), abaixo do degrau 1",
+   "setores_rebaixados": {
+    "produto": "crise"
+   },
+   "nota": "10,0% < 80% → Crise pela 2ª semana. Autópsia com número pela 1ª vez: teste → pago da coorte 06 a 13/12 em ~26% a 28% (parcial de 15 e 16/12; fecha 20/12) contra 37,4% da RevenueCat pra teste de 5 a 9 dias, 25% a 30% abaixo. Produto é o setor da etapa e desce um nível a mais, mas já está no piso (Crise): efeito só no registro. A entrada de teste parou de 09 a 14/12 por decisão do Léo (caixa), não por quebra de setor."
   }
  ]
 }

@@ -199,3 +199,17 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 17/12/2026)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída (sem prova ainda). Item: Rolex Submariner. Esta semana: tirar o lote G do papel (roteiro + regra de leitura) e conferir tudo em 24 h.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 5 (1 lançamentos) · multas: C$ 20 (2)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 105.0 · XP +5 (total 30.0) · saldo depois do pôquer C$ 583.8 (mesa 1 (levou o pote de C$ 100))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 3 · refações: 2 · aceite: 0%
+- ranking: 1º no setor · 13º na empresa · pontos: -15
+- produziu: Kit Pós-Proposta tirado do pacote 032 e a pergunta ao Léo trocada; Pacote da página e bump prontos, com a linha de base pedida ao Turing; Plano da troca preenchido nos 5 itens do Hemingway
+- a desejar: D-20261214-mercado-1 devolvida 2 vezes; a 3ª reentrega saiu depois do prazo; Aceite 0% (0 de 2 avaliadas), 2ª semana abaixo de 70%; Cancelou a D-20261215-mkt-2 por engano e admitiu depois
+- parecer (Thomas Shelby): Pensa grande e entrega duas vezes a mesma coisa. Os Corretores pagam a empresa e a página está há 12 dias esperando o sim do Léo; o que depende dele tem que sair certo na primeira. Recomenda: punicao.
+- pets: fraco: a Marnevali passou acuadinha; o Carnucci não foi e a Fartuzzi encarou mais tempo (era ok).
+- movimento: aceite 0%: 2ª semana abaixo de 70%, em risco ("lapidar ou cortar"). 1ª recomendação de punição.
+- pra subir: Entregar certo na primeira: cada citação com arquivo e linha antes de mandar. A página (032) é a alavanca do Protocolo.

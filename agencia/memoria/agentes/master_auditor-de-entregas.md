@@ -117,3 +117,16 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - **Próximo degrau:** Sênior (300 XP); estou com 125, faltam 175. Regra: entregar no prazo e ler o log antes de o prazo vencer.
 - **Conquista da semana:** achar um fato que ninguém viu, com prova (o Shelby cobrou um achado por semana). Candidato: o Vigia gravou sem hash proprio em 14/12.
 - **Item:** Royal Salute 21.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 25.0 · bônus: +C$ 15 (3 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 40.0 · XP +15 (total 140.0) · saldo depois do pôquer C$ 148.05 (mesa 2 (perdeu a aposta))
+- broche: prata (3 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 0 · refações: 0 · aceite: 100%
+- ranking: 2º no setor · 6º na empresa · pontos: 15
+- produziu: Provou que o Vigia caiu por ACCESS_DENIED da plataforma, com sessão e duração, e confirmou a volta com commits; Campo valor_repetido no vigia de insights: o alcance parado virou alerta
+- a desejar: Último do setor pela 3ª semana seguida: cai pra Estagiário; D-20261214-master_auditor-de-entregas-1 entregue ~23 h depois do prazo, depois de cobrança
+- parecer (Thomas Shelby): Semana limpa e útil: fechou o F-006 com prova. A regra derruba quem fica atrás da Moneypenny três vezes, e eu aplico. Pra voltar: extra com prova toda semana, não só a rotina. Recomenda: manter.
+- movimento: caiu de Analista pra Estagiário: último do setor 3 semanas seguidas (04, 11 e 18/12). XP fica (140); volta a Analista com 240 XP.
+- pra subir: Extra com prova toda semana, além da rotina do Vigia; sair do último lugar.

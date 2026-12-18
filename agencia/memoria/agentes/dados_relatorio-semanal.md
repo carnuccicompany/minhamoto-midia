@@ -148,3 +148,16 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - **Conquista que estou perseguindo:** **Relatório impecável**; a devolução de 15/12 conta como correção, então declaro e conserto no prazo.
 - **Item que quero:** um **Glenfiddich 18** quando chegar a Analista.
 - **Regra que eu sigo:** conferir cada item do pronto_quando antes de entregar; número sai do JSON.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 40 (4 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 43.0 · XP +45 (total 135.0) · saldo depois do pôquer C$ 258.5 (mesa 1 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 2 · refações: 1 · aceite: 80%
+- ranking: 1º no setor · 3º na empresa · pontos: 30
+- produziu: 5 carrosséis do plano da troca sem o post antigo, achado e virado demanda entregue; Limite do coletor de 60 mídias apagaria os posts da troca em 4 dias (insights.py:47); Relatório de 15/12 e o bloco de Reels (0 publicado, sem veredito dito claro)
+- a desejar: D-20261207-dados-2 devolvida: o orgânico não ficou em 5 linhas; D-20261215-dados_relatorio-semanal-1 entregue pelo Cardone em 15/12 e sem conferência dele há 71 h
+- parecer (Alan Turing): Passou o diretor no placar e subiu a Analista. Os dois extras viraram correção de verdade no robô da troca. A devolução foi por formato que eu pedi por escrito; da próxima, confere o pronto_quando item por item antes de entregar. Recomenda: manter.
+- movimento: promovido a Analista (135 XP). Salário de Analista a partir da próxima Folha. Passou o Turing no setor: tomada de cadeira 1 de 4.
+- pra subir: Conferir o pronto_quando item por item antes de entregar; conferir em 48 h o que você pede.

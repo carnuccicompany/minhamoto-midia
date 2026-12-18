@@ -324,3 +324,16 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; XP 115. Quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": 4º portão e fatura de janeiro escritos antes do dia.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 15 (3 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 125.0 · XP +15 (total 130.0) · saldo depois do pôquer C$ 698.8 (mesa 2 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 2 · refações: 1 · aceite: 50%
+- ranking: 1º no setor · 9º na empresa · pontos: 5
+- produziu: Proposta de escala dos 3 vencedores dos Corretores com freio escrito antes (base da 053); Anúncio do MinhaMoto no ar por dia (15 e 16/12) e 4º portão da 1.0.9; Leitura do lote G e checklist do pacote dos Corretores no mesmo dia
+- a desejar: D-20261217-cria-2 devolvida 2 vezes (a 2ª por um número herdado); Chamou o F5-1 de 'reservado, sem aprovação' na r2 de 17/12; Aceite 50%
+- parecer (Thomas Shelby): A proposta de escala é o melhor documento da semana: freio antes do passo. Perdeu pontos onde copiou status e número sem abrir a fonte. Recomenda: manter.
+- pets: fraco: a Marnevali passou acuadinha, de cabeça baixa; o Carnucci não foi e a Fartuzzi encarou mais tempo (era ok).
+- pra subir: Abrir a fonte antes de copiar status ou número; o resto do trabalho é de diretor de verdade.

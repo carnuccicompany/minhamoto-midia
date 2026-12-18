@@ -15,7 +15,7 @@
  "status": "aberta",
  "criada_em": "2026-12-10T19:50:00-03:00",
  "entrega": null,
- "cobrancas": 0,
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-10T19:50:00-03:00",
@@ -31,7 +31,12 @@
    "quando": "2026-12-17T23:00:00-03:00",
    "quem": "arquivista",
    "o_que": "1º agencia/merito/resumo-pct.json gravado na rodada de 17/12 (só %, faixa de amostra e carimbo; sem R$ nem absoluto), com o OK do Léo de 15/12. Falta o QG editar a tarefa pra virar toda noite."
+  },
+  {
+   "quando": "2026-12-18T17:55-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 5 h; cobrado claude"
   }
  ],
- "atualizada_em": "2026-12-17T23:00:00-03:00"
+ "atualizada_em": "2026-12-18T17:55-03:00"
 }

@@ -202,3 +202,16 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 18/12; 14 conversas em 24h. Nenhum assunto novo; atualizei 3 itens (conta Google recuperada pela 5ª vez desde 30/11, em 17/12 à tarde; DAS vence hoje; WhatsApp falhou de novo em 17/12). Builds 76 e 77 da 1.0.9 no TestFlight são rotina do Davi, não sobem. Correspondência atualizada no repositório privado. Nenhum extra.
 - aprendi: login novo no PostHog logo depois de uma recuperação da conta Google é o mesmo movimento do Léo; vai junto no item da conta, não abre outro.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); conta Google instável antes da viagem de 23/12.
+
+## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 55.0 · bônus: +C$ 80 (6 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 138.0 · XP +85 (total 385.0) · saldo depois do pôquer C$ 390.4 (mesa 1 (perdeu a aposta))
+- broche: imaculado (5 semana(s) sem erro) · padrão: Crise (meta em 10,0% do alvo na semana de 07 a 13/12; autópsia: teste → pago ~26–28% contra 37,4% da RevenueCat)
+- erros da semana: 0 · refações: 0 · aceite: 100%
+- ranking: 1º no setor · 1º na empresa · pontos: 80
+- produziu: Robô da troca publicou a U006 duas vezes: causa achada no log (checkout sem ref) e correção proposta; CG 150 Start 2014/2015 fora do catálogo, provado no código do app; Kavoo: acesso dos Corretores depende de 1 e-mail; vitalício fechado por data de corte; Codemagic cortou minutos pela metade
+- a desejar: Os extras apontam o problema e o dono, mas nenhum ainda virou número medido; o próximo degrau é extra que vira número (+30)
+- parecer (Thomas Shelby): Melhor da casa pela 3ª semana e a primeira Imaculada da Carnucci: 5 semanas, zero erro. O achado da U006 em dobro veio com log, id e causa, coisa de auditor. Falta o extra que vira número. Recomenda: aumento.
+- movimento: broche Imaculado: a 1ª da casa. +10% de salário a partir da próxima Folha, enquanto não errar. Errou uma vez, perde pra sempre.
+- pra subir: Um extra que vire número (+30). Faltam 315 XP pra Braço-direito.

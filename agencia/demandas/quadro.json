@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-18T08:50-03:00",
+ "atualizado": "2026-12-18T17:55-03:00",
  "resumo": {
   "abertas": 17,
-  "atrasadas": 0,
-  "entregues": 26,
-  "aceitas": 176,
+  "atrasadas": 1,
+  "entregues": 25,
+  "aceitas": 177,
   "bloqueadas_lider": 42
  },
  "demandas": [
@@ -25,7 +25,7 @@
    "status": "aberta",
    "criada_em": "2026-12-10T19:50:00-03:00",
    "entrega": null,
-   "cobrancas": 0,
+   "cobrancas": 1,
    "historico": [
     {
      "quando": "2026-12-10T19:50:00-03:00",
@@ -41,10 +41,15 @@
      "quando": "2026-12-17T23:00:00-03:00",
      "quem": "arquivista",
      "o_que": "1º agencia/merito/resumo-pct.json gravado na rodada de 17/12 (só %, faixa de amostra e carimbo; sem R$ nem absoluto), com o OK do Léo de 15/12. Falta o QG editar a tarefa pra virar toda noite."
+    },
+    {
+     "quando": "2026-12-18T17:55-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 5 h; cobrado claude"
     }
    ],
-   "atualizada_em": "2026-12-17T23:00:00-03:00",
-   "_atrasada": false,
+   "atualizada_em": "2026-12-18T17:55-03:00",
+   "_atrasada": true,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "claude"
   },
@@ -888,8 +893,14 @@
      "quando": "2026-12-17T22:00:00-03:00",
      "quem": "dados",
      "o_que": "criou (mesa 17/12): consolida o pedido das 3 demandas em uma pergunta só"
+    },
+    {
+     "quando": "2026-12-18T08:55:00-03:00",
+     "quem": "master",
+     "o_que": "Shelby (Bilhete 18/12): não vai aos sócios; o print é substituído pela ponte de % da resolução 048 (Léo, 15/12), que falta o QG ligar na tarefa do Arquivista (D-20261210-master-2)"
     }
    ],
+   "atualizada_em": "2026-12-18T08:55:00-03:00",
    "_atrasada": false,
    "_de_nome": "Alan Turing",
    "_para_nome": "Thomas Shelby"
@@ -1055,7 +1066,7 @@
   {
    "id": "D-20261217-produto-1",
    "de": "produto",
-   "para": "produto:analista-do-paywall",
+   "para": "produto",
    "copia": [
     "produto"
    ],
@@ -1074,11 +1085,17 @@
      "quando": "2026-12-17T10:30:00-03:00",
      "quem": "produto",
      "o_que": "criou (r1 do Conselho 17/12)"
+    },
+    {
+     "quando": "2026-12-18T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "redirecionada: Steve Jobs foi pra reserva na Folha de 18/12 (estagiário em último no setor 3 semanas seguidas); volta pro Tony Stark, que criou a demanda e absorve a função. Prazo mantido (20/12 18h)."
     }
    ],
+   "atualizada_em": "2026-12-18T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Tony Stark",
-   "_para_nome": "Steve Jobs"
+   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261217-produto-2",
@@ -4192,7 +4209,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261215-master-1.md com: (a) a lista de conjuntos que passam na regra 046 (5 vendas ou mais) com o custo por venda de cada um em % do teto; (b) passo de +20% de verba por dia por conjunto, durante 5 dias, e o freio: se o custo por venda passar de 70% do teto num dia, volta ao nível anterior; se passar 2 dias seguidos, pausa o passo; (c) K-2 aberto e C03 pausada no ponto de corte da 051; (d) o dia e a hora de cada leitura (UTMify, 'Hoje' só do dia). Só % no arquivo; R$ no privado (carnucci-dados/desempenho/NOTAS.md). Nada executa campanha: o Léo executa.",
    "prioridade": "P1",
    "prazo": "2026-12-16T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-15T14:30:00-03:00",
    "fio": "F-009",
    "entrega": {
@@ -4210,9 +4227,14 @@
      "quando": "2026-12-15T19:00:00-03:00",
      "quem": "trafego",
      "o_que": "entregou: Escala de LC8, C07 e AP-1 (+20% por dia, 5 dias, freio em 70% do teto, pausa do passo em 2"
+    },
+    {
+     "quando": "2026-12-18T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita (Shelby, Folha de 18/12): (a) só LC8, C07 e AP-1 passam na 046, com 'sem dado' honesto no custo individual; (b) passo de +20%/dia por 5 dias, freio em 70% do teto por dia fechado, freio da conta, retomada marcada como hipótese; (c) C03 pausada e K-2 no lugar com a mesma verba; (d) agenda de leitura com filtro. Conferência minha ~70 h depois da entrega: erro meu, multado na Folha."
     }
    ],
-   "atualizada_em": "2026-12-15T19:00:00-03:00",
+   "atualizada_em": "2026-12-18T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Pablo Escobar"
@@ -13037,9 +13059,14 @@
      "quando": "2026-12-17T22:30:00-03:00",
      "quem": "cria",
      "o_que": "criou (rodada de demandas 17/12)"
+    },
+    {
+     "quando": "2026-12-18T08:55:00-03:00",
+     "quem": "master",
+     "o_que": "virou a resolução 2026-12-061 no Bilhete de 18/12 (prazo 20/12)"
     }
    ],
-   "atualizada_em": "2026-12-17T22:30:00-03:00",
+   "atualizada_em": "2026-12-18T08:55:00-03:00",
    "bloqueio": "lider",
    "pergunta": "Léo, na próxima entrada de anúncio do MinhaMoto, os 5 estilos aprovados (F1-1 a F5-1) entram com o código cr-fN-1 no link, e os 2 anúncios que estão no ar ficam só como linha de base? sim/não",
    "_atrasada": false,
