@@ -1,29 +1,34 @@
 {
- "id": "D-20261217-cria-3",
- "de": "cria",
- "para": "master",
- "copia": [
-  "trafego",
-  "cria"
- ],
- "titulo": "Léo, sim/não: na religação, os 5 estilos aprovados entram com código cr-fN-1 no link e os 2 anúncios no ar ('3 coisas', 'Se você não quer se piii') ficam como linha de base legada?",
- "por_que": "D-20261217-trafego-2: nenhum dos 5 estilos está no ar; a coorte 15–22/12 lê só 2 legados e não separa estilo. Sem esse sim, o teste de estilos que o Léo pediu em 08/12 (decisoes.md) não começa e a meta da semana (5,0% do alvo, metas.json) não ganha entrada nova.",
- "pronto_quando": "Resposta sim/não do Léo registrada; se sim, o Escobar usa a ordem F2-1, F1-1, F3-1, F4-1, F5-1 (entregas/D-20261217-master-1.md) com 2 por vez, sem verba nova até a 043 liberar.",
- "prioridade": "P2",
- "prazo": "2026-12-20T12:00:00-03:00",
- "status": "bloqueada",
- "criada_em": "2026-12-17T22:30:00-03:00",
- "fio": "F-008",
- "entrega": null,
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-17T22:30:00-03:00",
-   "quem": "cria",
-   "o_que": "criou (rodada de demandas 17/12)"
-  }
- ],
- "atualizada_em": "2026-12-17T22:30:00-03:00",
- "bloqueio": "lider",
- "pergunta": "Léo, na próxima entrada de anúncio do MinhaMoto, os 5 estilos aprovados (F1-1 a F5-1) entram com o código cr-fN-1 no link, e os 2 anúncios que estão no ar ficam só como linha de base? sim/não"
+  "id": "D-20261217-cria-3",
+  "de": "cria",
+  "para": "master",
+  "copia": [
+    "trafego",
+    "cria"
+  ],
+  "titulo": "Léo, sim/não: na religação, os 5 estilos aprovados entram com código cr-fN-1 no link e os 2 anúncios no ar ('3 coisas', 'Se você não quer se piii') ficam como linha de base legada?",
+  "por_que": "D-20261217-trafego-2: nenhum dos 5 estilos está no ar; a coorte 15–22/12 lê só 2 legados e não separa estilo. Sem esse sim, o teste de estilos que o Léo pediu em 08/12 (decisoes.md) não começa e a meta da semana (5,0% do alvo, metas.json) não ganha entrada nova.",
+  "pronto_quando": "Resposta sim/não do Léo registrada; se sim, o Escobar usa a ordem F2-1, F1-1, F3-1, F4-1, F5-1 (entregas/D-20261217-master-1.md) com 2 por vez, sem verba nova até a 043 liberar.",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T12:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-17T22:30:00-03:00",
+  "fio": "F-008",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T22:30:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (rodada de demandas 17/12)"
+    },
+    {
+      "quando": "2026-12-18T08:55:00-03:00",
+      "quem": "master",
+      "o_que": "virou a resolução 2026-12-061 no Bilhete de 18/12 (prazo 20/12)"
+    }
+  ],
+  "atualizada_em": "2026-12-18T08:55:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo, na próxima entrada de anúncio do MinhaMoto, os 5 estilos aprovados (F1-1 a F5-1) entram com o código cr-fN-1 no link, e os 2 anúncios que estão no ar ficam só como linha de base? sim/não"
 }
