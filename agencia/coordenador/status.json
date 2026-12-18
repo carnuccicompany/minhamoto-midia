@@ -1,15 +1,15 @@
 {
- "rodada": "2026-12-17T21:45:00-03:00",
+ "rodada": "2026-12-18T08:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Conselho 19h23, Arquivar 19h41, Radar mercado, Relatório semanal etc.); Vigia atual PENDING (é esta rodada). Nada re-disparado.",
+  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Treino 18/12, Resumo da caixa 18/12, Troca/Arquivar, Conselho 17/12 etc.); Vigia atual PENDING (é esta rodada). Nada re-disparado por falha.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
   ]
  },
  "publicacao_hoje": {
-  "slots": "publicar.yml segue DESLIGADO pelo Léo (11/12): sem slot esperado, não é falha",
+  "slots": "publicar.yml segue DESLIGADO pelo Léo (disabled_manually, 11/12): sem slot esperado, não é falha",
   "proximo": "nenhum automático até o Léo religar"
  },
  "dias_de_fila": null,
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa NÃO disparada: sem P1 aberta vencida (master-2 P1 vence 18/12 12h) e a única atrasada (cria-3, P3) venceu hoje 12h, ainda não tem 2+ dias; Mesa rodou 16/12, próxima 23/12",
+  "Mesa de Demandas disparada 1x (regra: P1 D-20261210-master-2 aberta e Mesa não rodou hoje; a P1 depende de edição da tarefa Arquivista pelo QG, a Mesa só cobra/registra)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -26,17 +26,17 @@
  "insights_diario": {
   "data_utc_hoje": "2026-12-18",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-17.json",
+  "ultimo_arquivo": "dados/insights-2026-12-18.json",
   "erros": [],
-  "linha": "último insights-2026-12-17.json coletado 17/12 05h54 BRT; aguardando cron 23h41 BRT · erros vazio"
+  "linha": "último insights-2026-12-18.json coletado 18/12 05h49 BRT · arquivo de hoje existe · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [
-   "D-20261210-master-2 (no prazo, vence 18/12 12h; depende de edição da tarefa Arquivista pelo QG)"
+   "D-20261210-master-2 (vence 18/12 12h; depende do QG editar a tarefa Arquivista)"
   ],
   "atrasadas_2d+": [],
-  "mesa": "rodou 16/12 10h37; próxima agendada 23/12"
+  "mesa": "disparada 18/12 08h40 (Vigia); regular próxima 23/12"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
