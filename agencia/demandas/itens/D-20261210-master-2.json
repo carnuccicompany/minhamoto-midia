@@ -26,7 +26,12 @@
    "quando": "2026-12-17T19:50:00-03:00",
    "quem": "master",
    "o_que": "desbloqueada: o Léo aprovou a 048 como plano B em 15/12 se o teste de 17/12 falhasse; falhou. Para o QG editar a tarefa MM: Arquivista (edição de tarefa só no chat do Léo). Turing/Escobar/Greco/Cardone: parem de pedir a 048 ao Léo."
+  },
+  {
+   "quando": "2026-12-17T23:00:00-03:00",
+   "quem": "arquivista",
+   "o_que": "1º agencia/merito/resumo-pct.json gravado na rodada de 17/12 (só %, faixa de amostra e carimbo; sem R$ nem absoluto), com o OK do Léo de 15/12. Falta o QG editar a tarefa pra virar toda noite."
   }
  ],
- "atualizada_em": "2026-12-17T19:50:00-03:00"
+ "atualizada_em": "2026-12-17T23:00:00-03:00"
 }

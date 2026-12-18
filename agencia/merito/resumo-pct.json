@@ -1,0 +1,67 @@
+{
+ "_leia": "Ponte de % (resolução 048, liberada pela decisão do Léo de 15/12 16h40 depois do teste falho de 17/12). Gravado pelo Arquivista a partir do carnucci-dados (privado). Só % e faixa de amostra (<30, 30 a 99, 100+); nunca R$ nem número absoluto. % sem data e hora não vale (Shelby, 17/12).",
+ "gravado_em": "2026-12-17T23:00-03:00",
+ "minhamoto": {
+  "meta_semana": {
+   "semana": "2026-12-14 a 2026-12-20",
+   "pct_do_alvo_assinantes_pagos_novos": 9.0,
+   "leitura": "2026-12-17T21:45-03:00",
+   "fonte": "carnucci-dados/resumo/meta_pct.json",
+   "amostra": "<30",
+   "leituras_anteriores": "5,0% em 15/12 09h06 (merito/metas.json); 7% em 17/12 sem hora (Arquivista 16/12). Mesma semana acumulada.",
+   "semana_anterior_pct": 11.0,
+   "semana_anterior_obs": "revisada na leitura de 17/12 21h45 (o CEREBRO dizia 10%)"
+  },
+  "teste_para_pago": {
+   "coorte": "testes de 06/12 a 10/12 (dia RevenueCat 21h-21h), teste de 7 dias",
+   "leitura": "2026-12-17T21:23-03:00",
+   "fonte": "carnucci-dados/produto/MINHAMOTO-TRIALS.md",
+   "pct_com_pendentes": 24.1,
+   "pct_regua_leo_pagaram_sobre_resolvidos": 32.2,
+   "amostra": "30 a 99",
+   "por_dia_pct": {"06/12": 29.2, "07/12": 11.4, "08/12": 50.0, "09/12": 33.3, "10/12": 20.0},
+   "obs": "ainda há pendentes 'vão converter'; 11/12 cobra em 18/12; coorte 06-13/12 fecha em 20/12. Referência RevenueCat 2026 para teste de 5 a 9 dias: 37,4% (decisoes.md 17/12)."
+  },
+  "funil_app_posthog": {
+   "leitura": "2026-12-17 (NOTAS.md, 16h41)",
+   "fonte": "carnucci-dados/desempenho/NOTAS.md",
+   "coorte_06_07_12": {
+    "amostra": "100+",
+    "abriu_para_cadastro": 31.4,
+    "cadastro_para_moto": 75.0,
+    "moto_para_paywall": 97.3,
+    "paywall_para_iniciou_compra": 87.6,
+    "iniciou_compra_para_teste": 37.8,
+    "abriu_para_teste": 7.6,
+    "obs": "maior abandono antes do cadastro, concentrado no Android (/comecar e /auth)"
+   },
+   "coorte_09_16_12_jornada_com_quiz": {
+    "amostra": "100+",
+    "abriu_para_jornada": 61.1,
+    "jornada_para_quiz": 86.4,
+    "quiz_para_paywall": 99.2,
+    "paywall_para_tocou_comecar": 49.2,
+    "tocou_comecar_para_iniciou_compra": 81.4,
+    "iniciou_compra_para_teste": 37.5,
+    "abriu_para_teste": 7.9,
+    "obs": "cerca de 55% cancela a folha de pagamento da loja depois de tocar em começar"
+   }
+  },
+  "anuncio": {
+   "gasto_por_dia": "sim em 15/12 e 16/12 (2 campanhas); 17/12 só aparece na coleta de 18/12",
+   "fonte": "carnucci-dados/produto/MINHAMOTO-TRIALS.md e desempenho/diario/"
+  }
+ },
+ "corretores": {
+  "custo_por_venda_pct_do_teto": 61,
+  "lucro_por_dia_pct_da_meta": 8,
+  "periodo": "08/12 a 16/12 (UTMify até 16/12 20h40 + resto de 16/12 pela Meta)",
+  "leitura": "2026-12-17T20:40-03:00",
+  "fonte": "carnucci-dados/desempenho/NOTAS.md (placar 17/12)",
+  "amostra": "30 a 99",
+  "dia_16_12_pct_do_teto_meta_pixel": 61,
+  "dia_17_12": "sem dado: UTMify deslogada no Chrome Browser 1 (o Léo precisa logar de novo)",
+  "ligadas_ou_com_gasto_em_16_12": ["LC8", "C07", "LC7", "AP-4", "C-02"],
+  "obs": "AP-4 e C-02 gastaram em 16/12 sem venda (Meta); LC8, C07 e LC7 venderam."
+ }
+}
