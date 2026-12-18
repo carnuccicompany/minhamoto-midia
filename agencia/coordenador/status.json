@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-17T08:45:00-03:00",
+ "rodada": "2026-12-17T21:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Posts do horário 21h02, Arquivar 23h41, Troca perfil antigo 08h17, Caixa 15h23, placar trials 21h17, Corretores placar 20h34, Mesa 16/12 10h37, Respostas 13h13, Arquivista 22h47, Resumo caixa 07h53, Vigia cobranças 08h13). Nada re-disparado.",
+  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Conselho 19h23, Arquivar 19h41, Radar mercado, Relatório semanal etc.); Vigia atual PENDING (é esta rodada). Nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,22 +17,24 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa NÃO disparada: sem P1 aberta/devolvida; nenhuma demanda atrasada há 2+ dias (a mais velha venceu 16/12 12h); Mesa agendada 23/12",
+  "Mesa NÃO disparada: sem P1 aberta vencida (master-2 P1 vence 18/12 12h) e a única atrasada (cria-3, P3) venceu hoje 12h, ainda não tem 2+ dias; Mesa rodou 16/12, próxima 23/12",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada por decisão do Léo em 11/12; já avisado antes)"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-17",
+  "data_utc_hoje": "2026-12-18",
   "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-12-17.json",
   "erros": [],
-  "linha": "insights-2026-12-17.json coletado 17/12 05h54 BRT · erros vazio"
+  "linha": "último insights-2026-12-17.json coletado 17/12 05h54 BRT; aguardando cron 23h41 BRT · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": [],
+  "P1_aberta": [
+   "D-20261210-master-2 (no prazo, vence 18/12 12h; depende de edição da tarefa Arquivista pelo QG)"
+  ],
   "atrasadas_2d+": [],
   "mesa": "rodou 16/12 10h37; próxima agendada 23/12"
  },
