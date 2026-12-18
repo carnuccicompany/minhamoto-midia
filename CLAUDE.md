@@ -38,7 +38,7 @@ Repositório da agência Carnucci (Léo e Davi). Aqui ficam as regras, os playbo
 - O Léo vai trabalhar só pelo celular. Produção (vídeo, criativo, roteiro) roda em **sessão do Claude Code na nuvem** (claude.ai/code ou aba Code do app), ambiente **Default**. Nada pode depender do notebook ligado.
 - **Voz (ElevenLabs) é pela API, não pelo Chrome:** a chave fica guardada como segredo de rede do ambiente Default (host `api.elevenlabs.io`, cabeçalho `xi-api-key`); o proxy põe a chave sozinho. Chame a API sem chave nenhuma no código (se a biblioteca exigir, passe um texto qualquer). **Nunca** peça, grave ou imprima a chave.
 - Pela API dá pra listar vozes da conta e da biblioteca, adicionar voz, testar várias vozes no mesmo trecho, criar voz por descrição, ajustar estabilidade/estilo/velocidade, alinhamento pra legenda e efeitos sonoros. Teste de voz vai pro Léo numa página com um player por voz.
-- Entrega no celular: vídeo pronto vai numa página (artifact) com botão de salvar na galeria, igual à "Fila do perfil novo". Nada de salvar só no PC.
+- Entrega no celular: segue a regra da seção acima (commit num ramo com o link do GitHub); quando a sessão tiver ferramenta de artifact, também numa página com botão de salvar na galeria. Nada fica só no PC.
 
 ## Manter este repositório como memória compartilhada (regra de 29/11)
 Tudo o que o Léo ou o Davi disserem em qualquer chat e for útil pro Claude Code (MinhaMoto, Corretores ou só do Claude Code), e tudo o que o Claude achar bom pro próprio aprendizado, vai pra cá e recebe push, sem precisar pedir. Assim todas as conversas e o Claude Code trabalham com a mesma informação.
