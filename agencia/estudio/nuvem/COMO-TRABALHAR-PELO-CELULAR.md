@@ -35,7 +35,7 @@
 - Tarefa agendada (rotina) também roda na nuvem com o notebook desligado, com essas mesmas regras.
 
 ## Onde está o motor do mascote
-- `agencia/estudio/motores/mascote/barato/`: troca só a boca das cenas aprovadas e não gasta crédito de vídeo.
+- ~~`agencia/estudio/motores/mascote/barato/`: troca só a boca das cenas aprovadas.~~ **Reprovado pelo Léo em 18/12** (boca errada às vezes, bochecha esquisita). Fica só como teste técnico; ver erro 41 em `ERROS-QUE-NAO-SE-REPETEM.md`.
   - `cenas/s1..s7.mp4`: as 7 cenas aprovadas do episódio 1.
   - `fala2.py`: `fala2.py <cena> <quadro inicial> <audio> "<texto exato>" <saida.mp4>`. O texto precisa ter o mesmo número de palavras que o Whisper ouvir.
   - `banco.py` monta o banco de bocas (`banco.npz`, gerado na hora e fora do git). `rosto.py` acha o rosto em cada quadro (`r1..r7.npy`).

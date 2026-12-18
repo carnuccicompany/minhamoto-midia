@@ -31,7 +31,7 @@ Repositório da agência Carnucci (Léo e Davi). Aqui ficam as regras, os playbo
 ## Sessão na nuvem (sem o notebook do Léo; Léo viaja a partir de 23/12)
 - Se você roda na nuvem (claude.ai/code), leia `agencia/estudio/nuvem/COMO-TRABALHAR-PELO-CELULAR.md`. Pastas do notebook (`_tmp`, Documentos) e a memória local não existem aí; tudo que vale está neste repositório.
 - Léo acompanha pelo celular: português informal, recados curtos, vídeo entregue por commit num ramo com o link do GitHub.
-- Mascote: voz oficial "Mascote MinhaMoto" no ElevenLabs (chave entra sozinha pelo segredo de rede; nunca peça a chave no chat). Vídeo-modelo aprovado: Papo de Garagem 01 v4; episódios novos usam `agencia/estudio/motores/mascote/barato/` (troca só a boca das cenas aprovadas, sem gastar crédito de vídeo).
+- Mascote: voz oficial "Mascote MinhaMoto" no ElevenLabs (chave entra sozinha pelo segredo de rede; nunca peça a chave no chat). Vídeo-modelo aprovado: Papo de Garagem 01 v4; ~~episódios novos usam o motor `barato/`~~ (reprovado em 18/12: fala nova precisa de vídeo de IA com a voz como referência, a partir de `agencia/estudio/quadros/mascote/referencia-ia-limpa.png`).
 
 ## Manter este repositório como memória compartilhada (regra de 29/11)
 Tudo o que o Léo ou o Davi disserem em qualquer chat e for útil pro Claude Code (MinhaMoto, Corretores ou só do Claude Code), e tudo o que o Claude achar bom pro próprio aprendizado, vai pra cá e recebe push, sem precisar pedir. Assim todas as conversas e o Claude Code trabalham com a mesma informação.
