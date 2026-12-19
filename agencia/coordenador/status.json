@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-18T08:45:00-03:00",
+ "rodada": "2026-12-18T21:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Treino 18/12, Resumo da caixa 18/12, Troca/Arquivar, Conselho 17/12 etc.); Vigia atual PENDING (é esta rodada). Nada re-disparado por falha.",
+  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Fechamento da semana 18/12, Folha de sexta 18/12, Painel/Troca/Placar etc.); Vigia atual PENDING (é esta rodada). Nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,26 +17,26 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas disparada 1x (regra: P1 D-20261210-master-2 aberta e Mesa não rodou hoje; a P1 depende de edição da tarefa Arquivista pelo QG, a Mesa só cobra/registra)",
+  "Mesa de Demandas NÃO disparada: já rodou hoje 18/12 11h40 (disparada pela rodada das 8h39)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada por decisão do Léo em 11/12; já avisado antes)"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-18",
+  "data_utc_hoje": "2026-12-19",
   "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-12-18.json",
   "erros": [],
-  "linha": "último insights-2026-12-18.json coletado 18/12 05h49 BRT · arquivo de hoje existe · erros vazio"
+  "linha": "último insights-2026-12-18.json coletado 18/12 05h49 BRT · aguardando cron das 23h41 BRT · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [
-   "D-20261210-master-2 (vence 18/12 12h; depende do QG editar a tarefa Arquivista)"
+   "D-20261210-master-2 (venceu 18/12 12h; depende do QG editar a tarefa Arquivista; cobrada pela Mesa 18/12)"
   ],
   "atrasadas_2d+": [],
-  "mesa": "disparada 18/12 08h40 (Vigia); regular próxima 23/12"
+  "mesa": "rodou 18/12 11h40; regular próxima 23/12"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
