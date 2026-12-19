@@ -1,26 +1,34 @@
 {
  "_leia": "Ponte de % (resolução 048, liberada pela decisão do Léo de 15/12 16h40 depois do teste falho de 17/12). Gravado pelo Arquivista a partir do carnucci-dados (privado). Só % e faixa de amostra (<30, 30 a 99, 100+); nunca R$ nem número absoluto. % sem data e hora não vale (Shelby, 17/12).",
- "gravado_em": "2026-12-17T23:00-03:00",
+ "gravado_em": "2026-12-18T23:10-03:00",
  "minhamoto": {
   "meta_semana": {
    "semana": "2026-12-14 a 2026-12-20",
-   "pct_do_alvo_assinantes_pagos_novos": 9.0,
-   "leitura": "2026-12-17T21:45-03:00",
+   "pct_do_alvo_assinantes_pagos_novos": 12.0,
+   "leitura": "2026-12-18T21:39-03:00",
    "fonte": "carnucci-dados/resumo/meta_pct.json",
    "amostra": "<30",
-   "leituras_anteriores": "5,0% em 15/12 09h06 (merito/metas.json); 7% em 17/12 sem hora (Arquivista 16/12). Mesma semana acumulada.",
+   "leituras_anteriores": "5,0% em 15/12 09h06; 9% em 17/12 21h45; 12,0% em 18/12 15h27 (fechamento do Shelby). Mesma semana acumulada.",
    "semana_anterior_pct": 11.0,
-   "semana_anterior_obs": "revisada na leitura de 17/12 21h45 (o CEREBRO dizia 10%)"
+   "semana_anterior_obs": "revisada para 11,0% (decisoes.md e fechamento de 18/12; a Folha de 18/12 ainda diz 10,0%)"
   },
   "teste_para_pago": {
-   "coorte": "testes de 06/12 a 10/12 (dia RevenueCat 21h-21h), teste de 7 dias",
-   "leitura": "2026-12-17T21:23-03:00",
+   "coorte": "testes de 06/12 a 11/12 (dia RevenueCat 21h-21h), teste de 7 dias",
+   "leitura": "2026-12-18T21:23-03:00",
    "fonte": "carnucci-dados/produto/MINHAMOTO-TRIALS.md",
-   "pct_com_pendentes": 24.1,
-   "pct_regua_leo_pagaram_sobre_resolvidos": 32.2,
+   "pct_com_pendentes": 28.0,
+   "pct_regua_leo_pagaram_sobre_resolvidos": 36.5,
+   "pct_teto_se_todos_pendentes_pagarem": 43.9,
    "amostra": "30 a 99",
-   "por_dia_pct": {"06/12": 29.2, "07/12": 11.4, "08/12": 50.0, "09/12": 33.3, "10/12": 20.0},
-   "obs": "ainda há pendentes 'vão converter'; 11/12 cobra em 18/12; coorte 06-13/12 fecha em 20/12. Referência RevenueCat 2026 para teste de 5 a 9 dias: 37,4% (decisoes.md 17/12)."
+   "por_dia_pct": {
+    "06/12": 33.3,
+    "07/12": 14.3,
+    "08/12": 50.0,
+    "09/12": 33.3,
+    "10/12": 20.0,
+    "11/12": 66.7
+   },
+   "obs": "ainda há pendentes 'vão converter' (a maioria de 07/12); coorte 06-13/12 fecha em 20/12. Referência RevenueCat 2026 para teste de 5 a 9 dias: 37,4%. Dias com amostra <30 (09, 10 e 11/12) são só pista."
   },
   "funil_app_posthog": {
    "leitura": "2026-12-17 (NOTAS.md, 16h41)",
@@ -48,20 +56,48 @@
    }
   },
   "anuncio": {
-   "gasto_por_dia": "sim em 15/12 e 16/12 (2 campanhas); 17/12 só aparece na coleta de 18/12",
+   "gasto_por_dia": "sim em 15, 16 e 17/12 (2 campanhas); 18/12 só aparece na coleta de 19/12",
    "fonte": "carnucci-dados/produto/MINHAMOTO-TRIALS.md e desempenho/diario/"
   }
  },
  "corretores": {
-  "custo_por_venda_pct_do_teto": 61,
+  "custo_por_venda_pct_do_teto": 60,
   "lucro_por_dia_pct_da_meta": 8,
-  "periodo": "08/12 a 16/12 (UTMify até 16/12 20h40 + resto de 16/12 pela Meta)",
-  "leitura": "2026-12-17T20:40-03:00",
-  "fonte": "carnucci-dados/desempenho/NOTAS.md (placar 17/12)",
+  "periodo": "08/12 a 16/12 (UTMify; fechamento do Shelby de 18/12)",
+  "leitura": "2026-12-18T19:24-03:00",
+  "fonte": "agencia/conselho/fechamento-semana-2026-12-18.md e carnucci-dados/desempenho/NOTAS.md",
   "amostra": "30 a 99",
-  "dia_16_12_pct_do_teto_meta_pixel": 61,
-  "dia_17_12": "sem dado: UTMify deslogada no Chrome Browser 1 (o Léo precisa logar de novo)",
-  "ligadas_ou_com_gasto_em_16_12": ["LC8", "C07", "LC7", "AP-4", "C-02"],
-  "obs": "AP-4 e C-02 gastaram em 16/12 sem venda (Meta); LC8, C07 e LC7 venderam."
+  "meta_pixel_11_a_17_12": {
+   "custo_por_compra_pct_do_teto": 69,
+   "amostra": "30 a 99",
+   "fonte": "carnucci-dados/desempenho/semanal.md (coleta 18/12 21h39)"
+  },
+  "dia_17_12_meta_pixel": {
+   "custo_por_compra_pct_do_teto": 38,
+   "lucro_estimado_pct_da_meta": 15,
+   "amostra": "<30",
+   "com_gasto": [
+    "LC7",
+    "C07",
+    "LC8"
+   ],
+   "obs": "estimativa pela Meta, não UTMify"
+  },
+  "dia_18_12": "sem dado: UTMify deslogada no Chrome Browser 1 desde 17/12",
+  "vencedores_7_dias_meta": [
+   "C07",
+   "LC8",
+   "AP-1",
+   "LC7"
+  ],
+  "abaixo_da_media": [
+   "AP-4",
+   "C03",
+   "C-02"
+  ],
+  "sem_resultado": [
+   "C-10",
+   "K-13"
+  ]
  }
 }
