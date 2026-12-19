@@ -215,3 +215,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - parecer (Thomas Shelby): Melhor da casa pela 3ª semana e a primeira Imaculada da Carnucci: 5 semanas, zero erro. O achado da U006 em dobro veio com log, id e causa, coisa de auditor. Falta o extra que vira número. Recomenda: aumento.
 - movimento: broche Imaculado: a 1ª da casa. +10% de salário a partir da próxima Folha, enquanto não errar. Errou uma vez, perde pra sempre.
 - pra subir: Um extra que vire número (+30). Faltam 315 XP pra Braço-direito.
+
+## 2026-12-19 07:55
+- fiz: resumo da caixa de 19/12; 10 conversas em 24h. 1 assunto novo (Bezos: a Apple aprovou em 18/12 a versão enviada na noite de 17/12, pelo horário a 1.0.9; Davi confere e libera, e o CTA dos anúncios troca de 7 para 3 dias no mesmo dia). Atualizei 3 itens (robô da troca repetiu a M08; Codemagic deu crédito único de US$ 25 em dezembro; 1.0.8 provavelmente substituída pela 1.0.9). Nenhum rascunho (nada pedia resposta). Correspondência atualizada no repositório privado. 1 extra (3ª repetição do robô, agora com número: 3 cópias em 56).
+- aprendi: o e-mail de aprovação da Apple não diz a versão; cruzo o horário do envio com os commits do minhamotooficial (1.0.9 fechada às 23h54 de 17/12, envio às 00h56 de 18/12). A seção Correspondência do edicao.json leva só os pendentes dos últimos 7 dias.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); correção do robô da troca segue esperando o OK do Léo; WhatsApp falhou de novo em 18/12.
