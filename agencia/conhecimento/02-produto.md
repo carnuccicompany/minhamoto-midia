@@ -25,6 +25,6 @@ _Status: pré-preenchido pelo Claude em 23/11/2026; inclui também o produto dos
 ## Perguntas pro Léo
 - [x] O que o app faz, em uma frase que um motoqueiro entende? → "Tudo da sua moto num lugar só" (Léo, 23/11).
 - [x] Quais as 5 funções que mais seguram o assinante? → Ainda sem dado; a aposta é plano de revisão, lembretes, histórico e documentos (Léo, 23/11). Turing confirma quando o RevenueCat/AppsFlyer tiverem uso por função.
-- [x] Planos e preços hoje? (~~teste grátis: NÃO existe, Léo 20/11~~ superado: há teste de 7 dias com cartão, Léo 30/11; vitrine "por R$19,90"; planos à venda: mensal e anual, ver linha de preço acima)
+- [x] Planos e preços hoje? (~~teste grátis: NÃO existe, Léo 20/11~~ superado: há teste de 7 dias com cartão, Léo 30/11; vitrine "por R$19,90"; planos à venda: mensal e anual, ver linha de preço acima) ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo só com OK do Léo (D-20261217-produto-3).
 - [x] O que vem nas próximas versões? → Depois da build desta semana (estética + AppsFlyer): foco máximo em VENDER (Léo, 23/11).
 - [x] Qual a maior reclamação do produto hoje? → Ainda não sabemos (pouca avaliação) (Léo, 23/11).

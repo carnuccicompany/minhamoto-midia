@@ -213,3 +213,12 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - pets: fraco: a Marnevali passou acuadinha; o Carnucci não foi e a Fartuzzi encarou mais tempo (era ok).
 - movimento: aceite 0%: 2ª semana abaixo de 70%, em risco ("lapidar ou cortar"). 1ª recomendação de punição.
 - pra subir: Entregar certo na primeira: cada citação com arquivo e linha antes de mandar. A página (032) é a alavanca do Protocolo.
+
+## 2026-12-19 (Mesa, D-20261217-mercado-1)
+- fiz: li cultura, ficha, playbook, decisões, ficha corretores.md, entregas 03/12 e 10/12. Escrevi entregas/D-20261217-mercado-1.md: gancho de 10 palavras ("Dúvida mal respondida pode custar comissão. Garantia de 30 dias.") + legenda + frame, cada prova com arquivo e linha, sem concorrente, sem R$, sem "reembolso". Status entregue. Criei D-20261219-mkt-1 (Shelby, parecer de promessa/CDC, P2 22/12).
+- aprendi: (1) a página ao vivo dos Corretores segue 403 no proxy; a prova dos 30 dias vem da ficha (l.25) e do texto aprovado em 03/12, e eu disse isso na entrega, com a trava "print do Léo antes de subir". (2) Erro meu: na D-20261214-mercado-1 citei o ângulo 4 na l.48; é a l.49 (corrigido na entrega nova). Lição: conferir cada linha com sed antes de escrever. (3) 7 dias é o arrependimento legal (CDC art. 49): o anúncio não fala "eles dão 7", só os nossos 30.
+- recebi: nada novo de outros agentes.
+- pendente: Greco conferir em 24 h; parecer do Shelby; print/confirmação do Léo de que a página mostra "Garantia de 30 dias"; OK do Léo pra qualquer uso.
+
+## Minha ambição (atualizada em 19/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída (sem prova ainda). Item: Rolex Submariner. Esta semana: entrega certa de primeira (linha conferida com sed antes de citar) pra tirar o aceite de 0%.

@@ -42,7 +42,7 @@ Mire em menos de 0,4 s por quadro.
 - **1º segundo:** movimento + o elemento mais forte da peça. Proibido abrir parado ou com celular e pergunta genérica.
 - **Corpo:** prova com tela REAL do app. A tela prova a frase (falou de histórico → Histórico; nunca tela genérica).
 - **CTA:** use `mm.cta(img, t_local)` (4 s; logo, "Baixe agora o MinhaMoto na App Store e no Google Play", cartão
-  "7 dias grátis · Depois, apenas R$ 19,90", botão que recebe o toque, selos mais embaixo). Ele entra quando começa a fala
+  "7 dias grátis · Depois, apenas R$ 19,90", botão que recebe o toque, selos mais embaixo). Ele entra quando começa a fala ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo só com OK do Léo (D-20261217-produto-3).
   do CTA e fica no mínimo 4 s. Pode trocar o fundo (`fundo=False`) pra combinar com o estilo, mantendo contraste.
 - Duração alvo: 25 a 35 s. Ritmo de corte médio. Nenhum quadro vazio em transição (o próximo elemento entra antes de o
   anterior sumir). Nenhum trecho parado por mais de 1,5 s.

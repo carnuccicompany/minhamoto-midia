@@ -132,3 +132,8 @@
 - Entregues: professor-3 (R8/DEX/P90), trafego-3 de 14/12 (eventos de compra) e trafego-3 de 17/12 (datas do desconto e do aviso). Criada D-20261218-produto-1 (Tráfego, print de valor por plataforma, 24/12).
 - Acompanhar: respostas do Davi (DEX, P90, versão do Android, liberação da 1.0.8); marcos do R8: build interna até 09/01, produção gradual até 23/01 (sugestão, Davi decide); prazo do Google 15/02/2027.
 - Regra pra mim: conferir o nome do evento no código antes de aceitar a premissa de uma demanda.
+
+## Rodada 19/12
+- Entregue: D-20261217-produto-1 (mapa de medição da 1.0.9; P-004 v2 superada). Criada D-20261219-produto-1 (dados, consultas por plataforma/versão, 26/12).
+- Acompanhar: resposta do Davi ao `aviso_ligado` (sim/não); quando a 1.0.9 chegar a uma loja, conferir se `modo`/`modo_pedido` aparecem no PostHog; teste→pago só com RevenueCat/lojas.
+- Regra pra mim: dizer na entrega o que não li (campos do RevenueCat) e conferir o evento no código antes de prometer métrica.

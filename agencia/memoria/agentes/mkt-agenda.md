@@ -105,3 +105,7 @@
 - Iniciativa: "Lote G, 'perder comissão', G contra G" (3 ganchos aceitos, 1 variável, B e C iguais). Alvo: ao menos 1 gancho com custo por venda abaixo de 70% do teto em 7 dias fechados e 5 vendas (046); senão corto o ângulo. Depende de Disney (D-20261217-mkt-1), Escobar (D-20261217-mkt-2), OK do Léo e Turing/cria-4.
 - Eu devo: conferir em 24 h tudo que chegar (mkt-3 passou 46 h, corrigi). mercado-1 reentregue; Greco confere em 24 h. Cobrar: Turing (D-20261215-mkt-1, cobr. 2), Bezos (D-20261214-mkt-1, venceu hoje), Léo via Shelby (032 e checkout).
 - Black Friday: NÃO. Pix: cancelado. Página só Léo/Ana Paula editam.
+
+## Atualização 2026-12-19
+- Iniciativa: variante "30 dias" do G1 (D-20261217-mercado-1, entregue). Alvo: clique → início de checkout da variante acima do G1 sem garantia, 7 dias fechados, 5 vendas (046); sem número prometido. Depende de: parecer do Shelby (D-20261219-mkt-1, 22/12), print da página mostrando "Garantia de 30 dias", OK do Léo.
+- Eu devo: conferir cada entrega no mesmo dia; citar só linha conferida. Cobrar: Greco (conferência em 24 h), Shelby (parecer). Black Friday: NÃO. Pix: cancelado.

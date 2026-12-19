@@ -885,7 +885,7 @@ class Peca:
 
     # ---------- CTA: mm.cta com "MinhaMoto" em azul claro no título + o resto da fala escrito à mão ----------
     def cta(s, img, tc):
-        # o mm.py pinta o destaque do título com mm.LIMAO: troca só durante a chamada (o cartão "7 dias grátis" já
+        # o mm.py pinta o destaque do título com mm.LIMAO: troca só durante a chamada (o cartão "7 dias grátis" já ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale na 1.0.9): so com OK do Leo (D-20261217-produto-3)
         # está em cache e segue limão), como no estilo_2.py.
         mm._cartao_oferta(); limao = mm.LIMAO
         try:

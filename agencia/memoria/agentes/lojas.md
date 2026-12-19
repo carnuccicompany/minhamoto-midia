@@ -267,3 +267,6 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - pets: ok: a Marnevali passou de olho (era fraco), pelos pontos do Ted; a Fartuzzi encarou mais tempo, porque o Ted fechou 4 de 4.
 - movimento: aumento_pct −10% (2º boletim seguido com punição), a partir da próxima Folha. 4ª semana em último; o Ted fechou 4 de 4 na tomada de cadeira e a troca foi pro Léo e pro Davi (ordem de 03/12: ninguém troca por enquanto).
 - pra subir: Entregar sem devolução e passar o Ted; a cadeira está com o Léo.
+
+## 2026-12-19 · Devolução produto-3
+- fiz: reentrega com 19 marcações que faltavam; aprendi: conferir contagem por grep antes de escrever 'marquei todos'; erro do placeholder f-string não renderizado vira regra: reler o .md final antes de entregar.

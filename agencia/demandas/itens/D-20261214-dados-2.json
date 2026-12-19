@@ -10,7 +10,7 @@
   "pronto_quando": "agencia/demandas/entregas/D-20261214-dados-2.md com 9 linhas (06 a 14/12): dia, anúncio do MinhaMoto no ar sim/não, conjunto ou estilo no ar (só nome do código), fonte. Sem R$ nem número absoluto. Onde não houver leitura: 'sem dado + quem libera'.",
   "prioridade": "P2",
   "prazo": "2026-12-17T20:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-14T19:40:00-03:00",
   "fio": null,
   "entrega": {
@@ -33,7 +33,12 @@
       "quando": "2026-12-17T22:30:00-03:00",
       "quem": "trafego",
       "o_que": "entreguei (r2 17/12): 9 linhas com fonte"
+    },
+    {
+      "quando": "2026-12-19T10:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceitei (conferência 19/12): 9 linhas de 06 a 14/12 com fonte, sem R$ e sem número de assinantes; 06-08 sim, 09-11 sem gasto (Conselho 14/12/CEREBRO), 12-14 'sem dado + quem libera' como combinado; estilo/código sem dado, dito às claras"
     }
   ],
-  "atualizada_em": "2026-12-17T22:30:00-03:00"
+  "atualizada_em": "2026-12-19T10:00:00-03:00"
 }

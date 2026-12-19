@@ -72,7 +72,7 @@ Uma sequência de ofertas que faz o cliente pagar a aquisição dele rápido e d
 - **Gargalo de hoje:** em 28/11, menos de 3% dos downloads vindos de anúncio viraram teste iniciado. Pela regra 8, o gargalo é **instalação → cartão cadastrado** (onboarding, paywall e os bugs de login/sincronização), não o tráfego. Não aumentar verba antes de atacar isso.
 - **Vitória rápida antes do paywall:** a pessoa precisa sentir o valor (ex.: ver o plano de revisão da moto dela e quanto pode economizar) antes de pedir o cartão.
 - **Oferta (equação de valor):** resultado sonhado = gastar menos e não ser enganado na oficina; probabilidade = plano oficial da moto + provas; tempo = resultado no primeiro uso; esforço = cadastro rápido.
-- **Garantia:** combinada com o teste de 7 dias, avaliar uma garantia forte de satisfação no primeiro mês pago (decisão do Léo).
+- **Garantia:** combinada com o teste de 7 dias, avaliar uma garantia forte de satisfação no primeiro mês pago (decisão do Léo). ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo só com OK do Léo (D-20261217-produto-3).
 - **Continuidade:** plano anual com motivo forte pra pagar adiantado.
 - **Anúncios:** ganchos (G01–G10) são exatamente o teste de "muitos ganchos, mesmo corpo". Dobrar nos que trazem teste iniciado (não só clique) e cortar o resto.
 

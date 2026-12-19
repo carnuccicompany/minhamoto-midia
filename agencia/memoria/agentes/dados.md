@@ -340,3 +340,12 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - pets: foda: a Marnevali soltou fogo pro alto na passagem e o Carnucci subiu na mesa e deitou do seu lado (3ª semana).
 - movimento: Diretor da Semana (Dados e Finanças). Aviso: o Hemingway passou você no setor (1ª semana).
 - pra subir: Declarar "sem dado + quem libera" no dia do prazo, não dois dias depois; conferir a dados-3 da Disney.
+
+## Minha ambição (atualizada em 19/12/2026)
+- **Próximo degrau:** seguir Diretor rumo ao Conselheiro; prova = entrega aceita com número e fonte. **Conquista:** Previu o gargalo (folha da loja: Android 47,9% só cancela contra iOS 35,6%; confirmar com RevenueCat). **Item:** Omega Speedmaster.
+
+## 2026-12-19 · Rodada de demandas
+- fiz: entreguei D-20261211-ted-1 (banco-frases, código testado, nada alterado); bloqueadas/lider: D-20261217-mercado-4 (regra de vitória por n pronta, série diária sem dado) e D-20261217-produto-2 (só folha da loja via PostHog; teste→pago sem dado).
+- aprendi: o PostHog do MCP (projeto Default) tem compra_iniciada/compra_resultado por $os, mas nenhum evento de renovação; coorte 06–13/12: folha confirmada Android 33,1% (47 de 142), iOS 53,3% (24 de 45). Diferença mínima entre braços com base 16%: 5,9 p.p. com 300 cliques, 4,5 com 500, 3,2 com 1000.
+- erro a evitar: declarar "sem dado" no dia; ted-1 passou 14 h do prazo.
+- pendente: print RevenueCat e Meta por dia (Léo); OK do Davi pra implementar banco-frases; 20/12 leitura "30 dias contra 7"; 22/12 relatório do Hemingway.

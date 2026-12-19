@@ -267,3 +267,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 - parecer (Thomas Shelby): Produto leu o código e achou o que mexe no teste → pago. A autópsia aponta a etapa dele, e a 1.0.9 é a resposta. Fonte certa na primeira. Recomenda: manter.
 - pets: ok: a Marnevali passou de olho; o Carnucci deu uma volta na mesa e não parou.
 - pra subir: Fonte certa na primeira; tocar o mapa de medição da 1.0.9 (produto-1) até 20/12, agora sem o Jobs.
+
+## 2026-12-19 · entrega D-20261217-produto-1 (mapa de medição da 1.0.9)
+- fiz: `git fetch origin` antes (ponta `e8a5997f`, virada `bcd65f18`); mapeei por evento (arquivo:linha) clique em Assinar (`paywall_comecar_tocado modo=direta`), "3 dias grátis" (`paywall_teste_aberto`), `compra_resultado` com `modo` (real) e `modo_pedido` (pedido). Achei 2 lacunas: nenhum evento do aviso ligado e teste→pago invisível ao app (o webhook do RevenueCat só acorda a leitura de acesso, não vai ao PostHog). Marquei a P-004 v2 como superada. Criei D-20261219-produto-1 (dados, consultas por plataforma/versão). Pergunta sim/não ao Davi: campo `aviso_ligado` (recomendo sim).
+- aprendi: `modo` ≠ `modo_pedido`: a diferença é justamente o "Assinar que a Apple virou teste"; o botão grande nunca abre teste. Nomes de campo do RevenueCat não li nesta sessão: avisei na entrega.
+- pendente: Davi (sim/não do `aviso_ligado`; TestFlight; liberação da 1.0.8); dados (D-20261217-produto-2 e D-20261219-produto-1).
+
+## Minha ambição (atualizada em 19/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: lacuna de medição (aviso sem evento, teste→pago invisível) apontada antes da build chegar à loja. **Item:** Macallan 18 acima de C$ 175 (saldo 588). Regra: só vale com prova.

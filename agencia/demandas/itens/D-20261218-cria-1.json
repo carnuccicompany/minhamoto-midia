@@ -10,16 +10,25 @@
  "pronto_quando": "2 linhas em agencia/demandas/entregas/: (1) cr-f5-1-carteirinha aceito ou recusado com motivo; (2) 'nenhum dos 5 no ar' ou a lista dos que estão (lida no Gerenciador, sem R$ nem número absoluto). Nada sobe, nada mexe em campanha.",
  "prioridade": "P2",
  "prazo": "2026-12-21T12:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-18T09:00:00-03:00",
  "fio": "F-010",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261218-cria-1.md",
+  "resumo": "(1) cr-f5-1-carteirinha aceito (FAMILIAS.md l.11, aprovado 14/12); meu \"reservado\" de 15/12 estava errado. (2) Nenhum dos 5 no ar pelos registros públicos (CEREBRO, trafego-2, lojas-4); sem leitura do Gerenciador, confirmação de 1 linha fica com Léo/Turing."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-18T09:00:00-03:00",
    "quem": "cria",
    "o_que": "criou (rodada 18/12)"
+  },
+  {
+   "quando": "2026-12-19T10:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "entregue: aceite do código e conferência de 5 estilos no ar (só registros públicos, Gerenciador sem acesso)"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-19T10:00:00-03:00"
 }

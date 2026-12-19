@@ -1,0 +1,27 @@
+{
+  "id": "D-20261219-produto-1",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Consulta pronta no PostHog: 'pago direto' e '3 dias grátis' por plataforma e versão, para rodar no 1º dia da 1.0.9 numa loja",
+  "por_que": "A 1.0.9 passa a cobrar na hora e o teste cai de 7 para 3 dias; sem a consulta pronta a meta (pagantes novos, semana de 14/12 em 12,0% do alvo, esperado 15% a 25%) leva dias para dizer se a mudança ajudou. Os eventos já existem na build (mapa em agencia/demandas/entregas/D-20261217-produto-1.md).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com as consultas descritas (eventos e filtros exatos do mapa, por plataforma e versao_app >= 1.0.9, excluindo com_codigo_amigo e com_desconto_primeira): % pago direto = compra_resultado confirmado com modo=direta ÷ paywall_visto; % abre '3 dias grátis' = paywall_teste_aberto ÷ paywall_visto; % Assinar que virou teste = modo_pedido=direta com modo=teste. Só %, 'x de n', coorte com menos de 30 = 'sem veredito'. Teste→pago depende do RevenueCat: dizer o que falta e de quem. Sem acesso ao dado: bloquear dizendo o quê e de quem.",
+  "prioridade": "P3",
+  "prazo": "2026-12-26T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-19T10:00:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-19T10:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (a partir da entrega de D-20261217-produto-1)"
+    }
+  ],
+  "atualizada_em": "2026-12-19T10:00:00-03:00"
+}

@@ -392,7 +392,7 @@ def _botao(s):
 def _cartao_oferta():
     w, h = 720, 190; lay = novo(tam=(w, h)); d = ImageDraw.Draw(lay)
     d.rounded_rectangle((0, 0, w - 1, h - 1), 38, fill=(255, 255, 255, 30), outline=(255, 255, 255, 70), width=2)
-    t1 = _linha("7 dias grátis", 800, 66, LIMAO, "", LIMAO, 0); lay.alpha_composite(t1, ((w - t1.width) // 2, 14))
+    t1 = _linha("7 dias grátis", 800, 66, LIMAO, "", LIMAO, 0); lay.alpha_composite(t1, ((w - t1.width) // 2, 14))  # ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale na 1.0.9): trocar este texto so com OK do Leo (D-20261217-produto-3)
     t2 = _linha("Depois, apenas R$ 19,90", 600, 40, (226, 234, 248), "", LIMAO, 0); lay.alpha_composite(t2, ((w - t2.width) // 2, 112))
     return lay
 

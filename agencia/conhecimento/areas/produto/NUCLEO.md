@@ -13,7 +13,7 @@ Para: Tony Stark e Steve Jobs. Reescrito em 11/12/2026 pelo professor-chefe. Cur
 ## 2. As regras que mais mexem em venda
 1. Toda proposta diz a etapa (instalação → jornada → paywall → **teste iniciado → aha no D0 → pago** → renovação), a linha de base e o evento.
 2. Sai como página sim/não pro Davi: 1 variável, 50/50 ao mesmo tempo, métrica antes, **versão + commit lidos** (relê na build nova antes de pedir).
-3. **O teste se perde cedo:** 64% dos cancelamentos de teste de 7 dias caem no dia 0–1; nas nossas coortes de 06–10/12, ~1/3 já estava com renovação desligada antes da cobrança. **Ativação no D0 é a alavanca nº 1** (aula 11/12).
+3. **O teste se perde cedo:** 64% dos cancelamentos de teste de 7 dias caem no dia 0–1; nas nossas coortes de 06–10/12, ~1/3 já estava com renovação desligada antes da cobrança. **Ativação no D0 é a alavanca nº 1** (aula 11/12). ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo só com OK do Léo (D-20261217-produto-3).
 4. Candidato a "aha": moto configurada com o km de hoje no D0, logo depois da tela pós-compra (`boas-vindas-pro.tsx`, botão único "Configurar minha moto"). Validar com dado antes de declarar.
 5. **Promessa ao usuário só com leitor no código:** a chave "Me avise antes do teste acabar" grava e nada agenda (P-004). Conferir com `git grep` em src, android/ e ios/.
 6. Teste→pago separa as 4 saídas (pago · cancelou · cobrança recusada em recuperação · perdido por cobrança), iOS e Android separados, só %, <30 = sem veredito, receita depois de reembolso.

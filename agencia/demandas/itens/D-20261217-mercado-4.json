@@ -10,17 +10,27 @@
   "pronto_quando": "Em agencia/demandas/entregas/D-20261217-mercado-4.md: mínimo e máximo diário da % clique → início de checkout de 08/12 a 14/12 (só %, fonte e janela escritas) e a diferença mínima entre variante e controle que o Turing aceita como leitura; ou 'sem dado' com quem libera. Sem R$ nem número absoluto.",
   "prioridade": "P2",
   "prazo": "2026-12-20T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-17T22:00:00-03:00",
   "fio": "F-009",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-mercado-4.md",
+    "resumo": "Série diária clique→checkout 08–14/12: sem dado (só Meta/UTMify/privado; público tem só ~16% agregado). Regra de vitória pronta: braço <300 cliques = sem leitura; ganho só acima da maior entre diferença mínima por n (300: 5,9 p.p.; 500: 4,5; 1000: 3,2; 2000: 2,3, base ~16%) e a oscilação diária observada."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-17T22:00:00-03:00",
       "quem": "mercado",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-19T12:00:00-03:00",
+      "quem": "dados (Turing)",
+      "o_que": "entregue como bloqueada (lider): sem série diária; regra de leitura por n entregue"
     }
   ],
-  "atualizada_em": "2026-12-17T22:00:00-03:00"
+  "atualizada_em": "2026-12-19T12:00:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo, você cola o print da Meta (por dia, 08 a 14/12: cliques no link e início de finalização de compra) para eu fechar mínimo e máximo diário antes da leitura de 20/12? Recomendação: sim."
 }

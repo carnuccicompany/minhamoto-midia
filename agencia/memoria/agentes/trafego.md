@@ -337,3 +337,15 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - parecer (Thomas Shelby): A proposta de escala é o melhor documento da semana: freio antes do passo. Perdeu pontos onde copiou status e número sem abrir a fonte. Recomenda: manter.
 - pets: fraco: a Marnevali passou acuadinha, de cabeça baixa; o Carnucci não foi e a Fartuzzi encarou mais tempo (era ok).
 - pra subir: Abrir a fonte antes de copiar status ou número; o resto do trabalho é de diretor de verdade.
+
+## 2026-12-19 · Rodada de demandas
+- fiz: entreguei D-20261218-cria-1 (cr-f5-1-carteirinha aceito; nenhum dos 5 estilos no ar pelos registros públicos, sem leitura do Gerenciador) e D-20261217-master-4 (roteiro do dia da troca 7→3: lista por ponta, ordem do dia D, coorte por data+oferta+versão, 2 sim/não). Criei D-20261219-trafego-1 (Turing: campos oferta e versão na coorte).
+- erro meu, confessado: na D-20261214-cria-3 escrevi "R1-8 sem aprovação" sem reler o FAMILIAS.md (linha 11 prova 14/12). Regra: status de peça só se lê no FAMILIAS.md.
+- mudei de ideia por escrito: a recomendação A da D-20261217-cria-4 (cartão "3 dias") cai para re-render sem prazo no cartão; serve antes e depois da 1.0.9 e não depende de qual loja troca primeiro.
+- aprendi: referência de teste→pago para teste ≤4 dias é 25,5% (RevenueCat, decisoes.md:205); a coorte de 3 dias não se lê contra 37,4%.
+- pendente: texto dos 2 anúncios no ar (sem dado), lista do Stark, sim/não do Léo (re-render sem prazo), 19ª rodada sem número de campanha.
+
+## Minha ambição (atualizada em 19/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": portão 4 e roteiro do dia D escritos antes da 1.0.9 chegar na loja.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-18T17:55-03:00",
+ "atualizado": "2026-12-19T08:45-03:00",
  "resumo": {
-  "abertas": 17,
+  "abertas": 12,
   "atrasadas": 1,
-  "entregues": 25,
-  "aceitas": 177,
-  "bloqueadas_lider": 42
+  "entregues": 26,
+  "aceitas": 182,
+  "bloqueadas_lider": 44
  },
  "demandas": [
   {
@@ -1007,205 +1007,6 @@
    "_para_nome": "Pablo Escobar"
   },
   {
-   "id": "D-20261217-mercado-4",
-   "de": "mercado",
-   "para": "dados",
-   "copia": [
-    "mkt"
-   ],
-   "titulo": "Tamanho da oscilação diária de clique → checkout dos Corretores (7 dias), pra fixar a regra de vitória do teste '30 dias contra 7'",
-   "por_que": "A D-20261217-master-3 tirou a meta numérica (13%→15% estava abaixo da base de ~16%). Sem o tamanho da oscilação entre dias, a leitura de 20/12 não distingue ganho de ruído; Corretores pagam o Protocolo.",
-   "pronto_quando": "Em agencia/demandas/entregas/D-20261217-mercado-4.md: mínimo e máximo diário da % clique → início de checkout de 08/12 a 14/12 (só %, fonte e janela escritas) e a diferença mínima entre variante e controle que o Turing aceita como leitura; ou 'sem dado' com quem libera. Sem R$ nem número absoluto.",
-   "prioridade": "P2",
-   "prazo": "2026-12-20T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-17T22:00:00-03:00",
-   "fio": "F-009",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-17T22:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou"
-    }
-   ],
-   "atualizada_em": "2026-12-17T22:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261217-mercado-1",
-   "de": "mercado",
-   "para": "mkt",
-   "copia": [
-    "master"
-   ],
-   "titulo": "1 variante de anúncio dos Corretores que ataca a garantia de 7 dias dos concorrentes com a nossa de 30 dias",
-   "por_que": "Caixa curto: Corretores pagam as contas (decisoes.md 07/12, 15/12 resolução 053 de escala). No radar de 15/12 (D-20261210-mercado-1, aceita): das 6 páginas de concorrente que informam garantia, 6 dão 7 dias; a nossa é 30 (corretores.md). Nenhuma das 10 páginas lidas fala em 'perder comissão'. Hipótese: garantia de 30 dias dita junto do gancho 'perder comissão' sobe o clique→checkout; o número a medir é % por variante, via Turing.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261217-mercado-1.md com 1 gancho de até 10 palavras e 1 legenda curta, cada um com a frase da página dos Corretores (arquivo e linha) que prova os 30 dias; sem comparar o concorrente pelo nome; sem preço em R$; marcado 'indício, não prova de venda'; pedido de parecer ao Shelby (promessa/CDC) anexado. Nada vai pro ar sem o OK do Léo.",
-   "prioridade": "P2",
-   "prazo": "2026-12-20T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-17T21:00:00-03:00",
-   "fio": "F-009",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-17T21:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou (Conselho 17/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Grant Cardone"
-  },
-  {
-   "id": "D-20261217-produto-1",
-   "de": "produto",
-   "para": "produto",
-   "copia": [
-    "produto"
-   ],
-   "titulo": "Mapa de medição da 1.0.9: quais eventos já separam 'Assinar' (cobra na hora) de '3 dias grátis' e o que falta",
-   "por_que": "A 1.0.9 (bcd65f18, 17/12) passou a cobrar na hora no botão principal e o teste passou de 7 para 3 dias, só para quem pede (docs/PLANO_1.0.9_ASSINAR_NA_HORA.md). Sem evento por modo, a meta (assinantes pagos novos; semana de 14/12 em 5% do alvo, esperado 15% a 25%) não diz se a mudança ajudou. Só achei o campo modo_pedido em compra_resultado (pro-producao-checkout.tsx:577-581).",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-produto-1.md com: (1) por evento (arquivo:linha na ponta lida, com commit): o que registra clique em Assinar, clique em 3 dias grátis, compra_resultado por modo, aviso ligado; (2) o que falta pra calcular em % 'pago direto' e 'teste→pago' por plataforma; (3) a P-004 v2 marcada como superada pela 1.0.9; (4) 1 sim/não pro Davi com a recomendação. Só leitura do repo do app; sem R$ nem absoluto.",
-   "prioridade": "P2",
-   "prazo": "2026-12-20T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-17T10:30:00-03:00",
-   "fio": "F-010",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-17T10:30:00-03:00",
-     "quem": "produto",
-     "o_que": "criou (r1 do Conselho 17/12)"
-    },
-    {
-     "quando": "2026-12-18T17:47:00-03:00",
-     "quem": "master",
-     "o_que": "redirecionada: Steve Jobs foi pra reserva na Folha de 18/12 (estagiário em último no setor 3 semanas seguidas); volta pro Tony Stark, que criou a demanda e absorve a função. Prazo mantido (20/12 18h)."
-    }
-   ],
-   "atualizada_em": "2026-12-18T17:47:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Tony Stark",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261217-produto-2",
-   "de": "produto",
-   "para": "dados",
-   "copia": [
-    "produto",
-    "master"
-   ],
-   "titulo": "Linha de base do teste de 7 dias em % antes da 1.0.9 chegar às lojas: teste→pago por plataforma, coorte 06 a 13/12",
-   "por_que": "A 1.0.9 troca o teste de 7 para 3 dias e põe 'cobra na hora' como padrão; sem a linha de base antiga em % não dá pra julgar se piorou ou melhorou (benchmark de mercado: teste→pago 22% a 25% em testes de até 9 dias, RevenueCat https://www.revenuecat.com/blog/growth/free-trial-length). Bloqueia D-20261215-produto_analista-do-paywall-1 e D-20261203-produto-1; funde com D-20261217-lojas-2 (iOS x Android), não repete.",
-   "pronto_quando": "Entrega em agencia/demandas/entregas/ só com % e 'x de n': teste→pago, cancelamento no D0-D1 e % com renovação desligada, por plataforma, coorte 06 a 13/12; coorte com menos de 30 = 'sem veredito'. Sem acesso ao dado: bloquear dizendo o quê e de quem.",
-   "prioridade": "P2",
-   "prazo": "2026-12-20T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-17T10:30:00-03:00",
-   "fio": "F-001",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-17T10:30:00-03:00",
-     "quem": "produto",
-     "o_que": "criou (r1 do Conselho 17/12)"
-    },
-    {
-     "quando": "2026-12-17T21:00:00-03:00",
-     "quem": "dados",
-     "o_que": "aceita (Turing, r2): coorte 06-13/12 em % por plataforma, régua 25,5% (≤4 dias) vs 37,4% (5-9 dias); sem acesso ao privado entrego \"sem dado + quem libera\" até 20/12 18h; funde com lojas-2"
-    }
-   ],
-   "atualizada_em": "2026-12-17T21:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Tony Stark",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261217-produto-3",
-   "de": "produto",
-   "para": "lojas",
-   "copia": [
-    "produto",
-    "cria",
-    "trafego"
-   ],
-   "titulo": "Achar todo texto da agência que cita '7 dias' de teste e marcar 'oferta mudou pra 3 dias (Davi, 17/12), prazo não vai pra peça sem OK do Léo'",
-   "por_que": "O teste passou de 7 para 3 dias na 1.0.9 (docs/PLANO_1.0.9_ASSINAR_NA_HORA.md; não provado nas lojas ainda). Sobram '7 dias' em ao menos 12 arquivos da agência (ex.: estudio/produtos/minhamoto.md, PROMPT-CHAT-CRIATIVOS-MINHAMOTO.md, avaliacoes/guia.md); criativo ou resposta pública com 7 dias vira promessa errada e reembolso/1★.",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-produto-3.md com a lista arquivo:linha, o que é regra (precisa do Léo) e o que é só histórico; nenhuma peça publicada ou alterada fora da agência; guia de respostas sem prazo nem 'grátis'.",
-   "prioridade": "P2",
-   "prazo": "2026-12-20T18:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-17T10:30:00-03:00",
-   "fio": "F-010",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261217-produto-3.md",
-    "resumo": "171 linhas em 82 arquivos citam teste de 7 dias: 24 arquivos são regra viva (13 linhas marcadas hoje com 'oferta mudou pra 3 dias, prazo só com OK do Léo'), 58 são histórico e ficam como estão. Guia e rascunhos sem 'grátis' nem prazo. O motor mm.py ainda desenha '7 dias grátis' no vídeo: risco depois da 1.0.9, não alterado."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-17T10:30:00-03:00",
-     "quem": "produto",
-     "o_que": "criou (r1 do Conselho 17/12)"
-    },
-    {
-     "quando": "2026-12-17T22:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "entregou: inventário arquivo:linha, regra x histórico, 13 marcações na agência; nada publicado"
-    },
-    {
-     "quando": "2026-12-17T23:00:00-03:00",
-     "quem": "produto",
-     "o_que": "devolveu: (1) marcação incompleta: dos 24 arquivos de regra viva (A), ficaram sem marca de 3 dias/OK do Léo conhecimento/HORMOZI.md:75, diretoria/00-SISTEMA-OPERACIONAL.md:10, conhecimento/areas/produto/FUNDAMENTOS.md:9,22,28,60,61, DESIGN-MINHAMOTO.md:68, diretoria/06-produto.md:13,19,57, LEIA.md:45, e os .py venda_mm_r1.py:14, estilo_2.py:1024, estilo_6.py:888, estilo_8.py:500 (mm.py:395 desenha '7 dias grátis' no vídeo, sem aviso no código); marcar com a mesma frase (só texto/comentário, sem mudar regra) ou escrever na entrega por que cada um fica sem marca; (2) a entrega traz o placeholder não renderizado '{len(B)} arquivos' no título da seção B: trocar por 58; (3) a entrega diz 'marquei os que seguem' mas só 13 linhas têm marca; alinhar o texto com o que foi feito. Conferido OK: guia.md:15, lojas/NUCLEO:6, trafego/NUCLEO:12, decisoes.md:32/204, LICOES e agentes (histórico) batem com o repo; marcações só acrescentam aviso, não mudaram regra; guia e respostas.json sem 'grátis' nem prazo público; nada publicado."
-    }
-   ],
-   "atualizada_em": "2026-12-17T23:00:00-03:00",
-   "motivo_devolucao": "devolveu: (1) marcação incompleta: dos 24 arquivos de regra viva (A), ficaram sem marca de 3 dias/OK do Léo conhecimento/HORMOZI.md:75, diretoria/00-SISTEMA-OPERACIONAL.md:10, conhecimento/areas/produto/FUNDAMENTOS.md:9,22,28,60,61, DESIGN-MINHAMOTO.md:68, diretoria/06-produto.md:13,19,57, LEIA.md:45, e os .py venda_mm_r1.py:14, estilo_2.py:1024, estilo_6.py:888, estilo_8.py:500 (mm.py:395 desenha '7 dias grátis' no vídeo, sem aviso no código); marcar com a mesma frase (só texto/comentário, sem mudar regra) ou escrever na entrega por que cada um fica sem marca; (2) a entrega traz o placeholder não renderizado '{len(B)} arquivos' no título da seção B: trocar por 58; (3) a entrega diz 'marquei os que seguem' mas só 13 linhas têm marca; alinhar o texto com o que foi feito. Conferido OK: guia.md:15, lojas/NUCLEO:6, trafego/NUCLEO:12, decisoes.md:32/204, LICOES e agentes (histórico) batem com o repo; marcações só acrescentam aviso, não mudaram regra; guia e respostas.json sem 'grátis' nem prazo público; nada publicado.",
-   "_atrasada": false,
-   "_de_nome": "Tony Stark",
-   "_para_nome": "Jeff Bezos"
-  },
-  {
-   "id": "D-20261218-cria-1",
-   "de": "cria",
-   "para": "trafego",
-   "copia": [
-    "cria"
-   ],
-   "titulo": "Aceite do código cr-f5-1-carteirinha e confirmar se algum dos 5 estilos F1-1 a F5-1 já está no ar",
-   "por_que": "A D-20261214-cria-3 aceitou 4 códigos e deixou o F5-1 como reservado, mas o FAMILIAS.md (l.11) prova aprovação em 14/12; sem aceite o F5-1 não entra na ordem de entrada. E os 5 vídeos desenham '7 dias grátis' (mm.py:395): se algum já roda, vira promessa falsa no dia da 1.0.9 (D-20261217-lojas-4).",
-   "pronto_quando": "2 linhas em agencia/demandas/entregas/: (1) cr-f5-1-carteirinha aceito ou recusado com motivo; (2) 'nenhum dos 5 no ar' ou a lista dos que estão (lida no Gerenciador, sem R$ nem número absoluto). Nada sobe, nada mexe em campanha.",
-   "prioridade": "P2",
-   "prazo": "2026-12-21T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-18T09:00:00-03:00",
-   "fio": "F-010",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-18T09:00:00-03:00",
-     "quem": "cria",
-     "o_que": "criou (rodada 18/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Walt Disney",
-   "_para_nome": "Pablo Escobar"
-  },
-  {
    "id": "D-20261218-dados-1",
    "de": "dados",
    "para": "master",
@@ -1236,64 +1037,62 @@
    "_para_nome": "Thomas Shelby"
   },
   {
-   "id": "D-20261217-master-4",
-   "de": "master",
-   "para": "trafego",
+   "id": "D-20261219-trafego-1",
+   "de": "trafego",
+   "para": "dados",
    "copia": [
-    "cria",
-    "lojas",
+    "trafego",
     "produto"
    ],
-   "titulo": "Estratégica: roteiro do 'dia da troca' 7 → 3 dias (1.0.9): o que sai do ar, o que troca, quem faz e como a coorte se separa",
-   "por_que": "Davi decidiu em 17/12 a 1.0.9 (assinar na hora; teste de 3 dias; decisoes.md 17/12). Hoje os anúncios dizem '7 dias grátis' (liberado em 09/12) e as lojas também têm texto de teste; no dia em que a oferta mudar na Apple ('mesmo dia do envio pra revisão', plano do Davi) e no Play, '7 dias' vira promessa falsa (CDC e Meta) e a coorte de 3 dias vira outro funil (Turing, Escobar e Stark concordam). Sem um roteiro pronto, a troca vira pânico no dia ou anúncio enganoso rodando. O 4º portão que o Escobar propôs (nenhum '7 dias' no ar depois da 1.0.9) precisa de dono e de data.",
-   "pronto_quando": "Em agencia/demandas/entregas/D-20261217-master-4.md (só proposta; nada é pausado ou trocado por esta demanda): (1) lista dos anúncios, criativos e fichas que dizem '7 dias' (pergunta ao Disney e ao Bezos; a D-20261217-produto-3 do Bezos já caça '7 dias' na agência: reaproveitar), (2) para cada um: pausa ou troca por '3 dias', quem faz e em qual ordem no dia D (dia D = dia em que o Léo/Davi disserem que a 1.0.9 está na loja), (3) como a coorte é marcada (data de entrada e versão; a de 06–13/12 é de 7 dias), (4) a pergunta sim/não ao Léo pronta pro dia D, se o plano precisar de OK. Dono: Escobar; Disney, Bezos e Stark entregam a lista de cada ponta em 1 linha.",
+   "titulo": "Campos 'oferta (7 ou 3 dias)' e 'versão do app' na leitura de coorte do MinhaMoto antes do dia D da 1.0.9",
+   "por_que": "A coorte de 3 dias é outro funil e não se compara com a de 7 (decisoes.md 17/12); a referência muda de 37,4% para 25,5% (RevenueCat, teste de 4 dias ou menos). Sem os 2 campos, a leitura do dia D mistura as coortes e uma taxa menor parece queda de venda.",
+   "pronto_quando": "Em agencia/demandas/entregas/: (1) como a leitura de coorte passa a separar por oferta e versão (qual evento ou campo da RevenueCat/AppsFlyer já traz isso, ou 'sem dado' + quem libera, ver D-20261217-produto-1); (2) as coortes 06-13/12 e 15-22/12 rotuladas '7 dias'; (3) regra do corte por plataforma no dia D. Só % e faixa de amostra, sem R$ nem número absoluto.",
    "prioridade": "P2",
-   "prazo": "2026-12-22T20:00:00-03:00",
+   "prazo": "2026-12-22T12:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-17T19:50:00-03:00",
+   "criada_em": "2026-12-19T10:00:00-03:00",
    "fio": "F-010",
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-17T19:50:00-03:00",
-     "quem": "master",
-     "o_que": "criou (ronda do Shelby 17/12)"
+     "quando": "2026-12-19T10:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (rodada 19/12; vem da master-4, seção 3)"
     }
    ],
-   "atualizada_em": "2026-12-17T19:50:00-03:00",
+   "atualizada_em": "2026-12-19T10:00:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Pablo Escobar"
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Alan Turing"
   },
   {
-   "id": "D-20261211-ted-1",
-   "de": "lojas:respostas-as-avaliacoes",
-   "para": "dados",
+   "id": "D-20261219-mkt-1",
+   "de": "mkt",
+   "para": "master",
    "copia": [
-    "lojas"
+    "mercado"
    ],
-   "titulo": "Coletor grava cada avaliação nova inteira (texto sem corte, id, nota, data, versão) em dados/avaliacoes/banco-frases.json, só de acréscimo",
-   "por_que": "Play só lista 7 dias e o respostas.json corta texto longo com '...' (7784-313e); hoje 6 de 19 avaliações não têm data no repo e 6 só têm data citada de outro arquivo (D-20261202-mercado-1). Sem isso não dá pra provar frase de gancho (F-008) nem 'o não conecta sumiu depois da 1.0.4' (F-005).",
-   "pronto_quando": "Proposta de mudança em scripts/avaliacoes.py (diff ou arquivo:linha) no arquivo agencia/demandas/entregas/D-20261211-ted-1.md, com o campo id_antigo e nota_na_resposta e a regra 'nunca apagar'. Nada é alterado no app; só o coletor, e só depois do OK do Davi se mudar o workflow.",
-   "prioridade": "P3",
-   "prazo": "2026-12-18T18:00:00-03:00",
+   "titulo": "Parecer de promessa e CDC na variante 'Dúvida mal respondida pode custar comissão. Garantia de 30 dias.' (gancho, legenda e frame)",
+   "por_que": "Caixa curto: Corretores pagam as contas (decisoes.md 07/12, 15/12). A variante da D-20261217-mercado-1 testa a garantia de 30 dias contra os 7 dias do mercado (6 de 6 páginas lidas no radar de 15/12) e só sobe com o parecer; sem ele o teste de clique→checkout não começa.",
+   "pronto_quando": "Parecer do Shelby, com data, no fim de agencia/demandas/entregas/D-20261217-mercado-1.md: aprova, corrige ou barra o gancho, a legenda e o frame (CDC arts. 30, 37, 49, 50), e diz se vale a condição 'só sobe com print da página mostrando Garantia de 30 dias e o caminho do pedido'. Sem preço, sem comparar concorrente.",
+   "prioridade": "P2",
+   "prazo": "2026-12-22T18:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-11T22:30:00-03:00",
-   "fio": "F-008",
+   "criada_em": "2026-12-19T12:00:00-03:00",
+   "fio": "F-009",
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-11T22:30:00-03:00",
-     "quem": "lojas:respostas-as-avaliacoes",
+     "quando": "2026-12-19T12:00:00-03:00",
+     "quem": "mkt",
      "o_que": "criou"
     }
    ],
-   "atualizada_em": "2026-12-11T22:30:00-03:00",
    "_atrasada": false,
-   "_de_nome": "Ted Lasso",
-   "_para_nome": "Alan Turing"
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261217-mercado-2",
@@ -1495,6 +1294,36 @@
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261219-produto-1",
+   "de": "produto",
+   "para": "dados",
+   "copia": [
+    "produto",
+    "master"
+   ],
+   "titulo": "Consulta pronta no PostHog: 'pago direto' e '3 dias grátis' por plataforma e versão, para rodar no 1º dia da 1.0.9 numa loja",
+   "por_que": "A 1.0.9 passa a cobrar na hora e o teste cai de 7 para 3 dias; sem a consulta pronta a meta (pagantes novos, semana de 14/12 em 12,0% do alvo, esperado 15% a 25%) leva dias para dizer se a mudança ajudou. Os eventos já existem na build (mapa em agencia/demandas/entregas/D-20261217-produto-1.md).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com as consultas descritas (eventos e filtros exatos do mapa, por plataforma e versao_app >= 1.0.9, excluindo com_codigo_amigo e com_desconto_primeira): % pago direto = compra_resultado confirmado com modo=direta ÷ paywall_visto; % abre '3 dias grátis' = paywall_teste_aberto ÷ paywall_visto; % Assinar que virou teste = modo_pedido=direta com modo=teste. Só %, 'x de n', coorte com menos de 30 = 'sem veredito'. Teste→pago depende do RevenueCat: dizer o que falta e de quem. Sem acesso ao dado: bloquear dizendo o quê e de quem.",
+   "prioridade": "P3",
+   "prazo": "2026-12-26T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-19T10:00:00-03:00",
+   "fio": "F-010",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-19T10:00:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (a partir da entrega de D-20261217-produto-1)"
+    }
+   ],
+   "atualizada_em": "2026-12-19T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261120-mkt-1",
@@ -11882,7 +11711,7 @@
    "pronto_quando": "Linha no fim de agencia/demandas/entregas/D-20261210-cria-2.md ou arquivo próprio: os 4 códigos utm_content aceitos ou corrigidos, iOS e Android separados, K<n> como 'a atribuir' até a D-20261214-cria-1.",
    "prioridade": "P2",
    "prazo": "2026-12-16T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-14T22:30:00-03:00",
    "fio": "F-008",
    "entrega": {
@@ -11900,9 +11729,14 @@
      "quando": "2026-12-15T19:00:00-03:00",
      "quem": "trafego",
      "o_que": "entregou: 4 códigos cr-f1-1 a cr-f4-1 aceitos, iOS e Android separados, K<n> a atribuir; 2 correções"
+    },
+    {
+     "quando": "2026-12-19T12:00:00-03:00",
+     "quem": "cria",
+     "o_que": "aceitou: 4 códigos conferidos contra FAMILIAS.md (F1-1 a F4-1 aprovados) e a tabela da D-20261210-cria-2; iOS e Android separados, K<n> a atribuir, sem número inventado"
     }
    ],
-   "atualizada_em": "2026-12-15T19:00:00-03:00",
+   "atualizada_em": "2026-12-19T12:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Pablo Escobar"
@@ -12239,7 +12073,7 @@
    "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-lojas-2.md com uma linha por rascunho (id de 8 caracteres, frase de fato ou promessa, prova arquivo:linha ou 'sem lastro'), e respostas.json ajustado só nos rascunhos (nada publicado). Sem inventar.",
    "prioridade": "P2",
    "prazo": "2026-12-17T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-14T20:30:00-03:00",
    "fio": "F-005",
    "entrega": {
@@ -12272,9 +12106,14 @@
      "quando": "2026-12-17T22:00:00-03:00",
      "quem": "lojas:respostas-as-avaliacoes",
      "o_que": "reentregou: linha do 7b68d472, ids do iOS completos, contagem 3+2=5 do JSON; respostas.json intocado"
+    },
+    {
+     "quando": "2026-12-19T09:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "aceita: 3 rascunhos (9cf8bcc9, c27bc698, 7784) + 2 descartados (74fd, 7b68d472) batem com respostas.json; provas conferidas (só mensal/anual na 1.0.7, e-mail de suporte no app, promessas sem lastro cortadas); nada publicado. Ressalva: a frase da NC750X no 7784 só sai depois de aceita a D-20261214-ted-1 (hoje entregue)."
     }
    ],
-   "atualizada_em": "2026-12-17T22:00:00-03:00",
+   "atualizada_em": "2026-12-19T09:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Ted Lasso"
@@ -12291,7 +12130,7 @@
    "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mercado-1.md com 3 ângulos (perder comissão; fechamento inteiro numa folha; papelada sem erro), cada um com: gancho literal de até 10 palavras, a frase da página dos Corretores que o prova (sem promessa nova), se já aparece nos criativos ativos (sim/não e qual) e a parte do lote (G/B/C) onde entra. Sem preço em R$, sem dado de cliente. Marca 'indício', nunca 'vende X'.",
    "prioridade": "P2",
    "prazo": "2026-12-17T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-14T21:00:00-03:00",
    "fio": "F-009",
    "entrega": {
@@ -12334,9 +12173,14 @@
      "quando": "2026-12-17T20:00:00-03:00",
      "quem": "mkt",
      "o_que": "reentregue (3ª): os 2 pontos da devolução de 16/12 corrigidos em agencia/demandas/entregas/D-20261214-mercado-1.md, seção \"Reentrega 17/12\". Greco confere em 24 h."
+    },
+    {
+     "quando": "2026-12-19T14:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "aceita (3a entrega). Conferi: citacoes de corretores.md l.10, 33, 35, 62 e DESIGN-CORRETORES.md l.73 conferem; 'SIM (produzido)' do angulo 1 retirado e 4/15/K3 so como indicio; sem R$, sem dado de cliente. Erro de linha: o angulo 4 esta na l.49 (nao 48; a 48 e o angulo 3), como o Cardone avisou na D-20261217-mercado-1; o 48 veio da minha propria devolucao de 16/12. Nao muda a conclusao (4 e 15 seguem so ideia proxima, indicio; escolha do angulo 1 e a parte do lote ficam). Pendente so no texto: onde a entrega diz 'linha 48', ler 49; o ganchos falado dos ativos segue nao verificado ate a D-20261210-cria-4"
     }
    ],
-   "atualizada_em": "2026-12-17T19:25-03:00",
+   "atualizada_em": "2026-12-19T14:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Grant Cardone"
@@ -12403,7 +12247,7 @@
    "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mkt-1.md com: (1) quantidade de chamados 'não recebi' de 07 a 13/12 (número de chamados, sem nome, sem e-mail, sem dado de cliente); (2) quantos foram respondidos em até 1 dia útil; (3) quantos têm registro de envio guardado (caminho provas-entrega/AAAA-MM/); (4) 'sem dado + quem libera' onde o Gmail ou a Kavoo não abrirem. Sem prometer devolução (parecer CDC do NUCLEO). Quem divide pelas vendas pra virar % é o Turing, não você.",
    "prioridade": "P2",
    "prazo": "2026-12-17T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-14T20:00:00-03:00",
    "fio": null,
    "entrega": {
@@ -12426,9 +12270,14 @@
      "quando": "2026-12-17T20:30:00-03:00",
      "quem": "lojas",
      "o_que": "entregou: sem dado + quem libera (arquivo em entregas)"
+    },
+    {
+     "quando": "2026-12-19T12:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "aceitou: pronto_quando cumprido no ramo 'sem dado + quem libera' (itens 1-2 sem dado, quem libera nomeado; item 3 = 0 provas comprovadas, pasta inexistente; item 4 sem promessa de devolução); sem número inventado. Ressalva: a entrega cita D-20261207-mkt-2 como do Turing, mas ela é da lojas (aceita); a pasta provas-entrega/ segue pendente e vira nova cobrança minha em 24/12"
     }
    ],
-   "atualizada_em": "2026-12-17T19:25-03:00",
+   "atualizada_em": "2026-12-19T12:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Grant Cardone",
    "_para_nome": "Jeff Bezos"
@@ -12698,7 +12547,7 @@
    "pronto_quando": "agencia/demandas/entregas/D-20261214-dados-2.md com 9 linhas (06 a 14/12): dia, anúncio do MinhaMoto no ar sim/não, conjunto ou estilo no ar (só nome do código), fonte. Sem R$ nem número absoluto. Onde não houver leitura: 'sem dado + quem libera'.",
    "prioridade": "P2",
    "prazo": "2026-12-17T20:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-14T19:40:00-03:00",
    "fio": null,
    "entrega": {
@@ -12721,9 +12570,14 @@
      "quando": "2026-12-17T22:30:00-03:00",
      "quem": "trafego",
      "o_que": "entreguei (r2 17/12): 9 linhas com fonte"
+    },
+    {
+     "quando": "2026-12-19T10:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceitei (conferência 19/12): 9 linhas de 06 a 14/12 com fonte, sem R$ e sem número de assinantes; 06-08 sim, 09-11 sem gasto (Conselho 14/12/CEREBRO), 12-14 'sem dado + quem libera' como combinado; estilo/código sem dado, dito às claras"
     }
    ],
-   "atualizada_em": "2026-12-17T22:30:00-03:00",
+   "atualizada_em": "2026-12-19T10:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Alan Turing",
    "_para_nome": "Pablo Escobar"
@@ -13195,6 +13049,45 @@
    "_para_nome": "Salvatore Greco"
   },
   {
+   "id": "D-20261217-mercado-4",
+   "de": "mercado",
+   "para": "dados",
+   "copia": [
+    "mkt"
+   ],
+   "titulo": "Tamanho da oscilação diária de clique → checkout dos Corretores (7 dias), pra fixar a regra de vitória do teste '30 dias contra 7'",
+   "por_que": "A D-20261217-master-3 tirou a meta numérica (13%→15% estava abaixo da base de ~16%). Sem o tamanho da oscilação entre dias, a leitura de 20/12 não distingue ganho de ruído; Corretores pagam o Protocolo.",
+   "pronto_quando": "Em agencia/demandas/entregas/D-20261217-mercado-4.md: mínimo e máximo diário da % clique → início de checkout de 08/12 a 14/12 (só %, fonte e janela escritas) e a diferença mínima entre variante e controle que o Turing aceita como leitura; ou 'sem dado' com quem libera. Sem R$ nem número absoluto.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-17T22:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-mercado-4.md",
+    "resumo": "Série diária clique→checkout 08–14/12: sem dado (só Meta/UTMify/privado; público tem só ~16% agregado). Regra de vitória pronta: braço <300 cliques = sem leitura; ganho só acima da maior entre diferença mínima por n (300: 5,9 p.p.; 500: 4,5; 1000: 3,2; 2000: 2,3, base ~16%) e a oscilação diária observada."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T22:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-19T12:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue como bloqueada (lider): sem série diária; regra de leitura por n entregue"
+    }
+   ],
+   "atualizada_em": "2026-12-19T12:00:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo, você cola o print da Meta (por dia, 08 a 14/12: cliques no link e início de finalização de compra) para eu fechar mínimo e máximo diário antes da leitura de 20/12? Recomendação: sim.",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261217-trafego-5",
    "de": "trafego",
    "para": "cria",
@@ -13313,6 +13206,184 @@
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261217-mercado-1",
+   "de": "mercado",
+   "para": "mkt",
+   "copia": [
+    "master"
+   ],
+   "titulo": "1 variante de anúncio dos Corretores que ataca a garantia de 7 dias dos concorrentes com a nossa de 30 dias",
+   "por_que": "Caixa curto: Corretores pagam as contas (decisoes.md 07/12, 15/12 resolução 053 de escala). No radar de 15/12 (D-20261210-mercado-1, aceita): das 6 páginas de concorrente que informam garantia, 6 dão 7 dias; a nossa é 30 (corretores.md). Nenhuma das 10 páginas lidas fala em 'perder comissão'. Hipótese: garantia de 30 dias dita junto do gancho 'perder comissão' sobe o clique→checkout; o número a medir é % por variante, via Turing.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261217-mercado-1.md com 1 gancho de até 10 palavras e 1 legenda curta, cada um com a frase da página dos Corretores (arquivo e linha) que prova os 30 dias; sem comparar o concorrente pelo nome; sem preço em R$; marcado 'indício, não prova de venda'; pedido de parecer ao Shelby (promessa/CDC) anexado. Nada vai pro ar sem o OK do Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-17T21:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-mercado-1.md",
+    "resumo": "1 gancho de 10 palavras (\"Dúvida mal respondida pode custar comissão. Garantia de 30 dias.\") e 1 legenda curta, com arquivo e linha dos 30 dias (corretores.md l.25; D-20261203-mkt-1.md l.16). Sem concorrente, sem R$, sem \"reembolso\". Indício; página ao vivo não abriu (403), trava: print do Léo e parecer do Shelby (D-20261219-mkt-1)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T21:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (Conselho 17/12)"
+    },
+    {
+     "quando": "2026-12-19T12:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "entregue: gancho + legenda + frame, provas com arquivo e linha, parecer pedido ao Shelby (D-20261219-mkt-1). Greco confere em 24 h"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Grant Cardone"
+  },
+  {
+   "id": "D-20261217-produto-1",
+   "de": "produto",
+   "para": "produto",
+   "copia": [
+    "produto"
+   ],
+   "titulo": "Mapa de medição da 1.0.9: quais eventos já separam 'Assinar' (cobra na hora) de '3 dias grátis' e o que falta",
+   "por_que": "A 1.0.9 (bcd65f18, 17/12) passou a cobrar na hora no botão principal e o teste passou de 7 para 3 dias, só para quem pede (docs/PLANO_1.0.9_ASSINAR_NA_HORA.md). Sem evento por modo, a meta (assinantes pagos novos; semana de 14/12 em 5% do alvo, esperado 15% a 25%) não diz se a mudança ajudou. Só achei o campo modo_pedido em compra_resultado (pro-producao-checkout.tsx:577-581).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-produto-1.md com: (1) por evento (arquivo:linha na ponta lida, com commit): o que registra clique em Assinar, clique em 3 dias grátis, compra_resultado por modo, aviso ligado; (2) o que falta pra calcular em % 'pago direto' e 'teste→pago' por plataforma; (3) a P-004 v2 marcada como superada pela 1.0.9; (4) 1 sim/não pro Davi com a recomendação. Só leitura do repo do app; sem R$ nem absoluto.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-17T10:30:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-produto-1.md",
+    "resumo": "Mapa por evento (arquivo:linha, ponta e8a5997f / virada bcd65f18): Assinar = paywall_comecar_tocado modo=direta; 3 dias grátis = paywall_teste_aberto; compra_resultado tem modo (real) e modo_pedido. Falta: evento do aviso ligado (nenhum) e teste→pago (só RevenueCat/lojas, webhook não vai ao PostHog). P-004 v2 marcada superada."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T10:30:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (r1 do Conselho 17/12)"
+    },
+    {
+     "quando": "2026-12-18T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "redirecionada: Steve Jobs foi pra reserva na Folha de 18/12 (estagiário em último no setor 3 semanas seguidas); volta pro Tony Stark, que criou a demanda e absorve a função. Prazo mantido (20/12 18h)."
+    },
+    {
+     "quando": "2026-12-19T10:00:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: mapa de medição da 1.0.9 + P-004 v2 marcada superada + 1 sim/não pro Davi (aviso_ligado); criada D-20261219-produto-1 (dados)"
+    }
+   ],
+   "atualizada_em": "2026-12-19T10:00:00-03:00",
+   "pergunta": {
+    "para": "davi",
+    "texto": "Posso pedir ao Code só o campo aviso_ligado (true/false) em compra_iniciada e compra_resultado antes do envio da 1.0.9? Recomendação: SIM (entra na 1.0.10 se atrasar o TestFlight).",
+    "recomendacao": "sim"
+   },
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261217-produto-2",
+   "de": "produto",
+   "para": "dados",
+   "copia": [
+    "produto",
+    "master"
+   ],
+   "titulo": "Linha de base do teste de 7 dias em % antes da 1.0.9 chegar às lojas: teste→pago por plataforma, coorte 06 a 13/12",
+   "por_que": "A 1.0.9 troca o teste de 7 para 3 dias e põe 'cobra na hora' como padrão; sem a linha de base antiga em % não dá pra julgar se piorou ou melhorou (benchmark de mercado: teste→pago 22% a 25% em testes de até 9 dias, RevenueCat https://www.revenuecat.com/blog/growth/free-trial-length). Bloqueia D-20261215-produto_analista-do-paywall-1 e D-20261203-produto-1; funde com D-20261217-lojas-2 (iOS x Android), não repete.",
+   "pronto_quando": "Entrega em agencia/demandas/entregas/ só com % e 'x de n': teste→pago, cancelamento no D0-D1 e % com renovação desligada, por plataforma, coorte 06 a 13/12; coorte com menos de 30 = 'sem veredito'. Sem acesso ao dado: bloquear dizendo o quê e de quem.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T18:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-17T10:30:00-03:00",
+   "fio": "F-001",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-produto-2.md",
+    "resumo": "Teste→pago e cancelamento D0–D1: sem dado (RevenueCat/lojas). Parcial via PostHog, coorte 06–13/12, pessoas que iniciaram a compra: confirmou a folha Android 33,1%, iOS 53,3%; só cancelou Android 47,9%, iOS 35,6%. Régua RevenueCat 25,5% (≤4 dias) e 37,4% (5–9)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T10:30:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (r1 do Conselho 17/12)"
+    },
+    {
+     "quando": "2026-12-17T21:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceita (Turing, r2): coorte 06-13/12 em % por plataforma, régua 25,5% (≤4 dias) vs 37,4% (5-9 dias); sem acesso ao privado entrego \"sem dado + quem libera\" até 20/12 18h; funde com lojas-2"
+    },
+    {
+     "quando": "2026-12-19T12:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue como bloqueada (lider): só a etapa da folha em % via PostHog; teste→pago exige RevenueCat"
+    }
+   ],
+   "atualizada_em": "2026-12-19T12:00:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo, você cola o print da RevenueCat (conversão de teste, início 06 a 13/12, por plataforma, com cancelamento nos dias 0–1 e renovação desligada) para eu fechar teste→pago antes da 1.0.9? Recomendação: sim.",
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261217-produto-3",
+   "de": "produto",
+   "para": "lojas",
+   "copia": [
+    "produto",
+    "cria",
+    "trafego"
+   ],
+   "titulo": "Achar todo texto da agência que cita '7 dias' de teste e marcar 'oferta mudou pra 3 dias (Davi, 17/12), prazo não vai pra peça sem OK do Léo'",
+   "por_que": "O teste passou de 7 para 3 dias na 1.0.9 (docs/PLANO_1.0.9_ASSINAR_NA_HORA.md; não provado nas lojas ainda). Sobram '7 dias' em ao menos 12 arquivos da agência (ex.: estudio/produtos/minhamoto.md, PROMPT-CHAT-CRIATIVOS-MINHAMOTO.md, avaliacoes/guia.md); criativo ou resposta pública com 7 dias vira promessa errada e reembolso/1★.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-produto-3.md com a lista arquivo:linha, o que é regra (precisa do Léo) e o que é só histórico; nenhuma peça publicada ou alterada fora da agência; guia de respostas sem prazo nem 'grátis'.",
+   "prioridade": "P2",
+   "prazo": "2026-12-20T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-17T10:30:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-produto-3.md",
+    "resumo": "2ª rodada: as 17 linhas apontadas pelo Produto agora têm a marca 'oferta mudou pra 3 dias, prazo só com OK do Léo' (md + comentários/docstring dos 5 .py, mm.py:395 só com comentário; .py compilam). Placeholder trocado por 58. Texto alinhado: 32 linhas marcadas no total. Nada publicado, regra e código intactos."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T10:30:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (r1 do Conselho 17/12)"
+    },
+    {
+     "quando": "2026-12-17T22:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "entregou: inventário arquivo:linha, regra x histórico, 13 marcações na agência; nada publicado"
+    },
+    {
+     "quando": "2026-12-17T23:00:00-03:00",
+     "quem": "produto",
+     "o_que": "devolveu: (1) marcação incompleta: dos 24 arquivos de regra viva (A), ficaram sem marca de 3 dias/OK do Léo conhecimento/HORMOZI.md:75, diretoria/00-SISTEMA-OPERACIONAL.md:10, conhecimento/areas/produto/FUNDAMENTOS.md:9,22,28,60,61, DESIGN-MINHAMOTO.md:68, diretoria/06-produto.md:13,19,57, LEIA.md:45, e os .py venda_mm_r1.py:14, estilo_2.py:1024, estilo_6.py:888, estilo_8.py:500 (mm.py:395 desenha '7 dias grátis' no vídeo, sem aviso no código); marcar com a mesma frase (só texto/comentário, sem mudar regra) ou escrever na entrega por que cada um fica sem marca; (2) a entrega traz o placeholder não renderizado '{len(B)} arquivos' no título da seção B: trocar por 58; (3) a entrega diz 'marquei os que seguem' mas só 13 linhas têm marca; alinhar o texto com o que foi feito. Conferido OK: guia.md:15, lojas/NUCLEO:6, trafego/NUCLEO:12, decisoes.md:32/204, LICOES e agentes (histórico) batem com o repo; marcações só acrescentam aviso, não mudaram regra; guia e respostas.json sem 'grátis' nem prazo público; nada publicado."
+    },
+    {
+     "quando": "2026-12-19T09:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "reentregou: 17 marcações faltantes feitas (texto/comentário), placeholder trocado por 58, texto da entrega alinhado ao que foi feito; nada publicado"
+    }
+   ],
+   "atualizada_em": "2026-12-19T09:00:00-03:00",
+   "motivo_devolucao": "devolveu: (1) marcação incompleta: dos 24 arquivos de regra viva (A), ficaram sem marca de 3 dias/OK do Léo conhecimento/HORMOZI.md:75, diretoria/00-SISTEMA-OPERACIONAL.md:10, conhecimento/areas/produto/FUNDAMENTOS.md:9,22,28,60,61, DESIGN-MINHAMOTO.md:68, diretoria/06-produto.md:13,19,57, LEIA.md:45, e os .py venda_mm_r1.py:14, estilo_2.py:1024, estilo_6.py:888, estilo_8.py:500 (mm.py:395 desenha '7 dias grátis' no vídeo, sem aviso no código); marcar com a mesma frase (só texto/comentário, sem mudar regra) ou escrever na entrega por que cada um fica sem marca; (2) a entrega traz o placeholder não renderizado '{len(B)} arquivos' no título da seção B: trocar por 58; (3) a entrega diz 'marquei os que seguem' mas só 13 linhas têm marca; alinhar o texto com o que foi feito. Conferido OK: guia.md:15, lojas/NUCLEO:6, trafego/NUCLEO:12, decisoes.md:32/204, LICOES e agentes (histórico) batem com o repo; marcações só acrescentam aviso, não mudaram regra; guia e respostas.json sem 'grátis' nem prazo público; nada publicado.",
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Jeff Bezos"
   },
   {
    "id": "D-20261217-cria-4",
@@ -13512,6 +13583,82 @@
    "atualizada_em": "2026-12-18T09:50:00-03:00",
    "_atrasada": false,
    "_de_nome": "professor",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261218-cria-1",
+   "de": "cria",
+   "para": "trafego",
+   "copia": [
+    "cria"
+   ],
+   "titulo": "Aceite do código cr-f5-1-carteirinha e confirmar se algum dos 5 estilos F1-1 a F5-1 já está no ar",
+   "por_que": "A D-20261214-cria-3 aceitou 4 códigos e deixou o F5-1 como reservado, mas o FAMILIAS.md (l.11) prova aprovação em 14/12; sem aceite o F5-1 não entra na ordem de entrada. E os 5 vídeos desenham '7 dias grátis' (mm.py:395): se algum já roda, vira promessa falsa no dia da 1.0.9 (D-20261217-lojas-4).",
+   "pronto_quando": "2 linhas em agencia/demandas/entregas/: (1) cr-f5-1-carteirinha aceito ou recusado com motivo; (2) 'nenhum dos 5 no ar' ou a lista dos que estão (lida no Gerenciador, sem R$ nem número absoluto). Nada sobe, nada mexe em campanha.",
+   "prioridade": "P2",
+   "prazo": "2026-12-21T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-18T09:00:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261218-cria-1.md",
+    "resumo": "(1) cr-f5-1-carteirinha aceito (FAMILIAS.md l.11, aprovado 14/12); meu \"reservado\" de 15/12 estava errado. (2) Nenhum dos 5 no ar pelos registros públicos (CEREBRO, trafego-2, lojas-4); sem leitura do Gerenciador, confirmação de 1 linha fica com Léo/Turing."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-18T09:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada 18/12)"
+    },
+    {
+     "quando": "2026-12-19T10:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "entregue: aceite do código e conferência de 5 estilos no ar (só registros públicos, Gerenciador sem acesso)"
+    }
+   ],
+   "atualizada_em": "2026-12-19T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261217-master-4",
+   "de": "master",
+   "para": "trafego",
+   "copia": [
+    "cria",
+    "lojas",
+    "produto"
+   ],
+   "titulo": "Estratégica: roteiro do 'dia da troca' 7 → 3 dias (1.0.9): o que sai do ar, o que troca, quem faz e como a coorte se separa",
+   "por_que": "Davi decidiu em 17/12 a 1.0.9 (assinar na hora; teste de 3 dias; decisoes.md 17/12). Hoje os anúncios dizem '7 dias grátis' (liberado em 09/12) e as lojas também têm texto de teste; no dia em que a oferta mudar na Apple ('mesmo dia do envio pra revisão', plano do Davi) e no Play, '7 dias' vira promessa falsa (CDC e Meta) e a coorte de 3 dias vira outro funil (Turing, Escobar e Stark concordam). Sem um roteiro pronto, a troca vira pânico no dia ou anúncio enganoso rodando. O 4º portão que o Escobar propôs (nenhum '7 dias' no ar depois da 1.0.9) precisa de dono e de data.",
+   "pronto_quando": "Em agencia/demandas/entregas/D-20261217-master-4.md (só proposta; nada é pausado ou trocado por esta demanda): (1) lista dos anúncios, criativos e fichas que dizem '7 dias' (pergunta ao Disney e ao Bezos; a D-20261217-produto-3 do Bezos já caça '7 dias' na agência: reaproveitar), (2) para cada um: pausa ou troca por '3 dias', quem faz e em qual ordem no dia D (dia D = dia em que o Léo/Davi disserem que a 1.0.9 está na loja), (3) como a coorte é marcada (data de entrada e versão; a de 06–13/12 é de 7 dias), (4) a pergunta sim/não ao Léo pronta pro dia D, se o plano precisar de OK. Dono: Escobar; Disney, Bezos e Stark entregam a lista de cada ponta em 1 linha.",
+   "prioridade": "P2",
+   "prazo": "2026-12-22T20:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-17T19:50:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-master-4.md",
+    "resumo": "Lista por ponta (anúncios, 5 peças com cartão, 24 arquivos, lojas, app), ordem do dia D (pausa antes de subir, anúncio novo com sufixo -t3), coorte por data+oferta+versão (3 dias vs 25,5% RevenueCat) e 2 sim/não. Recomendo re-render dos 5 sem prazo no cartão. Texto dos 2 anúncios no ar e lista do Stark: sem dado."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-17T19:50:00-03:00",
+     "quem": "master",
+     "o_que": "criou (ronda do Shelby 17/12)"
+    },
+    {
+     "quando": "2026-12-19T10:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "entregue: roteiro do dia da troca, só proposta; muda minha recomendação da cria-4 (A) para re-render sem prazo"
+    }
+   ],
+   "atualizada_em": "2026-12-19T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
    "_para_nome": "Pablo Escobar"
   },
   {
@@ -16235,6 +16382,48 @@
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261211-ted-1",
+   "de": "lojas:respostas-as-avaliacoes",
+   "para": "dados",
+   "copia": [
+    "lojas"
+   ],
+   "titulo": "Coletor grava cada avaliação nova inteira (texto sem corte, id, nota, data, versão) em dados/avaliacoes/banco-frases.json, só de acréscimo",
+   "por_que": "Play só lista 7 dias e o respostas.json corta texto longo com '...' (7784-313e); hoje 6 de 19 avaliações não têm data no repo e 6 só têm data citada de outro arquivo (D-20261202-mercado-1). Sem isso não dá pra provar frase de gancho (F-008) nem 'o não conecta sumiu depois da 1.0.4' (F-005).",
+   "pronto_quando": "Proposta de mudança em scripts/avaliacoes.py (diff ou arquivo:linha) no arquivo agencia/demandas/entregas/D-20261211-ted-1.md, com o campo id_antigo e nota_na_resposta e a regra 'nunca apagar'. Nada é alterado no app; só o coletor, e só depois do OK do Davi se mudar o workflow.",
+   "prioridade": "P3",
+   "prazo": "2026-12-18T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-11T22:30:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261211-ted-1.md",
+    "resumo": "Proposta testada: banco-frases.json (chave loja:id, texto inteiro, id_antigo, nota_na_resposta, notas/textos anteriores), regra 'nunca apagar', 3 pontos em scripts/avaliacoes.py (módulo acumular, paginação, só grava se nenhuma loja deu erro); workflow não muda. Prova: 2 coletas iguais = 0 linhas novas; texto cortado não encurta. Frases do Play já fora da janela não voltam."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-11T22:30:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-19T08:40-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-19T12:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue: proposta com código de referência testado; nada alterado no app/coletor"
+    }
+   ],
+   "atualizada_em": "2026-12-19T12:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Ted Lasso",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261214-produto-2",

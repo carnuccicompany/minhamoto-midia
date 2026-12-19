@@ -497,7 +497,7 @@ def _masc_botao():
 def cta_vivo(img, tl):
     """mm.cta com câmera chegando devagar e um brilho passando no botão: o fim do CTA não congela.
     "MinhaMoto" do título em azul claro (regra de 10/12): o mm.py pinta esse destaque com mm.LIMAO, então troca a cor
-    só durante a chamada (o cartão "7 dias grátis" já fica em cache antes, segue limão). Mesmo truque do estilo_2.py."""
+    só durante a chamada (o cartão "7 dias grátis" já fica em cache antes, segue limão). Mesmo truque do estilo_2.py. ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale na 1.0.9): so com OK do Leo (D-20261217-produto-3)"""
     lay = mm.novo(); mm._cartao_oferta(); limao = mm.LIMAO
     try:
         mm.LIMAO = mm.AZUL_CLARO; mm.cta(lay, tl, fundo=False)

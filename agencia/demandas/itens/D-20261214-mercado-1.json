@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-mercado-1.md com 3 ângulos (perder comissão; fechamento inteiro numa folha; papelada sem erro), cada um com: gancho literal de até 10 palavras, a frase da página dos Corretores que o prova (sem promessa nova), se já aparece nos criativos ativos (sim/não e qual) e a parte do lote (G/B/C) onde entra. Sem preço em R$, sem dado de cliente. Marca 'indício', nunca 'vende X'.",
   "prioridade": "P2",
   "prazo": "2026-12-17T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-14T21:00:00-03:00",
   "fio": "F-009",
   "entrega": {
@@ -53,7 +53,12 @@
       "quando": "2026-12-17T20:00:00-03:00",
       "quem": "mkt",
       "o_que": "reentregue (3ª): os 2 pontos da devolução de 16/12 corrigidos em agencia/demandas/entregas/D-20261214-mercado-1.md, seção \"Reentrega 17/12\". Greco confere em 24 h."
+    },
+    {
+      "quando": "2026-12-19T14:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita (3a entrega). Conferi: citacoes de corretores.md l.10, 33, 35, 62 e DESIGN-CORRETORES.md l.73 conferem; 'SIM (produzido)' do angulo 1 retirado e 4/15/K3 so como indicio; sem R$, sem dado de cliente. Erro de linha: o angulo 4 esta na l.49 (nao 48; a 48 e o angulo 3), como o Cardone avisou na D-20261217-mercado-1; o 48 veio da minha propria devolucao de 16/12. Nao muda a conclusao (4 e 15 seguem so ideia proxima, indicio; escolha do angulo 1 e a parte do lote ficam). Pendente so no texto: onde a entrega diz 'linha 48', ler 49; o ganchos falado dos ativos segue nao verificado ate a D-20261210-cria-4"
     }
   ],
-  "atualizada_em": "2026-12-17T19:25-03:00"
+  "atualizada_em": "2026-12-19T14:00:00-03:00"
 }

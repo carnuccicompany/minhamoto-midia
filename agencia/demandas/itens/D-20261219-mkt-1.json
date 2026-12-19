@@ -1,0 +1,25 @@
+{
+  "id": "D-20261219-mkt-1",
+  "de": "mkt",
+  "para": "master",
+  "copia": [
+    "mercado"
+  ],
+  "titulo": "Parecer de promessa e CDC na variante 'Dúvida mal respondida pode custar comissão. Garantia de 30 dias.' (gancho, legenda e frame)",
+  "por_que": "Caixa curto: Corretores pagam as contas (decisoes.md 07/12, 15/12). A variante da D-20261217-mercado-1 testa a garantia de 30 dias contra os 7 dias do mercado (6 de 6 páginas lidas no radar de 15/12) e só sobe com o parecer; sem ele o teste de clique→checkout não começa.",
+  "pronto_quando": "Parecer do Shelby, com data, no fim de agencia/demandas/entregas/D-20261217-mercado-1.md: aprova, corrige ou barra o gancho, a legenda e o frame (CDC arts. 30, 37, 49, 50), e diz se vale a condição 'só sobe com print da página mostrando Garantia de 30 dias e o caminho do pedido'. Sem preço, sem comparar concorrente.",
+  "prioridade": "P2",
+  "prazo": "2026-12-22T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-19T12:00:00-03:00",
+  "fio": "F-009",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-19T12:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    }
+  ]
+}

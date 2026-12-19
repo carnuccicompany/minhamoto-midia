@@ -12,12 +12,12 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-produto-3.md com a lista arquivo:linha, o que é regra (precisa do Léo) e o que é só histórico; nenhuma peça publicada ou alterada fora da agência; guia de respostas sem prazo nem 'grátis'.",
   "prioridade": "P2",
   "prazo": "2026-12-20T18:00:00-03:00",
-  "status": "devolvida",
+  "status": "entregue",
   "criada_em": "2026-12-17T10:30:00-03:00",
   "fio": "F-010",
   "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261217-produto-3.md",
-    "resumo": "171 linhas em 82 arquivos citam teste de 7 dias: 24 arquivos são regra viva (13 linhas marcadas hoje com 'oferta mudou pra 3 dias, prazo só com OK do Léo'), 58 são histórico e ficam como estão. Guia e rascunhos sem 'grátis' nem prazo. O motor mm.py ainda desenha '7 dias grátis' no vídeo: risco depois da 1.0.9, não alterado."
+    "resumo": "2ª rodada: as 17 linhas apontadas pelo Produto agora têm a marca 'oferta mudou pra 3 dias, prazo só com OK do Léo' (md + comentários/docstring dos 5 .py, mm.py:395 só com comentário; .py compilam). Placeholder trocado por 58. Texto alinhado: 32 linhas marcadas no total. Nada publicado, regra e código intactos."
   },
   "cobrancas": 0,
   "historico": [
@@ -35,8 +35,13 @@
       "quando": "2026-12-17T23:00:00-03:00",
       "quem": "produto",
       "o_que": "devolveu: (1) marcação incompleta: dos 24 arquivos de regra viva (A), ficaram sem marca de 3 dias/OK do Léo conhecimento/HORMOZI.md:75, diretoria/00-SISTEMA-OPERACIONAL.md:10, conhecimento/areas/produto/FUNDAMENTOS.md:9,22,28,60,61, DESIGN-MINHAMOTO.md:68, diretoria/06-produto.md:13,19,57, LEIA.md:45, e os .py venda_mm_r1.py:14, estilo_2.py:1024, estilo_6.py:888, estilo_8.py:500 (mm.py:395 desenha '7 dias grátis' no vídeo, sem aviso no código); marcar com a mesma frase (só texto/comentário, sem mudar regra) ou escrever na entrega por que cada um fica sem marca; (2) a entrega traz o placeholder não renderizado '{len(B)} arquivos' no título da seção B: trocar por 58; (3) a entrega diz 'marquei os que seguem' mas só 13 linhas têm marca; alinhar o texto com o que foi feito. Conferido OK: guia.md:15, lojas/NUCLEO:6, trafego/NUCLEO:12, decisoes.md:32/204, LICOES e agentes (histórico) batem com o repo; marcações só acrescentam aviso, não mudaram regra; guia e respostas.json sem 'grátis' nem prazo público; nada publicado."
+    },
+    {
+      "quando": "2026-12-19T09:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "reentregou: 17 marcações faltantes feitas (texto/comentário), placeholder trocado por 58, texto da entrega alinhado ao que foi feito; nada publicado"
     }
   ],
-  "atualizada_em": "2026-12-17T23:00:00-03:00",
+  "atualizada_em": "2026-12-19T09:00:00-03:00",
   "motivo_devolucao": "devolveu: (1) marcação incompleta: dos 24 arquivos de regra viva (A), ficaram sem marca de 3 dias/OK do Léo conhecimento/HORMOZI.md:75, diretoria/00-SISTEMA-OPERACIONAL.md:10, conhecimento/areas/produto/FUNDAMENTOS.md:9,22,28,60,61, DESIGN-MINHAMOTO.md:68, diretoria/06-produto.md:13,19,57, LEIA.md:45, e os .py venda_mm_r1.py:14, estilo_2.py:1024, estilo_6.py:888, estilo_8.py:500 (mm.py:395 desenha '7 dias grátis' no vídeo, sem aviso no código); marcar com a mesma frase (só texto/comentário, sem mudar regra) ou escrever na entrega por que cada um fica sem marca; (2) a entrega traz o placeholder não renderizado '{len(B)} arquivos' no título da seção B: trocar por 58; (3) a entrega diz 'marquei os que seguem' mas só 13 linhas têm marca; alinhar o texto com o que foi feito. Conferido OK: guia.md:15, lojas/NUCLEO:6, trafego/NUCLEO:12, decisoes.md:32/204, LICOES e agentes (histórico) batem com o repo; marcações só acrescentam aviso, não mudaram regra; guia e respostas.json sem 'grátis' nem prazo público; nada publicado."
 }

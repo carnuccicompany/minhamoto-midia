@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261214-lojas-2.md com uma linha por rascunho (id de 8 caracteres, frase de fato ou promessa, prova arquivo:linha ou 'sem lastro'), e respostas.json ajustado só nos rascunhos (nada publicado). Sem inventar.",
   "prioridade": "P2",
   "prazo": "2026-12-17T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-14T20:30:00-03:00",
   "fio": "F-005",
   "entrega": {
@@ -43,7 +43,12 @@
       "quando": "2026-12-17T22:00:00-03:00",
       "quem": "lojas:respostas-as-avaliacoes",
       "o_que": "reentregou: linha do 7b68d472, ids do iOS completos, contagem 3+2=5 do JSON; respostas.json intocado"
+    },
+    {
+      "quando": "2026-12-19T09:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceita: 3 rascunhos (9cf8bcc9, c27bc698, 7784) + 2 descartados (74fd, 7b68d472) batem com respostas.json; provas conferidas (só mensal/anual na 1.0.7, e-mail de suporte no app, promessas sem lastro cortadas); nada publicado. Ressalva: a frase da NC750X no 7784 só sai depois de aceita a D-20261214-ted-1 (hoje entregue)."
     }
   ],
-  "atualizada_em": "2026-12-17T22:00:00-03:00"
+  "atualizada_em": "2026-12-19T09:00:00-03:00"
 }

@@ -116,3 +116,7 @@
 - Novas: D-20261217-lojas-1 (Ted, 20/12) e -2 (Turing, % por loja, 24/12). Entregue: D-20261214-mkt-1 (sem dado + quem libera; cobrar o Turing sobre provas-entrega em 24/12).
 - Calendário: Play pagamento do comerciante 24/12 (Léo); Apple descritores 12/01/2027 (lembrar 29/12); trader Play 01/02/2027; Play DEX/otimização 15/02/2027 (D-20261216-professor-3). Folha de 18/12: 049 (cargo) é dos sócios; meu caminho é conferir em 24 h.
 - Cobrar: Ted (lojas-2 reentrega), Stark (ted-1/ted-2), Davi (IARC, registro Android).
+
+## Atualização 19/12
+- D-20261217-produto-3 devolvida e reentregue: 19 marcações novas de 'oferta mudou pra 3 dias' (md + comentários dos .py), placeholder corrigido, texto alinhado. Aprendi: antes de dizer 'marquei', contar linhas marcadas por grep.
+- Perguntas ao Léo (sim/não) seguem na entrega: trocar 7→3 no dia da 1.0.9; tirar criativos com '7 dias grátis' no mesmo dia.

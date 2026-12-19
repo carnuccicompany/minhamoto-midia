@@ -168,3 +168,8 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 ## 2026-12-18 · r3
 - Entregues (aguardam aceite): D-20261217-cria-2 (reentrega), D-20261217-mkt-2, D-20261218-professor-2, D-20261217-cria-4.
 - Próximos: sim/não do Léo (lote G; 4º portão A ou B); D-20261217-master-4 (roteiro 7→3 dias, prazo 22/12 20h); 08/01/2027: conferir fatura de janeiro (Léo abre, Turing recalcula); responder devolução se a Cria devolver de novo.
+
+## 2026-12-19
+- Entregues (aguardam aceite): D-20261218-cria-1, D-20261217-master-4. Criada: D-20261219-trafego-1 (Turing, 22/12 12h).
+- Aposta: pausa antes de subir no dia D; anúncio novo com sufixo -t3; peças sem prazo no cartão atravessam a 1.0.9 sem refazer. Hipótese, sem histórico.
+- Próximos: sim/não do Léo (re-render sem prazo; no dia D, qual loja já mostra 3 dias); 1 linha do Gerenciador (algum nome com cr-f? texto dos 2 legados); 08/01/2027 fatura de janeiro.

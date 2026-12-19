@@ -10,16 +10,24 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261217-mercado-1.md com 1 gancho de até 10 palavras e 1 legenda curta, cada um com a frase da página dos Corretores (arquivo e linha) que prova os 30 dias; sem comparar o concorrente pelo nome; sem preço em R$; marcado 'indício, não prova de venda'; pedido de parecer ao Shelby (promessa/CDC) anexado. Nada vai pro ar sem o OK do Léo.",
   "prioridade": "P2",
   "prazo": "2026-12-20T18:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-17T21:00:00-03:00",
   "fio": "F-009",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-mercado-1.md",
+    "resumo": "1 gancho de 10 palavras (\"Dúvida mal respondida pode custar comissão. Garantia de 30 dias.\") e 1 legenda curta, com arquivo e linha dos 30 dias (corretores.md l.25; D-20261203-mkt-1.md l.16). Sem concorrente, sem R$, sem \"reembolso\". Indício; página ao vivo não abriu (403), trava: print do Léo e parecer do Shelby (D-20261219-mkt-1)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-17T21:00:00-03:00",
       "quem": "mercado",
       "o_que": "criou (Conselho 17/12)"
+    },
+    {
+      "quando": "2026-12-19T12:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "entregue: gancho + legenda + frame, provas com arquivo e linha, parecer pedido ao Shelby (D-20261219-mkt-1). Greco confere em 24 h"
     }
   ]
 }

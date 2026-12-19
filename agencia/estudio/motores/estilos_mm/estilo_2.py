@@ -1021,7 +1021,7 @@ def cena_cta(t):
     ag = prog(tl, 1.3, 0.5)
     if ag > 0: brilho(img, W / 2, 1140, 330 + 40 * math.sin(tl * 4.4), mm.AZUL, ag * (0.30 + 0.20 * math.sin(tl * 4.4)))   # brilho respirando atrás do botão
     # "MinhaMoto" em azul claro também no título do CTA (regra de 10/12). O mm.py pinta esse destaque com mm.LIMAO:
-    # troca a cor só durante esta chamada (o cartão "7 dias grátis" já está em cache, segue limão).
+    # troca a cor só durante esta chamada (o cartão "7 dias grátis" já está em cache, segue limão). ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale na 1.0.9): so com OK do Leo (D-20261217-produto-3)
     mm._cartao_oferta(); limao = mm.LIMAO
     try:
         mm.LIMAO = mm.AZUL_CLARO; mm.cta(img, tl, fundo=False)

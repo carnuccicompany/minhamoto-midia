@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 08:50",
+ "atualizado": "19/12/2026 08:45",
  "pct": 97.5,
  "categorias": [
   {
@@ -206,7 +206,7 @@
     },
     {
      "id": "master:auditor-de-entregas",
-     "titulo": "Eliot Ness — Analista · Direção-Geral",
+     "titulo": "Eliot Ness — Estagiário · Direção-Geral",
      "valor": 1.0,
      "status": "feito",
      "falta": []
@@ -220,7 +220,7 @@
     },
     {
      "id": "dados:relatorio-semanal",
-     "titulo": "Ernest Hemingway — Estagiário · Dados",
+     "titulo": "Ernest Hemingway — Analista · Dados",
      "valor": 1.0,
      "status": "feito",
      "falta": []
@@ -249,13 +249,6 @@
     {
      "id": "produto",
      "titulo": "Tony Stark — Diretor · Produto",
-     "valor": 1.0,
-     "status": "feito",
-     "falta": []
-    },
-    {
-     "id": "produto:analista-do-paywall",
-     "titulo": "Steve Jobs — Estagiário · Produto",
      "valor": 1.0,
      "status": "feito",
      "falta": []
@@ -290,8 +283,8 @@
     }
    ],
    "pct": 100.0,
-   "feitos": 14,
-   "total": 14
+   "feitos": 13,
+   "total": 13
   },
   {
    "id": "conhecimento",
@@ -466,6 +459,10 @@
   },
   {
    "data": "18/12/2026",
+   "pct": 97.5
+  },
+  {
+   "data": "19/12/2026",
    "pct": 97.5
   }
  ]
