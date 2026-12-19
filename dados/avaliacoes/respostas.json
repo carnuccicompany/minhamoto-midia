@@ -194,6 +194,15 @@
       "status": "descartada",
       "descartada_em": "2026-12-16",
       "motivo_descarte": "Coleta 16/12 16:15Z: a avaliação virou 5★ (\"Meu problema foi solucionado\") e já tem resposta publicada na loja; o rascunho de 1★ ficou obsoleto."
+    },
+    {
+      "loja": "google_play",
+      "id": "a2c08f55-941d-43f4-b32d-a15f1d714bdb",
+      "nota": 5,
+      "avaliacao": "O APP é muito bom. Acompanho desde o desenvolvimento e tem ajudado muito com o controle dos dados da moto. Há uma excelente interação e comunicação com o desenvolvedor e outros usuários, o que vai tornando o app cada vez mais útil e funcional para os diversos tipos de motos. Recomendo para os apaixonados pelas duas rodas.",
+      "resposta": "Obrigado pela avaliação! Ficamos muito felizes em saber que o MinhaMoto ajuda você a controlar os dados da moto e que a interação com a nossa equipe e com outros usuários faz diferença. Conte com a gente em cada quilômetro! — Equipe MinhaMoto",
+      "status": "aprovada",
+      "aprovada_por": "automático 4–5★ (guia 17/11)"
     }
   ]
 }

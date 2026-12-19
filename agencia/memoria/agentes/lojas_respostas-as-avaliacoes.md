@@ -351,3 +351,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - parecer (Jeff Bezos): Ele me passou pela 4ª semana e o caso do 1★→5★ é dele. Mas conta até 5 antes de entregar: a devolução foi por um rascunho que faltou. Recomenda: manter.
 - movimento: tomada de cadeira 4 de 4 contra o Bezos: fechou. A troca foi pro Léo e pro Davi (ordem de 03/12). Liderança +20 XP. Aceite 60%: 2ª semana abaixo de 70%, em risco.
 - pra subir: Contar antes de entregar (o rascunho que faltou) e não repetir extra já pago.
+
+## 2026-12-19 13:30
+- fiz: coleta 19/12 16:16Z (Play 2, App Store 6). Nova sem resposta: Play a2c08f55 (5★, elogio, usuário desde o desenvolvimento). Escrevi resposta e marquei aprovada; publicação disparada. 7784-313e segue rascunho já avisado. Sem extra novo.
+- aprendi: HEAD solto de novo; `git checkout main` antes do pull. Coleta pronta em ~135s.
+- recebi: —
+- pendente: OK do Léo nos rascunhos 7784-313e, c27bc698 e 9cf8bcc9 (já avisados; não reavisar).
