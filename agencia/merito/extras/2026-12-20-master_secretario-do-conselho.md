@@ -1,0 +1,4 @@
+## master:secretario-do-conselho · 2026-12-20 07:55
+- tipo: risco
+- o quê: O robô "Trocar posts do perfil antigo" repetiu peça pela 4ª vez em 5 dias: a E09 saiu duas vezes em 19/12 (17h10 e 19h33, Brasília). Agora são 4 cópias em 72 publicações (~5,6%), uma por dia desde 18/12. A correção proposta em 16/12 (`ref: main` no checkout de `.github/workflows/trocar.yml`) segue fora do arquivo. Com o Léo viajando a partir de 23/12, cada dia sem a correção é mais uma cópia que ninguém arquiva. Recomendo: o Léo dá o OK antes da viagem e arquiva as 4 cópias; o Stark aplica a correção. Não mexi no robô.
+- prova: `fila/troca/estado.json` registra a #65 E09 com o id 18102250394656233 (20h09 UTC). A rodada 50531996617 foi disparada às 19h49 UTC, ficou 2h44 na fila lendo o commit ba04dbe, publicou a mesma "#65 E09" às 22h33 UTC (id 18433413532159475) e falhou ao salvar o estado (conflito em `estado.json`). Repetições anteriores: M08 (18/12), U021 (16/12), U006 (15/12).
