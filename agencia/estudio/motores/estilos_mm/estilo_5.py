@@ -42,7 +42,8 @@ from mm import (W, H, FPS, AZUL, AZUL_ESC, AZUL_CLARO, NAVY, NAVY2, PRETO, LIMAO
                 clamp, ease, ease_io, mola, lerp, prog, novo, cola, cola_centro, texto, larg, fonte)
 
 N = 5
-NOME = voz.ROTEIROS[N]["nome"]
+EPN = int(os.environ.get("QUIZ_EP", "1"))                    # QUIZ_EP=2 python estilo_5.py G1 -> episódio 02, que mora no episodios.py
+NOME = f"Quiz {EPN:02d}"
 
 # =====================================================================================================================
 # EPISÓDIO: o único bloco que muda de um quiz para o outro.
@@ -88,8 +89,16 @@ EP = dict(
                    segue="Segue", toque="perder"),
 )
 # =====================================================================================================================
+def _falas(g): return voz.falas(N, g)
+def _tempos(g): return voz.tempos(N, g)
+if EPN > 1:
+    import episodios
+    EP = episodios.QUIZ[EPN]["EP"]
+    def _falas(g): return [episodios.limpa(f) for f in episodios.QUIZ[EPN]["falas"]]
+    def _tempos(g):
+        j = os.path.join(voz.VOZ, f"R1-{N}-{EPN:02d}-{g}"); d = json.load(open(j + ".json", encoding="utf-8")); d["audio"] = j + ".mp3"; d["real"] = True; return d
 
-TMP = os.path.normpath(os.path.join(mm.AGENCIA, "..", "..", "_tmp", "estilo_5"))
+TMP = os.path.normpath(os.path.join(mm.AGENCIA, "..", "..", "_tmp", "estilo_5")) + ("" if EPN == 1 else f"_ep{EPN:02d}")
 QUENTE = (255, 214, 150)            # luz dos refletores e das lâmpadas
 GELO = (176, 208, 250)              # texto de apoio no telão
 CONT = (6, 18, 42)                  # contorno dos desenhos
@@ -1256,7 +1265,7 @@ _SINT = os.path.join(TMP, "sintetico-R1-5-G1-r2.json")
 def gera_sintetico(g="G1", ritmo=2.7, pausa=0.35):
     """Tempo SINTÉTICO no formato do alinhar.py: ~2,6 palavras/s, 0,35 s entre falas, '3… 2… 1…' com 1 s por número."""
     pal, fl, t = [], [], 0.2
-    for k, f in enumerate(voz.falas(N, g)):
+    for k, f in enumerate(_falas(g)):
         ws = f.split(); t0 = t; conta = all(re.fullmatch(r"\d…", w) for w in ws)
         for i, w in enumerate(ws):
             d = 0.55 if conta else 1 / ritmo - 0.04
@@ -1272,8 +1281,8 @@ def carrega_tempos(g, sintetico):
         d = json.load(open(_SINT, encoding="utf-8")) if os.path.exists(_SINT) else gera_sintetico(g)
         d["audio"], d["real"] = None, False
     else:
-        d = voz.tempos(N, g)
-    esperado = voz.falas(N, g)
+        d = _tempos(g)
+    esperado = _falas(g)
     assert [f["texto"] for f in d["falas"]][:1 + 3 * NQ] == esperado[:1 + 3 * NQ] and len(d["falas"]) == 4 + 3 * NQ, \
         "o JSON de tempos não é deste roteiro (gancho + perguntas iguais ao voz.py; depois: nível e lista, comentar e seguir, baixar)."
     return d
@@ -1669,7 +1678,7 @@ IT_TAM = corpo_que_cabe([l for k in ("comenta", "marca") for l in EP["interacao"
 def linha_interacao(qual):
     ls, _, dest = EP["interacao"][qual]; w, h = LIN_W, IT_H
     lay = grad_ret(w, h, 34, (16, 54, 128), (8, 34, 92), borda=(70, 130, 220), esp=2)
-    ic = icone(qual); lay.alpha_composite(ic, (22, (h - ic.height) // 2))
+    ic = icone("comenta" if EP["interacao"][qual][1].lower().startswith("con") else qual); lay.alpha_composite(ic, (22, (h - ic.height) // 2))
     passo = int(IT_TAM * 1.2); alt = linha("Ag", 700, IT_TAM, BRANCO).height; y0 = (h - (passo * (len(ls) - 1) + alt)) // 2
     for i, l in enumerate(ls): lay.alpha_composite(linha(l, 700, IT_TAM, BRANCO, dest), (OP_TX + 6, y0 + i * passo))
     return lay
@@ -2043,11 +2052,13 @@ def caixas_telao(t):
         if x1 > x0 and y1 > y0: out.append((*tq(x0, y0), *tq(x1, y1)))
     return out
 
-def confere_area(passo=10):
+def confere_area(passo=10, de=0.0, ate=1e9):
     """Apresentador inteiro em x 90–990 / y 300–1500 (e x ≤ 928, fora da coluna do Reels) e sem cobrir texto do telão."""
     pior = None
     for i in range(int(T.dur * passo)):
-        t = i / passo; c = camada_ap(t)
+        t = i / passo
+        if not de <= t < ate: continue
+        c = camada_ap(t)
         if not c: continue
         lay, x0, y0, a, _ = c; m = lay.getchannel("A").point(lambda v: 255 if v > 40 else 0); b = m.getbbox()
         if not b: continue
@@ -2083,6 +2094,23 @@ def momentos():
     return [(r, round(t, 3)) for r, t in m]
 
 
+def blocos(saida, wav, g, n, procs=int(os.environ.get("PROCS", 4)), passo=150):
+    """renderiza em blocos de 5 s, em paralelo; se cair, é só rodar de novo que continua do último bloco pronto."""
+    import subprocess, hashlib, time
+    fontes = [os.path.abspath(__file__), os.path.join(os.path.dirname(os.path.abspath(__file__)), "episodios.py"), os.path.join(voz.VOZ, f"R1-{N}-{EPN:02d}-{g}.json" if EPN > 1 else f"R1-{N}-{g}.json")]
+    h = hashlib.md5(b"".join(open(q, "rb").read() for q in (fontes[0], fontes[2])) + repr(EP).encode()).hexdigest()[:8]; d = os.path.join(TMP, "b_" + h).replace("\\", "/"); os.makedirs(d, exist_ok=True)
+    arqs = [(a, min(a + passo, n), f"{d}/b{a:05d}.mp4") for a in range(0, n, passo)]; fila = [q for q in arqs if not os.path.exists(q[2])]; viva = []; print(len(fila), "blocos a fazer de", len(arqs), flush=True)
+    while fila or viva:
+        while fila and len(viva) < procs: a, b, f = fila.pop(0); viva.append((subprocess.Popen([sys.executable, "-X", "utf8", os.path.abspath(__file__), g, "--parte", str(a), str(b), f + ".tmp.mp4"]), f))
+        for p, f in list(viva):
+            if p.poll() is None: continue
+            viva.remove((p, f))
+            if p.returncode: raise SystemExit("bloco falhou: " + f)
+            os.replace(f + ".tmp.mp4", f); print("pronto", os.path.basename(f), time.strftime("%H:%M:%S"), flush=True)
+        time.sleep(.5)
+    with open(d + "/lista.txt", "w") as l: l.write("".join(f"file '{f}'\n" for *_, f in arqs))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", d + "/lista.txt", "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{n / FPS:.3f}", "-movflags", "+faststart", saida], check=True)
+
 def main():
     global T
     g = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("G1", "G2") else "G1"
@@ -2108,12 +2136,16 @@ def main():
             p = os.path.join(pasta, f"{i:02d}_{t:05.2f}_{rot.replace(' ', '-')}.png"); im.convert("RGB").save(p); print(f"{p}  ({dt:.2f} s)")
         print(f"duração {T.dur:.2f} s")
         return
-    confere_area()
+    if "--parte" in sys.argv:                                                         # um trecho sem som (chamado por blocos())
+        i = sys.argv.index("--parte"); a, b, f = int(sys.argv[i + 1]), int(sys.argv[i + 2]), sys.argv[i + 3]
+        confere_area(10, a / FPS - 1e-6, b / FPS - 1e-6)                                # a mesma conferência de antes, agora cada bloco confere o seu trecho (4x mais rápido)
+        with mm.Video(f, None, crf=19) as v:
+            for q in range(a, b): v.quadro(desenha(q / FPS))
+        return
     os.makedirs(voz.PECAS, exist_ok=True); os.makedirs(TMP, exist_ok=True)
     wav = audio(os.path.join(TMP, f"audio-{g}.wav"))
     prov = os.path.join(TMP, f"render-{g}.mp4")                                       # só troca o MP4 entregue quando o novo termina inteiro
-    with mm.Video(prov, wav, crf=19) as v:                                            # crf 19: a plateia tem muito detalhe e o arquivo precisa ficar em até 90 MB
-        for i in range(int(round(T.dur * FPS))): v.quadro(desenha(i / FPS))
+    blocos(prov, wav, g, int(round(T.dur * FPS)))
     import shutil; shutil.move(prov, base + ".mp4")
     mm.folha_quadros(base + ".mp4", base + " - folha.jpg", fps=3, colunas=12)
     Q = T.Q

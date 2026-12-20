@@ -18,10 +18,15 @@ import mm, som
 import estilo_9_motos as em
 from mm import W, H, FPS, clamp, ease, ease_io, mola, lerp, prog, AZUL_CLARO, AZUL_ESC, NAVY, LIMAO, BRANCO, larg
 
+# RONCO_EP=2 python estilo_9.py G1 -> episódio 02: falas, opções, sons e legendas moram no episodios.py; as motos, no estilo_9_motos_b.py
+EPN = int(os.environ.get("RONCO_EP", "1")); EPI = None
+if EPN > 1:
+    import episodios, estilo_9_motos_b as emb
+    EPI = episodios.RONCO[EPN]; em.TMP += f"_ep{EPN:02d}"; em.NOMES = [n["moto"] for n in EPI["NIVEIS"]]; em.MOTOS = [emb.TODAS[n] for n in em.NOMES]; em.__file__ = emb.__file__          # o cache das motos passa a olhar a data do arquivo novo
 F32 = np.float32
 PECAS = os.path.join(mm.AGENCIA, "estudio", "pecas", "ESTILOS-MM-Leo"); TMP = em.TMP
 VOZ = os.environ.get("RONCO_VOZ") or os.path.join(PECAS, "voz")          # RONCO_VOZ = outra pasta de voz, só para teste
-NOME = "R1-9 - Desafio do ronco 01 - G1"
+NOME = f"R1-9 - Desafio do ronco {EPN:02d} - G1"; JV = "R1-9-G1" if EPN == 1 else f"R1-9-{EPN:02d}-G1"; TEMA = EPI["tema"] if EPI else ""
 VERSAO_FUNDO = 5
 
 # ============================== EP: o que muda de um episódio para o outro ==============================
@@ -49,11 +54,13 @@ LEG = [
     (10, 3, 9, ["Acertou? Então você", "é viciado em moto,"]), (10, 10, 12, ["igual a gente."]),
     (11, 4, 7, ["você conhece pelo ronco?"]), (11, 8, 10, ["Quando ele muda,"]), (11, 11, 14, ["ela tá pedindo cuidado."]),
     (11, 15, 17, ["Vela, óleo, filtro:"]), (11, 18, 21, ["no MinhaMoto você vê"]), (11, 22, 26, ["a hora de cada um."])]          # "E a sua?" e o fecho são texto grande
+if EPI:
+    NIVEIS = [{**n, "moto": k} for k, n in enumerate(EPI["NIVEIS"])]; LEG = episodios.legendas(EPN)
 # fala 13: sem legenda; "Baixe agora o MinhaMoto" e os dois selos já dizem tudo (pedido do Léo)
 TAM_LEG = 58
 
 # ============================== tempos (JSON) ==============================
-J = json.load(open(os.path.join(VOZ, "R1-9-G1.json"), encoding="utf8")); DUR = math.ceil((J["falas"][-1]["t1"] + 1.0) * 30) / 30          # 1 s de respiro depois da última palavra
+J = json.load(open(os.path.join(VOZ, JV + ".json"), encoding="utf8")); DUR = math.ceil((J["falas"][-1]["t1"] + 1.0) * 30) / 30          # 1 s de respiro depois da última palavra
 FALAS, RONCOS = J["falas"], J["roncos"]
 PAL = [[p for p in J["palavras"] if p["fala"] == i] for i in range(len(FALAS))]
 def pw(f, n): return PAL[f][n]["t0"]
@@ -64,14 +71,16 @@ for i, (f, a, b, ls) in enumerate(LEG):
     for r in RONCOS:                                   # nunca entra no trecho do ronco nem na revelação
         if ini < r["t0"] < fim: fim = r["t0"] - .04
         if ini < r["revela"] < fim: fim = r["revela"] - .04
+    if EPI and f in (2, 4, 6, 8, 10) and ini < RONCOS[f // 2 - 1]["revela"] + 1.0 < fim - .5: ini = RONCOS[f // 2 - 1]["revela"] + 1.0          # a legenda espera a resposta certa sair
     BLOCOS.append((ini if i else -1.0, fim, ls, f))            # o 1º quadro já sai com a legenda cheia
 INI = [FALAS[2 * k + 1]["t0"] - .14 for k in range(5)]  # corte para o nível k
-T_FILA, T_VOL = pw(0, 16) - .06, pw(0, 18) - .05
+N0 = len(PAL[0]); T_FILA, T_VOL = pw(0, N0 - 5) - .06, pw(0, N0 - 3) - .05          # "Cinco roncos. Aumenta o volume!" fecha sempre a fala 0
+QD = next(i for i, p in enumerate(PAL[11]) if p["w"] == "Quando"); D_ = len(PAL[11]) - QD - 19          # "Quando (ele | o ronco) muda, ela tá pedindo cuidado. Vela, óleo, filtro: no MinhaMoto você vê a hora de cada um."
 # fala 11, a "rodada bônus": a sua moto coberta -> o ronco muda -> a onda vira linha, entra no celular e acende a tela
 T_SUA, T_CTA = FALAS[11]["t0"] - .10, FALAS[12]["t0"] - .10
-T_PULSO, T_MUDA = pw(11, 4) - .02, pw(11, 10) - .04
-T_APP, T_LINHA, T_LIGA = pw(11, 13) + .02, pw(11, 13) + .12, pw(11, 14) + .28
-T_ZOOM = T_LIGA + .12; T_ITENS = [pw(11, 15), pw(11, 16), pw(11, 17), pw(11, 20)]          # vela, óleo, filtro, conjunto
+T_PULSO, T_MUDA = pw(11, 4) - .02, pw(11, QD + 2 + D_) - .04
+T_APP, T_LINHA, T_LIGA = pw(11, QD + 5 + D_) + .02, pw(11, QD + 5 + D_) + .12, pw(11, QD + 6 + D_) + .28
+T_ZOOM = T_LIGA + .12; T_ITENS = [pw(11, QD + D_ + j) for j in (7, 8, 9, 12)]          # vela, óleo, filtro, conjunto
 T_MARQUE, T_SIGA, T_PROX = pw(12, 6) - .04, pw(12, 16) - .05, pw(12, 20) - .05
 T_BAIXE, T_APPLE, T_GOOGLE = pw(13, 0) - .06, pw(13, 6), pw(13, 10)          # fala 13: download, e cada loja na palavra dela
 CORTES = INI + [T_SUA, T_CTA, T_PROX]
@@ -102,7 +111,7 @@ def analise():
         E = np.array(esp); E = (E / (np.percentile(E, 97, axis=0) + 1e-9)).clip(0, 1.3)
         pico = np.maximum(fino - uniform_filter1d(fino, HZ // 6), 0)
         R.append(dict(fino=fino / np.percentile(fino, 98), rms=rms / np.percentile(rms, 98), esp=E, pico=(pico / (np.percentile(pico, 98) + 1e-9)).clip(0, 1.5)))
-    fv = env_de(le(os.path.join(VOZ, "R1-9-G1.mp3"), 1)[:, 0]); tc = env_de(sinal_sua(), .006)
+    fv = env_de(le(os.path.join(VOZ, JV + ".mp3"), 1)[:, 0]); tc = env_de(sinal_sua(), .006)
     return R, fv / np.percentile(fv[:int(FALAS[12]["t1"] * HZ)], 98), tc / np.percentile(tc, 99)
 def serie(a, ts): return np.interp(np.asarray(ts) * HZ, np.arange(len(a)), a, 0, 0)
 def amostra(a, t): return float(serie(a, t))
@@ -430,7 +439,7 @@ def cena_abertura(t):
     if t >= T_FILA:
         d = t - T_FILA; ac = [clamp((d - .10 - .15 * j) / .06) for j in ORDEM]; ond = None
         return cena(5, t, (z + .03 * d, ox, oy), (1.1, .65 * pisca(t, T_FILA), .65 * pisca(t, T_FILA, 2)), lambda F, nev: poe_fila(F, "pano", ac, .8 + .35 * v), ond)
-    p = math.exp(-t * 4); z += .09 * (1 - ease(prog(t, 0, .9))) + .03 * prog(t, 1, 3.5); ox += 14 * p * math.sin(t * 90); oy += 12 * p * math.sin(t * 113); pr = ease(prog(t, pw(0, 12), .5)); cam = (z, ox, oy)
+    p = math.exp(-t * 4); z += .09 * (1 - ease(prog(t, 0, .9))) + .03 * prog(t, 1, 3.5); ox += 14 * p * math.sin(t * 90); oy += 12 * p * math.sin(t * 113); pr = ease(prog(t, pw(0, N0 - 9), .5)); cam = (z, ox, oy)
     def elem(F, nev):
         kE = .28 + .55 * v * (.55 + .75 * pr); rgb, al, far = moto_rgb("pano", 3, cam, (.5, 1.0, .85), kE, desl_pano(t, .15 + .5 * p + .35 * v * pr)); poe_moto(F, rgb, al); clarao(F, far[0] + 20, far[1], 400, AZC, .3 * kE)
         if t < .95:                                     # passa uma moto na rua: vulto com rastro de farol na frente da câmera
@@ -442,7 +451,7 @@ def cena_sua(t):
     """fala 11: a sexta moto é a da pessoa. A onda bate regular, muda (âmbar, só aqui), vira uma linha e entra no celular."""
     d = t - T_SUA; v = amostra(analise()[2], t - T_PULSO); z, ox, oy = camera(t, None); ru = ease(prog(t, T_MUDA, .14)); li = ease_io(prog(t, T_LINHA - .10, .34)); ap = ease_io(prog(t, T_APP, .5)); on = ease(prog(t, T_LIGA, .25)); tre = ru * (1 - li)
     ox += 5 * v * tre * math.sin(t * 92); oy += 5 * v * tre * math.sin(t * 113); z += .02 * ease_io(prog(d, 0, 3)); cor = np.array([lerp(a, b, ru) for a, b in zip(AZC, AMB)]); fal = 1 - .55 * ru * (1 - on) * (.6 + .4 * (int(t * 14) % 5 in (1, 3))); y = int(round(lerp(ONDA_Y, 800, li))); ond = None
-    if T_PULSO - .1 <= t < T_LINHA + .3: q = ease(prog(t, T_PULSO - .1, .2)); y0, o = onda(t - T_PULSO, analise()[2], cor, 0, q * (1 - li), y=y, alt=132); ond = (y0, o * F32(q * (1 - ease(prog(t, T_LINHA + .12, .16)))), .15 * (1 - ease(prog(t, pw(11, 11) - .2, .15))))
+    if T_PULSO - .1 <= t < T_LINHA + .3: q = ease(prog(t, T_PULSO - .1, .2)); y0, o = onda(t - T_PULSO, analise()[2], cor, 0, q * (1 - li), y=y, alt=132); ond = (y0, o * F32(q * (1 - ease(prog(t, T_LINHA + .12, .16)))), .15 * (1 - ease(prog(t, pw(11, QD + 3 + D_) - .2, .15))))
     def elem(F, nev):
         lz = fal * (1 - .62 * ap); kE = (.35 + .75 * v) * (1 - ap * .8) * ease(prog(d, .15, .4)); rgb, al, far = moto_rgb("pano", 4, (z, ox, oy), (.50 * lz, .95 * lz, .75 * lz), kE, desl_pano(t, .15 + .9 * v * tre)); poe_moto(F, rgb, al); clarao(F, far[0] + 20, far[1], 380, [lerp(a, b, ru) for a, b in zip(AZC, AMB)], .30 * kE)
         if tre > .01: clarao(F, 540, 620, 760, AMB, .13 * tre * (.5 + v))
@@ -533,12 +542,12 @@ def titulo_nivel(img, t, k):
     """antes do ronco o nível entra grande no alto; vira cabeçalho quando o som começa."""
     d = t - INI[k]; f = 1 - ease(prog(t, RONCOS[k]["t0"] - .22, .2))
     if d < .05 or f <= .01: return
-    a = clamp((d - .05) / .12) * f; p = mola(prog(d, .05, .5)); tam, _ = mm.cabe(NIVEIS[k]["nivel"], 800, 128, 770, 1); txt(img, f"Nível {k + 1}", W / 2, 372 - 10 * (1 - p), 700, 46, AZUL_CLARO, a); txt(img, NIVEIS[k]["nivel"], W / 2, 474, 800, tam, BRANCO, a, (1.35 - .35 * p) * (1 + .012 * d) if d > .3 else 1.0 * (.9 + .1 * p))
+    a = clamp((d - .05) / .12) * f; p = mola(prog(d, .05, .5)); tam, _ = mm.cabe(NIVEIS[k]["nivel"], 800, 128, 770, 1); txt(img, f"Nível {k + 1}", W / 2, 372 - 10 * (1 - p), 700, 46, AZUL_CLARO, a); txt(img, NIVEIS[k]["nivel"], W / 2, 474, 800, tam, BRANCO, a, (1.35 - .35 * p) * (1 + .012 * min(d, 2.4)) if d > .3 else 1.0 * (.9 + .1 * p))
 
 def nome_moto(img, t, k):
     d = t - RONCOS[k]["revela"]; fim = (INI[k + 1] if k < 4 else T_SUA) - .10
     if d < .02 or t > fim: return
-    N = NIVEIS[k]; a = clamp((d - .02) / .07) * (1 - ease(prog(t, fim - .12, .12))); tam, _ = mm.cabe(N["nome"], 800, 124, 770, 1); txt(img, N["nome"], W / 2, 428, 800, tam, BRANCO, a, (1 + .25 * (1 - ease(prog(d, .02, .26)))) * (1 + .0065 * d), tipo="nome" if d > .3 else "entra")
+    N = NIVEIS[k]; a = clamp((d - .02) / .07) * (1 - ease(prog(t, fim - .12, .12))); tam, _ = mm.cabe(N["nome"], 800, 124, 770, 1); txt(img, N["nome"], W / 2, 428, 800, tam, BRANCO, a, (1 + (.15 if EPI else .25) * (1 - ease(prog(d, .02, .26)))) * (1 + .0065 * d), tipo="nome" if d > .3 else "entra")
     b = ease(prog(d, .55, .3)); desce = any(c in "gjpqy" for c in N["nome"]); txt(img, N["linha"], W / 2, 428 + tam * (.52 if desce else .42) + 38 + 14 * (1 - b), 600, 38, (176, 212, 255), a * b, tipo="sub")
 
 def legenda(img, t):
@@ -566,6 +575,7 @@ def ui_abertura(img, t):
     f = 1 - ease(prog(t, T_FILA - .12, .14)); v = min(1, amostra(analise()[1], t))
     if f > .01:
         s = math.exp(-t * 3.2); k = (1 + .10 * s + .012 * t) * .96; jx = 10 * s * math.sin(t * 95) + 2.2 * v * math.sin(t * 60); txt(img, "Desafio", W / 2 + jx, 402, 800, 138, BRANCO, f, k, tipo="tit"); txt(img, "do ronco", W / 2 - jx, 532, 800, 138, AZUL_CLARO, f, k, tipo="tit")
+        if TEMA: txt(img, TEMA, W / 2, 652, 700, mm.cabe(TEMA, 700, 58, 760, 1)[0], BRANCO, f, 1 + .006 * t, tipo="tit")          # o assunto do episódio já no 1º quadro
     d = t - T_FILA
     if 0 < d and t < T_VOL: a = clamp(d / .12) * clamp((T_VOL - t) / .1); txt(img, "Da moleza", W / 2, 400, 700, 60, BRANCO, a, .9 + .1 * mola(prog(d, 0, .4)), tipo="tit"); txt(img, "ao quase impossível", W / 2, 478, 700, 60, AZUL_CLARO, a, .9 + .1 * mola(prog(d, .1, .4)), tipo="tit")
     if t >= T_VOL: volume(img, t, v)
@@ -646,7 +656,7 @@ def desenha(t, com_cena=True):
 
 # ============================== som ==============================
 def audio(saida):
-    n = int(DUR * SR); tt = np.arange(n) / SR; mix = np.zeros((n, 2)); v = le(os.path.join(VOZ, "R1-9-G1.mp3"), 1)[:, 0]; v = np.pad(v, (0, max(0, n - len(v))))[:n] * 10 ** (4.6 / 20)
+    n = int(DUR * SR); tt = np.arange(n) / SR; mix = np.zeros((n, 2)); v = le(os.path.join(VOZ, JV + ".mp3"), 1)[:, 0]; v = np.pad(v, (0, max(0, n - len(v))))[:n] * 10 ** (4.6 / 20)
     ev = np.sqrt(np.maximum(uniform_filter1d(v ** 2, int(.12 * SR)), 0)); fala = uniform_filter1d(np.clip(ev / (np.percentile(ev, 95) + 1e-9) * 3, 0, 1), int(.2 * SR))
     for k, r in enumerate(RONCOS):                      # roncos reais, em estéreo, com o mesmo ganho que move a luz
         x = ronco(k); i = int(r["t0"] * SR); m = min(len(x), n - i); gt = np.arange(0, m / SR + .01, .005); g = np.interp(np.arange(m) / SR, gt, [ganho_ronco(k, r["t0"] + q) for q in gt]); mix[i:i + m] += x[:m] * g[:, None]
@@ -704,13 +714,13 @@ def confere(mp4):
         print(f"ronco {k + 1}: correlação onda x áudio {np.corrcoef(e, f)[0, 1]:.2f} (variação do volume {f.std() / f.mean():.0%}); revelação: JSON {q['revela']:.2f} s, flash no vídeo {q['revela'] - .5 + j / FPS:.2f} s")
 
 # ============================== saída ==============================
-CHAVES = [0, .25, .6, 2.3, 4.2, 5.2, 6.1, 6.6, 7.6, 9.3, 12.3, 14.6, 15.06, 15.2, 15.4, 16.0, 17.5, 20.2, 24.6, 27.2, 29.4, 32.2, 36.5, 38.9, 42.2, 46.2, 49.6, 53.0, 57.6, 60.6, 63.2, 66.9, 68.3, 69.8, 71.0, 72.6, 74.8, 77.2, 78.6]
+CHAVES = sorted({round(x, 2) for x in [0, .25, .6, T_FILA - .4, T_FILA + .7, T_VOL + .7] + [q for k, r in enumerate(RONCOS) for q in (INI[k] + .6, r["t0"] + 1.2, r["t0"] + 5.6, r["revela"] + .12, r["revela"] + 1.1)] + [T_PULSO - .3, T_MUDA + .2, T_LIGA + .3, *[q + .25 for q in T_ITENS], T_CTA + .8, T_MARQUE + .8, T_SIGA + .7, T_PROX + 1.4, T_BAIXE + .7, T_GOOGLE + .4, DUR - .05]}) if EPI else [0, .25, .6, 2.3, 4.2, 5.2, 6.1, 6.6, 7.6, 9.3, 12.3, 14.6, 15.06, 15.2, 15.4, 16.0, 17.5, 20.2, 24.6, 27.2, 29.4, 32.2, 36.5, 38.9, 42.2, 46.2, 49.6, 53.0, 57.6, 60.6, 63.2, 66.9, 68.3, 69.8, 71.0, 72.6, 74.8, 77.2, 78.6]
 def parte(a, b, saida):
     with mm.Video(saida, None, 16) as v:
         for i in range(a, b): v.quadro(desenha(i / FPS))
 def monta(saida, a, b, procs=4, bloco=300):
     """renderiza em blocos de 10 s gravados assim que terminam (se cair, é só rodar de novo que ele continua), junta e põe o som."""
-    h = hashlib.md5(b"".join(open(q, "rb").read() for q in (os.path.abspath(__file__), em.__file__, os.path.join(VOZ, "R1-9-G1.json")))).hexdigest()[:8]; d = f"{TMP}/blocos_{h}"; os.makedirs(d, exist_ok=True)
+    h = hashlib.md5(b"".join(open(q, "rb").read() for q in (os.path.abspath(__file__), em.__file__, os.path.join(VOZ, JV + ".json"))) + repr((NIVEIS, LEG, TEMA) if EPI else "").encode()).hexdigest()[:8]; d = f"{TMP}/blocos_{h}"; os.makedirs(d, exist_ok=True)
     ini_f = int((T_CTA - .16) * FPS) // bloco * bloco; cs = sorted({*range(a, min(b, ini_f) + 1, bloco), *range(max(a, ini_f), b, 60), b}); arqs = [(x, y, f"{d}/b{x:05d}_{y:05d}.mp4") for x, y in zip(cs, cs[1:])]          # o fecho vai em blocos de 2 s
     fila = [q for q in arqs if not os.path.exists(q[2])]; print(len(fila), "blocos a fazer de", len(arqs), "em", d, flush=True); viva = []
     while fila or viva:
