@@ -357,3 +357,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: HEAD solto de novo; `git checkout main` antes do pull. Coleta pronta em ~135s.
 - recebi: —
 - pendente: OK do Léo nos rascunhos 7784-313e, c27bc698 e 9cf8bcc9 (já avisados; não reavisar).
+
+## 2026-12-20 13:30
+- fiz: coleta 20/12 16:15Z (Play 2, App Store 6). Nenhuma avaliação nova sem resposta (única não respondida é a 7784-313e, 3★ já rascunho e já avisada). Nada escrito nem publicado. Sem extra novo.
+- aprendi: HEAD solto de novo; `git checkout main` antes do pull. Coleta leva ~2 min; sleep de 130s estoura o limite do shell, usar 2 chamadas.
+- recebi: —
+- pendente: OK do Léo nos rascunhos 7784-313e, c27bc698 e 9cf8bcc9 (já avisados; não reavisar).
