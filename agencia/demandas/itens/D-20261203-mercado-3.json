@@ -11,10 +11,13 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261203-mercado-3.md: tabela por concorrente com cada versão dos últimos 60 dias (nº, data, o que as notas dizem, link da loja), uma coluna de tema (cadastro, IA, preço, plano por modelo, outro) e a contagem final por tema. Só o que as notas escrevem; página que não abrir fica 'não abriu', sem preencher de memória.",
   "prioridade": "P3",
   "prazo": "2026-12-22T18:00:00-03:00",
-  "status": "em_andamento",
+  "status": "aceita",
   "criada_em": "2026-12-03T10:30:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261203-mercado-3.md",
+    "resumo": "Tabela de versões de Drivvo, MotorManage e MotoMainte (App Store, cópias de 29/11 a 05/12) com tema e contagem estrita/ampla: plano por modelo 0, IA 2, cadastro 0 a 1, preço 1, outro 6. KyroTune não abriu. Hipótese '3 de 4 mexem no cadastro' não se confirma (só MotorManage). Lacunas declaradas: KyroTune e versões de 06 a 20/12."
+  },
   "cobrancas": 2,
   "historico": [
     {
@@ -46,7 +49,17 @@
       "quando": "2026-12-17T22:00:00-03:00",
       "quem": "mercado",
       "o_que": "rascunho parcial em entregas/D-20261203-mercado-3.md: Drivvo, MotorManage e MotoMainte lidos (cópias de 29/11 a 05/12, datas sem ano); KyroTune sem página; contagem por tema não fechada; prazo 22/12 mantido"
+    },
+    {
+      "quando": "2026-12-20T12:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "entregue com lacunas declaradas (KyroTune 'não abriu'; páginas reabertas em 20/12 também não abriram); contagem por tema fechada em duas leituras"
+    },
+    {
+      "quando": "2026-12-20T13:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita com ressalva (conferi como quem pediu, não como autor): o pronto_quando previa 'não abriu' sem preencher de memória; KyroTune e as versões de 06 a 20/12 estão declaradas como lacuna, contagem fechada em estrita e ampla e o que pode/não pode dizer está explícito. Ressalvas: datas relativas ('1 day ago', '4 days ago') e anos assumidos não foram resolvidos, então a coluna de data é aproximada; o ângulo 'plano por modelo' não vai pra anúncio sem a reconferência ao vivo (KyroTune + 21/10 a hoje)."
     }
   ],
-  "atualizada_em": "2026-12-17T22:00:00-03:00"
+  "atualizada_em": "2026-12-20T13:00:00-03:00"
 }

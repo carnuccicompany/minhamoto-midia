@@ -11,17 +11,30 @@
  "pronto_quando": "Em agencia/demandas/entregas/: (1) como a leitura de coorte passa a separar por oferta e versão (qual evento ou campo da RevenueCat/AppsFlyer já traz isso, ou 'sem dado' + quem libera, ver D-20261217-produto-1); (2) as coortes 06-13/12 e 15-22/12 rotuladas '7 dias'; (3) regra do corte por plataforma no dia D. Só % e faixa de amostra, sem R$ nem número absoluto.",
  "prioridade": "P2",
  "prazo": "2026-12-22T12:00:00-03:00",
- "status": "aberta",
+ "status": "aceita",
  "criada_em": "2026-12-19T10:00:00-03:00",
  "fio": "F-010",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261219-trafego-1.md",
+  "resumo": "Separação por oferta/versão via código de build e modo/modo_pedido no PostHog; RevenueCat/AppsFlyer: sem dado + quem libera. Coortes 06–11/12 (28,0% com pendentes, 36,5% sobre resolvidos) e 15–22/12 rotuladas 7 dias; regra do dia D por plataforma."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-19T10:00:00-03:00",
    "quem": "trafego",
    "o_que": "criou (rodada 19/12; vem da master-4, seção 3)"
+  },
+  {
+   "quando": "2026-12-20T12:00:00-03:00",
+   "quem": "dados",
+   "o_que": "entregue (Turing): rótulo de coorte, regra do corte por plataforma, parte RevenueCat em sem dado + quem libera"
+  },
+  {
+   "quando": "2026-12-20T15:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceita (Escobar): (1) separação por build/modo/dias no PostHog e RevenueCat/AppsFlyer em 'sem dado' + quem libera (Léo/Davi); (2) coortes rotuladas 7 dias, % 28,0/36,5/43,9 batem com merito/resumo-pct.json (leitura 19/12 21h24, faixa 30 a 99), 06-13 e 15-22 em n/d sem inventar; (3) regra do dia D por plataforma com amostra mínima. Sem R$ nem absoluto."
   }
  ],
- "atualizada_em": "2026-12-19T10:00:00-03:00"
+ "atualizada_em": "2026-12-20T15:00:00-03:00"
 }

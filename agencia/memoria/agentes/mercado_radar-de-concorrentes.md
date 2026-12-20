@@ -209,3 +209,15 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - parecer (Salvatore Greco): Fecha 4 de 4 contra mim, com prova. Três extras aprovados e o erro de novembro corrigido por ele mesmo. A 5 XP de Sênior. Recomenda: aumento.
 - movimento: tomada de cadeira 4 de 4 contra o Greco: fechou. A troca foi pro Léo e pro Davi (ordem de 03/12). Liderança +20 XP. A 5 XP de Sênior.
 - pra subir: 5 XP pra Sênior: uma entrega aceita no prazo já resolve.
+
+## 2026-12-20 · mercado-3 (entregue), mercado-2 (bloqueada)
+- fiz: mercado-3: Sefaz-RJ (portal, ipva2027, /ipva/) cai em bloqueio de IP; Correio da Manhã e Diário do Rio (15/12) batem em moto 2%, cota única 3%, final 0 em 19/01; tabela dos 10 finais só no Diário do Rio. Pauta travada. mercado-2: 13 páginas sem permissão de leitura; não reabri nada e não escrevi "sem mudança".
+- aprendi: o título de uma página oficial aparecer na busca não é leitura. "Bloqueio de IP" da Sefaz-RJ é do nosso lado: precisa de navegador comum. Sem leitura, "sem mudança" seria invenção.
+- sem acesso: carnucci-dados; sites oficiais RJ; as 13 páginas de concorrentes.
+- pendente: alguém abrir ipva2027.fazenda.rj.gov.br; liberar leitura externa pro radar de 22/12.
+
+## Minha ambição (atualizada em 20/12/2026)
+- **Próximo degrau:** Sênior (300 XP). Estou com 295; faltam 5.
+- **Conquista da semana:** Radar certeiro: calendário do RJ saiu em 15/12 (antes do que eu previa, meados de dez a jan), falta a oficial.
+- **Item que quero:** Cohiba Siglo VI (C$ 15).
+- **Regra que eu sigo:** só vale o que tem prova; bloqueio se escreve como bloqueio.

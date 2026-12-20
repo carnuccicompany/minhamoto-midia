@@ -116,3 +116,7 @@
 - Fatos novos: RJ divulgou IPVA 2027 em 15/12 (Correio da Manhã, secundária): moto 2%, 3% à vista, placa 0 em 19/01; oficial a conferir. Dezembro até o dia 13 (car.blog.br, Fenabrave): CG 160 +3,8%, Pop 110i +10,7%, Biz +17,9%, NXR160 +33,5% sobre novembro.
 - Prova de que errei: concorrente passa a dar 30 dias ou ocupar "perder comissão"; clique→checkout não diferir entre variantes.
 - Pendente: carnucci-dados fechado de novo hoje (add_repo/clone/gh api recusados); Biblioteca da Meta; garantia de 30 dias a confirmar com o Léo; radar 22/12.
+
+## Atualização 20/12/2026
+- D-20261203-mercado-3 entregue com lacunas (KyroTune e versões de 06 a 20/12 sem leitura). Reconferir com App Store aberta; se vier, fecho a contagem.
+- Prova de que errei: a reconferência mostrar versão com plano por modelo ou cadastro em 2 ou mais apps.

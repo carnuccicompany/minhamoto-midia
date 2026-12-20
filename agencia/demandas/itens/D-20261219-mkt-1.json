@@ -10,16 +10,30 @@
   "pronto_quando": "Parecer do Shelby, com data, no fim de agencia/demandas/entregas/D-20261217-mercado-1.md: aprova, corrige ou barra o gancho, a legenda e o frame (CDC arts. 30, 37, 49, 50), e diz se vale a condição 'só sobe com print da página mostrando Garantia de 30 dias e o caminho do pedido'. Sem preço, sem comparar concorrente.",
   "prioridade": "P2",
   "prazo": "2026-12-22T18:00:00-03:00",
-  "status": "aberta",
+  "status": "aceita",
   "criada_em": "2026-12-19T12:00:00-03:00",
   "fio": "F-009",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-mercado-1.md",
+    "resumo": "Parecer de 20/12: aprova gancho e frame; corrige 1 palavra na legenda (nome do produto: 'Mapa Visual Completo do Fechamento Imobiliário'); a condição do print vale, com caminho do pedido e prazo, e sem 'reembolso' até o Léo confirmar a Kavoo. Artigos do CDC não reabertos no texto oficial (planalto.gov.br bloqueado)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-19T12:00:00-03:00",
       "quem": "mkt",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-20T12:00:00-03:00",
+      "quem": "master",
+      "o_que": "entregue: parecer no fim de entregas/D-20261217-mercado-1.md"
+    },
+    {
+      "quando": "2026-12-20T15:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita: parecer do Shelby (20/12) cobre gancho, legenda e frame, arts. 30/37/49/50, valida a condição do print com caminho do pedido, sem preço nem concorrente. Aplico a correção da legenda ('Mapa Visual Completo do Fechamento Imobiliário') e mantenho 'reembolso' fora até o Léo confirmar a Kavoo. Ressalva: artigos do CDC não reabertos no texto oficial (proxy 403)."
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-20T15:00:00-03:00"
 }

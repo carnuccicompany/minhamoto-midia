@@ -173,3 +173,8 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Entregues (aguardam aceite): D-20261218-cria-1, D-20261217-master-4. Criada: D-20261219-trafego-1 (Turing, 22/12 12h).
 - Aposta: pausa antes de subir no dia D; anúncio novo com sufixo -t3; peças sem prazo no cartão atravessam a 1.0.9 sem refazer. Hipótese, sem histórico.
 - Próximos: sim/não do Léo (re-render sem prazo; no dia D, qual loja já mostra 3 dias); 1 linha do Gerenciador (algum nome com cr-f? texto dos 2 legados); 08/01/2027 fatura de janeiro.
+
+## 2026-12-20
+- Entregue (aguarda aceite): D-20261217-cria-2 (r4). Bloqueada (lider): D-20261218-produto-1 (print do Davi).
+- Aposta: Android chega com valor no AppsFlyer, mas o elo do ID depende da versão em produção (hipótese, sem prova).
+- Próximos: print do Davi; D-20261217-master-4 (22/12 20h); 08/01/2027 fatura de janeiro.

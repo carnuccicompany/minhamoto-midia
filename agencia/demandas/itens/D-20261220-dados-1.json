@@ -1,0 +1,27 @@
+{
+ "id": "D-20261220-dados-1",
+ "de": "dados",
+ "para": "produto",
+ "copia": [
+  "dados",
+  "master"
+ ],
+ "titulo": "Pedir ao Davi/Code a propriedade com o número da versão (ex.: 1.0.9) em todo evento do funil, além do código de build",
+ "por_que": "No PostHog versao_app é código de build de 8 letras; a leitura do dia D da 1.0.9 (meta de pagantes novos em 12,0% do alvo na semana de 14/12) corta por build e não separa teste interno de loja. Sem versão legível, 3 dias x 7 dias pode misturar coortes (decisoes.md 17/12).",
+ "pronto_quando": "Em agencia/demandas/entregas/: parecer do Stark se 1 propriedade a mais (ex. versao_nome, sem dado pessoal) cabe antes do envio da 1.0.9 ou fica pra 1.0.10, com pergunta sim/não pro Davi. Só %, sem número absoluto. Nada muda no app por esta demanda.",
+ "prioridade": "P3",
+ "prazo": "2026-12-27T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-20T12:00:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-20T12:00:00-03:00",
+   "quem": "dados",
+   "o_que": "criou (Turing; achado na consulta do PostHog em 20/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-20T12:00:00-03:00"
+}

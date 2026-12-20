@@ -58,6 +58,42 @@
   "anuncio": {
    "gasto_por_dia": "sim em 15, 16, 17 e 18/12 (2 campanhas: '3 coisas' e 'Se você não quer se piii'); 19/12 só aparece na coleta de 20/12",
    "fonte": "carnucci-dados/produto/MINHAMOTO-TRIALS.md e desempenho/diario/"
+  },
+  "cortes_teste_por_plataforma_e_dia": {
+   "_leia": "Campos pedidos na D-20261218-dados-1 (Davi, P-004 v2 e P-005). Só % e faixa de amostra. 'sem dado' = ninguém leu o privado; não é zero. Preencher a partir do carnucci-dados e trocar 'leitura'.",
+   "criado_em": "2026-12-20 (Shelby, placeholder; leitura do privado pendente)",
+   "renovacao_desligada_d0_d1": {
+    "ios": "sem dado",
+    "android": "sem dado",
+    "total": "sem dado",
+    "motivo": "carnucci-dados (RevenueCat/lojas) fechado na rodada do Shelby de 20/12; só o Arquivista com o privado aberto grava"
+   },
+   "renovacao_desligada_d2_d7": {
+    "ios": "sem dado",
+    "android": "sem dado",
+    "total": "sem dado",
+    "motivo": "carnucci-dados (RevenueCat/lojas) fechado na rodada do Shelby de 20/12; só o Arquivista com o privado aberto grava"
+   },
+   "renovacao_desligada_agregada_pista": {
+    "pct_total": 34.0,
+    "coorte": "testes de 06 a 10/12, sem corte por dia nem por plataforma",
+    "leitura": "2026-12-10T21:00-03:00",
+    "fonte": "carnucci-dados/produto/MINHAMOTO-TRIALS.md (citado em conhecimento/areas/produto/LICOES.md, 10/12)",
+    "amostra": "30 a 99",
+    "obs": "valor aproximado (~34%) e de 10/12: está desatualizado e não vale como linha de base final"
+   },
+   "reembolso_2d_apos_1a_cobranca": {
+    "ios": "sem dado",
+    "android": "sem dado",
+    "total": "sem dado",
+    "motivo": "carnucci-dados (RevenueCat/lojas) fechado na rodada do Shelby de 20/12; só o Arquivista com o privado aberto grava; coorte de 05/12 em diante; cruzar RevenueCat com App Store Connect e Play Console"
+   },
+   "pago_d7": {
+    "ios": "sem dado",
+    "android": "sem dado",
+    "total_por_coorte_diaria": "ver minhamoto.teste_para_pago.por_dia_pct (06 a 11/12, leitura de 19/12 21h24; dias com amostra <30 são só pista)",
+    "motivo_plataforma": "carnucci-dados (RevenueCat/lojas) fechado na rodada do Shelby de 20/12; só o Arquivista com o privado aberto grava"
+   }
   }
  },
  "corretores": {

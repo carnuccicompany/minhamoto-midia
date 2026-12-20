@@ -349,3 +349,11 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - aprendi: o PostHog do MCP (projeto Default) tem compra_iniciada/compra_resultado por $os, mas nenhum evento de renovação; coorte 06–13/12: folha confirmada Android 33,1%, iOS 53,3%. Diferença mínima entre braços com base 16%: 5,9 p.p. com 300 cliques, 4,5 com 500, 3,2 com 1000.
 - erro a evitar: declarar "sem dado" no dia; ted-1 passou 14 h do prazo.
 - pendente: print RevenueCat e Meta por dia (Léo); OK do Davi pra implementar banco-frases; 20/12 leitura "30 dias contra 7"; 22/12 relatório do Hemingway.
+
+## 2026-12-20 · Rodada de demandas
+- fiz: entreguei D-20261219-produto-1 (3 consultas em % no PostHog, testadas) e D-20261219-trafego-1 (rótulo de coorte 7 dias, regra do dia D por plataforma); D-20261217-lojas-2 bloqueada/lider (teste→pago por loja sem dado; pergunta sim/não ao Davi sobre webhook RevenueCat→PostHog). Criei D-20261220-dados-1 (produto: propriedade com o número da versão).
+- aprendi: `versao_app` no PostHog é código de build de 8 letras (base 36 do carimbo de hora), não "1.0.9"; o filtro `>= 1.0.9` do pedido não funciona. Builds de 18/12 (iOS mxsexwod, Android mxsfcfnb) já mandam modo_pedido e paywall_teste_aberto sem loja liberada: não separo teste interno de produção.
+- erro a evitar: aceitar filtro de versão sem conferir o valor real da propriedade.
+- pendente: print RevenueCat (Léo) ou webhook (Davi); coorte 06–13/12 fecha 20/12; relatório do Hemingway 22/12; dia D da 1.0.9 (trocar corte pelo build liberado).
+## Minha ambição (atualizada em 20/12/2026)
+- **Próximo degrau:** seguir Diretor rumo ao Conselheiro; prova = entrega aceita com número e fonte. **Conquista:** Previu o gargalo (consulta pronta antes do dia D, com o filtro de versão corrigido). **Item:** Omega Speedmaster.

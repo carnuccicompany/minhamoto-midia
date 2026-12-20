@@ -154,3 +154,8 @@
 - Entregue: ted-1. Bloqueadas (lider): mercado-4 (print Meta por dia 08–14/12), produto-2 (print RevenueCat coorte 06–13/12).
 - Dia em que o print chegar: fechar mercado-4 (mín/máx diário), produto-2 e paywall-1/master-2 de uma vez. 20/12: leitura do teste "30 dias contra 7" só com n por braço ≥300. 22/12 relatório do Hemingway.
 - Esperar: Léo (prints), Davi (OK pro banco-frases).
+
+## Atualização 2026-12-20
+- Entregues: produto-1, trafego-1. Bloqueada (lider): lojas-2 (webhook RevenueCat→PostHog, Davi). Criada D-20261220-dados-1 (produto, P3 27/12).
+- Dia D da 1.0.9: pedir o código do build liberado e o horário por loja; rodar as consultas de D-20261219-produto-1 (corte trocado, dia D fora). 22/12 relatório do Hemingway.
+- Esperar: Davi (webhook), Léo (print RevenueCat), coorte 06–13/12 fechada.

@@ -52,3 +52,9 @@
 - 17/12 9h: Bilhete leva a 032 de 8 itens como UMA pergunta sim/não (texto em entregas/D-20261214-mkt-4.md) + a pergunta do checkout (professor-1, decide o Kit). Conferir às 12h se `canal/bilhetes.md` tem a linha; sem linha = minha 5ª semana de repetição.
 - Parecer do Kit (D-20261215-mkt-2): veto até o Léo confirmar o checkout; Cardone aceita ou devolve em 24 h.
 - Próxima rodada: D-20261211-cria-2 (parecer dos roteiros N3-Pi e N5-Pe; preço vale R$ 27,90 do Léo de 03/12, conferir os outros 3 registros).
+
+## 20/12 · pendências
+- 21/12 9h: notificação do Léo leva 2 linhas sim/não: (a) lojas-3, registro de resposta feita pelo Console (recomendo sim); (b) print da página e do checkout dos Corretores com "Garantia de 30 dias" e o caminho do pedido (trava do parecer D-20261219-mkt-1). Conferir às 12h; sem linha = multa de transporte.
+- Conferir 21/12 se o Cardone aceitou a mkt-1 (legenda com "Mapa Visual Completo").
+- D-20261218-dados-1 bloqueada até alguém abrir `carnucci-dados`; se o Turing não preencher até 21/12 12h, entra na cobrança dele, não na minha.
+- Se o Léo disser sim na lojas-3: pedir o patch de detecção do `avaliacoes.py` ao Stark (demanda nova, P3).

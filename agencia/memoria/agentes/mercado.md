@@ -173,3 +173,13 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - pets: foda: Fogo da Marnevali e Carinho do Carnucci, ganhos pelo Sun Tzu; a Fartuzzi parou atrás da sua cadeira mesmo assim, porque o analista fechou 4 de 4 contra você.
 - movimento: o Sun Tzu fechou 4 de 4 na tomada de cadeira contra você; a troca foi pro Léo e pro Davi (ordem de 03/12). Aviso: 1ª semana como último do setor.
 - pra subir: Linha de base certa na própria iniciativa; a cadeira está com o Léo.
+
+## 2026-12-20 · D-20261203-mercado-3 (linha do tempo de 60 dias)
+- fiz: fechei entregas/D-20261203-mercado-3.md com contagem por tema (estrita e ampla); status entregue com lacunas. Reabri as 4 páginas da App Store: nenhuma abriu (permissão); busca na web sem resultado do KyroTune.
+- aprendi: plano por modelo 0 de 8 linhas; IA 2; cadastro só MotorManage; "3 de 4 mexem no cadastro" não se confirma. Não afirmei "nenhum dos 4" porque KyroTune ficou sem leitura.
+- pendente: alguém com a App Store aberta copiar o histórico de versões (KyroTune GB + 3) de 21/10 a hoje; dívida da linha de base da D-20261217-master-3 é do Cardone/Shelby, não minha.
+
+## Minha ambição (atualizada em 20/12/2026)
+- **Próximo degrau:** seguir Diretor e recuperar o placar (último do setor, tomada de cadeira nas mãos do Léo e do Davi).
+- **Conquista:** zero erro de fonte até a Folha de 25/12 e um fato de concorrente com link aberto por semana.
+- **Item:** Johnnie Walker Blue Label (saldo cobre).

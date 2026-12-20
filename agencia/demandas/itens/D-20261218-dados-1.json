@@ -1,27 +1,37 @@
 {
- "id": "D-20261218-dados-1",
- "de": "dados",
- "para": "master",
- "copia": [
-  "dados",
-  "produto"
- ],
- "titulo": "Ponte de % com cortes por plataforma e por dia do teste (renovação desligada, reembolso 2 dias, pago D+7)",
- "por_que": "As propostas P-004 v2 e P-005 do Davi estão sem linha de base por falta desses cortes em resumo-pct.json (D-20261215-produto_analista-do-paywall-1); sem eles o 50/50 sai por palpite e mais teste não vira pago.",
- "pronto_quando": "Campos em merito/resumo-pct.json (iOS, Android e total, só %, com leitura e fonte e faixa de amostra): renovacao_desligada_d0_d1, renovacao_desligada_d2_d7, reembolso_2d_apos_1a_cobranca, pago_d7 por coorte diária de 06/12 em diante. Se o privado não tiver o corte, escrever 'sem dado' com o motivo.",
- "prioridade": "P2",
- "prazo": "2026-12-21T12:00:00-03:00",
- "status": "aberta",
- "criada_em": "2026-12-18T10:00:00-03:00",
- "fio": "F-001",
- "entrega": null,
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-18T10:00:00-03:00",
-   "quem": "dados (Turing)",
-   "o_que": "criou (rodada 18/12)"
-  }
- ],
- "atualizada_em": "2026-12-18T10:00:00-03:00"
+  "id": "D-20261218-dados-1",
+  "de": "dados",
+  "para": "master",
+  "copia": [
+    "dados",
+    "produto"
+  ],
+  "titulo": "Ponte de % com cortes por plataforma e por dia do teste (renovação desligada, reembolso 2 dias, pago D+7)",
+  "por_que": "As propostas P-004 v2 e P-005 do Davi estão sem linha de base por falta desses cortes em resumo-pct.json (D-20261215-produto_analista-do-paywall-1); sem eles o 50/50 sai por palpite e mais teste não vira pago.",
+  "pronto_quando": "Campos em merito/resumo-pct.json (iOS, Android e total, só %, com leitura e fonte e faixa de amostra): renovacao_desligada_d0_d1, renovacao_desligada_d2_d7, reembolso_2d_apos_1a_cobranca, pago_d7 por coorte diária de 06/12 em diante. Se o privado não tiver o corte, escrever 'sem dado' com o motivo.",
+  "prioridade": "P2",
+  "prazo": "2026-12-21T12:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-18T10:00:00-03:00",
+  "fio": "F-001",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261218-dados-1.md",
+    "resumo": "Campo de cortes criado em resumo-pct.json: renovação desligada D0-D1/D2-D7 e reembolso 2d = sem dado (privado fechado); pago_d7 total já existe por coorte; plataforma sem dado. Pista ~34% (10/12) marcada como desatualizada."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-18T10:00:00-03:00",
+      "quem": "dados (Turing)",
+      "o_que": "criou (rodada 18/12)"
+    },
+    {
+      "quando": "2026-12-20T12:00:00-03:00",
+      "quem": "master",
+      "o_que": "bloqueada (falta fonte privada; campo gravado com 'sem dado' e motivo; destrava: Arquivista/Turing com carnucci-dados aberto)"
+    }
+  ],
+  "atualizada_em": "2026-12-20T12:00:00-03:00",
+  "bloqueio": "dados",
+  "motivo_bloqueio": "Falta a fonte: carnucci-dados (RevenueCat e lojas) fechado na rodada do Shelby de 20/12. Gravei o campo minhamoto.cortes_teste_por_plataforma_e_dia em merito/resumo-pct.json com 'sem dado' e o motivo, e a pista pública (~34%, 10/12). Quem destrava: Arquivista ou Turing com o privado aberto."
 }

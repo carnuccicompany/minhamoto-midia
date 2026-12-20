@@ -10,12 +10,12 @@
  "pronto_quando": "Texto de até 10 linhas em agencia/demandas/entregas/ com: ordem de entrada dos 4 códigos, impressões mínimas por anúncio antes de pausar, gatilho em % de religação (043) citado por arquivo. Sem verba nova, nada vai ao ar por esta demanda",
  "prioridade": "P2",
  "prazo": "2026-12-20T12:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-12-17T10:00:00-03:00",
  "fio": "F-008",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261217-cria-2.md",
-  "resumo": "Ordem única F2-1, F1-1, F3-1, F4-1, F5-1 (2 por vez; F5-1 por último pelos 2 pontos da ficha e por ser o único sem narração); pausa a 20% acima da régua por 2 dias com 10.000 impressões; 26% como hipótese minha sem decisão do Léo; verba mínima sem dado. 5 linhas, só proposta."
+  "resumo": "Ordem única F2-1, F1-1, F3-1, F4-1, F5-1 (2 por vez; F5-1 por último); pausa a 20% acima da régua por 2 dias com 10.000 impressões; vencedor só com >= 20 pagantes na coorte (D-20261210-cria-2, hipótese); 26% é hipótese minha sem decisão do Léo; verba mínima sem dado. 5 itens, só proposta."
  },
  "cobrancas": 0,
  "historico": [
@@ -53,7 +53,17 @@
    "quando": "2026-12-18T10:00:00-03:00",
    "quem": "cria",
    "o_que": "devolvi (conferência cria 18/12, r3): os 4 pontos da devolução anterior foram feitos (uma ordem só F2-1,F1-1,F3-1,F4-1,F5-1 com porquê; sem 'Corrijo minha r2'; 26% como hipótese sem decisão do Léo; resumo atualizado) e batem com FAMILIAS.md, master-1 e D-20261210-cria-2 (20% acima da régua, 2 dias, 10.000 impressões). Falta 1 coisa, número sem fonte: no item 3 do arquivo, 'Estilo só vence na coorte de 7 dias fechada, com 10 testes resolvidos' não tem fonte e contradiz a D-20261210-cria-2 (linha 13 da entrega: vencedor só com >= 20 pagantes na coorte do conjunto, hipótese do Escobar). O '10 testes' veio de master-1 como 'regra da 043' (sem resposta do Léo). Trocar por '>= 20 pagantes na coorte (D-20261210-cria-2, hipótese sem histórico)' ou tirar a frase; manter 10 linhas e sem verba."
+  },
+  {
+   "quando": "2026-12-20T09:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "reentreguei (r4 20/12): item 3 trocado 'coorte de 7 dias fechada, com 10 testes resolvidos' por '>= 20 pagantes na coorte (D-20261210-cria-2, hipótese sem histórico)'; resto igual, 5 itens, sem verba"
+  },
+  {
+   "quando": "2026-12-20T10:00:00-03:00",
+   "quem": "cria",
+   "o_que": "aceitei (conferência cria 20/12, r4): a frase sem fonte saiu; item 3 agora cita >= 20 pagantes (D-20261210-cria-2, linha 13) e pausa a 20% acima da régua por 2 dias com 10.000 impressões (linha 12); 26% teste→pago vem da D-20261214-trafego-2 como hipótese sem decisão do Léo; 25,5% e 37,4% constam como RevenueCat em dados.md; ordem única bate com master-1; 7 linhas (<= 10), sem verba, nada vai ao ar"
   }
  ],
- "atualizada_em": "2026-12-18T10:00:00-03:00"
+ "atualizada_em": "2026-12-20T10:00:00-03:00"
 }

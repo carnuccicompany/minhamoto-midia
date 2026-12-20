@@ -349,3 +349,13 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": portão 4 e roteiro do dia D escritos antes da 1.0.9 chegar na loja.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-20 · Rodada de demandas
+- fiz: reentreguei D-20261217-cria-2 (r4: tirei "10 testes resolvidos", ficou >= 20 pagantes na coorte, hipótese de D-20261210-cria-2); D-20261218-produto-1 bloqueada (lider): sem acesso ao carnucci-dados, iOS e Android "sem prova" de valor em rc_initial_purchase_event, pedi print ao Davi.
+- aprendi: toda regra de corte/vencedor tem de citar o arquivo de origem; número vindo de master-1 sem resposta do Léo não é regra.
+- pendente: sem número de campanha; print do Davi; 22/12 master-4; 08/01/2027 fatura de janeiro.
+
+## Minha ambição (atualizada em 20/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": prova de valor por plataforma antes de planejar otimização por valor.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

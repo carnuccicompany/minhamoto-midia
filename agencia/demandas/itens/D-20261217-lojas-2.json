@@ -1,32 +1,42 @@
 {
-  "id": "D-20261217-lojas-2",
-  "de": "lojas",
-  "para": "dados",
-  "copia": [
-    "master",
-    "lojas"
-  ],
-  "titulo": "Quebrar por loja (iOS x Android) o teste→pago da coorte de 06 a 13/12, só em %, na linha do Arquivista (resolução 048)",
-  "por_que": "Não existe hoje nenhuma leitura de pagante novo por loja: o gargalo é depois do download (boletim de 11/12, etapa 3 sem leitura) e eu não sei se o Play (nota 3,82) ou o iOS (~4,3 na janela) converte melhor (D-20261120-lojas-3 bloqueada desde 20/11). Sem isso, não escolho em qual loja investir prints e resposta quando o anúncio voltar. Coorte 06–13/12 teve 26% de teste→pago (plano de 15/12).",
-  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-2.md (ou linha em merito/resumo-pct.json, se a 048 já existir) com, por loja: % teste iniciado→pago e faixa de amostra ('menos de 30 testes' conta como pista, não prova). Só % e faixa, nenhum número absoluto nem R$. Se o privado seguir fechado: 'sem dado + quem libera' (Léo, resolução 048).",
-  "prioridade": "P3",
-  "prazo": "2026-12-24T18:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-17T20:30:00-03:00",
-  "fio": "F-005",
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-17T20:30:00-03:00",
-      "quem": "lojas",
-      "o_que": "criou (r1 do Conselho de 17/12)"
-    },
-    {
-      "quando": "2026-12-17T21:00:00-03:00",
-      "quem": "dados",
-      "o_que": "aceita (Turing, r2): funde com produto-2 (mesma coorte, mesma fonte); prazo 24/12 mantido, entrego junto com produto-2 em 20/12"
-    }
-  ],
-  "atualizada_em": "2026-12-17T21:00:00-03:00"
+ "id": "D-20261217-lojas-2",
+ "de": "lojas",
+ "para": "dados",
+ "copia": [
+  "master",
+  "lojas"
+ ],
+ "titulo": "Quebrar por loja (iOS x Android) o teste→pago da coorte de 06 a 13/12, só em %, na linha do Arquivista (resolução 048)",
+ "por_que": "Não existe hoje nenhuma leitura de pagante novo por loja: o gargalo é depois do download (boletim de 11/12, etapa 3 sem leitura) e eu não sei se o Play (nota 3,82) ou o iOS (~4,3 na janela) converte melhor (D-20261120-lojas-3 bloqueada desde 20/11). Sem isso, não escolho em qual loja investir prints e resposta quando o anúncio voltar. Coorte 06–13/12 teve 26% de teste→pago (plano de 15/12).",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-2.md (ou linha em merito/resumo-pct.json, se a 048 já existir) com, por loja: % teste iniciado→pago e faixa de amostra ('menos de 30 testes' conta como pista, não prova). Só % e faixa, nenhum número absoluto nem R$. Se o privado seguir fechado: 'sem dado + quem libera' (Léo, resolução 048).",
+ "prioridade": "P3",
+ "prazo": "2026-12-24T18:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-17T20:30:00-03:00",
+ "fio": "F-005",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261217-lojas-2.md",
+  "resumo": "Teste→pago por loja: sem dado (RevenueCat). Em % por loja só a folha da loja (iOS 53,3% confirma, Android 33,1%, coorte 06–13/12). Pergunta ao Davi: webhook RevenueCat→PostHog sem dados pessoais."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-17T20:30:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou (r1 do Conselho de 17/12)"
+  },
+  {
+   "quando": "2026-12-17T21:00:00-03:00",
+   "quem": "dados",
+   "o_que": "aceita (Turing, r2): funde com produto-2 (mesma coorte, mesma fonte); prazo 24/12 mantido, entrego junto com produto-2 em 20/12"
+  },
+  {
+   "quando": "2026-12-20T12:00:00-03:00",
+   "quem": "dados",
+   "o_que": "bloqueada (lider): sem dado + quem libera, pergunta sim/não ao Davi"
+  }
+ ],
+ "atualizada_em": "2026-12-20T12:00:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Davi, posso pedir que o webhook do RevenueCat envie ao PostHog só os eventos de assinatura (início de teste, renovação, cancelamento, expiração) com plataforma e produto, sem e-mail nem nome? Recomendação: sim (dá teste→pago por loja, por oferta 7 x 3 dias e por coorte sem depender de print; reversível)."
 }

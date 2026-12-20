@@ -10,17 +10,27 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com, por plataforma, sim/não: rc_initial_purchase_event e rc_trial_started_event chegam ao AppsFlyer com receita preenchida? Só % ou 'sim/não', sem R$ (cobrir cifras). Se o carnucci-dados não mostrar por plataforma, dizer o que falta e pedir print ao Davi.",
  "prioridade": "P3",
  "prazo": "2026-12-24T20:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-18T10:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261218-produto-1.md",
+  "resumo": "Sem acesso ao carnucci-dados e sem print: iOS e Android 'sem prova' de valor em rc_initial_purchase_event; teste iniciado chega nos dois (Android conferido 30/11). 1.0.9 troca o evento. Falta print do Davi."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-18T10:00:00-03:00",
    "quem": "produto",
    "o_que": "criou (da entrega D-20261214-trafego-3)"
+  },
+  {
+   "quando": "2026-12-20T09:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "bloqueada (lider): escrevi o que o repositório prova e o que falta; só o Davi tem o painel do AppsFlyer; pergunta sim/não pronta"
   }
  ],
- "atualizada_em": "2026-12-18T10:00:00-03:00"
+ "atualizada_em": "2026-12-20T09:00:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Davi, pode mandar 1 print do AppsFlyer (Eventos, últimos 14 dias, rc_initial_purchase_event por Android e por iOS, só a coluna de receita preenchida, cifras cobertas) e dizer sim/não se o cliente Android recente tem $appsflyerId no RevenueCat? Recomendo sim: sem isso não dá pra planejar otimização por valor."
 }
