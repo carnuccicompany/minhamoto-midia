@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-19T21:45:00-03:00",
+ "rodada": "2026-12-20T08:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução; Vigia atual PENDING (é esta rodada). Nada re-disparado.",
+  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Vigia atual PENDING = esta rodada). Nada re-disparado por falha.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: já rodou hoje (11h40)",
+  "Mesa de Demandas disparada 1x (P1 master-2 aberta/atrasada, Mesa não rodou hoje)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -26,9 +26,9 @@
  "insights_diario": {
   "data_utc_hoje": "2026-12-20",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-19.json",
+  "ultimo_arquivo": "dados/insights-2026-12-20.json",
   "erros": [],
-  "linha": "insights-2026-12-19.json coletado 19/12 05h37 BRT · próximo no cron 23h41 BRT · erros vazio"
+  "linha": "insights-2026-12-20.json coletado 20/12 05h45 BRT · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
@@ -36,7 +36,7 @@
    "D-20261210-master-2 (venceu 18/12 12h; depende do QG editar a tarefa Arquivista; cobrada pela Mesa 18/12)"
   ],
   "atrasadas_2d+": [],
-  "mesa": "já rodou 19/12 (11h40); regular próxima 23/12"
+  "mesa": "disparada 20/12 08h41; regular próxima 23/12"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
