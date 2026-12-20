@@ -1,5 +1,7 @@
 # Desafio do Ronco · 15 roteiros de janeiro/2027 (rascunho, 17/12/2026)
 
+> Produção (20/12): Ronco 02 = Quantos cilindros?, 03 = 2 ou 4 tempos?, 04 = Naked, 05 = Custom e clássicas, 06 = Trail e big trail. Visual e sons prontos, faltam as vozes. Falas finais em `motores/estilos_mm/episodios.py`; sons, licenças e créditos em `fontes.md`.
+
 Pedido do Léo (17/12): 15 episódios de cada quadro pra janeiro. Em 15/12 ele avisou que o Ronco "vai ter menos" e precisa de **variações do formato** pra render: por isso aqui tem 7 formatos diferentes, não 15 vezes "qual é a moto". **Tudo rascunho até o OK do Léo, um episódio por vez.**
 
 ## Esqueleto (o mesmo do episódio 1 aprovado, `motores/estilos_mm/estilo_9.py`)

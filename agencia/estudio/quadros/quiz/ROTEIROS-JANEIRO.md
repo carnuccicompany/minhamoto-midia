@@ -1,5 +1,7 @@
 # Quiz do MinhaMoto · 15 roteiros de janeiro/2027 (v3, 18/12/2026: temas e perguntas aprovados pelo Léo)
 
+> Produção (20/12): o arquivo é numerado a partir do Quiz 01, que já existia. Ep 1 = Quiz 02 (pronto), Ep 2 = Quiz 03 (pronto), Ep 3 a 5 = Quiz 04 a 06 (faltam as vozes). Falas finais em `motores/estilos_mm/episodios.py`.
+
 Pedido do Léo (17/12): 15 episódios de cada quadro pra janeiro. **v2 (17/12, 20h28):** o Léo pediu quiz **variado**, com coisa que o motoqueiro sabe e curte ("que brisa"), não só manutenção. Por isso a v1 (toda tirada do manual do app) virou 4 episódios de manutenção dentro de uma série mais variada: pilotagem, lei, equipamento, tipos de moto, corrida, curiosidades. **Tudo rascunho até o OK do Léo, um episódio por vez.**
 
 ## Regras deste quadro (DESIGN-MINHAMOTO + Léo 17/12)

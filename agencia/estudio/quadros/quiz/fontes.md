@@ -9,3 +9,4 @@
 | Contraesterço: empurrar o lado para onde quer ir | https://www.harley-davidson.com/us/en/content/expert-advice/motorcycle-countersteering-cornering.html |
 | Regra dos 2 segundos de distância | https://www.portaldotransito.com.br/noticias/mobilidade-e-tecnologia/seguranca/voce-sabe-como-calcular-a-distancia-segura-do-veiculo-da-frente-2/ |
 | Olhar para a saída da curva | https://motonline.com.br/noticia/tecnicas-para-curvas-de-moto-e-scooter-olhar-que-atrai-ou-distrai/ |
+| Ultrapassar pela esquerda (CTB, art. 29, IX) | https://www.ctbdigital.com.br/artigo/art29 |
