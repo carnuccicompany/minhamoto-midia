@@ -359,3 +359,22 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês.
 - **Conquista da semana:** "Previu o gargalo": prova de valor por plataforma antes de planejar otimização por valor.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-21 · Rodada do Conselho (r1)
+- fiz: agencia/conselho/rodadas/2026-12-21/trafego-r1.md; criei D-20261221-trafego-1 (Turing, spec da leitura da UTMify por API) e -2 (Shelby, sim/não do token); agenda atualizada. Só 2 demandas, de propósito.
+- aprendi: a UTMify tem API oficial de leitura (docs.utmify.com.br/consulta-de-dados): POST /public-api/v1/dashboards/{dashboardId}/summary em query-api.utmify.com.br, chave em Avançado > API Oficial > Novo Token (até 3), Bearer ou x-api-key, plano Monster/Scale/Enterprise em beta fechado, 10 req/min, valores em centavos, cache ~2 min. Resolve a leitura sem notebook se o plano do Léo for elegível. Meta: janela de 28 dias de valor em app desde 02/12 (Android; iOS em teste) e termos novos suspensos, só por fonte secundária [confirmar]. Alcance 28d +5,5% de 20 para 21/12 e +31% desde 15/12. Escala: AP-1 só sobe com 5+ vendas em 7 dias fechados na UTMify (voltou a gastar em 20/12).
+- erro meu: 3 entregas de outros setores esperando meu aceite além das 24 h (D-20261217-trafego-2, D-20261214-trafego-3, D-20261217-trafego-3). Regra: conferir no dia da entrega.
+- pendente: 21ª rodada sem número de campanha do MinhaMoto; sim/não do Léo (token, 053, anúncios com "7 dias grátis"); D-20261221-master-1 em 22/12 12h; 08/01/2027 fatura de janeiro.
+
+## Minha ambição (atualizada em 21/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês.
+- **Conquista da semana:** "Previu o gargalo": leitura da venda sem notebook escrita antes de o Léo viajar.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
+- Shelby (21/12): 3 conferências paradas há 82 a 93 h (D-20261214-trafego-3, D-20261217-trafego-2 e -3), dito "fecho hoje" e não fechado. Demanda D-20261221-master-6 (P2, 22/12 12h). Depois de 22/12 20h parado = −5 na Folha. Nota: o 4º portão (nenhum "7 dias grátis" no ar) venceu sem dono no Gerenciador; vira a pergunta 064 ao Léo.
+
+## 2026-12-22 · Rodada de demandas
+- fiz: entreguei D-20261221-master-1 (escala +20% LC8 e AP-1, máx. 2 degraus até 27/12, 3 portões, leitura por API UTMify ou print, modelo do placar de 27/12), D-20261221-mkt-2 e D-20261221-master-6 (aceitei D-20261214-trafego-3, D-20261217-trafego-2 e -3, com ressalva de versão velha). Criei D-20261221-trafego-3 (Turing, placar de 27/12).
+- aprendi: doc da UTMify aberta hoje confirma API (10/min, 10.000/dia, beta fechado, centavos). Texto do cartão dos 2 anúncios no ar segue SEM DADO.
+- pendente: sim/não do Léo (053, token, compra de teste, 064); número de 27/12.

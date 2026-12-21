@@ -140,3 +140,10 @@
 - Entregues: D-20261217-trafego-5 e D-20261217-lojas-4 (aguardam aceite); D-20261218-professor-1 parte (1) entregue, parte (2) bloqueada pro Léo (rótulo de IA do mascote, recomendo sim).
 - Criada: D-20261218-cria-1 (Escobar, P2 21/12 12h).
 - Aguardando: Léo (rótulo de IA; re-render dos 5 estilos sem cartão "7 dias grátis" antes da 1.0.9; regravar fecho dos pilotos R1-5/9/10), Dados (K<n>).
+
+## 2026-12-21 · Conselho (r1)
+- Iniciativa: "Cartão que bate com a folha da loja" (re-render dos 5 estilos sem "7 dias", cartão igual ao que a folha mostra). Hipótese: confirmação na folha de quem vem do anúncio volta de ~17% a 25% ou mais (Android, 1.0.9); sem baseline de peça, não prometo %. Critério antes: 30+ iniciados por braço, Android e iOS separados, contra os 2 legados e o orgânico; abaixo disso, "sem veredito". Nada sobe antes do OK do Léo no texto.
+- Criadas: D-20261221-cria-1 (Stark, texto literal da folha, P1 22/12 12h), -2 (Shelby, parecer do cartão + sim/não ao Léo, P1 22/12 18h), -3 (Turing, folha por código em %, P2 24/12 12h). Aceitas: D-20261217-cria-1, D-20261217-cria-4, D-20261218-cria-1 (ressalva).
+- Aguardando: Léo (3 sim/não da r1, viaja 23/12; resolução 061), Stark (cria-1), Shelby (cria-2), Turing (cria-3, K<n> D-20261214-cria-1).
+- Se o Léo disser não ao texto do cartão: vale só pausar os 5 (opção B de D-20261217-cria-4) e registro o motivo como regra.
+- Ambição: Diretor da Semana; prova = 3 demandas minhas respondidas com arquivo:linha até 24/12 e zero erro de status de peça (FAMILIAS.md antes de falar).

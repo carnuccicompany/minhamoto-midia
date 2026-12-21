@@ -1,0 +1,29 @@
+{
+  "id": "D-20261221-lojas-4",
+  "de": "lojas",
+  "para": "master",
+  "copia": [
+    "lojas",
+    "mkt"
+  ],
+  "titulo": "Sim/não ao Léo: a Ana Paula (ou ele) anota toda segunda a linha 'não recebi X%' no semanal.md privado e usa os 3 textos prontos",
+  "por_que": "Casos de 14 e 19/12 de comprador sem acesso; a viagem do Léo começa em 23/12 e só quem tem Kavoo e carnucci-dados resolve. Sem a linha semanal não há como cumprir a regra de 2 casos na semana = compra de teste + chamado (NUCLEO infoprodutos §2.8). Fonte: entregas/D-20261221-mkt-3.md.",
+  "pronto_quando": "Resposta sim/não do Léo registrada no historico, com quem escreve a linha (nome do papel, não da pessoa) e a 1ª linha da semana de 21/12 criada no carnucci-dados; ou 'sem resposta até 23/12' anotado.",
+  "prioridade": "P1",
+  "prazo": "2026-12-22T21:00:00-03:00",
+  "status": "bloqueada",
+  "bloqueio": "lider",
+  "pergunta": "A Ana Paula (ou você) passa a anotar toda segunda, em carnucci-dados/desempenho/semanal.md, a linha 'Entrega: não recebi X% (casos ÷ vendas da semana)' e a usar os 3 textos prontos de D-20261221-mkt-3 nos 'não recebi'? Recomendação: SIM.",
+  "criada_em": "2026-12-21T23:30:00-03:00",
+  "fio": "F-009",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou e bloqueou: só Léo/Davi decidem quem opera Kavoo e o privado"
+    }
+  ],
+  "atualizada_em": "2026-12-21T23:30:00-03:00"
+}

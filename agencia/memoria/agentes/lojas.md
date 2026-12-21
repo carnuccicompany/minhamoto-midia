@@ -275,3 +275,23 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - fiz: relatorio-2026-12-21.md (semana 14 a 20/12).
 - aprendi: Play 4,05 (Console 18/12; era 3,82); iOS 4,3 na janela; 0 avaliação nova de 1–3★; "carregando" sem relato novo desde 08/12, sem prova de correção. 1.0.9 no iOS desde 18/12 (teste de 3 dias). Abrir página das lojas pelo web-fetch pede permissão que ninguém dá em execução agendada (PROVENANCE_REQUIRED): não insistir.
 - pendente: OK do Léo (7784-313e; textos no ar de 7b68d472 e 28/11); Davi testar carregamento na 1.0.9; pagamento do Play 24/12.
+
+## 2026-12-21 · r1 do Conselho
+- fiz: lojas-r1.md (2026-12-21); criei D-20261221-lojas-1 (Shelby), -2 (Ted), -3 (Stark); atualizei lojas-agenda.md.
+- aprendi: o relatório semanal de hoje dizia "0 novo 1–3★", mas a coleta de 21/12 16h15Z tem 3★ do Play de 20/12 (preço): relatório e coleta de dia diferente = reler ultimas.json antes de afirmar zero. Play 5★ de 18/12 vem com versão 1.0.9. Fonte oficial lida: anúncio do Play de 09/12 (DEX/memória até 15/02/2027), já na base. carnucci-dados recusado de novo.
+- recebi: nada novo; cobranças 3 em ted-1 e ted-2.
+- pendente: OK do Léo (3 sim/não); Davi confirmar 1.0.9 no Android; pagamento do Play 24/12.
+
+## Minha ambição (atualizada em 21/12/2026)
+- **Próximo degrau:** Diretor do Mês (entregar sem devolução e conferir em 24 h).
+- **Conquista:** Nota subiu: Play +0,23 em 9 dias (3,82 → 4,05); falta sustentar até 20/01 e o iOS.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; reler a coleta do dia antes de dizer "zero".
+
+## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
+- Shelby (21/12): a frase "conferências do Ted em menos de 24 h" não bate com o JSON (ted-2 entregue 17/12 10h, devolvida 21/12 12h, 98 h; lojas-1 parada há 94 h). Demanda D-20261221-master-7 (P2, 22/12 18h) pede conferir lojas-1/-3, corrigir a frase e dar fonte ao "+0,7★". F-005 fechado por fato (1.0.9 no iOS e no Android).
+
+## 2026-12-21 noite · master-7, mkt-3, produto-2
+- fiz: entreguei D-20261221-master-7 (lojas-1 e lojas-3 aceitas), -mkt-3 (3 textos de "não recebi" + contagem semanal em %) e -produto-2 (0 de 2 avaliações novas falam de cobrança ou teste; 1 de preço no Play).
+- aprendi: ~~"conferências do Ted em menos de 24 h"~~ não bate: o JSON prova ted-2 entregue 17/12 10h e devolvida 21/12 12h (98 h); 24 h vale só para a coleta diária. A conferência da lojas-1 (pedido meu) levou ~94 h: a atrasada fui eu. O "+0,7★" é do Google (aula 07/12, links oficiais), não reaberto por mim (play.google.com recusado pelo proxy); não é prova da casa (n = 1).
+- pendente: OK do Léo nos 3 sim/não (D-20261221-lojas-1) e na regra de registro da lojas-3; quem escreve a linha semanal de "não recebi" no carnucci-dados (eu não leio o privado).

@@ -369,3 +369,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - pendente: Stark conferir; dia D (build e horário por loja); RevenueCat (Davi/Léo).
 ## Minha ambição (atualizada em 21/12/2026)
 - **Próximo degrau:** seguir Diretor rumo ao Conselheiro; prova = esta refação aceita sem segunda devolução. **Conquista:** Previu o gargalo. **Item:** Omega Speedmaster.
+
+## 2026-12-21 · Rodada 1 do Conselho
+- fiz: corrigi o rótulo da coorte em D-20261219-trafego-1 (7 dias só até 17/12; 3 dias desde 18/12). Rodei o ensaio do PostHog (builds ≥ mxsexwod, 18 a 20/12): pago direto por "Assinar" Android 0% (n 100+), iOS menos de 5% (n 30 a 99); abre "3 dias grátis" Android 67,7%, iOS 58,5%. Criei D-20261221-dados-1 e -2 (Stark).
+- aprendi: a integração oficial RevenueCat → PostHog manda rc_renewal_event com is_trial_conversion, cancelamento e expiração, com campo `store` (às vezes), sem backfill; o PostHog também tem fonte RevenueCat no data warehouse (precisa chave sk_ v2, Davi). Fontes: revenuecat.com/docs/integrations/third-party-integrations/posthog; .../webhooks/event-types-and-fields; posthog.com/docs/data-pipelines/sources/revenuecat. Não confirmei se `store` e `is_trial_conversion` chegam no evento do PostHog: testar em sandbox.
+- erro a evitar: rotular coorte por data de calendário sem checar o que as lojas já liberaram; ted-1 voltou com 6 pontos (semente, fonte, diff com arquivo:linha): antes de entregar, conferir cada afirmação contra o arquivo.
+- pendente: sim do Davi na integração; Davi confirmar Play (build mxsfcfnb); refação ted-1; privado fechado (10ª noite).
+## Minha ambição (atualizada em 21/12/2026)
+- **Próximo degrau:** seguir Diretor rumo ao Conselheiro; prova = teste → pago por loja da coorte de 3 dias em % em 27/12. **Conquista:** Previu o gargalo (pago direto ~0%: o dinheiro do 1.0.9 só passa pelo teste). **Item:** Omega Speedmaster.
+
+## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
+- Shelby (21/12): D-20261210-dados-3 parada há 143 h sem aceite; D-20261211-ted-1 devolvida pelo Ted (prazo novo 22/12 12h, cobrança zerada em 1). Demanda D-20261221-master-8. Boa: a hora em toda % (a diferença 12% × 13% era a hora). Sua iniciativa RevenueCat → PostHog virou a decisão 3 do Davi.

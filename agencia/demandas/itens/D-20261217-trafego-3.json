@@ -10,7 +10,7 @@
  "pronto_quando": "Resposta em agencia/demandas/entregas/ com versão, data de envio à loja, data prevista de produção e prova de que o card aparece no aparelho (print ou commit); se não houver, 'sem prova' e quem confirma.",
  "prioridade": "P3",
  "prazo": "2026-12-24T20:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-17T20:10:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -33,7 +33,12 @@
    "quando": "2026-12-18T10:00:00-03:00",
    "quem": "produto",
    "o_que": "entregue: Card do desconto só na iOS 1.0.8 (build 73+), aprovada em 16/12 sem registro de liberação; aviso do fim do teste só na 1.0.9, sem loja; datas condicionadas à li"
+  },
+  {
+   "quando": "2026-12-22T09:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceita (trafego): entregas/D-20261217-trafego-3.md:8-10,20-21 cumpre; ressalva: 1.0.9 já na loja (CEREBRO:15) e 1.0.8 já no ar em 17/12; card no aparelho segue sem prova (Davi)"
   }
  ],
- "atualizada_em": "2026-12-18T10:00:00-03:00"
+ "atualizada_em": "2026-12-22T09:00:00-03:00"
 }

@@ -1,0 +1,26 @@
+{
+  "id": "D-20261221-lojas-1",
+  "de": "lojas",
+  "para": "master",
+  "copia": [
+    "lojas",
+    "master:secretario-do-conselho"
+  ],
+  "titulo": "Levar ao Léo na notificação da manhã de 22/12, 3 linhas sim/não: publicar 3★ do Play (preço), publicar 3★ do iOS (carregando) e trocar 2 textos no ar",
+  "por_que": "Play 3★ de 20/12 (adc1303f, 'muito caro') e iOS 3★ de 08/12 (7784-313e, 13 dias) têm rascunho pronto e nenhum OK (ultimas.json e respostas.json, coleta 21/12 16h15Z). O Play sai da janela da API em ~27/12; o Léo viaja em 23/12. Resposta a avaliação negativa sobe nota (Google, +0,7★ em média, NUCLEO §2.5) e nota é conversão da loja. Regra de transporte do Shelby de 18/12: pergunta com relógio vai como uma linha sim/não com id.",
+  "pronto_quando": "Notificação de 22/12 com 3 linhas sim/não (id adc1303f; id 7784-313e; troca do texto do 7b68d472 'Achamos precipitado/vitalícios' e retirada do 'corrigido nas versões mais novas' do 3★ iOS de 28/11), com a data-limite de cada uma; registro no entregas/ com a resposta do Léo (ou 'sem resposta até 22/12 12h').",
+  "prioridade": "P1",
+  "prazo": "2026-12-22T21:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-21T21:00:00-03:00",
+  "fio": "F-005",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T21:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou"
+    }
+  ]
+}

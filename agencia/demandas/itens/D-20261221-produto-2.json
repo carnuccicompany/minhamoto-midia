@@ -1,0 +1,34 @@
+{
+  "id": "D-20261221-produto-2",
+  "de": "produto",
+  "para": "lojas",
+  "copia": [
+    "lojas"
+  ],
+  "titulo": "Avaliações novas desde 18/12 que falam de cobrança, teste ou 'assinar': agrupar por tema, com loja, nota e data",
+  "por_que": "A 1.0.9 passou a cobrar na hora ao tocar 'Assinar' e só 'Assinar' com 3 dias abre teste; ~55% cancelam a folha da loja depois de tocar em começar (resumo-pct.json, funil de 09 a 16/12). Reclamação de 'me cobraram' é o 1º sinal de que o botão confunde, antes de qualquer número de funil. Pedido do playbook: Bezos agrupa reclamações por tema (COBRANCAS.md).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com temas (cobrança inesperada, teste, preço, login, outros), nº de avaliações por tema em %, 3 citações curtas com data e loja (sem nome nem e-mail de cliente) e a versão citada quando houver. Se nenhuma avaliação nova citar cobrança, dizer isso.",
+  "prioridade": "P2",
+  "prazo": "2026-12-24T18:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-21T21:30:00-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-produto-2.md",
+    "resumo": "Desde 18/12 entraram 2 avaliações (Play 3★ de preço em 20/12; Play 5★ elogio em 18/12, v1.0.9); 0 de cobrança inesperada ou teste; iOS sem novas. n = 2: não prova que o botão da 1.0.9 não confunde."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T21:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Conselho 21/12, r1)"
+    },
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "entregue: temas, % (n=2), 2 citações e limite da amostra; nada publicado"
+    }
+  ],
+  "atualizada_em": "2026-12-21T23:30:00-03:00"
+}

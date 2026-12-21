@@ -1,0 +1,32 @@
+{
+  "id": "D-20261221-dados-2",
+  "de": "dados",
+  "para": "produto",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Pergunta sim/não pro Davi: dia e hora em que cada loja liberou a 1.0.9 e o código de build de cada uma",
+  "por_que": "Meu corte de coorte usa código de build (D-20261219-produto-1) e o Shelby me corrigiu em 21/12: rotulei 15 a 22/12 como '7 dias' (já refeito em D-20261219-trafego-1). O iOS tem prova (relatório de vendas da Apple, 18 e 19/12); no Android só há indício: o PostHog mostra o build mxsfcfnb com paywall aberto desde 18/12, mas não separa teste interno de loja. Sem o horário exato por loja, o 'dia D' fica de fora errado e a coorte de 3 dias mistura 7 dias (decisoes.md 17/12; CEREBRO 21/12, item 1).",
+  "pronto_quando": "Até 24/12 12h, em agencia/demandas/entregas/D-20261221-dados-2.md: pergunta sim/não pro Davi com 2 linhas pré-preenchidas: iOS (build mxsexwod, liberado em 18/12?) e Android (build mxsfcfnb, liberado em 18/12 no Play Console, em produção e não só em teste?), pedindo a data e a hora de cada um. Quando o Davi responder, o Stark grava a resposta no histórico e eu fixo o corte de coorte por loja. Só leitura, nada muda no app.",
+  "prioridade": "P2",
+  "prazo": "2026-12-24T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-21T09:30:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T09:30:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Turing, r1 de 21/12)"
+    },
+    {
+      "quando": "2026-12-21T23:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceitou (Stark, r2): preparo a pergunta sim/nao ao Davi (iOS mxsexwod, Android mxsfcfnb, dia e hora em producao) ate 24/12 12h"
+    }
+  ],
+  "atualizada_em": "2026-12-21T23:00:00-03:00"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "D-20261221-trafego-3",
+ "de": "trafego",
+ "para": "dados",
+ "copia": [
+  "master",
+  "mkt"
+ ],
+ "titulo": "Preencher o placar dos Corretores de 27/12 (7 dias fechados, 20 a 26/12) em % da meta e % do teto",
+ "por_que": "A D-20261221-master-1 exige, em 27/12, lucro por dia em % da meta e custo por venda em % do teto; linha de base ~8% e ~60% (UTMify, 7 dias até 19/12, plano de 21/12). Sem dono e data, a escala 053 corre sem prova na viagem do Léo.",
+ "pronto_quando": "Tabela do item (3) de agencia/demandas/entregas/D-20261221-master-1.md preenchida em 27/12 até 12h, só em %, com fonte (API da UTMify ou print do Léo), data e hora da leitura; sem leitura, escrever SEM DADO e por quê. Nenhum R$ nem número absoluto.",
+ "prioridade": "P2",
+ "prazo": "2026-12-27T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-22T09:00:00-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-22T09:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou (rodada de demandas 22/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-22T09:00:00-03:00"
+}

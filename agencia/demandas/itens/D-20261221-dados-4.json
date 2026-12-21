@@ -1,0 +1,27 @@
+{
+ "id": "D-20261221-dados-4",
+ "de": "dados",
+ "para": "lojas",
+ "copia": [
+  "dados",
+  "master"
+ ],
+ "titulo": "Conferir por que 3 ids da App Store de respostas.json não aparecem em ultimas.json (limit=200, só 6 avaliações lá)",
+ "por_que": "Se a App Store também perde avaliação, a premissa \"só o Play perde\" cai e o banco de frases (D-20261211-ted-1) vira ainda mais necessário; se a causa é bug do coletor (ex.: filtro por território), há avaliação real sem resposta. Ids em respostas.json: terminam em 7127, 70cb e 7074 (prefixo 00000196-3b7b-1103).",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261221-dados-4.md dizendo, por id, se a avaliação ainda existe no App Store Connect (sim/não/removida) e a causa provável, com a fonte; sem fonte, escrever \"sem dado + quem libera\". Sem texto de cliente no arquivo.",
+ "prioridade": "P3",
+ "prazo": "2026-12-28T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T20:30:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T20:30:00-03:00",
+   "quem": "dados",
+   "o_que": "criou (dados, entrega de 21/12 noite)"
+  }
+ ],
+ "atualizada_em": "2026-12-21T20:30:00-03:00"
+}

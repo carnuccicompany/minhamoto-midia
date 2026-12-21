@@ -11,7 +11,7 @@
  "pronto_quando": "arquivo em demandas/entregas/ com: (1) roteiro de 10 minutos da compra de teste (aula infoprodutos 21/12 §5) pronto pro Léo ou a Ana Paula, em 1 pergunta sim/não; (2) texto do chamado pra Kavoo com 4 perguntas (reenvio de acesso, registro de envio por venda, texto da página depois do pagamento, SPF/DKIM do e-mail); (3) texto de resposta no modelo aprovado, sem pedir e-mail nem comprovante; (4) tabela de causa por caso (digitou-errado, spam, não-enviado, senha, 'sem dado') sem nome de cliente; (5) linha 'checkout de ponta a ponta termina no material aberto' somada à proposta da 053.",
  "prioridade": "P1",
  "prazo": "2026-12-22T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-21T07:00:00-03:00",
  "fio": null,
  "entrega": {
@@ -29,6 +29,11 @@
    "quando": "2026-12-21T08:48:18-03:00",
    "quem": "mkt",
    "o_que": "entregou (Gmail só leitura; Kavoo sem acesso)"
+  },
+  {
+   "quando": "2026-12-21T19:36:20-03:00",
+   "quem": "master",
+   "o_que": "aceita pelo Shelby (no lugar do Professor, ronda de 21/12 noite): os 5 itens estão no arquivo, sem dado de cliente. A pergunta sim/não vai ao Léo na notificação de 22/12 (D-20261221-mkt-1). Anotei: o caso de 14/12 pediu link ou estorno e o direito de arrependimento (7 dias) fecha em 21/12."
   }
  ],
  "pergunta": "Hoje ou amanhã, antes da viagem, você ou a Ana Paula abrem a Kavoo, mandam o material aos 2 compradores sem acesso e fazem a compra de teste de 10 minutos? (sim/não; recomendo SIM)",

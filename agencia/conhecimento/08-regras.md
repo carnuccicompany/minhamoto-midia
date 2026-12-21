@@ -13,7 +13,7 @@ _Status: pré-preenchido pelo Claude em 23/11/2026. Última atualização: 23/11
 ### Proibido
 - Repositório público com faturamento em R$, número absoluto de assinantes, chave, e-mail ou dado de cliente. (Léo, 19/11)
 - PDF do produto dos Corretores ou vídeo da Ana Paula no repositório público. (Claude com OK do Léo, 23/11)
-- "Grátis"/"teste"/"X dias" fora dos criativos de venda sem OK do Léo (o app TEM teste de 7 dias desde 30/11; "7 dias grátis" liberado nos criativos de venda em 09/12). **Depois que a 1.0.9 chegar na loja o teste é de 3 dias: criativo ou ficha com "7 dias" vira promessa falsa (Davi, 17/12).** Também: "vitalício" no MinhaMoto, "tu", dado ou depoimento inventado, voz ou rosto da Ana Paula gerados por IA. (Léo, 16/11 a 23/11)
+- "Grátis"/"teste"/"X dias" fora dos criativos de venda sem OK do Léo (o app TEM teste de 7 dias desde 30/11; "7 dias grátis" liberado nos criativos de venda em 09/12). **A 1.0.9 chegou na App Store em 18/12: o teste é de 3 dias e criativo ou ficha com "7 dias" é promessa falsa desde então (Davi, 17/12; corrigido pelo Shelby em 21/12).** Também: "vitalício" no MinhaMoto, "tu", dado ou depoimento inventado, voz ou rosto da Ana Paula gerados por IA. (Léo, 16/11 a 23/11)
 - Prometer no criativo dos Corretores que o corretor faz o trabalho técnico de correspondente ou cartório (a promessa é entender e conduzir). (Claude, 23/11) [rascunho do Claude — confirmar]
 - Não mexer na chave "Codemagic MinhaMoto", não rodar `scripts/youtube.py enviar` antes da auditoria do YouTube, não tocar nas campanhas dos Corretores sem o Léo. (Léo, 17/11 a 20/11)
 

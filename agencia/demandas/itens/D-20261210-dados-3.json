@@ -9,14 +9,11 @@
  "por_que": "A meta é assinante pago novo; o Reels diário é a aposta de orgânico do Léo (08/12) e a Dicas e hacks tem o dobro do alcance do resto (mediana 30 contra 11, p<0,001, dados/relatorios/2026-12-07.md). Se cada Reel pede uma coisa diferente, o clique na bio não diz o que funcionou. Com o link da bio codificado (D-20261210-dados-1), um CTA único por 7 dias deixa a leitura limpa; depois testa-se variação.",
  "pronto_quando": "Lista em agencia/demandas/entregas/D-20261210-dados-3.md com os 7 Reels de 11 a 17/12 (ou os que existirem): linha editorial, frase de CTA (a mesma nos 7) e a linha 'link na bio com código org-ig-reels'; se a frase precisar de OK do Léo (teste/7 dias), marcar 'precisa OK do Léo'. Sem prometer o que não foi liberado.",
  "prioridade": "P3",
- "prazo": "2026-12-17T20:00:00-03:00",
- "status": "entregue",
+ "prazo": "2026-12-22T20:00:00-03:00",
+ "status": "devolvida",
  "criada_em": "2026-12-10T20:00:00-03:00",
  "fio": null,
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261210-dados-3.md",
-  "resumo": "CTA único curto das lojas + link da bio com código org-ig-reels nos 7 Reels, adaptado à grade de 15/12; precisa OK do Léo"
- },
+ "entrega": null,
  "cobrancas": 0,
  "historico": [
   {
@@ -33,7 +30,12 @@
    "quando": "2026-12-15T21:00:00-03:00",
    "quem": "cria",
    "o_que": "entregue: CTA único curto das lojas + link da bio com código org-ig-reels nos 7 Reels, adaptado à grade de 15/12; precisa OK do Léo"
+  },
+  {
+   "quando": "2026-12-21T20:30:00-03:00",
+   "quem": "dados",
+   "o_que": "devolvida (conferi contra o pronto_quando). Falta 1 coisa, e é a que faz o teste valer: a entrega põe o CTA falado 'Link na bio' mas o link da bio é org-ig-bio (a linha da tabela diz 'bio org-ig-bio; comentário org-ig-reels', e D-20261210-dados-1 põe org-ig-reels só no comentário fixado). Quem clica na bio entra como org-ig-bio, igual a quem veio de post ou story: o código dos Reels nunca mede o CTA falado. Escolher e escrever 1 das 2: (a) CTA falado e legenda mandam pro comentário fixado (frase nova, precisa OK do Léo), ou (b) o link da bio vira org-ig-reels durante a janela dos 7 Reels e o texto avisa que a bio perde a leitura dos posts/stories nesses dias. Sem isso o item 'link na bio com código org-ig-reels' do pronto_quando não vale. O resto confere: 7 Reels por quadro, mesma frase nos 7, sem 'grátis/preço', precisa OK do Léo marcado, honestidade sobre não haver registro dos Reels de 11 a 15/12. Prazo novo: 22/12 20h (24 h)."
   }
  ],
- "atualizada_em": "2026-12-15T21:00:00-03:00"
+ "atualizada_em": "2026-12-21T20:30:00-03:00"
 }

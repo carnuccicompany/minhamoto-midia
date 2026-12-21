@@ -1,0 +1,23 @@
+{
+  "id": "D-20261221-mercado-2",
+  "de": "mercado",
+  "para": "mercado:radar-de-concorrentes",
+  "copia": [],
+  "titulo": "Abecip mensal 2026 na fonte oficial (janeiro, fevereiro, março e novembro) e data de corte da página de Mais Vendidos da Fenabrave de dezembro",
+  "por_que": "O ângulo 'janeiro prepara, março assina' (D-20261221-mercado-1) hoje se apoia em número do NUCLEO marcado [OF] sem eu ter reaberto o informativo; a busca de 21/12 só trouxe cópias de terceiros (Abecip novembro: não achei na fonte oficial até 21/12). A página oficial da Fenabrave abriu em 21/12 com dezembro parcial mas sem data de corte, então só uso a ordem do top 4, não o volume. Sem fonte aberta o gancho vai sem número ou não vai.",
+  "pronto_quando": "Seção no radar de 29/12 (agencia/radar/2026-12-29.md) ou entrega própria em agencia/demandas/entregas/: 4 linhas (jan, fev, mar, nov de 2026) com valor, link de abecip.org.br e data de dentro da página, ou 'não achei até <data>'; mais 1 linha dizendo a data de corte da Fenabrave dezembro, se a página mostrar. Citação = aspas + link. Nada de 'vende X'.",
+  "prioridade": "P3",
+  "prazo": "2026-12-28T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-21T21:00:00-03:00",
+  "fio": "F-009",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 21/12)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "D-20261221-lojas-3",
+  "de": "lojas",
+  "para": "produto",
+  "copia": [
+    "master",
+    "lojas"
+  ],
+  "titulo": "Dizer, pelo código da 1.0.9 (Android), o texto de preço que o paywall mostra ao abrir no anual e se mostra o equivalente mensal",
+  "por_que": "O 3★ do Play de 20/12 reclama de preço e, na 1.0.9 no Android, só ~9% de quem iniciou o teste no anual confirmou na loja (NOTAS 20/12, amostra 30 a 99, via plano de 21/12). Se a tela mostra só R$ 119,90 sem o comparativo, o cliente enxerga 'caro'; se mostra, a resposta pública pode citá-lo. Não repete D-20261221-master-2 (decisão mensal x anual): aqui é só o que o usuário LÊ.",
+  "pronto_quando": "Arquivo em demandas/entregas/D-20261221-lojas-3.md com arquivo:linha do componente do paywall, os textos exatos de preço do anual e do mensal no Android e no iOS, e 'sim/não: mostra equivalente por mês'. Sem mudar código nem proposta de mudança (isso é do master-2).",
+  "prioridade": "P2",
+  "prazo": "2026-12-24T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-21T21:00:00-03:00",
+  "fio": "F-005",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T21:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-21T23:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceitou (Stark, r2): sera feita junto com a cria-1 (mesma leitura do paywall), ate 24/12 12h"
+    }
+  ],
+  "atualizada_em": "2026-12-21T23:00:00-03:00"
+}

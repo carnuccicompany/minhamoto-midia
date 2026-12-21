@@ -1,0 +1,25 @@
+{
+ "id": "D-20261221-produto-3",
+ "de": "produto",
+ "para": "mercado",
+ "copia": [
+  "mercado"
+ ],
+ "titulo": "Como Drivvo, Fuelio e 2 apps de moto abrem o paywall: plano marcado, teste, botão e preço na 1ª tela (só páginas públicas das lojas)",
+ "por_que": "A casa decide o plano que abre (anual × mensal) sem ver o que os concorrentes diretos fazem; a aula de 21/12 diz que não achou número do Brasil. A P-006 B (50/50 no Android) precisa saber se existe prática de mercado local antes de ir ao Davi.",
+ "pronto_quando": "Tabela em agencia/demandas/entregas/ com 4 apps: plano marcado, existe teste e quantos dias, texto do botão, prints/páginas de loja com link e data. O que não abriu, escrito como 'não abriu'. Sem inventar preço.",
+ "prioridade": "P3",
+ "prazo": "2026-12-28T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T21:30:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T21:30:00-03:00",
+   "quem": "produto",
+   "o_que": "criou (Conselho 21/12, r1)"
+  }
+ ]
+}

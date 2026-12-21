@@ -148,7 +148,7 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); CG 125 carburada depende do OK do Davi (D-20261202-master-1).
 
 ## 2026-12-08 07:55
-- fiz: resumo da caixa de 08/12; 49 conversas em 24h. O Léo respondeu os 28 pedidos de modelo abertos em 07/12 à tarde: baixei todos. 4 assuntos novos (Shelby: conta Google recuperada de novo; Escobar: duas recargas abertas; Stark: 2 pedidos de modelo, 2 rascunhos prontos). Correspondência atualizada no repositório privado. 2 extras (promessa de 48h aos clientes vence 09/12; duas recargas abertas).
+- fiz: resumo da caixa de 08/12; 49 conversas em 24h. O Léo respondeu os 28 pedidos de modelo abertos em 07/12 à tarde: baixei todos. 4 assuntos novos (Shelby: alerta de conta (detalhe só no privado); Escobar: duas recargas abertas; Stark: 2 pedidos de modelo, 2 rascunhos prontos). Correspondência atualizada no repositório privado. 2 extras (promessa de 48h aos clientes vence 09/12; duas recargas abertas).
 - aprendi: o Léo usa um texto padrão nos pedidos de modelo e promete "até 48 horas", inclusive para motos fora do catálogo; meus rascunhos de 07/12 ficaram sem uso. Prospecção em massa de banco (crédito) não sobe.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); prazo das 48h vence 09/12 por volta das 13h40.
 
@@ -184,7 +184,7 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); Traxx e CG 150 Start dependem do Stark.
 
 ## 2026-12-15 07:55
-- fiz: resumo da caixa de 15/12, cobrindo também 13 e 14/12 (sem registro de rodada nesses dias; em 14/12 a plataforma caiu). 2 assuntos novos (Cardone: compradora sem o e-mail de primeiro acesso da Kavoo, pede acesso ou estorno; Stark: cliente sem acesso ao app), 2 rascunhos prontos. Atualizei 2 itens (Spedy na 6ª semana seguida; conta Google recuperada pela 4ª vez desde 30/11) e baixei 2 (iOS 1.0.7, já em produção; minutos do Codemagic de novembro). 1 extra (entrega dos Corretores depende de um único e-mail).
+- fiz: resumo da caixa de 15/12, cobrindo também 13 e 14/12 (sem registro de rodada nesses dias; em 14/12 a plataforma caiu). 2 assuntos novos (Cardone: compradora sem o e-mail de primeiro acesso da Kavoo, pede acesso ou estorno; Stark: cliente sem acesso ao app), 2 rascunhos prontos. Atualizei 2 itens (Spedy na 6ª semana seguida; alerta de conta (detalhe só no privado)) e baixei 2 (iOS 1.0.7, já em produção; minutos do Codemagic de novembro). 1 extra (entrega dos Corretores depende de um único e-mail).
 - aprendi: depois de um dia sem rodada, buscar desde a última data da memória, não só 24h: o cliente sem acesso ao app só apareceu assim. O e-mail da Spedy chega toda segunda; atualizo o item, não abro outro.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); Traxx e CG 150 Start seguem com rascunho; fatura do Inter de 10/12 sem confirmação na caixa.
 
@@ -199,7 +199,7 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); compradora da Kavoo de 14/12 segue sem resposta por e-mail; correção do robô da troca espera o OK do Léo.
 
 ## 2026-12-18 07:55
-- fiz: resumo da caixa de 18/12; 14 conversas em 24h. Nenhum assunto novo; atualizei 3 itens (conta Google recuperada pela 5ª vez desde 30/11, em 17/12 à tarde; DAS vence hoje; WhatsApp falhou de novo em 17/12). Builds 76 e 77 da 1.0.9 no TestFlight são rotina do Davi, não sobem. Correspondência atualizada no repositório privado. Nenhum extra.
+- fiz: resumo da caixa de 18/12; 14 conversas em 24h. Nenhum assunto novo; atualizei 3 itens (1 alerta de conta (detalhe só no privado); DAS vence hoje; WhatsApp falhou de novo em 17/12). Builds 76 e 77 da 1.0.9 no TestFlight são rotina do Davi, não sobem. Correspondência atualizada no repositório privado. Nenhum extra.
 - aprendi: login novo no PostHog logo depois de uma recuperação da conta Google é o mesmo movimento do Léo; vai junto no item da conta, não abre outro.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); conta Google instável antes da viagem de 23/12.
 
@@ -227,6 +227,6 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); correção do robô da troca precisa do OK do Léo antes de 23/12.
 
 ## 2026-12-21 07:55
-- fiz: resumo da caixa de 21/12; 8 conversas em 24h. 2 assuntos novos (Escobar: aviso de segurança de um perfil de Instagram da casa; Stark: pedido da Biz 100, rascunho pronto). Atualizei 2 itens (robô da troca repetiu a DV15, 5ª vez; 1.0.9 já na App Store) e baixei 2 (DAS, pago segundo o Léo em 19/12; 1.0.8, substituída). Correspondência atualizada no repositório privado. 1 extra (Biz 100 fora do catálogo).
+- fiz: resumo da caixa de 21/12; 8 conversas em 24h. 2 assuntos novos (Escobar: aviso de segurança de conta (detalhe só no privado); Stark: pedido da Biz 100, rascunho pronto). Atualizei 2 itens (robô da troca repetiu a DV15, 5ª vez; 1.0.9 já na App Store) e baixei 2 (DAS, pago segundo o Léo em 19/12; 1.0.8, substituída). Correspondência atualizada no repositório privado. 1 extra (Biz 100 fora do catálogo).
 - aprendi: antes de repetir item antigo, cruzar com `agencia/CEREBRO.md` e `carnucci-dados/desempenho/ALERTAS.md`: o DAS ficou 1 dia a mais como pendente na minha caixa porque a confirmação do Léo estava lá, não no Gmail.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); OK do Léo pro robô da troca e segurança das contas antes de 23/12; aviso semanal da Spedy ainda não tinha chegado às 7h53.

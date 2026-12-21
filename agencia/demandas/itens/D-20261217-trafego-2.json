@@ -10,7 +10,7 @@
  "pronto_quando": "Tabela em agencia/demandas/entregas/ com campanha → estilo → código cr-fN-1 → K<n> real (lido do catálogo, nunca inventado) → plataforma; o que estiver sem código marcado 'sem código' com quem põe.",
  "prioridade": "P2",
  "prazo": "2026-12-20T20:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-17T20:10:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -28,7 +28,12 @@
    "quando": "2026-12-17T22:30:00-03:00",
    "quem": "cria",
    "o_que": "entregue: tabela campanha → estilo → código"
+  },
+  {
+   "quando": "2026-12-22T09:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceita (trafego): tabela em entregas/D-20261217-trafego-2.md:8-9,11,17 cumpre o pronto_quando; K<n> e plataforma 'sem dado', nada inventado; bate com CEREBRO:14"
   }
  ],
- "atualizada_em": "2026-12-17T22:30:00-03:00"
+ "atualizada_em": "2026-12-22T09:00:00-03:00"
 }

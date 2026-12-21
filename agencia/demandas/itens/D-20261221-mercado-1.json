@@ -1,0 +1,33 @@
+{
+  "id": "D-20261221-mercado-1",
+  "de": "mercado",
+  "para": "mkt",
+  "copia": [
+    "master"
+  ],
+  "titulo": "3 ganchos de janeiro pros Corretores no ângulo 'janeiro prepara, março assina', sem número e sem promessa de renda",
+  "por_que": "Aula de 18/12 (NUCLEO do Mercado, regra 3): crédito imobiliário tem vale em jan-fev e pico em março (Abecip 2026, fonte oficial citada no NUCLEO), então janeiro é de preparo e março de assinatura. Hoje o único teste planejado dos Corretores (30 dias contra 7, D-20261217-mercado-1) espera o print do Léo; um 2º ângulo de calendário dá segundo teste sem verba nova, na mesma janela. Lucro dos Corretores em ~8% da meta diária (Shelby, 18/12): precisamos de mais de uma aposta pronta pro dia em que o Léo liberar.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261221-mercado-1.md com 3 ganchos de até 12 palavras cada, sem estatística, sem R$, sem 'garantido', sem promessa de comissão ('pode custar', como a régua libera); cada um com a linha de DESIGN-CORRETORES.md ou corretores.md que o autoriza (arquivo e linha) e a frase de leitura: qual % medir (clique → início de checkout, mesma janela de 7 dias fechados do lote G). Sem nada subido ou gasto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-24T18:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-21T21:00:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-mercado-1.md",
+    "resumo": "3 ganchos de 11 palavras (J1 preparo, J2 consulta pronta, J3 'pode custar'), cada um com arquivo e linha de DESIGN-CORRETORES/corretores.md; leitura: clique → início de checkout, 7 dias fechados, mesma fonte, ao mesmo tempo que o controle. Nada subido."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 21/12)"
+    },
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "mkt",
+      "o_que": "entregou"
+    }
+  ]
+}

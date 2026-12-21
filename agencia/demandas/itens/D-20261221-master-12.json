@@ -1,0 +1,25 @@
+{
+ "id": "D-20261221-master-12",
+ "de": "master",
+ "para": "master:auditor-de-entregas",
+ "copia": [
+  "master"
+ ],
+ "titulo": "O que depende do notebook ou do Chrome do Léo a partir de 23/12, com plano B de cada um (1 tabela)",
+ "por_que": "O Léo viaja a partir de 23/12 e o Protocolo vive de leitura diária (UTMify só pelo Chrome do notebook), de tarefas por Chrome (arquivar posts antigos), do robô da troca e de renovações (UTMify ~23/12, Workspace 30/12). Hoje cada diretor descobre o seu ponto único de falha na própria r1; ninguém tem a lista inteira.",
+ "pronto_quando": "Em agencia/demandas/entregas/D-20261221-master-12.md, até 22/12 20h: tabela com todas as tarefas MM e rotinas que usam Chrome, notebook, login do Léo ou cartão, o que acontece se pararem, o plano B de cada uma (sessão na nuvem Default, API, 1 print por dia, pausar) e o dia da próxima renovação ou prazo. Só texto; sem segredo, senha, e-mail ou dado de cliente. Fonte de cada linha (arquivo ou log).",
+ "prioridade": "P1",
+ "prazo": "2026-12-22T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T19:36:20-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T19:36:20-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda de 21/12 noite do Shelby)"
+  }
+ ]
+}

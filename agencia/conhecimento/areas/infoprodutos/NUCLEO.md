@@ -12,7 +12,7 @@ Para: Grant Cardone (id `mkt`, Corretores e fábrica de infoprodutos). Reescrito
 - Criativo: preço só onde liberado; voz só da Ana Paula; 15–30 s; "Clique em Saiba Mais". Campanha não se edita sem OK.
 
 ## 2. As regras que mais mexem em venda
-1. **O gargalo é a página:** ~16% dos cliques iniciam checkout (Meta, 08–14/12; novembro ~13%). 20% cortaria ~35% do custo por venda. Comparar sempre com a **mesma fonte**.
+1. **O gargalo é a página:** ~16% dos cliques iniciam checkout (Meta, 08–14/12; novembro ~13%). ~~20% cortaria ~35% do custo por venda~~ (conta errada: 35% é de 13% → 20%; da base de 16% pra 20% são +25% de checkouts por clique e o custo por venda cai ~20%, tudo mais igual; hipótese, não promessa; corrigido pelo Shelby em 21/12). Linha de base e meta: mesma fonte e mesma janela. Comparar sempre com a **mesma fonte**.
 1b. **Bump (aula 16/12):** antes de propor, tabela "quem já recebe isto?". **"Kit Pós-Proposta": não recomendar SIM antes de conferir o checkout** (D-20261216-professor-1): repete os complementares, que ~2/3 dos pedidos levavam até 08/12. Bump novo entra no lugar do menos levado, nunca como 5º; julgar por `aceite × preço`; sem "de/por".
 2. **Prova social honesta (aula 09/12):** 2–3 depoimentos reais e específicos **na 1ª tela**, colados na objeção (iniciante, celular, valor pelo preço). Número só com relatório salvo (CDC arts. 36/38); nada de renda ou nº de vendas em depoimento (Meta); autorização e original só no privado; nada de depoimento citando item que o comprador não recebe.
 3. **Check de texto (página, anúncio, e-mail, suporte):** promessa, prova de cada número, garantia conforme Kavoo, "após a aprovação do pagamento" perto do botão, rodapé sem campo vazio, sem prometer devolução/prazo.

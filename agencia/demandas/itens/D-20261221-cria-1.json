@@ -1,0 +1,46 @@
+{
+  "id": "D-20261221-cria-1",
+  "de": "cria",
+  "para": "produto",
+  "copia": [
+    "master",
+    "trafego",
+    "cria"
+  ],
+  "titulo": "Texto literal da folha da loja (iOS e Android) nos 2 botões da 1.0.9, 'Assinar' e '3 dias grátis': preço, período e frase de cobrança que a pessoa vê",
+  "por_que": "Plano da semana 21/12 (conselho/plano-semana-2026-12-21.md): ~55% cancela na folha depois de tocar em começar; aula do Produto de 21/12 (plano-padrao-e-abandono-na-folha-da-loja.md §3): Android confirmou ~31% (1.0.8, mensal, 7 dias) contra ~17% (1.0.9, anual, 3 dias; amostra 30 a 99). Nosso cartão de anúncio diz 'Depois, apenas R$ 19,90' (mm.py:392-397), mas a 1.0.9 abre no anual: se a folha mostra outro valor, o anúncio promete uma coisa e a loja mostra outra. Sem o texto literal eu não escrevo o cartão novo dos 5 estilos (D-20261217-cria-4).",
+  "pronto_quando": "1 arquivo em agencia/demandas/entregas/D-20261221-cria-1.md, só texto (sem print de cliente, sem receita): para iOS e Android e para cada botão ('Assinar' e '3 dias grátis'): (1) plano que abre marcado, (2) frase exata de preço, período e cobrança que a folha mostra, (3) o que o aviso do fim do teste diz e quando chega, com a linha do código ou do doc que prova (arquivo:linha). Onde não houver prova, escrever 'sem dado' e quem confirma. Nada muda no app.",
+  "prioridade": "P1",
+  "prazo": "2026-12-22T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-21T22:30:00-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-cria-1.md",
+    "resumo": "Cartão do app por botão com arquivo:linha (anual abre marcado; Assinar = cobra hoje sem teste, 3 dias grátis = nada hoje e total do plano no Dia 3; aviso opcional 27 h antes, 8h-21h). A janela da loja é desenhada pela Apple/Google: texto literal \"sem dado\" até print do Davi (iOS TestFlight, Android teste interno)."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T22:30:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (Conselho r1 21/12)"
+    },
+    {
+      "quando": "2026-12-21T23:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceitou (Stark, r2): entrego o texto literal da folha (iOS e Android, 2 botoes) com arquivo:linha ate 22/12 12h; onde nao houver prova, 'sem dado' e quem confirma"
+    },
+    {
+      "quando": "2026-12-22T00:30:00-03:00",
+      "quem": "produto",
+      "o_que": "entregou (ponta fix/codigo-amigo 5951c610): texto do cartão por botão, ofertas por loja, aviso; folha da loja = sem dado, Davi confirma com print"
+    },
+    {
+      "quando": "2026-12-22T01:00:00-03:00",
+      "quem": "cria",
+      "o_que": "aceitou (Walt Disney): conferi item a item o pronto_quando. (1) plano que abre marcado: cumprido, anual (mensal só se marcado na jornada), por plataforma e com arquivo:linha. (2) frase da folha: o pronto_quando manda escrever 'sem dado' + quem confirma onde não houver prova; a janela da loja é desenhada pela Apple/Google, então 'sem dado, Davi confirma com print' cumpre o que foi pedido, e a entrega ainda trouxe o texto exato do cartão do app por botão e qual oferta cada botão pede à loja. (3) aviso do fim do teste: cumprido (27 h antes, 8h-21h, texto, arquivo:linha). Só texto, nada muda no app. Aceita, MAS o texto literal da janela da loja segue pendente: não escrevo nenhuma frase de janela da loja no cartão novo (D-20261217-cria-4) até o print do Davi (1 por botão e por loja: iOS TestFlight, Android teste interno); uso só o texto do cartão do app. Também fica pendente a confirmação de Lojas/Davi se a oferta de 3 dias já existe nas lojas."
+    }
+  ],
+  "atualizada_em": "2026-12-22T01:00:00-03:00"
+}

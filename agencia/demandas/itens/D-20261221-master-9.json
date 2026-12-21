@@ -1,0 +1,25 @@
+{
+ "id": "D-20261221-master-9",
+ "de": "master",
+ "para": "cria",
+ "copia": [
+  "cria"
+ ],
+ "titulo": "Conferir D-20261211-cria-2 (parecer de promessa do Shelby, entregue em 17/12, parada há 96 h)",
+ "por_que": "Na r1 de 21/12 você aceitou 3 entregas e esta, que é do Shelby, ficou de fora. Regra: conferir em 24 h.",
+ "pronto_quando": "Até 22/12 12h: aceita ou devolvida, com 1 linha do que conferiu. O parecer fala dos roteiros da Ana Paula (preço só com OK do Léo, exceção do C10); se algo mudou depois de 17/12, dizer o quê.",
+ "prioridade": "P3",
+ "prazo": "2026-12-22T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T19:36:20-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T19:36:20-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda de 21/12 noite do Shelby)"
+  }
+ ]
+}

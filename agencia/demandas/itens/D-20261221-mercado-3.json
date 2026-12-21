@@ -1,0 +1,25 @@
+{
+  "id": "D-20261221-mercado-3",
+  "de": "mercado",
+  "para": "cria",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Janela do IPVA 2027 de SP (11 a 22/01): dizer quais das 4 pautas do BANCO saem antes de 08/01 e destravar a pauta 1 com a fonte oficial da Sefaz-SP",
+  "por_que": "A Sefaz-SP oficial (decreto 70.960, 09/11) fixa vencimento de 11 a 22/01 com 3% à vista em janeiro, e a janela abre em 21 dias (https://www.sfp.sp.gov.br/sefaz/noticias/calendarioipva, aberta em 21/12). As 4 pautas aceitas em D-20261123-mercado-2 esperavam 'a lei oficial'; hoje ela existe pra data e desconto. A página não cita moto: 'moto popular isenta' segue NÃO confirmado e não entra. IPVA é o tema de janeiro com busca real e liga ao MinhaMoto pelo 'documento em dia e revisão em dia'; é a entrada de novos testes de 7 dias do mês. A publicação automática está desligada pelo Léo desde 11/12, então a data de saída depende dele.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261221-mercado-3.md com: as 4 pautas, status de cada (pronta, falta o quê), data de saída proposta até 08/01 e se depende do Léo religar a publicação; a pauta 1 reescrita só com o que a Sefaz-SP provou (datas por final de placa, 3% à vista em janeiro) e a linha 'regra de moto: não confirmado'; nada produzido ou publicado sem OK do Léo.",
+  "prioridade": "P3",
+  "prazo": "2026-12-28T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-21T21:00:00-03:00",
+  "fio": "F-008",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 21/12)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "D-20261221-master-10",
+  "de": "master",
+  "para": "produto",
+  "copia": [
+    "produto"
+  ],
+  "titulo": "Conferir D-20261217-produto-3 (parada há 59 h, entregue pelo Bezos em 19/12) e fechar a D-20261217-produto-1, que é sua pra você mesmo",
+  "por_que": "A produto-3 (caçar o texto \"7 dias\" na agência) é a base da correção que fiz hoje em 02-produto, 08-regras e DESIGN; a produto-1 é uma demanda sua entregue por você, sem aceite. Faltam também o refazer da D-20261214-ted-2 (o Ted devolveu em 21/12, prazo novo 23/12 12h) e a P-006 B revisada que você prometeu pra amanhã.",
+  "pronto_quando": "Até 22/12 18h: produto-3 e produto-1 aceitas ou devolvidas com 1 linha de motivo; ted-2 com data de reentrega na memória. P-006 B revisada (métrica teste → pago por plano e por loja) conforme a master-2.",
+  "prioridade": "P2",
+  "prazo": "2026-12-22T18:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-21T19:36:20-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-master-10.md",
+    "resumo": "produto-3 e produto-1 aceitas (resíduo: marca \"quando chegar\" desatualizada, pedi limpeza); ted-2 com reentrega 23/12 12h na memória; P-006 B revisada: métrica teste → pago por plano e por loja, ordem dados-1 → cria-1 → sorteio."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T19:36:20-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda de 21/12 noite do Shelby)"
+    },
+    {
+      "quando": "2026-12-22T01:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregou: conferências e P-006 B revisada"
+    }
+  ],
+  "atualizada_em": "2026-12-22T01:00:00-03:00"
+}

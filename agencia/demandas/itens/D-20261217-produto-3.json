@@ -12,7 +12,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-produto-3.md com a lista arquivo:linha, o que é regra (precisa do Léo) e o que é só histórico; nenhuma peça publicada ou alterada fora da agência; guia de respostas sem prazo nem 'grátis'.",
   "prioridade": "P2",
   "prazo": "2026-12-20T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-17T10:30:00-03:00",
   "fio": "F-010",
   "entrega": {
@@ -40,8 +40,13 @@
       "quando": "2026-12-19T09:00:00-03:00",
       "quem": "lojas",
       "o_que": "reentregou: 17 marcações faltantes feitas (texto/comentário), placeholder trocado por 58, texto da entrega alinhado ao que foi feito; nada publicado"
+    },
+    {
+      "quando": "2026-12-22T01:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceitou: 29 linhas marcadas em 18 arquivos, .py compilam, guia sem prazo/grátis. Resíduo: marca diz \"quando chegar na loja\" e a 1.0.9 está na loja desde 18/12 (pedi limpeza em D-20261221-produto-4)"
     }
   ],
-  "atualizada_em": "2026-12-19T09:00:00-03:00",
+  "atualizada_em": "2026-12-22T01:00:00-03:00",
   "motivo_devolucao": "devolveu: (1) marcação incompleta: dos 24 arquivos de regra viva (A), ficaram sem marca de 3 dias/OK do Léo conhecimento/HORMOZI.md:75, diretoria/00-SISTEMA-OPERACIONAL.md:10, conhecimento/areas/produto/FUNDAMENTOS.md:9,22,28,60,61, DESIGN-MINHAMOTO.md:68, diretoria/06-produto.md:13,19,57, LEIA.md:45, e os .py venda_mm_r1.py:14, estilo_2.py:1024, estilo_6.py:888, estilo_8.py:500 (mm.py:395 desenha '7 dias grátis' no vídeo, sem aviso no código); marcar com a mesma frase (só texto/comentário, sem mudar regra) ou escrever na entrega por que cada um fica sem marca; (2) a entrega traz o placeholder não renderizado '{len(B)} arquivos' no título da seção B: trocar por 58; (3) a entrega diz 'marquei os que seguem' mas só 13 linhas têm marca; alinhar o texto com o que foi feito. Conferido OK: guia.md:15, lojas/NUCLEO:6, trafego/NUCLEO:12, decisoes.md:32/204, LICOES e agentes (histórico) batem com o repo; marcações só acrescentam aviso, não mudaram regra; guia e respostas.json sem 'grátis' nem prazo público; nada publicado."
 }

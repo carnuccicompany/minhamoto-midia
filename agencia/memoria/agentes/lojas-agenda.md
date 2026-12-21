@@ -124,3 +124,10 @@
 ## Atualização 21/12 (relatório semanal)
 - Play 4,05, iOS 4,3 na janela. Sem proposta de ASO pronta. Sem demanda nova.
 - Calendário: 24/12 pagamento do Play (conferir no Console) e fim da aposta "Loja sem promessa quebrada"; 29/12 lembrar Apple 12/01/2027; 01/02/2027 trader; 15/02/2027 DEX.
+
+## Atualização 21/12 (r1)
+- Iniciativa nova: "3★ respondido em 72 h, nota 4,05 → 4,3" (Play ≥ 4,25 no Console até 20/01/2027; 100% dos 1–3★ com rascunho em 24 h). "Loja sem promessa quebrada" encerra em 24/12 (0 relato de carregando em 13 dias, sem prova de correção).
+- Fato novo: Play 3★ de preço de 20/12 (adc1303f) com rascunho, sem OK; sai da janela ~27/12. Play 5★ de 18/12 com versão 1.0.9 = pista de 1.0.9 no Android.
+- Novas: D-20261221-lojas-1 (Shelby, 3 sim/não ao Léo, P1 22/12), -2 (Ted, conferir preço + coleta 22 e 23/12, P1 22/12), -3 (Stark, texto de preço do paywall, P2 24/12).
+- Cobrar: Ted (ted-1, cob 3), Stark (ted-2, cob 3), Davi (IARC, registro Android, trader), Léo (lojas-1 anterior).
+- Calendário: 22/12 12h conferir se as 3 linhas chegaram ao Léo; 24/12 pagamento do Play e fim da aposta antiga; 29/12 lembrar Apple 12/01/2027; 01/02/2027 trader; 15/02/2027 DEX.

@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-1.md com: (1) linha do tempo do id 7b68d472 só com datas e notas que estão em respostas.json e ultimas.json (sem nome, sem e-mail); (2) o que mudou entre o 1★ e o 5★, marcando 'fato' ou 'hipótese'; (3) as 2 frases de risco com arquivo:linha do guia que as contradiz; (4) 1 modelo de resposta 1–2★ de acesso/cobrança que o guia sustente, até 350 caracteres, para eu levar ao Léo. Nada publicado, respostas.json intocado.",
   "prioridade": "P2",
   "prazo": "2026-12-20T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-17T20:30:00-03:00",
   "fio": "F-005",
   "entrega": {
@@ -28,7 +28,12 @@
       "quando": "2026-12-17T22:00:00-03:00",
       "quem": "lojas:respostas-as-avaliacoes",
       "o_que": "entregou: linha do tempo, fato x hipótese, 2 frases de risco, modelo 1–2★ de acesso/cobrança; nada publicado"
+    },
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceita (conferida ~94 h depois, fora das 24 h: falha minha): linha do tempo, fato x hipótese, citações arquivo:linha e modelo de 293 caracteres conferidos por script; sem devolução"
     }
   ],
-  "atualizada_em": "2026-12-17T22:00:00-03:00"
+  "atualizada_em": "2026-12-21T23:30:00-03:00"
 }

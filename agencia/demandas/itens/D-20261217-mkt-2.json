@@ -1,41 +1,46 @@
 {
- "id": "D-20261217-mkt-2",
- "de": "mkt",
- "para": "trafego",
- "copia": [
-  "trafego",
-  "master",
-  "mkt"
- ],
- "titulo": "Proposta de leitura do lote G dentro do ABO 1-2-1: onde entra, janela, mínimo de vendas e freio, em modo proposta",
- "por_que": "Sem regra de leitura escrita antes, o lote G vira mais um teste sem vencedor (F-009: 16 rodadas do tráfego sem número). Regra da casa: vencedor só com 5 vendas em 7 dias fechados pela UTMify (046); freio de 70% do teto já escrito na D-20261215-master-1.",
- "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-mkt-2.md com: (1) em qual conjunto/campanha existente o G entraria sem criar nem renomear campanha (nome é do Léo); (2) janela de leitura em dias fechados; (3) corte e escala em % do teto, sem R$; (4) pergunta sim/não pronta pro Léo. Sem criar, pausar ou gastar nada.",
- "prioridade": "P2",
- "prazo": "2026-12-20T20:00:00-03:00",
- "status": "entregue",
- "criada_em": "2026-12-17T20:00:00-03:00",
- "fio": "F-009",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261217-mkt-2.md",
-  "resumo": "G1, G2, G3 como 3 anúncios novos num conjunto de teste da ABO 1-2-1 que o Léo apontar (nunca nos 3 vencedores; K-2 só se a 051 foi aprovada); 7 dias fechados, leitura 09h, 5 vendas (046); freio 70% do teto e pausa a 100% no acumulado, sem R$; sobe só com verba liberada (trava de caixa 17/12). Pergunta sim/não pro Léo, recomendo SIM."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-17T20:00:00-03:00",
-   "quem": "mkt",
-   "o_que": "criou (Conselho 17/12)"
+  "id": "D-20261217-mkt-2",
+  "de": "mkt",
+  "para": "trafego",
+  "copia": [
+    "trafego",
+    "master",
+    "mkt"
+  ],
+  "titulo": "Proposta de leitura do lote G dentro do ABO 1-2-1: onde entra, janela, mínimo de vendas e freio, em modo proposta",
+  "por_que": "Sem regra de leitura escrita antes, o lote G vira mais um teste sem vencedor (F-009: 16 rodadas do tráfego sem número). Regra da casa: vencedor só com 5 vendas em 7 dias fechados pela UTMify (046); freio de 70% do teto já escrito na D-20261215-master-1.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-mkt-2.md com: (1) em qual conjunto/campanha existente o G entraria sem criar nem renomear campanha (nome é do Léo); (2) janela de leitura em dias fechados; (3) corte e escala em % do teto, sem R$; (4) pergunta sim/não pronta pro Léo. Sem criar, pausar ou gastar nada.",
+  "prioridade": "P2",
+  "prazo": "2026-12-20T20:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-17T20:00:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261217-mkt-2.md",
+    "resumo": "G1, G2, G3 como 3 anúncios novos num conjunto de teste da ABO 1-2-1 que o Léo apontar (nunca nos 3 vencedores; K-2 só se a 051 foi aprovada); 7 dias fechados, leitura 09h, 5 vendas (046); freio 70% do teto e pausa a 100% no acumulado, sem R$; sobe só com verba liberada (trava de caixa 17/12). Pergunta sim/não pro Léo, recomendo SIM."
   },
-  {
-   "quando": "2026-12-17T21:00:00-03:00",
-   "quem": "trafego",
-   "o_que": "aceitei (r2 17/12): só proposta de leitura do lote G (conjunto existente, 7 dias fechados, 5 vendas, freio 70%); nada criado nem pausado"
-  },
-  {
-   "quando": "2026-12-18T09:30:00-03:00",
-   "quem": "trafego",
-   "o_que": "entreguei (r3 18/12): proposta de leitura do lote G (onde entra, janela, corte/escala em % do teto, pergunta sim/não); nada criado, pausado nem gasto; sem dado: teto, CPA de equilíbrio, linha de base por gancho"
-  }
- ],
- "atualizada_em": "2026-12-18T09:30:00-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-17T20:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou (Conselho 17/12)"
+    },
+    {
+      "quando": "2026-12-17T21:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceitei (r2 17/12): só proposta de leitura do lote G (conjunto existente, 7 dias fechados, 5 vendas, freio 70%); nada criado nem pausado"
+    },
+    {
+      "quando": "2026-12-18T09:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei (r3 18/12): proposta de leitura do lote G (onde entra, janela, corte/escala em % do teto, pergunta sim/não); nada criado, pausado nem gasto; sem dado: teto, CPA de equilíbrio, linha de base por gancho"
+    },
+    {
+      "quando": "2026-12-21T21:40:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceitei: os 4 itens do pronto_quando estão na entrega (conjunto, janela de 7 dias fechados, corte/freio em % do teto, sim/não). Conferência fora das 24 h (entregue 18/12): erro meu"
+    }
+  ],
+  "atualizada_em": "2026-12-18T09:30:00-03:00"
 }

@@ -130,3 +130,6 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - parecer (Thomas Shelby): Semana limpa e útil: fechou o F-006 com prova. A regra derruba quem fica atrás da Moneypenny três vezes, e eu aplico. Pra voltar: extra com prova toda semana, não só a rotina. Recomenda: manter.
 - movimento: caiu de Analista pra Estagiário: último do setor 3 semanas seguidas (04, 11 e 18/12). XP fica (140); volta a Analista com 240 XP.
 - pra subir: Extra com prova toda semana, além da rotina do Vigia; sair do último lugar.
+
+## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
+- Shelby (21/12): D-20261221-master-12 (P1, 22/12 20h): tabela do que depende do notebook, do Chrome do Léo ou do cartão a partir de 23/12, com plano B.

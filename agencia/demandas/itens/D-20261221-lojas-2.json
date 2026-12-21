@@ -1,0 +1,25 @@
+{
+  "id": "D-20261221-lojas-2",
+  "de": "lojas",
+  "para": "lojas:respostas-as-avaliacoes",
+  "copia": [
+    "lojas"
+  ],
+  "titulo": "Conferir o rascunho do 3★ do Play adc1303f contra o preço da 1.0.9 e rodar a coleta de 22 e 23/12 avisando qualquer 1–3★ novo no mesmo dia",
+  "por_que": "Nova avaliação 3★ do Play (20/12): 'valor muito caro para algo em desenvolvimento'; o rascunho diz que o plano anual sai mais em conta. Só vale se bater com o preço: mensal R$ 19,90 e anual R$ 119,90 (02-produto.md:10) e sem 'grátis', 'teste' ou 'X dias' (NUCLEO §1). Lição de 14/12: promessa em texto público só com lastro no código.",
+  "pronto_quando": "Arquivo em demandas/entregas/D-20261221-lojas-2.md com: conta anual x 12 mensais (fonte linha a linha), grep do rascunho sem as 3 palavras vetadas, versão final do rascunho (até 350 caracteres, contados) e, para 22 e 23/12, a contagem de avaliações 1–3★ novas por loja lida de ultimas.json (0 também vale, com a hora da coleta). Id com 8 caracteres e total conferido por script.",
+  "prioridade": "P1",
+  "prazo": "2026-12-22T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-21T21:00:00-03:00",
+  "fio": "F-005",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T21:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou"
+    }
+  ]
+}

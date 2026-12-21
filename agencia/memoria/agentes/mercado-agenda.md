@@ -120,3 +120,9 @@
 ## Atualização 20/12/2026
 - D-20261203-mercado-3 entregue com lacunas (KyroTune e versões de 06 a 20/12 sem leitura). Reconferir com App Store aberta; se vier, fecho a contagem.
 - Prova de que errei: a reconferência mostrar versão com plano por modelo ou cadastro em 2 ou mais apps.
+
+## Atualização 21/12/2026 (rodada 1)
+- Iniciativa nova que escolhi: **"janeiro prepara, março assina"** (Corretores): gancho de calendário sem número como 2º teste, ao lado do "30 dias contra 7" (que espera o print do Léo). Demandas: D-20261221-mercado-1 (Cardone, 3 ganchos, P2 24/12), -2 (Sun Tzu, Abecip oficial + corte da Fenabrave, P3 28/12), -3 (Disney, IPVA SP antes de 11/01, P3 28/12).
+- Aceitei D-20261217-mercado-1 (gancho + parecer do Shelby). Fato: Sefaz-SP oficial, IPVA 2027 vence 11 a 22/01, 3% à vista em janeiro; sem regra de moto na página.
+- Prova de que errei: o lote de janeiro não passar do lote G sem garantia (mínimo 5,9 p.p. com 300 cliques), ou a Abecip oficial não mostrar o vale de janeiro.
+- Pendente: print da garantia (Léo), série diária do Turing, ponte de % (master-2), Abecip oficial, RJ oficial.

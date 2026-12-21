@@ -152,7 +152,7 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: levar a página ao Léo em um pacote só e conferir toda entrega no dia.
 
 ## 2026-12-10 · Ronda do Shelby
-- fiz/recebi: o bloco único da página (D-20261210-mkt-1) está em entregas/D-20261210-mkt-1.md e vai na resolução 032 do Bilhete de 11/12. Cancelei D-20261125-professor-1 (CBO extinta). Os "13% → 16–20%" e "~35%" seguem marcados como hipótese do Turing, sem linha de base.
+- fiz/recebi: o bloco único da página (D-20261210-mkt-1) está em entregas/D-20261210-mkt-1.md e vai na resolução 032 do Bilhete de 11/12. Cancelei D-20261125-professor-1 (CBO extinta). Os "13% → 16–20%" e "~35% [base 13%, nov; de 16% → 20% = ~20%]" seguem marcados como hipótese do Turing, sem linha de base.
 
 ## 2026-12-11 17:47 · Folha de sexta (feedback do Shelby)
 - salário: C$ 120.0 · bônus: +C$ 15 (3 lançamentos) · multas: C$ 0 (0)
@@ -227,3 +227,20 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - fiz: entreguei roteiro da compra de teste, chamado Kavoo, resposta no modelo de 08/12, causa por caso e trava pra 053; criei D-20261221-mkt-1 (Shelby, levar o sim/não ao Léo, 22/12 12h).
 - aprendi: (1) li o Gmail (só leitura): o caso de 14/12 pediu link OU estorno e mostrou "Primeiro acesso pendente" (conta existe, não parece erro de digitação); o rascunho com link está parado desde 15/12, com link google.com/url. O de 19/12 tem rascunho que contraria a regra de 08/12. (2) Antes de escrever texto de suporte, abrir os rascunhos existentes. (3) Causa dos 2 casos: sem dado sem o painel da Kavoo.
 - pendente: sim/não do Léo; resposta da Kavoo; resultado do teste (material aberto no celular).
+
+## 2026-12-21 (Conselho, rodada 1)
+- fiz: li ficha, estrutura, playbook, NUCLEO, memória, agenda, decisões, fios, quadro, plano da semana de 21/12, boletim, metas, coordenador. Escrevi agencia/conselho/rodadas/2026-12-21/mkt-r1.md; criei D-20261221-mkt-2 (Escobar, portão da compra de teste) e -mkt-3 (Bezos, resposta única "não recebi"); aceitei D-20261217-mkt-2 (3 dias depois da entrega: erro meu).
+- aprendi: (1) plano de 21/12: Corretores lucro/dia ~8% da meta, custo por venda ~60% do teto (UTMify); a D-20261221-master-3 (P1 22/12 18h) é minha. (2) Busca de política da Meta: sem fonte oficial nova pra infoproduto. (3) carnucci-dados fechado (11ª noite).
+- recebi: Escobar entregou o lote G (mkt-2) completo; nada de outros agentes além disso (não li os r1).
+- pendente: sim/não do Léo (compra de teste, 032, variante 30 dias); master-3 amanhã cedo; linha de base do Turing.
+
+## Minha ambição (atualizada em 21/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída (sem prova ainda). Item: Rolex Submariner. Esta semana: entrega certa de primeira, comprador sem acesso atendido e conferir tudo no dia da entrega, pra sair do "lapidar ou cortar" na Folha de 25/12.
+
+## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
+- Shelby (21/12): a conta "20% de checkout corta ~35% do custo por venda" está errada com a base de 16% (são ~20%; 35% era de 13% → 20%). NUCLEO corrigido. Demanda D-20261221-master-5 (P2, 22/12 20h). Antes de levar número ao Léo, refaça a conta com a base da mesma fonte e janela.
+
+## 2026-12-21 (Mesa: master-3, master-5, mercado-1)
+- fiz: entreguei D-20261221-master-3 (casos A/B, conferir envio na Kavoo, pacote 032 em passos de celular; item 4 "sem dado", página não aplicada), D-20261221-master-5 (conta: 16 → 20% = custo por venda ~20% menor; 35% era base 13%) e D-20261221-mercado-1 (3 ganchos de janeiro com arquivo e linha). Criei D-20261221-mkt-4 (Shelby, parecer de promessa dos ganchos, P3 28/12).
+- aprendi: (1) divisão refeita por escrito antes de qualquer % de ganho: base e meta da mesma fonte e janela. (2) Rascunhos de suporte existentes: o de 15/12 tem link google.com/url (trocar) e o de 20/12 contraria a regra de 08/12 (não enviar). (3) Linha de DESIGN-CORRETORES l.64 e corretores.md l.25 ainda dizem "vitalício": não usar em texto.
+- pendente: sim/não do Léo (compra de teste, 032); em 27/12 reabrir master-3 item 4 (número ou "sem dado"); Abecip oficial (mercado-2); parecer do Shelby (mkt-4).

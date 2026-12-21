@@ -1,25 +1,33 @@
 {
- "id": "D-20261221-master-3",
- "de": "master",
- "para": "infoprodutos",
- "copia": [
-  "dados"
- ],
- "titulo": "Prioridade 3: compradores sem acesso atendidos, causa do e-mail que não chega e pacote da página (032) pronto pra aplicar",
- "por_que": "2 compradores em 5 dias sem o e-mail de acesso (14/12 e 19/12): risco de reembolso no produto que paga o Protocolo. Página parada há mais de 2 semanas; clique → checkout ~16% (Meta, 08 a 14/12).",
- "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) os 2 casos com status (rascunho pronto, o que falta o Léo fazer), sem dado de cliente no repo; (2) passo pra conferir o envio de e-mail na Kavoo; (3) pacote da página em passos de celular, até 22/12; (4) em 27/12, clique → checkout e ticket em %, ou 'sem dado' com o que falta se a página não foi aplicada.",
- "prioridade": "P1",
- "prazo": "2026-12-22T18:00:00-03:00",
- "status": "aberta",
- "criada_em": "2026-12-21T09:00:00-03:00",
- "fio": "F-008",
- "entrega": null,
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-21T09:00:00-03:00",
-   "quem": "master",
-   "o_que": "criou (plano da semana de 21/12)"
-  }
- ]
+  "id": "D-20261221-master-3",
+  "de": "master",
+  "para": "infoprodutos",
+  "copia": [
+    "dados"
+  ],
+  "titulo": "Prioridade 3: compradores sem acesso atendidos, causa do e-mail que não chega e pacote da página (032) pronto pra aplicar",
+  "por_que": "2 compradores em 5 dias sem o e-mail de acesso (14/12 e 19/12): risco de reembolso no produto que paga o Protocolo. Página parada há mais de 2 semanas; clique → checkout ~16% (Meta, 08 a 14/12).",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) os 2 casos com status (rascunho pronto, o que falta o Léo fazer), sem dado de cliente no repo; (2) passo pra conferir o envio de e-mail na Kavoo; (3) pacote da página em passos de celular, até 22/12; (4) em 27/12, clique → checkout e ticket em %, ou 'sem dado' com o que falta se a página não foi aplicada.",
+  "prioridade": "P1",
+  "prazo": "2026-12-22T18:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-21T09:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-master-3.md",
+    "resumo": "Casos A e B com status e ordem de celular (rascunho de 15/12 com link trocar; rascunho de 20/12 não enviar), passo pra conferir envio na Kavoo e pacote 032 de 8 itens em passos de celular. Item 4 (27/12): sem dado hoje, página não aplicada; diz o que falta e a regra de leitura."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T09:00:00-03:00",
+      "quem": "master",
+      "o_que": "criou (plano da semana de 21/12)"
+    },
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "mkt",
+      "o_que": "entregou"
+    }
+  ]
 }

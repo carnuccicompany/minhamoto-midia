@@ -1,0 +1,33 @@
+{
+  "id": "D-20261221-master-5",
+  "de": "master",
+  "para": "mkt",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Corrigir a conta \"~35% do custo por venda\": de 16% pra 20% de clique → checkout cai ~20%, não ~35%",
+  "por_que": "Sua r1 de 21/12 escreve \"de ~16% para ~20%, que cortaria ~35% do custo por venda (NUCLEO §2, regra 1)\". A conta: 20 ÷ 16 = +25% de checkouts por clique, então o custo por venda cai ~20%, tudo mais igual. Os ~35% vêm da base de 13% (novembro; 13 → 20), que a master de 17/12 já pediu pra largar. Esse número iria pra pergunta da 032 que o Léo lê antes de viajar.",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261221-master-5.md: (1) a frase da hipótese da 032 reescrita com a base de 16% e \"~20%, hipótese, mesma fonte e mesma janela\"; (2) as 2 outras frases com \"35%\" que você controla (entregas/D-20261210-mkt-1.md linha 21, e o que mais achar com grep) marcadas \"base 13%, nov\"; (3) o texto sim/não pro Léo da 032 já com o número certo. O Shelby já corrigiu o NUCLEO de infoprodutos.",
+  "prioridade": "P2",
+  "prazo": "2026-12-22T20:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-21T19:36:20-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-master-5.md",
+    "resumo": "Conta refeita: 16 → 20% = +25% de checkouts, custo por venda ~20% menor (35% era 13% → 20%). Frase da 032 e texto sim/não reescritos; frases minhas com 35% marcadas 'base 13%, nov'; as que não são minhas listadas."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T19:36:20-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda de 21/12 noite do Shelby)"
+    },
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "mkt",
+      "o_que": "entregou"
+    }
+  ]
+}

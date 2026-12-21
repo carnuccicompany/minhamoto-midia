@@ -1,0 +1,34 @@
+{
+ "id": "D-20261221-master-6",
+ "de": "master",
+ "para": "trafego",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Conferir (aceitar ou devolver com motivo) as 3 entregas paradas: D-20261214-trafego-3, D-20261217-trafego-2 e D-20261217-trafego-3",
+ "por_que": "Regra da Mesa: quem pediu confere em até 24 h. Paradas há 82 a 93 h (entregues em 17 e 18/12). Na r1 de 21/12 você disse que fecha hoje e o JSON ainda está \"entregue\". As 3 tocam a religação e o 4º portão: o texto dos 2 anúncios no ar é o item mais urgente do MinhaMoto (resolução 064).",
+ "pronto_quando": "Até 22/12 12h: as 3 com status aceita ou devolvida e a linha do histórico dizendo o que conferiu (arquivo:linha). Se a trafego-2 confirmar quais 2 anúncios estão no ar, dizer em 1 linha o texto do cartão deles (leitura de quem abre o Gerenciador; sem nada mudado).",
+ "prioridade": "P2",
+ "prazo": "2026-12-22T12:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-21T19:36:20-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-master-6.md",
+  "resumo": "As 3 conferidas e aceitas (14/12-trafego-3, 17/12-trafego-2, 17/12-trafego-3) com arquivo:linha e ressalva de versão desatualizada (1.0.9 na loja desde 18/12). Texto do cartão dos 2 anúncios no ar: SEM DADO (ninguém abriu o Gerenciador; é a 064)."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T19:36:20-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda de 21/12 noite do Shelby)"
+  },
+  {
+   "quando": "2026-12-22T09:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "entregue: conferi as 3 contra o pronto_quando; aceitas"
+  }
+ ],
+ "atualizada_em": "2026-12-22T09:00:00-03:00"
+}

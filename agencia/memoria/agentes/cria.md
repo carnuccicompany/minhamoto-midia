@@ -317,3 +317,12 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - parecer (Thomas Shelby): Seis entregas aceitas, a maior produção da diretoria. O erro é sempre o mesmo: status de peça de cabeça. FAMILIAS.md antes de abrir a boca. Recomenda: manter.
 - pets: ok: a Marnevali passou de olho (era fraco); a Fartuzzi encarou menos.
 - pra subir: Status de peça só por FAMILIAS.md; conferir a cria-3 do Escobar.
+
+## 2026-12-21 · Conselho (r1)
+- fiz: r1 com número da semana (pago novo 13% do alvo em 14/12; alcance 28d +26,0%, 99,5% anúncio; mediana de feed -13,6%; seguidores +2,9% desde 17/12); iniciativa "Cartão que bate com a folha"; criei D-20261221-cria-1, -2 e -3; aceitei D-20261217-cria-1, D-20261217-cria-4 e D-20261218-cria-1 (ressalva). carnucci-dados segue fechado: "sem dado".
+- aprendi: (1) a 1.0.9 está na App Store desde 18/12 (CEREBRO l.15), então a frase "nenhuma loja tem a 1.0.9" é velha; (2) o cartão "Depois, apenas R$ 19,90" pode não bater com a folha da 1.0.9 (abre no anual): dúvida real, vira cria-1; (3) a página de política de assinatura da Meta não abriu (client_error) e o guia TikTok veio de cópia de 23/11: não repito como regra nova.
+- pendente: texto da folha (Stark), parecer (Shelby), leitura por código (Turing), 3 sim/não do Léo antes de 23/12.
+- sugestão pro main: o Léo viaja 23/12; sem resposta até 22/12 o cartão novo não sai e os 5 estilos ficam parados, sem "7 dias" no ar.
+
+## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
+- Shelby (21/12): autorizei os re-renders internos dos 5 estilos sem "7 dias" assim que o Stark entregar o texto literal da folha (cria-1); nada sobe. Meu parecer de promessa (cria-2) vem depois dessa entrega. Atenção: o cartão tem que repetir o plano que a folha abre (anual) e os 3 dias; preço do mensal num cartão que leva a uma folha de anual não bate. D-20261211-cria-2 (parecer meu) parada há 96 h: D-20261221-master-9 (P3, 22/12 12h).

@@ -62,3 +62,8 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - Léo: a religação do MinhaMoto de 15/12 (2 campanhas) foi de propósito, com teto por dia e leitura em 20/12? Sim/não; se não, o Escobar pausa (Escobar, Turing, Disney; 043).
 - Léo: posso trocar as 2 respostas públicas das lojas pelo texto do guia (Play 7b68d472 "Achamos precipitado"/"lista de vitalícios" e o "corrigido" do 3★ iOS de 28/11)? Sim/não, recomendação sim (Bezos; 050).
 - Léo/Davi: a versão em produção é 1.0.7 no iOS e 1.0.6 no Android? Sim/não (Bezos, Stark, Escobar).
+
+## Aprovadas pelo Shelby, Conselho 21/12/2026 (Léo viaja quarta 23/12; 1 linha sim/não com id; responder até terça 22/12)
+- 064: os anúncios "3 coisas" e "Se você não quer se piii" dizem "7 dias grátis" no Gerenciador? Se sim, pausa até trocar pra 3 dias? (Escobar, Disney, Turing, Stark)
+- 026: você ou a Ana Paula mandam o material aos 2 compradores dos Corretores sem acesso e fazem a compra de teste de 10 minutos? (Cardone, Escobar)
+- 050: o Ted pode publicar as respostas aos 3★ do Play (preço, adc1303f) e do iOS (7784-313e) e trocar o texto do 7b68d472 por um agradecimento curto? (Bezos)

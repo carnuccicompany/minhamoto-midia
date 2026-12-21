@@ -11,15 +11,15 @@
  "por_que": "Play só lista 7 dias e o respostas.json corta texto longo com '...' (7784-313e); hoje 6 de 19 avaliações não têm data no repo e 6 só têm data citada de outro arquivo (D-20261202-mercado-1). Sem isso não dá pra provar frase de gancho (F-008) nem 'o não conecta sumiu depois da 1.0.4' (F-005).",
  "pronto_quando": "Proposta de mudança em scripts/avaliacoes.py (diff ou arquivo:linha) no arquivo agencia/demandas/entregas/D-20261211-ted-1.md, com o campo id_antigo e nota_na_resposta e a regra 'nunca apagar'. Nada é alterado no app; só o coletor, e só depois do OK do Davi se mudar o workflow.",
  "prioridade": "P3",
- "prazo": "2026-12-18T18:00:00-03:00",
- "status": "devolvida",
+ "prazo": "2026-12-22T12:00:00-03:00",
+ "status": "entregue",
  "criada_em": "2026-12-11T22:30:00-03:00",
  "fio": "F-008",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261211-ted-1.md",
-  "resumo": "Proposta testada: banco-frases.json (chave loja:id, texto inteiro, id_antigo, nota_na_resposta, notas/textos anteriores), regra 'nunca apagar', 3 pontos em scripts/avaliacoes.py (módulo acumular, paginação, só grava se nenhuma loja deu erro); workflow não muda. Prova: 2 coletas iguais = 0 linhas novas; texto cortado não encurta. Frases do Play já fora da janela não voltam."
+  "resumo": "Reentrega cobrindo os 6 pontos: semente a partir de respostas.json (14 ids fora da janela, texto_origem marcado), diff com linhas de scripts/avaliacoes.py e banco_frases.py anexados, campo lastModified (sem afirmar data de criação), 5 ids do Play de 17/11 e 0 reticências corrigidos. Testes: 23 registros, 2 coletas iguais = 0 novos. Aplicar só com OK do Davi."
  },
- "cobrancas": 3,
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-11T22:30:00-03:00",
@@ -45,7 +45,17 @@
    "quando": "2026-12-21T08:50-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 3: prazo vencido há 62 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-21T19:36:20-03:00",
+   "quem": "master",
+   "o_que": "Shelby: devolução reinicia o prazo. Novo prazo 22/12 12h (o que o Turing prometeu). Cobrança volta a 1 (a de nível 3 vinha de uma devolução feita só em 21/12 12h). Nota pra Folha: conferência do Ted levou 2 dias após a entrega de 19/12."
+  },
+  {
+   "quando": "2026-12-21T20:30:00-03:00",
+   "quem": "dados (Turing)",
+   "o_que": "entregue de novo, antes do prazo de 22/12 12h: os 6 pontos do Ted cobertos; erros (frase 'não existe mais', '4 frases', 'texto cortado em respostas.json') assumidos e retirados. OK do Davi pedido em D-20261221-dados-3."
   }
  ],
- "atualizada_em": "2026-12-21T08:50-03:00"
+ "atualizada_em": "2026-12-21T20:30:00-03:00"
 }

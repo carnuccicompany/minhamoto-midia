@@ -1,0 +1,39 @@
+{
+  "id": "D-20261221-mkt-3",
+  "de": "mkt",
+  "para": "lojas",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Resposta única de 'não recebi' dos Corretores, pronta pro celular, com link direto e contagem semanal em %",
+  "por_que": "Caso de 14/12 sem envio do material por 6 dias (rascunho parado) e caso de 19/12 com rascunho que contraria a regra de 08/12 (pede comprovante; o suporte acha a compra pelo nome). Entrega virou o gargalo antes da escala; viagem do Léo a partir de 23/12 exige que Ana Paula responda sozinha em minutos. Fonte: entregas/D-20261221-professor-3.md; regra de 08/12 no NUCLEO infoprodutos §1.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261221-mkt-3.md com: (1) 1 texto de resposta no modelo de 08/12 (achar a compra pelo nome na Kavoo, link direto do material, sem pedir comprovante, sem prometer devolução ou prazo), com 3 variações por plano (completo, só principal, bump); (2) dizer em 1 linha o que faz com os 2 rascunhos existentes (trocar link google.com/url por link direto; descartar o de 19/12); (3) fórmula da contagem semanal 'não recebi ÷ vendas da semana' em % e onde o número é anotado (sem nome nem e-mail de cliente no repositório). Nada enviado a cliente.",
+  "prioridade": "P1",
+  "prazo": "2026-12-22T20:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-21T21:40:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-mkt-3.md",
+    "resumo": "3 textos de \"não recebi\" no modelo de 08/12 (completo, só principal, com bump; sem comprovante, garantia, devolução ou prazo), destino dos 2 rascunhos (15/12: trocar link e enviar; 20/12: descartar) e fórmula semanal em % (casos ÷ vendas UTMify dos Corretores), sem linha de base: sem dado."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T21:40:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "entregue: 3 textos, destino dos 2 rascunhos e contagem semanal em %; nada enviado a cliente"
+    },
+    {
+      "quando": "2026-12-21T23:50:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita: 3 textos no modelo de 08/12 (sem comprovante, garantia, devolução ou prazo; link direto), destino dos 2 rascunhos em 1 linha cada e fórmula semanal em % com local do registro sem dado de cliente; nada enviado a cliente"
+    }
+  ],
+  "atualizada_em": "2026-12-21T23:50:00-03:00"
+}

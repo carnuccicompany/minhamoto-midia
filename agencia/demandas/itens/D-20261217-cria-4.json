@@ -12,7 +12,7 @@
  "pronto_quando": "Em agencia/demandas/entregas/: (1) conferir nos 5 mp4 aprovados, quadro do CTA, se o cartão está (o Escobar ou o Léo abre; eu li só o código); (2) para cada estilo, 'tem cartão' ou 'não tem' e quem dispara o re-render; (3) a regra do dia da loja: pausar o anúncio ou subir o novo, escolha do Léo. Nada gerado, nada sobe.",
  "prioridade": "P2",
  "prazo": "2026-12-20T20:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-17T22:30:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -30,7 +30,12 @@
    "quando": "2026-12-18T10:10:00-03:00",
    "quem": "trafego",
    "o_que": "aceitei e entreguei (r3 18/12): conferência feita por mim nos quadros dos últimos 6 s dos 5 mp4; nada gerado nem subiu; sem dado: ordem das lojas e se 'Depois, apenas R$ 19,90' segue verdadeira na 1.0.9"
+  },
+  {
+   "quando": "2026-12-21T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "aceita (r1 21/12): conferência dos 5 mp4 e do mm.py:392-397 bate com meu código; regra do dia da loja segue na resolução 061 (Léo). Dúvida do preço do cartão virou D-20261221-cria-1."
   }
  ],
- "atualizada_em": "2026-12-18T10:10:00-03:00"
+ "atualizada_em": "2026-12-21T22:30:00-03:00"
 }

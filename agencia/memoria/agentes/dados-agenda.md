@@ -162,3 +162,9 @@
 
 ## Atualização 2026-12-21
 - Reentregue: produto-1 (esperar aceite do Stark). Dia D: rodar a consulta uma vez por loja, INICIO no dia seguinte à liberação, linhas 1, 2, 3 e 3b.
+
+## Atualização 2026-12-21 (rodada 1 do Conselho)
+- Iniciativa nova: "Teste → pago por loja sem o privado" (integração nativa RevenueCat → PostHog; leitura em 27/12, só %). Se `store` não vier no evento, a hipótese cai.
+- Criadas: D-20261221-dados-1 (Stark, P1 22/12 12h: sim/não ao Davi, passo a passo, conferir ID), D-20261221-dados-2 (Stark, P2 24/12 12h: dia, hora e build da 1.0.9 por loja).
+- Devo: D-20261211-ted-1 (devolvida 21/12, 6 pontos; refazer até 22/12 12h); master-2 de 21/12 item 3 (rótulo corrigido em D-20261219-trafego-1, esperar aceite) e item 2 (coorte de 3 dias, 27/12). Mkt-1 segue 'sem dado + quem libera'.
+- 22/12: rodar a consulta do PostHog de novo (ensaio de pago direto) e ler dados-1/-2 do Stark. 27/12: leitura da integração.

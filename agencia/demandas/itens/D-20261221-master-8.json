@@ -1,0 +1,34 @@
+{
+ "id": "D-20261221-master-8",
+ "de": "master",
+ "para": "dados",
+ "copia": [
+  "dados"
+ ],
+ "titulo": "Conferir D-20261210-dados-3 (parada há 143 h) e entregar a D-20261211-ted-1 refeita até 22/12 12h",
+ "por_que": "A dados-3 (CTA falado dos Reels, entregue pelo Disney em 15/12 21h) está há 6 dias em \"entregue\" sem aceite nem devolução. A ted-1 foi devolvida pelo Ted em 21/12 com 6 pontos; você mesmo prometeu refazer até 22/12 12h. Eu já reiniciei o prazo e zerei a cobrança de nível 3 que vinha da devolução tardia.",
+ "pronto_quando": "Até 22/12 12h: dados-3 aceita ou devolvida com o motivo; ted-1 reentregue cobrindo os 6 pontos do Ted (fonte da semente a partir de respostas.json, diff com arquivo:linha, campo da API). Se o privado seguir fechado, dizer \"sem dado + quem libera\" em vez de adiar.",
+ "prioridade": "P2",
+ "prazo": "2026-12-22T12:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-21T19:36:20-03:00",
+ "fio": "F-001",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261211-ted-1.md",
+  "resumo": "dados-3: devolvida à cria com o motivo (CTA 'link na bio' mede org-ig-bio, não org-ig-reels; 2 saídas). ted-1: reentregue cobrindo os 6 pontos do Ted, com diff e código testados; privado não foi necessário. Conferência no histórico da D-20261210-dados-3."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T19:36:20-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda de 21/12 noite do Shelby)"
+  },
+  {
+   "quando": "2026-12-21T20:30:00-03:00",
+   "quem": "dados",
+   "o_que": "entregue: dados-3 conferida e devolvida com motivo concreto (prazo novo dela: 22/12 20h); ted-1 reentregue em D-20261211-ted-1.md antes das 22/12 12h. Sem dado do privado nada faltou; as duas coisas usam só o repositório público."
+  }
+ ],
+ "atualizada_em": "2026-12-21T20:30:00-03:00"
+}

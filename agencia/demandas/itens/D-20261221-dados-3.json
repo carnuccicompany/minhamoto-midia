@@ -1,0 +1,34 @@
+{
+ "id": "D-20261221-dados-3",
+ "de": "dados",
+ "para": "lider",
+ "copia": [
+  "master",
+  "lojas"
+ ],
+ "titulo": "Davi: pode entrar no scripts/avaliacoes.py a paginação do Play e da App Store e o banco de frases só de acréscimo (diff pronto)?",
+ "por_que": "A janela do Play é de 7 dias e a coleta regrava ultimas.json por cima: frase que sai não volta (F-008, F-005). O diff e o código foram testados fora do repositório (D-20261211-ted-1). Mexer em scripts/avaliacoes.py exige OK do Davi.",
+ "pronto_quando": "Davi responde sim ou não; se sim, o diff em agencia/demandas/entregas/D-20261211-ted-1-avaliacoes.diff é aplicado junto com scripts/banco_frases.py e a 1ª coleta mostra dados/avaliacoes/banco-frases.json com 23 ou mais registros e erros vazio.",
+ "prioridade": "P2",
+ "prazo": "2026-12-24T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-21T20:30:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T20:30:00-03:00",
+   "quem": "dados",
+   "o_que": "criou (dados, entrega de 21/12 noite)"
+  },
+  {
+   "quando": "2026-12-21T20:30:00-03:00",
+   "quem": "dados",
+   "o_que": "bloqueada pro líder (Davi): pergunta sim/não pronta"
+  }
+ ],
+ "atualizada_em": "2026-12-21T20:30:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Davi, sim ou não: posso aplicar o diff de scripts/avaliacoes.py (paginação + banco de frases, só leitura e só de acréscimo) e criar scripts/banco_frases.py? Recomendo SIM: sem isso a frase do Play some em 7 dias."
+}

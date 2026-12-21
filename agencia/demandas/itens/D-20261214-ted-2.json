@@ -11,7 +11,7 @@
  "por_que": "Dois 3★ do iOS (28/11 e 08/12) relatam 'carregando sem parar'. A resposta pública hoje só pode pedir versão e aparelho: o prazo de 25 s (src/integrations/supabase/client.ts:33-60 na fix/codigo-amigo) é hipótese, e o D-20261210-lojas-1 deixou em aberto se tira o app do carregamento (src/lib/sessao.ts:41-49 sem prazo próprio). Sem isso não dá para trocar a resposta por uma frase verdadeira de correção.",
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-ted-2.md com: (a) o que acontece na tela quando a chamada é cancelada aos 25 s, com arquivo:linha; (b) se o getSession fica coberto; (c) uma frase de resposta pública que o código sustente, ou 'sem lastro'. Sem executar o app, dizer isso; nada é alterado.",
  "prioridade": "P2",
- "prazo": "2026-12-17T18:00:00-03:00",
+ "prazo": "2026-12-23T12:00:00-03:00",
  "status": "devolvida",
  "criada_em": "2026-12-14T21:00:00-03:00",
  "fio": "F-005",
@@ -19,7 +19,7 @@
   "arquivo": "agencia/demandas/entregas/D-20261214-ted-2.md",
   "resumo": "Aos 25 s a chamada vira falha comum (client.ts:33-60); getSession coberto por sessao-local.ts (2,5 s) só da 1.0.8; frase de \"corrigido\": sem lastro."
  },
- "cobrancas": 3,
+ "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-14T21:00:00-03:00",
@@ -45,6 +45,11 @@
    "quando": "2026-12-21T08:50-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 3: prazo vencido há 86 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-21T19:36:20-03:00",
+   "quem": "master",
+   "o_que": "Shelby: o Stark entregou em 17/12 10h, dentro do prazo; o Ted devolveu em 21/12 12h (4 dias depois, acima das 48 h da regra). Cobrança zerada, novo prazo 23/12 12h pra refazer com a 1.0.7 (d736d65b) e a tela/estado do corte aos 25 s. Stark: não consta nas suas rodadas de 21/12; entra na memória. Nota pra Folha: conferência tardia do Ted."
   }
  ],
  "atualizada_em": "2026-12-21T08:50-03:00"

@@ -1,0 +1,27 @@
+{
+ "id": "D-20261221-cria-2",
+ "de": "cria",
+ "para": "master",
+ "copia": [
+  "trafego",
+  "produto",
+  "cria"
+ ],
+ "titulo": "Parecer de promessa do cartão novo dos 5 estilos + levar ao Léo, na notificação da manhã de 22/12, 1 sim/não: re-render dos 5 sem '7 dias' com o texto que bate com a folha",
+ "por_que": "O Léo viaja a partir de 23/12 (CEREBRO, pontas soltas de 20/12) e prazo novo não vai pra peça sem o OK dele (NUCLEO criativos §1). A 1.0.9 está na App Store desde 18/12 (CEREBRO l.15) e os 5 estilos aprovados desenham '7 dias grátis' em mm.py:395 (D-20261217-cria-4): se algum entrar no ar, vira promessa falsa. A resolução 2026-12-061 (troca dos 5 anúncios no dia da loja) segue sem resposta; a pergunta velha era sobre o dia da loja, esta é sobre o texto do cartão.",
+ "pronto_quando": "(1) Parecer do Shelby em agencia/demandas/entregas/D-20261221-cria-2.md sobre as 2 opções de cartão que escrevo depois do texto do Stark (cria-1): A = '3 dias grátis · Depois, <preço que a folha mostra>' e B = sem prazo e sem preço no asset ('Experimente o MinhaMoto Pro'); veredito por opção em 1 linha, sem alterar o que o Léo já travou ('por mês' e 'vitalício' nunca); (2) a linha sim/não com este id registrada como enviada ao Léo na notificação de 22/12 e, às 12h, o histórico com a resposta ou 'sem resposta'. Só texto, nada renderizado nem no ar.",
+ "prioridade": "P1",
+ "prazo": "2026-12-22T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T22:30:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (Conselho r1 21/12)"
+  }
+ ]
+}

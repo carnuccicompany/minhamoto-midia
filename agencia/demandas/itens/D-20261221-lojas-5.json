@@ -1,0 +1,27 @@
+{
+  "id": "D-20261221-lojas-5",
+  "de": "lojas",
+  "para": "lojas:respostas-as-avaliacoes",
+  "copia": [
+    "lojas",
+    "produto"
+  ],
+  "titulo": "Na coleta diária, marcar toda avaliação nova com 'cobr', 'assin', 'teste', 'dias' ou 'trial' e mandar a linha com versão ao Stark no mesmo dia",
+  "por_que": "A 1.0.9 cobra ao tocar 'Assinar' e só 'Assinar' abre teste; ~55% cancelam a folha da loja. Desde 18/12 as 2 avaliações novas não citam cobrança (n=2), então o 1º sinal de confusão tem que chegar ao Stark sem esperar o relatório semanal. Fonte: entregas/D-20261221-produto-2.md.",
+  "pronto_quando": "Em demandas/entregas/D-20261221-lojas-5.md: a regra de marcação (palavras e como se checa por script em ultimas.json), o formato da linha pro Stark (loja, nota, data, versão, trecho curto sem nome) e o resultado das coletas de 22 e 23/12 (0 também vale, com a hora da coleta). Nada publicado.",
+  "prioridade": "P2",
+  "prazo": "2026-12-24T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-21T23:30:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou"
+    }
+  ],
+  "atualizada_em": "2026-12-21T23:30:00-03:00"
+}

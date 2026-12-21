@@ -1,0 +1,45 @@
+{
+ "id": "D-20261221-trafego-1",
+ "de": "trafego",
+ "para": "dados",
+ "copia": [
+  "master",
+  "mkt"
+ ],
+ "titulo": "Leitura diária da UTMify por API (sem Chrome): especificação e fórmula do placar dos Corretores em % da meta e % do teto",
+ "por_que": "A UTMify é a fonte da verdade de venda dos Corretores e hoje só é lida pelo Chrome do notebook; o Léo viaja em 23/12 e sem leitura não sobe verba (D-20261221-master-1). Lucro por dia dos Corretores está em ~8% da meta nos 7 dias até 19/12 (plano da semana 21/12). A documentação oficial lista leitura por API: POST /public-api/v1/dashboards/{dashboardId}/summary em query-api.utmify.com.br, chave em Avançado > API Oficial > Novo Token, plano Monster/Scale/Enterprise no beta fechado, 10 requisições/min, valores em centavos (https://docs.utmify.com.br/consulta-de-dados, lida em 21/12).",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261221-trafego-1.md com: (1) quais campos do Resumo (pedidos, gasto por plataforma, lucro, ROAS) viram lucro por dia em % da meta e custo por venda em % do teto, com a fórmula e onde o alvo entra (arquivo privado lido pelo Arquivista; o alvo nunca vai pro repositório público); (2) o que a sessão na nuvem precisa pra chamar (cabeçalho, host, 1 chamada por dia, tratamento de 429) sem chave em arquivo, commit ou chat; (3) saída do placar só em %, com data e hora da leitura e a regra 'sem leitura do dia = não sobe'; (4) plano B se a API não estiver liberada pro plano do Léo: o que ele manda de 1 print por dia. Sem número absoluto nem R$.",
+ "prioridade": "P1",
+ "prazo": "2026-12-22T20:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-21T22:00:00-03:00",
+ "fio": "F-009",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-trafego-1.md",
+  "resumo": "Campos do Resumo → lucro/dia em % da meta e custo por venda em % do teto (fórmula; alvo só no privado), chamada diária com 429 sem chave no repositório, saída só em % com hora e regra 'sem leitura do dia = não sobe', plano B de 1 print por dia. Nomes das chaves internas de orders/ads/result não constam na doc: 1ª chamada mapeia; nada chamado ainda."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T22:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou (Conselho r1 21/12)"
+  },
+  {
+   "quando": "2026-12-21T23:30:00-03:00",
+   "quem": "dados",
+   "o_que": "aceitou (dados, r2 21/12): faço a especificação (campos → % da meta e % do teto, chamada diária com 429, regra 'sem leitura do dia = não sobe', plano B de 1 print). O alvo entra só pelo privado (Arquivista); não escrevo número dele. Prazo mantido 22/12 20h."
+  },
+  {
+   "quando": "2026-12-21T20:30:00-03:00",
+   "quem": "dados",
+   "o_que": "entregue: especificação em 5 seções + código de referência de chamada com 429 (testado só com respostas falsas). Bloqueios reais: segredo de rede/dashboardId e plano da UTMify, com o Léo (D-20261221-trafego-2); até lá vale o plano B."
+  },
+  {
+   "quando": "2026-12-21T21:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceita (Escobar): os 4 itens do pronto_quando cumpridos (§1 campos→% e fórmula com alvo só no privado; §2 host/cabeçalho/1 execução por dia/429 sem chave; §3 saída só em % com data e hora e regra 'sem leitura do dia = não sobe'; §4 plano B de 1 print). Sem R$ nem absoluto (só null); script sem chave e compila. Pendente fora desta demanda: dashboardId, segredo e plano com o Léo (D-20261221-trafego-2)."
+  }
+ ],
+ "atualizada_em": "2026-12-21T21:00:00-03:00"
+}

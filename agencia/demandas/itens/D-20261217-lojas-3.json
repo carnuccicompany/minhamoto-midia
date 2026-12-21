@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-lojas-3.md com a regra proposta (campo quem/quando/OK no respostas.json para resposta feita fora do robô) e a pergunta sim/não pro Léo; nada publicado.",
   "prioridade": "P3",
   "prazo": "2026-12-24T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-17T22:00:00-03:00",
   "fio": "F-005",
   "entrega": {
@@ -28,8 +28,13 @@
       "quando": "2026-12-20T12:00:00-03:00",
       "quem": "master",
       "o_que": "entregue: proposta de registro e pergunta sim/não ao Léo"
+    },
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceita (conferida ~32 h depois, fora das 24 h): regra de 4 campos e pergunta sim/não conferidas; hoje há 22 registros e 4 rascunhos (o 3★ do Play entrou depois de 20/12); pergunta ao Léo segue pendente"
     }
   ],
   "pergunta": "Toda resposta de loja feita fora do robô (Console) passa a ser registrada em respostas.json com quem, quando e OK, e o robô abre o registro sozinho quando vê uma resposta que não publicou? Recomendação: SIM.",
-  "atualizada_em": "2026-12-20T12:00:00-03:00"
+  "atualizada_em": "2026-12-21T23:30:00-03:00"
 }

@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261217-produto-1.md com: (1) por evento (arquivo:linha na ponta lida, com commit): o que registra clique em Assinar, clique em 3 dias grátis, compra_resultado por modo, aviso ligado; (2) o que falta pra calcular em % 'pago direto' e 'teste→pago' por plataforma; (3) a P-004 v2 marcada como superada pela 1.0.9; (4) 1 sim/não pro Davi com a recomendação. Só leitura do repo do app; sem R$ nem absoluto.",
   "prioridade": "P2",
   "prazo": "2026-12-20T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-17T10:30:00-03:00",
   "fio": "F-010",
   "entrega": {
@@ -33,9 +33,14 @@
       "quando": "2026-12-19T10:00:00-03:00",
       "quem": "produto",
       "o_que": "entregue: mapa de medição da 1.0.9 + P-004 v2 marcada superada + 1 sim/não pro Davi (aviso_ligado); criada D-20261219-produto-1 (dados)"
+    },
+    {
+      "quando": "2026-12-22T01:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceitou (quem pediu = quem fez): mapa confere com o código de hoje; 2 pontos envelheceram (1.0.9 já na loja; teste→pago muda se a integração for ligada); pergunta aviso_ligado segue aberta"
     }
   ],
-  "atualizada_em": "2026-12-19T10:00:00-03:00",
+  "atualizada_em": "2026-12-22T01:00:00-03:00",
   "pergunta": {
     "para": "davi",
     "texto": "Posso pedir ao Code só o campo aviso_ligado (true/false) em compra_iniciada e compra_resultado antes do envio da 1.0.9? Recomendação: SIM (entra na 1.0.10 se atrasar o TestFlight).",

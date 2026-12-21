@@ -10,7 +10,7 @@
  "pronto_quando": "Parecer curto em agencia/demandas/entregas/ dizendo, por opção A e B, se passa (promessa, regra da Meta e das lojas, sem 'por mês' e sem preço no asset) e o que trocar se não passar",
  "prioridade": "P2",
  "prazo": "2026-12-20T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-17T10:00:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -28,7 +28,12 @@
    "quando": "2026-12-17T19:50:00-03:00",
    "quem": "master",
    "o_que": "entregue 3 dias antes do prazo: parecer dos 2 fechos"
+  },
+  {
+   "quando": "2026-12-21T22:30:00-03:00",
+   "quem": "cria",
+   "o_que": "aceita (r1 21/12): parecer lido; fecho A passa e B passa com 1 troca; nenhum cita dias, sobrevivem à 1.0.9."
   }
  ],
- "atualizada_em": "2026-12-17T19:50:00-03:00"
+ "atualizada_em": "2026-12-21T22:30:00-03:00"
 }

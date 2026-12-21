@@ -1,0 +1,26 @@
+{
+ "id": "D-20261221-master-13",
+ "de": "master",
+ "para": "mercado",
+ "copia": [
+  "trafego",
+  "dados"
+ ],
+ "titulo": "Calendário 24/12 a 02/01: o que muda no CPM, na conversão e na venda dos Corretores e do app (com fonte), pra regra de verba do Escobar",
+ "por_que": "A escala de +20% por dia (053, se o Léo disser sim) cai exatamente em Natal e Réveillon, com o Léo longe. Sem uma leitura do calendário a regra de verba pode confundir queda de feriado com anúncio ruim e cortar ou subir na hora errada. O Protocolo é lucro por dia.",
+ "pronto_quando": "Em agencia/demandas/entregas/D-20261221-master-13.md, até 23/12 12h: (1) o que a fonte oficial ou o histórico da casa diz de CPM e conversão em 24/12, 25/12, 31/12 e 01/01 no Brasil (Meta, Fenabrave ou o que achar, com link e data; sem fonte, \"sem dado\"); (2) 1 regra em % pro Escobar: não cortar nem subir por queda de 1 dia nesses 4 dias; (3) o que muda pro app (instalações, teste → pago) em % se houver dado. Sem R$ nem número absoluto.",
+ "prioridade": "P2",
+ "prazo": "2026-12-23T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T19:36:20-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T19:36:20-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda de 21/12 noite do Shelby)"
+  }
+ ]
+}

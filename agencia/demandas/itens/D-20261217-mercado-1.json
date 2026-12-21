@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261217-mercado-1.md com 1 gancho de até 10 palavras e 1 legenda curta, cada um com a frase da página dos Corretores (arquivo e linha) que prova os 30 dias; sem comparar o concorrente pelo nome; sem preço em R$; marcado 'indício, não prova de venda'; pedido de parecer ao Shelby (promessa/CDC) anexado. Nada vai pro ar sem o OK do Léo.",
   "prioridade": "P2",
   "prazo": "2026-12-20T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-17T21:00:00-03:00",
   "fio": "F-009",
   "entrega": {
@@ -28,6 +28,11 @@
       "quando": "2026-12-19T12:00:00-03:00",
       "quem": "mkt",
       "o_que": "entregue: gancho + legenda + frame, provas com arquivo e linha, parecer pedido ao Shelby (D-20261219-mkt-1). Greco confere em 24 h"
+    },
+    {
+      "quando": "2026-12-21T21:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita: conferi gancho, legenda e parecer do Shelby (D-20261219-mkt-1) contra o arquivo; citacoes com arquivo e linha, sem concorrente, sem R$, sem 'reembolso'. A variante so sobe com o print datado da pagina e do checkout com 'Garantia de 30 dias' (trava do Shelby); a legenda usa o nome com 'Completo'. A leitura espera esse print e a regra de vitoria (D-20261217-mercado-4)."
     }
   ]
 }

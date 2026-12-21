@@ -9,7 +9,7 @@ Thomas Shelby · escrito na segunda, 21/12. Só % e status (repositório públic
 
 ## Gargalo
 - **Lucro diário:** volume com lucro nos Corretores. O custo está dentro do teto e a verba quase não subiu; a página (032) segue parada, então ticket e conversão também.
-- **Funil do MinhaMoto:** de **abriu o app → começou o teste (~8%)**, e dentro dele a folha de pagamento da loja: ~55% cancela depois de tocar em começar (PostHog, leitura de 17/12, builds anteriores à 1.0.9). Na 1.0.9 o paywall abre no anual e, no Android em 18 e 19/12, só ~9% de quem iniciou no anual confirmou (NOTAS de 20/12, amostra 30 a 99, pista). Entrada de teste também é baixa, mas subir verba do app agora não cabe no caixa.
+- **Funil do MinhaMoto:** de **abriu o app → começou o teste (~8%)**, e dentro dele a folha de pagamento da loja: ~55% cancela depois de tocar em começar (PostHog, leitura de 17/12, builds anteriores à 1.0.9). Na 1.0.9 o paywall abre no anual e, no Android em 18 e 19/12, ~~só ~9%~~ ~17% de quem iniciou no anual confirmou, contra ~31% do mensal de 7 dias (aula do Produto de 21/12, parcial, amostra 30 a 99, pista; o ~9% de 20/12 eram 2 dias, corrigido pelo Shelby na ronda de 21/12 noite). Entrada de teste também é baixa, mas subir verba do app agora não cabe no caixa.
 
 ## As 3 prioridades
 | # | Prioridade | Dono | Número esperado | Prazo |
@@ -33,7 +33,7 @@ Thomas Shelby · escrito na segunda, 21/12. Só % e status (repositório públic
 - Google Play: conferir no Console que o aviso de remoção de 24/12 sumiu (016).
 - Gerenciador: os 2 anúncios do app falam "7 dias grátis"? Se falam, trocar ou pausar.
 - UTMify: renovação estimada em 23/12 (conferir cartão).
-- Contas: um perfil ligado à empresa teve pedido de recuperação em 21/12 (detalhe na caixa); conferir logins e ligar 2 etapas.
+- Contas: lista de 15 minutos de segurança antes de viajar (resolução 065; detalhe só no privado).
 
 ## Ronda (resolvido sem os sócios)
 - `metas.json`: semana de 14/12 fechada em 13% e a de 21/12 aberta.

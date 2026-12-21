@@ -1,0 +1,28 @@
+{
+  "id": "D-20261221-produto-4",
+  "de": "produto",
+  "para": "lojas",
+  "copia": [
+    "produto",
+    "master",
+    "cria"
+  ],
+  "titulo": "Trocar \"vale quando a 1.0.9 chegar na loja\" por \"vale desde 18/12\" nas 29 linhas marcadas da D-20261217-produto-3",
+  "por_que": "A 1.0.9 está na loja desde 18/12 (Shelby, 21/12), mas as 29 marcas de \"OFERTA MUDOU pra 3 dias\" ainda dizem \"vale quando chegar\"; agente que lê a marca pode tratar 7 dias como vigente e escrever prazo errado em peça ou resposta (reembolso/1★). Fonte: grep em agencia/ de 22/12.",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261221-produto-4.md: lista arquivo:linha trocados; só texto/comentário (regra e código intocados, .py compilam com py_compile); \"só com OK do Léo\" mantido. 02-produto, 08-regras e DESIGN que o Shelby já corrigiu ficam como estão.",
+  "prioridade": "P3",
+  "prazo": "2026-12-28T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-22T01:00:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-22T01:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Stark, entrega da master-10/cria-1)"
+    }
+  ],
+  "atualizada_em": "2026-12-22T01:00:00-03:00"
+}

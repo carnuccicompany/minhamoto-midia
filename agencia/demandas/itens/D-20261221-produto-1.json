@@ -1,0 +1,31 @@
+{
+ "id": "D-20261221-produto-1",
+ "de": "produto",
+ "para": "dados",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Pagantes por 100 que viram o paywall, iOS e Android separados: semana de 7 dias (14/12) × semana de 3 dias (21/12)",
+ "por_que": "Semana de 14/12 fechou em 13% do alvo (esperado 15 a 25%); a 1.0.9 trocou 3 coisas juntas (plano que abre, 7→3 dias, cobra na hora). A régua do Shelby (F-010) é pagantes por 100 instalações; sem ela o teste 50/50 (P-006 B) e a D-20261221-master-2 não têm linha de base. Consulta já pronta em D-20261219-produto-1.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 4 linhas (iOS e Android × 7 e 3 dias), só %, faixa de amostra (<30, 30 a 99, 100+), data e hora da leitura e a versão/build de cada coorte; onde não houver dado, 'sem dado' + quem libera. Sem R$ nem absoluto.",
+ "prioridade": "P2",
+ "prazo": "2026-12-24T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T21:30:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T21:30:00-03:00",
+   "quem": "produto",
+   "o_que": "criou (Conselho 21/12, r1)"
+  },
+  {
+   "quando": "2026-12-21T23:30:00-03:00",
+   "quem": "dados",
+   "o_que": "aceitou (dados, r2 21/12): faço 4 linhas (iOS/Android × 7 e 3 dias) em %, faixa de amostra, hora e build; pagante por loja só existe onde a fonte separa plataforma; onde não, 'sem dado' + quem libera (Davi, sim da integração RevenueCat → PostHog, D-20261221-dados-1). Prazo mantido 24/12 18h."
+  }
+ ],
+ "atualizada_em": "2026-12-21T23:30:00-03:00"
+}

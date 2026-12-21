@@ -1,0 +1,25 @@
+{
+  "id": "D-20261221-mkt-4",
+  "de": "mkt",
+  "para": "master",
+  "copia": [
+    "mercado"
+  ],
+  "titulo": "Parecer de promessa sobre os 3 ganchos de janeiro dos Corretores (J1, J2, J3)",
+  "por_que": "Os ganchos 'janeiro prepara, março assina' (D-20261221-mercado-1) citam 'março' e 'pode custar comissão'; antes de qualquer roteiro, o Shelby confere CDC arts. 30/35/37 e a regra da Meta pra infoproduto. Segundo teste sem verba nova ao lado do '30 dias contra 7'; Corretores com lucro por dia ~8% da meta (Shelby, 21/12).",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261221-mkt-4.md: um veredito (libera, libera com ajuste ou veta) por gancho, com a palavra ou frase a mudar quando houver, citando arquivo e linha.",
+  "prioridade": "P3",
+  "prazo": "2026-12-28T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-21T23:30:00-03:00",
+  "fio": "F-009",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T23:30:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    }
+  ]
+}

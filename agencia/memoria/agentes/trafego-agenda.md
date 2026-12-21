@@ -178,3 +178,10 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Entregue (aguarda aceite): D-20261217-cria-2 (r4). Bloqueada (lider): D-20261218-produto-1 (print do Davi).
 - Aposta: Android chega com valor no AppsFlyer, mas o elo do ID depende da versão em produção (hipótese, sem prova).
 - Próximos: print do Davi; D-20261217-master-4 (22/12 20h); 08/01/2027 fatura de janeiro.
+
+## 2026-12-21 · Conselho r1
+- Meta pessoal: custo por venda dos Corretores até 70% do teto e lucro/dia de ~8% para 13% da meta em 7 dias até 27/12; leitura da venda sem notebook funcionando em 23/12. 1º número de campanha do MinhaMoto segue sem data: privado fechado (recusou 3 vias de novo em 21/12).
+- Aposta: "Venda lida sem notebook": API oficial da UTMify (query-api.utmify.com.br, POST /public-api/v1/dashboards/{id}/summary, doc de 21/12) com token como segredo de rede do ambiente Default. Hipótese, depende de plano elegível (beta fechado). Plano B: 1 print por dia.
+- Criadas: D-20261221-trafego-1 (Turing, P1, 22/12 20h) e -2 (Shelby, P1, 22/12 12h, sim/não do token).
+- Devo: D-20261221-master-1 (22/12 12h); aceite de D-20261217-trafego-2, D-20261214-trafego-3, D-20261217-trafego-3 (entregues desde 17 e 18/12, passei das 24 h).
+- Perguntas pro Léo: token UTMify; 053 (AP-1 e LC8 +20%); anúncios do app com "7 dias grátis" (pausa se sim).

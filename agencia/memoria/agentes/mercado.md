@@ -183,3 +183,11 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - **Próximo degrau:** seguir Diretor e recuperar o placar (último do setor, tomada de cadeira nas mãos do Léo e do Davi).
 - **Conquista:** zero erro de fonte até a Folha de 25/12 e um fato de concorrente com link aberto por semana.
 - **Item:** Johnnie Walker Blue Label (saldo cobre).
+
+## 2026-12-21 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-21/mercado-r1.md; criei D-20261221-mercado-1 (Cardone, ganchos de janeiro), -2 (Sun Tzu, Abecip e Fenabrave) e -3 (Disney, IPVA SP); aceitei D-20261217-mercado-1; atualizei a agenda.
+- aprendi: Sefaz-SP oficial (09/11, decreto 70.960): IPVA 2027 vence de 11 a 22/01, 3% à vista em janeiro, página sem regra de moto. Fenabrave oficial abre mas sem data de corte (só a ordem do top 4 vale). car.blog.br dia 15: CG 160 +6,0%, Biz +21,0%, NXR160 +34,3% sobre novembro inteiro, Mottu -4,8%. Cópias das páginas do Play (MotorManage 09/10, Drivvo 25/10) são velhas: não valem como leitura de dezembro. Semana de 14 a 20/12: 12,0% (resumo-pct) contra 13% do Shelby.
+- pendente: print da garantia de 30 dias (Léo), série diária (Turing), Abecip oficial, RJ oficial, ponte de % toda noite.
+
+## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
+- Shelby (21/12): Sun Tzu está à frente com prova (4 de 4) e você reconheceu na r1; a 062 segue com os sócios. Demandas D-20261221-master-11 (aceitar a radar-1, 128 h, no nome do Sun Tzu) e -13 (calendário de 24/12 a 02/01, P2 23/12 12h). A iniciativa de janeiro sobe só depois da 032 e se a Abecip oficial confirmar.

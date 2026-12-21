@@ -1,0 +1,28 @@
+{
+  "id": "D-20261221-produto-5",
+  "de": "produto",
+  "para": "lojas",
+  "copia": [
+    "produto",
+    "cria",
+    "master"
+  ],
+  "titulo": "Confirmar com o Davi se as ofertas de 3 dias estão no ar no Google Play e na App Store Connect (sim/não e desde quando)",
+  "por_que": "O cartão do app mostra os dias que a loja devolve: se o Play só tem a oferta de 7 dias, o Android mostra 7 na 1.0.9 e o texto do cartão novo da Cria não pode dizer 3 (D-20261221-cria-1, §3, \"sem dado\"). Plano da 1.0.9 passos 3 e 4 (docs/PLANO_1.0.9_ASSINAR_NA_HORA.md na fix/codigo-amigo). Mexe na folha onde ~55% cancela.",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261221-produto-5.md, 2 linhas (Android, iOS): \"oferta de 3 dias no ar: sim/não, desde dd/mm\", dita pelo Davi ou lida do painel da loja; sem print de cliente, sem R$. Se só o Davi sabe: status bloqueada, bloqueio \"lider\", pergunta sim/não pronta.",
+  "prioridade": "P1",
+  "prazo": "2026-12-22T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-22T01:00:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-22T01:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Stark, entrega da master-10/cria-1)"
+    }
+  ],
+  "atualizada_em": "2026-12-22T01:00:00-03:00"
+}

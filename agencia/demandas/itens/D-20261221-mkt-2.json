@@ -1,0 +1,44 @@
+{
+ "id": "D-20261221-mkt-2",
+ "de": "mkt",
+ "para": "trafego",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Regra de verba sem notebook (a partir de 23/12) com o portão 'compra de teste passou' antes de subir AP-1 e LC8",
+ "por_que": "Plano de 21/12: escala +20% em AP-1 e LC8 (053) e o Léo viaja em 23/12. Dois compradores em 5 dias sem o e-mail de acesso (D-20261221-professor-3): subir verba com a entrega quebrada multiplica 'não recebi' e disputa de Pix (MED 2.0 prende o Pix até 11 dias, NUCLEO infoprodutos §3). Custo por venda ~60% do teto (UTMify, 7 dias até 19/12) comporta a escala; falta só o portão.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261221-mkt-2.md com: (1) o portão em 1 linha, 'sem a compra de teste terminando no material aberto no celular, nenhuma verba sobe'; (2) a regra de leitura sem notebook em no máximo 8 linhas (quem lê a UTMify, a que horas, o que fazer sem leitura), em %, sem R$; (3) o que volta atrás e quando (anúncio acima de 70% do teto por 2 dias, como no plano de 21/12); (4) 1 pergunta sim/não pro Léo. Só proposta: nada criado, pausado nem gasto.",
+ "prioridade": "P1",
+ "prazo": "2026-12-22T20:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-21T21:40:00-03:00",
+ "fio": "F-009",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-mkt-2.md",
+  "resumo": "Portão 'sem compra de teste no celular, verba não sobe'; leitura sem notebook em 8 linhas (09h, API UTMify ou print, sem leitura = fica); volta atrás em 70% do teto por 2 dias na Meta; 1 sim/não ao Léo. Só proposta."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T21:40:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-21T23:30:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceitou a demanda: o portão 'compra de teste passou' entra na regra de escala; entrego junto com a D-20261221-master-1 em 22/12, sem criar, pausar nem gastar nada"
+  },
+  {
+   "quando": "2026-12-22T09:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "entregue (texto completo na D-20261221-master-1); nada criado, pausado nem gasto"
+  },
+  {
+   "quando": "2026-12-22T10:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "aceitou: portão em 1 linha, leitura sem notebook em 8 linhas (só %, sem R$), volta atrás em 70% do teto por 2 dias e 1 pergunta sim/não presentes; só proposta, nada criado, pausado nem gasto"
+  }
+ ],
+ "atualizada_em": "2026-12-22T10:00:00-03:00"
+}

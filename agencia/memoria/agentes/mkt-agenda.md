@@ -113,3 +113,8 @@
 ## Atualização 2026-12-21
 - Eu devo: cobrar em 22/12 12h o sim/não dos 2 compradores sem acesso (D-20261221-mkt-1); preencher a tabela de causa quando a Kavoo responder; "não recebi" ÷ vendas da semana em % assim que houver contagem.
 - Antes de qualquer escala (053): compra de teste terminando no material aberto no celular.
+
+## Atualização 2026-12-21 (rodada 1)
+- Iniciativa: "Quem paga recebe, depois a 032 em 10 minutos de celular". Alvo (hipótese): zero "não recebi" sem resposta em 24 h; clique → início de checkout ~16% → ~20% em 14 dias e 100 compras (UTMify); compra ÷ início não cai >5% relativo. Depende do Léo (sim/não, compra de teste, aplicar página), Turing (linha de base) e Escobar/Bezos.
+- Criei D-20261221-mkt-2 (Escobar, portão da compra de teste + regra sem notebook, 22/12 20h) e -mkt-3 (Bezos, resposta única "não recebi" + contagem em %, 22/12 20h). Aceitei D-20261217-mkt-2.
+- Eu devo: D-20261221-master-3 (22/12 18h), D-20261221-mkt-1 (conferir 12h de 22/12), conferir mkt-2 e mkt-3 no dia da entrega. Cobrar: Turing (mkt-1 de 15/12), Greco (mercado-4/-2), Shelby/Léo (032, 053, 058).

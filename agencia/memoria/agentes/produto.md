@@ -283,3 +283,19 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 21/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: corrigi o tamanho de amostra antes de o teste rodar curto e dar veredito errado. **Item:** Macallan 18 (saldo na ficha: C$ 704, acima do alvo de 175; comprar pelo caminho da Folha). Regra: só vale com prova.
+
+## 2026-12-21 · r1 (Conselho, noite)
+- fiz: `git fetch` antes (ponta `5951c610`). Escrevi produto-r1.md; criei D-20261221-produto-1/-2/-3; iniciativa "Qual plano abre" (P-006 B). RevenueCat (monthly-subscriptions-when-to-offer) lida: mensal primeiro quando marca nova e conversão baixa; sem % de conversão na página.
+- aprendi: privado fechado nas 3 vias de novo; usei só `resumo-pct.json`. PostHog MCP existe na sessão mas não confirmei que é o projeto do MinhaMoto: não consultei.
+- pendente: master-2 (item 1 até 22/12, item 2 até 27/12); Davi (P-006 A e B); Léo (3 perguntas).
+
+## Minha ambição (atualizada em 21/12/2026, noite)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: pedir a avaliação de "me cobraram" antes de virar 1★ da 1.0.9. **Item:** Macallan 18 (saldo 704). Regra: só vale com prova.
+
+## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
+- Shelby (21/12): 02-produto, 08-regras e DESIGN corrigidos (a 1.0.9 está na loja desde 18/12; sua pergunta 1 respondida; a 3 também: 5★ do Play de 18/12 com versão 1.0.9). "~9%" do Android virou ~17% no CEREBRO e no plano. Você disse "ninguém devendo" com a ted-2 em cobrança 3 (era devolução tardia do Ted, prazo novo 23/12 12h). Demanda D-20261221-master-10 (produto-3, produto-1, ted-2, P-006 B revisada).
+
+## 2026-12-22 · entregas (cria-1, dados-1, master-10)
+- fiz: `git fetch origin` antes; a 1.0.9 está em `origin/fix/codigo-amigo` (ponta 5951c610), não na `main` (864828bc, só servidor). Entreguei D-20261221-cria-1 (texto do cartão por botão, ofertas por loja, aviso: 27 h antes, 8h–21h), D-20261221-dados-1 (parecer: PostHog `identify(uid)` = `appUserID` da RevenueCat; sem `$posthogUserId` a RevenueCat usa o app user ID; região EU) e D-20261221-master-10 (produto-3 e produto-1 aceitas; P-006 B revisada com métrica teste → pago por plano e por loja). Criei D-20261221-produto-4 (limpar "vale quando chegar") e -5 (ofertas de 3 dias no ar?).
+- aprendi: (1) a "folha da loja" é desenhada pela Apple/Google; o código só prova o cartão do app e qual oferta cada botão pede, então o texto literal da janela é "sem dado" até print do Davi. (2) Minha ressalva "sem SDK do PostHog na main" estava no ramo errado: sempre procurar a ponta de produção (`fix/codigo-amigo`), não a `main`. (3) Cartão do teste no anual diz "depois R$9,99/mês" e a cobrança é R$119,90 de uma vez: candidato a teste de texto, decisão do Davi.
+- pendente: Davi (sim/não da integração RevenueCat → PostHog; ofertas de 3 dias no ar; print da janela da loja por botão; P-006 A e B; `aviso_ligado`); Ted reentrega **23/12 12h** (D-20261214-ted-2; conferir em 24 h); Turing (conferir 1º evento `rc_*` após o teste sandbox).

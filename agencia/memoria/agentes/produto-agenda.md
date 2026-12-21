@@ -141,3 +141,9 @@
 ## Rodada 21/12
 - Entregues: D-20261221-professor-2 (P-006) e D-20261220-dados-1. Sem demanda nova.
 - Acompanhar: respostas do Davi (A, B, versao_nome, aviso_ligado); 24/12, 1ª cobrança do anual com 3 dias (RevenueCat) antes de lançar o teste; se B for sim, conferir sorteio e `teste_plano` no código da 1.0.10 e recalcular o prazo do teste.
+
+## Rodada 21/12 (Conselho, r1, noite)
+- Fato novo do app: `git fetch` feito; ponta `5951c610` (19/12, onboarding v3 só em prévia); a 1.0.9 não mudou. Sem acesso ao privado (3 vias recusadas); números só do `resumo-pct.json` (20/12).
+- Iniciativa: "Qual plano abre" (P-006 B, 50/50 anual × mensal no Android, 1.0.10). Métrica: pagantes por 100 que veem o paywall, ~500 por lado. Volta atrás: desligar o sorteio. Mato se empatar em 2 semanas.
+- Criadas: D-20261221-produto-1 (dados), -2 (lojas), -3 (mercado). Devo master-2: item 1 até 22/12 (usar P-006 B), item 2 até 27/12.
+- Cobrar: dados (produto-2 de 17/12, dados-1 de 18/12), trafego (produto-1 de 18/12, 24/12).
