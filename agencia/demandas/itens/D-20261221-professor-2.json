@@ -12,16 +12,25 @@
  "pronto_quando": "1 página em produto/propostas/ com 2 perguntas separadas: (a) caminho no App Store Connect (Subscriptions > Purchase Options), recomendação 'No', print pedido ao Davi; (b) hipótese, 1 variável, métrica pagantes por 100 que viram o paywall + entrada da 1ª cobrança, ~140 pessoas por lado, versão e commit lidos, como sortear (ou 'não dá pra sortear' com o motivo) e a leitura das primeiras cobranças do teste de 3 dias se já houver; tudo em %, nada muda no app.",
  "prioridade": "P1",
  "prazo": "2026-12-23T12:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-21T07:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/produto/propostas/P-006-sim-nao-davi-grupo-e-plano.html",
+  "resumo": "2 perguntas sim/não pro Davi: (a) desligar assentos na Apple (sim, com print antes e depois); (b) 50/50 anual x mensal no Android na 1.0.10, com sorteio local. ~140 por lado é na folha; pagantes pedem ~500 por lado. 1ª cobrança do teste de 3 dias: sem leitura."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-21T07:00:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 21/12)"
+  },
+  {
+   "quando": "2026-12-21T09:00:00-03:00",
+   "quem": "produto",
+   "o_que": "entregou a P-006; aviso da Apple citado na demanda não abriu (usei a ajuda oficial de Purchase Options); ressalva no tamanho de amostra"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-21T09:00:00-03:00"
 }

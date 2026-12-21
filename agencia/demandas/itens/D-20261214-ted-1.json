@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-ted-1.md com: onde o aviso foi registrado (arquivo e linha), a quem pertence e a ligação com a D-20261211-produto-2. Se não houver lista de melhorias, dizer 'não existe' e propor onde criar. Nada é alterado no app.",
   "prioridade": "P2",
   "prazo": "2026-12-17T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-14T21:00:00-03:00",
   "fio": "F-005",
   "entrega": {
@@ -33,7 +33,12 @@
       "quando": "2026-12-17T10:00:00-03:00",
       "quem": "produto",
       "o_que": "entregue: ted-1"
+    },
+    {
+      "quando": "2026-12-21T12:00:00-03:00",
+      "quem": "lojas:respostas-as-avaliacoes",
+      "o_que": "aceita: aviso está na Lista pro Davi (agencia/diretoria/memoria/produto.md:13-14), ligado à D-20261211-produto-2; conferi os 8 'oleoKm: 6000' em honda-nc-750x.ts na cf44e72d. Ressalva: a entrega não cita a linha nem escreve o dono por extenso (vale 'Lista pro Davi'). Não é correção no app; células do manual seguem sem conferência visual."
     }
   ],
-  "atualizada_em": "2026-12-17T19:25-03:00"
+  "atualizada_em": "2026-12-21T12:00:00-03:00"
 }

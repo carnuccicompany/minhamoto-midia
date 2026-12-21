@@ -11,7 +11,7 @@
  "pronto_quando": "(1) entregas/D-20261215-master-3.md e a pergunta ao Léo atualizadas: 032 com 8 itens, sem o Kit; (2) uma pergunta sim/não no lugar: 'No checkout de hoje, Mapa Visual + Materiais Complementares ainda aparece pra escolher?'; (3) arquivo entregas/D-20261216-professor-1.md com a tabela 'quem já recebe isto?' da aula infoprodutos/aulas/2026-12-16-order-bump-em-plano-unico.md §2 e qual das 3 saídas vale pra cada resposta; (4) a linha de base escrita com a fonte: ~16% clique → início de checkout, 08 a 14/12, Meta (não UTMify). Sem R$ da empresa. Nada muda em página ou checkout sem o Léo.",
  "prioridade": "P1",
  "prazo": "2026-12-16T18:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-16T06:15:00-03:00",
  "fio": "F-009",
  "entrega": {
@@ -29,7 +29,12 @@
    "quando": "2026-12-16T09:30:00-03:00",
    "quem": "mkt",
    "o_que": "entregue: Kit fora do pacote 032 (8 itens), pergunta sim/não trocada, tabela 'quem já recebe isto?' com as 3 saídas, linha de base ~16% Meta (fonte do Professor, não reaberta por mim)"
+  },
+  {
+   "quando": "2026-12-21T08:49:51-03:00",
+   "quem": "master",
+   "o_que": "aceitei (conferi no lugar do Professor, que não está ativo; conferência atrasada, erro meu). 4 itens do pronto_quando ok: D-20261215-master-3 e a pergunta no JSON sem o Kit (8 itens); pergunta sim/não do checkout trocada; tabela e 3 saídas presentes; ~16% Meta confere com infoprodutos/LICOES.md e NUCLEO.md (privado não reaberto, como o ~2/3 da UTMify). Premissa não superada: não achei resposta do Léo sobre o checkout. Vencido: a leitura de 20/12 passou sem registro de aplicação da 032, e o §(a) da master-3 ainda diz UTMify enquanto esta entrega diz Meta; a linha de base precisa ser refeita na aplicação (fora deste pronto_quando)."
   }
  ],
- "atualizada_em": "2026-12-16T09:30:00-03:00"
+ "atualizada_em": "2026-12-21T08:49:51-03:00"
 }

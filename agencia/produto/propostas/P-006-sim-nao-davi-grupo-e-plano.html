@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duas perguntas, Davi</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1c1c1a;--mu:#5c5c57;--card:#fff;--bd:#dddcd6;--ac:#0b6b4f}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ecece6;--mu:#a9a9a1;--card:#1d1d1b;--bd:#34342f;--ac:#5fd0a9}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px}
+section{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:16px 0}
+h1{font-size:1.5rem;margin:0}h2{font-size:1.15rem;margin:0 0 8px}h3{font-size:1rem;margin:16px 0 4px}
+.rec{font-weight:700;color:var(--ac)}small{color:var(--mu)}a{color:var(--ac);overflow-wrap:anywhere}
+code{font-size:.9em;overflow-wrap:anywhere}li{margin:4px 0}
+</style>
+</head>
+<body><main>
+<h1>Duas perguntas, Davi</h1>
+<small>P-006 · Tony Stark (Produto) · 21/12/2026 · demanda D-20261221-professor-2 · nada muda no app sem o seu sim</small>
+
+<section>
+<h2>(a) Desligar a compra de vários assentos (Group Purchases) na Apple?</h2>
+<p class="rec">Recomendo SIM, desligar: marcar "No, don't allow multiseat purchases".</p>
+<p><b>Por quê:</b> ninguém decidiu vender em grupo, e não testamos o que um convidado veria no app. O nosso servidor aceita ler uma assinatura "assigned" (de convidado), mas a prova de compra concluída só aceita "purchased" (<code>revenuecat-recuperacao-canonica.server.ts</code>, linhas 269 e 313).</p>
+<p><b>Caminho</b> (conta Account Holder, Admin ou App Manager), repetir no mensal e no anual:</p>
+<ol>
+<li>App Store Connect › Apps › MinhaMoto › Monetization › Subscriptions.</li>
+<li>Abrir a assinatura › <b>Purchase Options</b> › Edit.</li>
+<li>"Can a customer purchase multiple seats for this subscription?" › <b>No</b>.</li>
+<li>Save e, se pedir, Confirm.</li>
+</ol>
+<p><b>Me mande um print</b> da seção Purchase Options de cada uma <b>antes de mudar</b> (mostra se estava ligada) e depois de salvar.</p>
+<p><b>Efeito:</b> quem já comprou assentos continua renovando; só não entram assentos novos. Dá pra ligar de novo quando quisermos.</p>
+<p><small>Fonte lida: <a href="https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-purchase-options-for-auto-renewable-subscriptions/">ajuda da Apple, Purchase Options</a>. Ela não diz a data nem o padrão pro nosso caso. A data de 14/12 vem do <a href="https://developer.apple.com/news/scale-subscriptions-with-group-purchases">aviso da Apple</a>, que não consegui abrir hoje. Um <a href="https://bleepingswift.com/blog/multiseat-subscriptions-app-store-connect">blog de terceiro</a> diz que vem ligado em quase toda assinatura. O print resolve.</small></p>
+</section>
+
+<section>
+<h2>(b) Testar no Android, 50/50: o paywall abre no anual × abre no mensal?</h2>
+<p class="rec">Recomendo SIM, numa build 1.0.10, com essa única mudança. Não voltar ao mensal no susto.</p>
+<p><b>Hipótese:</b> abrindo no mensal, mais gente paga a cada 100 que veem o paywall, com menos dinheiro na 1ª cobrança. Hoje o app abre no anual (decisão sua de 17/12); este teste mede essa escolha.</p>
+
+<h3>O que já dá pra ver (PostHog, Android, pessoas distintas)</h3>
+<ul>
+<li>Antes da 1.0.9, mensal com 7 dias: confirmavam na folha da loja ~31% (06 a 17/12, amostra acima de 100).</li>
+<li>1.0.9, anual com 3 dias: ~17% (18 a 21/12 de manhã, amostra 30 a 99). Todos os planos juntos: ~23%.</li>
+<li>1.0.9: ~37% de quem vê o paywall abre a folha (amostra acima de 100). Cerca de 9 em cada 10 resultados de compra pediram o teste, não "Assinar" (amostra 30 a 99).</li>
+</ul>
+<p>Mudaram juntos plano, preço na folha e dias de teste: <b>não dá pra culpar o plano</b>. Parcial, e pode incluir teste interno.</p>
+
+<h3>Desenho</h3>
+<ul>
+<li><b>1 variável:</b> plano marcado quando o paywall abre (e, com ele, o preço mostrado). Mesmo botão, mesmos 3 dias, mesmos preços, só Android.</li>
+<li><b>Métrica:</b> pagantes por 100 que viram o paywall (cobrança de verdade, na RevenueCat). Ao lado: entrada da 1ª cobrança por 100, comparada em %.</li>
+<li><b>Se as duas discordarem</b> (um lado traz mais gente, o outro mais dinheiro), Léo e você escolhem.</li>
+<li><b>Tamanho:</b> ~140 por lado <u>que abrem a folha</u> (~390 que veem o paywall) só pra enxergar 31% × 17% na folha. Pra enxergar diferença em <b>pagantes</b>, ~500 por lado que veem o paywall, se ela for tão grande quanto a conta de mercado sugere (~4,5 × 1,5 em 100). Diferença menor pode terminar sem veredito.</li>
+<li><b>Prazo:</b> estimo de 2 a 4 semanas, mais os 3 dias do último teste. Sem decidir no meio.</li>
+</ul>
+
+<h3>Como sortear: dá, com mudança pequena no app</h3>
+<ul>
+<li>No primeiro paywall, o aparelho Android sorteia "anual" ou "mensal" e guarda numa chave própria, separada da escolha da pessoa e que não some ao sair da conta. Sem servidor, sem banco, sem dado pessoal. Reinstalar sorteia de novo (limite aceito).</li>
+<li>Aplicar o sorteado nos dois paywalls: <code>paywall-novo.tsx</code> (~linha 218, antes da conta) e <code>pro-producao-checkout.tsx</code> (linhas 227 a 229, depois da conta). Quem já escolheu um plano continua com a escolha.</li>
+<li>Corrigir <code>plano_marcado</code> em <code>etapa-planos.tsx</code> (linha 251) e mandar a propriedade <code>teste_plano</code> em todos os eventos.</li>
+<li>Fora da leitura: quem já assinou, código de amigo e desconto de primeira.</li>
+<li>Conferir na build interna que a oferta de 3 dias aparece nos dois planos no Play.</li>
+<li>O onboarding v3 (prévia no commit <code>5951c610</code>) <b>não pode entrar no meio do teste</b>.</li>
+</ul>
+
+<h3>Primeiras cobranças do teste de 3 dias</h3>
+<p><b>Ainda sem leitura.</b> As primeiras vencem a partir de 21/12; o PostHog não registra cobrança e não tive a RevenueCat nesta sessão. Ler o anual antes de lançar o teste (print de Trial conversion, início a partir de 18/12). Referência de mercado pra teste de até 4 dias: mensal 39,6%, anual 24% (<a href="https://www.revenuecat.com/blog/growth/free-trial-length">RevenueCat</a>).</p>
+<p><small>Versão lida: 1.0.9, ramo <code>fix/codigo-amigo</code>, commit <code>5951c610</code> (19/12). Build Android no PostHog: <code>mxsfcfnb</code>; não sei de qual commit ela saiu.</small></p>
+</section>
+
+<section>
+<h2>Responda assim</h2>
+<p><b>A:</b> sim / não &nbsp; <b>B:</b> sim / não<br><small>Recomendação: A sim, B sim.</small></p>
+</section>
+</main></body>
+</html>

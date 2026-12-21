@@ -159,3 +159,6 @@
 - Entregues: produto-1, trafego-1. Bloqueada (lider): lojas-2 (webhook RevenueCat→PostHog, Davi). Criada D-20261220-dados-1 (produto, P3 27/12).
 - Dia D da 1.0.9: pedir o código do build liberado e o horário por loja; rodar as consultas de D-20261219-produto-1 (corte trocado, dia D fora). 22/12 relatório do Hemingway.
 - Esperar: Davi (webhook), Léo (print RevenueCat), coorte 06–13/12 fechada.
+
+## Atualização 2026-12-21
+- Reentregue: produto-1 (esperar aceite do Stark). Dia D: rodar a consulta uma vez por loja, INICIO no dia seguinte à liberação, linhas 1, 2, 3 e 3b.

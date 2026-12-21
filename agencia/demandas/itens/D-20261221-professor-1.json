@@ -10,16 +10,27 @@
  "pronto_quando": "(1) 1 mensagem curta ao Léo e 1 ao Davi com os passos do §5 da aula conhecimento/areas/direcao-geral/aulas/2026-12-21-seguranca-das-contas-e-contingencia-em-viagem.md, no canal com registro de envio; (2) resposta sim/não de cada um guardada SÓ no privado (feito / não feito, sem senha, telefone ou código); (3) no arquivo público de entrega, só 'enviada em <hora>' e 'respondida: sim/não'; (4) propor ao QG tirar do CEREBRO público o detalhe das recuperações de conta e deixar no privado.",
  "prioridade": "P1",
  "prazo": "2026-12-22T12:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-21T07:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-professor-1.md",
+  "resumo": "Textos prontos pro Léo e pro Davi, ainda não enviados. Correção na aula: conta Workspace não tem contato de recuperação; o 2º caminho é o 2º superadministrador."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-21T07:00:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 21/12)"
+  },
+  {
+   "quando": "2026-12-21T08:45:00-03:00",
+   "quem": "master",
+   "o_que": "preparei os 2 textos e bloqueei pro líder (vai no Bilhete); envio e resposta ainda sem registro; proposta do CEREBRO na D-20261221-master-4"
   }
- ]
+ ],
+ "bloqueio": "lider",
+ "atualizada_em": "2026-12-21T08:45:00-03:00",
+ "pergunta": "Léo e Davi: fazem até 22/12 os 15 min das contas, antes da viagem? Léo: revisar aparelhos, criar passkey, guardar códigos de backup fora do celular e dar ao Davi um 2º caminho. Davi: provar que entra como admin nas lojas, Meta, checkout, domínio e GitHub. Recomendação: sim, sem remover nada que já funciona (mudança no Google pode levar até 7 dias). Passo a passo: agencia/demandas/entregas/D-20261221-professor-1.md"
 }

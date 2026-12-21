@@ -11,12 +11,12 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com as consultas descritas (eventos e filtros exatos do mapa, por plataforma e versao_app >= 1.0.9, excluindo com_codigo_amigo e com_desconto_primeira): % pago direto = compra_resultado confirmado com modo=direta ÷ paywall_visto; % abre '3 dias grátis' = paywall_teste_aberto ÷ paywall_visto; % Assinar que virou teste = modo_pedido=direta com modo=teste. Só %, 'x de n', coorte com menos de 30 = 'sem veredito'. Teste→pago depende do RevenueCat: dizer o que falta e de quem. Sem acesso ao dado: bloquear dizendo o quê e de quem.",
  "prioridade": "P3",
  "prazo": "2026-12-26T18:00:00-03:00",
- "status": "devolvida",
+ "status": "entregue",
  "criada_em": "2026-12-19T10:00:00-03:00",
  "fio": "F-010",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261219-produto-1.md",
-  "resumo": "3 consultas em % (pago direto, abre 3 dias, Assinar que virou teste) por plataforma, rodadas no PostHog como ensaio. Correção: versao_app é código de build de 8 letras, não 1.0.9; corte provisório mxsexwod. Teste→pago: sem dado, falta RevenueCat (Davi/Léo)."
+  "resumo": "Refeita: 1 consulta testada devolve x, n, % e veredito por plataforma, com filtro de código/desconto em todo compra_resultado e limite do denominador declarado. Ensaio em % e faixa; teste→pago sem dado (RevenueCat: Davi/Léo)."
  },
  "cobrancas": 0,
  "historico": [
@@ -34,8 +34,13 @@
    "quando": "2026-12-20T15:00:00-03:00",
    "quem": "produto",
    "o_que": "devolvida: filtro de com_codigo_amigo/com_desconto_primeira ausente em assinar_virou_teste e tocou_assinar; limite do denominador não declarado; ensaio com % sem 'x de n'"
+  },
+  {
+   "quando": "2026-12-21T08:43:23-03:00",
+   "quem": "dados",
+   "o_que": "reentregue (Turing): filtro em tocou_assinar e assinar_virou_teste, x dentro de n, x/n/veredito na consulta, limite do denominador e 2 leituras do paywall declaradas; testada no PostHog (leitura)"
   }
  ],
- "atualizada_em": "2026-12-20T15:00:00-03:00",
+ "atualizada_em": "2026-12-21T08:43:23-03:00",
  "motivo_devolucao": "Falta 1 item do pronto_quando: a exclusão de com_codigo_amigo e com_desconto_primeira só está no SQL de pago_direto. Em assinar_virou_teste (e tocou_assinar) não está, e código de amigo/desconto de primeira dão teste de 7 dias no Android (D-20261217-produto-1, seção 1), o que contamina 'Assinar que virou teste'. Corrigir: (1) aplicar o filtro ifNull(...)=false também em tocou_assinar e assinar_virou_teste; (2) dizer na seção 2 que paywall_visto e paywall_teste_aberto não têm essas propriedades, então não dá para excluir no denominador de pago direto e de abre 3 dias, e que isso é limite declarado; (3) no ensaio da seção 3, trocar '0%' e '~67%' por faixa ou 'x de n' com a faixa do denominador (regra: só %, x de n). O resto confere: eventos e filtros batem com o mapa, por plataforma, corte por build explicado, coorte <30 = sem veredito, teste→pago com o que falta e de quem (RevenueCat: Davi/Léo)."
 }

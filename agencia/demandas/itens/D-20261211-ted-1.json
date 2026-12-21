@@ -1,39 +1,51 @@
 {
-  "id": "D-20261211-ted-1",
-  "de": "lojas:respostas-as-avaliacoes",
-  "para": "dados",
-  "copia": [
-    "lojas"
-  ],
-  "titulo": "Coletor grava cada avaliação nova inteira (texto sem corte, id, nota, data, versão) em dados/avaliacoes/banco-frases.json, só de acréscimo",
-  "por_que": "Play só lista 7 dias e o respostas.json corta texto longo com '...' (7784-313e); hoje 6 de 19 avaliações não têm data no repo e 6 só têm data citada de outro arquivo (D-20261202-mercado-1). Sem isso não dá pra provar frase de gancho (F-008) nem 'o não conecta sumiu depois da 1.0.4' (F-005).",
-  "pronto_quando": "Proposta de mudança em scripts/avaliacoes.py (diff ou arquivo:linha) no arquivo agencia/demandas/entregas/D-20261211-ted-1.md, com o campo id_antigo e nota_na_resposta e a regra 'nunca apagar'. Nada é alterado no app; só o coletor, e só depois do OK do Davi se mudar o workflow.",
-  "prioridade": "P3",
-  "prazo": "2026-12-18T18:00:00-03:00",
-  "status": "entregue",
-  "criada_em": "2026-12-11T22:30:00-03:00",
-  "fio": "F-008",
-  "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261211-ted-1.md",
-    "resumo": "Proposta testada: banco-frases.json (chave loja:id, texto inteiro, id_antigo, nota_na_resposta, notas/textos anteriores), regra 'nunca apagar', 3 pontos em scripts/avaliacoes.py (módulo acumular, paginação, só grava se nenhuma loja deu erro); workflow não muda. Prova: 2 coletas iguais = 0 linhas novas; texto cortado não encurta. Frases do Play já fora da janela não voltam."
+ "id": "D-20261211-ted-1",
+ "de": "lojas:respostas-as-avaliacoes",
+ "para": "dados",
+ "copia": [
+  "lojas",
+  "dados",
+  "master"
+ ],
+ "titulo": "Coletor grava cada avaliação nova inteira (texto sem corte, id, nota, data, versão) em dados/avaliacoes/banco-frases.json, só de acréscimo",
+ "por_que": "Play só lista 7 dias e o respostas.json corta texto longo com '...' (7784-313e); hoje 6 de 19 avaliações não têm data no repo e 6 só têm data citada de outro arquivo (D-20261202-mercado-1). Sem isso não dá pra provar frase de gancho (F-008) nem 'o não conecta sumiu depois da 1.0.4' (F-005).",
+ "pronto_quando": "Proposta de mudança em scripts/avaliacoes.py (diff ou arquivo:linha) no arquivo agencia/demandas/entregas/D-20261211-ted-1.md, com o campo id_antigo e nota_na_resposta e a regra 'nunca apagar'. Nada é alterado no app; só o coletor, e só depois do OK do Davi se mudar o workflow.",
+ "prioridade": "P3",
+ "prazo": "2026-12-18T18:00:00-03:00",
+ "status": "devolvida",
+ "criada_em": "2026-12-11T22:30:00-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261211-ted-1.md",
+  "resumo": "Proposta testada: banco-frases.json (chave loja:id, texto inteiro, id_antigo, nota_na_resposta, notas/textos anteriores), regra 'nunca apagar', 3 pontos em scripts/avaliacoes.py (módulo acumular, paginação, só grava se nenhuma loja deu erro); workflow não muda. Prova: 2 coletas iguais = 0 linhas novas; texto cortado não encurta. Frases do Play já fora da janela não voltam."
+ },
+ "cobrancas": 3,
+ "historico": [
+  {
+   "quando": "2026-12-11T22:30:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "criou"
   },
-  "cobrancas": 1,
-  "historico": [
-    {
-      "quando": "2026-12-11T22:30:00-03:00",
-      "quem": "lojas:respostas-as-avaliacoes",
-      "o_que": "criou"
-    },
-    {
-      "quando": "2026-12-19T08:40-03:00",
-      "quem": "mesa-de-demandas",
-      "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Alan Turing"
-    },
-    {
-      "quando": "2026-12-19T12:00:00-03:00",
-      "quem": "dados (Turing)",
-      "o_que": "entregue: proposta com código de referência testado; nada alterado no app/coletor"
-    }
-  ],
-  "atualizada_em": "2026-12-19T12:00:00-03:00"
+  {
+   "quando": "2026-12-19T08:40-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-19T12:00:00-03:00",
+   "quem": "dados (Turing)",
+   "o_que": "entregue: proposta com código de referência testado; nada alterado no app/coletor"
+  },
+  {
+   "quando": "2026-12-21T12:00:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "devolvida: (1) a entrega diz que a frase de quem saiu da janela 'não existe mais' e que a semente guarda só id, nota e apelido; mas respostas.json tem o campo 'avaliacao' com texto de 14 avaliações fora de ultimas.json (inclui 9cf8bcc9 e c27bc698, sem resposta publicada). (2) Rodei o código de referência: acumular só grava o que está na coleta (8 itens); as 14 ficam fora, nem id nem nota. Falta a semente a partir de respostas.json (marcando texto de origem) ou dizer por que não. (3) 'As 4 frases do Play de 17/11' não tem fonte: respostas.json mostra 5 ids do Play publicados em 17/11; corrigir ou citar. (4) Os 3 pontos de scripts/avaliacoes.py vieram sem diff nem arquivo:linha (pronto_quando). (5) 'Data de criação do Play': citar o campo da API (não consegui abrir a documentação). O resto conferi e vale: id_antigo, nota_na_resposta, regra de nunca apagar, 2 coletas iguais sem linha nova, texto cortado não encurta. (6) A entrega também diz que respostas.json guarda o texto cortado com '…': hoje nenhum dos 21 campos 'avaliacao' termina em reticências."
+  },
+  {
+   "quando": "2026-12-21T08:50-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 3: prazo vencido há 62 h; cobrado Thomas Shelby"
+  }
+ ],
+ "atualizada_em": "2026-12-21T08:50-03:00"
 }

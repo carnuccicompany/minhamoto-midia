@@ -222,3 +222,8 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 19/12/2026)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída (sem prova ainda). Item: Rolex Submariner. Esta semana: entrega certa de primeira (linha conferida com sed antes de citar) pra tirar o aceite de 0%.
+
+## 2026-12-21 (D-20261221-professor-3)
+- fiz: entreguei roteiro da compra de teste, chamado Kavoo, resposta no modelo de 08/12, causa por caso e trava pra 053; criei D-20261221-mkt-1 (Shelby, levar o sim/não ao Léo, 22/12 12h).
+- aprendi: (1) li o Gmail (só leitura): o caso de 14/12 pediu link OU estorno e mostrou "Primeiro acesso pendente" (conta existe, não parece erro de digitação); o rascunho com link está parado desde 15/12, com link google.com/url. O de 19/12 tem rascunho que contraria a regra de 08/12. (2) Antes de escrever texto de suporte, abrir os rascunhos existentes. (3) Causa dos 2 casos: sem dado sem o painel da Kavoo.
+- pendente: sim/não do Léo; resposta da Kavoo; resultado do teste (material aberto no celular).

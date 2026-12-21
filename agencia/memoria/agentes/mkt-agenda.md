@@ -109,3 +109,7 @@
 ## Atualização 2026-12-19
 - Iniciativa: variante "30 dias" do G1 (D-20261217-mercado-1, entregue). Alvo: clique → início de checkout da variante acima do G1 sem garantia, 7 dias fechados, 5 vendas (046); sem número prometido. Depende de: parecer do Shelby (D-20261219-mkt-1, 22/12), print da página mostrando "Garantia de 30 dias", OK do Léo.
 - Eu devo: conferir cada entrega no mesmo dia; citar só linha conferida. Cobrar: Greco (conferência em 24 h), Shelby (parecer). Black Friday: NÃO. Pix: cancelado.
+
+## Atualização 2026-12-21
+- Eu devo: cobrar em 22/12 12h o sim/não dos 2 compradores sem acesso (D-20261221-mkt-1); preencher a tabela de causa quando a Kavoo responder; "não recebi" ÷ vendas da semana em % assim que houver contagem.
+- Antes de qualquer escala (053): compra de teste terminando no material aberto no celular.

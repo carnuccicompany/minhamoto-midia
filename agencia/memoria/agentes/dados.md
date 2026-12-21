@@ -361,3 +361,11 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 ## 2026-12-21 · correção do Shelby
 - aconteceu: a D-20261219-trafego-1 rotula a coorte de 15 a 22/12 como '7 dias'; desde 18/12 há testes de 3 dias misturados.
 - muda: separar coorte por data de entrada e versão antes de rotular (entra na D-20261221-master-2).
+
+## 2026-12-21 · Refação da D-20261219-produto-1 (devolvida pelo Stark)
+- fiz: reentreguei a consulta única (x, n, %, veredito por plataforma), filtro de código/desconto em todo compra_resultado, x dentro de n, limite do denominador; testada no PostHog.
+- aprendi: compra_resultado tem com_codigo_amigo/com_desconto_primeira, os eventos de paywall não. Usar só paywall_visto como denominador deixa de fora quem só viu planos na jornada e muda muito a % (abre 3 dias: ~68% com os dois eventos x ~95% só com paywall_visto, Android, ensaio 18 a 20/12).
+- erro a evitar: aplicar filtro em um numerador só; antes de entregar, conferir o pronto_quando linha por linha em cada conta.
+- pendente: Stark conferir; dia D (build e horário por loja); RevenueCat (Davi/Léo).
+## Minha ambição (atualizada em 21/12/2026)
+- **Próximo degrau:** seguir Diretor rumo ao Conselheiro; prova = esta refação aceita sem segunda devolução. **Conquista:** Previu o gargalo. **Item:** Omega Speedmaster.

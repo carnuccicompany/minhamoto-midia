@@ -38,6 +38,11 @@
    "quando": "2026-12-21T09:00:00-03:00",
    "quem": "master",
    "o_que": "aceita na ronda de segunda: entrega conferida contra o pronto_quando"
+  },
+  {
+   "quando": "2026-12-21T08:49:51-03:00",
+   "quem": "master",
+   "o_que": "aceitei (conferência atrasada, erro meu). Conferi: FAMILIAS.md com F1-1 a F5-1 aprovados; memória cria.md e cria-agenda.md com a correção; D-20261217-cria-2 (aceita) com os 5; cr-f5-1-carteirinha; mm.cta() nos 5 motores e '7 dias grátis' em mm.py:395. Superado: a ordem e o item 3 (pausa com 10 testes / 'regra da 043') desta entrega valem menos que a D-20261217-cria-2 r4. O achado dos 7 dias ficou urgente: CEREBRO registra a 1.0.9 (3 dias) na App Store desde 18/12."
   }
  ],
  "atualizada_em": "2026-12-21T09:00:00-03:00"

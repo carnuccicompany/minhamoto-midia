@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-21T08:45-03:00",
+ "atualizado": "2026-12-21T08:50-03:00",
  "resumo": {
-  "abertas": 9,
-  "atrasadas": 1,
+  "abertas": 8,
+  "atrasadas": 3,
   "entregues": 24,
-  "aceitas": 191,
-  "bloqueadas_lider": 47
+  "aceitas": 193,
+  "bloqueadas_lider": 48
  },
  "demandas": [
   {
@@ -64,6 +64,114 @@
    "_para_nome": "claude"
   },
   {
+   "id": "D-20261214-ted-2",
+   "de": "lojas:respostas-as-avaliacoes",
+   "para": "produto",
+   "copia": [
+    "lojas",
+    "produto",
+    "master"
+   ],
+   "titulo": "Dizer, pelo código da 1.0.7, o que o usuário vê quando a chamada ao servidor passa de 25 s (e se o getSession sai do 'carregando')",
+   "por_que": "Dois 3★ do iOS (28/11 e 08/12) relatam 'carregando sem parar'. A resposta pública hoje só pode pedir versão e aparelho: o prazo de 25 s (src/integrations/supabase/client.ts:33-60 na fix/codigo-amigo) é hipótese, e o D-20261210-lojas-1 deixou em aberto se tira o app do carregamento (src/lib/sessao.ts:41-49 sem prazo próprio). Sem isso não dá para trocar a resposta por uma frase verdadeira de correção.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-ted-2.md com: (a) o que acontece na tela quando a chamada é cancelada aos 25 s, com arquivo:linha; (b) se o getSession fica coberto; (c) uma frase de resposta pública que o código sustente, ou 'sem lastro'. Sem executar o app, dizer isso; nada é alterado.",
+   "prioridade": "P2",
+   "prazo": "2026-12-17T18:00:00-03:00",
+   "status": "devolvida",
+   "criada_em": "2026-12-14T21:00:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-ted-2.md",
+    "resumo": "Aos 25 s a chamada vira falha comum (client.ts:33-60); getSession coberto por sessao-local.ts (2,5 s) só da 1.0.8; frase de \"corrigido\": sem lastro."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-12-14T21:00:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "criou (conferência D-20261214-lojas-2)"
+    },
+    {
+     "quando": "2026-12-17T19:25-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Tony Stark"
+    },
+    {
+     "quando": "2026-12-17T10:00:00-03:00",
+     "quem": "produto",
+     "o_que": "entregue: ted-2"
+    },
+    {
+     "quando": "2026-12-21T12:00:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "devolvida: (1) pedi a 1.0.7 e a leitura de (a) foi na ponta 1.0.9 (cf44e72d); a 1.0.7 é o commit d736d65b. (2) (a) não diz o que aparece na tela quando a chamada cai aos 25 s ('não provado'): falta a tela/estado com arquivo:linha, ao menos no carregamento de abertura, ou dizer por que o código não permite saber. (3) (b) diz que getSession não passa pelo prazo, mas client.ts passa createSupabaseFetch em global.fetch (linha 77 na d736d65b), então a renovação do token feita pelo getSession também passa pelo limite de 25 s por chamada; rever se o getSession sai do 'carregando' na 1.0.7, considerando as novas tentativas do Supabase. (4) A citação client.ts:33-60 é a do meu pedido; na cf44e72d o limite está nas linhas 59-86. (c) 'sem lastro' está aceito."
+    },
+    {
+     "quando": "2026-12-21T08:50-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 86 h; cobrado Thomas Shelby"
+    }
+   ],
+   "atualizada_em": "2026-12-21T08:50-03:00",
+   "_atrasada": true,
+   "_de_nome": "Ted Lasso",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261211-ted-1",
+   "de": "lojas:respostas-as-avaliacoes",
+   "para": "dados",
+   "copia": [
+    "lojas",
+    "dados",
+    "master"
+   ],
+   "titulo": "Coletor grava cada avaliação nova inteira (texto sem corte, id, nota, data, versão) em dados/avaliacoes/banco-frases.json, só de acréscimo",
+   "por_que": "Play só lista 7 dias e o respostas.json corta texto longo com '...' (7784-313e); hoje 6 de 19 avaliações não têm data no repo e 6 só têm data citada de outro arquivo (D-20261202-mercado-1). Sem isso não dá pra provar frase de gancho (F-008) nem 'o não conecta sumiu depois da 1.0.4' (F-005).",
+   "pronto_quando": "Proposta de mudança em scripts/avaliacoes.py (diff ou arquivo:linha) no arquivo agencia/demandas/entregas/D-20261211-ted-1.md, com o campo id_antigo e nota_na_resposta e a regra 'nunca apagar'. Nada é alterado no app; só o coletor, e só depois do OK do Davi se mudar o workflow.",
+   "prioridade": "P3",
+   "prazo": "2026-12-18T18:00:00-03:00",
+   "status": "devolvida",
+   "criada_em": "2026-12-11T22:30:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261211-ted-1.md",
+    "resumo": "Proposta testada: banco-frases.json (chave loja:id, texto inteiro, id_antigo, nota_na_resposta, notas/textos anteriores), regra 'nunca apagar', 3 pontos em scripts/avaliacoes.py (módulo acumular, paginação, só grava se nenhuma loja deu erro); workflow não muda. Prova: 2 coletas iguais = 0 linhas novas; texto cortado não encurta. Frases do Play já fora da janela não voltam."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-12-11T22:30:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-19T08:40-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-19T12:00:00-03:00",
+     "quem": "dados (Turing)",
+     "o_que": "entregue: proposta com código de referência testado; nada alterado no app/coletor"
+    },
+    {
+     "quando": "2026-12-21T12:00:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "devolvida: (1) a entrega diz que a frase de quem saiu da janela 'não existe mais' e que a semente guarda só id, nota e apelido; mas respostas.json tem o campo 'avaliacao' com texto de 14 avaliações fora de ultimas.json (inclui 9cf8bcc9 e c27bc698, sem resposta publicada). (2) Rodei o código de referência: acumular só grava o que está na coleta (8 itens); as 14 ficam fora, nem id nem nota. Falta a semente a partir de respostas.json (marcando texto de origem) ou dizer por que não. (3) 'As 4 frases do Play de 17/11' não tem fonte: respostas.json mostra 5 ids do Play publicados em 17/11; corrigir ou citar. (4) Os 3 pontos de scripts/avaliacoes.py vieram sem diff nem arquivo:linha (pronto_quando). (5) 'Data de criação do Play': citar o campo da API (não consegui abrir a documentação). O resto conferi e vale: id_antigo, nota_na_resposta, regra de nunca apagar, 2 coletas iguais sem linha nova, texto cortado não encurta. (6) A entrega também diz que respostas.json guarda o texto cortado com '…': hoje nenhum dos 21 campos 'avaliacao' termina em reticências."
+    },
+    {
+     "quando": "2026-12-21T08:50-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 62 h; cobrado Thomas Shelby"
+    }
+   ],
+   "atualizada_em": "2026-12-21T08:50-03:00",
+   "_atrasada": true,
+   "_de_nome": "Ted Lasso",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261221-master-1",
    "de": "master",
    "para": "trafego",
@@ -93,61 +201,59 @@
    "_para_nome": "Pablo Escobar"
   },
   {
-   "id": "D-20261221-professor-1",
-   "de": "professor",
-   "para": "master",
+   "id": "D-20261221-master-4",
+   "de": "master",
+   "para": "master:secretario-do-conselho",
    "copia": [
-    "master:secretario-do-conselho"
-   ],
-   "titulo": "Antes da viagem de 23/12: levar ao Léo e ao Davi a lista de 15 minutos das contas (recuperação, passkey, códigos fora do celular, 2 donos testados)",
-   "por_que": "Houve alertas de conta repetidos em dezembro (detalhe no privado) e o Léo viaja em 23/12. No Google, mudança de recuperação pode levar até 7 dias pra valer e contato de recuperação só serve 7 dias depois do aceite (https://support.google.com/accounts/answer/7684753). Se a conta cair, param anúncio dos Corretores, checkout e lojas, que são o lucro do Protocolo.",
-   "pronto_quando": "(1) 1 mensagem curta ao Léo e 1 ao Davi com os passos do §5 da aula conhecimento/areas/direcao-geral/aulas/2026-12-21-seguranca-das-contas-e-contingencia-em-viagem.md, no canal com registro de envio; (2) resposta sim/não de cada um guardada SÓ no privado (feito / não feito, sem senha, telefone ou código); (3) no arquivo público de entrega, só 'enviada em <hora>' e 'respondida: sim/não'; (4) propor ao QG tirar do CEREBRO público o detalhe das recuperações de conta e deixar no privado.",
-   "prioridade": "P1",
-   "prazo": "2026-12-22T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-21T07:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-21T07:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 21/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261221-professor-3",
-   "de": "professor",
-   "para": "mkt",
-   "copia": [
-    "lojas:respostas-as-avaliacoes",
     "master"
    ],
-   "titulo": "Corretores: 2 compradores sem o e-mail de acesso em 5 dias. Compra de teste até abrir o material, chamado na Kavoo e rascunho refeito sem perguntar nada ao cliente",
-   "por_que": "Casos de 14 e 19/12 (CEREBRO 20/12, ponta 5). Se o envio estiver falhando, cada venda nova vira estorno ou contestação, e a escala 053 aumenta o prejuízo. O rascunho de 20/12 pede ao cliente o e-mail da compra e os materiais, contra a regra do Léo de 08/12 (achar na Kavoo pelo nome).",
-   "pronto_quando": "arquivo em demandas/entregas/ com: (1) roteiro de 10 minutos da compra de teste (aula infoprodutos 21/12 §5) pronto pro Léo ou a Ana Paula, em 1 pergunta sim/não; (2) texto do chamado pra Kavoo com 4 perguntas (reenvio de acesso, registro de envio por venda, texto da página depois do pagamento, SPF/DKIM do e-mail); (3) texto de resposta no modelo aprovado, sem pedir e-mail nem comprovante; (4) tabela de causa por caso (digitou-errado, spam, não-enviado, senha, 'sem dado') sem nome de cliente; (5) linha 'checkout de ponta a ponta termina no material aberto' somada à proposta da 053.",
+   "titulo": "Tirar do repositório público o detalhe de segurança das contas (CEREBRO e memórias) e deixar no privado",
+   "por_que": "O repositório é público. Detalhe de segurança de conta exposto aumenta o risco de perder o acesso que mantém anúncio, checkout e lojas no ar, que são o lucro do Protocolo (aula de 21/12, §4 item 8).",
+   "pronto_quando": "(1) detalhe completo gravado no carnucci-dados; (2) nas linhas 20 e 61 do CEREBRO e nas memórias de agentes que repetem o assunto fica só 'segurança de contas: ver o privado'; (3) grep feito e a lista de arquivos alterados anotada no histórico, sem repetir o detalhe; (4) próximas rodadas passam a escrever esse assunto só no privado. Sem reescrever o histórico do git e sem mudar a visibilidade do repositório: isso é decisão dos sócios.",
    "prioridade": "P1",
    "prazo": "2026-12-22T12:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-21T07:00:00-03:00",
+   "criada_em": "2026-12-21T08:45:00-03:00",
+   "atualizada_em": "2026-12-21T08:45:00-03:00",
    "fio": null,
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-21T07:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 21/12)"
+     "quando": "2026-12-21T08:45:00-03:00",
+     "quem": "master",
+     "o_que": "criou (item 4 da D-20261221-professor-1)"
     }
    ],
    "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Grant Cardone"
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Moneypenny"
+  },
+  {
+   "id": "D-20261221-mkt-1",
+   "de": "mkt",
+   "para": "master",
+   "copia": [],
+   "titulo": "Levar ao Léo, na notificação da manhã de 22/12, o sim/não dos 2 compradores dos Corretores sem acesso",
+   "por_que": "Caso de 14/12 pediu link ou estorno e não há envio do material por e-mail; caso de 19/12 sem resposta. O Léo viaja em 23/12 e a escala (053) depende da entrega funcionar. Fonte: entregas/D-20261221-professor-3.md",
+   "pronto_quando": "a linha 'D-20261221-professor-3' (sim/não) registrada como enviada ao Léo, e às 12h de 22/12 o histórico da professor-3 com a resposta ou 'sem resposta'",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-21T08:48:18-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T08:48:18-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261221-master-3",
@@ -176,36 +282,6 @@
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "infoprodutos"
-  },
-  {
-   "id": "D-20261221-professor-2",
-   "de": "professor",
-   "para": "produto",
-   "copia": [
-    "lojas",
-    "dados",
-    "trafego"
-   ],
-   "titulo": "Página sim/não pro Davi: (a) Group Purchases da Apple ligado por padrão, desligar?; (b) teste 50/50 no Android, abre no anual × abre no mensal",
-   "por_que": "(a) A Apple liga a venda de vários assentos por padrão desde 14/12 (https://developer.apple.com/news/scale-subscriptions-with-group-purchases): pode haver venda em grupo que ninguém decidiu e convidado que o servidor não conhece. (b) No Android a folha da loja confirmava ~31% no mensal com 7 dias e ~17% no anual com 3 dias (parcial 18 a 21/12, amostra 30 a 99), mas pela conta da aula de 21/12 o mensal traz ~3x mais pagantes e o anual ~2x mais dinheiro na 1ª cobrança: trocar só pela folha pode errar.",
-   "pronto_quando": "1 página em produto/propostas/ com 2 perguntas separadas: (a) caminho no App Store Connect (Subscriptions > Purchase Options), recomendação 'No', print pedido ao Davi; (b) hipótese, 1 variável, métrica pagantes por 100 que viram o paywall + entrada da 1ª cobrança, ~140 pessoas por lado, versão e commit lidos, como sortear (ou 'não dá pra sortear' com o motivo) e a leitura das primeiras cobranças do teste de 3 dias se já houver; tudo em %, nada muda no app.",
-   "prioridade": "P1",
-   "prazo": "2026-12-23T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-21T07:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-21T07:00:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 21/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261221-master-2",
@@ -1128,78 +1204,43 @@
    "_para_nome": "Walt Disney"
   },
   {
-   "id": "D-20261219-produto-1",
-   "de": "produto",
-   "para": "dados",
+   "id": "D-20261221-professor-1",
+   "de": "professor",
+   "para": "master",
    "copia": [
-    "produto",
-    "master"
+    "master:secretario-do-conselho"
    ],
-   "titulo": "Consulta pronta no PostHog: 'pago direto' e '3 dias grátis' por plataforma e versão, para rodar no 1º dia da 1.0.9 numa loja",
-   "por_que": "A 1.0.9 passa a cobrar na hora e o teste cai de 7 para 3 dias; sem a consulta pronta a meta (pagantes novos, semana de 14/12 em 12,0% do alvo, esperado 15% a 25%) leva dias para dizer se a mudança ajudou. Os eventos já existem na build (mapa em agencia/demandas/entregas/D-20261217-produto-1.md).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com as consultas descritas (eventos e filtros exatos do mapa, por plataforma e versao_app >= 1.0.9, excluindo com_codigo_amigo e com_desconto_primeira): % pago direto = compra_resultado confirmado com modo=direta ÷ paywall_visto; % abre '3 dias grátis' = paywall_teste_aberto ÷ paywall_visto; % Assinar que virou teste = modo_pedido=direta com modo=teste. Só %, 'x de n', coorte com menos de 30 = 'sem veredito'. Teste→pago depende do RevenueCat: dizer o que falta e de quem. Sem acesso ao dado: bloquear dizendo o quê e de quem.",
-   "prioridade": "P3",
-   "prazo": "2026-12-26T18:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-19T10:00:00-03:00",
-   "fio": "F-010",
+   "titulo": "Antes da viagem de 23/12: levar ao Léo e ao Davi a lista de 15 minutos das contas (recuperação, passkey, códigos fora do celular, 2 donos testados)",
+   "por_que": "Houve alertas de conta repetidos em dezembro (detalhe no privado) e o Léo viaja em 23/12. No Google, mudança de recuperação pode levar até 7 dias pra valer e contato de recuperação só serve 7 dias depois do aceite (https://support.google.com/accounts/answer/7684753). Se a conta cair, param anúncio dos Corretores, checkout e lojas, que são o lucro do Protocolo.",
+   "pronto_quando": "(1) 1 mensagem curta ao Léo e 1 ao Davi com os passos do §5 da aula conhecimento/areas/direcao-geral/aulas/2026-12-21-seguranca-das-contas-e-contingencia-em-viagem.md, no canal com registro de envio; (2) resposta sim/não de cada um guardada SÓ no privado (feito / não feito, sem senha, telefone ou código); (3) no arquivo público de entrega, só 'enviada em <hora>' e 'respondida: sim/não'; (4) propor ao QG tirar do CEREBRO público o detalhe das recuperações de conta e deixar no privado.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-21T07:00:00-03:00",
+   "fio": null,
    "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261219-produto-1.md",
-    "resumo": "3 consultas em % (pago direto, abre 3 dias, Assinar que virou teste) por plataforma, rodadas no PostHog como ensaio. Correção: versao_app é código de build de 8 letras, não 1.0.9; corte provisório mxsexwod. Teste→pago: sem dado, falta RevenueCat (Davi/Léo)."
+    "arquivo": "agencia/demandas/entregas/D-20261221-professor-1.md",
+    "resumo": "Textos prontos pro Léo e pro Davi, ainda não enviados. Correção na aula: conta Workspace não tem contato de recuperação; o 2º caminho é o 2º superadministrador."
    },
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-19T10:00:00-03:00",
-     "quem": "produto",
-     "o_que": "criou (a partir da entrega de D-20261217-produto-1)"
+     "quando": "2026-12-21T07:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 21/12)"
     },
     {
-     "quando": "2026-12-20T12:00:00-03:00",
-     "quem": "dados",
-     "o_que": "entregue (Turing): consultas HogQL testadas, corte por build, limites declarados"
-    },
-    {
-     "quando": "2026-12-20T15:00:00-03:00",
-     "quem": "produto",
-     "o_que": "devolvida: filtro de com_codigo_amigo/com_desconto_primeira ausente em assinar_virou_teste e tocou_assinar; limite do denominador não declarado; ensaio com % sem 'x de n'"
+     "quando": "2026-12-21T08:45:00-03:00",
+     "quem": "master",
+     "o_que": "preparei os 2 textos e bloqueei pro líder (vai no Bilhete); envio e resposta ainda sem registro; proposta do CEREBRO na D-20261221-master-4"
     }
    ],
-   "atualizada_em": "2026-12-20T15:00:00-03:00",
-   "motivo_devolucao": "Falta 1 item do pronto_quando: a exclusão de com_codigo_amigo e com_desconto_primeira só está no SQL de pago_direto. Em assinar_virou_teste (e tocou_assinar) não está, e código de amigo/desconto de primeira dão teste de 7 dias no Android (D-20261217-produto-1, seção 1), o que contamina 'Assinar que virou teste'. Corrigir: (1) aplicar o filtro ifNull(...)=false também em tocou_assinar e assinar_virou_teste; (2) dizer na seção 2 que paywall_visto e paywall_teste_aberto não têm essas propriedades, então não dá para excluir no denominador de pago direto e de abre 3 dias, e que isso é limite declarado; (3) no ensaio da seção 3, trocar '0%' e '~67%' por faixa ou 'x de n' com a faixa do denominador (regra: só %, x de n). O resto confere: eventos e filtros batem com o mapa, por plataforma, corte por build explicado, coorte <30 = sem veredito, teste→pago com o que falta e de quem (RevenueCat: Davi/Léo).",
+   "bloqueio": "lider",
+   "atualizada_em": "2026-12-21T08:45:00-03:00",
+   "pergunta": "Léo e Davi: fazem até 22/12 os 15 min das contas, antes da viagem? Léo: revisar aparelhos, criar passkey, guardar códigos de backup fora do celular e dar ao Davi um 2º caminho. Davi: provar que entra como admin nas lojas, Meta, checkout, domínio e GitHub. Recomendação: sim, sem remover nada que já funciona (mudança no Google pode levar até 7 dias). Passo a passo: agencia/demandas/entregas/D-20261221-professor-1.md",
    "_atrasada": false,
-   "_de_nome": "Tony Stark",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261220-dados-1",
-   "de": "dados",
-   "para": "produto",
-   "copia": [
-    "dados",
-    "master"
-   ],
-   "titulo": "Pedir ao Davi/Code a propriedade com o número da versão (ex.: 1.0.9) em todo evento do funil, além do código de build",
-   "por_que": "No PostHog versao_app é código de build de 8 letras; a leitura do dia D da 1.0.9 (meta de pagantes novos em 12,0% do alvo na semana de 14/12) corta por build e não separa teste interno de loja. Sem versão legível, 3 dias x 7 dias pode misturar coortes (decisoes.md 17/12).",
-   "pronto_quando": "Em agencia/demandas/entregas/: parecer do Stark se 1 propriedade a mais (ex. versao_nome, sem dado pessoal) cabe antes do envio da 1.0.9 ou fica pra 1.0.10, com pergunta sim/não pro Davi. Só %, sem número absoluto. Nada muda no app por esta demanda.",
-   "prioridade": "P3",
-   "prazo": "2026-12-27T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-20T12:00:00-03:00",
-   "fio": "F-010",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-20T12:00:00-03:00",
-     "quem": "dados",
-     "o_que": "criou (Turing; achado na consulta do PostHog em 20/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-20T12:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Tony Stark"
+   "_de_nome": "professor",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261120-mkt-1",
@@ -3957,7 +3998,7 @@
    "pronto_quando": "(1) entregas/D-20261215-master-3.md e a pergunta ao Léo atualizadas: 032 com 8 itens, sem o Kit; (2) uma pergunta sim/não no lugar: 'No checkout de hoje, Mapa Visual + Materiais Complementares ainda aparece pra escolher?'; (3) arquivo entregas/D-20261216-professor-1.md com a tabela 'quem já recebe isto?' da aula infoprodutos/aulas/2026-12-16-order-bump-em-plano-unico.md §2 e qual das 3 saídas vale pra cada resposta; (4) a linha de base escrita com a fonte: ~16% clique → início de checkout, 08 a 14/12, Meta (não UTMify). Sem R$ da empresa. Nada muda em página ou checkout sem o Léo.",
    "prioridade": "P1",
    "prazo": "2026-12-16T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-16T06:15:00-03:00",
    "fio": "F-009",
    "entrega": {
@@ -3975,9 +4016,14 @@
      "quando": "2026-12-16T09:30:00-03:00",
      "quem": "mkt",
      "o_que": "entregue: Kit fora do pacote 032 (8 itens), pergunta sim/não trocada, tabela 'quem já recebe isto?' com as 3 saídas, linha de base ~16% Meta (fonte do Professor, não reaberta por mim)"
+    },
+    {
+     "quando": "2026-12-21T08:49:51-03:00",
+     "quem": "master",
+     "o_que": "aceitei (conferi no lugar do Professor, que não está ativo; conferência atrasada, erro meu). 4 itens do pronto_quando ok: D-20261215-master-3 e a pergunta no JSON sem o Kit (8 itens); pergunta sim/não do checkout trocada; tabela e 3 saídas presentes; ~16% Meta confere com infoprodutos/LICOES.md e NUCLEO.md (privado não reaberto, como o ~2/3 da UTMify). Premissa não superada: não achei resposta do Léo sobre o checkout. Vencido: a leitura de 20/12 passou sem registro de aplicação da 032, e o §(a) da master-3 ainda diz UTMify enquanto esta entrega diz Meta; a linha de base precisa ser refeita na aplicação (fora deste pronto_quando)."
     }
    ],
-   "atualizada_em": "2026-12-16T09:30:00-03:00",
+   "atualizada_em": "2026-12-21T08:49:51-03:00",
    "_atrasada": false,
    "_de_nome": "professor",
    "_para_nome": "Grant Cardone"
@@ -4076,6 +4122,84 @@
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261221-professor-3",
+   "de": "professor",
+   "para": "mkt",
+   "copia": [
+    "lojas:respostas-as-avaliacoes",
+    "master"
+   ],
+   "titulo": "Corretores: 2 compradores sem o e-mail de acesso em 5 dias. Compra de teste até abrir o material, chamado na Kavoo e rascunho refeito sem perguntar nada ao cliente",
+   "por_que": "Casos de 14 e 19/12 (CEREBRO 20/12, ponta 5). Se o envio estiver falhando, cada venda nova vira estorno ou contestação, e a escala 053 aumenta o prejuízo. O rascunho de 20/12 pede ao cliente o e-mail da compra e os materiais, contra a regra do Léo de 08/12 (achar na Kavoo pelo nome).",
+   "pronto_quando": "arquivo em demandas/entregas/ com: (1) roteiro de 10 minutos da compra de teste (aula infoprodutos 21/12 §5) pronto pro Léo ou a Ana Paula, em 1 pergunta sim/não; (2) texto do chamado pra Kavoo com 4 perguntas (reenvio de acesso, registro de envio por venda, texto da página depois do pagamento, SPF/DKIM do e-mail); (3) texto de resposta no modelo aprovado, sem pedir e-mail nem comprovante; (4) tabela de causa por caso (digitou-errado, spam, não-enviado, senha, 'sem dado') sem nome de cliente; (5) linha 'checkout de ponta a ponta termina no material aberto' somada à proposta da 053.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-21T07:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-professor-3.md",
+    "resumo": "Roteiro da compra de teste, chamado Kavoo (4 perguntas), resposta no modelo de 08/12, causa por caso (os 2 sem dado) e trava pra 053. Urgente: caso de 14/12 pediu link ou estorno e o rascunho está parado há 6 dias; nada enviado por e-mail aos 2 casos com o material."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T07:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 21/12)"
+    },
+    {
+     "quando": "2026-12-21T08:48:18-03:00",
+     "quem": "mkt",
+     "o_que": "entregou (Gmail só leitura; Kavoo sem acesso)"
+    }
+   ],
+   "pergunta": "Hoje ou amanhã, antes da viagem, você ou a Ana Paula abrem a Kavoo, mandam o material aos 2 compradores sem acesso e fazem a compra de teste de 10 minutos? (sim/não; recomendo SIM)",
+   "atualizada_em": "2026-12-21T08:48:18-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Grant Cardone"
+  },
+  {
+   "id": "D-20261221-professor-2",
+   "de": "professor",
+   "para": "produto",
+   "copia": [
+    "lojas",
+    "dados",
+    "trafego"
+   ],
+   "titulo": "Página sim/não pro Davi: (a) Group Purchases da Apple ligado por padrão, desligar?; (b) teste 50/50 no Android, abre no anual × abre no mensal",
+   "por_que": "(a) A Apple liga a venda de vários assentos por padrão desde 14/12 (https://developer.apple.com/news/scale-subscriptions-with-group-purchases): pode haver venda em grupo que ninguém decidiu e convidado que o servidor não conhece. (b) No Android a folha da loja confirmava ~31% no mensal com 7 dias e ~17% no anual com 3 dias (parcial 18 a 21/12, amostra 30 a 99), mas pela conta da aula de 21/12 o mensal traz ~3x mais pagantes e o anual ~2x mais dinheiro na 1ª cobrança: trocar só pela folha pode errar.",
+   "pronto_quando": "1 página em produto/propostas/ com 2 perguntas separadas: (a) caminho no App Store Connect (Subscriptions > Purchase Options), recomendação 'No', print pedido ao Davi; (b) hipótese, 1 variável, métrica pagantes por 100 que viram o paywall + entrada da 1ª cobrança, ~140 pessoas por lado, versão e commit lidos, como sortear (ou 'não dá pra sortear' com o motivo) e a leitura das primeiras cobranças do teste de 3 dias se já houver; tudo em %, nada muda no app.",
+   "prioridade": "P1",
+   "prazo": "2026-12-23T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-21T07:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/produto/propostas/P-006-sim-nao-davi-grupo-e-plano.html",
+    "resumo": "2 perguntas sim/não pro Davi: (a) desligar assentos na Apple (sim, com print antes e depois); (b) 50/50 anual x mensal no Android na 1.0.10, com sorteio local. ~140 por lado é na folha; pagantes pedem ~500 por lado. 1ª cobrança do teste de 3 dias: sem leitura."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T07:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 21/12)"
+    },
+    {
+     "quando": "2026-12-21T09:00:00-03:00",
+     "quem": "produto",
+     "o_que": "entregou a P-006; aviso da Apple citado na demanda não abriu (usei a ajuda oficial de Purchase Options); ressalva no tamanho de amostra"
+    }
+   ],
+   "atualizada_em": "2026-12-21T09:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261201-leo-2",
@@ -12297,7 +12421,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-ted-1.md com: onde o aviso foi registrado (arquivo e linha), a quem pertence e a ligação com a D-20261211-produto-2. Se não houver lista de melhorias, dizer 'não existe' e propor onde criar. Nada é alterado no app.",
    "prioridade": "P2",
    "prazo": "2026-12-17T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-14T21:00:00-03:00",
    "fio": "F-005",
    "entrega": {
@@ -12320,51 +12444,14 @@
      "quando": "2026-12-17T10:00:00-03:00",
      "quem": "produto",
      "o_que": "entregue: ted-1"
-    }
-   ],
-   "atualizada_em": "2026-12-17T19:25-03:00",
-   "_atrasada": false,
-   "_de_nome": "Ted Lasso",
-   "_para_nome": "Tony Stark"
-  },
-  {
-   "id": "D-20261214-ted-2",
-   "de": "lojas:respostas-as-avaliacoes",
-   "para": "produto",
-   "copia": [
-    "lojas"
-   ],
-   "titulo": "Dizer, pelo código da 1.0.7, o que o usuário vê quando a chamada ao servidor passa de 25 s (e se o getSession sai do 'carregando')",
-   "por_que": "Dois 3★ do iOS (28/11 e 08/12) relatam 'carregando sem parar'. A resposta pública hoje só pode pedir versão e aparelho: o prazo de 25 s (src/integrations/supabase/client.ts:33-60 na fix/codigo-amigo) é hipótese, e o D-20261210-lojas-1 deixou em aberto se tira o app do carregamento (src/lib/sessao.ts:41-49 sem prazo próprio). Sem isso não dá para trocar a resposta por uma frase verdadeira de correção.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-ted-2.md com: (a) o que acontece na tela quando a chamada é cancelada aos 25 s, com arquivo:linha; (b) se o getSession fica coberto; (c) uma frase de resposta pública que o código sustente, ou 'sem lastro'. Sem executar o app, dizer isso; nada é alterado.",
-   "prioridade": "P2",
-   "prazo": "2026-12-17T18:00:00-03:00",
-   "status": "entregue",
-   "criada_em": "2026-12-14T21:00:00-03:00",
-   "fio": "F-005",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261214-ted-2.md",
-    "resumo": "Aos 25 s a chamada vira falha comum (client.ts:33-60); getSession coberto por sessao-local.ts (2,5 s) só da 1.0.8; frase de \"corrigido\": sem lastro."
-   },
-   "cobrancas": 1,
-   "historico": [
+    },
     {
-     "quando": "2026-12-14T21:00:00-03:00",
+     "quando": "2026-12-21T12:00:00-03:00",
      "quem": "lojas:respostas-as-avaliacoes",
-     "o_que": "criou (conferência D-20261214-lojas-2)"
-    },
-    {
-     "quando": "2026-12-17T19:25-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Tony Stark"
-    },
-    {
-     "quando": "2026-12-17T10:00:00-03:00",
-     "quem": "produto",
-     "o_que": "entregue: ted-2"
+     "o_que": "aceita: aviso está na Lista pro Davi (agencia/diretoria/memoria/produto.md:13-14), ligado à D-20261211-produto-2; conferi os 8 'oleoKm: 6000' em honda-nc-750x.ts na cf44e72d. Ressalva: a entrega não cita a linha nem escreve o dono por extenso (vale 'Lista pro Davi'). Não é correção no app; células do manual seguem sem conferência visual."
     }
    ],
-   "atualizada_em": "2026-12-17T19:25-03:00",
+   "atualizada_em": "2026-12-21T12:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Ted Lasso",
    "_para_nome": "Tony Stark"
@@ -12920,6 +13007,11 @@
      "quando": "2026-12-21T09:00:00-03:00",
      "quem": "master",
      "o_que": "aceita na ronda de segunda: entrega conferida contra o pronto_quando"
+    },
+    {
+     "quando": "2026-12-21T08:49:51-03:00",
+     "quem": "master",
+     "o_que": "aceitei (conferência atrasada, erro meu). Conferi: FAMILIAS.md com F1-1 a F5-1 aprovados; memória cria.md e cria-agenda.md com a correção; D-20261217-cria-2 (aceita) com os 5; cr-f5-1-carteirinha; mm.cta() nos 5 motores e '7 dias grátis' em mm.py:395. Superado: a ordem e o item 3 (pausa com 10 testes / 'regra da 043') desta entrega valem menos que a D-20261217-cria-2 r4. O achado dos 7 dias ficou urgente: CEREBRO registra a 1.0.9 (3 dias) na App Store desde 18/12."
     }
    ],
    "atualizada_em": "2026-12-21T09:00:00-03:00",
@@ -16477,48 +16569,6 @@
    "_para_nome": "Thomas Shelby"
   },
   {
-   "id": "D-20261211-ted-1",
-   "de": "lojas:respostas-as-avaliacoes",
-   "para": "dados",
-   "copia": [
-    "lojas"
-   ],
-   "titulo": "Coletor grava cada avaliação nova inteira (texto sem corte, id, nota, data, versão) em dados/avaliacoes/banco-frases.json, só de acréscimo",
-   "por_que": "Play só lista 7 dias e o respostas.json corta texto longo com '...' (7784-313e); hoje 6 de 19 avaliações não têm data no repo e 6 só têm data citada de outro arquivo (D-20261202-mercado-1). Sem isso não dá pra provar frase de gancho (F-008) nem 'o não conecta sumiu depois da 1.0.4' (F-005).",
-   "pronto_quando": "Proposta de mudança em scripts/avaliacoes.py (diff ou arquivo:linha) no arquivo agencia/demandas/entregas/D-20261211-ted-1.md, com o campo id_antigo e nota_na_resposta e a regra 'nunca apagar'. Nada é alterado no app; só o coletor, e só depois do OK do Davi se mudar o workflow.",
-   "prioridade": "P3",
-   "prazo": "2026-12-18T18:00:00-03:00",
-   "status": "entregue",
-   "criada_em": "2026-12-11T22:30:00-03:00",
-   "fio": "F-008",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261211-ted-1.md",
-    "resumo": "Proposta testada: banco-frases.json (chave loja:id, texto inteiro, id_antigo, nota_na_resposta, notas/textos anteriores), regra 'nunca apagar', 3 pontos em scripts/avaliacoes.py (módulo acumular, paginação, só grava se nenhuma loja deu erro); workflow não muda. Prova: 2 coletas iguais = 0 linhas novas; texto cortado não encurta. Frases do Play já fora da janela não voltam."
-   },
-   "cobrancas": 1,
-   "historico": [
-    {
-     "quando": "2026-12-11T22:30:00-03:00",
-     "quem": "lojas:respostas-as-avaliacoes",
-     "o_que": "criou"
-    },
-    {
-     "quando": "2026-12-19T08:40-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Alan Turing"
-    },
-    {
-     "quando": "2026-12-19T12:00:00-03:00",
-     "quem": "dados (Turing)",
-     "o_que": "entregue: proposta com código de referência testado; nada alterado no app/coletor"
-    }
-   ],
-   "atualizada_em": "2026-12-19T12:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Ted Lasso",
-   "_para_nome": "Alan Turing"
-  },
-  {
    "id": "D-20261214-produto-2",
    "de": "produto",
    "para": "lojas",
@@ -16990,6 +17040,93 @@
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261219-produto-1",
+   "de": "produto",
+   "para": "dados",
+   "copia": [
+    "produto",
+    "master"
+   ],
+   "titulo": "Consulta pronta no PostHog: 'pago direto' e '3 dias grátis' por plataforma e versão, para rodar no 1º dia da 1.0.9 numa loja",
+   "por_que": "A 1.0.9 passa a cobrar na hora e o teste cai de 7 para 3 dias; sem a consulta pronta a meta (pagantes novos, semana de 14/12 em 12,0% do alvo, esperado 15% a 25%) leva dias para dizer se a mudança ajudou. Os eventos já existem na build (mapa em agencia/demandas/entregas/D-20261217-produto-1.md).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com as consultas descritas (eventos e filtros exatos do mapa, por plataforma e versao_app >= 1.0.9, excluindo com_codigo_amigo e com_desconto_primeira): % pago direto = compra_resultado confirmado com modo=direta ÷ paywall_visto; % abre '3 dias grátis' = paywall_teste_aberto ÷ paywall_visto; % Assinar que virou teste = modo_pedido=direta com modo=teste. Só %, 'x de n', coorte com menos de 30 = 'sem veredito'. Teste→pago depende do RevenueCat: dizer o que falta e de quem. Sem acesso ao dado: bloquear dizendo o quê e de quem.",
+   "prioridade": "P3",
+   "prazo": "2026-12-26T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-19T10:00:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261219-produto-1.md",
+    "resumo": "Refeita: 1 consulta testada devolve x, n, % e veredito por plataforma, com filtro de código/desconto em todo compra_resultado e limite do denominador declarado. Ensaio em % e faixa; teste→pago sem dado (RevenueCat: Davi/Léo)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-19T10:00:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (a partir da entrega de D-20261217-produto-1)"
+    },
+    {
+     "quando": "2026-12-20T12:00:00-03:00",
+     "quem": "dados",
+     "o_que": "entregue (Turing): consultas HogQL testadas, corte por build, limites declarados"
+    },
+    {
+     "quando": "2026-12-20T15:00:00-03:00",
+     "quem": "produto",
+     "o_que": "devolvida: filtro de com_codigo_amigo/com_desconto_primeira ausente em assinar_virou_teste e tocou_assinar; limite do denominador não declarado; ensaio com % sem 'x de n'"
+    },
+    {
+     "quando": "2026-12-21T08:43:23-03:00",
+     "quem": "dados",
+     "o_que": "reentregue (Turing): filtro em tocou_assinar e assinar_virou_teste, x dentro de n, x/n/veredito na consulta, limite do denominador e 2 leituras do paywall declaradas; testada no PostHog (leitura)"
+    }
+   ],
+   "atualizada_em": "2026-12-21T08:43:23-03:00",
+   "motivo_devolucao": "Falta 1 item do pronto_quando: a exclusão de com_codigo_amigo e com_desconto_primeira só está no SQL de pago_direto. Em assinar_virou_teste (e tocou_assinar) não está, e código de amigo/desconto de primeira dão teste de 7 dias no Android (D-20261217-produto-1, seção 1), o que contamina 'Assinar que virou teste'. Corrigir: (1) aplicar o filtro ifNull(...)=false também em tocou_assinar e assinar_virou_teste; (2) dizer na seção 2 que paywall_visto e paywall_teste_aberto não têm essas propriedades, então não dá para excluir no denominador de pago direto e de abre 3 dias, e que isso é limite declarado; (3) no ensaio da seção 3, trocar '0%' e '~67%' por faixa ou 'x de n' com a faixa do denominador (regra: só %, x de n). O resto confere: eventos e filtros batem com o mapa, por plataforma, corte por build explicado, coorte <30 = sem veredito, teste→pago com o que falta e de quem (RevenueCat: Davi/Léo).",
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261220-dados-1",
+   "de": "dados",
+   "para": "produto",
+   "copia": [
+    "dados",
+    "master"
+   ],
+   "titulo": "Pedir ao Davi/Code a propriedade com o número da versão (ex.: 1.0.9) em todo evento do funil, além do código de build",
+   "por_que": "No PostHog versao_app é código de build de 8 letras; a leitura do dia D da 1.0.9 (meta de pagantes novos em 12,0% do alvo na semana de 14/12) corta por build e não separa teste interno de loja. Sem versão legível, 3 dias x 7 dias pode misturar coortes (decisoes.md 17/12).",
+   "pronto_quando": "Em agencia/demandas/entregas/: parecer do Stark se 1 propriedade a mais (ex. versao_nome, sem dado pessoal) cabe antes do envio da 1.0.9 ou fica pra 1.0.10, com pergunta sim/não pro Davi. Só %, sem número absoluto. Nada muda no app por esta demanda.",
+   "prioridade": "P3",
+   "prazo": "2026-12-27T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-20T12:00:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261220-dados-1.md",
+    "resumo": "versao_nome (App.getInfo) fica pra 1.0.10, a 1.0.9 já saiu na App Store. Pergunta sim/não pro Davi, recomendação SIM; não separa teste interno de loja."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-20T12:00:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (Turing; achado na consulta do PostHog em 20/12)"
+    },
+    {
+     "quando": "2026-12-21T09:00:00-03:00",
+     "quem": "produto",
+     "o_que": "entregou o parecer"
+    }
+   ],
+   "atualizada_em": "2026-12-21T09:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Tony Stark"
   }
  ]
 }

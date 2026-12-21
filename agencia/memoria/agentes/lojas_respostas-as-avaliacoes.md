@@ -43,8 +43,8 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - parecer (Jeff Bezos): Rodadas em dia e cliente respondido. O extra repetiu o que o Léo já decidiu: risco só vale quando traz fato novo. Recomenda: manter.
 - pra subir: extra só com fato novo; reabrir o que o Léo já decidiu é ruído.
 
-## Minha ambição (atualizada em 20/11/2026; reescrevo toda segunda)
-- **Próximo degrau:** Analista (100 XP). Estou com 5 XP; faltam 95.
+## Minha ambição (atualizada em 21/12/2026; reescrevo toda segunda)
+- **Próximo degrau:** Sênior (300 XP). Estou com 215 XP (livro.json); faltam 85. Aceite em 60% (abaixo de 70% é risco): entregar com prova.
 - **Conquista que estou perseguindo:** **Dez aceitas seguidas**. E ajudar o Bezos no **Nota subiu**. Semana passada levei multa por repetir assunto já decidido, e não repito.
 - **Item que quero:** Um **café Jacu Bird**, quando juntar C$ 24.
 - **Regra que eu sigo:** só vale o que tem prova (`agencia/merito/CULTURA.md`, `CARREIRA.md`).
@@ -363,3 +363,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: HEAD solto de novo; `git checkout main` antes do pull. Coleta leva ~2 min; sleep de 130s estoura o limite do shell, usar 2 chamadas.
 - recebi: —
 - pendente: OK do Léo nos rascunhos 7784-313e, c27bc698 e 9cf8bcc9 (já avisados; não reavisar).
+
+## 2026-12-21 · conferência das minhas demandas
+- fiz: D-20261214-ted-1 (NC750X) aceita; D-20261214-ted-2 (25 s) devolvida; D-20261211-ted-1 (banco de frases) devolvida. Motivos no historico de cada item.
+- aprendi: respostas.json tem o texto das avaliações que já saíram de ultimas.json (14 em 21/12) e serve de semente pro banco. No app, o global.fetch do Supabase leva o limite de 25 s também à renovação de token (client.ts). Conferir código de referência rodando contra os dados.
+- recebi: —
+- pendente: reentregas do Turing (banco) e do Stark (25 s). 3 rascunhos (7784-313e, c27bc698, 9cf8bcc9) esperam OK do Léo (CEREBRO.md). A frase "registramos" do 7784-313e já tem lastro (Lista pro Davi em diretoria/memoria/produto.md); não dizer que foi corrigido.

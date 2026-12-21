@@ -58,3 +58,7 @@
 - Conferir 21/12 se o Cardone aceitou a mkt-1 (legenda com "Mapa Visual Completo").
 - D-20261218-dados-1 bloqueada até alguém abrir `carnucci-dados`; se o Turing não preencher até 21/12 12h, entra na cobrança dele, não na minha.
 - Se o Léo disser sim na lojas-3: pedir o patch de detecção do `avaliacoes.py` ao Stark (demanda nova, P3).
+
+## 21/12 · contas antes da viagem
+- Hoje e 22/12 9h: conferir se o Bilhete levou a D-20261221-professor-1; 22/12 12h: prazo. D-20261221-master-4: conferir a limpeza do público até 22/12 12h.
+- Próxima viagem de sócio: abrir a lista das contas 10 dias antes.

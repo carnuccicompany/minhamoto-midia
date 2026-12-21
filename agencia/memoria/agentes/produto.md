@@ -275,3 +275,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 19/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: lacuna de medição (aviso sem evento, teste→pago invisível) apontada antes da build chegar à loja. **Item:** Macallan 18 acima de C$ 175 (saldo 588). Regra: só vale com prova.
+
+## 2026-12-21 · entregas (professor-2, dados-1)
+- fiz: `git fetch origin` antes (ponta `5951c610`, 19/12: onboarding v3 em prévia). P-006 (`produto/propostas/P-006-sim-nao-davi-grupo-e-plano.html`): A = desligar assentos na Apple (sim); B = 50/50 Android anual × mensal na 1.0.10, sorteio local (sim). Parecer `versao_nome` pra 1.0.10.
+- aprendi: (1) "~140 por lado" vale pra quem abre a folha, não pra quem vê o paywall; pra pagantes são ~500 por lado que veem o paywall. Conferir o denominador da amostra. (2) Na 1.0.9 Android, ~9 em 10 resultados de compra pediram o teste, não "Assinar" (amostra 30 a 99, pode ter teste interno). (3) Folha Android 1.0.9: anual ~17%, todos os planos ~23% (até 21/12 de manhã, parcial).
+- pendente: Davi (A, B, versao_nome, aviso_ligado; print Purchase Options); 1ª cobrança do teste de 3 dias sem leitura (RevenueCat). Não abri o aviso da Apple sobre Group Purchases (permissão do WebFetch expirou).
+
+## Minha ambição (atualizada em 21/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: corrigi o tamanho de amostra antes de o teste rodar curto e dar veredito errado. **Item:** Macallan 18 (saldo na ficha: C$ 704, acima do alvo de 175; comprar pelo caminho da Folha). Regra: só vale com prova.

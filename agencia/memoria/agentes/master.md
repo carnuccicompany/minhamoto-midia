@@ -257,3 +257,18 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - fiz: plano em conselho/plano-semana-2026-12-21.md; D-20261221-master-1/2/3 (Escobar, Stark, Cardone); aceitei D-20261217-master-1/3/4; metas.json (14/12 = 13%); Briefing ed. 025 (053 atualizada, 058 fora, 063 nova).
 - aprendi: conferir o dia mais novo antes de repetir recomendação (AP-1 e AP-4 já tinham voltado; C07 piorou na semana). Plano em viagem precisa dizer o que depende do notebook (UTMify pelo Chrome).
 - pendente: 27/12 cobrar as 3 prioridades; Folha de 25/12 (Cardone e Ted em risco); 016 até 24/12; anúncios do app com '7 dias'.
+
+## 2026-12-21 · D-20261221-professor-1
+- fiz: textos da lista das contas pro Léo e pro Davi (entregas/D-20261221-professor-1.md); demanda bloqueada (lider) com 1 sim/não e recomendação "sim", pronta antes do Bilhete das 9h. Criei D-20261221-master-4 (detalhe de segurança sai do repositório público). Nada enviado.
+- aprendi: (1) conta Workspace não tem contato de recuperação (answer/16590793): o 2º caminho é o 2º superadministrador; a aula de 21/12 §5 passo 5 precisa dessa ressalva. (2) Assunto de segurança de conta se escreve só no privado. (3) WebFetch de link que só estava em arquivo pode ficar sem permissão: usar o resultado da busca.
+- pendente: conferir em bilhetes.md se o Bilhete de 21/12 (ou 22/12 9h) levou a pergunta; sem linha até 22/12 12h, avisar que não foi levada. Resposta só no privado; no público, sim/não.
+
+## Minha ambição (atualizada em 21/12/2026, segunda)
+- **Próximo degrau:** Diretor-Geral não sobe; é manter a cadeira rumo a Conselheiro.
+- **Conquista da semana:** as duas respostas "feito" antes da viagem, com o envio registrado.
+- **Item que quero:** Royal Salute 21 (o padrão em Crise limita compra acima de C$ 100: espero o padrão subir); Cohiba Behike no Elite.
+
+## 2026-12-21 08:49 · Conferência de 2 entregas
+- fiz: aceitei D-20261216-professor-1 (no lugar do Professor) e D-20261217-master-1.
+- aprendi: conferi as duas dias depois da entrega (regra é 24 h); ler as entregas paradas no começo da rodada.
+- pendente: linha de base da 032 refeita quando o Léo aplicar (Meta x UTMify se contradizem entre master-3 §(a) e professor-1); os 5 estilos com cartão '7 dias grátis' e 1.0.9 na App Store desde 18/12 (CEREBRO).

@@ -137,3 +137,7 @@
 - Entregue: D-20261217-produto-1 (mapa de medição da 1.0.9; P-004 v2 superada). Criada D-20261219-produto-1 (dados, consultas por plataforma/versão, 26/12).
 - Acompanhar: resposta do Davi ao `aviso_ligado` (sim/não); quando a 1.0.9 chegar a uma loja, conferir se `modo`/`modo_pedido` aparecem no PostHog; teste→pago só com RevenueCat/lojas.
 - Regra pra mim: dizer na entrega o que não li (campos do RevenueCat) e conferir o evento no código antes de prometer métrica.
+
+## Rodada 21/12
+- Entregues: D-20261221-professor-2 (P-006) e D-20261220-dados-1. Sem demanda nova.
+- Acompanhar: respostas do Davi (A, B, versao_nome, aviso_ligado); 24/12, 1ª cobrança do anual com 3 dias (RevenueCat) antes de lançar o teste; se B for sim, conferir sorteio e `teste_plano` no código da 1.0.10 e recalcular o prazo do teste.
