@@ -120,3 +120,7 @@
 ## Atualização 19/12
 - D-20261217-produto-3 devolvida e reentregue: 19 marcações novas de 'oferta mudou pra 3 dias' (md + comentários dos .py), placeholder corrigido, texto alinhado. Aprendi: antes de dizer 'marquei', contar linhas marcadas por grep.
 - Perguntas ao Léo (sim/não) seguem na entrega: trocar 7→3 no dia da 1.0.9; tirar criativos com '7 dias grátis' no mesmo dia.
+
+## Atualização 21/12 (relatório semanal)
+- Play 4,05, iOS 4,3 na janela. Sem proposta de ASO pronta. Sem demanda nova.
+- Calendário: 24/12 pagamento do Play (conferir no Console) e fim da aposta "Loja sem promessa quebrada"; 29/12 lembrar Apple 12/01/2027; 01/02/2027 trader; 15/02/2027 DEX.

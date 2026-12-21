@@ -270,3 +270,8 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 
 ## 2026-12-19 · Devolução produto-3
 - fiz: reentrega com 19 marcações que faltavam; aprendi: conferir contagem por grep antes de escrever 'marquei todos'; erro do placeholder f-string não renderizado vira regra: reler o .md final antes de entregar.
+
+## 2026-12-21 · Relatório semanal
+- fiz: relatorio-2026-12-21.md (semana 14 a 20/12).
+- aprendi: Play 4,05 (Console 18/12; era 3,82); iOS 4,3 na janela; 0 avaliação nova de 1–3★; "carregando" sem relato novo desde 08/12, sem prova de correção. 1.0.9 no iOS desde 18/12 (teste de 3 dias). Abrir página das lojas pelo web-fetch pede permissão que ninguém dá em execução agendada (PROVENANCE_REQUIRED): não insistir.
+- pendente: OK do Léo (7784-313e; textos no ar de 7b68d472 e 28/11); Davi testar carregamento na 1.0.9; pagamento do Play 24/12.
