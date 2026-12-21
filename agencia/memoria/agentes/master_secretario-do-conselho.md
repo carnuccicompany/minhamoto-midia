@@ -225,3 +225,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 20/12; 5 conversas em 24h. 1 assunto novo (Cardone: comprador dos Corretores sem o e-mail de senha da Kavoo, rascunho pronto pedindo o e-mail da compra e os materiais). Atualizei 2 itens (robô da troca repetiu a E09, 4ª vez; DAS vence hoje, domingo). Nada enviado pelo Léo desde 18/12, nenhum item baixado. Correspondência atualizada no repositório privado. 1 extra (4 cópias em 72 publicações, uma por dia desde 18/12).
 - aprendi: quando o comprador não diz quais materiais comprou, o rascunho pede o e-mail da compra e o comprovante em vez de mandar link; 2º caso de e-mail de acesso da Kavoo que não chega em 5 dias.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); correção do robô da troca precisa do OK do Léo antes de 23/12.
+
+## 2026-12-21 07:55
+- fiz: resumo da caixa de 21/12; 8 conversas em 24h. 2 assuntos novos (Escobar: aviso de segurança de um perfil de Instagram da casa; Stark: pedido da Biz 100, rascunho pronto). Atualizei 2 itens (robô da troca repetiu a DV15, 5ª vez; 1.0.9 já na App Store) e baixei 2 (DAS, pago segundo o Léo em 19/12; 1.0.8, substituída). Correspondência atualizada no repositório privado. 1 extra (Biz 100 fora do catálogo).
+- aprendi: antes de repetir item antigo, cruzar com `agencia/CEREBRO.md` e `carnucci-dados/desempenho/ALERTAS.md`: o DAS ficou 1 dia a mais como pendente na minha caixa porque a confirmação do Léo estava lá, não no Gmail.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); OK do Léo pro robô da troca e segurança das contas antes de 23/12; aviso semanal da Spedy ainda não tinha chegado às 7h53.
