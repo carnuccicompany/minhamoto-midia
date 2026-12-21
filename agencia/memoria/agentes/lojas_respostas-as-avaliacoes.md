@@ -369,3 +369,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: respostas.json tem o texto das avaliações que já saíram de ultimas.json (14 em 21/12) e serve de semente pro banco. No app, o global.fetch do Supabase leva o limite de 25 s também à renovação de token (client.ts). Conferir código de referência rodando contra os dados.
 - recebi: —
 - pendente: reentregas do Turing (banco) e do Stark (25 s). 3 rascunhos (7784-313e, c27bc698, 9cf8bcc9) esperam OK do Léo (CEREBRO.md). A frase "registramos" do 7784-313e já tem lastro (Lista pro Davi em diretoria/memoria/produto.md); não dizer que foi corrigido.
+
+## 2026-12-21 13:20
+- fiz: coleta 21/12 16:15Z (Play 3, App Store 6). Nova sem resposta: Play adc1303f (3★, "muito caro"), rascunho escrito e avisado ao Léo. Nada publicado. 1 extra (preço repetido).
+- aprendi: HEAD solto de novo; `git checkout main` antes do pull. Coleta pronta em ~115s.
+- recebi: —
+- pendente: OK do Léo nos rascunhos adc1303f, 7784-313e, c27bc698 e 9cf8bcc9 (já avisados; não reavisar).
