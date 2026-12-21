@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-20T08:45:00-03:00",
+ "rodada": "2026-12-20T21:45:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Vigia atual PENDING = esta rodada). Nada re-disparado por falha.",
+  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Vigia PENDING = esta rodada). Nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,26 +17,33 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas disparada 1x (P1 master-2 aberta/atrasada, Mesa não rodou hoje)",
-  "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
+  "Mesa de Demandas não disparada: já rodou hoje 08h41",
+  "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)",
+  "Anotada em PENDENCIAS a reincidência da duplicata no trocar.yml"
  ],
  "alertas": [
-  "fila parada em 26 posts (publicação automática desligada por decisão do Léo em 11/12; já avisado antes)"
+  "fila parada em 26 posts (publicação automática desligada pelo Léo em 11/12; já avisado)",
+  "trocar.yml: DV15 saiu 2x no Instagram antigo em 20/12; causa já registrada em 16/12, correção espera OK do Léo (não urgente)"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-20",
+  "data_utc_hoje": "2026-12-21",
   "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-12-20.json",
+  "coletado_em_brt": "2026-12-20T05:45-03:00",
   "erros": [],
-  "linha": "insights-2026-12-20.json coletado 20/12 05h45 BRT · erros vazio"
+  "dias_sem_arquivo_7d": [],
+  "valor_repetido": 1,
+  "linha": "último insights-2026-12-20.json coletado 2026-12-20T05:45-03:00 BRT · aguardando o cron das 23h41 BRT (arquivo de 2026-12-21 ainda não saiu; último: 2026-12-20) · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [
-   "D-20261210-master-2 (venceu 18/12 12h; depende do QG editar a tarefa Arquivista; cobrada pela Mesa 18/12)"
+   "D-20261210-master-2 (venceu 18/12 12h; atrasada 2d+; depende do QG editar a tarefa Arquivista; cobrada pela Mesa 20/12 08h42)"
   ],
-  "atrasadas_2d+": [],
-  "mesa": "disparada 20/12 08h41; regular próxima 23/12"
+  "atrasadas_2d+": [
+   "D-20261210-master-2"
+  ],
+  "mesa": "já rodou hoje 08h41; regular próxima 23/12"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
