@@ -31,10 +31,10 @@
       "o_que": "entregue: antigo preenchido nos 5 itens, ids conferidos com estado.json"
     },
     {
-      "quando": "2026-12-21T08:50:00-03:00",
+      "quando": "2026-12-21T08:30:00-03:00",
       "quem": "dados:relatorio-semanal",
       "o_que": "aceita: os 5 ids (seq 85, 87, 91, 93 e 101) conferidos em fila/troca/plano.json, iguais aos pedidos. Conferência minha atrasada."
     }
   ],
-  "atualizada_em": "2026-12-21T08:50:00-03:00"
+  "atualizada_em": "2026-12-21T08:30:00-03:00"
 }

@@ -162,7 +162,7 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - movimento: promovido a Analista (135 XP). Salário de Analista a partir da próxima Folha. Passou o Turing no setor: tomada de cadeira 1 de 4.
 - pra subir: Conferir o pronto_quando item por item antes de entregar; conferir em 48 h o que você pede.
 
-## 2026-12-21 08:50
+## 2026-12-21 08:30
 - fiz: relatório `dados/relatorios/2026-12-21.md` + anexo + diretriz no BANCO.md. Teste refeito x antigo encerrado: sem ganho (4 contra 7,6 na mesma idade, 34 pares). DOBRAR e CORTAR mantidos; TESTAR ritmo 3 x 15 por dia, esperando o OK do Léo. Entreguei D-20261217-dados-2 e aceitei D-20261215-dados_relatorio-semanal-1 (atrasado). 2 extras e 1 linha em PENDENCIAS. Avisei o Léo: a troca acaba em 22/12.
 - aprendi: a regra que eu escrevi em 15/12 (3 dias ou mais, 8 pares) dá empate porque o antigo só tem leitura a partir de 5 a 7 dias. O pareamento na mesma idade é que mostra a diferença. Comparar linhas sempre na mesma idade: as imagens saíram primeiro.
 - recebi: tarefa agendada de segunda; parecer do Turing de 18/12 (conferir o pronto_quando e o que eu peço em 48 h).
