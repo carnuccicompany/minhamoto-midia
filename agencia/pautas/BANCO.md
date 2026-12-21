@@ -4,12 +4,12 @@
 > Formato: `- [ ] {LINHA} | {gancho} | ângulo: {diferencial} | prova no app: {tela, se linha produto}`
 
 ## Diretrizes da semana
-**15/12/2026 · Analista (relatório `dados/relatorios/2026-12-15.md`)** · substitui a de 07/12
-- DOBRAR: **Dicas e hacks, agora em vídeo** (Reels + TikTok; o carrossel com foto não se refaz, Léo 09/12). Mediana de 28,5 de alcance por post contra 12 do resto (30 posts, p < 0,001), na frente nas 4 semanas. Começar por A03, B11, B04, A12 e B15, os de maior alcance.
-- CORTAR (mantido): **Davi · Tutorial do app** (25 posts, mediana 11, abaixo da geral nas 4 semanas) e **Educacional** (10 posts, mediana 10), só de pauta nova. Os refeitos dessas linhas seguem na troca do perfil, aprovados pelo Léo.
-- TESTAR (novo): **estética refeita contra a antiga, no mesmo carrossel** (52 pares). Métrica: alcance por post, refeito com 3 dias ou mais no ar, mínimo de 8 pares. Não mudar tema nem texto dos refeitos enquanto o teste roda.
-- SUSPENSO: capa com pergunta contra afirmação (sem carrossel novo de Dicas).
-- Estoque: a troca tem 100 posts e acaba por volta de 22/12 a 15 por dia. Depois disso, nada pronto agendado.
+**21/12/2026 · Analista (relatório `dados/relatorios/2026-12-21.md`)** · substitui a de 15/12
+- DOBRAR (mantido): **Dicas e hacks em vídeo** (Reels + TikTok). Mediana histórica de 28,5 contra 12 do resto. Nenhum Reels no ar ainda, então sem leitura nova. Começar por A03, B11, B04, A12 e B15.
+- CORTAR (mantido): **Tutorial do app** e **Educacional**, só de pauta nova. Foram as piores medianas da semana (3 e 3). Os refeitos que faltam na troca seguem, aprovados pelo Léo.
+- TESTAR (novo, só com o OK do Léo): **ritmo de 3 por dia contra 15**, com a mesma estética e as mesmas linhas. Métrica: alcance aos 2,5 dias, base 6, mínimo de 8 posts.
+- ENCERRADO: estética refeita contra a antiga. Sem ganho de alcance: 4 contra 7,6 na mesma idade (34 pares). Não refazer mais carrossel antigo esperando alcance; ritmo e tema repetido também podem pesar.
+- Estoque: restam 19 posts na troca (21/12, 08h22). Acaba em 22/12 de manhã a 15 por dia, e nada está agendado depois.
 
 ## Pautas prontas
 

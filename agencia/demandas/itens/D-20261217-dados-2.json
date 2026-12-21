@@ -11,10 +11,13 @@
  "pronto_quando": "dados/relatorios/2026-12-22.md (até 08h) com: (1) tabela de 01 a 21/12 com alcance 28d em variação % por dia e a marca 'repetido' ou 'queda de posts' quando valer; (2) coorte 06 a 13/12 em % com 'x de n' se o Arquivista gravou a ponte, senão 'sem dado + quem libera'; (3) no máximo 25 linhas no total. Sem número absoluto de assinante ou R$.",
  "prioridade": "P3",
  "prazo": "2026-12-22T08:00:00-03:00",
- "status": "em andamento",
+ "status": "entregue",
  "criada_em": "2026-12-17T10:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "dados/relatorios/2026-12-21.md",
+  "resumo": "Relatório de 21/12 (a segunda é hoje, não 22/12): série 01 a 21/12 em % com marcas no anexo dados/relatorios/anexos/2026-12-21-organico.md; coorte 06 a 13/12 fechada em 28% do total e 35,9% dos resolvidos; 'x de n' sem dado (a ponte só traz faixa 30 a 99)."
+ },
  "cobrancas": 0,
  "historico": [
   {
@@ -26,7 +29,12 @@
    "quando": "2026-12-18T10:05:00-03:00",
    "quem": "dados:relatorio-semanal",
    "o_que": "em andamento: rascunho da série 01 a 18/12 pronto em agencia/demandas/entregas/D-20261217-dados-2.md; 19 a 21/12 e a coorte 06 a 13/12 (fecha 20/12) entram no relatório de 22/12."
+  },
+  {
+   "quando": "2026-12-21T08:50:00-03:00",
+   "quem": "dados:relatorio-semanal",
+   "o_que": "entregue no relatório de 21/12; a série foi pro anexo pra caber no limite de linhas"
   }
  ],
- "atualizada_em": "2026-12-18T10:05:00-03:00"
+ "atualizada_em": "2026-12-21T08:50:00-03:00"
 }
