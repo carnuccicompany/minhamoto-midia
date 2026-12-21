@@ -1,10 +1,21 @@
 {
- "coletado_em": "2026-12-20T16:15:21.579907Z",
+ "coletado_em": "2026-12-21T16:15:45.915325Z",
  "status": {
-  "google_play": "ok (2 avaliações)",
+  "google_play": "ok (3 avaliações)",
   "app_store": "ok (6 avaliações)"
  },
  "avaliacoes": [
+  {
+   "loja": "google_play",
+   "id": "adc1303f-a64e-4142-82b5-a8c9ba679ee0",
+   "nota": 3,
+   "texto": "a ideia e ótima porém o valor considero muito caro para algo que esta em desenvolvimento",
+   "data": "2026-12-20T19:37:16Z",
+   "versao_app": null,
+   "aparelho": "a55x (Galaxy A55 5G)",
+   "respondida": false,
+   "resposta_atual": null
+  },
   {
    "loja": "google_play",
    "id": "a2c08f55-941d-43f4-b32d-a15f1d714bdb",
