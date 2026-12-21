@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-21T06:07-03:00",
+ "atualizado": "2026-12-21T08:45-03:00",
  "resumo": {
-  "abertas": 6,
+  "abertas": 9,
   "atrasadas": 1,
-  "entregues": 27,
-  "aceitas": 187,
+  "entregues": 24,
+  "aceitas": 191,
   "bloqueadas_lider": 47
  },
  "demandas": [
@@ -64,6 +64,35 @@
    "_para_nome": "claude"
   },
   {
+   "id": "D-20261221-master-1",
+   "de": "master",
+   "para": "trafego",
+   "copia": [
+    "dados",
+    "infoprodutos"
+   ],
+   "titulo": "Prioridade 1: regra de escala AP-1 e LC8 com freio e leitura de venda que funcione sem o notebook (a partir de 23/12)",
+   "por_que": "Lucro por dia dos Corretores em 8% da meta (UTMify, 7 dias até 19/12); é o que paga o Protocolo. A UTMify é lida pelo Chrome do notebook e o Léo viaja em 23/12.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) passo a passo do +20% em AP-1 e LC8 pro Léo fazer pelo celular (nada é mudado sem o OK dele, nº 053); (2) quem lê a venda todo dia sem o notebook, com a fonte, e o freio (sem UTMify não sobe; acima de 70% do teto na Meta por 2 dias volta); (3) em 27/12, lucro por dia em % da meta e custo por venda em % do teto, 7 dias, com fonte.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-21T09:00:00-03:00",
+   "fio": "F-008",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana de 21/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
    "id": "D-20261221-professor-1",
    "de": "professor",
    "para": "master",
@@ -121,6 +150,34 @@
    "_para_nome": "Grant Cardone"
   },
   {
+   "id": "D-20261221-master-3",
+   "de": "master",
+   "para": "infoprodutos",
+   "copia": [
+    "dados"
+   ],
+   "titulo": "Prioridade 3: compradores sem acesso atendidos, causa do e-mail que não chega e pacote da página (032) pronto pra aplicar",
+   "por_que": "2 compradores em 5 dias sem o e-mail de acesso (14/12 e 19/12): risco de reembolso no produto que paga o Protocolo. Página parada há mais de 2 semanas; clique → checkout ~16% (Meta, 08 a 14/12).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) os 2 casos com status (rascunho pronto, o que falta o Léo fazer), sem dado de cliente no repo; (2) passo pra conferir o envio de e-mail na Kavoo; (3) pacote da página em passos de celular, até 22/12; (4) em 27/12, clique → checkout e ticket em %, ou 'sem dado' com o que falta se a página não foi aplicada.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-21T09:00:00-03:00",
+   "fio": "F-008",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana de 21/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "infoprodutos"
+  },
+  {
    "id": "D-20261221-professor-2",
    "de": "professor",
    "para": "produto",
@@ -148,6 +205,35 @@
    ],
    "_atrasada": false,
    "_de_nome": "professor",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261221-master-2",
+   "de": "master",
+   "para": "produto",
+   "copia": [
+    "dados",
+    "trafego"
+   ],
+   "titulo": "Prioridade 2: proposta pro Davi sobre a folha de pagamento da 1.0.9 (abrir no mensal ou anual) e régua da 1ª coorte de 3 dias",
+   "por_que": "Semana de 14/12 fechou em 13% do alvo; ~8% de quem abre o app começa o teste e, no Android, só ~9% de quem iniciou no anual confirmou na loja (NOTAS 20/12, amostra 30 a 99).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) até 22/12, proposta de 1 mudança no paywall com o número que ela deve mover e como voltar atrás (só proposta, o app é do Davi); (2) até 27/12, teste → pago da coorte de 3 dias em % com faixa de amostra, separada da de 7 dias, contra 25,5%; (3) Turing corrige na D-20261219-trafego-1 o rótulo '7 dias' da coorte 15 a 22/12, que desde 18/12 mistura 3 e 7 dias.",
+   "prioridade": "P1",
+   "prazo": "2026-12-27T20:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-21T09:00:00-03:00",
+   "fio": "F-008",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana de 21/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
    "_para_nome": "Tony Stark"
   },
   {
@@ -12433,7 +12519,7 @@
    "pronto_quando": "Os 5 itens de fila/troca/plano.json (seq 85, 87, 91, 93 e 101) têm 'antigo' com o id de fila/estado.json: DV06 18033587528692422, DV18 18135667249837099, DV23 18150800212582440, DV24 18111518381198911, DV30 18072712709621993. Ou o Léo disse que quer manter as duas versões. Nenhum outro item do plano muda.",
    "prioridade": "P2",
    "prazo": "2026-12-18T17:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-15T16:55:00-03:00",
    "fio": null,
    "entrega": {
@@ -12451,9 +12537,14 @@
      "quando": "2026-12-15T18:10:00-03:00",
      "quem": "mkt",
      "o_que": "entregue: antigo preenchido nos 5 itens, ids conferidos com estado.json"
+    },
+    {
+     "quando": "2026-12-21T08:30:00-03:00",
+     "quem": "dados:relatorio-semanal",
+     "o_que": "aceita: os 5 ids (seq 85, 87, 91, 93 e 101) conferidos em fila/troca/plano.json, iguais aos pedidos. Conferência minha atrasada."
     }
    ],
-   "atualizada_em": "2026-12-15T18:10:00-03:00",
+   "atualizada_em": "2026-12-21T08:30:00-03:00",
    "_atrasada": false,
    "_de_nome": "Ernest Hemingway",
    "_para_nome": "Grant Cardone"
@@ -12801,7 +12892,7 @@
    "pronto_quando": "Em agencia/demandas/entregas/D-20261217-master-1.md: (1) memória cria.md e cria-agenda.md corrigidas (5 estilos; F5-1 = R1-8 aprovado em 14/12, citando a linha do FAMILIAS.md); (2) a D-20261217-cria-2 (ordem dos estilos, com o Escobar) passa a incluir o F5-1 ou diz por que ele fica por último; (3) o código cr-f5-1 proposto (minúsculo, igual ao cr-fN-1 do D-20261214-cria-3); (4) se tiver OK do Léo por escrito que contradiga o FAMILIAS.md, citar; senão vale o FAMILIAS. Só texto.",
    "prioridade": "P2",
    "prazo": "2026-12-20T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-17T19:50:00-03:00",
    "fio": "F-008",
    "entrega": {
@@ -12824,9 +12915,14 @@
      "quando": "2026-12-17T22:30:00-03:00",
      "quem": "cria",
      "o_que": "entregue: memória cria.md e cria-agenda.md corrigidas, ordem de entrada com 5, código cr-f5-1"
+    },
+    {
+     "quando": "2026-12-21T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "aceita na ronda de segunda: entrega conferida contra o pronto_quando"
     }
    ],
-   "atualizada_em": "2026-12-17T22:30:00-03:00",
+   "atualizada_em": "2026-12-21T09:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Walt Disney"
@@ -12885,7 +12981,7 @@
    "pronto_quando": "Em agencia/demandas/entregas/D-20261217-master-3.md: a iniciativa reescrita com a linha de base certa (~16%, Meta 08 a 14/12, com a fonte e a janela), a meta que faz sentido contra ela (ou 'sem meta numérica até a linha de base de 7 dias da D-20261215-mkt-1') e o critério de erro. Só texto.",
    "prioridade": "P2",
    "prazo": "2026-12-20T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-17T19:50:00-03:00",
    "fio": "F-009",
    "entrega": {
@@ -12903,9 +12999,14 @@
      "quando": "2026-12-17T22:00:00-03:00",
      "quem": "mercado",
      "o_que": "entregou (assumo o erro dos 13%)"
+    },
+    {
+     "quando": "2026-12-21T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "aceita na ronda de segunda: entrega conferida contra o pronto_quando"
     }
    ],
-   "atualizada_em": "2026-12-17T22:00:00-03:00",
+   "atualizada_em": "2026-12-21T09:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Salvatore Greco"
@@ -13623,7 +13724,7 @@
    "pronto_quando": "Em agencia/demandas/entregas/D-20261217-master-4.md (só proposta; nada é pausado ou trocado por esta demanda): (1) lista dos anúncios, criativos e fichas que dizem '7 dias' (pergunta ao Disney e ao Bezos; a D-20261217-produto-3 do Bezos já caça '7 dias' na agência: reaproveitar), (2) para cada um: pausa ou troca por '3 dias', quem faz e em qual ordem no dia D (dia D = dia em que o Léo/Davi disserem que a 1.0.9 está na loja), (3) como a coorte é marcada (data de entrada e versão; a de 06–13/12 é de 7 dias), (4) a pergunta sim/não ao Léo pronta pro dia D, se o plano precisar de OK. Dono: Escobar; Disney, Bezos e Stark entregam a lista de cada ponta em 1 linha.",
    "prioridade": "P2",
    "prazo": "2026-12-22T20:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-17T19:50:00-03:00",
    "fio": "F-010",
    "entrega": {
@@ -13641,9 +13742,14 @@
      "quando": "2026-12-19T10:00:00-03:00",
      "quem": "trafego",
      "o_que": "entregue: roteiro do dia da troca, só proposta; muda minha recomendação da cria-4 (A) para re-render sem prazo"
+    },
+    {
+     "quando": "2026-12-21T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "aceita na ronda de segunda: entrega conferida contra o pronto_quando"
     }
    ],
-   "atualizada_em": "2026-12-19T10:00:00-03:00",
+   "atualizada_em": "2026-12-21T09:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Pablo Escobar"
@@ -16507,10 +16613,13 @@
    "pronto_quando": "dados/relatorios/2026-12-22.md (até 08h) com: (1) tabela de 01 a 21/12 com alcance 28d em variação % por dia e a marca 'repetido' ou 'queda de posts' quando valer; (2) coorte 06 a 13/12 em % com 'x de n' se o Arquivista gravou a ponte, senão 'sem dado + quem libera'; (3) no máximo 25 linhas no total. Sem número absoluto de assinante ou R$.",
    "prioridade": "P3",
    "prazo": "2026-12-22T08:00:00-03:00",
-   "status": "em andamento",
+   "status": "entregue",
    "criada_em": "2026-12-17T10:00:00-03:00",
    "fio": null,
-   "entrega": null,
+   "entrega": {
+    "arquivo": "dados/relatorios/2026-12-21.md",
+    "resumo": "Relatório de 21/12 (a segunda é hoje, não 22/12): série 01 a 21/12 em % com marcas no anexo dados/relatorios/anexos/2026-12-21-organico.md; coorte 06 a 13/12 fechada em 28% do total e 35,9% dos resolvidos; 'x de n' sem dado (a ponte só traz faixa 30 a 99)."
+   },
    "cobrancas": 0,
    "historico": [
     {
@@ -16522,9 +16631,14 @@
      "quando": "2026-12-18T10:05:00-03:00",
      "quem": "dados:relatorio-semanal",
      "o_que": "em andamento: rascunho da série 01 a 18/12 pronto em agencia/demandas/entregas/D-20261217-dados-2.md; 19 a 21/12 e a coorte 06 a 13/12 (fecha 20/12) entram no relatório de 22/12."
+    },
+    {
+     "quando": "2026-12-21T08:30:00-03:00",
+     "quem": "dados:relatorio-semanal",
+     "o_que": "entregue no relatório de 21/12; a série foi pro anexo pra caber no limite de linhas"
     }
    ],
-   "atualizada_em": "2026-12-18T10:05:00-03:00",
+   "atualizada_em": "2026-12-21T08:30:00-03:00",
    "_atrasada": false,
    "_de_nome": "Alan Turing",
    "_para_nome": "Ernest Hemingway"

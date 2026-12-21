@@ -10,7 +10,7 @@
  "pronto_quando": "Em agencia/demandas/entregas/D-20261217-master-1.md: (1) memória cria.md e cria-agenda.md corrigidas (5 estilos; F5-1 = R1-8 aprovado em 14/12, citando a linha do FAMILIAS.md); (2) a D-20261217-cria-2 (ordem dos estilos, com o Escobar) passa a incluir o F5-1 ou diz por que ele fica por último; (3) o código cr-f5-1 proposto (minúsculo, igual ao cr-fN-1 do D-20261214-cria-3); (4) se tiver OK do Léo por escrito que contradiga o FAMILIAS.md, citar; senão vale o FAMILIAS. Só texto.",
  "prioridade": "P2",
  "prazo": "2026-12-20T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-17T19:50:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -33,7 +33,12 @@
    "quando": "2026-12-17T22:30:00-03:00",
    "quem": "cria",
    "o_que": "entregue: memória cria.md e cria-agenda.md corrigidas, ordem de entrada com 5, código cr-f5-1"
+  },
+  {
+   "quando": "2026-12-21T09:00:00-03:00",
+   "quem": "master",
+   "o_que": "aceita na ronda de segunda: entrega conferida contra o pronto_quando"
   }
  ],
- "atualizada_em": "2026-12-17T22:30:00-03:00"
+ "atualizada_em": "2026-12-21T09:00:00-03:00"
 }

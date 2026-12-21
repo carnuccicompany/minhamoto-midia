@@ -357,3 +357,7 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - pendente: print RevenueCat (Léo) ou webhook (Davi); coorte 06–13/12 fecha 20/12; relatório do Hemingway 22/12; dia D da 1.0.9 (trocar corte pelo build liberado).
 ## Minha ambição (atualizada em 20/12/2026)
 - **Próximo degrau:** seguir Diretor rumo ao Conselheiro; prova = entrega aceita com número e fonte. **Conquista:** Previu o gargalo (consulta pronta antes do dia D, com o filtro de versão corrigido). **Item:** Omega Speedmaster.
+
+## 2026-12-21 · correção do Shelby
+- aconteceu: a D-20261219-trafego-1 rotula a coorte de 15 a 22/12 como '7 dias'; desde 18/12 há testes de 3 dias misturados.
+- muda: separar coorte por data de entrada e versão antes de rotular (entra na D-20261221-master-2).

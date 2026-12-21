@@ -8,7 +8,7 @@
 
 ## Configurar uma vez (Léo ou Davi, uns 10 minutos, antes de 23/12)
 1. Entre em **claude.ai/code** com a conta de sempre e conecte o GitHub (`carnuccicompany`), se ele pedir.
-2. Crie um ambiente na nuvem chamado **Estúdio MinhaMoto** e preencha:
+2. ~~Crie um ambiente na nuvem chamado **Estúdio MinhaMoto**~~ Use o ambiente **Default** (vale o `CLAUDE.md` de 18/12; corrigido em 21/12) e confira se está preenchido:
    - **Acesso à rede:** Limited, com "Allow package managers" marcado.
    - **Domínios liberados** (um por linha): `huggingface.co`, `*.huggingface.co` e `*.hf.co`. É de lá que vem o modelo que escuta a fala.
    - **Segredo de rede** (Network secret):

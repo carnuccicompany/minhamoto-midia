@@ -1,0 +1,26 @@
+{
+ "id": "D-20261221-master-1",
+ "de": "master",
+ "para": "trafego",
+ "copia": [
+  "dados",
+  "infoprodutos"
+ ],
+ "titulo": "Prioridade 1: regra de escala AP-1 e LC8 com freio e leitura de venda que funcione sem o notebook (a partir de 23/12)",
+ "por_que": "Lucro por dia dos Corretores em 8% da meta (UTMify, 7 dias até 19/12); é o que paga o Protocolo. A UTMify é lida pelo Chrome do notebook e o Léo viaja em 23/12.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) passo a passo do +20% em AP-1 e LC8 pro Léo fazer pelo celular (nada é mudado sem o OK dele, nº 053); (2) quem lê a venda todo dia sem o notebook, com a fonte, e o freio (sem UTMify não sobe; acima de 70% do teto na Meta por 2 dias volta); (3) em 27/12, lucro por dia em % da meta e custo por venda em % do teto, 7 dias, com fonte.",
+ "prioridade": "P1",
+ "prazo": "2026-12-22T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T09:00:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T09:00:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano da semana de 21/12)"
+  }
+ ]
+}

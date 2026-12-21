@@ -1,0 +1,26 @@
+{
+ "id": "D-20261221-master-2",
+ "de": "master",
+ "para": "produto",
+ "copia": [
+  "dados",
+  "trafego"
+ ],
+ "titulo": "Prioridade 2: proposta pro Davi sobre a folha de pagamento da 1.0.9 (abrir no mensal ou anual) e régua da 1ª coorte de 3 dias",
+ "por_que": "Semana de 14/12 fechou em 13% do alvo; ~8% de quem abre o app começa o teste e, no Android, só ~9% de quem iniciou no anual confirmou na loja (NOTAS 20/12, amostra 30 a 99).",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) até 22/12, proposta de 1 mudança no paywall com o número que ela deve mover e como voltar atrás (só proposta, o app é do Davi); (2) até 27/12, teste → pago da coorte de 3 dias em % com faixa de amostra, separada da de 7 dias, contra 25,5%; (3) Turing corrige na D-20261219-trafego-1 o rótulo '7 dias' da coorte 15 a 22/12, que desde 18/12 mistura 3 e 7 dias.",
+ "prioridade": "P1",
+ "prazo": "2026-12-27T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T09:00:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T09:00:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano da semana de 21/12)"
+  }
+ ]
+}
