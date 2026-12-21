@@ -56,7 +56,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`.
 - Lê NOVIDADES (leis, ANPD, regras das plataformas).
 
 ---
-## Índice da biblioteca completa (atualizado em 11/12/2026)
+## Índice da biblioteca completa (atualizado em 21/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -64,3 +64,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 27/11/2026 | `aulas/2026-11-27-classificacao-etaria-e-eca-digital.md` | Classificação etária (Apple e Play) e ECA Digital pra app de assinatura: o que é obrigatório, prazos, acesso provável, checklist |
 | 02/12/2026 | `aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md` | CDC e arrependimento em infoproduto e assinatura: garantia, reembolso, chargeback/MED, cancelamento nas lojas, Decreto 7.962 e checklist com dono |
 | 11/12/2026 | `aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md` | Reforma tributária (CBS/IBS) e Simples pra infoproduto e app: linha do tempo 2026–2033, Simples puro x regime regular (cancelar até 20/12/2026), fator R e anexos, imposto no lucro diário, pergunta pronta ao contador |
+| 21/12/2026 | `aulas/2026-12-21-seguranca-das-contas-e-contingencia-em-viagem.md` | Segurança das contas (Google, Meta, Apple): esperas de até 7 dias, segundo dono, passkey, códigos de backup, lista antes da viagem, o que fazer se a conta cair |

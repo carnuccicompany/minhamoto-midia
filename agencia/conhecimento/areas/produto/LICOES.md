@@ -4,6 +4,19 @@ Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · 
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 Treino de 27/11/2026 (professor-chefe): lidas as demandas e entregas do setor de 20 a 26/11 (aceitas, devolvidas, canceladas), decisoes.md, DESIGN-MINHAMOTO.md e a memória do Stark e do Jobs. Lições novas marcadas com a data do fato.
 
+## Rodada de 21/12/2026 (professor-chefe) · lições de 14 a 20/12
+Lidos: demandas do Produto de 14 a 20/12 e as entregas D-20261217-produto-1 e -2, D-20261219-produto-1; decisoes.md até 18/12; código em `origin/fix/codigo-amigo` até `5951c61` (só leitura); PostHog (só leitura).
+### Decisões dos donos
+- **17/12 (Davi) · 1.0.9: "Assinar" cobra na hora, abre no anual, teste de 3 dias só pra quem pede.** Está na App Store desde 18/12; Android com forte indício, falta o Davi confirmar. **Regra:** dentro do app a oferta é 3 dias; "7 dias" em peça ou resposta é promessa falsa pra quem baixa hoje. Código de amigo e desconto de primeira assinatura guardam os dias deles. **Prova:** decisoes.md 17/12; `docs/PLANO_1.0.9_ASSINAR_NA_HORA.md`; CEREBRO.md 20/12.
+- **15/12 (Davi) · Quem cancela na folha da loja não vê oferta nenhuma;** o desconto só sobe quando fecha o cartão dos planos, no máximo 1 vez por 24 h. **Regra:** proposta que mexa nisso avisa que muda essa decisão. **Prova:** `src/components/oferta-desistencia.tsx`.
+### Lições da equipe
+- **18/12 · Três mudanças na mesma versão.** Plano padrão, dias de teste e botão mudaram juntos; ninguém consegue dizer qual derrubou a folha. **Regra:** toda build que mexe na venda leva a lista "o que mudou de uma vez" e o que a leitura **não** vai poder dizer. **Prova:** aula de 21/12, §3.
+- **20/12 · "~9%" virou manchete com dois dias.** A mesma conta com mais um dia dá ~17%, contra ~31% no mensal de antes. **Regra:** número de menos de 7 dias sai com data, hora e a palavra "parcial"; nenhuma decisão de plano só com ele. **Prova:** PostHog, conta de 21/12; CEREBRO.md 20/12.
+- **20/12 · "Vai converter" na véspera virou pagamento em ~50% dos casos, não 90%.** **Regra:** previsão de caixa usa o realizado; renovação ligada não é dinheiro. **Prova:** CEREBRO.md 20/12.
+- **20/12 · `versao_app` no PostHog é código de build, não "1.0.9".** O Turing pegou antes de alguém filtrar errado. **Regra:** conferir o valor real da propriedade antes de escrever a consulta. **Prova:** entregas/D-20261219-produto-1.md.
+- **17/12 · Acerto: o aviso do fim do teste, promessa sem leitor achada em 10/12, entrou no código da 1.0.9.** Falta ver no aparelho. **Prova:** itens/D-20261214-produto-1.json.
+- **17/12 · Referência do plano semanal usada como se fosse geral.** **Regra:** todo número da RevenueCat leva plano e faixa de dias. **Prova:** decisoes.md 17/12.
+
 ## Rodada de 11/12/2026 (professor-chefe)
 Lidos: demandas do setor de 04/12 a 11/12 (D-20261204-professor-2, D-20261204-produto_analista-do-paywall-1, D-20261205-lojas-1, D-20261207-master-4, D-20261207-produto-1 e -2, D-20261210-lojas-1, D-20261210-produto-1 e -2, D-20261210-cria-5) e as entregas D-20261207-produto-1, D-20261207-produto-2, D-20261210-produto-1; decisoes.md de 05 a 10/12; estudio/produtos/minhamoto.md; memória do Stark e do Jobs (07 a 10/12); `carnucci-dados/produto/MINHAMOTO-TRIALS.md` (só %); minhamotooficial `origin/fix/codigo-amigo` até `c5ac2e79` (10/12), só leitura.
 

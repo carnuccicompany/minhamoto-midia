@@ -1,6 +1,12 @@
 # Lojas: novidades (últimos 90 dias)
 
-Janela: 29/08/2026 a 16/12/2026. Pesquisado em 16/12/2026 (antes: 24/11, 27/11 e 07/12). Mais novo em cima.
+Janela: 29/08/2026 a 21/12/2026. Pesquisado em 21/12/2026 (só Apple Group Purchases) e 16/12/2026 (antes: 24/11, 27/11 e 07/12). Mais novo em cima.
+
+## 14/12/2026 · Apple: Group Purchases, assinatura vendida por assento, **ligada por padrão** [OF]
+- Texto da Apple: as compras com vários assentos "are on by default in App Store Connect unless you've previously adjusted this setting". O desenvolvedor define preço único por assento ou até 5 faixas de desconto. Até 100 pessoas por grupo (imprensa). Mostrar isso dentro do app pede StoreKit 2 e Xcode 27.3.
+- Segundo a imprensa, valem as assinaturas com StoreKit 2 e sem Compartilhamento Familiar. Não achamos se já vale no Brasil nem o preço que fica sem configurar.
+- **O que muda pra nós:** a assinatura do MinhaMoto pode estar liberada pra venda em grupo sem ninguém ter decidido. Risco: preço e acesso de convidado que o nosso servidor não conhece. Oportunidade: frota, motoboy de empresa, clube. **Conferir:** App Store Connect → Apps → MinhaMoto → Monetization → Subscriptions → a assinatura → Purchase Options → "Can a customer purchase multiple seats for this subscription?". Recomendação: **No** até o app tratar convidado e os donos decidirem preço. Demanda D-20261221-professor-2.
+- Fontes: https://developer.apple.com/news/scale-subscriptions-with-group-purchases · caminho no painel: https://ppc.land/one-pays-up-to-99-join-app-store-subscriptions-now-sell-by-the-seat/ · https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/
 
 ## 09/12/2026 · Google Play: limites de memória e de otimização de código até 15/02/2027 [OF]
 - **Código (DEX):** app com **mais de 10 MB de DEX** precisa de no mínimo **25%** de cobertura em otimização, redução e ofuscação. Tamanho no explorador de pacotes do Play Console.

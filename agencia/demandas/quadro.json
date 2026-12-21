@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-20T08:49-03:00",
+ "atualizado": "2026-12-21T06:07-03:00",
  "resumo": {
-  "abertas": 3,
+  "abertas": 6,
   "atrasadas": 1,
   "entregues": 27,
   "aceitas": 187,
@@ -25,7 +25,7 @@
    "status": "aberta",
    "criada_em": "2026-12-10T19:50:00-03:00",
    "entrega": null,
-   "cobrancas": 2,
+   "cobrancas": 3,
    "historico": [
     {
      "quando": "2026-12-10T19:50:00-03:00",
@@ -51,12 +51,104 @@
      "quando": "2026-12-20T08:42-03:00",
      "quem": "mesa-de-demandas",
      "o_que": "cobrança 2: prazo vencido há 44 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-21T06:07-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 66 h; cobrado Thomas Shelby"
     }
    ],
-   "atualizada_em": "2026-12-20T08:42-03:00",
+   "atualizada_em": "2026-12-21T06:07-03:00",
    "_atrasada": true,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "claude"
+  },
+  {
+   "id": "D-20261221-professor-1",
+   "de": "professor",
+   "para": "master",
+   "copia": [
+    "master:secretario-do-conselho"
+   ],
+   "titulo": "Antes da viagem de 23/12: levar ao Léo e ao Davi a lista de 15 minutos das contas (recuperação, passkey, códigos fora do celular, 2 donos testados)",
+   "por_que": "Houve alertas de conta repetidos em dezembro (detalhe no privado) e o Léo viaja em 23/12. No Google, mudança de recuperação pode levar até 7 dias pra valer e contato de recuperação só serve 7 dias depois do aceite (https://support.google.com/accounts/answer/7684753). Se a conta cair, param anúncio dos Corretores, checkout e lojas, que são o lucro do Protocolo.",
+   "pronto_quando": "(1) 1 mensagem curta ao Léo e 1 ao Davi com os passos do §5 da aula conhecimento/areas/direcao-geral/aulas/2026-12-21-seguranca-das-contas-e-contingencia-em-viagem.md, no canal com registro de envio; (2) resposta sim/não de cada um guardada SÓ no privado (feito / não feito, sem senha, telefone ou código); (3) no arquivo público de entrega, só 'enviada em <hora>' e 'respondida: sim/não'; (4) propor ao QG tirar do CEREBRO público o detalhe das recuperações de conta e deixar no privado.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-21T07:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T07:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 21/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261221-professor-3",
+   "de": "professor",
+   "para": "mkt",
+   "copia": [
+    "lojas:respostas-as-avaliacoes",
+    "master"
+   ],
+   "titulo": "Corretores: 2 compradores sem o e-mail de acesso em 5 dias. Compra de teste até abrir o material, chamado na Kavoo e rascunho refeito sem perguntar nada ao cliente",
+   "por_que": "Casos de 14 e 19/12 (CEREBRO 20/12, ponta 5). Se o envio estiver falhando, cada venda nova vira estorno ou contestação, e a escala 053 aumenta o prejuízo. O rascunho de 20/12 pede ao cliente o e-mail da compra e os materiais, contra a regra do Léo de 08/12 (achar na Kavoo pelo nome).",
+   "pronto_quando": "arquivo em demandas/entregas/ com: (1) roteiro de 10 minutos da compra de teste (aula infoprodutos 21/12 §5) pronto pro Léo ou a Ana Paula, em 1 pergunta sim/não; (2) texto do chamado pra Kavoo com 4 perguntas (reenvio de acesso, registro de envio por venda, texto da página depois do pagamento, SPF/DKIM do e-mail); (3) texto de resposta no modelo aprovado, sem pedir e-mail nem comprovante; (4) tabela de causa por caso (digitou-errado, spam, não-enviado, senha, 'sem dado') sem nome de cliente; (5) linha 'checkout de ponta a ponta termina no material aberto' somada à proposta da 053.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-21T07:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T07:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 21/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Grant Cardone"
+  },
+  {
+   "id": "D-20261221-professor-2",
+   "de": "professor",
+   "para": "produto",
+   "copia": [
+    "lojas",
+    "dados",
+    "trafego"
+   ],
+   "titulo": "Página sim/não pro Davi: (a) Group Purchases da Apple ligado por padrão, desligar?; (b) teste 50/50 no Android, abre no anual × abre no mensal",
+   "por_que": "(a) A Apple liga a venda de vários assentos por padrão desde 14/12 (https://developer.apple.com/news/scale-subscriptions-with-group-purchases): pode haver venda em grupo que ninguém decidiu e convidado que o servidor não conhece. (b) No Android a folha da loja confirmava ~31% no mensal com 7 dias e ~17% no anual com 3 dias (parcial 18 a 21/12, amostra 30 a 99), mas pela conta da aula de 21/12 o mensal traz ~3x mais pagantes e o anual ~2x mais dinheiro na 1ª cobrança: trocar só pela folha pode errar.",
+   "pronto_quando": "1 página em produto/propostas/ com 2 perguntas separadas: (a) caminho no App Store Connect (Subscriptions > Purchase Options), recomendação 'No', print pedido ao Davi; (b) hipótese, 1 variável, métrica pagantes por 100 que viram o paywall + entrada da 1ª cobrança, ~140 pessoas por lado, versão e commit lidos, como sortear (ou 'não dá pra sortear' com o motivo) e a leitura das primeiras cobranças do teste de 3 dias se já houver; tudo em %, nada muda no app.",
+   "prioridade": "P1",
+   "prazo": "2026-12-23T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-21T07:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T07:00:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 21/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261127-professor-2",

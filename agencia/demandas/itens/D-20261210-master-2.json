@@ -15,7 +15,7 @@
  "status": "aberta",
  "criada_em": "2026-12-10T19:50:00-03:00",
  "entrega": null,
- "cobrancas": 2,
+ "cobrancas": 3,
  "historico": [
   {
    "quando": "2026-12-10T19:50:00-03:00",
@@ -41,7 +41,12 @@
    "quando": "2026-12-20T08:42-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 2: prazo vencido há 44 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-21T06:07-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 3: prazo vencido há 66 h; cobrado Thomas Shelby"
   }
  ],
- "atualizada_em": "2026-12-20T08:42-03:00"
+ "atualizada_em": "2026-12-21T06:07-03:00"
 }

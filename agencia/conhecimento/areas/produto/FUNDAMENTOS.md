@@ -17,7 +17,7 @@ Instalação → abertura → cadastro → ativação (primeiro valor) → paywa
 
 ## 3. Paywall
 - Elementos: título de benefício, prova (o que a pessoa já viu do próprio plano), planos com preço claro, plano recomendado pré-selecionado, renovação e cancelamento explicados, termos e privacidade.
-- **Âncora:** mostrar o anual com o equivalente mensal; o plano que você quer vender aparece selecionado (hoje: mensal selecionado, decisão do Davi de 17/11).
+- **Âncora:** mostrar o anual com o equivalente mensal; o plano que você quer vender aparece selecionado (~~mensal, 17/11~~; **anual desde a 1.0.9**, decisão do Davi de 17/12; ver aula de 21/12).
 - **Momento:** paywall depois de entregar valor converte melhor que paywall seco na abertura; "valor antes do paywall" é a tese que a RevenueCat defende (17/11/2026).
 - ~~Sem teste grátis no MinhaMoto~~ (superado em 30/11: o app TEM teste de 7 dias com cartão). Escrever "grátis"/"teste"/"7 dias" em tela, loja ou anúncio só com OK do Léo. ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo só com OK do Léo (D-20261217-produto-3).
 - Exigências das lojas na tela que cobra, checklist e números hard × freemium: ver `aulas/2026-11-27-paywall-pago-direto.md`.
@@ -51,7 +51,7 @@ Instalação → abertura → cadastro → ativação (primeiro valor) → paywa
 - Confere novidades da Apple, Google e RevenueCat (NOVIDADES).
 
 ---
-## Índice da biblioteca completa (atualizado em 04/12/2026)
+## Índice da biblioteca completa (atualizado em 21/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -59,3 +59,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 27/11/2026 | `aulas/2026-11-27-paywall-pago-direto.md` | Paywall pago direto: o que mostrar antes de cobrar, desenho da tela que cobra, exigências da Apple (3.1.2, HIG) e do Google, números hard × freemium, regras da casa |
 | 04/12/2026 | `aulas/2026-12-04-teste-ao-pago-e-cobranca-recusada.md` | Do teste de 7 dias ao pago: as 4 saídas do teste, carência/nova tentativa/suspensão de conta na Apple e no Google, mensagem da loja no app, números com fonte, régua teste→pago por coorte de 7 dias, quem decide o quê | ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo só com OK do Léo (D-20261217-produto-3).
 | 11/12/2026 | `aulas/2026-12-11-ativacao-no-dia-0-do-teste.md` | Ativação no dia 0 do teste: momento "aha", tela pós-compra, cancelamento no D0–D1 (64% dos cancelamentos de teste de 7 dias; ~1/3 das nossas coortes de 06–10/12 com renovação desligada cedo), candidato a "aha" do MinhaMoto, régua e ordem das propostas | ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo só com OK do Léo (D-20261217-produto-3).
+| 21/12/2026 | `aulas/2026-12-21-plano-padrao-e-abandono-na-folha-da-loja.md` | Plano que abre marcado (anual × mensal) e abandono na folha da loja: nosso número em %, conta pagante × caixa, teste 50/50, erros de leitura |

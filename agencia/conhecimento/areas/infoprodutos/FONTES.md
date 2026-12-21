@@ -56,3 +56,9 @@
 - Cakto, API de order bump (ordem e limites de texto): https://docs.cakto.com.br/api-reference/order-bumps/create
 - Agência Brasil, regras do Pix e MED 2.0: https://agenciabrasil.ebc.com.br/economia/noticia/2026-02/novas-regras-de-seguranca-do-pix-entram-em-vigor-veja-mudancas
 - Hotmart, ajuda do order bump: o corpo não abriu em 16/12; conferir no navegador: https://help.hotmart.com/pt-br/article/o-que-e-e-como-configurar-o-order-bump-/360019967392
+
+## Acrescentadas em 21/12/2026 (professor-chefe)
+- Gmail, exigências de quem envia: https://support.google.com/mail/answer/81126 · perguntas: https://support.google.com/mail/answer/14229414?hl=en
+- Kavoo no Reclame Aqui (como a plataforma responde a acesso): link na aula de 21/12
+- OnProfit e Applyfy, ajuda de acesso ao produto: links na aula de 21/12
+- Meta Ads mês a mês em português (fornecedor; pista): https://adsuploader.com/pt/blog/meta-ads-updates

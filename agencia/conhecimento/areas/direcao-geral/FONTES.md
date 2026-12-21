@@ -49,3 +49,9 @@
 - ANPD, Guia definitivo de Mecanismos de Aferição de Idade (09/12/2026): https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file
 - Banco Central, plenárias do Fórum Pix (pauta de MED e devoluções): https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Forum_Pix_Plenaria/20261126-Forum_Pix.pdf
 - Pista (contabilidade, conferir no oficial): Unclik (fator R, split payment em infoproduto) https://unclik.com.br/conteudos/fator-r-anexo-iii-anexo-v-negocios-digitais/ · Agilize (anexos 2026) https://agilize.com.br/artigos/atividades-anexos-simples-nacional-2026/ · Jusbrasil (cancelamento do regime regular) https://www.jusbrasil.com.br/artigos/simples-nacional-e-ibs-cbs-em-2027-o-que-e-o-regime-regular-e-ate-quando-e-possivel-cancelar-a-opcao/7957359617
+
+## Acrescentadas em 21/12/2026 (professor-chefe)
+- Google, não ficar trancado fora e opções de recuperação (prazos de 7 dias): https://support.google.com/accounts/answer/7684753 · https://support.google.com/accounts/answer/183723?hl=en · conta invadida: https://support.google.com/accounts/answer/6294825?hl=en
+- Meta, Proteção Avançada: https://www.meta.com/help/meta-account/1791497342067051/
+- Apple, recuperação de conta e titular: https://support.apple.com/en-euro/118574 · https://developer.apple.com/support/account-holder-transfer/
+- Portaria Conjunta nº 3/2026 (análises; falta abrir o DOU de 23/09/2026): https://vezzilapolla.legal/publicidade-digital-em-plataformas-novas-regras-da-senacon/

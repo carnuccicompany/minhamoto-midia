@@ -5,7 +5,7 @@ Para: Pablo Escobar. Reescrito em 18/12/2026 pelo professor-chefe. **Protocolo: 
 ## 1. Correções e decisões dos donos (nunca repetir)
 - **Corretores no ABO 1-2-1 (07/12 23h)** (~~CBO 1-1-3/1-1-5~~): religar ABO pausadas < 7 dias sem ressubir nem mexer no orçamento; 3 dias sem mexer; pausar, não excluir; "publicação existente".
 - **Escala 053 (15/12):** LC8, C07, AP-1 a +20%/dia com freio; proposta pronta, **só o Léo decide**.
-- **Teste do MinhaMoto 7 → 3 dias na 1.0.9 (Davi, 17/12).** Hoje vale 7. **4º portão:** no dia da 1.0.9 na loja, anúncio com "7 dias grátis" sai ou troca no mesmo dia; coorte de 3 dias não se compara com a de 7; prazo novo só com OK do Léo (D-20261217-master-4).
+- **Teste do MinhaMoto 7 → 3 dias na 1.0.9 (Davi, 17/12).** Na App Store **desde 18/12**. **4º portão, já vencido:** anúncio com "7 dias grátis" sai ou troca no mesmo dia; coorte de 3 dias não se compara com a de 7; prazo novo só com OK do Léo (D-20261217-master-4).
 - **Checkout testado ponta a ponta antes de ligar/religar** (03/12). Campanha só pela **conta da Ana Paula (Dolphin), feita pelo Léo**; Tráfego entrega PACOTE. Nada de verba sem OK.
 - Ranking e lucro pela **UTMify**; Meta só CPM/CTR/frequência (02/12).
 - **MinhaMoto:** pixel/BM novos, ABO 1-1-1, landing → loja otimizando IC (nunca "Compra no site"); régua = teste iniciado e depois pagante, em %.
@@ -26,6 +26,7 @@ Para: Pablo Escobar. Reescrito em 18/12/2026 pelo professor-chefe. **Protocolo: 
 
 ## 3. Novidades que mudam o trabalho (NOVIDADES.md)
 - 18/12: **CBS de 2027 em 10,5%** (Senado, 09/12) e Google repassando a partir de 01/01 [confirmar]; Meta sem aviso pra 2027 → conferir a 1ª fatura de janeiro da conta da Ana Paula e recalcular o CPA de equilíbrio (privado).
+- 14–17/12 [imprensa]: **eventos automáticos no Pixel** podem ligar após aviso de 30 dias e criar compra sem valor → conferir Event setup, Added e History antes de escalar.
 - 14/12 [OF]: Partnership Ads chegam ao **WhatsApp Status** → conferir em todo rascunho que o Status saiu do posicionamento.
 - 08/12 [OF] AppsFlyer: retargeting de app +51%, CPI +26% (mercado).
 - Nada mudou regra de campanha de 05 a 18/12; TikTok sem novidade oficial. facebook.com/business segue bloqueado aqui.

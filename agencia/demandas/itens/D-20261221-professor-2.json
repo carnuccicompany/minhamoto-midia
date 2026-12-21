@@ -1,0 +1,27 @@
+{
+ "id": "D-20261221-professor-2",
+ "de": "professor",
+ "para": "produto",
+ "copia": [
+  "lojas",
+  "dados",
+  "trafego"
+ ],
+ "titulo": "Página sim/não pro Davi: (a) Group Purchases da Apple ligado por padrão, desligar?; (b) teste 50/50 no Android, abre no anual × abre no mensal",
+ "por_que": "(a) A Apple liga a venda de vários assentos por padrão desde 14/12 (https://developer.apple.com/news/scale-subscriptions-with-group-purchases): pode haver venda em grupo que ninguém decidiu e convidado que o servidor não conhece. (b) No Android a folha da loja confirmava ~31% no mensal com 7 dias e ~17% no anual com 3 dias (parcial 18 a 21/12, amostra 30 a 99), mas pela conta da aula de 21/12 o mensal traz ~3x mais pagantes e o anual ~2x mais dinheiro na 1ª cobrança: trocar só pela folha pode errar.",
+ "pronto_quando": "1 página em produto/propostas/ com 2 perguntas separadas: (a) caminho no App Store Connect (Subscriptions > Purchase Options), recomendação 'No', print pedido ao Davi; (b) hipótese, 1 variável, métrica pagantes por 100 que viram o paywall + entrada da 1ª cobrança, ~140 pessoas por lado, versão e commit lidos, como sortear (ou 'não dá pra sortear' com o motivo) e a leitura das primeiras cobranças do teste de 3 dias se já houver; tudo em %, nada muda no app.",
+ "prioridade": "P1",
+ "prazo": "2026-12-23T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-21T07:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T07:00:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 21/12)"
+  }
+ ]
+}

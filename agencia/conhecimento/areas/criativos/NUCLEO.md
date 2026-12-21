@@ -4,7 +4,7 @@ Para: Walt Disney, Phileas Fogg, Estúdio Audiovisual e agentes de conteúdo. Re
 
 ## 1. Correções do Léo (nunca repetir)
 - **Corretores pagam o Protocolo:** ABO 1-2-1, ranking pela **UTMify**. Voz e rosto só da Ana Paula (takes reais), 15–30 s, "Clique em Saiba Mais", sem renda, sem "De R$…"/"só hoje"/contador; preço só onde liberado.
-- **Oferta do MinhaMoto vai de 7 pra 3 dias na 1.0.9 (Davi, 17/12).** Hoje vale "7 dias grátis" + "Depois, apenas R$ 19,90" (nunca "por mês", nunca "vitalício"). Prazo novo não vai pra peça sem OK do Léo; inventário do que re-renderiza no dia da loja (D-20261217-cria-4).
+- **Oferta do MinhaMoto vai de 7 pra 3 dias na 1.0.9 (Davi, 17/12).** **Na App Store desde 18/12:** peça nova não leva "7 dias"; as que estão no ar trocam. Antes valia "7 dias grátis" + "Depois, apenas R$ 19,90" (nunca "por mês", nunca "vitalício"). Prazo novo não vai pra peça sem OK do Léo; inventário do que re-renderiza no dia da loja (D-20261217-cria-4).
 - **Mascote (16–18/12):** personagem de animação de verdade; fala nova = vídeo de IA com a voz oficial a partir de `estudio/quadros/mascote/referencia-ia-limpa.png` (~~motor `barato/`~~ reprovado 18/12); **capacete sem logo MM, bochecha sem covinha** (18/12); brincalhão, brother, fala pra todo mundo (nada de termo de mecânico).
 - **Papo de Garagem 01 v4 = modelo da série (17/12):** episódio novo muda tema, roteiro, cenas e telas; montagem, legenda Placa, celular grande com tela real, câmera, trilha e cartão final iguais.
 - **Roteiros de janeiro (17/12):** objetivo de todos os quadros é **viralizar**. Quiz variado e **sem marca**; Raiz com gíria e ponte de valor; Ronco: só achar motos de ronco diferente.

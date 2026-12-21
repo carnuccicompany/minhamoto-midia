@@ -1,6 +1,15 @@
 # Tráfego: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 18/12/2026. Pesquisado em 24/11, 25/11, 30/11, 04/12, 09/12/2026 e 18/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+Janela coberta: 26/08/2026 a 21/12/2026 (21/12: só um item, achado no treino de infoprodutos). Pesquisado em 24/11, 25/11, 30/11, 04/12, 09/12/2026 e 18/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+
+### 14 a 17/12/2026 · Meta: "eventos automáticos" podem ligar sozinhos em Pixel que já existe [imprensa; página oficial citada, não aberta]
+- Alguns Pixels recebem aviso de **30 dias**; sem recusa, a Meta passa a criar eventos padrão (inclusive compra) a partir do que o Pixel já manda. A compra automática vem **sem valor nem moeda**. A Meta diz que a deduplicação foi feita pra manter o evento próprio; ninguém provou que nunca conta dobrado.
+- **O que muda pra nós:** a otimização dos Corretores depende da compra certa. No Gerenciador de Eventos → conjunto de dados → Configurações → Event setup: ver se "Automatic events" está ligado; em Manage events → Added, ver se há compra criada pela Meta; em History, quem mudou. Achou compra automática junto da nossa: recusar e apagar (desligar não apaga). **Hoje não há sinal de dobra:** em 19/12 a Meta mostrou menos vendas que a UTMify. Conferir só no acesso normal da conta da Ana Paula, sem mexer em campanha.
+- Fontes: https://www.lucidmedia.co.nz/blog/meta-automatic-events-what-to-check/ · https://camcloai.substack.com/p/check-your-meta-pixel-for-automatic · oficial a abrir: https://www.facebook.com/business/help/1292598407460746
+
+### 13 a 14/12/2026 · Gerenciador e API da Meta fora do ar por ~3h40 [imprensa]
+- Criação, edição e relatório pararam; a entrega não consta como afetada. **O que muda pra nós:** puxar de novo os relatórios de 13 e 14/12 antes de usar.
+- Fonte: https://adsuploader.com/pt/blog/meta-ads-updates
 
 ## Rodada de 18/12/2026 (professor-chefe) · 10/12 a 18/12
 > Cobre também 05/12 a 09/12, porque a rodada de 09/12 não confirmou nada. **Leitura desta rodada:** abri a Meta Brasil (about.fb.com/br), a documentação de developers.facebook.com/documentation (cópias guardadas) e o newsroom da AppsFlyer. **Não abriram aqui** (pedido de permissão sem resposta / proxy bloqueia): facebook.com/business (news e Central de Ajuda), developers.facebook.com (changelog v27 e mudanças fora de ciclo 2026), engineering.fb.com, a página de preços do WhatsApp, o changelog da RevenueCat, JXT (pista de 09/12) e AdAdvisor (pista de 09/12). Por isso quase tudo de produto da Meta fica [OF*] ou [confirmar].

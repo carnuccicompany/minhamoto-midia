@@ -1,48 +1,46 @@
 # Produto · NÚCLEO (ler em TODA tarefa)
 
-Para: Tony Stark e Steve Jobs. Reescrito em 11/12/2026 pelo professor-chefe. Curto de propósito: o resto está na biblioteca (índice no fim). Antes de propor, busque o tema: `grep -ril "<tema>" agencia/conhecimento/areas/produto/`. Antes de falar do app: `git fetch origin` + `git log origin/fix/codigo-amigo` no minhamotooficial (só leitura; build viva só nesse branch: 1.0.7 = `d736d65b`; a `main` parou em 04/12). Ler com `git show`/`git grep` no commit remoto, nunca no checkout local. O app é Capacitor + RevenueCat.
+Para: Tony Stark (o Jobs está na reserva desde 18/12). Reescrito em 21/12/2026 pelo professor-chefe. Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/produto/`. Antes de falar do app: `git fetch` + `git log origin/fix/codigo-amigo` no minhamotooficial (só leitura; a 1.0.9 só existe nesse ramo). Ler com `git show`/`git grep` no commit remoto. App: Capacitor + RevenueCat.
 
-## 1. Correções do Léo (nunca repetir)
-- **TEM teste de 7 dias com cartão** (30/11). "Grátis", "teste", "7 dias" em público só com OK do Léo (liberado em UM criativo, 03/12). ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
-- **Régua:** entrada = teste iniciado; manter/escalar só com **teste→pago por coorte de 7 dias** (03/12). Coortes de 06–13/12: conversão só se lê de 13 a 20/12 (07/12); antes disso, só pista.
-- **Preço:** "R$19,90", nunca "por mês" em anúncio/post/vídeo; carrossel e App Store sem preço; nunca "vitalício". Preço e plano são do Léo/Davi.
-- **Paywall e app não se mexem** sem OK do Léo/Davi; código é só leitura.
-- **Tudo sai do GitHub (10/12):** telas = as oficiais em `agencia/designer/assets/telas-app/`; nunca gerar versão paralela. Visual 1.0.2+ é o único.
-- **Pendência só com origem escrita** (09/12). Sem Black Friday. Não perguntar de novo o que está em decisoes.md. Repo público: só %.
+## 1. Decisões e correções dos donos (nunca repetir)
+- **1.0.9 (Davi, 17/12), na App Store desde 18/12** (Android: forte indício, Davi confirma): "Assinar" **cobra na hora**, abre no **anual**, e só "3 dias grátis" abre o teste. ~~Teste de 7 dias~~ no app novo. "7 dias" em peça ou resposta é promessa falsa pra quem baixa hoje; escrever "3 dias" em público só com OK do Léo.
+- **Quem cancela na folha da loja não vê oferta** (Davi, 15/12); desconto só ao fechar o cartão dos planos.
+- **Régua:** teste → pago por coorte, separada por versão e dias de teste. Nunca comparar 3 dias com 7.
+- **Preço:** "R$19,90", nunca "por mês" em anúncio/post/vídeo; App Store sem preço; nunca "vitalício". Preço e plano são do Léo/Davi. Só mensal e anual à venda.
+- **Paywall e app não se mexem** sem OK. Código é só leitura.
+- **Tudo sai do GitHub** (10/12): telas oficiais em `agencia/designer/assets/telas-app/`. Pendência só com origem escrita. Repo público: só %.
 
 ## 2. As regras que mais mexem em venda
-1. Toda proposta diz a etapa (instalação → jornada → paywall → **teste iniciado → aha no D0 → pago** → renovação), a linha de base e o evento.
-2. Sai como página sim/não pro Davi: 1 variável, 50/50 ao mesmo tempo, métrica antes, **versão + commit lidos** (relê na build nova antes de pedir).
-3. **O teste se perde cedo:** 64% dos cancelamentos de teste de 7 dias caem no dia 0–1; nas nossas coortes de 06–10/12, ~1/3 já estava com renovação desligada antes da cobrança. **Ativação no D0 é a alavanca nº 1** (aula 11/12). ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo só com OK do Léo (D-20261217-produto-3).
-4. Candidato a "aha": moto configurada com o km de hoje no D0, logo depois da tela pós-compra (`boas-vindas-pro.tsx`, botão único "Configurar minha moto"). Validar com dado antes de declarar.
-5. **Promessa ao usuário só com leitor no código:** a chave "Me avise antes do teste acabar" grava e nada agenda (P-004). Conferir com `git grep` em src, android/ e ios/.
-6. Teste→pago separa as 4 saídas (pago · cancelou · cobrança recusada em recuperação · perdido por cobrança), iOS e Android separados, só %, <30 = sem veredito, receita depois de reembolso.
-7. Benchmark sempre com corte e link: mensal 5–9 dias = 45,9%; todos os planos = 37,4%. Referência, nunca meta. Sem página aberta = [confirmar].
+1. Toda proposta diz etapa (instalação → jornada → paywall → folha da loja → teste/pago → renovação), linha de base, evento e amostra.
+2. Sai como página sim/não pro Davi: 1 variável, 50/50, métrica antes, versão + commit lidos.
+3. **Folha da loja (aula 21/12), Android:** mensal com 7 dias confirmava ~31%; anual com 3 dias na 1.0.9 ~17% (parcial até 21/12). Três mudanças juntas: não dá pra culpar uma.
+4. **Não decidir plano pela taxa da folha.** Na conta com número de mercado, mensal traz ~3× mais pagantes e anual ~2× mais dinheiro na 1ª cobrança. Métrica: pagantes e entrada por 100 que viram o paywall. Escolher é dos donos.
+5. **O teste se perde cedo:** ativar no dia 0 (moto configurada com o km de hoje). Com 3 dias, ainda mais. Coorte de 7 dias fechou em 28%; referência de 3 dias = 25,5% (todos os planos), 39,6% mensal, 24% anual.
+6. **"Vai converter" na véspera pagou em ~50% dos casos**, não 90%.
+7. **Promessa ao usuário só com leitor no código e conferida no aparelho.** O aviso do fim do teste entrou na 1.0.9; falta ver no celular.
+8. Menos de 30 pessoas = sem veredito; menos de 7 dias = "parcial", com data e hora.
+9. PostHog: `versao_app` é código de build (corte provisório `mxsexwod`), não "1.0.9". Teste → pago só na RevenueCat.
 
-## 3. Lições recentes da casa (LICOES.md)
-- 10/12: promessa sem leitor (aviso do teste) achada pelo Jobs, conferida no git pelo Stark: acerto.
-- 08/12: planos mudaram no código (`61c136ad`: só mensal e anual; preço próprio do código de amigo) e `estudio/produtos/minhamoto.md` ainda fala em trimestral/semestral. Plano citado vem do código + loja, com commit.
-- 07–10/12: 3 builds em 5 dias; jornada mudou. Reler fluxo e linha antes de citar.
-- 09–10/12: build fora da `main`; achar com `git branch -a --contains`.
-- 04–07/12: conferência com mais de 24 h vira erro na Folha. Conferir no mesmo dia, abrindo o arquivo.
-- 04/12: mensagem da loja de pagamento recusado desligada (`shouldShowInAppMessagesAutomatically: false`); religar está com o Davi (D-20261204-professor-2).
+## 3. Lições recentes (LICOES.md)
+- 18/12: loja mudou e a casa seguiu dois dias achando que não → versão se prova no relatório de vendas, não no plano.
+- 18/12: três mudanças na mesma build → listar o que a leitura não vai poder dizer.
+- 20/12: "~9%" de dois dias virou manchete → parcial com data.
+- 17/12: número do plano semanal usado como geral → plano e faixa de dias sempre.
+- 10/12: promessa sem leitor achada no código: acerto, repetir.
 
-## 4. Novidades que mudam a forma de trabalhar (detalhe em NOVIDADES.md)
-- 11/12 [confirmar, nada lido]: anúncio de política do Play de 09/12; Apple vendendo assinatura a grupos/organizações (talvez ligado por padrão: conferir no App Store Connect); artigo da RevenueCat sobre tela pós-compra e cancelamento no D0.
-- Lojas: Apple carência 3/16/28 dias, "All Renewals" cobre o fim do teste; Google carência + suspensão (aula 04/12).
-- RevenueCat CLI (24/11): só leitura e com OK do Léo. Retenção no cancelamento (Play 19/11, Apple 04/11): proposta única, Léo/Davi decide.
-- Aumento de preço tem regra de consentimento; redução não volta (26/11).
-- Prazos: descritores de idade Apple 12/01/2027; trader no Play 01/02/2027; prazos do Play de 27/01/2027 não nos afetam.
+## 4. Novidades que mudam o trabalho (NOVIDADES.md)
+- **14/12 · Apple Group Purchases vem LIGADA por padrão** [OF]: conferir Purchase Options no App Store Connect; recomendação "No" até os donos decidirem (D-20261221-professor-2).
+- Festas: revisão da Apple pode demorar; o que não é urgente fica pra janeiro.
+- Prazos: idade Apple **12/01/2027** · trader Play **01/02** · memória e código no Play **15/02/2027** (R8 desligado).
+- Retenção no cancelamento (Play 19/11, Apple 04/11): proposta única, Léo/Davi decide.
 
-## 5. Paywall, teste e ativação
-1. **Tela que cobra:** nome e duração · o que libera · valor localizado · renovação e como cancelar · restaurar · Termos e Privacidade · sair visível. "Mensal"/"/mês" ficam dentro da tela (Apple 3.1.2).
-2. **Depois da compra:** um passo só até o "aha"; permissão, avaliação e convite de amigo depois do "aha".
-3. Ordem das propostas do teste: medir (`configuracao_concluida` + renovação desligada por dia) → cumprir a promessa do aviso (P-004) → encurtar até o "aha" → motivo de voltar no D1.
+## 5. Tela que cobra
+Nome e duração · o que libera · valor cobrado em destaque (o equivalente por mês nunca maior) · renovação e como cancelar · restaurar · Termos e Privacidade · sair visível. Depois da compra, um passo só até configurar a moto.
 
 ## 6. Índice da biblioteca
 - `FUNDAMENTOS.md`: §1 funil · §2 onboarding · §3 paywall · §4 retenção · §5 experimentos · §6 medição · §7 lojas · §8 rotina.
-- `aulas/2026-11-27-paywall-pago-direto.md`: tela que cobra, exigências Apple/Google, hard × freemium.
-- `aulas/2026-12-04-teste-ao-pago-e-cobranca-recusada.md`: 4 saídas do teste, carência, mensagem da loja, régua por coorte.
-- `aulas/2026-12-11-ativacao-no-dia-0-do-teste.md`: "aha", tela pós-compra, cancelamento no D0–D1, régua e ordem das propostas.
-- `NOVIDADES.md` · `LICOES.md` · `FONTES.md` (oficial primeiro; Apple pelo RSS e `.md`).
-- Fora: `agencia/memoria/decisoes.md`, `agencia/produto/propostas/` (P-002, P-004), `demandas/entregas/D-20261130-master-7.md`, `agencia/DESIGN-MINHAMOTO.md`, `carnucci-dados/produto/MINHAMOTO-TRIALS.md` (privado).
+- `aulas/2026-11-27-paywall-pago-direto.md` · tela que cobra, exigências das lojas.
+- `aulas/2026-12-04-teste-ao-pago-e-cobranca-recusada.md` · 4 saídas do teste, carência.
+- `aulas/2026-12-11-ativacao-no-dia-0-do-teste.md` · "aha", cancelamento no D0–D1.
+- `aulas/2026-12-21-plano-padrao-e-abandono-na-folha-da-loja.md` · anual × mensal, folha, teste 50/50.
+- `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: `agencia/memoria/decisoes.md`, `agencia/produto/propostas/`, `demandas/entregas/D-20261217-produto-1.md` (eventos), `D-20261219-produto-1.md` (consultas), privado `produto/MINHAMOTO-TRIALS.md`.

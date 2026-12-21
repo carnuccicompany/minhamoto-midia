@@ -44,3 +44,10 @@
 - RevenueCat, hard paywall × freemium (29/04/2026): https://www.revenuecat.com/blog/growth/hard-paywall-vs-freemium.md
 - Adapty, State of In-App Subscriptions 2026 e paywalls (16 mil+ apps): https://adapty.io/blog/mobile-app-monetization-2026/ · https://adapty.io/blog/high-performing-paywall-2026/
 - Superwall, boas práticas de paywall (fornecedor, sem data): https://api.superwall.me/blog/superwall-best-practices-winning-paywall-strategies-and-experiments-to
+
+### Acrescentadas em 21/12/2026 (professor-chefe)
+- Apple, Group Purchases (oficial): https://developer.apple.com/news/scale-subscriptions-with-group-purchases
+- RevenueCat, gráfico de abandono do paywall: https://www.revenuecat.com/docs/dashboard-and-metrics/charts/paywall-abandonment-chart.md · diferença Android × iOS: https://www.revenuecat.com/blog/engineering/android-paywall-gap.md
+- Superwall, transação abandonada: https://superwall.com/docs/dashboard/guides/tips-abandoned-transaction-paywall.md
+- Adapty, testes de paywall e planos (fornecedor; dado observacional): https://adapty.io/blog/paywall-optimization-tests/ · https://adapty.io/blog/weekly-monthly-annual-subscription-plan/
+- Classmethod, resumo semanal de iOS (pista): https://dev.classmethod.jp/en/articles/ios-dev-weekly-changes-20261218/

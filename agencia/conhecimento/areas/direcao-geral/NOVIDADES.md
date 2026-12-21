@@ -1,7 +1,30 @@
 # Direção-geral e jurídico: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 11/12/2026. Pesquisado em 24/11, 27/11, 02/12 e 11/12/2026. Nada se apaga. Só entra o que tem fonte e data.
+Janela coberta: 26/08/2026 a 21/12/2026. Pesquisado em 24/11, 27/11, 02/12, 11/12 e 21/12/2026. Nada se apaga. Só entra o que tem fonte e data.
 Legenda: **[OF]** oficial lido direto · **[OF*]** link oficial citado por fonte séria, não aberto aqui (conferir antes de virar regra dura) · **[ESP]** análise de especialista.
+
+## Rodada de 21/12/2026 (professor-chefe, treino do setor)
+> Janela 11/12 a 21/12. As páginas voltaram a abrir. Não abriram: Agência Brasil (Pix 2027) e uma notícia sobre cancelamento de compra online. Sem mudança achada no CDC.
+
+### 18/12/2026 · ANPD: fiscalização da aferição de idade começa em **18/03/2027** [OF] (sai de [OF*])
+- A página da ANPD (atualizada em 18/12) põe a Etapa III "a partir de 18 de março/2027"; adaptação até 17/03. O guia de 09/12 usa três níveis: baixo risco **não precisa aferir idade**; moderado "poderá" precisar; conteúdo proibido a menores precisa sempre. Autodeclaração sozinha não prova idade.
+- **O que muda pra nós:** a hipótese de trabalho do MinhaMoto é baixo risco, mas dizer "é pra adulto" não basta. Vale escrever a avaliação de "acesso provável" até **15/01/2027** (prazo interno mantido). Nada muda nos Corretores.
+- Fontes: https://www.gov.br/anpd/pt-br/assuntos/eca-digital · https://www.mattosfilho.com.br/unico/anpd-publica-guia-mecanismos/ · https://www.felsberg.com.br/eca-digital-anpd-guia-afericao-idade/
+
+### 22/12/2026 · Portaria Conjunta Senacon/Sedigi/SPDIGI nº 3/2026: ferramenta de "relação material" nas plataformas [ESP] (texto da portaria não lido)
+- Geral desde 23/10/2026: quem contrata anúncio se identifica com CNPJ ou CPF. Em 22/12 entra o art. 3º: a plataforma oferece a ferramenta pra o criador declarar pagamento, permuta, comissão ou participação na venda.
+- **O que muda pra nós:** criador, afiliado ou parceiro pago do MinhaMoto ou dos Corretores precisa sinalizar, inclusive em story e live. **Anúncio próprio com a Ana Paula:** os textos lidos não tratam do caso. Se ela recebe por venda, há relação material; como já roda como anúncio identificado, o risco é menor. Post **orgânico** dela falando do Mapa deve ser identificado. Caso concreto é do advogado.
+- Fontes: https://www.vasconcelosramalho.com.br/blog/portaria-conjunta-3-relacao-material-22-12-lojas-virtuais (16/12) · https://vezzilapolla.legal/publicidade-digital-em-plataformas-novas-regras-da-senacon/ (13/10)
+
+### Vigente (faltava aqui) · Meta: Proteção Avançada obrigatória pra conta em portfólio que anuncia [OF]
+- Pede 2FA ou passkey e não dá pra sair. Quem não conclui pode perder recursos ou a conta. E-mail legítimo vem de security@facebookmail.com.
+- **O que muda pra nós:** conferir que todos os donos da conta de anúncio concluíram antes da viagem (aula de 21/12).
+- Fonte: https://www.meta.com/help/meta-account/1791497342067051/
+
+### 18/12/2026 · Pix em 2027: o que tem data [ESP]
+- 01/02 cobrança com boleto e QR juntos; **01/03 comprovante de Pix sem propaganda nem link externo**; 01/07 Pix Automático em conta-salário. Pedido de devolução de Pix enviado por engano está previsto, sem data.
+- **O que muda pra nós:** nada agora. Não contar com link em comprovante pra entregar material.
+- Fonte: https://agenciagbc.com/2026/12/18/banco-central-prepara-mudancas-no-pix-para-2027-com-alerta-contra-golpes-e-recuperacao-de-transferencias/
 
 ## Rodada de 11/12/2026 (professor-chefe, treino do setor)
 > Janela 03/12 a 11/12. **Nenhuma página abriu nesta rodada** (gov.br e demais sites bloqueados pelo ambiente; leitura só pelos títulos e endereços da busca): tudo abaixo é [OF*] ou [ESP] e precisa de conferência no oficial antes de virar regra dura. Sem mudança achada no CDC, Senacon (só calendário de cursos) e Padrões da Meta.

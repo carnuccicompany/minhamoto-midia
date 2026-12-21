@@ -2,6 +2,15 @@
 
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Números absolutos só no `carnucci-dados`. Nada se apaga. Mais novo em cima.
 
+## Rodada de 21/12/2026 (professor-chefe) · lições de 16 a 20/12
+- **14 e 19/12 · Dois compradores sem o e-mail de acesso em 5 dias, os dois com rascunho pronto e sem envio registrado.** A lição de 14/12 já mandava fazer compra de teste; não há registro de que foi feita. **Regra:** segundo caso igual na semana vira compra de teste no mesmo dia e chamado na Kavoo; rascunho não conta como resposta. **Prova:** CEREBRO.md (20/12, ponta 5).
+- **20/12 · Rascunho pedia ao cliente o e-mail da compra e quais materiais comprou.** Vai contra o Léo (08/12: achar na Kavoo pelo nome). **Regra:** o rascunho só fica pronto depois da busca na Kavoo; quem não tem acesso escreve "falta achar na Kavoo", não pergunta ao cliente. **Prova:** decisoes.md 08/12; memória da Moneypenny 20/12.
+- **17/12 · A pasta de prova de entrega, pedida em 07/12, não existia.** Zero entrega comprovada. **Regra:** sem prova guardada não há defesa em contestação; conferir a pasta toda semana. **Prova:** entregas/D-20261214-mkt-1.md.
+- **14 a 19/12 · Um ângulo precisou de 3 entregas.** A última correção era linha de arquivo errada, copiada da própria devolução. **Regra:** citação literal com arquivo e linha conferidos no original, mesmo quando a linha veio de quem devolveu. **Prova:** itens/D-20261214-mercado-1.json.
+- **19 e 20/12 · Acerto: "Garantia de 30 dias" virou gancho com parecer antes de subir.** Só vai ao ar com print datado da página e sem a palavra "reembolso". **Regra:** todo gancho de garantia segue esse caminho. **Prova:** itens/D-20261219-mkt-1.json.
+- **17/12 · Aceite saiu 46 h depois.** **Regra:** conferir em 24 h. **Prova:** memória do Cardone 17/12.
+- **13 a 19/12 · O vencedor de uma semana cai na outra (C03).** **Regra:** corte e escala só com a leitura de 7 dias fechados do dia, pela UTMify. **Prova:** CEREBRO.md 20/12.
+
 ## Rodada de 16/12/2026 (professor-chefe) · lições de 09 a 15/12
 ### Correções e decisões do Léo
 - **09/12 · Recuperação de Pix voltou pra lista de pendências sem ninguém pedir.** **Regra:** segue cancelada; não propor nem listar. Pendência só entra com origem escrita (pedido do Léo/Davi ou decisão). **Prova:** `agencia/memoria/decisoes.md` (09/12).

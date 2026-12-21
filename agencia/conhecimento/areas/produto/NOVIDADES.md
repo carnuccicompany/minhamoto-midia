@@ -1,7 +1,30 @@
 # Produto: novidades (últimos 90 dias)
 
-Janela: 29/08/2026 a 11/12/2026. Pesquisado em 24/11/2026, 27/11/2026, 04/12/2026 e 11/12/2026 (treino do setor). Mais novo em cima.
+Janela: 29/08/2026 a 21/12/2026. Pesquisado em 24/11/2026, 27/11/2026, 04/12/2026, 11/12/2026 e 21/12/2026 (treino do setor). Mais novo em cima.
 Checado em 27/11/2026: Apple Developer News (último item 18/11, nada novo desde 24/11), App Review Guidelines (3.1.2 e 2.3.14 lidas), Apple HIG In-App Purchase (versão .md), página de assinaturas da Apple, Google Play (play-policies, política de assinaturas, blog Android Developers), RevenueCat blog (itens até 26/11), AppsFlyer (sem item datado relevante achado). Itens marcados "buraco da janela" são anteriores a 24/11 e faltavam aqui.
+
+## Rodada de 21/12/2026 (professor-chefe)
+Checado de 11/12 a 21/12. Lidos: anúncio da Apple de 14/12, Play Console (anúncio de 09/12 e tabela de prazos), RevenueCat, Adapty, Superwall. A página de notícias da Apple abriu numa cópia velha; o artigo da RevenueCat sobre tela pós-compra segue sem abrir.
+
+## 14/12/2026 · Apple: Group Purchases, assinatura vendida por assento, **ligada por padrão** [OF]
+- Texto da Apple: as compras com vários assentos "are on by default in App Store Connect unless you've previously adjusted this setting". O desenvolvedor define preço único por assento ou até 5 faixas de desconto. Até 100 pessoas por grupo (imprensa). Mostrar isso dentro do app pede StoreKit 2 e Xcode 27.3.
+- Segundo a imprensa, valem as assinaturas com StoreKit 2 e sem Compartilhamento Familiar. Não achamos se já vale no Brasil nem o preço que fica sem configurar.
+- **O que muda pra nós:** a assinatura do MinhaMoto pode estar liberada pra venda em grupo sem ninguém ter decidido. Risco: preço e acesso de convidado que o nosso servidor não conhece. Oportunidade: frota, motoboy de empresa, clube. **Conferir:** App Store Connect → Apps → MinhaMoto → Monetization → Subscriptions → a assinatura → Purchase Options → "Can a customer purchase multiple seats for this subscription?". Recomendação: **No** até o app tratar convidado e os donos decidirem preço. Demanda D-20261221-professor-2.
+- Fontes: https://developer.apple.com/news/scale-subscriptions-with-group-purchases · caminho no painel: https://ppc.land/one-pays-up-to-99-join-app-store-subscriptions-now-sell-by-the-seat/ · https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/
+
+## 14 a 18/12/2026 · Apple: Xcode 27.3 e iOS 27.3 liberados; guia "App Review Help" publicado [imprensa]
+- No beta do iOS 27.4 o iPhone deixa de buscar sozinho certificado intermediário: servidor que não manda a cadeia completa perde a conexão.
+- **O que muda pra nós:** o Davi confere a cadeia de certificado do servidor antes do iOS 27.4 sair (sem data).
+- Fonte: https://dev.classmethod.jp/en/articles/ios-dev-weekly-changes-20261218/
+
+## 14/12/2026 · Revisão da Apple nas festas: sem calendário oficial de 2026 [imprensa]
+- Em anos recentes a Apple seguiu recebendo app, mais devagar (2024: 20 a 26/12).
+- **O que muda pra nós:** a próxima build (ex.: mudança no paywall) pode demorar. Mudança que não é urgente entra em janeiro.
+- Fonte: https://applescoop.org/story/app-store-review-holiday-slowdown-2026-dates-developers
+
+## 09/12/2026 · Google Play: lido (sai de [confirmar]) [OF]
+- Memória e otimização de código até **15/02/2027** (detalhe em lojas/NOVIDADES 09/12; entrega D-20261216-professor-3). Prazos de 27/01/2027 conferidos: nada novo pra nós.
+- Fonte: https://support.google.com/googleplay/android-developer/answer/19029379?hl=en
 
 ## Rodada de 11/12/2026 (professor-chefe)
 Checado em 11/12/2026, de 04/12 a 11/12, **só por busca (títulos e links)**: o ambiente barrou a leitura de developer.apple.com, revenuecat.com, support.google.com e do GitHub da RevenueCat (`purchases-capacitor`, repositório fora do escopo desta tarefa). Por isso **nenhum item abaixo foi lido na fonte**: tudo é pista **[confirmar]** e não entra em proposta pro Davi até alguém abrir a página. Quem tiver leitura de web na próxima rodada (Stark, Jobs ou o treino) abre estes 3 primeiro.

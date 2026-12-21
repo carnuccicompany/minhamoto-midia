@@ -3,7 +3,7 @@
 Para: Jeff Bezos e Ted Lasso. Reescrito em 16/12/2026 pelo professor-chefe. Curto de propósito: o resto está na biblioteca (índice no fim). Antes de propor, busque o tema: `grep -ril "<tema>" agencia/conhecimento/areas/lojas/`.
 
 ## 1. Correções do Léo (nunca repetir)
-- App MinhaMoto **TEM teste de 7 dias com cartão** (30/11). Em loja, print ou resposta de avaliação, "grátis", "teste" e "X dias" só com OK do Léo (09/12: "7 dias grátis" liberado **nos criativos de venda**, não na loja). ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
+- App MinhaMoto **TEM teste de 7 dias com cartão** (30/11). Em loja, print ou resposta de avaliação, "grátis", "teste" e "X dias" só com OK do Léo (09/12: "7 dias grátis" liberado **nos criativos de venda**, não na loja). ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; na App Store desde 18/12, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
 - Preço: "R$19,90", nunca "por mês"; imagens e vídeos na App Store **sem preço** (Apple 2.3.14). Nunca "vitalício". Sem Black Friday.
 - **Anúncio → landing → loja** (26/11): a promessa do anúncio tem que estar na página.
 - Nada vai à loja, gasta dinheiro ou mexe no app sem OK do Léo/Davi. Resposta de 1 a 3★ só com OK do Léo; 4–5★ o Ted responde pelo guia. Avaliações 1x/dia.

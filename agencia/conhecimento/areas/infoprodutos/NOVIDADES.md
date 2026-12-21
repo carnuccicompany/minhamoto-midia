@@ -1,6 +1,26 @@
 # Infoprodutos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 16/12/2026. Pesquisado em 24/11, 25/11, 02/12, 04/12, 09/12 e 16/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 21/12/2026. Pesquisado em 24/11, 25/11, 02/12, 04/12, 09/12, 16/12 e 21/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 21/12/2026 (professor-chefe)
+> Janela 16/12 a 21/12. Nada novo achado em order bump, Kavoo ou Procon.
+
+### 14 a 17/12/2026 · Meta: "eventos automáticos" podem ligar sozinhos em Pixel que já existe [imprensa; página oficial citada, não aberta]
+- Alguns Pixels recebem aviso de **30 dias**; sem recusa, a Meta passa a criar eventos padrão (inclusive compra) a partir do que o Pixel já manda. A compra automática vem **sem valor nem moeda**. A Meta diz que a deduplicação foi feita pra manter o evento próprio; ninguém provou que nunca conta dobrado.
+- **O que muda pra nós:** a otimização dos Corretores depende da compra certa. No Gerenciador de Eventos → conjunto de dados → Configurações → Event setup: ver se "Automatic events" está ligado; em Manage events → Added, ver se há compra criada pela Meta; em History, quem mudou. Achou compra automática junto da nossa: recusar e apagar (desligar não apaga). **Hoje não há sinal de dobra:** em 19/12 a Meta mostrou menos vendas que a UTMify. Conferir só no acesso normal da conta da Ana Paula, sem mexer em campanha.
+- Fontes: https://www.lucidmedia.co.nz/blog/meta-automatic-events-what-to-check/ · https://camcloai.substack.com/p/check-your-meta-pixel-for-automatic · oficial a abrir: https://www.facebook.com/business/help/1292598407460746
+
+### 22/12/2026 · Portaria Conjunta nº 3/2026: parceiro pago precisa declarar a relação com a marca [ESP]
+- **O que muda pra nós:** afiliado ou corretor que ganhe pra falar do Mapa sinaliza no próprio post. Detalhe e o caso da Ana Paula em direcao-geral/NOVIDADES 21/12.
+- Fonte: https://www.vasconcelosramalho.com.br/blog/portaria-conjunta-3-relacao-material-22-12-lojas-virtuais
+
+### 01/03/2027 · Comprovante de Pix sem link nem propaganda [ESP]
+- **O que muda pra nós:** entrega do material não pode depender do comprovante.
+- Fonte: https://agenciagbc.com/2026/12/18/banco-central-prepara-mudancas-no-pix-para-2027-com-alerta-contra-golpes-e-recuperacao-de-transferencias/
+
+### Desde nov/2025 (faltava aqui) · Gmail recusa mais mensagem fora da regra (SPF/DKIM, spam < 0,3%) [OF]
+- **O que muda pra nós:** e-mail de acesso é da Kavoo; se ela falhar nisso, o comprador não recebe. Pergunta pro suporte (aula de 21/12).
+- Fonte: https://support.google.com/mail/answer/14229414?hl=en
 
 ## Rodada de 16/12/2026 (professor-chefe)
 > Janela 10/12 a 16/12: **nenhuma regra nova achada** pra infoproduto nas buscas feitas (Meta no Brasil, Pix/Banco Central, order bump, Procon/Senacon). Não é prova de que não existe: páginas de política da Meta não abrem aqui. 1 item de 09/12 saiu de [confirmar].
