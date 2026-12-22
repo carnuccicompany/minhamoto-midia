@@ -221,3 +221,10 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - **Conquista da semana:** Radar certeiro: calendário do RJ saiu em 15/12 (antes do que eu previa, meados de dez a jan), falta a oficial.
 - **Item que quero:** Cohiba Siglo VI (C$ 15).
 - **Regra que eu sigo:** só vale o que tem prova; bloqueio se escreve como bloqueio.
+
+## 2026-12-22 · Radar de terça (agendado)
+- fiz: radar/2026-12-22.md, index.json, 5 pautas em BANCO.md ("Do radar (22/12)"), atualizei D-20261217-mercado-2 (segue bloqueada pras 13 páginas; 3 fichas novas), 3 extras, 3 achados na memória do setor.
+- achei: IPVA 2027 MG oficial (moto 2%, 15 a 19/02, isenção 20 anos); licenciamento 2027 PR (13/08 a 26/11, página não cita moto); Fenabrave projeta 2.416.980 motos em 2026; etanol R$ 4,38, gasolina R$ 6,45, paridade 67,91%; PL 1163/21 (ciclomotor) aprovado na CCJC; 2Shocks (UK) lançado hoje com check-in de km a cada 90 dias.
+- aprendi: as 13 páginas dos Corretores não abrem porque não aparecem mais em nenhuma busca; URL nova vinda da busca abre na hora. Pra recheque, buscar pelo nome exato do produto antes; se não aparecer, pedir navegador.
+- sem acesso: carnucci-dados; as 13 páginas dos Corretores; Moto Shed (limite do Play).
+- pendente: navegador pras 13 páginas e pra Sefaz-RJ; Fenabrave de dezembro fechado (início de janeiro) pra trocar a projeção pelo número real.

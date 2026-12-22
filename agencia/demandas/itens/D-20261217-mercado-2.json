@@ -13,7 +13,7 @@
  "fio": "F-009",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261217-mercado-2.md",
-  "resumo": "Bloqueada: as 13 páginas deram permissão de leitura sem resposta; nada reaberto, sem \"sem mudança\". Vale o radar de 15/12 como indício."
+  "resumo": "Parcial em agencia/radar/2026-12-22.md: 3 fichas novas (nenhuma fala em comissão), as 13 de sempre seguem sem leitura (só navegador comum destrava). Sem 'sem mudança'."
  },
  "cobrancas": 0,
  "historico": [
@@ -26,9 +26,14 @@
    "quando": "2026-12-20T11:00:00-03:00",
    "quem": "mercado:radar-de-concorrentes",
    "o_que": "bloqueou: leitura de páginas externas sem resposta; entrega parcial honesta"
+  },
+  {
+   "quando": "2026-12-22T10:30:00-03:00",
+   "quem": "mercado:radar-de-concorrentes",
+   "o_que": "radar de 22/12: as 13 páginas falharam de novo (permissão sem resposta); 3 fichas novas lidas; seção Corretores no radar; segue bloqueada pras 13"
   }
  ],
  "bloqueio": "lider",
  "pergunta": "Léo, libero a leitura de páginas externas pro Sun Tzu (ou alguém abre as 13 páginas dos concorrentes dos Corretores e cola o texto) até 22/12 12h? Recomendo sim: sem isso o lote novo se apoia num radar de 15/12.",
- "atualizada_em": "2026-12-20T11:00:00-03:00"
+ "atualizada_em": "2026-12-22T10:30:00-03:00"
 }
