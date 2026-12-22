@@ -1,7 +1,7 @@
 {
  "id": "D-20261210-master-2",
  "de": "master",
- "para": "claude",
+ "para": "master",
  "copia": [
   "master",
   "dados"
@@ -12,9 +12,12 @@
  "prioridade": "P1",
  "prazo": "2026-12-18T12:00:00-03:00",
  "fio": "F-001",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-10T19:50:00-03:00",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261210-master-2.md",
+  "resumo": "OK do Léo confirmado em decisoes.md (15/12 16h40; 17/12). resumo-pct.json já regravado de 17 a 21/12, mas sem tarefa editada não é toda noite. Texto pronto pro QG colar na tarefa do Arquivista e prova de conferência."
+ },
  "cobrancas": 3,
  "historico": [
   {
@@ -46,7 +49,15 @@
    "quando": "2026-12-21T06:07-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 3: prazo vencido há 66 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-22T09:30:00-03:00",
+   "quem": "master",
+   "o_que": "redirecionada pelo coordenador de 'claude' (reserva) para master; campo para=master. Conferi decisoes.md: OK do Léo existe (15/12 16h40, 17/12). resumo-pct.json já regravado de 17 a 21/12 (gravado_em 21/12 22h58). Falta só o QG colar o texto pronto na tarefa MM: Arquivista (entregas/D-20261210-master-2.md §3)."
   }
  ],
- "atualizada_em": "2026-12-21T06:07-03:00"
+ "atualizada_em": "2026-12-22T09:30:00-03:00",
+ "bloqueio": "lider",
+ "de_quem": "QG (edição de tarefa só no chat do Léo)",
+ "pergunta": "QG: no chat do Léo, colar na tarefa \"MM: Arquivista\" (22h47) o parágrafo da ponte de % (texto pronto em agencia/demandas/entregas/D-20261210-master-2.md §3). O Léo já decidiu em 15/12; só falta o QG editar. Prova: gravado_em de cada dia em merito/resumo-pct.json sem lacuna."
 }

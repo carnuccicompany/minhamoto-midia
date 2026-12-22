@@ -375,3 +375,10 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: HEAD solto de novo; `git checkout main` antes do pull. Coleta pronta em ~115s.
 - recebi: —
 - pendente: OK do Léo nos rascunhos adc1303f, 7784-313e, c27bc698 e 9cf8bcc9 (já avisados; não reavisar).
+
+## 2026-12-22 08:50
+- fiz: D-20261221-lojas-2 entregue: conta anual x12 (R$ 238,80 contra R$ 119,90, 49,8% menos), grep sem palavras vetadas, rascunho do adc1303f final com 289 caracteres (preços postos no texto). 1–3★ da coleta 21/12 16:15Z: Play 1, App Store 2, todas já conhecidas. A de 22/12 ainda não rodou e 23/12 é futuro: não inventei.
+- aprendi: nunca escrever "0 novas" sem coleta do dia; dizer a hora do último dado. Ids da App Store começam todos com 00000196: citar o trecho final.
+- recebi: —
+- pendente: rodar a coleta de 22/12 (13:15) e de 23/12 e avisar qualquer 1–3★ novo no mesmo dia (pedir confirmação de versão 1.0.9 na Play antes do OK do Léo). OK do Léo nos rascunhos adc1303f, 7784-313e, c27bc698 e 9cf8bcc9.
+- agenda: 22/12 13:15 coleta + atualizar a entrega; 23/12 13:15 idem; segunda 28/12 reescrevo "Minha ambição".

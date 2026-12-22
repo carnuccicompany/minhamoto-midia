@@ -11,16 +11,28 @@
  "pronto_quando": "A linha abaixo aparece na notificação de 22/12 e, às 12h, o Shelby registra em decisoes.md a resposta ou 'sem resposta às 12h': 'D-20261221-trafego-2: seu plano da UTMify inclui a API Oficial (Avançado > API Oficial)? Se sim, gera 1 token e guarda como segredo de rede do ambiente Default (host query-api.utmify.com.br, cabeçalho x-api-key), sem colar no chat? (sim/não; recomendo sim, é o que deixa a venda ser lida a partir de 23/12)'. Se a resposta for não, vale o plano B da D-20261221-trafego-1 (1 print por dia).",
  "prioridade": "P1",
  "prazo": "2026-12-22T12:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-21T22:00:00-03:00",
  "fio": "F-009",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-trafego-2.md",
+  "resumo": "Linha sim/não gravada com recomendação sim; plano B (1 print/dia) se o plano não tiver a API; sem leitura do dia a verba não sobe. Sem resposta em decisoes.md."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-21T22:00:00-03:00",
    "quem": "trafego",
    "o_que": "criou (Conselho r1 21/12)"
+  },
+  {
+   "quando": "2026-12-22T09:30:00-03:00",
+   "quem": "master",
+   "o_que": "pergunta gravada com bloqueio lider; sai no Bilhete de 22/12; registrar em decisoes.md a resposta ou 'sem resposta às 12h' (a fazer às 12h)."
   }
- ]
+ ],
+ "bloqueio": "lider",
+ "de_quem": "Léo",
+ "pergunta": "D-20261221-trafego-2: seu plano da UTMify inclui a API Oficial (Avançado > API Oficial)? Se sim, gera 1 token e guarda como segredo de rede do ambiente Default (host query-api.utmify.com.br, cabeçalho x-api-key), sem colar no chat? (sim/não; recomendo sim). Se não: plano B da D-20261221-trafego-1 (1 print por dia).",
+ "atualizada_em": "2026-12-22T09:30:00-03:00"
 }

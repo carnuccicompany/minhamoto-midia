@@ -62,3 +62,10 @@
 ## 21/12 · contas antes da viagem
 - Hoje e 22/12 9h: conferir se o Bilhete levou a D-20261221-professor-1; 22/12 12h: prazo. D-20261221-master-4: conferir a limpeza do público até 22/12 12h.
 - Próxima viagem de sócio: abrir a lista das contas 10 dias antes.
+
+## 22/12 · pendências (rodada de demandas)
+- 12h: conferir `canal/bilhetes.md` (linha de 22/12 com mkt-1, trafego-2, lojas-1, cria-2). Sem linha = minha multa de transporte; avisar o QG, que ainda pode levar antes da viagem (23/12).
+- 12h: registrar em decisoes.md a resposta ou "sem resposta às 12h" da trafego-2 (pronto_quando); mkt-1 no histórico da professor-3; 18h: cria-2.
+- Se o Léo disser sim em lojas-1: o Ted publica em 22/12; a 3 (c) precisa do texto de retirada de D-20261211-produto-1.md l.11.
+- Se sim em cria-2: pedir ao Disney os 5 re-renders B guardados (sem subir) e ao Davi 1 print da janela por botão e loja (iOS TestFlight, Android teste interno) para liberar o A.
+- 23/12 e 24/12: `merito/resumo-pct.json` com `gravado_em` do dia; sem isso a tarefa do Arquivista não foi editada (D-20261210-master-2).

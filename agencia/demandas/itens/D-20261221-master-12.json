@@ -10,16 +10,24 @@
  "pronto_quando": "Em agencia/demandas/entregas/D-20261221-master-12.md, até 22/12 20h: tabela com todas as tarefas MM e rotinas que usam Chrome, notebook, login do Léo ou cartão, o que acontece se pararem, o plano B de cada uma (sessão na nuvem Default, API, 1 print por dia, pausar) e o dia da próxima renovação ou prazo. Só texto; sem segredo, senha, e-mail ou dado de cliente. Fonte de cada linha (arquivo ou log).",
  "prioridade": "P1",
  "prazo": "2026-12-22T20:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-21T19:36:20-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-master-12.md",
+  "resumo": "Tabela de 16 dependências (3 presas ao notebook, 13 de login, conta ou cartão) com se parar, plano B, data e fonte (arquivo:linha ou list_triggers de 22/12). Achado: 3 tarefas do Chrome do Léo (Leitura da UTMify, Placar dos Corretores, Arquivar posts antigos) estão desligadas com device_absent desde 20/12, então 'sem UTMify do dia a verba não sobe' já vale desde 21/12; 0 de 99 posts velhos arquivados; Play vence 24/12; datas de Kavoo, Codemagic, ElevenLabs e plano do Claude estão sem dado."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-21T19:36:20-03:00",
    "quem": "master",
    "o_que": "criou (ronda de 21/12 noite do Shelby)"
+  },
+  {
+   "quando": "2026-12-22T09:20:00-03:00",
+   "quem": "master:auditor-de-entregas",
+   "o_que": "entregou: tabela em entregas/D-20261221-master-12.md; abri master_auditor-de-entregas-1 (Shelby, corrigir texto e 1 pergunta ao Léo) e -2 (Moneypenny, datas de cobrança no Gmail)"
   }
  ]
 }

@@ -10,7 +10,7 @@
   "pronto_quando": "Até 22/12 18h: produto-3 e produto-1 aceitas ou devolvidas com 1 linha de motivo; ted-2 com data de reentrega na memória. P-006 B revisada (métrica teste → pago por plano e por loja) conforme a master-2.",
   "prioridade": "P2",
   "prazo": "2026-12-22T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-21T19:36:20-03:00",
   "fio": "F-010",
   "entrega": {
@@ -28,7 +28,12 @@
       "quando": "2026-12-22T01:00:00-03:00",
       "quem": "produto",
       "o_que": "entregou: conferências e P-006 B revisada"
+    },
+    {
+      "quando": "2026-12-22T10:00:00-03:00",
+      "quem": "master",
+      "o_que": "ACEITA (conferido contra o pronto_quando): produto-3 e produto-1 estão 'aceita' nos JSONs com 1 linha de motivo cada; ted-2 com reentrega 23/12 12h registrada (JSON da ted-2 e memória do produto concordam); P-006 B revisada com métrica teste→pago por plano e por loja e ordem dados-1 → cria-1 → sorteio. Sem número absoluto; contagens ~500/~140 são regra de amostra do Turing, sem R$. Resíduo conhecido: marca 'quando a 1.0.9 chegar' desatualizada, já pedida na D-20261221-produto-4."
     }
   ],
-  "atualizada_em": "2026-12-22T01:00:00-03:00"
+  "atualizada_em": "2026-12-22T10:00:00-03:00"
 }

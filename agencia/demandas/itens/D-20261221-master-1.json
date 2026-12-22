@@ -1,35 +1,40 @@
 {
- "id": "D-20261221-master-1",
- "de": "master",
- "para": "trafego",
- "copia": [
-  "dados",
-  "infoprodutos"
- ],
- "titulo": "Prioridade 1: regra de escala AP-1 e LC8 com freio e leitura de venda que funcione sem o notebook (a partir de 23/12)",
- "por_que": "Lucro por dia dos Corretores em 8% da meta (UTMify, 7 dias até 19/12); é o que paga o Protocolo. A UTMify é lida pelo Chrome do notebook e o Léo viaja em 23/12.",
- "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) passo a passo do +20% em AP-1 e LC8 pro Léo fazer pelo celular (nada é mudado sem o OK dele, nº 053); (2) quem lê a venda todo dia sem o notebook, com a fonte, e o freio (sem UTMify não sobe; acima de 70% do teto na Meta por 2 dias volta); (3) em 27/12, lucro por dia em % da meta e custo por venda em % do teto, 7 dias, com fonte.",
- "prioridade": "P1",
- "prazo": "2026-12-22T12:00:00-03:00",
- "status": "entregue",
- "criada_em": "2026-12-21T09:00:00-03:00",
- "fio": "F-008",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261221-master-1.md",
-  "resumo": "Escala +20% em LC8 e AP-1 (AP-1 só com 5+ vendas em 7 dias fechados), máx. 2 degraus até 27/12, com 3 portões (compra de teste, UTMify do dia, 70% do teto); leitura por API da UTMify (doc conferida 22/12, depende de plano e beta) ou 1 print/dia; modelo do placar de 27/12 (parte 3 só preenche em 27/12, SEM DADO hoje) e 1 sim/não."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-21T09:00:00-03:00",
-   "quem": "master",
-   "o_que": "criou (plano da semana de 21/12)"
+  "id": "D-20261221-master-1",
+  "de": "master",
+  "para": "trafego",
+  "copia": [
+    "dados",
+    "infoprodutos"
+  ],
+  "titulo": "Prioridade 1: regra de escala AP-1 e LC8 com freio e leitura de venda que funcione sem o notebook (a partir de 23/12)",
+  "por_que": "Lucro por dia dos Corretores em 8% da meta (UTMify, 7 dias até 19/12); é o que paga o Protocolo. A UTMify é lida pelo Chrome do notebook e o Léo viaja em 23/12.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) passo a passo do +20% em AP-1 e LC8 pro Léo fazer pelo celular (nada é mudado sem o OK dele, nº 053); (2) quem lê a venda todo dia sem o notebook, com a fonte, e o freio (sem UTMify não sobe; acima de 70% do teto na Meta por 2 dias volta); (3) em 27/12, lucro por dia em % da meta e custo por venda em % do teto, 7 dias, com fonte.",
+  "prioridade": "P1",
+  "prazo": "2026-12-22T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-21T09:00:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-master-1.md",
+    "resumo": "Escala +20% em LC8 e AP-1 (AP-1 só com 5+ vendas em 7 dias fechados), máx. 2 degraus até 27/12, com 3 portões (compra de teste, UTMify do dia, 70% do teto); leitura por API da UTMify (doc conferida 22/12, depende de plano e beta) ou 1 print/dia; modelo do placar de 27/12 (parte 3 só preenche em 27/12, SEM DADO hoje) e 1 sim/não."
   },
-  {
-   "quando": "2026-12-22T09:00:00-03:00",
-   "quem": "trafego",
-   "o_que": "entregue: partes 1 e 2 prontas; parte 3 é o modelo, número em 27/12 (D-20261221-trafego-3). Só proposta, nada aplicado"
-  }
- ],
- "atualizada_em": "2026-12-22T09:00:00-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-21T09:00:00-03:00",
+      "quem": "master",
+      "o_que": "criou (plano da semana de 21/12)"
+    },
+    {
+      "quando": "2026-12-22T09:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "entregue: partes 1 e 2 prontas; parte 3 é o modelo, número em 27/12 (D-20261221-trafego-3). Só proposta, nada aplicado"
+    },
+    {
+      "quando": "2026-12-22T10:00:00-03:00",
+      "quem": "master",
+      "o_que": "ACEITA (conferido contra o pronto_quando): (1) passo a passo do +20% pelo celular com 3 portões e teto de 2 degraus, só proposta, nada aplicado, OK do Léo pendente (053); (2) leitura sem notebook com fonte (API UTMify, doc citada com URL; plano B 1 print/dia) e freio escrito antes (sem UTMify não sobe; >70% do teto por 2 dias volta); (3) modelo do placar de 27/12 com base ~8% e ~60% em % (plano-semana-2026-12-21.md:8, só %, sem R$ nem número absoluto). Número de 27/12 segue na D-20261221-trafego-3 (aberta, prazo 27/12). Nota (não devolve): '~40% a mais na Meta' está em LICOES (trafego:43, infoprodutos:50) como 'numa semana de novembro', a entrega diz '02/12' (data da lição); ajustar na próxima. Fiscal Turing: sem R$, sem absolutos em arquivo público."
+    }
+  ],
+  "atualizada_em": "2026-12-22T10:00:00-03:00"
 }

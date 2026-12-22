@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) os 2 casos com status (rascunho pronto, o que falta o Léo fazer), sem dado de cliente no repo; (2) passo pra conferir o envio de e-mail na Kavoo; (3) pacote da página em passos de celular, até 22/12; (4) em 27/12, clique → checkout e ticket em %, ou 'sem dado' com o que falta se a página não foi aplicada.",
   "prioridade": "P1",
   "prazo": "2026-12-22T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-21T09:00:00-03:00",
   "fio": "F-008",
   "entrega": {
@@ -28,6 +28,12 @@
       "quando": "2026-12-21T23:30:00-03:00",
       "quem": "mkt",
       "o_que": "entregou"
+    },
+    {
+      "quando": "2026-12-22T10:00:00-03:00",
+      "quem": "master",
+      "o_que": "ACEITA (conferido contra o pronto_quando): (1) casos A e B com status e o que falta o Léo fazer, sem nome, e-mail, telefone ou link de cliente; (2) passo de 5 min pra conferir envio na Kavoo, com aviso de que os nomes de botão não são conhecidos; (3) pacote da página 032 em 8 itens de celular; (4) 'sem dado hoje' com o que falta (aplicação, print dos 7 dias antes, 7 dias fechados) e regra escrita antes, como o pronto_quando permite. Números: ~16% clique→checkout com fonte e janela (Meta, 08–14/12; conta em D-20261221-master-5.md), só % e preços públicos de venda; sem número absoluto de venda. Leitura real fica pra 27/12 (agenda da Cardone)."
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-22T10:00:00-03:00"
 }

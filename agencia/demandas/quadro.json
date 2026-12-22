@@ -1,297 +1,69 @@
 {
- "atualizado": "2026-12-21T19:44-03:00",
+ "atualizado": "2026-12-22T08:47-03:00",
  "resumo": {
-  "abertas": 27,
-  "atrasadas": 1,
-  "entregues": 17,
-  "aceitas": 214,
-  "bloqueadas_lider": 49
+  "abertas": 20,
+  "atrasadas": 0,
+  "entregues": 15,
+  "aceitas": 219,
+  "bloqueadas_lider": 55
  },
  "demandas": [
   {
-   "id": "D-20261210-master-2",
-   "de": "master",
-   "para": "claude",
+   "id": "D-20261222-master_auditor-de-entregas-1",
+   "de": "master:auditor-de-entregas",
+   "para": "master",
    "copia": [
-    "master",
-    "dados"
+    "master"
    ],
-   "titulo": "Ponte de % sem abrir o privado ao Conselho: o Arquivista (22h47, que já lê o carnucci-dados) grava agencia/merito/resumo-pct.json só com % e faixa de amostra",
-   "por_que": "6ª noite do agendador do Conselho sem ler o carnucci-dados (resolução 2026-12-040): 8 demandas em 'sem dado' e a ponte de % de 13+ dias parada. O Arquivista já abre o privado toda noite (CEREBRO). Gravar só razões (nunca R$ nem absoluto) num arquivo público é o caminho de menor risco, e é a opção (A) da D-20261207-dados-1. ATUALIZAÇÃO 17/12: a condição que o Léo pôs em 15/12 (decisoes.md, 16h40: 'se falhar de novo, liga a ponte') foi cumprida: as 4 vias ao carnucci-dados falharam no Conselho de 17/12 (9ª noite). OK do Léo já existe; falta só o QG editar a tarefa.",
-   "pronto_quando": "Tarefa 'MM: Arquivista' (22h47) editada pelo QG no chat do Léo para gravar agencia/merito/resumo-pct.json ao menos 1x/dia com: % da meta da semana (com data e hora da leitura), funil em % por etapa e plataforma quando houver amostra, faixa de amostra (<30, 30 a 99, 100+), data da fonte; sem R$ e sem número absoluto. Primeiro arquivo no repositório = prova.",
+   "titulo": "Corrigir 'rotina roda com notebook desligado' e levar ao Léo UMA pergunta de 3 itens antes de 23/12",
+   "por_que": "list_triggers de 22/12: 3 tarefas do Chrome do Léo (Leitura da UTMify, Placar dos Corretores, Arquivar posts antigos) estão desligadas com device_absent desde 20/12; COMO-TRABALHAR-PELO-CELULAR.md:35 afirma o contrário; fila/troca/estado.json tem 99 publicados e 0 arquivados. Prova e tabela: agencia/demandas/entregas/D-20261221-master-12.md.",
+   "pronto_quando": "(1) COMO-TRABALHAR-PELO-CELULAR.md:35, decisoes.md:127 e cadastro/itens.json:141 corrigidos com o fato de 22/12 (as 3 tarefas presas ao notebook estão suspensas; a regra 'sem UTMify do dia a verba não sobe' vale desde 21/12). (2) Uma pergunta ao Léo no Bilhete/notificação de 22/12 com 3 sims ou nãos: print diário da UTMify às 9h; arquivar os velhos pelo app do celular ou pausar a troca; teto de verba por dia escrito antes de sair. Sem R$ nem dado de cliente.",
    "prioridade": "P1",
-   "prazo": "2026-12-18T12:00:00-03:00",
-   "fio": "F-001",
+   "prazo": "2026-12-22T18:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-10T19:50:00-03:00",
+   "criada_em": "2026-12-22T09:20:00-03:00",
+   "fio": null,
    "entrega": null,
-   "cobrancas": 3,
+   "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-10T19:50:00-03:00",
-     "quem": "master",
-     "o_que": "criou (ronda do Shelby 10/12)"
-    },
-    {
-     "quando": "2026-12-17T19:50:00-03:00",
-     "quem": "master",
-     "o_que": "desbloqueada: o Léo aprovou a 048 como plano B em 15/12 se o teste de 17/12 falhasse; falhou. Para o QG editar a tarefa MM: Arquivista (edição de tarefa só no chat do Léo). Turing/Escobar/Greco/Cardone: parem de pedir a 048 ao Léo."
-    },
-    {
-     "quando": "2026-12-17T23:00:00-03:00",
-     "quem": "arquivista",
-     "o_que": "1º agencia/merito/resumo-pct.json gravado na rodada de 17/12 (só %, faixa de amostra e carimbo; sem R$ nem absoluto), com o OK do Léo de 15/12. Falta o QG editar a tarefa pra virar toda noite."
-    },
-    {
-     "quando": "2026-12-18T17:55-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 5 h; cobrado claude"
-    },
-    {
-     "quando": "2026-12-20T08:42-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 2: prazo vencido há 44 h; cobrado Thomas Shelby"
-    },
-    {
-     "quando": "2026-12-21T06:07-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 3: prazo vencido há 66 h; cobrado Thomas Shelby"
+     "quando": "2026-12-22T09:20:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "criou"
     }
    ],
-   "atualizada_em": "2026-12-21T06:07-03:00",
-   "_atrasada": true,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "claude"
+   "_atrasada": false,
+   "_de_nome": "Eliot Ness",
+   "_para_nome": "Thomas Shelby"
   },
   {
-   "id": "D-20261221-master-4",
-   "de": "master",
+   "id": "D-20261222-master_auditor-de-entregas-2",
+   "de": "master:auditor-de-entregas",
    "para": "master:secretario-do-conselho",
    "copia": [
-    "master"
+    "master",
+    "master:auditor-de-entregas"
    ],
-   "titulo": "Tirar do repositório público o detalhe de segurança das contas (CEREBRO e memórias) e deixar no privado",
-   "por_que": "O repositório é público. Detalhe de segurança de conta exposto aumenta o risco de perder o acesso que mantém anúncio, checkout e lojas no ar, que são o lucro do Protocolo (aula de 21/12, §4 item 8).",
-   "pronto_quando": "(1) detalhe completo gravado no carnucci-dados; (2) nas linhas 20 e 61 do CEREBRO e nas memórias de agentes que repetem o assunto fica só 'segurança de contas: ver o privado'; (3) grep feito e a lista de arquivos alterados anotada no histórico, sem repetir o detalhe; (4) próximas rodadas passam a escrever esse assunto só no privado. Sem reescrever o histórico do git e sem mudar a visibilidade do repositório: isso é decisão dos sócios.",
+   "titulo": "Achar no Gmail (só leitura) o dia da próxima cobrança de UTMify, Kavoo, Workspace, Codemagic, ElevenLabs e plano do Claude",
+   "por_que": "Na tabela de agencia/demandas/entregas/D-20261221-master-12.md essas datas estão 'sem dado': só existem em e-mail ou no privado. A UTMify renova ~23/12 e a Kavoo já caiu em carência em 03/12.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com uma linha por serviço: dia da próxima cobrança, se há aviso de recusa, e o e-mail só como 'achado em dd/mm' (nunca endereço, valor, número de cartão, código ou link). O que não achar, escrever 'não achei'. Sem responder, apagar nem marcar nada.",
    "prioridade": "P1",
-   "prazo": "2026-12-22T12:00:00-03:00",
+   "prazo": "2026-12-22T23:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-21T08:45:00-03:00",
-   "atualizada_em": "2026-12-21T08:45:00-03:00",
+   "criada_em": "2026-12-22T09:20:00-03:00",
    "fio": null,
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-21T08:45:00-03:00",
-     "quem": "master",
-     "o_que": "criou (item 4 da D-20261221-professor-1)"
+     "quando": "2026-12-22T09:20:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "criou"
     }
    ],
    "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
+   "_de_nome": "Eliot Ness",
    "_para_nome": "Moneypenny"
-  },
-  {
-   "id": "D-20261221-mkt-1",
-   "de": "mkt",
-   "para": "master",
-   "copia": [],
-   "titulo": "Levar ao Léo, na notificação da manhã de 22/12, o sim/não dos 2 compradores dos Corretores sem acesso",
-   "por_que": "Caso de 14/12 pediu link ou estorno e não há envio do material por e-mail; caso de 19/12 sem resposta. O Léo viaja em 23/12 e a escala (053) depende da entrega funcionar. Fonte: entregas/D-20261221-professor-3.md",
-   "pronto_quando": "a linha 'D-20261221-professor-3' (sim/não) registrada como enviada ao Léo, e às 12h de 22/12 o histórico da professor-3 com a resposta ou 'sem resposta'",
-   "prioridade": "P1",
-   "prazo": "2026-12-22T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-21T08:48:18-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-21T08:48:18-03:00",
-     "quem": "mkt",
-     "o_que": "criou"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Grant Cardone",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261221-trafego-2",
-   "de": "trafego",
-   "para": "master",
-   "copia": [
-    "dados",
-    "mkt"
-   ],
-   "titulo": "Levar ao Léo, na notificação da manhã de 22/12, 1 sim/não: token da API da UTMify guardado como segredo do ambiente Default",
-   "por_que": "Sem leitura da UTMify a partir de 23/12 a escala dos Corretores (053) não sobe e o lucro por dia fica em ~8% da meta (plano da semana 21/12). A API oficial da UTMify lê pedidos, gasto e lucro, mas só com plano elegível e token que só o Léo gera; a chave nunca vai pro chat (CLAUDE.md, regra do ElevenLabs). Regra do Shelby de 18/12: pergunta com relógio vai como 1 linha sim/não com id.",
-   "pronto_quando": "A linha abaixo aparece na notificação de 22/12 e, às 12h, o Shelby registra em decisoes.md a resposta ou 'sem resposta às 12h': 'D-20261221-trafego-2: seu plano da UTMify inclui a API Oficial (Avançado > API Oficial)? Se sim, gera 1 token e guarda como segredo de rede do ambiente Default (host query-api.utmify.com.br, cabeçalho x-api-key), sem colar no chat? (sim/não; recomendo sim, é o que deixa a venda ser lida a partir de 23/12)'. Se a resposta for não, vale o plano B da D-20261221-trafego-1 (1 print por dia).",
-   "prioridade": "P1",
-   "prazo": "2026-12-22T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-21T22:00:00-03:00",
-   "fio": "F-009",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-21T22:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (Conselho r1 21/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261221-cria-2",
-   "de": "cria",
-   "para": "master",
-   "copia": [
-    "trafego",
-    "produto",
-    "cria"
-   ],
-   "titulo": "Parecer de promessa do cartão novo dos 5 estilos + levar ao Léo, na notificação da manhã de 22/12, 1 sim/não: re-render dos 5 sem '7 dias' com o texto que bate com a folha",
-   "por_que": "O Léo viaja a partir de 23/12 (CEREBRO, pontas soltas de 20/12) e prazo novo não vai pra peça sem o OK dele (NUCLEO criativos §1). A 1.0.9 está na App Store desde 18/12 (CEREBRO l.15) e os 5 estilos aprovados desenham '7 dias grátis' em mm.py:395 (D-20261217-cria-4): se algum entrar no ar, vira promessa falsa. A resolução 2026-12-061 (troca dos 5 anúncios no dia da loja) segue sem resposta; a pergunta velha era sobre o dia da loja, esta é sobre o texto do cartão.",
-   "pronto_quando": "(1) Parecer do Shelby em agencia/demandas/entregas/D-20261221-cria-2.md sobre as 2 opções de cartão que escrevo depois do texto do Stark (cria-1): A = '3 dias grátis · Depois, <preço que a folha mostra>' e B = sem prazo e sem preço no asset ('Experimente o MinhaMoto Pro'); veredito por opção em 1 linha, sem alterar o que o Léo já travou ('por mês' e 'vitalício' nunca); (2) a linha sim/não com este id registrada como enviada ao Léo na notificação de 22/12 e, às 12h, o histórico com a resposta ou 'sem resposta'. Só texto, nada renderizado nem no ar.",
-   "prioridade": "P1",
-   "prazo": "2026-12-22T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-21T22:30:00-03:00",
-   "fio": "F-010",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-21T22:30:00-03:00",
-     "quem": "cria",
-     "o_que": "criou (Conselho r1 21/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Walt Disney",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261221-lojas-2",
-   "de": "lojas",
-   "para": "lojas:respostas-as-avaliacoes",
-   "copia": [
-    "lojas"
-   ],
-   "titulo": "Conferir o rascunho do 3★ do Play adc1303f contra o preço da 1.0.9 e rodar a coleta de 22 e 23/12 avisando qualquer 1–3★ novo no mesmo dia",
-   "por_que": "Nova avaliação 3★ do Play (20/12): 'valor muito caro para algo em desenvolvimento'; o rascunho diz que o plano anual sai mais em conta. Só vale se bater com o preço: mensal R$ 19,90 e anual R$ 119,90 (02-produto.md:10) e sem 'grátis', 'teste' ou 'X dias' (NUCLEO §1). Lição de 14/12: promessa em texto público só com lastro no código.",
-   "pronto_quando": "Arquivo em demandas/entregas/D-20261221-lojas-2.md com: conta anual x 12 mensais (fonte linha a linha), grep do rascunho sem as 3 palavras vetadas, versão final do rascunho (até 350 caracteres, contados) e, para 22 e 23/12, a contagem de avaliações 1–3★ novas por loja lida de ultimas.json (0 também vale, com a hora da coleta). Id com 8 caracteres e total conferido por script.",
-   "prioridade": "P1",
-   "prazo": "2026-12-22T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-21T21:00:00-03:00",
-   "fio": "F-005",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-21T21:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Ted Lasso"
-  },
-  {
-   "id": "D-20261221-produto-5",
-   "de": "produto",
-   "para": "lojas",
-   "copia": [
-    "produto",
-    "cria",
-    "master"
-   ],
-   "titulo": "Confirmar com o Davi se as ofertas de 3 dias estão no ar no Google Play e na App Store Connect (sim/não e desde quando)",
-   "por_que": "O cartão do app mostra os dias que a loja devolve: se o Play só tem a oferta de 7 dias, o Android mostra 7 na 1.0.9 e o texto do cartão novo da Cria não pode dizer 3 (D-20261221-cria-1, §3, \"sem dado\"). Plano da 1.0.9 passos 3 e 4 (docs/PLANO_1.0.9_ASSINAR_NA_HORA.md na fix/codigo-amigo). Mexe na folha onde ~55% cancela.",
-   "pronto_quando": "Em agencia/demandas/entregas/D-20261221-produto-5.md, 2 linhas (Android, iOS): \"oferta de 3 dias no ar: sim/não, desde dd/mm\", dita pelo Davi ou lida do painel da loja; sem print de cliente, sem R$. Se só o Davi sabe: status bloqueada, bloqueio \"lider\", pergunta sim/não pronta.",
-   "prioridade": "P1",
-   "prazo": "2026-12-22T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-22T01:00:00-03:00",
-   "fio": "F-010",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-22T01:00:00-03:00",
-     "quem": "produto",
-     "o_que": "criou (Stark, entrega da master-10/cria-1)"
-    }
-   ],
-   "atualizada_em": "2026-12-22T01:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Tony Stark",
-   "_para_nome": "Jeff Bezos"
-  },
-  {
-   "id": "D-20261221-master-12",
-   "de": "master",
-   "para": "master:auditor-de-entregas",
-   "copia": [
-    "master"
-   ],
-   "titulo": "O que depende do notebook ou do Chrome do Léo a partir de 23/12, com plano B de cada um (1 tabela)",
-   "por_que": "O Léo viaja a partir de 23/12 e o Protocolo vive de leitura diária (UTMify só pelo Chrome do notebook), de tarefas por Chrome (arquivar posts antigos), do robô da troca e de renovações (UTMify ~23/12, Workspace 30/12). Hoje cada diretor descobre o seu ponto único de falha na própria r1; ninguém tem a lista inteira.",
-   "pronto_quando": "Em agencia/demandas/entregas/D-20261221-master-12.md, até 22/12 20h: tabela com todas as tarefas MM e rotinas que usam Chrome, notebook, login do Léo ou cartão, o que acontece se pararem, o plano B de cada uma (sessão na nuvem Default, API, 1 print por dia, pausar) e o dia da próxima renovação ou prazo. Só texto; sem segredo, senha, e-mail ou dado de cliente. Fonte de cada linha (arquivo ou log).",
-   "prioridade": "P1",
-   "prazo": "2026-12-22T20:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-21T19:36:20-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-21T19:36:20-03:00",
-     "quem": "master",
-     "o_que": "criou (ronda de 21/12 noite do Shelby)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Eliot Ness"
-  },
-  {
-   "id": "D-20261221-lojas-1",
-   "de": "lojas",
-   "para": "master",
-   "copia": [
-    "lojas",
-    "master:secretario-do-conselho"
-   ],
-   "titulo": "Levar ao Léo na notificação da manhã de 22/12, 3 linhas sim/não: publicar 3★ do Play (preço), publicar 3★ do iOS (carregando) e trocar 2 textos no ar",
-   "por_que": "Play 3★ de 20/12 (adc1303f, 'muito caro') e iOS 3★ de 08/12 (7784-313e, 13 dias) têm rascunho pronto e nenhum OK (ultimas.json e respostas.json, coleta 21/12 16h15Z). O Play sai da janela da API em ~27/12; o Léo viaja em 23/12. Resposta a avaliação negativa sobe nota (Google, +0,7★ em média, NUCLEO §2.5) e nota é conversão da loja. Regra de transporte do Shelby de 18/12: pergunta com relógio vai como uma linha sim/não com id.",
-   "pronto_quando": "Notificação de 22/12 com 3 linhas sim/não (id adc1303f; id 7784-313e; troca do texto do 7b68d472 'Achamos precipitado/vitalícios' e retirada do 'corrigido nas versões mais novas' do 3★ iOS de 28/11), com a data-limite de cada uma; registro no entregas/ com a resposta do Léo (ou 'sem resposta até 22/12 12h').",
-   "prioridade": "P1",
-   "prazo": "2026-12-22T21:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-21T21:00:00-03:00",
-   "fio": "F-005",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-21T21:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261221-master-2",
@@ -1136,6 +908,72 @@
    "_para_nome": "Alan Turing"
   },
   {
+   "id": "D-20261210-master-2",
+   "de": "master",
+   "para": "master",
+   "copia": [
+    "master",
+    "dados"
+   ],
+   "titulo": "Ponte de % sem abrir o privado ao Conselho: o Arquivista (22h47, que já lê o carnucci-dados) grava agencia/merito/resumo-pct.json só com % e faixa de amostra",
+   "por_que": "6ª noite do agendador do Conselho sem ler o carnucci-dados (resolução 2026-12-040): 8 demandas em 'sem dado' e a ponte de % de 13+ dias parada. O Arquivista já abre o privado toda noite (CEREBRO). Gravar só razões (nunca R$ nem absoluto) num arquivo público é o caminho de menor risco, e é a opção (A) da D-20261207-dados-1. ATUALIZAÇÃO 17/12: a condição que o Léo pôs em 15/12 (decisoes.md, 16h40: 'se falhar de novo, liga a ponte') foi cumprida: as 4 vias ao carnucci-dados falharam no Conselho de 17/12 (9ª noite). OK do Léo já existe; falta só o QG editar a tarefa.",
+   "pronto_quando": "Tarefa 'MM: Arquivista' (22h47) editada pelo QG no chat do Léo para gravar agencia/merito/resumo-pct.json ao menos 1x/dia com: % da meta da semana (com data e hora da leitura), funil em % por etapa e plataforma quando houver amostra, faixa de amostra (<30, 30 a 99, 100+), data da fonte; sem R$ e sem número absoluto. Primeiro arquivo no repositório = prova.",
+   "prioridade": "P1",
+   "prazo": "2026-12-18T12:00:00-03:00",
+   "fio": "F-001",
+   "status": "bloqueada",
+   "criada_em": "2026-12-10T19:50:00-03:00",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261210-master-2.md",
+    "resumo": "OK do Léo confirmado em decisoes.md (15/12 16h40; 17/12). resumo-pct.json já regravado de 17 a 21/12, mas sem tarefa editada não é toda noite. Texto pronto pro QG colar na tarefa do Arquivista e prova de conferência."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-12-10T19:50:00-03:00",
+     "quem": "master",
+     "o_que": "criou (ronda do Shelby 10/12)"
+    },
+    {
+     "quando": "2026-12-17T19:50:00-03:00",
+     "quem": "master",
+     "o_que": "desbloqueada: o Léo aprovou a 048 como plano B em 15/12 se o teste de 17/12 falhasse; falhou. Para o QG editar a tarefa MM: Arquivista (edição de tarefa só no chat do Léo). Turing/Escobar/Greco/Cardone: parem de pedir a 048 ao Léo."
+    },
+    {
+     "quando": "2026-12-17T23:00:00-03:00",
+     "quem": "arquivista",
+     "o_que": "1º agencia/merito/resumo-pct.json gravado na rodada de 17/12 (só %, faixa de amostra e carimbo; sem R$ nem absoluto), com o OK do Léo de 15/12. Falta o QG editar a tarefa pra virar toda noite."
+    },
+    {
+     "quando": "2026-12-18T17:55-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 5 h; cobrado claude"
+    },
+    {
+     "quando": "2026-12-20T08:42-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 44 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-21T06:07-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 66 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-22T09:30:00-03:00",
+     "quem": "master",
+     "o_que": "redirecionada pelo coordenador de 'claude' (reserva) para master; campo para=master. Conferi decisoes.md: OK do Léo existe (15/12 16h40, 17/12). resumo-pct.json já regravado de 17 a 21/12 (gravado_em 21/12 22h58). Falta só o QG colar o texto pronto na tarefa MM: Arquivista (entregas/D-20261210-master-2.md §3)."
+    }
+   ],
+   "atualizada_em": "2026-12-22T09:30:00-03:00",
+   "bloqueio": "lider",
+   "de_quem": "QG (edição de tarefa só no chat do Léo)",
+   "pergunta": "QG: no chat do Léo, colar na tarefa \"MM: Arquivista\" (22h47) o parágrafo da ponte de % (texto pronto em agencia/demandas/entregas/D-20261210-master-2.md §3). O Léo já decidiu em 15/12; só falta o QG editar. Prova: gravado_em de cada dia em merito/resumo-pct.json sem lacuna.",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "id": "D-20261217-dados-3",
    "de": "dados",
    "para": "master",
@@ -1214,6 +1052,44 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "id": "D-20261221-mkt-1",
+   "de": "mkt",
+   "para": "master",
+   "copia": [],
+   "titulo": "Levar ao Léo, na notificação da manhã de 22/12, o sim/não dos 2 compradores dos Corretores sem acesso",
+   "por_que": "Caso de 14/12 pediu link ou estorno e não há envio do material por e-mail; caso de 19/12 sem resposta. O Léo viaja em 23/12 e a escala (053) depende da entrega funcionar. Fonte: entregas/D-20261221-professor-3.md",
+   "pronto_quando": "a linha 'D-20261221-professor-3' (sim/não) registrada como enviada ao Léo, e às 12h de 22/12 o histórico da professor-3 com a resposta ou 'sem resposta'",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-21T08:48:18-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-mkt-1.md",
+    "resumo": "Pergunta única sim/não gravada com recomendação sim e relógio (Léo viaja 23/12); sem resposta do Léo em decisoes.md. Sai no Bilhete de 22/12; conferir às 12h."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T08:48:18-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-22T09:30:00-03:00",
+     "quem": "master",
+     "o_que": "pergunta gravada com bloqueio lider (regra de 24/11: vai no Bilhete, não em notificação própria). Nada enviado por mim; conferir bilhetes.md às 12h de 22/12."
+    }
+   ],
+   "bloqueio": "lider",
+   "de_quem": "Léo",
+   "pergunta": "D-20261221-professor-3: hoje (22/12), antes da viagem, você ou a Ana Paula abrem a Kavoo, mandam o material aos 2 compradores sem acesso (textos prontos) e fazem a compra de teste de 10 minutos? Recomendo: SIM. (sim/não)",
+   "atualizada_em": "2026-12-22T09:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "id": "D-20261221-professor-1",
    "de": "professor",
    "para": "master",
@@ -1250,6 +1126,171 @@
    "pergunta": "Léo e Davi: fazem até 22/12 os 15 min das contas, antes da viagem? Léo: revisar aparelhos, criar passkey, guardar códigos de backup fora do celular e dar ao Davi um 2º caminho. Davi: provar que entra como admin nas lojas, Meta, checkout, domínio e GitHub. Recomendação: sim, sem remover nada que já funciona (mudança no Google pode levar até 7 dias). Passo a passo: agencia/demandas/entregas/D-20261221-professor-1.md",
    "_atrasada": false,
    "_de_nome": "professor",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261221-trafego-2",
+   "de": "trafego",
+   "para": "master",
+   "copia": [
+    "dados",
+    "mkt"
+   ],
+   "titulo": "Levar ao Léo, na notificação da manhã de 22/12, 1 sim/não: token da API da UTMify guardado como segredo do ambiente Default",
+   "por_que": "Sem leitura da UTMify a partir de 23/12 a escala dos Corretores (053) não sobe e o lucro por dia fica em ~8% da meta (plano da semana 21/12). A API oficial da UTMify lê pedidos, gasto e lucro, mas só com plano elegível e token que só o Léo gera; a chave nunca vai pro chat (CLAUDE.md, regra do ElevenLabs). Regra do Shelby de 18/12: pergunta com relógio vai como 1 linha sim/não com id.",
+   "pronto_quando": "A linha abaixo aparece na notificação de 22/12 e, às 12h, o Shelby registra em decisoes.md a resposta ou 'sem resposta às 12h': 'D-20261221-trafego-2: seu plano da UTMify inclui a API Oficial (Avançado > API Oficial)? Se sim, gera 1 token e guarda como segredo de rede do ambiente Default (host query-api.utmify.com.br, cabeçalho x-api-key), sem colar no chat? (sim/não; recomendo sim, é o que deixa a venda ser lida a partir de 23/12)'. Se a resposta for não, vale o plano B da D-20261221-trafego-1 (1 print por dia).",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-21T22:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-trafego-2.md",
+    "resumo": "Linha sim/não gravada com recomendação sim; plano B (1 print/dia) se o plano não tiver a API; sem leitura do dia a verba não sobe. Sem resposta em decisoes.md."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T22:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho r1 21/12)"
+    },
+    {
+     "quando": "2026-12-22T09:30:00-03:00",
+     "quem": "master",
+     "o_que": "pergunta gravada com bloqueio lider; sai no Bilhete de 22/12; registrar em decisoes.md a resposta ou 'sem resposta às 12h' (a fazer às 12h)."
+    }
+   ],
+   "bloqueio": "lider",
+   "de_quem": "Léo",
+   "pergunta": "D-20261221-trafego-2: seu plano da UTMify inclui a API Oficial (Avançado > API Oficial)? Se sim, gera 1 token e guarda como segredo de rede do ambiente Default (host query-api.utmify.com.br, cabeçalho x-api-key), sem colar no chat? (sim/não; recomendo sim). Se não: plano B da D-20261221-trafego-1 (1 print por dia).",
+   "atualizada_em": "2026-12-22T09:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261221-cria-2",
+   "de": "cria",
+   "para": "master",
+   "copia": [
+    "trafego",
+    "produto",
+    "cria"
+   ],
+   "titulo": "Parecer de promessa do cartão novo dos 5 estilos + levar ao Léo, na notificação da manhã de 22/12, 1 sim/não: re-render dos 5 sem '7 dias' com o texto que bate com a folha",
+   "por_que": "O Léo viaja a partir de 23/12 (CEREBRO, pontas soltas de 20/12) e prazo novo não vai pra peça sem o OK dele (NUCLEO criativos §1). A 1.0.9 está na App Store desde 18/12 (CEREBRO l.15) e os 5 estilos aprovados desenham '7 dias grátis' em mm.py:395 (D-20261217-cria-4): se algum entrar no ar, vira promessa falsa. A resolução 2026-12-061 (troca dos 5 anúncios no dia da loja) segue sem resposta; a pergunta velha era sobre o dia da loja, esta é sobre o texto do cartão.",
+   "pronto_quando": "(1) Parecer do Shelby em agencia/demandas/entregas/D-20261221-cria-2.md sobre as 2 opções de cartão que escrevo depois do texto do Stark (cria-1): A = '3 dias grátis · Depois, <preço que a folha mostra>' e B = sem prazo e sem preço no asset ('Experimente o MinhaMoto Pro'); veredito por opção em 1 linha, sem alterar o que o Léo já travou ('por mês' e 'vitalício' nunca); (2) a linha sim/não com este id registrada como enviada ao Léo na notificação de 22/12 e, às 12h, o histórico com a resposta ou 'sem resposta'. Só texto, nada renderizado nem no ar.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T18:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-21T22:30:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-cria-2.md",
+    "resumo": "Parecer: A (3 dias + preço da folha) condicional a prova da oferta nas 2 lojas, ao OK do Léo e a 'R$119,90 por ano' (nunca por mês); B (sem prazo e sem preço) liberável como plano seguro sem 'grátis'. Linha sim/não gravada."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T22:30:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (Conselho r1 21/12)"
+    },
+    {
+     "quando": "2026-12-22T09:30:00-03:00",
+     "quem": "master",
+     "o_que": "parecer de promessa feito (só texto) e pergunta gravada com bloqueio lider; sai no Bilhete de 22/12; registrar resposta às 12h e 18h."
+    }
+   ],
+   "bloqueio": "lider",
+   "de_quem": "Léo",
+   "pergunta": "D-20261221-cria-2: posso mandar renderizar (sem subir) os 5 estilos com o cartão 'Experimente o MinhaMoto Pro', sem prazo e sem preço, e deixar '3 dias grátis · Depois, R$119,90 por ano' guardado até o Davi provar a oferta de 3 dias nas duas lojas? (sim/não; recomendo sim)",
+   "atualizada_em": "2026-12-22T09:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261221-produto-5",
+   "de": "produto",
+   "para": "lojas",
+   "copia": [
+    "produto",
+    "cria",
+    "master"
+   ],
+   "titulo": "Confirmar com o Davi se as ofertas de 3 dias estão no ar no Google Play e na App Store Connect (sim/não e desde quando)",
+   "por_que": "O cartão do app mostra os dias que a loja devolve: se o Play só tem a oferta de 7 dias, o Android mostra 7 na 1.0.9 e o texto do cartão novo da Cria não pode dizer 3 (D-20261221-cria-1, §3, \"sem dado\"). Plano da 1.0.9 passos 3 e 4 (docs/PLANO_1.0.9_ASSINAR_NA_HORA.md na fix/codigo-amigo). Mexe na folha onde ~55% cancela.",
+   "pronto_quando": "Em agencia/demandas/entregas/D-20261221-produto-5.md, 2 linhas (Android, iOS): \"oferta de 3 dias no ar: sim/não, desde dd/mm\", dita pelo Davi ou lida do painel da loja; sem print de cliente, sem R$. Se só o Davi sabe: status bloqueada, bloqueio \"lider\", pergunta sim/não pronta.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T18:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-22T01:00:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-produto-5.md",
+    "resumo": "Sem registro de oferta de 3 dias no Play; iOS só prova a build 1.0.9 (18/12), não a oferta. Só o Davi vê o painel: pergunta sim/não pronta."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-22T01:00:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (Stark, entrega da master-10/cria-1)"
+    },
+    {
+     "quando": "2026-12-22T09:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "conferiu decisoes.md, itens.json e 02-produto.md: sem prova da oferta de 3 dias nas lojas; bloqueou para o Davi com pergunta sim/não"
+    }
+   ],
+   "atualizada_em": "2026-12-22T09:00:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "As ofertas de teste de 3 dias estão ativas hoje no Google Play e no App Store Connect? Responda 2 linhas: Android sim/não, desde dd/mm; iOS sim/não, desde dd/mm. Recomendação: SIM nos dois (se Android for não, o app mostra 7 dias lá e o cartão novo não pode dizer 3).",
+   "_atrasada": false,
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Jeff Bezos"
+  },
+  {
+   "id": "D-20261221-lojas-1",
+   "de": "lojas",
+   "para": "master",
+   "copia": [
+    "lojas",
+    "master:secretario-do-conselho"
+   ],
+   "titulo": "Levar ao Léo na notificação da manhã de 22/12, 3 linhas sim/não: publicar 3★ do Play (preço), publicar 3★ do iOS (carregando) e trocar 2 textos no ar",
+   "por_que": "Play 3★ de 20/12 (adc1303f, 'muito caro') e iOS 3★ de 08/12 (7784-313e, 13 dias) têm rascunho pronto e nenhum OK (ultimas.json e respostas.json, coleta 21/12 16h15Z). O Play sai da janela da API em ~27/12; o Léo viaja em 23/12. Resposta a avaliação negativa sobe nota (Google, +0,7★ em média, NUCLEO §2.5) e nota é conversão da loja. Regra de transporte do Shelby de 18/12: pergunta com relógio vai como uma linha sim/não com id.",
+   "pronto_quando": "Notificação de 22/12 com 3 linhas sim/não (id adc1303f; id 7784-313e; troca do texto do 7b68d472 'Achamos precipitado/vitalícios' e retirada do 'corrigido nas versões mais novas' do 3★ iOS de 28/11), com a data-limite de cada uma; registro no entregas/ com a resposta do Léo (ou 'sem resposta até 22/12 12h').",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T21:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-21T21:00:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-lojas-1.md",
+    "resumo": "3 linhas sim/não com id, data-limite, texto de troca proposto e recomendação sim; fontes: ultimas.json/respostas.json de 21/12, NUCLEO §2.5. Sem OK do Léo em decisoes.md. Nada publicado."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-22T09:30:00-03:00",
+     "quem": "master",
+     "o_que": "3 perguntas gravadas com bloqueio lider; sai no Bilhete de 22/12; o Ted publica no mesmo dia se sim."
+    }
+   ],
+   "bloqueio": "lider",
+   "de_quem": "Léo",
+   "pergunta": "(a) D-20261221-lojas-1: publicar o rascunho do 3★ do Play sobre preço (adc1303f; limite 27/12)? (b) publicar o rascunho do 3★ da App Store (7784-313e; 13 dias; limite 22/12)? (c) trocar o texto do 7b68d472 por um agradecimento curto e retirar o 'corrigido nas versões mais novas' do 3★ iOS de 28/11 (limite 22/12)? Recomendo SIM nas três.",
+   "atualizada_em": "2026-12-22T09:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
    "_para_nome": "Thomas Shelby"
   },
   {
@@ -4839,7 +4880,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) passo a passo do +20% em AP-1 e LC8 pro Léo fazer pelo celular (nada é mudado sem o OK dele, nº 053); (2) quem lê a venda todo dia sem o notebook, com a fonte, e o freio (sem UTMify não sobe; acima de 70% do teto na Meta por 2 dias volta); (3) em 27/12, lucro por dia em % da meta e custo por venda em % do teto, 7 dias, com fonte.",
    "prioridade": "P1",
    "prazo": "2026-12-22T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-21T09:00:00-03:00",
    "fio": "F-008",
    "entrega": {
@@ -4857,12 +4898,54 @@
      "quando": "2026-12-22T09:00:00-03:00",
      "quem": "trafego",
      "o_que": "entregue: partes 1 e 2 prontas; parte 3 é o modelo, número em 27/12 (D-20261221-trafego-3). Só proposta, nada aplicado"
+    },
+    {
+     "quando": "2026-12-22T10:00:00-03:00",
+     "quem": "master",
+     "o_que": "ACEITA (conferido contra o pronto_quando): (1) passo a passo do +20% pelo celular com 3 portões e teto de 2 degraus, só proposta, nada aplicado, OK do Léo pendente (053); (2) leitura sem notebook com fonte (API UTMify, doc citada com URL; plano B 1 print/dia) e freio escrito antes (sem UTMify não sobe; >70% do teto por 2 dias volta); (3) modelo do placar de 27/12 com base ~8% e ~60% em % (plano-semana-2026-12-21.md:8, só %, sem R$ nem número absoluto). Número de 27/12 segue na D-20261221-trafego-3 (aberta, prazo 27/12). Nota (não devolve): '~40% a mais na Meta' está em LICOES (trafego:43, infoprodutos:50) como 'numa semana de novembro', a entrega diz '02/12' (data da lição); ajustar na próxima. Fiscal Turing: sem R$, sem absolutos em arquivo público."
     }
    ],
-   "atualizada_em": "2026-12-22T09:00:00-03:00",
+   "atualizada_em": "2026-12-22T10:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261221-master-4",
+   "de": "master",
+   "para": "master:secretario-do-conselho",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Tirar do repositório público o detalhe de segurança das contas (CEREBRO e memórias) e deixar no privado",
+   "por_que": "O repositório é público. Detalhe de segurança de conta exposto aumenta o risco de perder o acesso que mantém anúncio, checkout e lojas no ar, que são o lucro do Protocolo (aula de 21/12, §4 item 8).",
+   "pronto_quando": "(1) detalhe completo gravado no carnucci-dados; (2) nas linhas 20 e 61 do CEREBRO e nas memórias de agentes que repetem o assunto fica só 'segurança de contas: ver o privado'; (3) grep feito e a lista de arquivos alterados anotada no histórico, sem repetir o detalhe; (4) próximas rodadas passam a escrever esse assunto só no privado. Sem reescrever o histórico do git e sem mudar a visibilidade do repositório: isso é decisão dos sócios.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-21T08:45:00-03:00",
+   "atualizada_em": "2026-12-22T08:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-master-4.md",
+    "resumo": "Detalhe trocado por \"segurança de contas: ver o privado\" em 3 arquivos (memória da Moneypenny, LICOES, extra de 05/12); CEREBRO já estava limpo. Falta gravar o detalhe no carnucci-dados (privado fechado), pendência do Arquivista."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T08:45:00-03:00",
+     "quem": "master",
+     "o_que": "criou (item 4 da D-20261221-professor-1)"
+    },
+    {
+     "quando": "2026-12-22T08:30:00-03:00",
+     "quem": "master:secretario-do-conselho",
+     "o_que": "entreguei a parte pública: 3 arquivos alterados (lista na entrega, sem repetir o detalhe); gravação no privado fica pendente por falta de acesso"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Moneypenny"
   },
   {
    "id": "D-20261221-professor-3",
@@ -4909,6 +4992,42 @@
    "_para_nome": "Grant Cardone"
   },
   {
+   "id": "D-20261221-lojas-2",
+   "de": "lojas",
+   "para": "lojas:respostas-as-avaliacoes",
+   "copia": [
+    "lojas"
+   ],
+   "titulo": "Conferir o rascunho do 3★ do Play adc1303f contra o preço da 1.0.9 e rodar a coleta de 22 e 23/12 avisando qualquer 1–3★ novo no mesmo dia",
+   "por_que": "Nova avaliação 3★ do Play (20/12): 'valor muito caro para algo em desenvolvimento'; o rascunho diz que o plano anual sai mais em conta. Só vale se bater com o preço: mensal R$ 19,90 e anual R$ 119,90 (02-produto.md:10) e sem 'grátis', 'teste' ou 'X dias' (NUCLEO §1). Lição de 14/12: promessa em texto público só com lastro no código.",
+   "pronto_quando": "Arquivo em demandas/entregas/D-20261221-lojas-2.md com: conta anual x 12 mensais (fonte linha a linha), grep do rascunho sem as 3 palavras vetadas, versão final do rascunho (até 350 caracteres, contados) e, para 22 e 23/12, a contagem de avaliações 1–3★ novas por loja lida de ultimas.json (0 também vale, com a hora da coleta). Id com 8 caracteres e total conferido por script.",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-21T21:00:00-03:00",
+   "fio": "F-005",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-lojas-2.md",
+    "resumo": "Conta anual x12 (238,80 x 119,90: -49,8%), grep sem palavras vetadas, rascunho final 289 caracteres; coleta 22/12 ainda nao rodou (ultima 21/12 16:15Z, 1-3 estrelas: Play 1, App Store 2, nenhuma nova), 23/12 e futuro."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T21:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-22T08:50:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "entregou (partes 1-3 completas; coleta 22 e 23/12 pendente do ciclo das 13:15, sem dado inventado)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Ted Lasso"
+  },
+  {
    "id": "D-20261221-master-3",
    "de": "master",
    "para": "infoprodutos",
@@ -4920,7 +5039,7 @@
    "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) os 2 casos com status (rascunho pronto, o que falta o Léo fazer), sem dado de cliente no repo; (2) passo pra conferir o envio de e-mail na Kavoo; (3) pacote da página em passos de celular, até 22/12; (4) em 27/12, clique → checkout e ticket em %, ou 'sem dado' com o que falta se a página não foi aplicada.",
    "prioridade": "P1",
    "prazo": "2026-12-22T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-21T09:00:00-03:00",
    "fio": "F-008",
    "entrega": {
@@ -4938,11 +5057,53 @@
      "quando": "2026-12-21T23:30:00-03:00",
      "quem": "mkt",
      "o_que": "entregou"
+    },
+    {
+     "quando": "2026-12-22T10:00:00-03:00",
+     "quem": "master",
+     "o_que": "ACEITA (conferido contra o pronto_quando): (1) casos A e B com status e o que falta o Léo fazer, sem nome, e-mail, telefone ou link de cliente; (2) passo de 5 min pra conferir envio na Kavoo, com aviso de que os nomes de botão não são conhecidos; (3) pacote da página 032 em 8 itens de celular; (4) 'sem dado hoje' com o que falta (aplicação, print dos 7 dias antes, 7 dias fechados) e regra escrita antes, como o pronto_quando permite. Números: ~16% clique→checkout com fonte e janela (Meta, 08–14/12; conta em D-20261221-master-5.md), só % e preços públicos de venda; sem número absoluto de venda. Leitura real fica pra 27/12 (agenda da Cardone)."
+    }
+   ],
+   "atualizada_em": "2026-12-22T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "infoprodutos"
+  },
+  {
+   "id": "D-20261221-master-12",
+   "de": "master",
+   "para": "master:auditor-de-entregas",
+   "copia": [
+    "master"
+   ],
+   "titulo": "O que depende do notebook ou do Chrome do Léo a partir de 23/12, com plano B de cada um (1 tabela)",
+   "por_que": "O Léo viaja a partir de 23/12 e o Protocolo vive de leitura diária (UTMify só pelo Chrome do notebook), de tarefas por Chrome (arquivar posts antigos), do robô da troca e de renovações (UTMify ~23/12, Workspace 30/12). Hoje cada diretor descobre o seu ponto único de falha na própria r1; ninguém tem a lista inteira.",
+   "pronto_quando": "Em agencia/demandas/entregas/D-20261221-master-12.md, até 22/12 20h: tabela com todas as tarefas MM e rotinas que usam Chrome, notebook, login do Léo ou cartão, o que acontece se pararem, o plano B de cada uma (sessão na nuvem Default, API, 1 print por dia, pausar) e o dia da próxima renovação ou prazo. Só texto; sem segredo, senha, e-mail ou dado de cliente. Fonte de cada linha (arquivo ou log).",
+   "prioridade": "P1",
+   "prazo": "2026-12-22T20:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-21T19:36:20-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-master-12.md",
+    "resumo": "Tabela de 16 dependências (3 presas ao notebook, 13 de login, conta ou cartão) com se parar, plano B, data e fonte (arquivo:linha ou list_triggers de 22/12). Achado: 3 tarefas do Chrome do Léo (Leitura da UTMify, Placar dos Corretores, Arquivar posts antigos) estão desligadas com device_absent desde 20/12, então 'sem UTMify do dia a verba não sobe' já vale desde 21/12; 0 de 99 posts velhos arquivados; Play vence 24/12; datas de Kavoo, Codemagic, ElevenLabs e plano do Claude estão sem dado."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-21T19:36:20-03:00",
+     "quem": "master",
+     "o_que": "criou (ronda de 21/12 noite do Shelby)"
+    },
+    {
+     "quando": "2026-12-22T09:20:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "entregou: tabela em entregas/D-20261221-master-12.md; abri master_auditor-de-entregas-1 (Shelby, corrigir texto e 1 pergunta ao Léo) e -2 (Moneypenny, datas de cobrança no Gmail)"
     }
    ],
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
-   "_para_nome": "infoprodutos"
+   "_para_nome": "Eliot Ness"
   },
   {
    "id": "D-20261221-mkt-2",
@@ -14751,7 +14912,7 @@
    "pronto_quando": "Até 22/12 12h: as 3 com status aceita ou devolvida e a linha do histórico dizendo o que conferiu (arquivo:linha). Se a trafego-2 confirmar quais 2 anúncios estão no ar, dizer em 1 linha o texto do cartão deles (leitura de quem abre o Gerenciador; sem nada mudado).",
    "prioridade": "P2",
    "prazo": "2026-12-22T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-21T19:36:20-03:00",
    "fio": "F-008",
    "entrega": {
@@ -14769,9 +14930,14 @@
      "quando": "2026-12-22T09:00:00-03:00",
      "quem": "trafego",
      "o_que": "entregue: conferi as 3 contra o pronto_quando; aceitas"
+    },
+    {
+     "quando": "2026-12-22T10:00:00-03:00",
+     "quem": "master",
+     "o_que": "ACEITA (conferido contra o pronto_quando): as 3 demandas (D-20261214-trafego-3, D-20261217-trafego-2, D-20261217-trafego-3) conferem com status 'aceita' nos JSONs e linha de histórico com arquivo:linha, com ressalva honesta de versão velha (1.0.9 na loja desde 18/12). Texto do cartão dos 2 anúncios: 'SEM DADO', sem inventar, e aponta a 064 ao Léo. Sem número nem segredo."
     }
    ],
-   "atualizada_em": "2026-12-22T09:00:00-03:00",
+   "atualizada_em": "2026-12-22T10:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Pablo Escobar"
@@ -14788,7 +14954,7 @@
    "pronto_quando": "Até 22/12 12h: dados-3 aceita ou devolvida com o motivo; ted-1 reentregue cobrindo os 6 pontos do Ted (fonte da semente a partir de respostas.json, diff com arquivo:linha, campo da API). Se o privado seguir fechado, dizer \"sem dado + quem libera\" em vez de adiar.",
    "prioridade": "P2",
    "prazo": "2026-12-22T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-21T19:36:20-03:00",
    "fio": "F-001",
    "entrega": {
@@ -14806,9 +14972,14 @@
      "quando": "2026-12-21T20:30:00-03:00",
      "quem": "dados",
      "o_que": "entregue: dados-3 conferida e devolvida com motivo concreto (prazo novo dela: 22/12 20h); ted-1 reentregue em D-20261211-ted-1.md antes das 22/12 12h. Sem dado do privado nada faltou; as duas coisas usam só o repositório público."
+    },
+    {
+     "quando": "2026-12-22T10:00:00-03:00",
+     "quem": "master",
+     "o_que": "ACEITA (conferido contra o pronto_quando): dados-3 está 'devolvida' com motivo concreto (CTA falado 'link na bio' mede org-ig-bio, não org-ig-reels) e novo prazo 22/12 20h; ted-1 reentregue em D-20261211-ted-1.md cobrindo os 6 pontos (semente de respostas.json:avaliacao, diff com linhas, campo da API; o que não foi conferido na doc do Google vem declarado). Conferi: respostas.json tem 22 registros, bate com '22 de 22'. Arquivos .py e .diff existem na pasta de entregas. Risco anotado (não devolve): a semente põe texto de cliente em repo público, como ultimas.json já faz; o Davi precisa dar OK em D-20261221-dados-3 antes de mexer em scripts/. Sem R$ nem assinantes."
     }
    ],
-   "atualizada_em": "2026-12-21T20:30:00-03:00",
+   "atualizada_em": "2026-12-22T10:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Alan Turing"
@@ -14867,7 +15038,7 @@
    "pronto_quando": "Até 22/12 18h: produto-3 e produto-1 aceitas ou devolvidas com 1 linha de motivo; ted-2 com data de reentrega na memória. P-006 B revisada (métrica teste → pago por plano e por loja) conforme a master-2.",
    "prioridade": "P2",
    "prazo": "2026-12-22T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-21T19:36:20-03:00",
    "fio": "F-010",
    "entrega": {
@@ -14885,9 +15056,14 @@
      "quando": "2026-12-22T01:00:00-03:00",
      "quem": "produto",
      "o_que": "entregou: conferências e P-006 B revisada"
+    },
+    {
+     "quando": "2026-12-22T10:00:00-03:00",
+     "quem": "master",
+     "o_que": "ACEITA (conferido contra o pronto_quando): produto-3 e produto-1 estão 'aceita' nos JSONs com 1 linha de motivo cada; ted-2 com reentrega 23/12 12h registrada (JSON da ted-2 e memória do produto concordam); P-006 B revisada com métrica teste→pago por plano e por loja e ordem dados-1 → cria-1 → sorteio. Sem número absoluto; contagens ~500/~140 são regra de amostra do Turing, sem R$. Resíduo conhecido: marca 'quando a 1.0.9 chegar' desatualizada, já pedida na D-20261221-produto-4."
     }
    ],
-   "atualizada_em": "2026-12-22T01:00:00-03:00",
+   "atualizada_em": "2026-12-22T10:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Tony Stark"

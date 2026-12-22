@@ -131,3 +131,7 @@
 - Novas: D-20261221-lojas-1 (Shelby, 3 sim/não ao Léo, P1 22/12), -2 (Ted, conferir preço + coleta 22 e 23/12, P1 22/12), -3 (Stark, texto de preço do paywall, P2 24/12).
 - Cobrar: Ted (ted-1, cob 3), Stark (ted-2, cob 3), Davi (IARC, registro Android, trader), Léo (lojas-1 anterior).
 - Calendário: 22/12 12h conferir se as 3 linhas chegaram ao Léo; 24/12 pagamento do Play e fim da aposta antiga; 29/12 lembrar Apple 12/01/2027; 01/02/2027 trader; 15/02/2027 DEX.
+
+## Atualização 22/12 (produto-5)
+- Aguardando o Davi: oferta de 3 dias no Play e no App Store Connect (produto-5, bloqueada). Ao responder, avisar Stark/Cria.
+- Calendário mantido: 24/12 pagamento do Play; 29/12 lembrar Apple 12/01/2027; 01/02/2027 trader; 15/02/2027 DEX.

@@ -11,16 +11,28 @@
   "pronto_quando": "Notificação de 22/12 com 3 linhas sim/não (id adc1303f; id 7784-313e; troca do texto do 7b68d472 'Achamos precipitado/vitalícios' e retirada do 'corrigido nas versões mais novas' do 3★ iOS de 28/11), com a data-limite de cada uma; registro no entregas/ com a resposta do Léo (ou 'sem resposta até 22/12 12h').",
   "prioridade": "P1",
   "prazo": "2026-12-22T21:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-21T21:00:00-03:00",
   "fio": "F-005",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-lojas-1.md",
+    "resumo": "3 linhas sim/não com id, data-limite, texto de troca proposto e recomendação sim; fontes: ultimas.json/respostas.json de 21/12, NUCLEO §2.5. Sem OK do Léo em decisoes.md. Nada publicado."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-21T21:00:00-03:00",
       "quem": "lojas",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-22T09:30:00-03:00",
+      "quem": "master",
+      "o_que": "3 perguntas gravadas com bloqueio lider; sai no Bilhete de 22/12; o Ted publica no mesmo dia se sim."
     }
-  ]
+  ],
+  "bloqueio": "lider",
+  "de_quem": "Léo",
+  "pergunta": "(a) D-20261221-lojas-1: publicar o rascunho do 3★ do Play sobre preço (adc1303f; limite 27/12)? (b) publicar o rascunho do 3★ da App Store (7784-313e; 13 dias; limite 22/12)? (c) trocar o texto do 7b68d472 por um agradecimento curto e retirar o 'corrigido nas versões mais novas' do 3★ iOS de 28/11 (limite 22/12)? Recomendo SIM nas três.",
+  "atualizada_em": "2026-12-22T09:30:00-03:00"
 }

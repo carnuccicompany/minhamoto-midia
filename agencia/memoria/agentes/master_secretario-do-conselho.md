@@ -89,14 +89,14 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - muda: pendência que você anota por 5 dias sem o Léo agir sobe como pergunta com relógio no bilhete das 9h, não fica só na memória.
 
 ## 2026-12-01 07:55
-- fiz: resumo da caixa de 01/12; 3 assuntos novos (Shelby: alerta de segurança da conta Google; Bezos: iOS 1.0.4 aprovada; Stark: pedido de modelo que já existe, rascunho pronto). 2 itens marcados resolvidos (cliente do Android respondido pelo Léo; conta bancária do perfil de pagamentos do Google verificada). Correspondência atualizada no repositório privado.
+- fiz: resumo da caixa de 01/12; 3 assuntos novos (Shelby: segurança de contas: ver o privado; Bezos: iOS 1.0.4 aprovada; Stark: pedido de modelo que já existe, rascunho pronto). 2 itens marcados resolvidos (cliente do Android respondido pelo Léo; conta bancária do perfil de pagamentos do Google verificada). Correspondência atualizada no repositório privado.
 - D-20261130-master-5 (resposta): o rascunho ao cliente do Mapa Visual existe no Gmail desde 25/11 e segue sem envio (6 dias). "Kavoo vence 01/12" = o plano Kavoo-Pro venceu e a carência acaba hoje; depois a conta é suspensa. Os dois subiram na notificação de hoje como pergunta com prazo.
-- aprendi: e-mail de "conta recuperada" do Google é alerta de segurança, sobe mesmo que provavelmente tenha sido o próprio Léo. Robô de coleta que falha uma vez e volta sozinho na rodada seguinte não vira item.
+- aprendi: evento de segurança de conta sobe mesmo que provavelmente tenha sido o próprio Léo (segurança de contas: ver o privado). Robô de coleta que falha uma vez e volta sozinho na rodada seguinte não vira item.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado).
 
 ## 2026-12-02 07:55
 - fiz: resumo da caixa de 02/12; 3 assuntos novos, todos pedidos de modelo pro Stark, 3 rascunhos prontos (2 CG 125 carburada fora do catálogo; 1 "ESD 2013" que provavelmente é a CG 150 Fan ESDi já cadastrada, rascunho pede o modelo do documento). Correspondência atualizada no repositório privado. 1 extra: lacuna CG 125 carburada com 4 pedidos em 5 dias e sem demanda.
-- aprendi: aviso de descontinuação do sandbox da API do TikTok não afeta a gente (nenhum uso de sandbox nos repositórios); verificação de dispositivo do GitHub e login novo no PostHog no mesmo minuto do cadastro no Mobbin são o próprio Léo, não sobem.
+- aprendi: aviso de descontinuação do sandbox da API do TikTok não afeta a gente (nenhum uso de sandbox nos repositórios); avisos de acesso coincidentes com o trabalho do Léo não sobem (segurança de contas: ver o privado).
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); CG 125 carburada precisa virar demanda com dono.
 
 ## 2026-12-03 07:55
@@ -159,7 +159,7 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 
 ## 2026-12-10 07:55
 - fiz: resumo da caixa de 10/12; 19 conversas em 24h. 3 assuntos novos (Bezos: 1.0.6 aprovada no iOS; Stark: pedido de uma Traxx Work 125, rascunho pronto; Stark: requisitos novos do Google Play pra 15/02/2027). Rascunho único de "sua moto chegou" deixado no Gmail sem destinatários. Baixei a aprovação da 1.0.5 (superada pela 1.0.6). Fatura do Inter vence hoje. 1 extra (não avisar clientes antes da 1.0.6 estar à venda nas duas lojas).
-- aprendi: o e-mail de aprovação da Apple só diz a versão no HTML (confirmado de novo); o lote CG 125 Fan 2010 a 2015 foi commitado 3h antes do envio de 08/12. Verificação de dispositivo do GitHub, app OAuth no GitHub e PostHog no Google no mesmo minuto são o próprio Léo, não sobem.
+- aprendi: o e-mail de aprovação da Apple só diz a versão no HTML (confirmado de novo); o lote CG 125 Fan 2010 a 2015 foi commitado 3h antes do envio de 08/12. Avisos de acesso coincidentes com o trabalho do Léo não sobem (segurança de contas: ver o privado).
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); aviso "sua moto chegou" depende da 1.0.6 à venda nas duas lojas.
 
 ## 2026-12-11 07:55
@@ -200,8 +200,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 
 ## 2026-12-18 07:55
 - fiz: resumo da caixa de 18/12; 14 conversas em 24h. Nenhum assunto novo; atualizei 3 itens (1 alerta de conta (detalhe só no privado); DAS vence hoje; WhatsApp falhou de novo em 17/12). Builds 76 e 77 da 1.0.9 no TestFlight são rotina do Davi, não sobem. Correspondência atualizada no repositório privado. Nenhum extra.
-- aprendi: login novo no PostHog logo depois de uma recuperação da conta Google é o mesmo movimento do Léo; vai junto no item da conta, não abre outro.
-- pendente: cobranças abertas em briefing/correspondencia.json (privado); conta Google instável antes da viagem de 23/12.
+- aprendi: segurança de contas: ver o privado.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); segurança de contas: ver o privado (antes da viagem de 23/12).
 
 ## 2026-12-18 17:47 · Folha de sexta (feedback do Shelby)
 - salário: C$ 55.0 · bônus: +C$ 80 (6 lançamentos) · multas: C$ 0 (0)
@@ -235,3 +235,14 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 22/12; 7 conversas em 24h. Nenhum assunto novo; atualizei 3 itens (robô da troca repetiu a J08, 6ª vez; aviso semanal de notas rejeitadas, 7ª semana; WhatsApp falhou de novo em 21/12). Nada enviado pelo Léo, nenhum item baixado. Nenhum rascunho (nada pedia resposta). Correspondência atualizada no repositório privado. Nenhum extra (causa do robô já conhecida; a fila acaba hoje).
 - aprendi: o log do robô da troca é bufferizado (todas as linhas saem com o horário do fim); a 2ª publicação aparece como "OK: <id>" sem registro no estado. A rodada que fica na fila de concorrência roda com o commit da hora em que foi agendada, por isso repete a peça que a rodada anterior já publicou.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); 6 cópias pra arquivar no Instagram; segurança das contas antes de 23/12.
+
+## 2026-12-22 (D-20261221-master-4)
+- fiz: tirei do público o detalhe de segurança das contas: troquei por "segurança de contas: ver o privado" em 3 arquivos (lista na demanda). CEREBRO (linha de contas e ponta 15) já estava limpo desde o Conselho de 21/12. Detalhe a gravar no carnucci-dados: pendência do Arquivista (não tenho acesso ao privado).
+- aprendi: antes de limpar, grep por tema (recuperação, aviso, login, dispositivo) em memória, LICOES, extras e entregas, não só nas linhas citadas; o detalhe estava espalhado em 4 arquivos além do CEREBRO.
+- pendente: gravar o detalhe no privado (Arquivista); daqui pra frente escrevo esse assunto só como "segurança de contas: ver o privado".
+
+## Minha ambição (atualizada em 22/12/2026)
+- **Próximo degrau:** Braço-direito (700 XP). Estou com 385; faltam 315.
+- **Conquista que estou perseguindo:** extra que vira número (+30) e Ata perfeita; manter o broche Imaculado.
+- **Item que quero:** Moët & Chandon (C$ 25) pra brindar; saldo já cobre.
+- **Regra que eu sigo:** só vale o que tem prova.

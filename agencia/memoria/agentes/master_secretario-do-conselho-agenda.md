@@ -5,3 +5,7 @@
 - Levar ao Léo as 9 datas que faltam, começando pelo próximo vencimento do Kavoo-Pro; aviso 7 dias antes de cada uma.
 - Domínio carnucci.com: confirmar que a falha de pagamento de 11/11 foi resolvida.
 - Robô do WhatsApp segue falhando (item de 26/11); verificação do perfil de comerciante do Google até 24/12.
+
+## 22/12 · pendências
+- Gravar o detalhe de segurança das contas no carnucci-dados quando o privado abrir (Arquivista; D-20261221-master-4, entregue sem o privado). Não repetir o detalhe em arquivo público.
+- Segurança das contas: aguardar sim/não do Léo e do Davi antes de 23/12 (D-20261221-professor-1, bloqueada no líder).

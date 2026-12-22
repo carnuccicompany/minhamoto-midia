@@ -12,16 +12,28 @@
  "pronto_quando": "(1) Parecer do Shelby em agencia/demandas/entregas/D-20261221-cria-2.md sobre as 2 opções de cartão que escrevo depois do texto do Stark (cria-1): A = '3 dias grátis · Depois, <preço que a folha mostra>' e B = sem prazo e sem preço no asset ('Experimente o MinhaMoto Pro'); veredito por opção em 1 linha, sem alterar o que o Léo já travou ('por mês' e 'vitalício' nunca); (2) a linha sim/não com este id registrada como enviada ao Léo na notificação de 22/12 e, às 12h, o histórico com a resposta ou 'sem resposta'. Só texto, nada renderizado nem no ar.",
  "prioridade": "P1",
  "prazo": "2026-12-22T18:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-21T22:30:00-03:00",
  "fio": "F-010",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-cria-2.md",
+  "resumo": "Parecer: A (3 dias + preço da folha) condicional a prova da oferta nas 2 lojas, ao OK do Léo e a 'R$119,90 por ano' (nunca por mês); B (sem prazo e sem preço) liberável como plano seguro sem 'grátis'. Linha sim/não gravada."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-21T22:30:00-03:00",
    "quem": "cria",
    "o_que": "criou (Conselho r1 21/12)"
+  },
+  {
+   "quando": "2026-12-22T09:30:00-03:00",
+   "quem": "master",
+   "o_que": "parecer de promessa feito (só texto) e pergunta gravada com bloqueio lider; sai no Bilhete de 22/12; registrar resposta às 12h e 18h."
   }
- ]
+ ],
+ "bloqueio": "lider",
+ "de_quem": "Léo",
+ "pergunta": "D-20261221-cria-2: posso mandar renderizar (sem subir) os 5 estilos com o cartão 'Experimente o MinhaMoto Pro', sem prazo e sem preço, e deixar '3 dias grátis · Depois, R$119,90 por ano' guardado até o Davi provar a oferta de 3 dias nas duas lojas? (sim/não; recomendo sim)",
+ "atualizada_em": "2026-12-22T09:30:00-03:00"
 }

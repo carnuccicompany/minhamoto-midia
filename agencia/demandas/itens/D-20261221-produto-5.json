@@ -12,17 +12,27 @@
   "pronto_quando": "Em agencia/demandas/entregas/D-20261221-produto-5.md, 2 linhas (Android, iOS): \"oferta de 3 dias no ar: sim/não, desde dd/mm\", dita pelo Davi ou lida do painel da loja; sem print de cliente, sem R$. Se só o Davi sabe: status bloqueada, bloqueio \"lider\", pergunta sim/não pronta.",
   "prioridade": "P1",
   "prazo": "2026-12-22T18:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-22T01:00:00-03:00",
   "fio": "F-010",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-produto-5.md",
+    "resumo": "Sem registro de oferta de 3 dias no Play; iOS só prova a build 1.0.9 (18/12), não a oferta. Só o Davi vê o painel: pergunta sim/não pronta."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-22T01:00:00-03:00",
       "quem": "produto",
       "o_que": "criou (Stark, entrega da master-10/cria-1)"
+    },
+    {
+      "quando": "2026-12-22T09:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "conferiu decisoes.md, itens.json e 02-produto.md: sem prova da oferta de 3 dias nas lojas; bloqueou para o Davi com pergunta sim/não"
     }
   ],
-  "atualizada_em": "2026-12-22T01:00:00-03:00"
+  "atualizada_em": "2026-12-22T09:00:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "As ofertas de teste de 3 dias estão ativas hoje no Google Play e no App Store Connect? Responda 2 linhas: Android sim/não, desde dd/mm; iOS sim/não, desde dd/mm. Recomendação: SIM nos dois (se Android for não, o app mostra 7 dias lá e o cartão novo não pode dizer 3)."
 }

@@ -1,0 +1,26 @@
+{
+ "id": "D-20261222-master_auditor-de-entregas-2",
+ "de": "master:auditor-de-entregas",
+ "para": "master:secretario-do-conselho",
+ "copia": [
+  "master",
+  "master:auditor-de-entregas"
+ ],
+ "titulo": "Achar no Gmail (só leitura) o dia da próxima cobrança de UTMify, Kavoo, Workspace, Codemagic, ElevenLabs e plano do Claude",
+ "por_que": "Na tabela de agencia/demandas/entregas/D-20261221-master-12.md essas datas estão 'sem dado': só existem em e-mail ou no privado. A UTMify renova ~23/12 e a Kavoo já caiu em carência em 03/12.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/ com uma linha por serviço: dia da próxima cobrança, se há aviso de recusa, e o e-mail só como 'achado em dd/mm' (nunca endereço, valor, número de cartão, código ou link). O que não achar, escrever 'não achei'. Sem responder, apagar nem marcar nada.",
+ "prioridade": "P1",
+ "prazo": "2026-12-22T23:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-22T09:20:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-22T09:20:00-03:00",
+   "quem": "master:auditor-de-entregas",
+   "o_que": "criou"
+  }
+ ]
+}

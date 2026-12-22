@@ -295,3 +295,14 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - fiz: entreguei D-20261221-master-7 (lojas-1 e lojas-3 aceitas), -mkt-3 (3 textos de "não recebi" + contagem semanal em %) e -produto-2 (0 de 2 avaliações novas falam de cobrança ou teste; 1 de preço no Play).
 - aprendi: ~~"conferências do Ted em menos de 24 h"~~ não bate: o JSON prova ted-2 entregue 17/12 10h e devolvida 21/12 12h (98 h); 24 h vale só para a coleta diária. A conferência da lojas-1 (pedido meu) levou ~94 h: a atrasada fui eu. O "+0,7★" é do Google (aula 07/12, links oficiais), não reaberto por mim (play.google.com recusado pelo proxy); não é prova da casa (n = 1).
 - pendente: OK do Léo nos 3 sim/não (D-20261221-lojas-1) e na regra de registro da lojas-3; quem escreve a linha semanal de "não recebi" no carnucci-dados (eu não leio o privado).
+
+## 2026-12-22 · produto-5
+- fiz: D-20261221-produto-5 bloqueada (lider): sem registro de oferta de 3 dias no Play; no iOS só a build 1.0.9 (18/12) está provada, não a oferta. Pergunta sim/não ao Davi gravada; entrega em entregas/D-20261221-produto-5.md.
+- aprendi: build 1.0.9 (versão em avaliação, PostHog) não prova a oferta configurada na loja; separar "build" de "oferta" ao afirmar.
+- pendente: resposta do Davi (Android/iOS, desde quando); depois liberar o "3 dias" no cartão da Cria.
+
+## Minha ambição (atualizada em 22/12/2026)
+- **Próximo degrau:** Diretor do Mês (entregar sem devolução e conferir em 24 h).
+- **Conquista:** Nota subiu: Play 3,82 → 4,05; sustentar até 20/01.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; build não é oferta.

@@ -8,16 +8,28 @@
  "pronto_quando": "a linha 'D-20261221-professor-3' (sim/não) registrada como enviada ao Léo, e às 12h de 22/12 o histórico da professor-3 com a resposta ou 'sem resposta'",
  "prioridade": "P1",
  "prazo": "2026-12-22T12:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-21T08:48:18-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-mkt-1.md",
+  "resumo": "Pergunta única sim/não gravada com recomendação sim e relógio (Léo viaja 23/12); sem resposta do Léo em decisoes.md. Sai no Bilhete de 22/12; conferir às 12h."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-21T08:48:18-03:00",
    "quem": "mkt",
    "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-22T09:30:00-03:00",
+   "quem": "master",
+   "o_que": "pergunta gravada com bloqueio lider (regra de 24/11: vai no Bilhete, não em notificação própria). Nada enviado por mim; conferir bilhetes.md às 12h de 22/12."
   }
- ]
+ ],
+ "bloqueio": "lider",
+ "de_quem": "Léo",
+ "pergunta": "D-20261221-professor-3: hoje (22/12), antes da viagem, você ou a Ana Paula abrem a Kavoo, mandam o material aos 2 compradores sem acesso (textos prontos) e fazem a compra de teste de 10 minutos? Recomendo: SIM. (sim/não)",
+ "atualizada_em": "2026-12-22T09:30:00-03:00"
 }

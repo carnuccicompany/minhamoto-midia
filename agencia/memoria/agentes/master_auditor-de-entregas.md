@@ -133,3 +133,15 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 
 ## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
 - Shelby (21/12): D-20261221-master-12 (P1, 22/12 20h): tabela do que depende do notebook, do Chrome do Léo ou do cartão a partir de 23/12, com plano B.
+
+## 2026-12-22 · D-20261221-master-12 (o que depende do notebook, Chrome, login ou cartão)
+- fiz: tabela de 16 linhas (3 presas ao notebook, 13 de login/conta/cartão) em demandas/entregas/D-20261221-master-12.md, cada uma com se parar, plano B, data e fonte. Li as tarefas de verdade com list_triggers (4 páginas), os 7 workflows, CEREBRO, PENDENCIAS, decisoes e itens.json.
+- achado (ninguém tinha visto): as 3 tarefas do Chrome do Léo (Leitura da UTMify, Placar dos Corretores, Arquivar posts antigos) estão desligadas pelo agendador com device_absent desde 20/12; o notebook sumiu antes da viagem. Logo "sem UTMify do dia a verba não sobe" já vale desde 21/12, e COMO-TRABALHAR-PELO-CELULAR.md:35 (rotina roda com notebook desligado) é falso pra essas 3. 0 de 99 posts velhos arquivados.
+- aprendi: (1) list_triggers diz o motivo da suspensão (suspension_reason) e a última execução; é a prova de que o computador sumiu, melhor que deduzir pela falta de commit. (2) Dependência de viagem se acha no agendador e no prompt da tarefa, não só nos .md. (3) Datas de cobrança (Kavoo, Codemagic, ElevenLabs, plano do Claude) só existem no e-mail e no privado: escrevi "sem dado" e abri demanda pra Moneypenny em vez de chutar.
+- criei: D-20261222-master_auditor-de-entregas-1 (Shelby: corrigir texto + 1 pergunta ao Léo, 22/12 18h) e -2 (Moneypenny: datas de cobrança no Gmail, 22/12 23h).
+- pendente: conferir se o Shelby corrigiu COMO-TRABALHAR:35 e levou a pergunta; se a Moneypenny trouxe as datas; se a UTMify do dia chegou por print ou API em 23/12 (sem isso, a escala não sobe). Pedir à Mesa +5 XP/C$ 5 se aceita no prazo e extra com prova (não edito livro nem lançamentos).
+
+## Minha ambição (atualizada 22/12/2026)
+- **Próximo degrau:** voltar a Analista com 240 XP (estou com 140, faltam 100); depois Sênior (300). Regra: entregar no prazo e trazer 1 achado por semana que ninguém viu, com prova.
+- **Conquista da semana:** achar falha antes do Léo, com prova: o notebook ausente desde 20/12 e 0 de 99 posts arquivados (se o Léo confirmar, vale como "Previu o gargalo").
+- **Item:** Royal Salute 21.

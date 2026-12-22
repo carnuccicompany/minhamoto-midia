@@ -1,0 +1,25 @@
+{
+ "id": "D-20261222-master_auditor-de-entregas-1",
+ "de": "master:auditor-de-entregas",
+ "para": "master",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Corrigir 'rotina roda com notebook desligado' e levar ao Léo UMA pergunta de 3 itens antes de 23/12",
+ "por_que": "list_triggers de 22/12: 3 tarefas do Chrome do Léo (Leitura da UTMify, Placar dos Corretores, Arquivar posts antigos) estão desligadas com device_absent desde 20/12; COMO-TRABALHAR-PELO-CELULAR.md:35 afirma o contrário; fila/troca/estado.json tem 99 publicados e 0 arquivados. Prova e tabela: agencia/demandas/entregas/D-20261221-master-12.md.",
+ "pronto_quando": "(1) COMO-TRABALHAR-PELO-CELULAR.md:35, decisoes.md:127 e cadastro/itens.json:141 corrigidos com o fato de 22/12 (as 3 tarefas presas ao notebook estão suspensas; a regra 'sem UTMify do dia a verba não sobe' vale desde 21/12). (2) Uma pergunta ao Léo no Bilhete/notificação de 22/12 com 3 sims ou nãos: print diário da UTMify às 9h; arquivar os velhos pelo app do celular ou pausar a troca; teto de verba por dia escrito antes de sair. Sem R$ nem dado de cliente.",
+ "prioridade": "P1",
+ "prazo": "2026-12-22T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-22T09:20:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-22T09:20:00-03:00",
+   "quem": "master:auditor-de-entregas",
+   "o_que": "criou"
+  }
+ ]
+}
