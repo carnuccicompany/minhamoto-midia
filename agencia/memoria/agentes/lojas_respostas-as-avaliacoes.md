@@ -382,3 +382,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - recebi: —
 - pendente: rodar a coleta de 22/12 (13:15) e de 23/12 e avisar qualquer 1–3★ novo no mesmo dia (pedir confirmação de versão 1.0.9 na Play antes do OK do Léo). OK do Léo nos rascunhos adc1303f, 7784-313e, c27bc698 e 9cf8bcc9.
 - agenda: 22/12 13:15 coleta + atualizar a entrega; 23/12 13:15 idem; segunda 28/12 reescrevo "Minha ambição".
+
+## 2026-12-22 13:30
+- fiz: coleta 22/12 16:16Z (Play 3, App Store 6). Nenhuma avaliação nova sem resposta na loja (as não respondidas, Play ba679ee0 3★ e App Store 3★ do "trava carregando", já têm rascunho e já foram avisadas). Nada escrito nem publicado. Sem extra novo.
+- aprendi: HEAD solto de novo; `git checkout main` antes do pull. Coleta pronta em ~140s (2 chamadas de sleep).
+- recebi: —
+- pendente: OK do Léo nos rascunhos já avisados (não reavisar). Coleta de 23/12 13:15.
