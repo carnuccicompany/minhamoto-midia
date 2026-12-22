@@ -1,16 +1,17 @@
 {
  "_leia": "Ponte de % (resolução 048, liberada pela decisão do Léo de 15/12 16h40 depois do teste falho de 17/12). Gravado pelo Arquivista a partir do carnucci-dados (privado). Só % e faixa de amostra (<30, 30 a 99, 100+); nunca R$ nem número absoluto. % sem data e hora não vale (Shelby, 17/12).",
- "gravado_em": "2026-12-20T22:54-03:00",
+ "gravado_em": "2026-12-21T22:58-03:00",
  "minhamoto": {
   "meta_semana": {
-   "semana": "2026-12-14 a 2026-12-20",
-   "pct_do_alvo_assinantes_pagos_novos": 12.0,
-   "leitura": "2026-12-20T21:30-03:00",
+   "semana": "2026-12-21 a 2026-12-27",
+   "pct_do_alvo_assinantes_pagos_novos": 0.0,
+   "leitura": "2026-12-21T21:24-03:00",
    "fonte": "carnucci-dados/resumo/meta_pct.json",
    "amostra": "<30",
-   "leituras_anteriores": "5,0% em 15/12 09h06; 9% em 17/12 21h45; 12,0% de 18/12 15h27 em diante. Semana encerrada em 20/12 com 12,0%.",
-   "semana_anterior_pct": 11.0,
-   "semana_anterior_obs": "revisada para 11,0% (decisoes.md e fechamento de 18/12; a Folha de 18/12 ainda diz 10,0%)"
+   "obs": "semana acabou de abrir; hipótese do plano de 21/12: 10 a 15%",
+   "semana_anterior": "2026-12-14 a 2026-12-20",
+   "semana_anterior_pct": 13.0,
+   "semana_anterior_obs": "fechou em 13% (leitura de 21/12 06h05, metas.json e plano da semana); a leitura de 20/12 21h30 dava 12,0%: é a hora, não erro. A de 07/12 fechou em 11,0%."
   },
   "teste_para_pago": {
    "coorte": "testes de 06/12 a 13/12 (dia RevenueCat 21h-21h; 12 e 13/12 sem teste), teste de 7 dias, FECHADA em 20/12",
@@ -28,7 +29,8 @@
     "10/12": 20.0,
     "11/12": 66.7
    },
-   "obs": "fechamento de 20/12: resolvidos = pagaram + abandonaram (cobrança travada e 'vão converter' ficam fora). 'Vai converter' na véspera virou pagamento em ~50% dos casos. Referência RevenueCat 2026 para teste de 5 a 9 dias: 37,4%. Dias com amostra <30 são só pista. Testes a partir de 18/12 misturam ofertas de 7 e de 3 dias: não somar com esta coorte."
+   "obs": "fechamento de 20/12: resolvidos = pagaram + abandonaram (cobrança travada e 'vão converter' ficam fora). 'Vai converter' na véspera virou pagamento em ~50% dos casos. Referência RevenueCat 2026 para teste de 5 a 9 dias: 37,4%. Dias com amostra <30 são só pista. Testes a partir de 18/12 misturam ofertas de 7 e de 3 dias: não somar com esta coorte.",
+   "obs_3_dias": "coorte de 3 dias começou em 18/12; 1ªs cobranças a partir de 21/12; sem dado em 21/12 21h24; comparar só com 25,5%"
   },
   "funil_app_posthog": {
    "leitura": "2026-12-17 (NOTAS.md, 16h41)",
@@ -56,8 +58,9 @@
    }
   },
   "anuncio": {
-   "gasto_por_dia": "sim, todo dia de 15 a 19/12 (2 campanhas: '3 coisas' e 'Se você não quer se piii'); 20/12 só aparece na coleta de 21/12",
-   "fonte": "carnucci-dados/produto/MINHAMOTO-TRIALS.md e desempenho/diario/"
+   "gasto_por_dia": "sim, todo dia de 15 a 20/12 (2 campanhas: '3 coisas' e 'Se você não quer se piii'); em 20/12 o custo por clique na loja da segunda foi ~35% menor",
+   "leitura": "2026-12-21T21:24-03:00",
+   "fonte": "carnucci-dados/desempenho/diario/2026-12-20.md"
   },
   "cortes_teste_por_plataforma_e_dia": {
    "_leia": "Campos pedidos na D-20261218-dados-1 (Davi, P-004 v2 e P-005). Só % e faixa de amostra. 'sem dado' = ninguém leu o privado; não é zero. Preencher a partir do carnucci-dados e trocar 'leitura'.",
@@ -97,11 +100,22 @@
   },
   "versao_nas_lojas": {
    "ios": "1.0.9 (teste de 3 dias) na App Store desde 18/12, pelo relatório de vendas da Apple",
-   "android": "forte indício de 1.0.9 desde 18/12 (PostHog/NOTAS); Davi confirmar no Play Console",
-   "leitura": "2026-12-20T21:30-03:00",
+   "android": "1.0.9 desde 18/12: prova pública (5★ do Play de 18/12 com versão 1.0.9) e PostHog; Davi confirma o dia e a hora no Console (D-20261221-dados-2)",
+   "leitura": "2026-12-21T21:24-03:00",
    "fonte": "carnucci-dados/dados/app_store_connect/ultimo.json e desempenho/NOTAS.md (20/12)",
-   "paywall_anual_android_confirmou_na_loja_pct": 9,
-   "amostra": "30 a 99, 18 e 19/12, pista"
+   "paywall_anual_android_confirmou_na_loja_pct": 17,
+   "amostra": "30 a 99, 18/12 até a manhã de 21/12, parcial (o ~9% de 20/12 eram 2 dias; aula do Produto de 21/12)",
+   "mensal_7_dias_android_confirmou_na_loja_pct_referencia": 31
+  },
+  "posthog_1_0_9_ensaio": {
+   "leitura": "Conselho 21/12 (Turing), builds de 18 a 20/12",
+   "assinar_direto_pagou_android_pct": 0,
+   "assinar_direto_pagou_android_amostra": "100+",
+   "assinar_direto_pagou_ios": "<5%",
+   "assinar_direto_pagou_ios_amostra": "30 a 99",
+   "abriu_3_dias_gratis_android_pct": 67.7,
+   "abriu_3_dias_gratis_ios_pct": 58.5,
+   "obs": "ensaio; o dinheiro sai só do teste"
   }
  },
  "corretores": {
@@ -135,12 +149,12 @@
   },
   "vencedores_7_dias_meta": [
    "LC8",
-   "C07",
    "LC7",
-   "AP-1"
+   "AP-1",
+   "AP-4"
   ],
   "abaixo_da_media": [
-   "AP-4",
+   "C07",
    "C-02"
   ],
   "sem_resultado": [
@@ -167,10 +181,26 @@
    "fonte": "UTMify (leitura 20/12 09h52)",
    "obs": "a Meta registrou ~60% das vendas da UTMify nesse dia"
   },
-  "meta_pixel_13_a_19_12": {
-   "custo_por_compra_pct_do_teto": 67,
+  "obs_utmify": "última leitura da UTMify: 20/12 09h52; nenhuma em 21/12",
+  "dia_20_12_meta_pixel": {
+   "custo_por_compra_vs_media_7_dias_pct": -42,
+   "com_gasto": [
+    "AP-1",
+    "LC7",
+    "AP-4",
+    "LC8",
+    "C07"
+   ],
+   "todos_venderam": true,
+   "amostra": "<30",
+   "fonte": "carnucci-dados/desempenho/diario/2026-12-20.md (coleta 21/12 21h24)",
+   "obs": "estimativa pela Meta, não UTMify; melhor dia da semana"
+  },
+  "meta_pixel_14_a_20_12": {
+   "custo_por_compra_pct_do_teto": 53,
    "amostra": "30 a 99",
-   "fonte": "carnucci-dados/desempenho/semanal.md (coleta 20/12 21h30)"
-  }
+   "fonte": "plano da semana 21/12 e carnucci-dados/desempenho/semanal.md (coleta 21/12 21h24)"
+  },
+  "periodo_7_dias_meta": "14 a 20/12 (coleta 21/12 21h24); C07 segue VENCEDOR em 14 dias"
  }
 }
