@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-21T08:40:00-03:00",
+ "rodada": "2026-12-21T21:40:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED na última execução (Vigia PENDING = esta rodada; Plano e Bilhete ainda vão rodar hoje). Nada re-disparado por falha.",
+  "resumo": "sem falha. Todas as tarefas MM habilitadas com SUCCEEDED (Vigia PENDING = esta rodada). Nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "MM: Mesa de Demandas disparada 1x (P1 abertas, inclusive 3 novas de 21/12 e master-2 atrasada; não tinha rodado hoje)",
+  "Mesa de Demandas NÃO disparada: já rodou hoje (08h40 e dentro do Conselho 19h23)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -25,27 +25,25 @@
   "trocar.yml: duplicatas no Instagram antigo (U021, DV15), correção espera OK do Léo (PENDENCIAS; não urgente)"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-21",
+  "data_utc_hoje": "2026-12-22",
   "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-12-21.json",
   "coletado_em_brt": "2026-12-21T06:42-03:00",
   "erros": [],
   "dias_sem_arquivo_7d": [],
   "valor_repetido": 1,
-  "linha": "último insights-2026-12-21.json coletado 2026-12-21T06:42-03:00 BRT · arquivo de hoje (2026-12-21) existe · erros vazio"
+  "linha": "último insights-2026-12-21.json coletado 2026-12-21T06:42-03:00 BRT · aguardando o cron das 23h41 BRT (arquivo de 2026-12-22 ainda não saiu; último: 2026-12-21) · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [
-   "D-20261210-master-2 (atrasada 2d+; depende do QG)",
-   "D-20261221-professor-1 (master, 22/12 12h)",
-   "D-20261221-professor-3 (mkt, 22/12 12h)",
-   "D-20261221-professor-2 (produto, 23/12 12h)"
+   "D-20261210-master-2 (atrasada 2d+, depende do QG)",
+   "9 novas P1 de 21/12 (prazo 22/12 a 27/12)"
   ],
   "atrasadas_2d+": [
    "D-20261210-master-2"
   ],
-  "mesa": "disparada 21/12 08h40"
+  "mesa": "rodou 21/12 08h40 e 19h23 (Conselho); não disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
