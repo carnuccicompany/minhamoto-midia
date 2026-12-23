@@ -85,7 +85,7 @@ QUIZ = {
        ["pra asfalto e terra", "só pra pista de corrida", "só pra entrega"], [["Pra asfalto e terra"], ["Só pra pista de corrida"], ["Só pra entrega"]], "A", "[excited] Asfalto e terra! Encara buraco, lama e estrada.", ["Encara buraco,", "lama e estrada"], "Encara", "estrada", "danca"),
     _q(3, "[playful] Quarta, aqui muita gente cai.", "O que faz uma moto ser big trail?", [("O que faz uma moto", "O"), ("ser big trail?", "ser")],
        ["andar só na terra", "motor grande, pra viajar longe", "ter três rodas"], [["Andar só na terra"], ["Motor grande pra viajar"], ["Ter três rodas"]], "B", "[excited] É a B! Viaja longe, no asfalto ou na terra.", ["Viaja longe, no asfalto", "ou na terra"], "Viaja", "longe,", "ih"),
-    _q(4, "[whispers] Quinta, [playful] só pra quem vive de moto.", "Qual é a marca registrada de uma custom?", [("Qual é a marca registrada", "Qual"), ("de uma custom?", "de")],
+    _q(4, "[whispers] Quinta, [playful] só pra quem vive de moto.", "Qual é a marca registrada de uma custom?", [("Qual é a marca registrada", "Qual"), ("de uma custom?", ("de", 1))],
        ["banco baixo e pés à frente", "pilotagem deitada no tanque", "pneu de trilha"], [["Banco baixo, pés à frente"], ["Deitado no tanque"], ["Pneu de trilha"]], "A", "[excited] Banco baixo e pés à frente! [playful] Sem pressa, com estilo.", ["Sem pressa,", "com estilo"], "Sem", "estilo", "comemora")],
     "e conta qual é o tipo da sua moto.", ["Conte qual é", "o tipo da sua moto"], "conta", "tipo"),
 }

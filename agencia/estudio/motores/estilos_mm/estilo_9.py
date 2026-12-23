@@ -587,7 +587,7 @@ def cel(): return mm.celular(mm.tela(TELA_APP), CEL_W), mm.celular(Image.new("RG
 def ui_sua(img, t):
     d = t - T_SUA; f = 1 - ease(prog(t, T_PULSO + .12, .16))
     if d > .05 and f > .01: a = clamp((d - .05) / .1) * f; p = mola(prog(d, .05, .5)); txt(img, "Nível bônus", W / 2, 372, 700, 46, AZUL_CLARO, a); txt(img, "E a sua?", W / 2, 484, 800, 138, BRANCO, a, (.9 + .1 * p) * (1 + .012 * d))
-    a = ease(prog(t, T_PULSO + .26, .2)) * (1 - ease(prog(t, T_APP, .15)))
+    a = ease(prog(t, T_PULSO + .26, .2)) * (1 - ease(prog(t, T_APP - (.16 if EPI else 0), .15)))          # o título sai antes do celular subir
     if a > .01:
         s = "Nível bônus"; txt(img, s, 140, 338, 700, 34, AZUL_CLARO, a, anc="l", tipo="topo"); txt(img, "· E a sua?", 140 + larg(s + " ", 700, 34), 338, 600, 34, (220, 232, 250), a, anc="l", tipo="topo")
         for i in range(6): mm.ret(img, 752 + i * 32, 333, 776 + i * 32, 343, 5, AZUL_CLARO if i < 5 else LIMAO, a * (1 if i < 5 else .65 + .35 * vivo(t * 4)))

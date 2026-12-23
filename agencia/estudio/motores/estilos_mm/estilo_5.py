@@ -1339,7 +1339,7 @@ def linha_do_tempo(g, sintetico=False):
         q = PERG[k]; inc = (0.0, 0.0, 0.3, 0.6, 1.0)[k]
         ps += [(Q.sw, "apresenta", {}), (Q.t_q, "aponta", dict(ang=146))]
         ol += [(Q.sw, "normal", 0, 0.1), (Q.t_q, "normal", -0.5, -1.0)]
-        ps += [(Q.t_op[l], "aponta", dict(ang=a)) for l, a in zip("ABC", (150, 140, 130))]
+        ps += [(Q.t_op[l], "aponta", dict(ang=a)) for l, a in zip("ABC", (150, 136, 130))]
         ol += [(Q.t_op[l],) + ("normal",) + OLHA[l] for l in "ABC"]
         ps += [(Q.t_op["C"] + 0.75, "pensa" if k < 3 else "atento", dict(inclina=inc * 0.5))]
         ol += [(Q.t_op["C"] + 0.75, "normal", 0.0, 0.15)]
