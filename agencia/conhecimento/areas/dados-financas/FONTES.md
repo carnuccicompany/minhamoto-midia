@@ -36,3 +36,10 @@
 - Receita, prazos do Simples 2027: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade
 - JOTA, Pulso da Reforma: https://www.jota.info/coberturas-especiais/pulso-da-reforma/
 - Fluxo de 13 semanas (vendedores; método): https://floatapp.com/blog/13-week-cash-flow-forecast · https://relayfi.com/blog/13-week-cash-flow-forecast/
+
+## Acrescentadas em 23/12/2026 (professor-chefe)
+- Receita, notícias de dezembro/2026 (prazos do Simples e do regime regular): https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro
+- Lefosse, radar mensal da reforma (escritório; cita atos por número): https://lefosse.com/noticias/reforma-tributaria-avancos-e-ajustes-para-ter-no-radar-em-dezembro-2026/
+- Resolução CGSN nº 196 (regime de caixa → competência): imprensa https://paraibabusiness.com.br/simples-nacional-vendas-a-receber-entram-na-apuracao-de-dezembro-define-cgsn/ · https://jovempan.com.br/economia/negocios/receita-federal-o-que-muda-na-nota-fiscal-e-no-das-do-simples-em-janeiro/ (confirmar no DOU ou com o contador)
+- Método de autópsia de queda: Mansurova (TDS) https://towardsdatascience.com/anomaly-root-cause-analysis-101-98f63dd12016 · https://towardsdatascience.com/making-sense-of-kpi-changes/ · Uxcel https://uxcel.com/lessons/root-cause-analysis-and-diagnostics-450
+- Obs. (23/12): Mix Vale exagera título de ato tributário ("proíbe saída do Simples"); ler o corpo e confirmar no oficial.

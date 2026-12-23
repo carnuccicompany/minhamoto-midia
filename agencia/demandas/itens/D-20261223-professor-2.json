@@ -1,0 +1,27 @@
+{
+ "id": "D-20261223-professor-2",
+ "de": "professor",
+ "para": "dados",
+ "copia": [
+  "trafego",
+  "master"
+ ],
+ "titulo": "Alerta novo 'entrega parada' (gasto do dia < 50% da média de 7 dias, por produto) e 1ª autópsia no formato de 6 linhas, a de 21/12",
+ "por_que": "A queda de 21/12 (−83% Corretores, −97% MinhaMoto) passou 48 h sem autópsia; sem alerta, a próxima trava de saldo ou pagamento na viagem custa um dia inteiro de venda. Aula de dados de 23/12.",
+ "pronto_quando": "(1) Regra do alerta escrita no playbook de Dados (agencia/diretoria/02-dados.md, seção de alertas) (fonte: diário da Meta no carnucci-dados; texto do aviso diz 'ver saldo, pagamento, limite, reprovação, pausa' e não traz R$); (2) autópsia de 21/12 nas 6 linhas da aula no carnucci-dados/desempenho/NOTAS.md, com hipóteses e descartadas; sem acesso ao privado, escrever SEM DADO com os 3 caminhos tentados. Nada de mudança em robô sem revisão do Claude e OK do Léo (regra do carnucci-dados): se o alerta pedir código, entregar só a proposta.",
+ "prioridade": "P2",
+ "prazo": "2026-12-26T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-23T07:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-23T07:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 23/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-23T07:30:00-03:00"
+}

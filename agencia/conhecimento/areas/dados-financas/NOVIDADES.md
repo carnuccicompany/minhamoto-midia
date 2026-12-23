@@ -1,6 +1,22 @@
 # Dados e finanças: novidades (últimos 90 dias)
 
-Janela: 26/08/2026 a 16/12/2026. Pesquisado em 24/11, 30/11, 07/12 e 16/12/2026. Em 07/12 não abriram: Apple Developer News, changelog da RevenueCat, PDF da Meta de 2025 (Apple e RevenueCat = "sem novidade confirmada"). Mais novo em cima.
+Janela: 26/08/2026 a 23/12/2026. Pesquisado em 24/11, 30/11, 07/12, 16/12 e 23/12/2026. Em 07/12 não abriram: Apple Developer News, changelog da RevenueCat, PDF da Meta de 2025 (Apple e RevenueCat = "sem novidade confirmada"). Mais novo em cima.
+
+## 23/12/2026 · Simples em janeiro de 2027: vendas a receber entram no DAS de dezembro, 1º DAS com IBS/CBS vence 20/02 [imprensa citando resoluções; confirmar com o contador]
+- **Resolução CGSN nº 196** (assinada 16/11, DOU 24/11/2026): quem usou **regime de caixa** em 2026 inclui na apuração de dezembro de 2026 "os valores ainda não recebidos até 31 de dezembro", inclusive parcelas a vencer; o que entrar depois não é tributado de novo. A partir de 2027 a receita é reconhecida, em regra, **na emissão do documento fiscal**. DAS de dezembro vence **20/01/2027**; **1ª guia com IBS e CBS = competência de janeiro, vence 20/02/2027**; Defis 2026 até 31/03/2027.
+- NFS-e: desde 01/11/2026 ME/EPP do Simples que emitem NFS-e usam o Emissor Nacional; a partir de 01/01/2027 a nota leva os campos de IBS/CBS quando couber.
+- **O que muda pra nós:** (1) se a Carnucci estiver no regime de caixa, o **DAS de 20/01 pode vir maior** (Pix/cartão de dezembro com repasse em janeiro e, se for receita da empresa, repasse de dezembro das lojas: Google ~15/01, Apple 28/01 ou 04/02) → entra no caixa de 13 semanas como saída maior, cenário ruim; (2) a régua de tributo sobre receita na margem de contribuição muda em janeiro: o % vem do contador (pergunta nova no pacote da 029). Nada a decidir hoje.
+- Fontes: https://paraibabusiness.com.br/simples-nacional-vendas-a-receber-entram-na-apuracao-de-dezembro-define-cgsn/ (26/11) · https://jovempan.com.br/economia/negocios/receita-federal-o-que-muda-na-nota-fiscal-e-no-das-do-simples-em-janeiro/ (25/11)
+
+## 23/12/2026 · Prazo de cancelamento das opções (Simples e regime regular de IBS/CBS) terminou em 20/12; cancelamento é irretratável [OF]
+- A Receita (15/12, atualizada 16/12) confirma 20/12/2026 (domingo) como último dia e que o cancelamento é "em caráter irretratável" pro mesmo período (Resolução CGSN nº 194). **O que muda pra nós:** a 029 vira só registro: o que estava marcado em 20/12 vale pro 1º semestre de 2027; a próxima janela citada pela imprensa é março/2027 (efeito em julho).
+- Fonte: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro
+
+## 21/12/2026 · Regulamentos do IBS/CBS (Decreto 13.194, 02/12): quem receber ressarcimento fica preso ao regime regular; programa de conformidade 2027 automático [escritório de advocacia; atos citados por número]
+- Lefosse (21/12): contribuinte que recebeu ressarcimento de IBS/CBS no ano corrente ou anterior "ficará impedido de retirar-se do regime regular" (a Mix Vale, 11/12, chamou isso de "proíbe saída do Simples": exagero do título; a empresa não é excluída do Simples). Programa Nacional de Conformidade Tributária 2027: inclusão automática, afasta multa de obrigação acessória em interpretação razoável, até 31/12/2027. Regime transitório (jan–out/2027) adia o saldo do regime regular pro 2º mês seguinte (não é DAS).
+- **O que muda pra nós:** só se a Carnucci tiver optado pelo regime regular (029): aí pedir ressarcimento tem custo de ficar travado. No Simples puro, nada.
+- Fontes: https://lefosse.com/noticias/reforma-tributaria-avancos-e-ajustes-para-ter-no-radar-em-dezembro-2026/ · https://www.mixvale.com.br/2026/12/11/decreto-de-2-de-dezembro-de-2026-proibe-saida-do-simples-nacional
+- Sem novidade achada de 16 a 23/12: tributo da Meta em 2027 (segue sem comunicado), Apple (preço/imposto), RevenueCat.
 
 ## 09/12/2026 · Senado aprova 10,5% de alíquota de referência da CBS pra 2027 (não os 11,3% do TCU) [OF]
 - O Plenário aprovou 10,5%; a CBS substitui PIS e Cofins. É projeto de resolução do Senado: não passa pela Câmara nem por sanção (JOTA). As páginas lidas não trazem o número do ato nem o motivo da diferença pro cálculo do TCU.

@@ -3,6 +3,19 @@
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga. Mais novo em cima.
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 
+## Rodada de 23/12/2026 (professor-chefe) · lições de 16 a 23/12
+### Correções e decisões do Léo
+- Nenhuma correção nova do Léo registrada de 16 a 23/12. As 4 respostas do caixa (059, D-20261216-professor-2) seguem sem resposta desde 17/12: a previsão de 13 semanas continua vazia. Regra da casa: "sem dado + quem libera", nunca número inventado.
+
+### Lições da equipe
+- **21/12 · "~9%" de confirmação do anual no Android (2 dias) virou ~17% com 3 dias.** **Regra:** número de menos de 7 dias sai como "parcial, n = faixa" e não entra em manchete nem em decisão. **Prova:** `decisoes.md` 21/12 (ronda da noite).
+- **21/12 · Acerto: a diferença 12% × 13% da semana era a hora da leitura.** **Regra:** toda % de semana em andamento leva data e hora da coleta. **Prova:** `memoria/agentes/dados.md` 21/12 (Shelby: "a hora em toda %").
+- **20/12 · Coorte rotulada por data de calendário sem conferir o que cada loja liberou.** **Regra:** coorte por data de entrada × versão × oferta (3 ou 7 dias); build provada não é oferta provada. **Prova:** `memoria/agentes/dados.md` ("erro a evitar"); `entregas/D-20261221-produto-5.md`.
+- **21/12 · Entrega devolvida com 6 pontos (semente, fonte, diff).** **Regra:** antes de entregar, cada afirmação conferida contra `arquivo:linha`. **Prova:** D-20261211-ted-1 (devolvida), `memoria/agentes/dados.md`.
+- **18 a 22/12 · Número revisado ficou velho em outro arquivo** (a Folha de 18/12 diz 10,0% na semana de 07/12; o revisado é 11,0%). **Regra:** revisou um número, troca em todos os arquivos que o citam no mesmo dia (grep). **Prova:** CEREBRO.md 22/12, ponta 18(g).
+- **17 a 22/12 · Acerto: ponte de % (048) segurou o Conselho sem o privado** (11 rodadas sem acesso). **Regra:** plano B de leitura escrito antes da falha. **Prova:** `decisoes.md` 17/12; `agencia/merito/resumo-pct.json`.
+- **21 a 23/12 · Queda de gasto de 21/12 sem autópsia em 48 h.** **Regra:** gatilho de autópsia (aula de 23/12): ≥ 30% abaixo da média de 7 dias → 6 linhas no NOTAS no mesmo dia, começando pelo ramo "entrega". **Prova:** CEREBRO.md 22/12; aula de 23/12.
+
 ## Rodada de 16/12/2026 (professor-chefe) · lições de 08 a 15/12
 
 ### Correções e decisões do Léo

@@ -1,0 +1,27 @@
+{
+ "id": "D-20261223-professor-3",
+ "de": "professor",
+ "para": "lojas",
+ "copia": [
+  "master",
+  "produto"
+ ],
+ "titulo": "Trader no Play (01/02/2027): trocar a pergunta parada da D-20261207-professor-2 por 1 linha sim/não ao Davi com a lista de países e o caminho exato, prazo interno 15/01",
+ "por_que": "Sem a declaração, o Google pode bloquear atualização e remover o MinhaMoto do Play no mundo todo; a demanda de 07/12 está bloqueada há 16 dias. O texto oficial (relido em 23/12) permite 'não trader' a quem não distribui na UE/EEE nem no Reino Unido, o que torna a decisão de 5 minutos. Aula de lojas de 23/12.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261223-professor-3.md com: (1) a linha sim/não ('O MinhaMoto está à venda em algum país da UE, do EEE ou no Reino Unido, no Play ou na App Store?') e o que fazer em cada resposta; (2) os caminhos: Play Console → Test and release → Production → Countries/regions; Manage account → Account details → About you; App Store Connect → Pricing and Availability e Business → Agreements → Compliance → Digital Services Act; (3) prazo interno 15/01/2027; (4) histórico da D-20261207-professor-2 atualizado apontando pra esta. Ninguém do Claude entra no Console.",
+ "prioridade": "P2",
+ "prazo": "2026-12-26T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-23T07:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-23T07:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 23/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-23T07:30:00-03:00"
+}

@@ -64,3 +64,10 @@ Fonte oficial primeiro. Blog de agência só como pista, nunca como regra.
 - Meta Brasil, notícias para empresas em português (abre aqui; preferir à versão em inglês quando houver): https://about.fb.com/br/news/
 - Reforma Tributária (portal especializado; acompanha CBS/IBS e comunicados de Meta/Google; pista, conferir no gov.br e na fatura): https://www.reformatributaria.com/
 - Baymard Institute, abandono de checkout com motivos medidos (atualizado 28/10/2026): https://baymard.com/lists/cart-abandonment-rate
+
+## Acrescentadas em 23/12/2026 (professor-chefe)
+- JXT Group, edição de 15–21/12 (padrão semanal segue valendo): https://www.jxtgroup.com/this-week-google-meta-ads-dec-21-2026/ (pista)
+- Regras automáticas (nenhuma oficial abriu aqui): Cropink (02/06/2026) https://cropink.com/meta-automated-rules · Madgicx (05/11/2026) https://madgicx.com/answers/meta-ads-automated-rules · Social Media Examiner (2019, só método) https://www.socialmediaexaminer.com/how-to-use-facebook-automated-rules-manage-facebook-ads/ (pistas)
+- Oficiais a abrir no navegador: regras da Marketing API https://developers.facebook.com/docs/marketing-api/ad-rules · Central de Ajuda, limites/ações das regras https://www.facebook.com/business/help/222640851458826 · https://www.facebook.com/business/help/192277077825914
+- Entrega parada por dinheiro: LeadEnforce (limite de gasto da conta) https://leadenforce.com/blog/meta-ad-account-spending-limits-explained · AGrowth (falha de pagamento e limite de pagamento) https://agrowth.io/blogs/facebook-ads/facebook-ads-payment-failure · https://agrowth.io/blogs/facebook-ads/facebook-ads-payment-threshold · PhotonPay (04/12/2026; vende cartão virtual) https://www.photonpay.com/blog/facebook-ads-payment-failed (pistas)
+- PPC Times (imprensa especializada, interface nova vista antes da documentação): https://ppctimes.com/ (pista)

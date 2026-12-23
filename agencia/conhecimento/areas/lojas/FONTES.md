@@ -40,3 +40,9 @@
 - Google Play, anúncio de 09/12/2026: https://support.google.com/googleplay/android-developer/answer/19029379?hl=en · tabela de prazos (conferir toda rodada): https://support.google.com/googleplay/android-developer/table/12921780?hl=en
 - Apple, PPO: https://developer.apple.com/app-store/product-page-optimization/ · resultados e confiança: https://developer.apple.com/help/app-store-connect-analytics/acquisition/product-page-optimization/
 - Phiture, experimentos do Play (2022, só método): https://phiture.com/asostack/google-play-experiments-a-technical-deep-dive-into-the-new-updates/
+
+## Acrescentadas em 23/12/2026 (professor-chefe)
+- Google Play, página de anúncios do programa (ver toda rodada): https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en
+- Apple, ajuda do DSA (trader) no App Store Connect: https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-compliance-information · remoção na UE desde 17/02/2025: https://developer.apple.com/news/?id=einwn76m
+- NeoTeo, datas do trader no Play (01/12/2026, secundária): https://www.neoteo.com/en/google-play-sets-2027-dates-for-developer-status-and-address-disclosure
+- Obs. (23/12): a lista do Apple Developer News chega truncada aqui; abrir cada item pelo id.

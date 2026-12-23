@@ -1,6 +1,28 @@
 # Tráfego: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 21/12/2026 (21/12: só um item, achado no treino de infoprodutos). Pesquisado em 24/11, 25/11, 30/11, 04/12, 09/12/2026 e 18/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+Janela coberta: 26/08/2026 a 23/12/2026. Pesquisado em 24/11, 25/11, 30/11, 04/12, 09/12, 18/12 e 23/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+
+## Rodada de 23/12/2026 (professor-chefe) · 18/12 a 23/12
+> Lidos: JXT (15–21/12), adsuploader, admakeai, adaptivemarketers, digitalmarketingclues (cópias de 22–23/12). Oficial da Meta não abriu de novo (Central de Ajuda, Marketing API). **Conclusão honesta: nada nesta janela muda regra de campanha dos Corretores.** O que pede ação é interno: a entrega quase parou em 21/12 sem causa escrita (aula de hoje).
+
+### 18/12/2026 · Eventos automáticos do Pixel: evento sugerido pela IA entra no ar em 7 dias se ninguém revisar; relato de evento duplicado [imprensa; "help center" citado, não aberto]
+- Reforça o item de 14–17/12: além do aviso de 30 dias, **cada evento sugerido vai ao ar após 7 dias sem revisão**; Jon Loomer relatou eventos duplicados em 15/12. Compra automática vem sem valor nem moeda. Se o aviso de 30 dias contou de ~14/12, a ativação cai **por volta de 13/01/2027** (conta nossa, não da fonte).
+- **O que muda pra nós:** a conferência no Gerenciador de Eventos (Event setup → Automatic events; Manage events → Added; History) vira **portão antes de qualquer degrau da escala 053** e prazo **até 10/01/2027**, na conta da Ana Paula, pelo Léo. Achou compra criada pela Meta junto da nossa: recusar e apagar.
+- Fontes: https://www.jxtgroup.com/this-week-google-meta-ads-dec-21-2026/ · https://www.jonloomer.com/should-you-turn-off-meta-automatic-events/ · https://powerads.group/news/meta-pixel-automatic-events-existing-pixels-30-day-opt-out/
+
+### 18 e 21/12/2026 · Ads Manager: "Duplicate and swap media" aparece no menu; posicionamento "Ads on Facebook Reels" vira "Facebook Reel Overlay" [imprensa/especialista]
+- "Duplicar e trocar mídia" visto em redes, sem documentação da Meta (não se sabe o que copia). O posicionamento renomeado é o mesmo banner sobre Reels orgânico (Jon Loomer).
+- **O que muda pra nós:** nada de regra. No checklist de posicionamento de conjunto novo, procurar o nome novo. Não usar "duplicar e trocar mídia" pra variar criativo vencedor até saber se preserva a publicação existente (regra do NUCLEO: "publicação existente").
+- Fontes: https://ppctimes.com/news/meta-ads-manager-duplicate-and-swap-media-spotted · https://www.jonloomer.com/qvt/facebook-reel-overlay-placement/
+
+### 02/12 a 07/12/2026 (registro) · Janela de 28 dias de valor em campanha de app; termos comerciais seguem suspensos [imprensa citando oficial]
+- Janela de otimização de 28 dias pra valor de compra no app, ao lado da de 7 dias; começou no Android, iOS em teste; a Meta diz ROAS de 28 dias +4,7% num teste próprio. Termos novos de 20/11 em espera; revisão "início de 2027" com aviso prévio.
+- **O que muda pra nós:** nada hoje (MinhaMoto é landing → loja otimizando IC). Fica na fila do tema sugerido "otimizar o app por teste iniciado e por valor".
+- Fontes: oficial citado https://business.meta.com/news/28d-app-value-optimzation/ · https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service/ · resumo https://digitalmarketingclues.com/meta-ads-december-2026-28-day-value-window-terms-on-hold/
+
+### Datas à frente (imprensa, só as que tocam a gente)
+- **03/02/2027:** política de desenvolvedor 10.6.a (agência informa ao cliente gasto e taxas, se pedido): não nos afeta (a conta é da Ana Paula). **~fev/2027:** padrões da v27 ("outros dispositivos") valem em todas as versões da API (já no NUCLEO). **30/06/2027:** WhatsApp no Brasil cobrado em BRL. Fonte: https://adsuploader.com/blog/meta-ads-updates · https://admakeai.com/blog/meta-ads-updates-december-2026
+- TikTok: nada novo oficial achado de 18 a 23/12.
 
 ### 14 a 17/12/2026 · Meta: "eventos automáticos" podem ligar sozinhos em Pixel que já existe [imprensa; página oficial citada, não aberta]
 - Alguns Pixels recebem aviso de **30 dias**; sem recusa, a Meta passa a criar eventos padrão (inclusive compra) a partir do que o Pixel já manda. A compra automática vem **sem valor nem moeda**. A Meta diz que a deduplicação foi feita pra manter o evento próprio; ninguém provou que nunca conta dobrado.

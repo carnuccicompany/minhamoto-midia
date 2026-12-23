@@ -2,6 +2,18 @@
 
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
 
+## Rodada de 23/12/2026 (professor-chefe) · lições de 19 a 23/12
+### Correções e decisões dos donos
+- Nenhuma correção nova do Léo ou do Davi registrada de 19 a 23/12 (`decisoes.md` sem linha nova dos sócios desde 21/12). Seguem sem resposta: 053 (escala), token da UTMify, 064 ("7 dias grátis" no ar). Sem resposta não é OK: nada sobe.
+
+### Lições da equipe
+- **21/12 · A entrega quase parou e ninguém sabe por quê.** Pela Meta, Corretores gastaram ~83% menos que em 20/12 (0 compra) e o MinhaMoto ~97% menos; nenhum arquivo diz se foi pausa, saldo, cartão ou limite. **Regra:** queda de gasto ≥ 50% contra a média de 7 dias = "entrega parada"; antes de qualquer proposta, 4 perguntas sim/não ao Léo/Ana Paula (saldo/pagamento, limite de gasto da conta, reprovação/restrição, pausa) e a causa provada vai pro NOTAS no dia. Escala sem conta de saldo não sai. **Prova:** CEREBRO.md 22/12 (pontas soltas, item 1); `carnucci-dados/desempenho/diario/2026-12-21.md`; aula de 23/12.
+- **20 a 21/12 · AP-1 e AP-4 voltaram a gastar sem registro de quem religou (2ª vez; a 1ª foi o MinhaMoto em 15–17/12).** **Regra:** estado de campanha (ligou, pausou, recarregou, mudou verba) se escreve no dia, com quem e por quê; sem isso, autópsia e escala ficam no escuro. **Prova:** `decisoes.md` 21/12 ("sem registro de quem religou").
+- **21/12 · Acerto: leitura de venda sem o notebook escrita antes da viagem.** A tarefa da UTMify presa ao Chrome do notebook foi desligada (`device_absent`); o Escobar deixou pronta a leitura pela API (10/min, 10.000/dia, beta fechado) e o plano B de 1 print por dia. **Regra:** a fonte da verdade não pode depender de um computador ligado; toda leitura crítica tem caminho pela nuvem ou print. **Prova:** `itens/D-20261221-trafego-1.json` (aceita); `memoria/agentes/trafego.md` 22/12.
+- **21/12 · 3 conferências paradas de 82 a 93 h depois de "fecho hoje".** **Regra:** conferir no dia da entrega; parado depois de 24 h é cobrança. **Prova:** `memoria/agentes/trafego.md` 21/12 (ronda do Shelby).
+- **18 a 22/12 · O 4º portão ("7 dias grátis" fora do ar no dia da 1.0.9) venceu sem dono no Gerenciador.** Ninguém leu o texto dos 2 anúncios legados no ar. **Regra:** portão com data tem dono e hora, e o texto do anúncio no ar é lido antes da data (print ou pergunta sim/não ao Léo). **Prova:** resolução 064; CEREBRO.md 22/12.
+- **23/12 (treino) · Regra automática da Meta conta a compra da Meta.** Serve de freio e aviso; decisão de escala segue pela UTMify (correção de 02/12). **Prova:** aula de 23/12 §5.
+
 ## Rodada de 18/12/2026 (professor-chefe) · lições de 10 a 18/12
 
 ### Correções e decisões dos donos
