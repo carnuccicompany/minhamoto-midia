@@ -10,16 +10,29 @@
   "pronto_quando": "Em agencia/demandas/entregas/D-20261221-mkt-4.md: um veredito (libera, libera com ajuste ou veta) por gancho, com a palavra ou frase a mudar quando houver, citando arquivo e linha.",
   "prioridade": "P3",
   "prazo": "2026-12-28T18:00:00-03:00",
-  "status": "aberta",
+  "status": "aceita",
   "criada_em": "2026-12-21T23:30:00-03:00",
   "fio": "F-009",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-mkt-4.md",
+    "resumo": "J1 libera com condição (Abecip oficial, mercado-2); J2 libera; J3 libera com 1 ajuste ('custar uma comissão', 12 palavras) e a mesma condição. Nenhum faz oferta (CDC 30/35/37 não acionados); janela vence em 31/01; Planalto e página da Meta não abriram nesta rodada."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-21T23:30:00-03:00",
       "quem": "mkt",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-23T09:30:00-03:00",
+      "quem": "master",
+      "o_que": "parecer entregue (só texto); sem bloqueio, sem pergunta ao líder"
+    },
+    {
+      "quando": "2026-12-23T12:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita: 1 veredito por gancho (J1 libera c/ condição, J2 libera, J3 libera c/ ajuste 'custar uma comissão'), linhas citadas conferidas (DESIGN-CORRETORES l.64/73, corretores.md l.35, aula CDC l.24-27, FONTES l.46); ressalva Abecip só por imprensa (Itatiaia/Forbes/Istoé), oficial pendente na mercado-2, clara; Planalto e página da Meta não reabertos, declarado"
     }
   ]
 }

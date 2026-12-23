@@ -185,3 +185,10 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Criadas: D-20261221-trafego-1 (Turing, P1, 22/12 20h) e -2 (Shelby, P1, 22/12 12h, sim/não do token).
 - Devo: D-20261221-master-1 (22/12 12h); aceite de D-20261217-trafego-2, D-20261214-trafego-3, D-20261217-trafego-3 (entregues desde 17 e 18/12, passei das 24 h).
 - Perguntas pro Léo: token UTMify; 053 (AP-1 e LC8 +20%); anúncios do app com "7 dias grátis" (pausa se sim).
+
+## 2026-12-23 · Rodada de demandas
+- Entregue (aguarda aceite): D-20261223-professor-1. Criada: D-20261223-trafego-1 (Dados, P2, 26/12 12h).
+- Meta pessoal: o Léo responder 053 + saldo + R1–R3 notificar até 24/12; placar de 27/12 com "cobertura em dias".
+- Aposta: R2 (entrega parada às 14h) avisa antes de qualquer saldo/limite virar um dia perdido; hipótese minha, sem histórico.
+- Devo: nada vencido. Me devem: Dados (D-20261221-trafego-1, -3; D-20261223-professor-2); Léo (053, token).
+- Pergunta pro Léo: aprova 053 com conta de saldo e as 3 regras só em notificar (recomendo sim).

@@ -1,0 +1,27 @@
+{
+ "id": "D-20261223-trafego-1",
+ "de": "trafego",
+ "para": "dados",
+ "copia": [
+  "master",
+  "mkt"
+ ],
+ "titulo": "Linha 'saldo/limite cobre N dias' na notificação da manhã e coluna de cobertura no placar de 27/12",
+ "por_que": "A entrega parada de 21/12 passou 48 h sem causa; a conta de saldo da D-20261223-professor-1 só protege a viagem se aparecer todo dia com o gasto de ontem em % da média de 7 dias (aula de tráfego 23/12 §5.2).",
+ "pronto_quando": "Texto do aviso da manhã (modelo da seção 'O que entra na notificação da manhã' de agencia/demandas/entregas/D-20261223-professor-1.md) incluído no playbook de Dados junto do alerta da D-20261223-professor-2, e coluna 'cobertura em dias' no modelo do placar de 27/12 (D-20261221-trafego-3). Só %, dias e fonte; sem R$; se o saldo não for lido, escrever SEM DADO e por quê.",
+ "prioridade": "P2",
+ "prazo": "2026-12-26T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-23T11:00:00-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-23T11:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou (rodada de demandas 23/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-23T11:00:00-03:00"
+}

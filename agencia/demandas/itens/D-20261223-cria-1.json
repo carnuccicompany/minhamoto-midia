@@ -1,0 +1,25 @@
+{
+ "id": "D-20261223-cria-1",
+ "de": "cria",
+ "para": "dados",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Registrar na tabela de códigos a janela org-ig-reels na bio (7 dias) e como ler",
+ "por_que": "D-20261210-dados-3 v2 propõe trocar o link da bio pra org-ig-reels por 7 dias; a regra de dados-1 é 1 código por lugar. Sem a linha escrita, a leitura do CTA dos Reels fica ambígua (meta: assinante pago novo pelo orgânico).",
+ "pronto_quando": "Linha nova em agencia/demandas/entregas/D-20261210-dados-1.md: 'bio = org-ig-reels de [início] a [fim]; volta a org-ig-bio no dia 8', mais 1 parágrafo de como ler (teto Reels+perfil). Só texto; só vale se o Léo disser sim.",
+ "prioridade": "P3",
+ "prazo": "2026-12-30T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-23T11:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-23T11:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (rodada 23/12)"
+  }
+ ]
+}

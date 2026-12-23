@@ -69,3 +69,9 @@
 - Se o Léo disser sim em lojas-1: o Ted publica em 22/12; a 3 (c) precisa do texto de retirada de D-20261211-produto-1.md l.11.
 - Se sim em cria-2: pedir ao Disney os 5 re-renders B guardados (sem subir) e ao Davi 1 print da janela por botão e loja (iOS TestFlight, Android teste interno) para liberar o A.
 - 23/12 e 24/12: `merito/resumo-pct.json` com `gravado_em` do dia; sem isso a tarefa do Arquivista não foi editada (D-20261210-master-2).
+
+## 23/12 · pendências
+- Cardone confere D-20261221-mkt-4 (24 h); Cria/Stark confere o adendo da D-20261221-cria-2 e renderiza o cartão B (nada sobe).
+- Acompanhar D-20261221-mercado-2 (Abecip oficial): se não confirmar o vale de janeiro, J1 e J3 caem.
+- Lembrar o QG: a cria-2 não vai mais na notificação (resolvida em 22/12); corrigir o quadro.
+- Janela: criativos de janeiro dos Corretores saem do ar até 31/01.

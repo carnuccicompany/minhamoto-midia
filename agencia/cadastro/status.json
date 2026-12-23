@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 08:47",
+ "atualizado": "23/12/2026 10:47",
  "pct": 97.5,
  "categorias": [
   {
@@ -170,7 +170,7 @@
      "id": "utmify",
      "titulo": "UTMify (leitura do painel)",
      "status": "feito",
-     "nota": "25/11: painel lido e gravado no carnucci-dados (dados/utmify/). Leitura diária automática ainda precisa da tarefa presa ao computador do Léo.",
+     "nota": "25/11: painel lido e gravado no carnucci-dados (dados/utmify/). Leitura diária automática ainda precisa da tarefa presa ao computador do Léo. 22/12: essa tarefa está suspensa (device_absent) desde 21/12 com o notebook desligado; sem ela, token da API (053) ou 1 print por dia.",
      "valor": 1.0
     },
     {
@@ -475,6 +475,10 @@
   },
   {
    "data": "22/12/2026",
+   "pct": 97.5
+  },
+  {
+   "data": "23/12/2026",
    "pct": 97.5
   }
  ]

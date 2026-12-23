@@ -11,10 +11,13 @@
   "pronto_quando": "Até 24/12 12h, em agencia/demandas/entregas/D-20261221-dados-2.md: pergunta sim/não pro Davi com 2 linhas pré-preenchidas: iOS (build mxsexwod, liberado em 18/12?) e Android (build mxsfcfnb, liberado em 18/12 no Play Console, em produção e não só em teste?), pedindo a data e a hora de cada um. Quando o Davi responder, o Stark grava a resposta no histórico e eu fixo o corte de coorte por loja. Só leitura, nada muda no app.",
   "prioridade": "P2",
   "prazo": "2026-12-24T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-21T09:30:00-03:00",
   "fio": "F-010",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-dados-2.md",
+    "resumo": "Pergunta sim/nao pronta, 2 linhas pre-preenchidas (iOS mxsexwod 18/12, Android mxsfcfnb 18/12 producao) com caminho no App Store Connect e Play Console; o ja provado nao virou pergunta."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -26,7 +29,14 @@
       "quando": "2026-12-21T23:00:00-03:00",
       "quem": "produto",
       "o_que": "aceitou (Stark, r2): preparo a pergunta sim/nao ao Davi (iOS mxsexwod, Android mxsfcfnb, dia e hora em producao) ate 24/12 12h"
+    },
+    {
+      "quando": "2026-12-23T11:00:00-03:00",
+      "quem": "produto",
+      "o_que": "bloqueada pelo lider (Stark): pergunta pronta ao Davi; entrega escrita. Quando ele responder, gravo aqui e aviso o Turing."
     }
   ],
-  "atualizada_em": "2026-12-21T23:00:00-03:00"
+  "atualizada_em": "2026-12-23T11:00:00-03:00",
+  "bloqueio": "lider",
+  "pergunta_lider": "Davi: a 1.0.9 foi liberada no iPhone (build mxsexwod) em 18/12 por volta de 17h e no Android (build mxsfcfnb) em PRODUCAO (nao so teste interno) em 18/12 por volta de 08h? Sim/nao; se nao, diga data e hora de cada uma. Recomendo responder em texto, sem print."
 }

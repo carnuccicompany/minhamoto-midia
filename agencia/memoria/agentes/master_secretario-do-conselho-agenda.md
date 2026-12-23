@@ -9,3 +9,7 @@
 ## 22/12 · pendências
 - Gravar o detalhe de segurança das contas no carnucci-dados quando o privado abrir (Arquivista; D-20261221-master-4, entregue sem o privado). Não repetir o detalhe em arquivo público.
 - Segurança das contas: aguardar sim/não do Léo e do Davi antes de 23/12 (D-20261221-professor-1, bloqueada no líder).
+
+## 23/12 · pendências
+- 27/12: avisar o Léo da Kavoo (~03/01/2027, inferida) e do Workspace (30/12).
+- Conferir se a UTMify de ~23/12 gerou recibo (busca no Gmail em 24/12).

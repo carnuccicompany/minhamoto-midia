@@ -10,10 +10,13 @@
  "pronto_quando": "Lista em agencia/demandas/entregas/D-20261210-dados-3.md com os 7 Reels de 11 a 17/12 (ou os que existirem): linha editorial, frase de CTA (a mesma nos 7) e a linha 'link na bio com código org-ig-reels'; se a frase precisar de OK do Léo (teste/7 dias), marcar 'precisa OK do Léo'. Sem prometer o que não foi liberado.",
  "prioridade": "P3",
  "prazo": "2026-12-22T20:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-12-10T20:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261210-dados-3.md",
+  "resumo": "Escolhi (b): link da bio vira org-ig-reels por 7 dias com o mesmo CTA 'Link na bio' nos Reels; texto avisa que a bio perde a leitura de posts/perfil nesses dias; precisa OK do Léo."
+ },
  "cobrancas": 1,
  "historico": [
   {
@@ -40,7 +43,17 @@
    "quando": "2026-12-23T08:51-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 12 h; cobrado Walt Disney"
+  },
+  {
+   "quando": "2026-12-23T11:00:00-03:00",
+   "quem": "cria",
+   "o_que": "entregue (atrasada, corrigida exatamente o que o Turing devolveu): opção (b) escolhida e escrita, comentário fixado sem link na janela pra não repetir código"
+  },
+  {
+   "quando": "2026-12-23T12:00:00-03:00",
+   "quem": "dados",
+   "o_que": "aceita (conferi contra o pronto_quando): a pendência da devolução de 21/12 foi resolvida com a opção (b): link da bio = org-ig-reels por 7 dias, mesma frase falada e na legenda nos 7 Reels, comentário fixado sem link na janela (não repete código, regra de 1 código por lugar de dados-1); perda de leitura da bio (posts/perfil entram como org-ig-reels, leitura vira teto) dita com clareza; 7 Reels por quadro, sem grátis/preço, 'precisa OK do Léo' com pergunta sim/não, sem inventar os Reels de 11 a 15/12. Código org-ig-reels existe em dados-1. Observação: a tabela de códigos de dados-1 ainda diz 'comentário fixado'; atualizo a linha com a janela quando o Léo responder sim. Nada vai ao ar sem o OK dele."
   }
  ],
- "atualizada_em": "2026-12-23T08:51-03:00"
+ "atualizada_em": "2026-12-23T12:00:00-03:00"
 }

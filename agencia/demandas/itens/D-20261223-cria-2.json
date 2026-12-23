@@ -1,0 +1,25 @@
+{
+ "id": "D-20261223-cria-2",
+ "de": "cria",
+ "para": "mercado",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Conferir a tabela de IPVA 2027 SP na Sefaz-SP ou no DOE (final 1=11/01 a final 0=22/01, 3% em janeiro)",
+ "por_que": "Li o Decreto 70.960 só em cópia de site jurídico (a Sefaz-SP não abriu pra mim). Os 3 carrosséis saem em 30/12, 04/01 e 07/01; data errada em IPVA custa confiança. Liga ao teste de 7 dias de janeiro.",
+ "pronto_quando": "Linha em agencia/demandas/entregas/D-20261221-mercado-3.md ou arquivo novo: 'tabela conferida em [link oficial], igual/diferente', com a página da Sefaz ou o DOE de 09/11/2026.",
+ "prioridade": "P2",
+ "prazo": "2026-12-28T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-23T11:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-23T11:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (rodada 23/12)"
+  }
+ ]
+}

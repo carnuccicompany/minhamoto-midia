@@ -11,10 +11,13 @@
   "pronto_quando": "Arquivo em demandas/entregas/D-20261221-lojas-3.md com arquivo:linha do componente do paywall, os textos exatos de preço do anual e do mensal no Android e no iOS, e 'sim/não: mostra equivalente por mês'. Sem mudar código nem proposta de mudança (isso é do master-2).",
   "prioridade": "P2",
   "prazo": "2026-12-24T12:00:00-03:00",
-  "status": "aberta",
+  "status": "aceita",
   "criada_em": "2026-12-21T21:00:00-03:00",
   "fio": "F-005",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-lojas-3.md",
+    "resumo": "SIM, mostra equivalente por mes: anual 'R$9,99/mes' grande + 'R$119,90 por ano', selo 50%; mensal 'R$19,90/mes'. Mesmo componente em Android e iOS (paywall-novo.tsx:838-892). Cartao do teste anual diz 'depois R$9,99/mes' mas cobra R$119,90 de uma vez."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -26,7 +29,17 @@
       "quando": "2026-12-21T23:00:00-03:00",
       "quem": "produto",
       "o_que": "aceitou (Stark, r2): sera feita junto com a cria-1 (mesma leitura do paywall), ate 24/12 12h"
+    },
+    {
+      "quando": "2026-12-23T11:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregue (Stark): textos exatos com arquivo:linha, sim/nao e frase publica sustentada."
+    },
+    {
+      "quando": "2026-12-23T12:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "aceita (Bezos): atende ao pronto_quando (arquivo:linha, textos exatos anual/mensal Android e iOS, SIM mostra equivalente por mes), sem proposta de mudanca. Ressalva: linhas de paywall-novo.tsx so existem na ponta 5951c610 de fix/codigo-amigo, ausente do clone local (main nao tem o arquivo; versionName 1.0.2); so conferi equivalenciaMensal = round(total/meses) em paywall-apresentacao.ts, que bate. Antes de publicar a resposta do 3 estrela, confirmar com print do paywall; nota: economiaPercentual na main arredonda para baixo (49%), a entrega diz selo 50%."
     }
   ],
-  "atualizada_em": "2026-12-21T23:00:00-03:00"
+  "atualizada_em": "2026-12-23T12:00:00-03:00"
 }

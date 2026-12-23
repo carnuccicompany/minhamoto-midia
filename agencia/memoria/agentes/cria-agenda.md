@@ -147,3 +147,7 @@
 - Aguardando: Léo (3 sim/não da r1, viaja 23/12; resolução 061), Stark (cria-1), Shelby (cria-2), Turing (cria-3, K<n> D-20261214-cria-1).
 - Se o Léo disser não ao texto do cartão: vale só pausar os 5 (opção B de D-20261217-cria-4) e registro o motivo como regra.
 - Ambição: Diretor da Semana; prova = 3 demandas minhas respondidas com arquivo:linha até 24/12 e zero erro de status de peça (FAMILIAS.md antes de falar).
+
+## 2026-12-23
+- Esperar: OK do Léo (bio org-ig-reels por 7 dias, dados-3) e (produzir carrosséis IPVA SP 30/12, 04/01, 07/01, mercado-3); Turing (D-20261223-cria-1); Mercado (D-20261223-cria-2, tabela na Sefaz/DOE até 28/12).
+- Próximo: se o Léo disser sim, produzir pauta 2 (30/12) primeiro, uma peça por vez; pauta 4 (09/01) só com gancho B salvo confirmação do Davi da build.

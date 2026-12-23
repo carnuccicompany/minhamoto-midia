@@ -251,3 +251,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - **Conquista que estou perseguindo:** extra que vira número (+30) e Ata perfeita; manter o broche Imaculado.
 - **Item que quero:** Moët & Chandon (C$ 25) pra brindar; saldo já cobre.
 - **Regra que eu sigo:** só vale o que tem prova.
+
+## 2026-12-23 09:30
+- fiz: D-20261222-master_auditor-de-entregas-2 entregue (datas de cobrança por serviço, Gmail só leitura). Workspace vence 30/12 (2 suspensões antes); UTMify ~23/12 sem recibo de novembro achado; Kavoo paga em 03/12, próxima não achada; Codemagic/ElevenLabs/Claude não achei.
+- aprendi: recibos da UTMify vêm do Asaas; recibo da Anthropic o conector oculta (e-mails automáticos), então "não achei" ali não prova nada.
+- pendente: Léo conferir UTMify de ~23/11 e cartão do Workspace antes de 30/12; aviso da Kavoo em 27/12.

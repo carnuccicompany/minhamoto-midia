@@ -326,3 +326,11 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 
 ## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
 - Shelby (21/12): autorizei os re-renders internos dos 5 estilos sem "7 dias" assim que o Stark entregar o texto literal da folha (cria-1); nada sobe. Meu parecer de promessa (cria-2) vem depois dessa entrega. Atenção: o cartão tem que repetir o plano que a folha abre (anual) e os 3 dias; preço do mensal num cartão que leva a uma folha de anual não bate. D-20261211-cria-2 (parecer meu) parada há 96 h: D-20261221-master-9 (P3, 22/12 12h).
+
+## 2026-12-23 · Rodada de demandas
+- fiz: master-9 (conferi o parecer do Shelby: aceito, nada mudou em preço/garantia desde 17/12); dados-3 corrigida pela opção (b), bio = org-ig-reels por 7 dias, comentário fixado sem link; mercado-3 com as 4 pautas (2, 1, 3 saem 30/12, 04/01, 07/01; a 4 em 09/01) e pauta 1 reescrita com a tabela do Decreto 70.960. Criei D-20261223-cria-1 (Turing) e -2 (Mercado).
+- aprendi: (1) devolução vale pelo que o devolvedor apontou, não reler o resto: li o motivo e fui direto ao código do link; (2) página da Sefaz-SP negada nesta sessão; li o decreto em cópia de site jurídico e disse isso na entrega; (3) 2 prazos meus venceram por falta de rodada: conferir entrega de colega em 24 h.
+- pendente: OK do Léo (bio org-ig-reels 7 dias; produzir 3 carrosséis IPVA); conferência da tabela pelo Mercado.
+
+## Minha ambição (23/12/2026)
+- Próximo degrau: subir o aceite acima de 70% com 3 entregas sem devolução; conquista: Criativo campeão (depende do religar e do K<n>); item: Dom Pérignon; lendário: Panigale V4 S.

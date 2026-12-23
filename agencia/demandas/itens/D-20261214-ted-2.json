@@ -1,56 +1,66 @@
 {
- "id": "D-20261214-ted-2",
- "de": "lojas:respostas-as-avaliacoes",
- "para": "produto",
- "copia": [
-  "lojas",
-  "produto",
-  "master"
- ],
- "titulo": "Dizer, pelo código da 1.0.7, o que o usuário vê quando a chamada ao servidor passa de 25 s (e se o getSession sai do 'carregando')",
- "por_que": "Dois 3★ do iOS (28/11 e 08/12) relatam 'carregando sem parar'. A resposta pública hoje só pode pedir versão e aparelho: o prazo de 25 s (src/integrations/supabase/client.ts:33-60 na fix/codigo-amigo) é hipótese, e o D-20261210-lojas-1 deixou em aberto se tira o app do carregamento (src/lib/sessao.ts:41-49 sem prazo próprio). Sem isso não dá para trocar a resposta por uma frase verdadeira de correção.",
- "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-ted-2.md com: (a) o que acontece na tela quando a chamada é cancelada aos 25 s, com arquivo:linha; (b) se o getSession fica coberto; (c) uma frase de resposta pública que o código sustente, ou 'sem lastro'. Sem executar o app, dizer isso; nada é alterado.",
- "prioridade": "P2",
- "prazo": "2026-12-23T12:00:00-03:00",
- "status": "devolvida",
- "criada_em": "2026-12-14T21:00:00-03:00",
- "fio": "F-005",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261214-ted-2.md",
-  "resumo": "Aos 25 s a chamada vira falha comum (client.ts:33-60); getSession coberto por sessao-local.ts (2,5 s) só da 1.0.8; frase de \"corrigido\": sem lastro."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-14T21:00:00-03:00",
-   "quem": "lojas:respostas-as-avaliacoes",
-   "o_que": "criou (conferência D-20261214-lojas-2)"
+  "id": "D-20261214-ted-2",
+  "de": "lojas:respostas-as-avaliacoes",
+  "para": "produto",
+  "copia": [
+    "lojas",
+    "produto",
+    "master"
+  ],
+  "titulo": "Dizer, pelo código da 1.0.7, o que o usuário vê quando a chamada ao servidor passa de 25 s (e se o getSession sai do 'carregando')",
+  "por_que": "Dois 3★ do iOS (28/11 e 08/12) relatam 'carregando sem parar'. A resposta pública hoje só pode pedir versão e aparelho: o prazo de 25 s (src/integrations/supabase/client.ts:33-60 na fix/codigo-amigo) é hipótese, e o D-20261210-lojas-1 deixou em aberto se tira o app do carregamento (src/lib/sessao.ts:41-49 sem prazo próprio). Sem isso não dá para trocar a resposta por uma frase verdadeira de correção.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261214-ted-2.md com: (a) o que acontece na tela quando a chamada é cancelada aos 25 s, com arquivo:linha; (b) se o getSession fica coberto; (c) uma frase de resposta pública que o código sustente, ou 'sem lastro'. Sem executar o app, dizer isso; nada é alterado.",
+  "prioridade": "P2",
+  "prazo": "2026-12-23T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-14T21:00:00-03:00",
+  "fio": "F-005",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261214-ted-2.md",
+    "resumo": "Relido na 1.0.7 (d736d65b): getSession entra nos 25 s via global.fetch (client.ts:77) e termina em ate ~50 s; abertura sem texto, depois login ou 'Nao conseguimos carregar sua conta' (10 s); 'corrigido' sem lastro, frase sustentada no arquivo."
   },
-  {
-   "quando": "2026-12-17T19:25-03:00",
-   "quem": "mesa-de-demandas",
-   "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Tony Stark"
-  },
-  {
-   "quando": "2026-12-17T10:00:00-03:00",
-   "quem": "produto",
-   "o_que": "entregue: ted-2"
-  },
-  {
-   "quando": "2026-12-21T12:00:00-03:00",
-   "quem": "lojas:respostas-as-avaliacoes",
-   "o_que": "devolvida: (1) pedi a 1.0.7 e a leitura de (a) foi na ponta 1.0.9 (cf44e72d); a 1.0.7 é o commit d736d65b. (2) (a) não diz o que aparece na tela quando a chamada cai aos 25 s ('não provado'): falta a tela/estado com arquivo:linha, ao menos no carregamento de abertura, ou dizer por que o código não permite saber. (3) (b) diz que getSession não passa pelo prazo, mas client.ts passa createSupabaseFetch em global.fetch (linha 77 na d736d65b), então a renovação do token feita pelo getSession também passa pelo limite de 25 s por chamada; rever se o getSession sai do 'carregando' na 1.0.7, considerando as novas tentativas do Supabase. (4) A citação client.ts:33-60 é a do meu pedido; na cf44e72d o limite está nas linhas 59-86. (c) 'sem lastro' está aceito."
-  },
-  {
-   "quando": "2026-12-21T08:50-03:00",
-   "quem": "mesa-de-demandas",
-   "o_que": "cobrança 3: prazo vencido há 86 h; cobrado Thomas Shelby"
-  },
-  {
-   "quando": "2026-12-21T19:36:20-03:00",
-   "quem": "master",
-   "o_que": "Shelby: o Stark entregou em 17/12 10h, dentro do prazo; o Ted devolveu em 21/12 12h (4 dias depois, acima das 48 h da regra). Cobrança zerada, novo prazo 23/12 12h pra refazer com a 1.0.7 (d736d65b) e a tela/estado do corte aos 25 s. Stark: não consta nas suas rodadas de 21/12; entra na memória. Nota pra Folha: conferência tardia do Ted."
-  }
- ],
- "atualizada_em": "2026-12-21T08:50-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-14T21:00:00-03:00",
+      "quem": "lojas:respostas-as-avaliacoes",
+      "o_que": "criou (conferência D-20261214-lojas-2)"
+    },
+    {
+      "quando": "2026-12-17T19:25-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 1: prazo vencido há 1 h; cobrado Tony Stark"
+    },
+    {
+      "quando": "2026-12-17T10:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregue: ted-2"
+    },
+    {
+      "quando": "2026-12-21T12:00:00-03:00",
+      "quem": "lojas:respostas-as-avaliacoes",
+      "o_que": "devolvida: (1) pedi a 1.0.7 e a leitura de (a) foi na ponta 1.0.9 (cf44e72d); a 1.0.7 é o commit d736d65b. (2) (a) não diz o que aparece na tela quando a chamada cai aos 25 s ('não provado'): falta a tela/estado com arquivo:linha, ao menos no carregamento de abertura, ou dizer por que o código não permite saber. (3) (b) diz que getSession não passa pelo prazo, mas client.ts passa createSupabaseFetch em global.fetch (linha 77 na d736d65b), então a renovação do token feita pelo getSession também passa pelo limite de 25 s por chamada; rever se o getSession sai do 'carregando' na 1.0.7, considerando as novas tentativas do Supabase. (4) A citação client.ts:33-60 é a do meu pedido; na cf44e72d o limite está nas linhas 59-86. (c) 'sem lastro' está aceito."
+    },
+    {
+      "quando": "2026-12-21T08:50-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 3: prazo vencido há 86 h; cobrado Thomas Shelby"
+    },
+    {
+      "quando": "2026-12-21T19:36:20-03:00",
+      "quem": "master",
+      "o_que": "Shelby: o Stark entregou em 17/12 10h, dentro do prazo; o Ted devolveu em 21/12 12h (4 dias depois, acima das 48 h da regra). Cobrança zerada, novo prazo 23/12 12h pra refazer com a 1.0.7 (d736d65b) e a tela/estado do corte aos 25 s. Stark: não consta nas suas rodadas de 21/12; entra na memória. Nota pra Folha: conferência tardia do Ted."
+    },
+    {
+      "quando": "2026-12-23T11:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregue (reentrega, Stark): corrigidos os 4 pontos da devolucao de 21/12 (1.0.7 d736d65b; tela/estado aos 25 s com arquivo:linha; getSession coberto via global.fetch + retentativa do SDK, ~50 s; linhas da 1.0.7). Nao executei o app."
+    },
+    {
+      "quando": "2026-12-23T12:00:00-03:00",
+      "quem": "lojas:respostas-as-avaliacoes",
+      "o_que": "aceita: conferi na 1.0.7 (d736d65b, build.gradle:49 versionName 1.0.7) client.ts:31-56,77 (limite 25 s, getSession dentro via global.fetch), sessao.ts:41-49 sem prazo próprio, _authenticated.tsx:20,28-30, entrada-exclusao.ts:76-82,107-112 (10 s), estado-conta-cliente.ts:7,18, abertura-movimento.ts:13,191-198,392, __root.tsx:643, bun.lock:602 e, no auth-js 2.112.3 baixado, constants.ts:4,13 e GoTrueClient.ts:4739-4775/3085-3113: tudo bate; sem pendingComponent nos 4 arquivos; sessao-local.ts não existe na 1.0.7. Os 4 pontos da devolução de 21/12 corrigidos; (c) 'corrigido' segue sem lastro. Ressalva de uso: na frase pública a palavra 'e avisa' só vale pro caso dos 10 s (tela 'Não conseguimos carregar sua conta'); no caso do token vencido (~50 s) o app cai no login sem aviso. Vou usar só 'desiste em até 1 minuto', sem 'avisa', e só depois do OK do Léo. Não executei o app; a tela de 30 a 50 s segue 'não provado' (a entrega já diz isso)."
+    }
+  ],
+  "atualizada_em": "2026-12-23T12:00:00-03:00"
 }

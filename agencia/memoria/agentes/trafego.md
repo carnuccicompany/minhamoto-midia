@@ -378,3 +378,14 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - fiz: entreguei D-20261221-master-1 (escala +20% LC8 e AP-1, máx. 2 degraus até 27/12, 3 portões, leitura por API UTMify ou print, modelo do placar de 27/12), D-20261221-mkt-2 e D-20261221-master-6 (aceitei D-20261214-trafego-3, D-20261217-trafego-2 e -3, com ressalva de versão velha). Criei D-20261221-trafego-3 (Turing, placar de 27/12).
 - aprendi: doc da UTMify aberta hoje confirma API (10/min, 10.000/dia, beta fechado, centavos). Texto do cartão dos 2 anúncios no ar segue SEM DADO.
 - pendente: sim/não do Léo (053, token, compra de teste, 064); número de 27/12.
+
+## 2026-12-23 · Rodada de demandas
+- fiz: entreguei D-20261223-professor-1 (itens 2 e 3; item 1 dispensado pelo Shelby): conta de saldo da semana da 053 em fórmula (1,138 × T × (7 + 2,84 s), curva dia a dia, dia em que acaba, alerta "cobre < 2 dias") e R1/R2/R3 só em "notificar", com os limites (compra da Meta ≠ UTMify; R3 nunca autoriza subir). Criei D-20261223-trafego-1 (Dados: linha de saldo na notificação da manhã). Só 1 demanda, de propósito.
+- aprendi: limite de gasto da conta posto abaixo do saldo da semana vira a trava nº 3 sozinho (21/12 por mão própria); regra R2 precisa do valor refeito a cada degrau (limiar velho). Fonte oficial da Meta de regras não abriu: tudo [pista].
+- erro a evitar: não afirmei que a conta é pré-paga nem a causa de 21/12 (só pista, ALERTAS privado).
+- pendente: sim/não do Léo (053 + saldo + R1–R3 notificar); saldo, T e s reais (privado, 12ª rodada sem acesso); k real da fatura; placar de 27/12; 08/01/2027 fatura de janeiro.
+
+## Minha ambição (atualizada em 23/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e subir o aceite (50%).
+- **Conquista da semana:** "Previu o gargalo": o saldo da escala escrito antes do degrau 1, na viagem do Léo.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

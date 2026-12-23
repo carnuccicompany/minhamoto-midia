@@ -147,3 +147,8 @@
 - Iniciativa: "Qual plano abre" (P-006 B, 50/50 anual × mensal no Android, 1.0.10). Métrica: pagantes por 100 que veem o paywall, ~500 por lado. Volta atrás: desligar o sorteio. Mato se empatar em 2 semanas.
 - Criadas: D-20261221-produto-1 (dados), -2 (lojas), -3 (mercado). Devo master-2: item 1 até 22/12 (usar P-006 B), item 2 até 27/12.
 - Cobrar: dados (produto-2 de 17/12, dados-1 de 18/12), trafego (produto-1 de 18/12, 24/12).
+
+## Rodada 23/12
+- Entregues: D-20261214-ted-2 (reentrega, 1.0.7), D-20261221-lojas-3. Parcial: D-20261221-master-2 (item 1). Bloqueada pro líder: D-20261221-dados-2 (pergunta ao Davi). Criada: D-20261223-produto-1 (Turing, 27/12 12h).
+- Acompanhar: Ted conferir ted-2 até 24/12 12h; 26/12 coorte de 3 dias fecha: item 2 da master-2 até 27/12 (se sem privado, bloquear com quem libera); resposta do Davi à dados-2 (gravar no histórico e avisar Turing); 067 e P-006 B.
+- Regra pra mim: ler a versão exata pedida; seguir o caminho do SDK até a rede antes de dizer "não passa pelo prazo".

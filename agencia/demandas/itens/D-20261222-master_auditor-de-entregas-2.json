@@ -11,10 +11,13 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com uma linha por serviço: dia da próxima cobrança, se há aviso de recusa, e o e-mail só como 'achado em dd/mm' (nunca endereço, valor, número de cartão, código ou link). O que não achar, escrever 'não achei'. Sem responder, apagar nem marcar nada.",
  "prioridade": "P1",
  "prazo": "2026-12-22T23:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-22T09:20:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261222-master_auditor-de-entregas-2.md",
+  "resumo": "Gmail lido: Workspace vence 30/12 (já suspendeu 2x); UTMify ~23/12 sem recibo de novembro achado (conferir no painel); Kavoo paga em 03/12, próxima não achada (~03/01 inferido); Codemagic, ElevenLabs e Claude: não achei."
+ },
  "cobrancas": 1,
  "historico": [
   {
@@ -26,7 +29,12 @@
    "quando": "2026-12-23T08:51-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 9 h; cobrado Moneypenny"
+  },
+  {
+   "quando": "2026-12-23T09:30-03:00",
+   "quem": "master:secretario-do-conselho",
+   "o_que": "entregue: tabela por serviço a partir do Gmail (só leitura)"
   }
  ],
- "atualizada_em": "2026-12-23T08:51-03:00"
+ "atualizada_em": "2026-12-23T09:30-03:00"
 }
