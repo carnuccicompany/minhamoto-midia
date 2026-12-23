@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-22T08:39:00-03:00",
+ "rodada": "2026-12-22T21:39:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha nas tarefas MM listadas (3 páginas): todas SUCCEEDED; Vigia PENDING = esta rodada. Nada re-disparado por falha.",
+  "resumo": "sem falha nas tarefas MM (4 páginas): todas SUCCEEDED; Vigia PENDING = esta rodada. Nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,12 +17,13 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas disparada 1x (P1 abertas + master-2 atrasada 2d+; Mesa ainda não tinha rodado em 22/12)",
+  "Mesa de Demandas NÃO disparada: já rodou hoje 22/12 08h40",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada pelo Léo em 11/12; já avisado)",
-  "trocar.yml: duplicatas no Instagram antigo (U021, DV15), correção espera OK do Léo (PENDENCIAS; não urgente)"
+  "trocar.yml: duplicatas no Instagram antigo (U021, DV15), correção espera OK do Léo (PENDENCIAS; não urgente)",
+  "D-20261222-master_auditor-de-entregas-1 (P1): 3 tarefas do Chrome do Léo suspensas por device_absent; vai no Bilhete de 23/12, sem notificação extra"
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-22",
@@ -30,18 +31,24 @@
   "ultimo_arquivo": "dados/insights-2026-12-22.json",
   "coletado_em_brt": "2026-12-22T06:35-03:00",
   "erros": [],
-  "linha": "insights-2026-12-22.json coletado 06:35 BRT · erros vazio"
+  "linha": "insights-2026-12-22.json presente · sem erro"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [
-   "D-20261210-master-2 (atrasada 2d+, depende do QG)",
-   "9 novas P1 de 21/12 (prazo 22/12 a 27/12)"
+   "D-20261222-master_auditor-de-entregas-1",
+   "D-20261222-master_auditor-de-entregas-2",
+   "D-20261221-master-2"
   ],
-  "atrasadas_2d+": [
-   "D-20261210-master-2"
-  ],
-  "mesa": "disparada 22/12 08h39 pelo Vigia; rodou 21/12 08h40 e 19h23"
+  "atrasadas_2d+": [],
+  "quadro": {
+   "abertas": 20,
+   "atrasadas": 0,
+   "entregues": 15,
+   "aceitas": 219,
+   "bloqueadas_lider": 55
+  },
+  "mesa": "rodou 22/12 08h40; não disparada às 21h39"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
