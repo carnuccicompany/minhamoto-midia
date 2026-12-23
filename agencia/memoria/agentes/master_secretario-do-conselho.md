@@ -25,6 +25,11 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - parecer (Thomas Shelby): Fez a vigia do Gmail. Só isso. Quero a lista de cobranças com prazo num arquivo, não na cabeça. Recomenda: manter.
 - pra subir: manter a lista de cobranças abertas com prazo em arquivo e trazer um extra com prova.
 
+## 2026-12-23 07:55
+- fiz: resumo da caixa de 23/12; 10 conversas em 24h. Nenhum assunto novo; atualizei 3 itens (verificação do Google Play vence amanhã, 24/12, e o Léo viaja hoje; WhatsApp falhou de novo em 22/12; a fila da troca terminou em 22/12 sem nova repetição). Nada enviado pelo Léo, nenhum item baixado. Nenhum rascunho. Correspondência atualizada no repositório privado. Nenhum extra.
+- aprendi: os avisos do TikTok de 23/12 (OAuth com rotação do refresh token até 31/01/2027 e mudanças da GMV Max) não nos afetam: o robô de relatório usa token de longa duração da Marketing API e não usa GMV Max (conferido no script do privado).
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); 6 cópias pra arquivar no Instagram; verificação do Google Play até 24/12.
+
 ## Minha ambição (atualizada em 20/11/2026; reescrevo toda segunda)
 - **Próximo degrau:** Analista (100 XP). Estou com 5 XP; faltam 95.
 - **Conquista que estou perseguindo:** **Ata perfeita**: 10 atas seguidas sem nenhuma correção.
