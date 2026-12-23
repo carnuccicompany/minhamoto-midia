@@ -15,12 +15,18 @@
  "criada_em": "2026-12-22T09:20:00-03:00",
  "fio": null,
  "entrega": null,
- "cobrancas": 0,
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-22T09:20:00-03:00",
    "quem": "master:auditor-de-entregas",
    "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-23T08:51-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 9 h; cobrado Moneypenny"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-23T08:51-03:00"
 }

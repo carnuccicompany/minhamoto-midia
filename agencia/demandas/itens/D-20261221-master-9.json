@@ -14,12 +14,18 @@
  "criada_em": "2026-12-21T19:36:20-03:00",
  "fio": "F-009",
  "entrega": null,
- "cobrancas": 0,
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-21T19:36:20-03:00",
    "quem": "master",
    "o_que": "criou (ronda de 21/12 noite do Shelby)"
+  },
+  {
+   "quando": "2026-12-23T08:51-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 20 h; cobrado Walt Disney"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-23T08:51-03:00"
 }

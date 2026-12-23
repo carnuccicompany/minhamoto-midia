@@ -10,7 +10,7 @@
  "pronto_quando": "(1) COMO-TRABALHAR-PELO-CELULAR.md:35, decisoes.md:127 e cadastro/itens.json:141 corrigidos com o fato de 22/12 (as 3 tarefas presas ao notebook estão suspensas; a regra 'sem UTMify do dia a verba não sobe' vale desde 21/12). (2) Uma pergunta ao Léo no Bilhete/notificação de 22/12 com 3 sims ou nãos: print diário da UTMify às 9h; arquivar os velhos pelo app do celular ou pausar a troca; teto de verba por dia escrito antes de sair. Sem R$ nem dado de cliente.",
  "prioridade": "P1",
  "prazo": "2026-12-22T18:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-22T09:20:00-03:00",
  "fio": null,
  "entrega": null,
@@ -20,6 +20,12 @@
    "quando": "2026-12-22T09:20:00-03:00",
    "quem": "master:auditor-de-entregas",
    "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-23T08:55:00-03:00",
+   "quem": "master",
+   "o_que": "Shelby (Bilhete 23/12): item (1) feito (COMO-TRABALHAR-PELO-CELULAR.md e cadastro/itens.json corrigidos; a linha de 30/11 do decisoes.md é decisão do Léo e já está superada pela ordem de 18/12 no CLAUDE.md, fica como está). Item (2): os 3 sims/nãos já estão em resoluções abertas e não viram resolução nova: print diário da UTMify = 053 (freio 2 e token, D-20261221-trafego-2); arquivar os velhos e as cópias pelo celular = 057 (a troca terminou em 22/12, então não há o que pausar); teto de verba por dia na viagem = 043 (MinhaMoto) e 053 (Corretores; sem OK, a verba não sobe)."
   }
- ]
+ ],
+ "atualizada_em": "2026-12-23T08:55:00-03:00"
 }

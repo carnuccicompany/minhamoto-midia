@@ -32,7 +32,7 @@
 - Não tem o Chrome do Léo com as contas logadas. Nada de Instagram, ElevenLabs pelo site ou Gerenciador de Anúncios por lá.
 - Arquivos do notebook (`_tmp`, Documentos, 6/7 FIGURES) **não existem** na nuvem. Também não existe a memória local do Claude: o que importa tem que estar neste repositório.
 - Os vídeos voltam por commit num ramo. Mandar o link do GitHub pro Léo abrir no celular.
-- Tarefa agendada (rotina) também roda na nuvem com o notebook desligado, com essas mesmas regras.
+- Tarefa agendada (rotina) da nuvem roda com o notebook desligado, com essas mesmas regras. **Exceção (fato de 22/12, D-20261221-master-12):** as 3 tarefas presas ao Chrome do notebook (Leitura da UTMify, Placar dos Corretores, Arquivar posts antigos) ficam suspensas pelo agendador (`device_absent`) enquanto o notebook estiver desligado; sem leitura da UTMify do dia, a verba não sobe (vale desde 21/12).
 
 ## Onde está o motor do mascote
 - ~~`agencia/estudio/motores/mascote/barato/`: troca só a boca das cenas aprovadas.~~ **Reprovado pelo Léo em 18/12** (boca errada às vezes, bochecha esquisita). Fica só como teste técnico; ver erro 41 em `ERROS-QUE-NAO-SE-REPETEM.md`.

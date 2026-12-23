@@ -14,7 +14,7 @@
  "criada_em": "2026-12-10T20:00:00-03:00",
  "fio": null,
  "entrega": null,
- "cobrancas": 0,
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-10T20:00:00-03:00",
@@ -35,7 +35,12 @@
    "quando": "2026-12-21T20:30:00-03:00",
    "quem": "dados",
    "o_que": "devolvida (conferi contra o pronto_quando). Falta 1 coisa, e é a que faz o teste valer: a entrega põe o CTA falado 'Link na bio' mas o link da bio é org-ig-bio (a linha da tabela diz 'bio org-ig-bio; comentário org-ig-reels', e D-20261210-dados-1 põe org-ig-reels só no comentário fixado). Quem clica na bio entra como org-ig-bio, igual a quem veio de post ou story: o código dos Reels nunca mede o CTA falado. Escolher e escrever 1 das 2: (a) CTA falado e legenda mandam pro comentário fixado (frase nova, precisa OK do Léo), ou (b) o link da bio vira org-ig-reels durante a janela dos 7 Reels e o texto avisa que a bio perde a leitura dos posts/stories nesses dias. Sem isso o item 'link na bio com código org-ig-reels' do pronto_quando não vale. O resto confere: 7 Reels por quadro, mesma frase nos 7, sem 'grátis/preço', precisa OK do Léo marcado, honestidade sobre não haver registro dos Reels de 11 a 15/12. Prazo novo: 22/12 20h (24 h)."
+  },
+  {
+   "quando": "2026-12-23T08:51-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 12 h; cobrado Walt Disney"
   }
  ],
- "atualizada_em": "2026-12-21T20:30:00-03:00"
+ "atualizada_em": "2026-12-23T08:51-03:00"
 }
