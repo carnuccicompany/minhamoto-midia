@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-23T21:39:00-03:00",
+ "rodada": "2026-12-24T08:39:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "sem falha nas tarefas MM (todas SUCCEEDED; Vigia PENDING = esta rodada). Nada re-disparado por falha.",
+  "resumo": "todas as MM SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado por falha.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,21 +17,22 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: já rodou hoje 10h40 (e 08h40)",
+  "Mesa de Demandas NÃO disparada: só P1 aberta é master-2 (em andamento, prazo 27/12, não atrasada), 0 atrasadas",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada pelo Léo em 11/12; já avisado)",
   "trocar.yml: duplicatas no Instagram antigo (U021, DV15), correção espera OK do Léo (PENDENCIAS; não urgente)",
-  "3 tarefas do Chrome do Léo suspensas por device_absent (demanda auditor-1 P1, vai no Bilhete de 23/12; sem notificação extra)"
+  "🚨 Google Play (047) vence HOJE 24/12: sem confirmação de que o aviso de remoção do perfil sumiu; notificado ao Léo nesta rodada",
+  "3 tarefas do Chrome do Léo suspensas por device_absent (já no Bilhete; sem notificação extra)"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-23",
+  "data_utc_hoje": "2026-12-24",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-23.json",
-  "coletado_em_brt": "2026-12-23T06:08-03:00",
+  "ultimo_arquivo": "dados/insights-2026-12-24.json",
+  "coletado_em_brt": "2026-12-24T06:26-03:00",
   "erros": [],
-  "linha": "insights-2026-12-23.json presente · sem erro"
+  "linha": "insights-2026-12-24.json presente · sem erro"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
@@ -46,7 +47,7 @@
    "aceitas": 224,
    "bloqueadas_lider": 54
   },
-  "mesa": "rodou 23/12 10h40 (aceitas 5, devolvidas 0)"
+  "mesa": "rodou 23/12 10h40; hoje não disparada (sem P1 atrasada)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
