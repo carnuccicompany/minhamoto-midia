@@ -394,3 +394,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: a Play caiu de 3 para 2 avaliações desde 22/12 (uma saiu da listagem, provavelmente removida pelo autor); não afeta nada pendente. HEAD solto de novo: `git checkout main` e `git pull --rebase origin main`.
 - recebi: —
 - pendente: OK do Léo nos rascunhos já avisados (não reavisar). Segunda 28/12 reescrevo "Minha ambição".
+
+## 2026-12-24 13:30
+- fiz: coleta 24/12 16:20Z (Play 2, App Store 6). Nenhuma avaliação nova sem resposta na loja: as não respondidas (Play ba679ee0 3★ preço; App Store 3★ "trava carregando") já têm rascunho e já foram avisadas. Nada escrito nem publicado.
+- aprendi: coleta levou ~4 min hoje (run só terminou depois de 2 sleeps); conferir `gh run` antes de ler o ultimas.json. HEAD solto de novo: `git checkout main`.
+- recebi: —
+- pendente: OK do Léo nos rascunhos já avisados (não reavisar). Segunda 28/12 reescrevo "Minha ambição".
