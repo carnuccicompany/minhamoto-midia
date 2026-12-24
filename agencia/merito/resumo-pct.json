@@ -1,14 +1,14 @@
 {
  "_leia": "Ponte de % (resolução 048, liberada pela decisão do Léo de 15/12 16h40 depois do teste falho de 17/12). Gravado pelo Arquivista a partir do carnucci-dados (privado). Só % e faixa de amostra (<30, 30 a 99, 100+); nunca R$ nem número absoluto. % sem data e hora não vale (Shelby, 17/12).",
- "gravado_em": "2026-12-22T23:10-03:00",
+ "gravado_em": "2026-12-23T23:05-03:00",
  "minhamoto": {
   "meta_semana": {
    "semana": "2026-12-21 a 2026-12-27",
-   "pct_do_alvo_assinantes_pagos_novos": 2.0,
-   "leitura": "2026-12-22T22:30-03:00",
+   "pct_do_alvo_assinantes_pagos_novos": 5.0,
+   "leitura": "2026-12-23T22:36-03:00",
    "fonte": "carnucci-dados/resumo/meta_pct.json",
    "amostra": "<30",
-   "obs": "2º dia da semana; hipótese do plano de 21/12: 10 a 15% na semana",
+   "obs": "3º dia da semana (era 2,0% em 22/12 22h30); hipótese do plano de 21/12: 10 a 15% na semana; a leva grande de testes de 20 a 22/12 só cobra de 23 a 25/12 (decisoes.md 23/12)",
    "semana_anterior": "2026-12-14 a 2026-12-20",
    "semana_anterior_pct": 13.0,
    "semana_anterior_obs": "fechou em 13% (leitura de 21/12 06h05, metas.json e plano da semana); a leitura de 20/12 21h30 dava 12,0%: é a hora, não erro. A de 07/12 fechou em 11,0%."
@@ -30,7 +30,7 @@
     "11/12": 66.7
    },
    "obs": "fechamento de 20/12: resolvidos = pagaram + abandonaram (cobrança travada e 'vão converter' ficam fora). 'Vai converter' na véspera virou pagamento em ~50% dos casos. Referência RevenueCat 2026 para teste de 5 a 9 dias: 37,4%. Dias com amostra <30 são só pista. Testes a partir de 18/12 misturam ofertas de 7 e de 3 dias: não somar com esta coorte.",
-   "obs_3_dias": "coorte de 3 dias começou em 18/12; MINHAMOTO-TRIALS.md sem atualização desde 20/12: sem dado em 22/12 22h30 (desatualizado); comparar só com 25,5%"
+   "obs_3_dias": "coorte de 3 dias começou em 18/12. 23/12 (decisoes.md, conferido cliente a cliente na RevenueCat): o teste de 3 dias cobra nas duas lojas; amostra de 18 e 19/12 <30, pagantes só no iPhone; no Android quem começa no anual cancela ou o cartão é recusado e fica em carência (contado como teste ativo pela RevenueCat). Resultado fechado só em 26/12. MINHAMOTO-TRIALS.md parado desde 20/12; robô novo revenuecat_testes (privado) separa teste real de cartão recusado desde 23/12. Comparar só com 25,5%."
   },
   "funil_app_posthog": {
    "leitura": "2026-12-17 (NOTAS.md, 16h41)",
@@ -58,11 +58,11 @@
    }
   },
   "anuncio": {
-   "gasto_por_dia": "gastou todo dia de 15 a 20/12; em 21/12 o gasto caiu ~97% contra 20/12 (motivo sem registro)",
-   "custo_por_clique_na_loja_piii_vs_3_coisas_7_dias_pct": -42,
-   "periodo": "15 a 21/12",
-   "leitura": "2026-12-22T22:30-03:00",
-   "fonte": "carnucci-dados/desempenho/semanal.md e diario/2026-12-21.md",
+   "gasto_por_dia": "gastou todo dia de 15 a 20/12; 21/12 quase parado (~97% abaixo de 20/12, causa não provada); 22/12 voltou ao normal (~1% acima de 20/12)",
+   "custo_por_clique_na_loja_piii_vs_3_coisas_7_dias_pct": -29,
+   "periodo": "16 a 22/12",
+   "leitura": "2026-12-23T22:36-03:00",
+   "fonte": "carnucci-dados/desempenho/semanal.md e diario/2026-12-22.md",
    "amostra": "100+"
   },
   "cortes_teste_por_plataforma_e_dia": {
@@ -153,17 +153,16 @@
   "vencedores_7_dias_meta": [
    "LC8",
    "LC7",
-   "AP-4",
-   "AP-1 (um dos dois)"
+   "AP-1 (os dois)"
   ],
   "abaixo_da_media": [
    "C07",
-   "C-02",
-   "AP-1 (o outro)"
+   "AP-4"
   ],
   "sem_resultado": [
    "C-10",
-   "K-13"
+   "K-13",
+   "C04 (14 dias)"
   ],
   "acumulado_08_a_18_12": {
    "custo_por_venda_pct_do_teto": 57,
@@ -184,7 +183,7 @@
    "fonte": "UTMify (leitura 20/12 09h52)",
    "obs": "a Meta registrou ~60% das vendas da UTMify nesse dia"
   },
-  "obs_utmify": "última leitura da UTMify: 20/12 09h52; nenhuma em 21 e 22/12 (tarefa do notebook desligada por device_absent): custo_por_venda e lucro acima estão desatualizados",
+  "obs_utmify": "última leitura da UTMify: 20/12 09h52. O placar das 20h34 voltou a rodar em 23/12 (notebook de volta), mas a UTMify está DESLOGADA no Chrome (Léo precisa logar); custo_por_venda e lucro da UTMify acima estão desatualizados",
   "dia_20_12_meta_pixel": {
    "custo_por_compra_vs_media_7_dias_pct": -42,
    "com_gasto": [
@@ -204,7 +203,7 @@
    "amostra": "30 a 99",
    "fonte": "plano da semana 21/12 e carnucci-dados/desempenho/semanal.md (coleta 21/12 21h24)"
   },
-  "periodo_7_dias_meta": "15 a 21/12 (coleta 22/12 22h30); C07 segue VENCEDOR em 14 dias",
+  "periodo_7_dias_meta": "16 a 22/12 (coleta 23/12 22h36); em 14 dias, VENCEDOR C07, LC8 e AP-1 (um dos dois)",
   "dia_21_12_meta_pixel": {
    "gasto_vs_20_12_pct": -83,
    "compras": "nenhuma",
@@ -227,7 +226,39 @@
    "fonte": "carnucci-dados/desempenho/semanal.md (coleta 22/12 22h30)"
   },
   "pouco_dado": [
-   "C03"
-  ]
+   "C-02"
+  ],
+  "dia_22_12_meta_pixel": {
+   "custo_por_compra_pct_do_teto": 35,
+   "lucro_estimado_pct_da_meta": 25,
+   "gasto_vs_20_12_pct": -3,
+   "com_gasto": [
+    "LC8",
+    "C07",
+    "AP-1",
+    "AP-4",
+    "LC7"
+   ],
+   "sem_venda": [
+    "LC7"
+   ],
+   "amostra": "<30",
+   "fonte": "carnucci-dados/desempenho/diario/2026-12-22.md e NOTAS.md 23/12 (placar)",
+   "obs": "estimativa pela Meta, não UTMify; a entrega voltou depois do 21/12 quase parado"
+  },
+  "meta_pixel_16_a_22_12": {
+   "custo_por_compra_pct_do_teto": 41,
+   "gasto_vs_15_a_21_pct": -9,
+   "compras_vs_15_a_21_pct": 15,
+   "amostra": "30 a 99",
+   "fonte": "carnucci-dados/desempenho/semanal.md (coleta 23/12 22h36)"
+  },
+  "acumulado_08_a_22_12": {
+   "custo_por_venda_pct_do_teto": 55,
+   "lucro_por_dia_pct_da_meta": 11,
+   "amostra": "100+",
+   "obs": "UTMify em 08/12 + Meta de 09 a 22/12; NOTAS.md 23/12 (placar)",
+   "leitura": "2026-12-23T20:40-03:00"
+  }
  }
 }

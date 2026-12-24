@@ -2,7 +2,7 @@
 
 **Só proposta.** Nada foi pago, recarregado, criado, pausado, mudado nem gasto. Quem faz é o Léo/Ana Paula na conta da Ana Paula (Dolphin), depois do OK. Só %, sem R$ e sem número absoluto. **Sem o `carnucci-dados`** (12ª rodada): verba, teto e saldo reais são "SEM DADO" aqui; tudo vai em fórmula e em múltiplos, e o Léo (ou quem abre o privado) troca as letras por número.
 
-**Item (1) do pedido (a linha sim/não das 4 causas): fora, por ordem do Shelby (Bilhete 23/12).** A entrega voltou em 22/12 (diário da Meta: Corretores com gasto normal, 11 compras a ~35% do teto; MinhaMoto com as 2 campanhas gastando). A causa de 21/12 segue **não provada**: ela vai pra autópsia da D-20261223-professor-2 (Dados). Não escrevo "foi o saldo": a aula de 23/12 diz que é pista (recarga por Pix em 15/12, registro privado), não prova.
+**Item (1) do pedido (a linha sim/não das 4 causas): fora, por ordem do Shelby (Bilhete 23/12).** A entrega voltou em 22/12 (diário da Meta: Corretores com gasto normal e vendendo, custo por compra a ~35% do teto; MinhaMoto com as 2 campanhas gastando). A causa de 21/12 segue **não provada**: ela vai pra autópsia da D-20261223-professor-2 (Dados). Não escrevo "foi o saldo": a aula de 23/12 diz que é pista (recarga por Pix em 15/12, registro privado), não prova.
 
 ## (2) Acréscimo ao pacote da 053: a conta de saldo da semana
 
