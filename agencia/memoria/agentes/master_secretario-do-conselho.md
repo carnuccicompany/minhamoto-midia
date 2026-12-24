@@ -256,3 +256,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: D-20261222-master_auditor-de-entregas-2 entregue (datas de cobrança por serviço, Gmail só leitura). Workspace vence 30/12 (2 suspensões antes); UTMify ~23/12 sem recibo de novembro achado; Kavoo paga em 03/12, próxima não achada; Codemagic/ElevenLabs/Claude não achei.
 - aprendi: recibos da UTMify vêm do Asaas; recibo da Anthropic o conector oculta (e-mails automáticos), então "não achei" ali não prova nada.
 - pendente: Léo conferir UTMify de ~23/11 e cartão do Workspace antes de 30/12; aviso da Kavoo em 27/12.
+
+## 2026-12-24 07:55
+- fiz: resumo da caixa de 24/12; 12 conversas em 24h. 3 assuntos novos (Cardone: comprador dos Corretores pediu contato no WhatsApp, rascunho pronto; Stark: pedido da TVS Apache 160 4V, rascunho pronto; Stark: token clássico do GitHub vence ~30/12). Atualizei 1 item (verificação do Google Play vence hoje). Nada enviado pelo Léo desde 18/12, nenhum item baixado. Correspondência atualizada no repositório privado. 1 extra (9 rascunhos de cliente parados, o mais antigo de 10/12).
+- aprendi: a falha de "Coletar dados" de 23/12 13h37 foi pontual (coletas seguintes no log do carnucci-dados), então não entra na caixa. `montar.py` regrava `briefing/saida/index.html`: descartar antes do pull, só o QG publica. Item com prazo vencendo hoje entra no edicao.json mesmo sendo de mais de 7 dias.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); 9 rascunhos de cliente sem envio.

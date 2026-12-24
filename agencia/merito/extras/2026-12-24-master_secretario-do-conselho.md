@@ -1,0 +1,4 @@
+## master:secretario-do-conselho · 2026-12-24 07:55
+- tipo: risco (cliente esperando)
+- o quê: Há 9 rascunhos de resposta a cliente parados no Gmail sem envio: 6 do app (pedidos de modelo e um agradecimento) e 3 de compradores dos Corretores. O mais antigo é de 10/12 (14 dias sem resposta). Com o Léo viajando, a fila só cresce: 4 dos pedidos de modelo são de motos fora do catálogo, chegados em 14 dias (10/12, 12/12, 21/12 e 23/12). Recomendo: o Léo envia os 9 de uma vez pelo celular (cada um é só revisar e mandar) ou delega o envio ao Davi; o Stark junta os 4 modelos numa só leva do catálogo.
+- prova: `briefing/correspondencia.json` do repositório privado (itens pendentes com "rascunho": true, lido em 24/12); busca `in:sent newer_than:3d` no Gmail volta vazia; `src/data/models` do minhamotooficial (origin/main, 24/12) não tem Apache 160, Biz 100, CG 150 Start 2014/2015 nem Traxx Work 125.
