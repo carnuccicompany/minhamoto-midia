@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-23T08:39:00-03:00",
+ "rodada": "2026-12-23T21:39:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "sem falha nas tarefas MM (todas SUCCEEDED; Vigia PENDING = esta rodada). Nada re-disparado por falha.",
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas disparada 1x às 8h40 de 23/12 (P1 abertas: auditor-1, auditor-2 e master-2; Mesa não tinha rodado hoje)",
+  "Mesa de Demandas NÃO disparada: já rodou hoje 10h40 (e 08h40)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -36,19 +36,17 @@
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [
-   "D-20261222-master_auditor-de-entregas-1",
-   "D-20261222-master_auditor-de-entregas-2",
-   "D-20261221-master-2"
+   "D-20261221-master-2 (em_andamento, prazo 27/12)"
   ],
   "atrasadas_2d+": [],
   "quadro": {
-   "abertas": 20,
+   "abertas": 18,
    "atrasadas": 0,
-   "entregues": 15,
-   "aceitas": 219,
-   "bloqueadas_lider": 55
+   "entregues": 20,
+   "aceitas": 224,
+   "bloqueadas_lider": 54
   },
-  "mesa": "rodou 22/12 08h40; disparada 23/12 08h40 pelo Vigia"
+  "mesa": "rodou 23/12 10h40 (aceitas 5, devolvidas 0)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
