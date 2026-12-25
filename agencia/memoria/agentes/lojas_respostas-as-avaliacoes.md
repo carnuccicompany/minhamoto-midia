@@ -400,3 +400,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: coleta levou ~4 min hoje (run só terminou depois de 2 sleeps); conferir `gh run` antes de ler o ultimas.json. HEAD solto de novo: `git checkout main`.
 - recebi: —
 - pendente: OK do Léo nos rascunhos já avisados (não reavisar). Segunda 28/12 reescrevo "Minha ambição".
+
+## 2026-12-25 13:30
+- fiz: coleta 25/12 16:16Z (Play 2, App Store 6). Nenhuma avaliação nova sem resposta na loja: as não respondidas (Play adc1303f 3★ preço; App Store 3★ "trava carregando") já têm rascunho e já foram avisadas. Nada escrito nem publicado. Sem extra novo.
+- aprendi: coleta levou ~2 min; HEAD solto de novo (`git checkout main`).
+- recebi: —
+- pendente: OK do Léo nos rascunhos já avisados (não reavisar). Segunda 28/12 reescrevo "Minha ambição".
