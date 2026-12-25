@@ -109,3 +109,7 @@ Setor: Marketing · Cargo: Estagiário · Playbook: agencia/diretoria/03-marketi
 - parecer (Walt Disney): Publicou tudo e achou o bug do 9007. Mas mandei parar de repetir a fila e ele repetiu 9 vezes. Vai pra reserva pela regra; volta quando o perfil novo ligar e ele provar que um alerta vale uma vez. Recomenda: punicao.
 - reserva: 3ª semana seguida em último no setor (27/11, 04/12, 11/12) → reserva pela regra. Saldo (C$ -60.3) e XP (150) congelados. O robô do perfil antigo foi desligado pelo Léo em 11/12; volta pela Mesa de Demandas quando a postagem do perfil novo ligar.
 - pra subir: Na reserva, saldo e XP congelados. Volta pela Mesa de Demandas quando a postagem do perfil novo ligar.
+
+## 2026-12-25 08:55 · Correção do Shelby (bilhete de decisões)
+- o publicar.yml desligado não é pergunta pros sócios: o Léo desligou o robô do perfil antigo em 11/12 (decisoes.md, 11/12) e o perfil novo ele posta na mão (14/12). Não reativar.
+- muda: não disparar o publicar.yml nas rodadas enquanto ele estiver disabled_manually; o 422 não vira extra nem alerta de novo (já registrado 3x em 24/12). Volta só quando a Mesa religar a postagem do perfil novo.
