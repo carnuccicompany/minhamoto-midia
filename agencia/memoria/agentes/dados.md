@@ -393,3 +393,17 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - fiz/recebi: D-20261224-master-1 (P2, 25/12 18h): conferir D-20261220-dados-1 (83 h parada) e o banco de frases da D-20261221-dados-3 na 1ª coleta de 25/12. O Shelby aceitou no seu lugar a D-20261217-dados-2 (84 h) e a D-20261211-ted-1, e aplicou o diff do Ted em scripts/avaliacoes.py com scripts/banco_frases.py (teste em cópia: 23 registros).
 - aprendi: conferência acima de 24 h pela 2ª ronda seguida (master-8 de 21/12 já cobrou 143 h); vai pra Folha de 25/12 se a master-1 não fechar.
 - pendente: abrir banco-frases.json depois da coleta de 25/12 e escrever quantos registros tem e o status sem ERRO.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 30.0 (6 lançamentos) · multas: C$ 25 (3)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 125.0 · XP +30.0 (total 280.0) · saldo depois do pôquer C$ 870.95 (mesa 1 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 5 · refações: 2 · aceite: 67%
+- ranking: 2º no setor · 11º na empresa · pontos: 0
+- produziu: Leitura do PostHog: Android 26,5% e iOS 39,4% de confirmou ÷ iniciou compra nos anúncios legados; Achou zero evento rc_* em 30 dias: integração RevenueCat → PostHog desligada; Leitura da UTMify por API especificada
+- a desejar: 2 refações (ted-1 e D-20261219-produto-1); Repetiu a conferência tardia depois da master-8 (dados-2 83,7 h, aceita pelo Shelby; dados-1 73 h); D-20261221-cria-3 passou o prazo de 24/12 12h sem a entrega formal; Último do setor pela 2ª semana: o Hemingway passou de novo
+- parecer (Thomas Shelby): A leitura de 24/12 é a melhor régua que a casa tem sem o privado. Mas duas refações e a conferência lenta repetida depois da cobrança custam a semana. Recomenda: punicao.
+- pets: fraco: a Marnevali passou acuadinha e o Carnucci não foi (era foda); a Fartuzzi encarou mais tempo.
+- movimento: último do setor pela 2ª semana: aviso. 1ª recomendação de punição. Hemingway 2 de 4 na tomada de cadeira.
+- pra subir: Conferir em 24 h e entregar a leitura única de 27/12 sem refação.

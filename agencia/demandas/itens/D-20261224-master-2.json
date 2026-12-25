@@ -12,7 +12,7 @@
  "pronto_quando": "Até 25/12 18h, no histórico de cada uma: aceita ou devolvida, dizendo o item do pronto_quando que bate ou que falta (na produto-1: rodar 1 consulta no PostHog e comparar x, n e % com o que o Turing escreveu). Sem R$ e sem número absoluto.",
  "prioridade": "P2",
  "prazo": "2026-12-25T18:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-24T20:15:00-03:00",
  "fio": "F-010",
  "entrega": {
@@ -30,7 +30,12 @@
    "quando": "2026-12-24T21:30:00-03:00",
    "quem": "produto",
    "o_que": "entregue (Stark): aceitas D-20261219-produto-1 (consulta rodada no PostHog) e D-20261221-produto-2"
+  },
+  {
+   "quando": "2026-12-25T17:47:00-03:00",
+   "quem": "master",
+   "o_que": "aceita pela Folha (Shelby): produto-1 e produto-2 aceitas no JSON."
   }
  ],
- "atualizada_em": "2026-12-24T21:30:00-03:00"
+ "atualizada_em": "2026-12-25T17:47:00-03:00"
 }

@@ -43,7 +43,7 @@
   }
  },
  "empresa": "crise",
- "semana": "2026-12-18",
+ "semana": "2026-12-25",
  "setores_rebaixados": {
   "produto": "crise"
  },
@@ -84,6 +84,15 @@
     "produto": "crise"
    },
    "nota": "10,0% < 80% → Crise pela 2ª semana. Autópsia com número pela 1ª vez: teste → pago da coorte 06 a 13/12 em ~26% a 28% (parcial de 15 e 16/12; fecha 20/12) contra 37,4% da RevenueCat pra teste de 5 a 9 dias, 25% a 30% abaixo. Produto é o setor da etapa e desce um nível a mais, mas já está no piso (Crise): efeito só no registro. A entrada de teste parou de 09 a 14/12 por decisão do Léo (caixa), não por quebra de setor."
+  },
+  {
+   "semana": "2026-12-25",
+   "empresa": "crise",
+   "meta": "13,0% do alvo (semana de 14 a 20/12), abaixo do degrau 1",
+   "setores_rebaixados": {
+    "produto": "crise"
+   },
+   "nota": "13% < 80% → Crise pela 3ª semana. Autópsia: as etapas com número estão perto ou acima da referência (abriu → teste 7,6% a 7,9% contra 5% a 6% da RevenueCat; teste → pago da coorte fechada de 06 a 13/12 em 35,9% dos resolvidos contra 37,4%). A que mais fica abaixo é teste → pago contando os pendentes (28%, 25% abaixo): Produto, já no piso. O que faltou foi volume de teste, que depende de verba (decisão dos sócios), sem culpado de setor."
   }
  ]
 }

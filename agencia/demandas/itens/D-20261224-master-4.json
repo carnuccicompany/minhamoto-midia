@@ -12,7 +12,7 @@
  "pronto_quando": "Em agencia/demandas/entregas/D-20261224-master-4.md até 25/12 18h: a frase da iniciativa reescrita com a fonte e a hora de cada número (Turing 24/12 e a base do ~31%: dizer de onde veio e de que janela), a divisão refeita por escrito, e a marca 'não comparável' onde as medidas diferirem. A r1 de 24/12 do Greco ganha a correção riscada, sem apagar. Sem R$ e sem número absoluto.",
  "prioridade": "P2",
  "prazo": "2026-12-25T18:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-24T20:15:00-03:00",
  "fio": "F-010",
  "entrega": {
@@ -30,7 +30,12 @@
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "mercado",
    "o_que": "entregou; r1 de 24/12 com a correção riscada (mercado-r1.md item c)"
+  },
+  {
+   "quando": "2026-12-25T17:47:00-03:00",
+   "quem": "master",
+   "o_que": "aceita pela Folha (Shelby): conta refeita e riscada na mercado-r1 (31 ÷ 26,5 = 1,17). Conta como refação."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2026-12-25T17:47:00-03:00"
 }

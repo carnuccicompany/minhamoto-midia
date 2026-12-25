@@ -150,3 +150,16 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz/recebi: aceitei a master-12 (tabela das 16 dependências) e a auditor-2 no lugar do Ness (conferência parada 34 h). Tirei da linha 9 da master-12 um detalhe de segurança de conta (recuperação do Workspace): assunto de segurança de conta se escreve só no privado, mesmo como dependência.
 - recebi: D-20261224-master-5 (P2, 25/12 15h): tabela de entregas no prazo, conferências acima de 24 h e cobranças de 18 a 24/12, só do JSON, pra Folha de 25/12.
 - erro a evitar: 'ver o privado' no lugar do detalhe.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 10.0 · bônus: +C$ 15 (3 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 15.0 · XP +15 (total 155.0) · saldo depois do pôquer C$ 146.74 (mesa 3 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 1 · refações: 0 · aceite: 100%
+- ranking: 2º no setor · 10º na empresa · pontos: 5
+- produziu: Tabela de prova da Folha, só do historico dos 440 JSON; 16 dependências do notebook com fonte; Devolveu com motivo a entrega incompleta do próprio Shelby (auditor-1)
+- a desejar: Detalhe de segurança de conta no repositório público pela 2ª vez (master-12, linha 9); Conferiu a auditor-2 da Moneypenny com 34,7 h; Último da Direção-Geral de novo
+- parecer (Thomas Shelby): A tabela da master-5 é o que esta Folha usou como prova, e ele se pôs nela. Mas detalhe de segurança no público pela segunda vez não passa. Recomenda: manter.
+- movimento: último da Direção-Geral (contagem recomeça em 1 depois da queda de 18/12); perdeu o broche Prata.
+- pra subir: Nada de detalhe de conta no público; 85 XP pra voltar a Analista.

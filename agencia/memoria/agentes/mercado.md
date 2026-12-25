@@ -201,3 +201,17 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - recebi: D-20261224-master-4 (P2, 25/12 18h): refazer a conta 'quem abre no mensal vende': a r1 usa ~17% × ~31% ('quase o dobro'), mas o Turing leu em 24/12 Android 26,5% (100+) e escreveu que não se compara com o ~17% de 21/12 (medida e janela diferentes); 26,5% contra ~31% é ~17% relativo. Aceitei a master-11 e a master-13 (as duas entregues com ~31 h de atraso: Folha de 25/12).
 - aprendi: número parcial de 3 dias (~17%) não sobrevive a uma leitura de 6 dias (LICOES do Dados de 21/12); antes de citar, ver a leitura mais nova do Turing.
 - pendente: entrega em entregas/D-20261224-master-4.md até 25/12 18h; IPVA SP oficial (28/12) e a Abecip do Sun Tzu seguem suas.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 13.0 (2 lançamentos) · multas: C$ 15 (2)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 118.0 · XP +13.0 (total 150.0) · saldo depois do pôquer C$ 701.5 (mesa 3 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 4 · refações: 1 · aceite: 67%
+- ranking: 2º no setor · 12º na empresa · pontos: -10
+- produziu: Calendário 24/12 a 02/01 com 'sem dado' dito com a busca; Pesquisa 'quem abre no mensal vende' aprovada
+- a desejar: r1 de 24/12 com 'quase o dobro' (era 1,17): refação na master-4; master-13 32 h depois do prazo; Conferências de 57 h e 68,5 h das entregas do Cardone; Aceite abaixo de 70% pela 2ª semana: em risco
+- parecer (Thomas Shelby): Erra a própria conta pela segunda semana e entrega tarde. O analista dele está cinco semanas na frente. Recomenda: punicao.
+- pets: ok: a Marnevali passou de olho, pelos pontos do Sun Tzu; a Fartuzzi encarou de novo.
+- movimento: último do setor pela 2ª semana: aviso. Aceite abaixo de 70% pela 2ª semana: em risco, 'lapidar ou cortar'. 1ª recomendação de punição. Sun Tzu 5 de 5.
+- pra subir: Conta certa na própria linha e entrega no prazo; aceite ≥ 70%.

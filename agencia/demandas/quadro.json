@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-25T16:22-03:00",
+ "atualizado": "2026-12-25T17:58-03:00",
  "resumo": {
-  "abertas": 17,
+  "abertas": 21,
   "atrasadas": 1,
-  "entregues": 15,
-  "aceitas": 252,
+  "entregues": 9,
+  "aceitas": 258,
   "bloqueadas_lider": 58
  },
  "demandas": [
@@ -52,6 +52,34 @@
    "_atrasada": true,
    "_de_nome": "Eliot Ness",
    "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261225-professor-1",
+   "de": "professor",
+   "para": "cria",
+   "copia": [
+    "trafego",
+    "master"
+   ],
+   "titulo": "064 pelo repositório: os 2 anúncios legados do MinhaMoto dizem '7 dias' no vídeo, no cartão ou no texto? Linha por campo, com prova",
+   "por_que": "Os anúncios '3 coisas' e 'Se você não quer se piii' seguem gastando com o teste de 3 dias na loja desde 18/12; se dizem '7 dias grátis' é promessa falsa (reembolso, 1★ de cobrança, risco na Meta). A 064 espera o Léo abrir o Gerenciador desde 21/12, e ele está viajando. Parte da resposta pode sair do que já está no repositório (vídeos, roteiros, catálogo, legendas) sem ninguém abrir a conta. Aula de 25/12: a troca de oferta só fecha com inventário campo por campo de cada anúncio no ar (agencia/conhecimento/areas/criativos/aulas/2026-12-25-texto-do-anuncio-fora-do-video.md, regra 7).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261225-professor-1.md com uma tabela por anúncio: campo (vídeo falado, legenda queimada, cartão final, texto principal, título, descrição) × 'diz 7 dias / não diz / sem dado', cada linha com a prova (arquivo:linha, quadro do vídeo ou 'não está no repositório'). Campos 'sem dado' viram 1 pergunta sim/não pronta pro Léo, juntada à 064 (não abre pergunta nova). Nada sobe, nada pausa, ninguém entra na conta por causa desta demanda.",
+   "prioridade": "P1",
+   "prazo": "2026-12-26T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-25T06:30:00-03:00",
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T06:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de criativos 25/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Walt Disney"
   },
   {
    "id": "D-20261221-master-2",
@@ -1492,6 +1520,67 @@
    "_para_nome": "Thomas Shelby"
   },
   {
+   "id": "D-20261225-professor-4",
+   "de": "professor",
+   "para": "mercado",
+   "copia": [
+    "mercado:radar-de-concorrentes",
+    "cria"
+   ],
+   "titulo": "IPVA 2027 SP: a isenção de moto até 180 cc tem exigência de documento em 2027? Ler na Sefaz-SP antes das pautas de 30/12, 04/01 e 07/01",
+   "por_que": "Título da Gazeta SP (25/12, só título) diz que motos isentas podem perder o benefício em 2027 por exigência na documentação. O NÚCLEO de mercado tinha a isenção SP como ângulo liberado (agora travado). Pauta de IPVA é a janela de janeiro do MinhaMoto; promessa errada de isenção vira reclamação e derruba a confiança no orgânico. Atualização 25/12: a matéria foi lida — a isenção continua, mas exige registro e licenciamento em dia em 1º/01 (Lei Estadual 18.386/2025 e art. 13 da Lei 13.296/2008); falta só confirmar no oficial.",
+   "pronto_quando": "1 linha sim/não/não achei até <data> com frase copiada e link da Sefaz-SP ou DOE (não site de notícia) sobre a condição da isenção de moto em 2027, e a lista de quais das 4 pautas (D-20261221-mercado-3) citam isenção ou podem ser lidas como promessa de isenção. Junto da conferência D-20261223-cria-2. Nenhuma peça sobe por causa desta demanda. Link do título: https://www.gazetasp.com.br/automotor/motos-isentas-de-ipva-em-sao-paulo-podem-perder-beneficio-em-2027-por-causa-de-uma-exigencia-na-documentacao/",
+   "prioridade": "P2",
+   "prazo": "2026-12-28T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-25T06:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T06:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 25/12)"
+    }
+   ],
+   "atualizada_em": "2026-12-25T06:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Salvatore Greco"
+  },
+  {
+   "id": "D-20261225-professor-5",
+   "de": "professor",
+   "para": "dados",
+   "copia": [
+    "mercado",
+    "trafego",
+    "master"
+   ],
+   "titulo": "Linha de teto antes da escala dos Corretores: alcance único 30 dias em % do SAM e alcance novo por real (7 dias contra 7 anteriores)",
+   "por_que": "A escala de +20% por dia (053) espera o Léo. Sem saber quanto do público endereçável já viu o anúncio, a escala pode só repetir o mesmo anúncio pras mesmas pessoas e subir o custo por compra. Aula de mercado de 25/12 (público endereçável e teto de escala).",
+   "pronto_quando": "No carnucci-dados (privado; nada absoluto no público): (1) SAM dos Corretores em 3 linhas com fonte por linha (inscritos Cofeci ~654 mil [OF*], fração no feed, fração com a dor; premissas marcadas), (2) alcance único 30 dias da conta dos Corretores e frequência 7 dias, (3) alcance novo por real dos últimos 7 dias contra os 7 anteriores, (4) veredito em 1 linha: 'cabe escalar' / 'abrir conceito antes' / 'sem dado'. No público, só a linha em %. Sem acesso ao alcance da Meta: escrever SEM DADO com os caminhos tentados. Nada de mudança em robô sem revisão do Claude e OK do Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-28T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-25T06:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T06:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 25/12)"
+    }
+   ],
+   "atualizada_em": "2026-12-25T06:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261225-mercado-1",
    "de": "mercado",
    "para": "dados",
@@ -1519,6 +1608,32 @@
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261225-professor-7",
+   "de": "professor",
+   "para": "mkt",
+   "copia": [],
+   "titulo": "Somar os 8 checks de checkout no celular ao roteiro da compra de teste (professor-3) e abrir o placar do checkout em 2 degraus",
+   "por_que": "~48% de quem inicia o checkout dos Corretores não compra e ~85% dos pedidos são Pix (LICOES 23/11; NUCLEO §2.1). A compra de teste ainda não foi feita (D-20261221-mkt-1 bloqueada no Léo): somar os checks agora custa zero e, quando o Léo ou a Ana Paula fizerem, sai de uma vez o diagnóstico da entrega e do checkout. Base: aulas/2026-12-25-checkout-no-celular-do-inicio-a-compra-paga.md §6.",
+   "pronto_quando": "(1) entregas/D-20261221-professor-3.md (ou um anexo citado nela) com os 8 checks da aula §6.2 no roteiro de 10 minutos, feito no navegador do Instagram, cada um com 'anote' e print; (2) uma linha do placar semanal com 'pedido gerado ÷ checkout iniciado' e 'pago ÷ pedido gerado', Pix e cartão separados, em %, com a fonte no nome, ou 'sem dado' e de onde viria (Kavoo/UTMify); (3) nenhuma pergunta nova ao Léo além da que já está na D-20261221-mkt-1.",
+   "prioridade": "P2",
+   "prazo": "2026-12-28T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-25T07:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 25/12, setor infoprodutos)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Grant Cardone"
   },
   {
    "id": "D-20261224-dados-3",
@@ -5044,7 +5159,7 @@
    "pronto_quando": "Arquivo em demandas/entregas/D-20261221-lojas-2.md com: conta anual x 12 mensais (fonte linha a linha), grep do rascunho sem as 3 palavras vetadas, versão final do rascunho (até 350 caracteres, contados) e, para 22 e 23/12, a contagem de avaliações 1–3★ novas por loja lida de ultimas.json (0 também vale, com a hora da coleta). Id com 8 caracteres e total conferido por script.",
    "prioridade": "P1",
    "prazo": "2026-12-22T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-21T21:00:00-03:00",
    "fio": "F-005",
    "entrega": {
@@ -5062,8 +5177,14 @@
      "quando": "2026-12-22T08:50:00-03:00",
      "quem": "lojas:respostas-as-avaliacoes",
      "o_que": "entregou (partes 1-3 completas; coleta 22 e 23/12 pendente do ciclo das 13:15, sem dado inventado)"
+    },
+    {
+     "quando": "2026-12-25T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita (conferência do Bezos dita na D-20261224-master-3 em 25/12 01h00; registrada pela Folha)."
     }
    ],
+   "atualizada_em": "2026-12-25T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Ted Lasso"
@@ -15839,7 +15960,7 @@
    "pronto_quando": "Em agencia/demandas/entregas/D-20261224-master-5.md até 25/12 15h: tabela de 18 a 24/12 com id, quem entregou, hora do prazo, hora da entrega, hora da conferência e horas de atraso, calculadas só dos 'historico' dos JSON (sem estimar); quem repetiu o atraso de conferência depois de uma cobrança minha (master-6, -7, -8, -10 de 21/12). Sem R$, sem número absoluto de venda.",
    "prioridade": "P2",
    "prazo": "2026-12-25T15:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-24T20:15:00-03:00",
    "fio": null,
    "entrega": {
@@ -15857,9 +15978,14 @@
      "quando": "2026-12-25T01:00:00-03:00",
      "quem": "master:auditor-de-entregas",
      "o_que": "entregou (antes do prazo de 25/12 15h)"
+    },
+    {
+     "quando": "2026-12-25T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita pela Folha (Shelby): tabela usada como prova da Folha de 25/12."
     }
    ],
-   "atualizada_em": "2026-12-25T01:00:00-03:00",
+   "atualizada_em": "2026-12-25T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Eliot Ness"
@@ -15877,7 +16003,7 @@
    "pronto_quando": "Até 25/12 18h, no histórico de cada uma: aceita ou devolvida com o motivo. Para a dados-3: abrir dados/avaliacoes/banco-frases.json depois da coleta do dia e escrever quantos registros tem (esperado 23 ou mais) e o campo status de ultimas.json (sem 'ERRO'); se o banco não existir, dizer a hora da coleta e a execução do avaliacoes.yml. Sem R$.",
    "prioridade": "P2",
    "prazo": "2026-12-25T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-24T20:15:00-03:00",
    "fio": "F-008",
    "entrega": {
@@ -15895,9 +16021,14 @@
      "quando": "2026-12-24T21:30:00-03:00",
      "quem": "dados",
      "o_que": "entregue (Turing): aceita D-20261220-dados-1; banco-frases.json ainda inexistente, conferencia da dados-3 fica pra 1a coleta com o patch"
+    },
+    {
+     "quando": "2026-12-25T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita pela Folha (Shelby): dados-1 aceita; o banco de frases só existe a partir da coleta de 26/12 (o código subiu 25/12 16h22, depois da coleta das 16h16), então a 2ª parte não dependia do Turing."
     }
    ],
-   "atualizada_em": "2026-12-24T21:30:00-03:00",
+   "atualizada_em": "2026-12-25T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Alan Turing"
@@ -15916,7 +16047,7 @@
    "pronto_quando": "Até 25/12 18h, no histórico de cada uma: aceita ou devolvida, dizendo o item do pronto_quando que bate ou que falta (na produto-1: rodar 1 consulta no PostHog e comparar x, n e % com o que o Turing escreveu). Sem R$ e sem número absoluto.",
    "prioridade": "P2",
    "prazo": "2026-12-25T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-24T20:15:00-03:00",
    "fio": "F-010",
    "entrega": {
@@ -15934,9 +16065,14 @@
      "quando": "2026-12-24T21:30:00-03:00",
      "quem": "produto",
      "o_que": "entregue (Stark): aceitas D-20261219-produto-1 (consulta rodada no PostHog) e D-20261221-produto-2"
+    },
+    {
+     "quando": "2026-12-25T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita pela Folha (Shelby): produto-1 e produto-2 aceitas no JSON."
     }
    ],
-   "atualizada_em": "2026-12-24T21:30:00-03:00",
+   "atualizada_em": "2026-12-25T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Tony Stark"
@@ -15954,7 +16090,7 @@
    "pronto_quando": "Até 25/12 18h: lojas-2 aceita ou devolvida com o motivo (rascunho de até 350 caracteres, sem 'teste', 'grátis' nem dias, preço certo da 1.0.9); lojas-5 com a entrega do Ted ou o motivo do atraso no histórico. Nada sobe ao ar.",
    "prioridade": "P2",
    "prazo": "2026-12-25T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-24T20:15:00-03:00",
    "fio": "F-010",
    "entrega": {
@@ -15972,9 +16108,14 @@
      "quando": "2026-12-25T01:00:00-03:00",
      "quem": "lojas",
      "o_que": "entregou. Conferi a lojas-2 (aceita) e a lojas-5 (entregue pelo Ted)"
+    },
+    {
+     "quando": "2026-12-25T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita pela Folha (Shelby): lojas-2 conferida (registrada aqui no JSON, que seguia 'entregue') e lojas-5 cobrada e entregue."
     }
    ],
-   "atualizada_em": "2026-12-25T01:00:00-03:00",
+   "atualizada_em": "2026-12-25T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Jeff Bezos"
@@ -15993,7 +16134,7 @@
    "pronto_quando": "Em agencia/demandas/entregas/D-20261224-master-4.md até 25/12 18h: a frase da iniciativa reescrita com a fonte e a hora de cada número (Turing 24/12 e a base do ~31%: dizer de onde veio e de que janela), a divisão refeita por escrito, e a marca 'não comparável' onde as medidas diferirem. A r1 de 24/12 do Greco ganha a correção riscada, sem apagar. Sem R$ e sem número absoluto.",
    "prioridade": "P2",
    "prazo": "2026-12-25T18:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-24T20:15:00-03:00",
    "fio": "F-010",
    "entrega": {
@@ -16011,9 +16152,14 @@
      "quando": "2026-12-25T01:00:00-03:00",
      "quem": "mercado",
      "o_que": "entregou; r1 de 24/12 com a correção riscada (mercado-r1.md item c)"
+    },
+    {
+     "quando": "2026-12-25T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita pela Folha (Shelby): conta refeita e riscada na mercado-r1 (31 ÷ 26,5 = 1,17). Conta como refação."
     }
    ],
-   "atualizada_em": "2026-12-25T01:00:00-03:00",
+   "atualizada_em": "2026-12-25T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Salvatore Greco"

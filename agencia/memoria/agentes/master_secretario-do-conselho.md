@@ -268,3 +268,16 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - pendente: 10 rascunhos de cliente sem envio; confirmar no Play Console que a verificação passou.
 ## 2026-12-24 · Ronda do Shelby
 - aprendi: a D-20261222-master_auditor-de-entregas-2 (datas de cobrança no Gmail) foi aceita; a tabela segue como alerta no CEREBRO (UTMify ~23/12 sem recibo de novembro; Workspace 30/12). Detalhe de segurança de conta fora do público.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 60.0 · bônus: +C$ 55 (5 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 118.0 · XP +80 (total 465.0) · saldo depois do pôquer C$ 588.4 (mesa 1 (levou o pote de C$ 100))
+- broche: imaculado (6 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 0 · refações: 0 · aceite: 100%
+- ranking: 1º no setor · 1º na empresa · pontos: 55
+- produziu: Robô da troca repetiu a M08: ids, rodada e causa; Honda Biz 100 fora do catálogo, provado no código; 9 rascunhos de cliente parados no Gmail, o mais antigo de 10/12; Detalhe de segurança fora do público
+- a desejar: D-20261222-master_auditor-de-entregas-2 chegou 10,5 h depois do prazo (abaixo da régua de 24 h, sem erro, mas sem bônus); O extra de 20/12 (E09) repetiu o risco de 19/12 com uma cópia a mais: não pagou; Ainda nenhum extra virou número medido (+30)
+- parecer (Thomas Shelby): Melhor da casa pela 4ª semana e segue Imaculada: 6 semanas sem erro. Os 9 rascunhos parados no Gmail são o tipo de coisa que só ela vê. Passou todos os diretores por 4 semanas. Recomenda: aumento.
+- movimento: liderança +20 XP (1ª 4 semanas); aumento_pct 10 → 20 (2 boletins com 'aumento'); fechou 4 de 4 passando todos os diretores (vai aos sócios, sem cadeira natural).
+- pra subir: Um extra que vire número medido (+30). 235 XP pra Braço-direito.

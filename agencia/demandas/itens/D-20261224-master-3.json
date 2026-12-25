@@ -11,7 +11,7 @@
  "pronto_quando": "Até 25/12 18h: lojas-2 aceita ou devolvida com o motivo (rascunho de até 350 caracteres, sem 'teste', 'grátis' nem dias, preço certo da 1.0.9); lojas-5 com a entrega do Ted ou o motivo do atraso no histórico. Nada sobe ao ar.",
  "prioridade": "P2",
  "prazo": "2026-12-25T18:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-24T20:15:00-03:00",
  "fio": "F-010",
  "entrega": {
@@ -29,7 +29,12 @@
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "lojas",
    "o_que": "entregou. Conferi a lojas-2 (aceita) e a lojas-5 (entregue pelo Ted)"
+  },
+  {
+   "quando": "2026-12-25T17:47:00-03:00",
+   "quem": "master",
+   "o_que": "aceita pela Folha (Shelby): lojas-2 conferida (registrada aqui no JSON, que seguia 'entregue') e lojas-5 cobrada e entregue."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2026-12-25T17:47:00-03:00"
 }

@@ -11,7 +11,7 @@
  "pronto_quando": "Até 25/12 18h, no histórico de cada uma: aceita ou devolvida com o motivo. Para a dados-3: abrir dados/avaliacoes/banco-frases.json depois da coleta do dia e escrever quantos registros tem (esperado 23 ou mais) e o campo status de ultimas.json (sem 'ERRO'); se o banco não existir, dizer a hora da coleta e a execução do avaliacoes.yml. Sem R$.",
  "prioridade": "P2",
  "prazo": "2026-12-25T18:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-24T20:15:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -29,7 +29,12 @@
    "quando": "2026-12-24T21:30:00-03:00",
    "quem": "dados",
    "o_que": "entregue (Turing): aceita D-20261220-dados-1; banco-frases.json ainda inexistente, conferencia da dados-3 fica pra 1a coleta com o patch"
+  },
+  {
+   "quando": "2026-12-25T17:47:00-03:00",
+   "quem": "master",
+   "o_que": "aceita pela Folha (Shelby): dados-1 aceita; o banco de frases só existe a partir da coleta de 26/12 (o código subiu 25/12 16h22, depois da coleta das 16h16), então a 2ª parte não dependia do Turing."
   }
  ],
- "atualizada_em": "2026-12-24T21:30:00-03:00"
+ "atualizada_em": "2026-12-25T17:47:00-03:00"
 }

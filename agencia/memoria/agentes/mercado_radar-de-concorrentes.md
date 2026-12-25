@@ -228,3 +228,16 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - aprendi: as 13 páginas dos Corretores não abrem porque não aparecem mais em nenhuma busca; URL nova vinda da busca abre na hora. Pra recheque, buscar pelo nome exato do produto antes; se não aparecer, pedir navegador.
 - sem acesso: carnucci-dados; as 13 páginas dos Corretores; Moto Shed (limite do Play).
 - pendente: navegador pras 13 páginas e pra Sefaz-RJ; Fenabrave de dezembro fechado (início de janeiro) pra trocar a projeção pelo número real.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 25.0 · bônus: +C$ 40 (4 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 68.0 · XP +45 (total 340.0) · saldo depois do pôquer C$ 402.9 (mesa 3 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 1 · refações: 0 · aceite: 100%
+- ranking: 1º no setor · 4º na empresa · pontos: 40
+- produziu: Radar de 22/12: IPVA MG oficial, 2Shocks, 5 pautas; 2 extras aprovados com link; IPVA RJ com o bloqueio dito como bloqueio
+- a desejar: D-20261221-master-11 32 h depois do prazo (a conferência do radar-1 levou 128 h); Recheque dos 13 sites dos Corretores sem navegador: bloqueio, não pago
+- parecer (Salvatore Greco): Subiu a Sênior. Cinco semanas na minha frente, com prova. O atraso da master-11 é a única mancha. Recomenda: manter.
+- movimento: promovido a Sênior (340 XP). 5 de 5 na tomada de cadeira contra o Greco (062 com os sócios).
+- pra subir: Entregar no prazo (a master-11 atrasou 32 h); 360 XP pra Braço-direito.

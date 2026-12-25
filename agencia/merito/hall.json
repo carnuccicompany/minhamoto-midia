@@ -1,10 +1,10 @@
 {
  "semana": {
-  "id": "dados",
-  "nome": "Alan Turing",
-  "simbolo": "engrenagem",
-  "motivo": "Dados e Finanças foi o setor que mais desenrolou com prova: 50 pontos (Hemingway 30, Turing 20), 5 entregas aceitas, os 2 extras do Hemingway viraram correção de verdade (5 carrosséis sem o post antigo no plano da troca; limite do coletor) e o Turing conferiu a página da RevenueCat e consertou a régua de teste → pago (25,5% pra até 4 dias, 37,4% pra 5 a 9), que é a régua da autópsia desta Folha. Conferiu a equipe em menos de 24 h. Ponto fraco: 4 prazos perdidos em 'sem dado' declarado tarde (cria-4, mercado-3, mkt-1) e a dados-3 sem conferência há 69 h.",
-  "data": "2026-12-18"
+  "id": "trafego",
+  "nome": "Pablo Escobar",
+  "simbolo": "alvo",
+  "motivo": "Tráfego foi o setor que mais desenrolou limpo, com prova: 9 entregas aceitas (8 no prazo, a outra 2,5 h depois), nenhuma refação, aceite de 100% e 45 pontos. Entregou a regra de escala do AP-1 e LC8 com freio, a regra de verba sem o notebook e a linha sim/não da entrega parada de 21/12, tudo dentro do prazo. Ponto fraco: deixou 2 entregas do Stark (trafego-3) 95 h sem conferência.",
+  "data": "2026-12-25"
  },
  "mes": {
   "mes": "2026-11",
@@ -70,6 +70,14 @@
    "simbolo": "engrenagem",
    "motivo": "Dados e Finanças foi o setor que mais desenrolou com prova: 50 pontos (Hemingway 30, Turing 20), 5 entregas aceitas, os 2 extras do Hemingway viraram correção de verdade (5 carrosséis sem o post antigo no plano da troca; limite do coletor) e o Turing conferiu a página da RevenueCat e consertou a régua de teste → pago (25,5% pra até 4 dias, 37,4% pra 5 a 9), que é a régua da autópsia desta Folha. Conferiu a equipe em menos de 24 h. Ponto fraco: 4 prazos perdidos em 'sem dado' declarado tarde (cria-4, mercado-3, mkt-1) e a dados-3 sem conferência há 69 h.",
    "data": "2026-12-18"
+  },
+  {
+   "semana": "2026-12-25",
+   "id": "trafego",
+   "nome": "Pablo Escobar",
+   "simbolo": "alvo",
+   "motivo": "Tráfego foi o setor que mais desenrolou limpo, com prova: 9 entregas aceitas (8 no prazo, a outra 2,5 h depois), nenhuma refação, aceite de 100% e 45 pontos. Entregou a regra de escala do AP-1 e LC8 com freio, a regra de verba sem o notebook e a linha sim/não da entrega parada de 21/12, tudo dentro do prazo. Ponto fraco: deixou 2 entregas do Stark (trafego-3) 95 h sem conferência.",
+   "data": "2026-12-25"
   }
  ]
 }

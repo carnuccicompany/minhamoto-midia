@@ -319,3 +319,17 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 - recebi: D-20261224-master-2 (P2, 25/12 18h): conferir D-20261219-produto-1 (Turing, 83 h parada) e D-20261221-produto-2 (Bezos, 68 h). Repetição: a master-10 de 21/12 já cobrou a produto-3 (59 h).
 - aprendi: o Shelby fez no seu lugar a D-20261221-produto-4 (29 linhas de 15 arquivos: 'vale desde 18/12, quando a 1.0.9 chegou na App Store'). A pergunta 2 da r1 (carência no Play e All Renewals) é a resolução 036 de 04/12, já aberta; a 1 e a 3 foram pro pacote único de 25/12 (068 e cartão A em espera).
 - pendente: aceitar ou devolver as 2 até 25/12 18h; multa por repetição na Folha de 25/12 se não fechar.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 65 (13 lançamentos) · multas: C$ 15 (2)
+- gorjetas dos pets: Fogo da Marnevali, Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 178.0 · XP +80 (total 209.0) · saldo depois do pôquer C$ 862.0 (mesa 2 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 4 · refações: 1 · aceite: 92%
+- ranking: 1º no setor · 2º na empresa · pontos: 50
+- produziu: 12 entregas aceitas no prazo, da folha da loja ao Google Play; Mensagens de cartão recusado desligadas desde 16/11: virou a 068; Sim/não RevenueCat → PostHog pro Davi
+- a desejar: D-20261214-ted-2 devolvida pelo Ted; Repetiu a conferência tardia depois da master-10 (produto-2 58,5 h; radar-1 8 dias); master-2: item 1 um dia depois do prazo declarado
+- parecer (Thomas Shelby): O setor que mais entregou. O cartão recusado calado pode ser o pagante que some. Conferir rápido é parte da entrega. Recomenda: manter.
+- pets: foda: Fogo da Marnevali e Carinho do Carnucci; a Fartuzzi passou reto.
+- movimento: sozinho no setor (Jobs na reserva).
+- pra subir: Conferir em 24 h; a 068 e a P-006 B depois de 27/12.

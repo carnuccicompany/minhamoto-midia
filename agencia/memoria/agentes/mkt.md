@@ -249,3 +249,17 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - fiz: li ficha, estrutura, playbook, NUCLEO, memória, agenda, decisões, fios, quadro, boletim, metas, coordenador, resumo-pct.json. Escrevi agencia/conselho/rodadas/2026-12-24/mkt-r1.md; criei D-20261224-mkt-1 (Disney, roteiros J1 a J3) e -mkt-2 (Turing, vendas da semana ÷ anterior em %).
 - aprendi: (1) resumo-pct.json: compras Meta 16 a 22/12 +15% contra 15 a 21/12, custo por compra ~41% do teto; 21/12 gasto -83% sem compra (motivo sem registro). (2) UTMify deslogada desde 20/12; carnucci-dados fechado (12ª noite). (3) Busca de política da Meta em dezembro: só blog de terceiro, sem fonte oficial nova.
 - pendente: sim/não do Léo (compradores sem acesso, UTMify, 032); Greco conferir mercado-1 hoje; Turing (mkt-1 de 15/12).
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 25 (5 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 145.0 · XP +25 (total 55.0) · saldo depois do pôquer C$ 708.8 (mesa 1 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 1 · refações: 0 · aceite: 100%
+- ranking: 1º no setor · 5º na empresa · pontos: 25
+- produziu: Conta ~35% corrigida pra ~20%; 3 ganchos de janeiro com arquivo e linha; 2 compradores sem acesso: causa e resposta
+- a desejar: Conferiu a mkt-2 do Escobar com 84,2 h; 2 compradores sem acesso há 10 dias (travado no Léo)
+- parecer (Thomas Shelby): Saiu do 'lapidar ou cortar': 4 de 4 aceitas, nenhuma refação. Falta a venda medida, que depende da UTMify. Recomenda: manter.
+- pets: ok: a Marnevali passou de olho (era fraco).
+- movimento: saiu do 'lapidar ou cortar' (aceite 100%).
+- pra subir: Venda medida assim que a UTMify voltar.

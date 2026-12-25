@@ -11,7 +11,7 @@
  "pronto_quando": "Em agencia/demandas/entregas/D-20261224-master-5.md até 25/12 15h: tabela de 18 a 24/12 com id, quem entregou, hora do prazo, hora da entrega, hora da conferência e horas de atraso, calculadas só dos 'historico' dos JSON (sem estimar); quem repetiu o atraso de conferência depois de uma cobrança minha (master-6, -7, -8, -10 de 21/12). Sem R$, sem número absoluto de venda.",
  "prioridade": "P2",
  "prazo": "2026-12-25T15:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-24T20:15:00-03:00",
  "fio": null,
  "entrega": {
@@ -29,7 +29,12 @@
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "master:auditor-de-entregas",
    "o_que": "entregou (antes do prazo de 25/12 15h)"
+  },
+  {
+   "quando": "2026-12-25T17:47:00-03:00",
+   "quem": "master",
+   "o_que": "aceita pela Folha (Shelby): tabela usada como prova da Folha de 25/12."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2026-12-25T17:47:00-03:00"
 }

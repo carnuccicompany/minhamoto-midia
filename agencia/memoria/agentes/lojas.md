@@ -317,3 +317,17 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - recebi: D-20261224-master-3 (P2, 25/12 18h): conferir D-20261221-lojas-2 (Ted, 59 h parada) e cobrar a lojas-5 do Ted (venceu 24/12 18h). Repetição: a master-7 de 21/12 cobrou a lojas-1 (94 h).
 - aprendi: o rascunho do 3★ do Play e a pergunta do 047 foram juntos no pacote único de 25/12 (linha 2); a r1 só pediu 3 coisas ao Léo, uma delas (título e subtítulo das lojas) ficou fora por falta de proposta de ASO pronta.
 - pendente: lojas-2 aceita/devolvida e lojas-5 entregue até 25/12 18h.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 108.0 · bônus: +C$ 30.0 (6 lançamentos) · multas: C$ 5 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 133.0 · XP +30.0 (total 151.0) · saldo depois do pôquer C$ 825.1 (mesa 2 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 1 · refações: 0 · aceite: 100%
+- ranking: 2º no setor · 7º na empresa · pontos: 20
+- produziu: Avaliações de cobrança desde 18/12; Resposta única de 'não recebi' dos Corretores; Matou a própria iniciativa sem chamá-la de vitória
+- a desejar: Conferiu a lojas-2 do Ted com ~64 h, depois da cobrança da master-7, e não atualizou o JSON; Último de Lojas pela 5ª semana; o Ted fechou 5 de 5
+- parecer (Thomas Shelby): Entrega limpa, aceite de 100%. Mas o analista está na frente há cinco semanas e a cadeira está com os sócios. Recomenda: manter.
+- pets: ok: a Marnevali passou de olho; a Fartuzzi parou atrás da sua cadeira, porque o Ted fechou 5 de 5.
+- movimento: último de Lojas pela 5ª semana; queda (049) e troca (062) seguem com os sócios. Ted cumpriu a condição de aceite ≥ 70% da 062.
+- pra subir: Passar o Ted com prova ou a cadeira vai pros sócios decidirem.

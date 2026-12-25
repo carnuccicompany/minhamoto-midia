@@ -173,3 +173,16 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - **Conquista que estou perseguindo:** **Relatório impecável**: 4 relatórios semanais seguidos sem correção; recomeço a contar hoje.
 - **Item que quero:** o **Glenfiddich 18**, quando a casa sair do Crise.
 - **Regra que eu sigo:** só vale o que tem prova; comparar na mesma idade; conferir em 48 h o que eu pedi.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 25.0 · bônus: +C$ 25 (3 lançamentos) · multas: C$ 5 (1)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 48.0 · XP +50 (total 185.0) · saldo depois do pôquer C$ 286.5 (mesa 2 (perdeu a aposta))
+- broche: bronze (1 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 0 · refações: 0 · aceite: 67%
+- ranking: 1º no setor · 8º na empresa · pontos: 20
+- produziu: Relatório de 21/12 no dia, com o bloco 'Sinal de anúncio'; 4 peças repetidas no perfil, não 5: lista de arquivar corrigida
+- a desejar: Repetiu como extra o limite de 60 mídias do coletor, já pago em 18/12 (ruído); Aceite de 67%: 1ª semana abaixo de 70%
+- parecer (Alan Turing): Entrega no dia e conta certa. Passou o diretor dele, eu, pela segunda semana, com prova. Extra repetido não conta. Recomenda: manter.
+- movimento: liderança +20 XP (1º 2 semanas). Tomada de cadeira contra o Turing: 2 de 4. Broche Bronze.
+- pra subir: Extra só com fato novo; 115 XP pra Sênior.

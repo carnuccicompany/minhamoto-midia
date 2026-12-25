@@ -409,3 +409,16 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 ## 2026-12-24 · Ronda do Shelby
 - aprendi: a D-20261211-ted-1 foi aceita pelo Shelby (conferência parada 72 h): diff aplicado em scripts/avaliacoes.py e scripts/banco_frases.py (a coleta agora segue a paginação e acumula o banco de frases; um erro no banco não derruba a coleta). A D-20261221-lojas-5 venceu 24/12 18h sem entrega (cobrança 1): entregar ou dar o motivo até 25/12 18h.
 - erro a evitar: a conferência demorou 72 h depois da reentrega do Turing; conferir em 24 h.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 27.5 · bônus: +C$ 25 (3 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 55.5 · XP +30 (total 245.0) · saldo depois do pôquer C$ 343.4 (mesa 2 (levou o pote de C$ 80))
+- broche: bronze (1 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 0 · refações: 0 · aceite: 100%
+- ranking: 1º no setor · 6º na empresa · pontos: 25
+- produziu: Preço/assinatura virou reclamação repetida no Play; lojas-2: partes 1 a 3 sem dado inventado; Coleta diária de 19 a 25/12
+- a desejar: D-20261221-lojas-5 chegou 7 h depois do prazo, só depois da cobrança; Conferência da ted-1 com 48 h
+- parecer (Jeff Bezos): Semana limpa, sem erro e com aceite de 100%. É a condição da 062 cumprida, e eu reconheço. Recomenda: manter.
+- movimento: 1º de Lojas pela 5ª semana; 5 de 5 na tomada de cadeira; cumpriu a condição da 062 (aceite 100%). Broche Bronze.
+- pra subir: Entregar a lojas-2 de 31/12 no prazo; 55 XP pra Sênior.

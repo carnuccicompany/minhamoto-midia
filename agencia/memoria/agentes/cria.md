@@ -345,3 +345,17 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - recebi: cartão B aprovado só como preparo; **base da hipótese trocada**: o "~17%" era parcial de 21/12; o legado dá 26,5% no Android e 39,4% no iOS (Turing, 24/12). Critério novo: B contra o legado por código, no mesmo período, 30+ iniciados por braço, lojas separadas; abaixo disso "sem veredito", nunca "25% ou mais".
 - aprendi: o cartão A (3 dias, R$119,90 por ano) espera a P-006 B; não vai ao Léo agora (D-20261224-cria-2 resolvida pelo Shelby). Sua r1 citava "decisoes 22/12" e a linha não existia: agora está em decisoes.md. A D-20261224-cria-1 (texto dos 2 legados) foi cancelada: a pergunta é a 064, do Léo.
 - pendente: re-render do cartão B (F2-1 primeiro), nada sobe; 3 roteiros J1 a J3 da mkt-1 (27/12 10h).
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 20 (4 lançamentos) · multas: C$ 10 (1)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 130.0 · XP +20 (total 189.0) · saldo depois do pôquer C$ 688.3 (mesa 1 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 2 · refações: 1 · aceite: 80%
+- ranking: 1º no setor · 9º na empresa · pontos: 10
+- produziu: FAMILIAS.md com os 5 estilos aprovados; Pautas do IPVA SP na janela de 11 a 22/01; Iniciativa do cartão B, aprovada só como preparo
+- a desejar: D-20261210-dados-3 devolvida (CTA 'link na bio' mede o canal errado); master-9 23 h e dados-3 15 h depois do prazo; Conferiu a cria-1 do Escobar com 60,5 h; Hipótese do cartão B partiu do '~17%' já superado
+- parecer (Thomas Shelby): Entrega, mas chega tarde e uma volta. A base do cartão B estava velha. Setor no fundo pela soma. Recomenda: manter.
+- pets: fraco: a Marnevali passou acuadinha (era ok); a Fartuzzi encarou mais tempo.
+- movimento: sozinho no setor; humor fraco.
+- pra subir: Entregar no prazo e trocar a base do cartão B.

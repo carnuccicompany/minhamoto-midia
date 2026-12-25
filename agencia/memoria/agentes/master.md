@@ -308,3 +308,16 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - **Próximo degrau:** Diretor-Geral não sobe; é manter a cadeira rumo a Conselheiro.
 - **Conquista da semana:** pacote único de 25/12 levado e conferido às 12h; zero cobrança aberta no meu nome antes da Folha.
 - **Item que quero:** Royal Salute 21 (espero o padrão sair de Crise); Cohiba Behike no Elite.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 200.0 · bônus: +C$ 37.0 (1 lançamentos) · multas: C$ 20 (3)
+- gorjetas dos pets: nenhuma · elogio do dono: nenhum
+- semana: C$ 217.0 · XP +37.0 (total 226.6) · saldo depois do pôquer C$ 1353.2 (mesa 1 (perdeu a aposta))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 7 · refações: 1 · aceite: 75%
+- ranking: fora do ranking (Diretor-Geral)
+- produziu: Corrigiu 29 linhas de 15 arquivos que ainda tratavam '7 dias' como vigente (D-20261221-produto-4); Aplicou e testou o banco de frases das avaliações (D-20261221-dados-3); Pacote único de 6 linhas sim/não pros sócios
+- a desejar: Conferiu 6 entregas com 59 a 69 h, depois de cobrar o mesmo atraso dos diretores; D-20261222-master_auditor-de-entregas-1 devolvida pelo Ness e vencida há 70 h; A ata de 24/12 só subiu no dia 25/12 16h22
+- parecer (Thomas Shelby): Cabe ao Léo e ao Davi. Recomenda: cabe ao Léo e ao Davi.
+- movimento: sem movimento; o Diretor-Geral é avaliado pelo Léo e pelo Davi.
+- pra subir: Conferir as entregas da equipe em menos de 24 h e fechar a auditor-1.

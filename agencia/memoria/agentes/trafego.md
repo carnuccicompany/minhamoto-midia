@@ -394,3 +394,17 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - fiz: trafego-r1.md de 24/12 e 2 demandas (D-20261224-trafego-1 e -2). Pesquisa: nada novo oficial de 18 a 24/12; admakeai para em 07/12.
 - aprendi: alcance 28d caiu −1,4% de 23 para 24/12 (insights-2026-12-24.json); semana de 21/12 em 5,0% do alvo (resumo-pct.json, 23/12 22h36), abaixo dos 10–15% esperados.
 - pendente: 053, token UTMify, 064 sem resposta; sem número de campanha do MinhaMoto (22ª rodada); Greco deve master-13.
+
+## 2026-12-25 17:47 · Folha de sexta (feedback do Shelby)
+- salário: C$ 120.0 · bônus: +C$ 45 (9 lançamentos) · multas: C$ 0 (0)
+- gorjetas dos pets: Fogo da Marnevali, Carinho do Carnucci · elogio do dono: nenhum
+- semana: C$ 173.0 · XP +60 (total 190.0) · saldo depois do pôquer C$ 928.11 (mesa 3 (levou o pote de C$ 76.31))
+- broche: nenhum (0 semana(s) sem erro) · padrão: Crise (meta em 13,0% do alvo na semana de 14 a 20/12; autópsia sem culpado: faltou volume de teste)
+- erros da semana: 2 · refações: 0 · aceite: 100%
+- ranking: 1º no setor · 3º na empresa · pontos: 45
+- produziu: Regra de escala AP-1 e LC8 com freio; Regra de verba sem notebook; Linha sim/não da entrega parada de 21/12
+- a desejar: Deixou as 2 trafego-3 do Stark 95 h sem conferência; 'A verba vai pros Corretores' e '5% pra ≥ 10%' cortados pelo Shelby: chute sem coorte
+- parecer (Thomas Shelby): Nove aceitas, nenhuma refação. Diretor da Semana. Falta conferir a equipe dos outros no mesmo ritmo em que entrega. Recomenda: aumento.
+- pets: foda: a Marnevali soltou fogo pro alto e o Carnucci deitou do seu lado (era fraco na semana passada).
+- movimento: Diretor da Semana.
+- pra subir: Conferir as entregas que pede em 24 h.
