@@ -547,7 +547,7 @@ def titulo_nivel(img, t, k):
 def nome_moto(img, t, k):
     d = t - RONCOS[k]["revela"]; fim = (INI[k + 1] if k < 4 else T_SUA) - .10
     if d < .02 or t > fim: return
-    N = NIVEIS[k]; a = clamp((d - .02) / .07) * (1 - ease(prog(t, fim - .12, .12))); tam, _ = mm.cabe(N["nome"], 800, 124, 770, 1); txt(img, N["nome"], W / 2, 428, 800, tam, BRANCO, a, (1 + (.15 if EPI else .25) * (1 - ease(prog(d, .02, .26)))) * (1 + .0065 * d), tipo="nome" if d > .3 else "entra")
+    N = NIVEIS[k]; a = clamp((d - .02) / .07) * (1 - ease(prog(t, fim - .12, .12))); tam, _ = mm.cabe(N["nome"], 800, 124, 690, 1); txt(img, N["nome"], W / 2, 428, 800, tam, BRANCO, a, (1 + (.15 if EPI else .25) * (1 - ease(prog(d, .02, .26)))) * (1 + .0065 * d), tipo="nome" if d > .3 else "entra")
     b = ease(prog(d, .55, .3)); desce = any(c in "gjpqy" for c in N["nome"]); txt(img, N["linha"], W / 2, 428 + tam * (.52 if desce else .42) + 38 + 14 * (1 - b), 600, 38, (176, 212, 255), a * b, tipo="sub")
 
 def legenda(img, t):
@@ -643,6 +643,18 @@ def ui_baixe(img, t):
         if a <= 0: continue
         if q > .02: g = Image.new("RGBA", (im.width + 120, im.height + 120), AZUL_CLARO + (0,)); m = Image.new("L", g.size, 0); ImageDraw.Draw(m).rounded_rectangle([60, 60, 59 + im.width, 59 + im.height], 12, fill=255); g.putalpha(m.filter(ImageFilter.GaussianBlur(17))); mm.cola_centro(img, g, cx, cy, a * q * .85, k)
         mm.cola_centro(img, im, cx, cy, a, k); reg("selos", (cx - im.width * k / 2, cy - im.height * k / 2, cx + im.width * k / 2, cy + im.height * k / 2), a)
+    cr = credito_sons()                                     # CC BY pede crédito: pequeno, embaixo dos selos, sem falar (Léo, 25/12)
+    if cr:
+        tam = 22
+        while larg(cr, 500, tam) > 780 and tam > 16: tam -= 1
+        txt(img, cr, W / 2, 1446, 500, tam, (150, 170, 205), .8 * ease(prog(d, .3, .3)), 1, tipo="credito")
+
+def credito_sons():
+    """autores dos sons CC BY do episódio, numa linha: "Sons: A e B (freesound.org, CC BY, editados)"."""
+    if not EPI: return ""
+    au = list(dict.fromkeys(x[2] for x in EPI["SOM"] if x[3].upper().startswith("CC BY")))
+    if not au: return ""
+    return "Sons: " + (", ".join(au[:-1]) + " e " + au[-1] if len(au) > 1 else au[0]) + " (freesound.org, CC BY, editados)"
 
 def desenha(t, com_cena=True):
     t = min(t, DUR - 1e-3); img = (filme(cena3d(t), t) if com_cena else Image.new("RGB", (W, H))).convert("RGBA"); CAIXAS.clear(); k = nivel_em(t)

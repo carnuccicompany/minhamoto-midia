@@ -76,3 +76,129 @@ Crédito na legenda: "Sons: yvesabox (freesound.org/s/643605). Licença CC BY, t
 Crédito na legenda: não precisa.
 
 Versões das licenças CC BY, vistas na página de cada som em 20/12: 414263, 107228 e 643605 são 4.0 (https://creativecommons.org/licenses/by/4.0/); 218352 é 3.0 (https://creativecommons.org/licenses/by/3.0/).
+
+## Lote 2 (25/12): episódios 07 a 16
+
+Licença de cada som conferida na própria página em 25/12. A tela mostra o crédito pequeno no fim; a legenda do post leva o texto abaixo.
+
+## Episódio 07: Do dia a dia
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | YBR 125 | Um cilindro, 125 cc | https://freesound.org/s/499236/ (a partir de 20 s) | 16HPanskaFantys_Tomas | CC0 |
+| Esquentou | Gixxer 150 | Um cilindro, 150 cc | https://freesound.org/s/510227/ (a partir de 48 s) | Singular_Estudio | CC0 |
+| Ouvido de oficina | CB 400 | Quatro em linha, 400 cc | https://freesound.org/s/362940/ (a partir de 22 s) | AlexanderChe | CC0 |
+| Casca grossa | MT-03 | A antiga: um cilindro, 660 cc | https://freesound.org/s/368211/ (a partir de 3.5 s) | dycmaster | CC BY |
+| Quase impossível | Suzuki GS 125 | Um cilindro, 125 cc | https://freesound.org/s/515601/ (a partir de 16.8 s) | artesmediales | CC0 |
+
+Crédito na legenda: "Sons: dycmaster (freesound.org/s/368211). Licença CC BY, trechos cortados e com volume ajustado."
+
+## Episódio 08: Esportivas
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | Hayabusa | Quatro em linha, 1.300 cc | https://freesound.org/s/49326/ (a partir de 4.6 s) | Heigh-hoo | CC0 |
+| Esquentou | Fireblade | Honda, quatro em linha | https://freesound.org/s/22719/ (a partir de 10 s) | Erdie | CC BY |
+| Ouvido de oficina | Ninja ZX-6R | Kawasaki, quatro em linha | https://freesound.org/s/428191/ (a partir de 4 s) | Hurry_Joe33 | CC0 |
+| Casca grossa | Panigale V4 | Ducati, quatro em V | https://freesound.org/s/584115/ (a partir de 9 s) | rsn267 | CC0 |
+| Quase impossível | VFR 1200 | Honda, V4 de 1.200 cc | https://freesound.org/s/245449/ (a partir de 5 s) | VFR1200FD | CC BY |
+
+Crédito na legenda: "Sons: Erdie (freesound.org/s/22719), VFR1200FD (freesound.org/s/245449). Licença CC BY, trechos cortados e com volume ajustado."
+
+## Episódio 09: Lendas antigas
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | Enfield Bullet | Um cilindro, de 1970 | https://freesound.org/s/159326/ (a partir de 0.5 s) | ashimda | CC0 |
+| Esquentou | Harley XLCH | V2 de 1.000 cc, de 1974 | https://freesound.org/s/483375/ (a partir de 24 s) | NickPeeters | CC BY |
+| Ouvido de oficina | GSX 1100E | Quatro em linha, anos 80 | https://freesound.org/s/54588/ (a partir de 7.6 s) | delphidebrain | CC BY |
+| Casca grossa | Jawa 250 | Dois tempos, de 1956 | https://freesound.org/s/255255/ (a partir de 20 s) | YleArkisto | CC BY |
+| Quase impossível | Ural 650 | Boxer russa, com sidecar | https://freesound.org/s/255124/ (a partir de 18 s) | YleArkisto | CC BY |
+
+Crédito na legenda: "Sons: NickPeeters (freesound.org/s/483375), delphidebrain (freesound.org/s/54588), YleArkisto (freesound.org/s/255255), YleArkisto (freesound.org/s/255124). Licença CC BY, trechos cortados e com volume ajustado."
+
+## Episódio 10: Partida a frio
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | R 1150 GS | Boxer, partida a frio | https://freesound.org/s/499235/ (a partir de 8 s) | 16HPanskaFantys_Tomas | CC0 |
+| Esquentou | XL 250S | Um cilindro, de 1981 | https://freesound.org/s/202809/ (a partir de 0 s) | bone666138 | CC0 |
+| Ouvido de oficina | CRM 250 | Dois tempos, 250 cc | https://freesound.org/s/148855/ (a partir de 1 s) | martian | CC BY |
+| Casca grossa | F 650 GS | Um cilindro, 650 cc | https://freesound.org/s/499238/ (a partir de 8.6 s) | 16HPanskaFantys_Tomas | CC0 |
+| Quase impossível | DR-Z 400 | Um cilindro, 400 cc | https://freesound.org/s/671044/ (a partir de 7.6 s) | Flares.fr | CC0 |
+
+Crédito na legenda: "Sons: martian (freesound.org/s/148855). Licença CC BY, trechos cortados e com volume ajustado."
+
+## Episódio 11: Scooters e cinquentinhas
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | Vespa | Scooter italiana, da Piaggio | https://freesound.org/s/237144/ (a partir de 3 s) | GiovanniProvenzale | CC BY |
+| Esquentou | Kinetic Honda | Scooter indiana, sem câmbio | https://freesound.org/s/277266/ (a partir de 1 s) | rsn267 | CC0 |
+| Ouvido de oficina | Gilera Runner | 50 cc, dois tempos | https://freesound.org/s/140384/ (a partir de 22 s) | lovretta | CC0 |
+| Casca grossa | Velosolex | Ciclomotor francês, de 1969 | https://freesound.org/s/192354/ (a partir de 8 s) | driet | CC BY |
+| Quase impossível | Derbi GPR 50 | 50 cc, esportiva | https://freesound.org/s/127592/ (a partir de 13 s) | ahnoj | CC0 |
+
+Crédito na legenda: "Sons: GiovanniProvenzale (freesound.org/s/237144), driet (freesound.org/s/192354). Licença CC BY, trechos cortados e com volume ajustado."
+
+## Episódio 12: Pegou ou não pegou?
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | Pegou | YBR 125, no pedal | https://freesound.org/s/499232/ (a partir de 5.5 s) | 16HPanskaFantys_Tomas | CC0 |
+| Esquentou | Não pegou | YBR 125, girando sem pegar | https://freesound.org/s/499229/ (a partir de 1.8 s) | 16HPanskaFantys_Tomas | CC0 |
+| Ouvido de oficina | Pegou | Honda 125, na sexta tentativa | https://freesound.org/s/574322/ (a partir de 8 s) | 3bagbrew | CC0 |
+| Casca grossa | Não pegou | Harley antiga | https://freesound.org/s/675217/ (a partir de 0.5 s) | craigsmith | CC0 |
+| Quase impossível | Morreu na saída | F 650 GS, apagou ao sair | https://freesound.org/s/499264/ (a partir de 8.5 s) | 16HPanskaFantys_Tomas | CC0 |
+
+Crédito na legenda: não precisa.
+
+## Episódio 13: Que corrida é essa?
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | MotoGP | Corrida em Assen, na Holanda | https://freesound.org/s/277708/ (a partir de 36 s) | Nielsvdb | CC0 |
+| Esquentou | Motocross | YZ 450F, na pista de terra | https://freesound.org/s/192399/ (a partir de 0 s) | madmini | CC BY |
+| Ouvido de oficina | Arrancada | Duas Suzuki lado a lado | https://freesound.org/s/825290/ (a partir de 0.5 s) | inspire153 | CC0 |
+| Casca grossa | Corrida de pista | Hornet 600 preparada | https://freesound.org/s/83155/ (a partir de 25 s) | martian | CC0 |
+| Quase impossível | Corrida clássica | Norton de corrida, 1976 | https://freesound.org/s/254648/ (a partir de 4 s) | YleArkisto | CC BY |
+
+Crédito na legenda: "Sons: madmini (freesound.org/s/192399), YleArkisto (freesound.org/s/254648). Licença CC BY, trechos cortados e com volume ajustado."
+
+## Episódio 14: Europeias
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | Monster 696 | Ducati, dois em V | https://freesound.org/s/210532/ (a partir de 16 s) | Sclolex | CC0 |
+| Esquentou | Super Duke | KTM, dois em V | https://freesound.org/s/660686/ (a partir de 10 s) | RandomRecord19 | CC BY |
+| Ouvido de oficina | Benelli 502C | Dois em linha, 500 cc | https://freesound.org/s/737778/ (a partir de 4 s) | Vrymaa | CC0 |
+| Casca grossa | Moto Guzzi | V2 transversal, 950 cc | https://freesound.org/s/254224/ (a partir de 0.5 s) | YleArkisto | CC BY |
+| Quase impossível | R 1150 GS | Boxer, 1.150 cc | https://freesound.org/s/23219/ (a partir de 31 s) | Noizemaker | CC0 |
+
+Crédito na legenda: "Sons: RandomRecord19 (freesound.org/s/660686), YleArkisto (freesound.org/s/254224). Licença CC BY, trechos cortados e com volume ajustado."
+
+## Episódio 15: Americanas
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | Heritage Softail | Harley FLSTC, V2 | https://freesound.org/s/178111/ (a partir de 0.3 s) | garysanford | CC BY |
+| Esquentou | Sportster | Harley, V2 a 45 graus | https://freesound.org/s/743981/ (a partir de 46 s) | BranCorvus | CC0 |
+| Ouvido de oficina | Victory Vision | V2 de 1.700 cc, de 2014 | https://freesound.org/s/632631/ (a partir de 2.5 s) | reg7783 | CC0 |
+| Casca grossa | Shovelhead | Harley, motor Shovelhead | https://freesound.org/s/185077/ (a partir de 95 s) | klankbeeld | CC BY |
+| Quase impossível | Harley a nitro | V2 de arrancada, a nitro | https://freesound.org/s/166101/ (a partir de 10 s) | Ears68 | CC0 |
+
+Crédito na legenda: "Sons: garysanford (freesound.org/s/178111), klankbeeld (freesound.org/s/185077). Licença CC BY, trechos cortados e com volume ajustado. Shovelhead: "sound from http://www.freesound.org/people/klankbeeld/" (forma pedida pelo autor)."
+
+## Episódio 16: Quantas cilindradas?
+
+| Nível | Resposta | Moto | Som | Autor | Licença |
+|---|---|---|---|---|---|
+| Moleza | 125 cc | Yamaha, gravada em 1975 | https://freesound.org/s/256051/ (a partir de 24 s) | YleArkisto | CC BY |
+| Esquentou | 250 cc | Yamaha YZ 250 | https://freesound.org/s/192395/ (a partir de 0 s) | madmini | CC BY |
+| Ouvido de oficina | 600 cc | Honda Hornet 600 | https://freesound.org/s/181161/ (a partir de 16 s) | martian | CC0 |
+| Casca grossa | 650 cc | Suzuki Bandit 650S | https://freesound.org/s/734120/ (a partir de 192 s) | Sadiquecat | CC0 |
+| Quase impossível | 1.000 cc | Honda Fireblade | https://freesound.org/s/22459/ (a partir de 3 s) | Erdie | CC BY |
+
+Crédito na legenda: "Sons: YleArkisto (freesound.org/s/256051), madmini (freesound.org/s/192395), Erdie (freesound.org/s/22459). Licença CC BY, trechos cortados e com volume ajustado."
+
+Versões CC BY (lote 2): 368211 é 3.0; 22719 é 4.0; 245449 é 3.0; 483375 é 4.0; 54588 é 4.0; 255255 é 4.0; 255124 é 4.0; 148855 é 4.0; 237144 é 4.0; 192354 é 3.0; 192399 é 4.0; 254648 é 4.0; 660686 é 4.0; 254224 é 4.0; 178111 é 3.0; 185077 é 4.0; 256051 é 4.0; 192395 é 4.0; 22459 é 4.0.

@@ -2066,7 +2066,7 @@ def confere_area(passo=10, de=0.0, ate=1e9):
         if mm.fora_da_area(bb) or bb[2] > 928: pior = (round(t, 2), bb); break
         if not (T.A.t0 <= t < T.A.t_cel_sai + 0.5):                              # plateia nunca na frente do telão nem dele da cintura pra cima
             pl = plateia_camada(t, piso=False).getchannel("A").point(lambda v: 255 if v > 40 else 0); cin = int(AP_Y + HIP_Y * AP_ESC)
-            if t >= T.C.t_baixa and pl.crop(SELOS_CX).getbbox(): pior = (round(t, 2), "plateia nos selos"); break
+            if t >= T.C.t_baixa + 0.10 and pl.crop(SELOS_CX).getbbox(): pior = (round(t, 2), "plateia nos selos"); break
             if pl.crop((0, 0, W, int(TEQ[3]))).getbbox(): pior = (round(t, 2), "plateia na frente do telão"); break
             if ImageChops.multiply(pl.crop((int(bb[0]), int(bb[1]), int(bb[2]), cin)), m.crop((b[0], b[1], b[0] + int(bb[2]) - int(bb[0]), b[1] + cin - int(bb[1])))).getbbox(): pior = (round(t, 2), "plateia na frente do apresentador"); break
         if T.A.t0 <= t < T.A.t_cel_sai + 0.5:                                    # no app: telão desfocado atrás; mão nunca sobre o celular

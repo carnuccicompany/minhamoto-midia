@@ -135,9 +135,9 @@ def lateral(A, P, Z=None): A.poli([(330, 700), (470, 742), (540, 690), (520, 560
 
 
 # ====================================================================================================================
-def rua(S=1.0):
+def rua(S=1.0, cor=(.55, .03, .028)):
     """street pequena: um cilindro, rodas finas de liga, bolhinha e escape longo."""
-    A = em.Arte(S); P = pintura((.55, .03, .028)); E, D = (0, 300), (1330, 300); A.garfo((1100, 950), (1316, 300), 20, False, CROMO, ALU)
+    A = em.Arte(S); P = pintura(cor); E, D = (0, 300), (1330, 300); A.garfo((1100, 950), (1316, 300), 20, False, CROMO, ALU)
     rodas(A, E, D, 300, 300, "liga", PRETO, MOTOR, 6, -78, 124, perfil=76); berco(A); balanca(A, E); amort2(A, E, PRETO); recheio(A, (480, 440, 720, 720), 16, 5); sai = mono(A, 12, 7, 164, 0, FERRO, FERRO)
     A.tubo([sai, (950, 620), (965, 420), (880, 210), (700, 165), (480, 175)], 19, CROMO, ao=.8); ponteira(A, (500, 176), (-150, 268), 44, PRETO, ALU); A.barra((330, 262), (60, 300), 46, CROMO, 10, sulcos=[([(310, 264), (80, 297)], 12, 5)]); pedal(A, (420, 300))
     rabeta(A, P); A.tubo([(-200, 900), (-230, 960), (-60, 950), (80, 900)], 11, PRETO); banco_reto(A, n=2); lateral(A, P, (.75, .78, .82))
@@ -147,9 +147,9 @@ def rua(S=1.0):
     A.poli([(1150, 930, 1), (1180, 1050), (1216, 1062), (1270, 960, 1), (1220, 930)], VIDRO, 8, 8, ao=.2); A.poli([(1130, 930), (1220, 960), (1290, 900), (1312, 820), (1270, 745, 1), (1180, 760), (1130, 840)], P, 30, 22); A.poli([(1236, 905), (1285, 885), (1302, 820), (1270, 770), (1226, 790)], LENTE, 16, 12, emis=.7); optica(A, (1264, 840), 22, 40); A.farol = (1285, 838)
     b = guidao(A, "alto", FOSCO); A.retrovisor((b[0], b[1]), (b[0] - 40, b[1] + 130), 100, 62, 14); pisca(A, (1180, 770), (1206, 730), 17); pisca(A, (-120, 790), (-136, 744), 16); return A.final()
 
-def super_(S=1.0):
+def super_(S=1.0, cor=(.10, .52, .05), G=(.02, .022, .028)):
     """esportiva de pista: carenagem bicuda, rabeta alta e fina, ponteira curta."""
-    A = em.Arte(S); P = pintura((.10, .52, .05), 1.1, .05); G = (.02, .022, .028); E, D = (0, 312), (1400, 300); A.farol = (1478, 800); A.garfo((1170, 850), (1386, 300), 27, True, OURO, CROMO)
+    A = em.Arte(S); P = pintura(cor, 1.1, .05); E, D = (0, 312), (1400, 300); A.farol = (1478, 800); A.garfo((1170, 850), (1386, 300), 27, True, OURO, CROMO)
     rodas(A, E, D, 312, 300, "liga", PRETO, MOTOR, 5, 108, 156); fundo_vao(A, [(300, 690), (560, 640), (950, 700), (1130, 820), (1200, 600), (1000, 170), (420, 160), (260, 420)])
     A.poli([(-58, 345), (120, 400), (420, 450), (520, 380), (470, 270), (120, 262), (-58, 280)], ALU, 22, 16, sulcos=[(curva([(40, 328), (420, 372)], False), 24, 7)]); A.disco(E, 27, FERRO, 9); A.poli([(320, 620), (480, 700), (620, 560), (600, 330), (500, 200), (390, 260), (420, 440)], MOTOR, 26, 14); A.mola((470, 620), (430, 420), 54, 7, OURO, 12)
     A.tubo([(680, 160), (520, 180), (420, 250)], 34, CROMO_ESC, ao=.8); A.poli([(380, 210), (440, 300), (380, 390), (60, 520), (6, 480), (10, 390), (60, 350), (280, 218)], PRETO, 46, 30, ao=.9, ao_r=20); A.poli([(64, 522, 1), (0, 494), (-6, 400), (54, 350, 1), (84, 440)], ALU_CLARO, 20, 10); A.disco((14, 444), 24, FURO, 5)
@@ -321,9 +321,9 @@ def versys(S=1.0):
     return aventura(S, pintura((.085, .33, .05)), pintura((.05, .055, .065)), (.02, .022, .028), m, ("liga", PRETO, MOTOR, 5, 96), False, 170, D=(1400, 300), R=(315, 300), pneu="rua", escape=False, farol="alto", garfo_=(27, True, FOSCO, CROMO, .58)).final()
 def boxer_(S=1.0): return aventura(S, pintura((.60, .63, .67)), pintura((.05, .055, .065)), (.03, .12, .55), boxer, ("liga", FERRO, ALU, 5, 92), True, 210, D=(1440, 325), R=(320, 325), farol="torto", mala=True, garfo_=(26, False, CROMO, ALU, .40)).final()
 
-def vespa(S=1.0):
+def vespa(S=1.0, cor=(.42, .62, .60)):
     """scooter de lata: carroceria inteira, avental, rodinha, farol no guidão e motor 2 tempos escondido na traseira."""
-    A = em.Arte(S); P = pintura((.42, .62, .60), 1.1); E, D = (40, 232), (1330, 232); R = 232
+    A = em.Arte(S); P = pintura(cor, 1.1); E, D = (40, 232), (1330, 232); R = 232
     A.tubo([(1086, 1040), (1190, 560), (1290, 300)], 26, FERRO); rodas(A, E, D, R, R, "liga", ALU, ALU_CLARO, 5, -70, -70, perfil=86); A.tubo([(1226, 520), (1284, 300), (D[0], D[1])], 24, ALU, 20); A.mola((1250, 480), (1322, 290), 44, 7, CROMO, 10); A.disco(D, 40, CROMO, 14)
     A.poli([(130, 230), (260, 340), (420, 350), (470, 250), (380, 170), (220, 160)], MOTOR, 24, 14); A.aletas((330, 260), 150, 110, 80, 6, FERRO, MOTOR); ponteira(A, (330, 150), (-150, 130), 34, FERRO, None, 20); A.barra((40, 232), (300, 236), 70, ALU, 20)
     A.poli([(470, 360, 1), (520, 250), (700, 215), (900, 226), (1030, 290), (1110, 430), (1130, 600), (1112, 800), (1076, 1000), (1030, 1010), (1040, 800), (1030, 600), (985, 430), (900, 338), (760, 318), (600, 330)], P, 34, 24, sulcos=[(curva([(1080, 960), (1096, 700), (1060, 420), (940, 268), (720, 246)], False), 6, 6)]); A.tubo([(1072, 1004), (1124, 800), (1142, 600), (1120, 426), (1040, 282), (900, 214)], 9, CROMO, ao=.3)
@@ -339,7 +339,11 @@ def vespa(S=1.0):
 interceptor = lambda S=1.0: _interceptor(S, _m_int)
 def _m_int(A): linha(A, 2, 14, ALU, ALU_CLARO, 8, 230, CROMO, 22, boca=(800, 150)); ponteira(A, (800, 148), (-210, 300), 47, CROMO); pedal(A)
 TODAS = dict(rua=rua, super=super_, rocket=rocket, boxer=boxer_, vespa=vespa, mz=mz, nsu=nsu, chopper=chopper, monster=monster, xsr=xsr, mt09=mt09, scrambler=scrambler, touring=touring, cb750=cb750, interceptor=interceptor, speed=speed, cb350=cb350, africa=africa, versys=versys, f800=f800,
-             custom=em.custom, trail=em.trail, naked=em.naked)
+             custom=em.custom, trail=em.trail, naked=em.naked,
+             # variações de cor (lote 2, 25/12): o mesmo desenho, outra pintura, pra não repetir a moto no mesmo episódio
+             rua_azul=lambda S=1.0: rua(S, (.02, .10, .45)), rua_preta=lambda S=1.0: rua(S, (.035, .037, .045)), rua_branca=lambda S=1.0: rua(S, (.70, .72, .75)),
+             super_azul=lambda S=1.0: super_(S, (.02, .12, .55), (.75, .77, .80)), super_vermelha=lambda S=1.0: super_(S, (.60, .02, .02), (.75, .77, .80)), super_laranja=lambda S=1.0: super_(S, (.80, .30, .01)), super_preta=lambda S=1.0: super_(S, (.035, .037, .045), (.60, .02, .02)),
+             vespa_vermelha=lambda S=1.0: vespa(S, (.58, .03, .03)), vespa_creme=lambda S=1.0: vespa(S, (.75, .66, .45)), vespa_azul=lambda S=1.0: vespa(S, (.05, .18, .55)))
 
 if __name__ == "__main__":
     from PIL import Image
