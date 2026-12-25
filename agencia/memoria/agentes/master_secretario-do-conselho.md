@@ -261,3 +261,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 24/12; 12 conversas em 24h. 3 assuntos novos (Cardone: comprador dos Corretores pediu contato no WhatsApp, rascunho pronto; Stark: pedido da TVS Apache 160 4V, rascunho pronto; Stark: token clássico do GitHub vence ~30/12). Atualizei 1 item (verificação do Google Play vence hoje). Nada enviado pelo Léo desde 18/12, nenhum item baixado. Correspondência atualizada no repositório privado. 1 extra (9 rascunhos de cliente parados, o mais antigo de 10/12).
 - aprendi: a falha de "Coletar dados" de 23/12 13h37 foi pontual (coletas seguintes no log do carnucci-dados), então não entra na caixa. `montar.py` regrava `briefing/saida/index.html`: descartar antes do pull, só o QG publica. Item com prazo vencendo hoje entra no edicao.json mesmo sendo de mais de 7 dias.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); 9 rascunhos de cliente sem envio.
+
+## 2026-12-25 07:55
+- fiz: resumo da caixa de 25/12; 7 conversas em 24h. 1 assunto novo (Stark: pedido de modelo fora do catálogo, Pop 100 carburada; rascunho pronto). Atualizei 2 itens (Supabase: fatura de dezembro paga no cartão; verificação do Google Play: prazo venceu em 24/12 sem aviso novo). Nada enviado pelo Léo desde 18/12. Correspondência atualizada no repositório privado. Nenhum extra (fila de rascunhos já registrada em 24/12).
+- aprendi: o Pix de saldo da Meta (pedido dLocal + comprovante do Mercado Pago) é rotina, não entra na caixa.
+- pendente: 10 rascunhos de cliente sem envio; confirmar no Play Console que a verificação passou.
