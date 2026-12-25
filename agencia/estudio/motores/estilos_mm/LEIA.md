@@ -42,7 +42,7 @@ Mire em menos de 0,4 s por quadro.
 - **1º segundo:** movimento + o elemento mais forte da peça. Proibido abrir parado ou com celular e pergunta genérica.
 - **Corpo:** prova com tela REAL do app. A tela prova a frase (falou de histórico → Histórico; nunca tela genérica).
 - **CTA:** use `mm.cta(img, t_local)` (4 s; logo, "Baixe agora o MinhaMoto na App Store e no Google Play", cartão
-  "7 dias grátis · Depois, apenas R$ 19,90", botão que recebe o toque, selos mais embaixo). Ele entra quando começa a fala ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo só com OK do Léo (D-20261217-produto-3).
+  "7 dias grátis · Depois, apenas R$ 19,90", botão que recebe o toque, selos mais embaixo). Ele entra quando começa a fala ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale desde 18/12, quando a 1.0.9 chegou na App Store, decisoes.md): prazo só com OK do Léo (D-20261217-produto-3).
   do CTA e fica no mínimo 4 s. Pode trocar o fundo (`fundo=False`) pra combinar com o estilo, mantendo contraste.
 - Duração alvo: 25 a 35 s. Ritmo de corte médio. Nenhum quadro vazio em transição (o próximo elemento entra antes de o
   anterior sumir). Nenhum trecho parado por mais de 1,5 s.
@@ -63,7 +63,7 @@ Mire em menos de 0,4 s por quadro.
   (a placa fictícia da tela do app pode aparecer na tela do app).
 - Mecânico é parceiro, nunca vilão. Sem palavrão. Português com "você" (nunca "tu", nunca imperativo de tu).
 - Nunca prometer o que o app não faz; nunca citar outro app; número em R$ só o que está na tela real.
-- Preço só "R$ 19,90", **nunca "por mês"/"/mês"**. "7 dias grátis" só no cartão do CTA. ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale quando a 1.0.9 chegar na loja, decisoes.md:204): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
+- Preço só "R$ 19,90", **nunca "por mês"/"/mês"**. "7 dias grátis" só no cartão do CTA. ⚠️ **OFERTA MUDOU pra 3 dias (Davi, 17/12; vale desde 18/12, quando a 1.0.9 chegou na App Store, decisoes.md): prazo não vai pra peça nem resposta sem OK do Léo (D-20261217-produto-3).**
 - Ícone é apoio (pequeno, discreto). Um tratamento de cor por peça. Painel de moto só em km/h.
 - Causa técnica crível pra quem entende de moto.
 - **Feito do zero:** não copie o visual dos vídeos antigos do Davi (3D low-poly de moto azul na cidade à noite com

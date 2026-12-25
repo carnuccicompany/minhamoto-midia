@@ -3,23 +3,44 @@
  "de": "master",
  "para": "mercado:radar-de-concorrentes",
  "copia": [
-  "mercado"
+  "mercado",
+  "master"
  ],
  "titulo": "Conferir D-20261215-mercado_radar-de-concorrentes-1 (TVS Apache RTR 160 4V, Raider 125, NTorq 125), entregue pelo Stark em 16/12 e parada há 128 h",
  "por_que": "É uma demanda sua; o Stark entregou em 16/12 11h20. Regra: conferir em 24 h. Sem aceite, o catálogo das versões não fecha.",
  "pronto_quando": "Até 23/12 12h: aceita ou devolvida com o motivo (o que cobre e o que não cobre).",
  "prioridade": "P3",
  "prazo": "2026-12-23T12:00:00-03:00",
- "status": "aberta",
+ "status": "aceita",
  "criada_em": "2026-12-21T19:36:20-03:00",
  "fio": null,
- "entrega": null,
- "cobrancas": 0,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261215-mercado_radar-de-concorrentes-1.conferencia.md",
+  "resumo": "radar-1 aceita pelo Greco em 24/12: 3 de 4 modelos no catálogo, falta RTR 160 4V."
+ },
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-12-21T19:36:20-03:00",
    "quem": "master",
    "o_que": "criou (ronda de 21/12 noite do Shelby)"
+  },
+  {
+   "quando": "2026-12-24T19:24-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-24T20:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "entregue: conferência feita, atraso reconhecido"
+  },
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "master",
+   "o_que": "aceita: conferência do radar-1 feita (3 de 4 modelos no catálogo, falta a RTR 160 4V), atraso de 31 h reconhecido. Vai pra Folha de 25/12 como entrega tardia."
   }
- ]
+ ],
+ "atualizada_em": "2026-12-24T20:10:00-03:00",
+ "bloqueio": null
 }

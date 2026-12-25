@@ -380,3 +380,16 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 
 ## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
 - Shelby (21/12): D-20261210-dados-3 parada há 143 h sem aceite; D-20261211-ted-1 devolvida pelo Ted (prazo novo 22/12 12h, cobrança zerada em 1). Demanda D-20261221-master-8. Boa: a hora em toda % (a diferença 12% × 13% era a hora). Sua iniciativa RevenueCat → PostHog virou a decisão 3 do Davi.
+
+## 2026-12-24 · Rodada 1 do Conselho
+- fiz: escrevi dados-r1; criei D-20261224-dados-1 (Shelby), -2 (Escobar), -3 (Hemingway). Rodei o PostHog: zero evento `rc_*` em 30 dias.
+- aprendi: `compra_iniciada` tem `origem_campanha` (nome do anúncio|id; "None" sem código), `origem_midia` (ig/FB/organico), `origem_status`, `versao_app`, `plataforma`, `modo`. Ensaio 18/12 a 24/12 (builds ≥ mxsexwod): confirmou ÷ iniciou nos anúncios legados Android 26,5% (100+), iOS 39,4% (30 a 99); sem código <30. Alcance 28d: +66,1% de 14 a 24/12; revisão da Meta mudou 23/12 de um arquivo pro outro (-1,4%), então citar sempre o arquivo e a hora. Doc da integração RevenueCat → PostHog não abriu (permissão): `store` e `is_trial_conversion` continuam não confirmados.
+- erro a evitar: declarar `D-20261221-produto-1` e `-cria-3` vencidas só na rodada seguinte; "sem dado + quem libera" no dia do prazo.
+- pendente: sim/não do Davi (integração); coorte de 3 dias fecha 26/12; 27/12 leitura; produto-1 até 25/12 12h.
+## Minha ambição (atualizada em 24/12/2026)
+- **Próximo degrau:** seguir Diretor rumo ao Conselheiro; prova = teste → pago por loja da coorte de 3 dias em % em 27/12. **Conquista:** Previu o gargalo (integração desligada = nenhuma divisão por loja). **Item:** Omega Speedmaster.
+
+## 2026-12-24 · Ronda do Shelby (correção acionada)
+- fiz/recebi: D-20261224-master-1 (P2, 25/12 18h): conferir D-20261220-dados-1 (83 h parada) e o banco de frases da D-20261221-dados-3 na 1ª coleta de 25/12. O Shelby aceitou no seu lugar a D-20261217-dados-2 (84 h) e a D-20261211-ted-1, e aplicou o diff do Ted em scripts/avaliacoes.py com scripts/banco_frases.py (teste em cópia: 23 registros).
+- aprendi: conferência acima de 24 h pela 2ª ronda seguida (master-8 de 21/12 já cobrou 143 h); vai pra Folha de 25/12 se a master-1 não fechar.
+- pendente: abrir banco-frases.json depois da coleta de 25/12 e escrever quantos registros tem e o status sem ERRO.

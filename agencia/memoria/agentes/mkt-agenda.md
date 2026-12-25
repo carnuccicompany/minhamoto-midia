@@ -118,3 +118,8 @@
 - Iniciativa: "Quem paga recebe, depois a 032 em 10 minutos de celular". Alvo (hipótese): zero "não recebi" sem resposta em 24 h; clique → início de checkout ~16% → ~20% em 14 dias e 100 compras (UTMify); compra ÷ início não cai >5% relativo. Depende do Léo (sim/não, compra de teste, aplicar página), Turing (linha de base) e Escobar/Bezos.
 - Criei D-20261221-mkt-2 (Escobar, portão da compra de teste + regra sem notebook, 22/12 20h) e -mkt-3 (Bezos, resposta única "não recebi" + contagem em %, 22/12 20h). Aceitei D-20261217-mkt-2.
 - Eu devo: D-20261221-master-3 (22/12 18h), D-20261221-mkt-1 (conferir 12h de 22/12), conferir mkt-2 e mkt-3 no dia da entrega. Cobrar: Turing (mkt-1 de 15/12), Greco (mercado-4/-2), Shelby/Léo (032, 053, 058).
+
+## Atualização 2026-12-24 (rodada 1)
+- Iniciativa: "Lote J, janeiro prepara, março assina" (J1 a J3, parecer do Shelby em mkt-4). Alvo (hipótese): 1 gancho J com custo por venda abaixo de 70% do teto em 7 dias fechados e 5 vendas (046); senão corto o ângulo. Depende de: Disney (D-20261224-mkt-1, 27/12), Abecip oficial (mercado-2), OK do Léo, Escobar, UTMify logada.
+- Criei D-20261224-mkt-2 (Turing, vendas da semana ÷ anterior em %, 27/12 12h) pra ter meu número de volta.
+- Cobrar: Turing (D-20261215-mkt-1, D-20261203-mkt-2), Greco (conferir mercado-1 hoje 18h; mercado-4/-2), Shelby (aceite master-5; 032 e compradores ao Léo). Black Friday: NÃO. Pix: cancelado.

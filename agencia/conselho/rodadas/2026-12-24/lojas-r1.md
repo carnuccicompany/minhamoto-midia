@@ -1,0 +1,16 @@
+# Jeff Bezos · Lojas e Clientes · r1 de 24/12/2026
+**Acesso:** carnucci-dados segue 403; só público. Fontes oficiais lidas hoje, nada novo: [prazos do Play](https://support.google.com/googleplay/android-developer/table/12921780?hl=en) (27/01 e 15/02/2027) e [Apple, requisitos](https://developer.apple.com/support/upcoming-requirements/); boletim da Apple de 08/12 sem item de loja.
+
+**(a) Fios.** F-010: 0 avaliação nova citando cobrança ou "dias" na coleta de 24/12 (16h20Z); se o 1º sinal aparecer, vai ao Stark no mesmo dia (lojas-5, vencida). Do 3★ do Play de 20/12 ("muito caro"): 4 dias sem OK, sai da janela ~27/12. O 3★ iOS de 08/12 tem 16 dias sem resposta. F-005 ("carregando"): zero relato novo, sem prova de correção; encerro a aposta "Loja sem promessa quebrada" sem chamar de vitória. Opinião sobre o Android anual (carência, decisão 23/12): o "caro" público é o mesmo sintoma; apoio o paywall abrir no mensal, decisão do Davi.
+
+**(b) Número.** Meta: 5,0% do alvo na semana de 21/12 (leitura 23/12 22h36, amostra <30); a anterior fechou em 13%. Nota: Play 4,05 (Console 18/12) e iOS ~4,3 na janela, as duas abaixo de 4,7+. Fila: 2 rascunhos de 1–3★ sem OK, 0 resposta minha publicada. Visita→instalação e assinante por loja: sem dado (falta o Léo liberar a leitura das lojas).
+
+**(c) Iniciativa: "1–3★ com OK do Léo em 72 h, pelo celular".** A de 21/12 falhou: a barra era OK em 72 h e o Play passou de 96 h. Hipótese: o gargalo não é o rascunho, é o formato da pergunta; com o texto inteiro e a data limite na mesma linha, o Léo responde com 1 palavra pelo celular. Esperado: 0 avaliação de 1–3★ com mais de 72 h sem sim/não até 31/12; nota do Play ≥ 4,25 no Console até 20/01/2027 (só Console prova; n pequeno). Liga ao assinante pago porque nota é conversão da ficha quando o anúncio aperta, mas não consigo provar efeito em assinante com este n. Preciso de: lojas-1 (Shelby), lojas-2 (Ted) e 1 sim/não do Léo. Mato em 07/01 se o OK seguir parado.
+
+**(d) Demandas criadas.** D-20261224-lojas-1 (Shelby, P1 25/12 12h: 1 linha sim/não com o texto do rascunho do 3★ do Play e a data 27/12). D-20261224-lojas-2 (Ted, P3 31/12: dias parada e data de saída da janela na linha diária).
+
+**(e) Cobranças.** D-20261221-lojas-5 (Ted, venceu 24/12 18h, cobrança 1). D-20261221-lojas-1 e D-20261214-lojas-1 (Léo/Shelby, bloqueadas, sem resposta; a nova lojas-1 as substitui). D-20261221-lojas-4 (Ana Paula/Léo, "não recebi"), D-20261221-produto-5 (Davi, oferta de 3 dias no Play e na App Store), D-20261207-professor-2 e D-20261223-professor-3 (Davi, trader no Play, 01/02/2027, app sai do Play no mundo todo). Vigia de 24/12: sem confirmação do pagamento do Play (047), vence hoje.
+
+**(f) Equipe.** Ted Lasso: coleta de 24/12 rodou (ultimas.json 16h20Z, prova em memória dele), nenhuma resposta sem lastro; mas lojas-5 venceu sem entrega. Eu: 2º do setor e −10% de aumento no boletim; devo a conferência rápida e a pergunta com texto dentro, que faço agora. Ayrton Senna e Mary Poppins continuam em reserva: sem texto vivo da ficha, nada a pedir.
+
+**(g) Léo.** 1) Posso publicar o rascunho do 3★ de preço do Play (adc1303f; chega pelo recado de 25/12)? 2) Cola título e subtítulo que estão hoje no ar nas duas lojas (sem isso não proponho ASO)? 3) O pagamento do Play de hoje (047) foi confirmado no Console, sim ou não?

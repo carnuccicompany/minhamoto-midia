@@ -266,3 +266,5 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 25/12; 7 conversas em 24h. 1 assunto novo (Stark: pedido de modelo fora do catálogo, Pop 100 carburada; rascunho pronto). Atualizei 2 itens (Supabase: fatura de dezembro paga no cartão; verificação do Google Play: prazo venceu em 24/12 sem aviso novo). Nada enviado pelo Léo desde 18/12. Correspondência atualizada no repositório privado. Nenhum extra (fila de rascunhos já registrada em 24/12).
 - aprendi: o Pix de saldo da Meta (pedido dLocal + comprovante do Mercado Pago) é rotina, não entra na caixa.
 - pendente: 10 rascunhos de cliente sem envio; confirmar no Play Console que a verificação passou.
+## 2026-12-24 · Ronda do Shelby
+- aprendi: a D-20261222-master_auditor-de-entregas-2 (datas de cobrança no Gmail) foi aceita; a tabela segue como alerta no CEREBRO (UTMify ~23/12 sem recibo de novembro; Workspace 30/12). Detalhe de segurança de conta fora do público.

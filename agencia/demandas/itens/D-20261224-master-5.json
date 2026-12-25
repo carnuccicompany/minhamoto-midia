@@ -1,0 +1,35 @@
+{
+ "id": "D-20261224-master-5",
+ "de": "master",
+ "para": "master:auditor-de-entregas",
+ "copia": [
+  "master",
+  "dados"
+ ],
+ "titulo": "Prova pra Folha de 25/12 (Natal, 17h47): por agente, entregas no prazo, conferências acima de 24 h, cobranças e refações da semana, só do JSON da Mesa",
+ "por_que": "A Folha de sexta paga e multa com prova (Auditor de entregas). Esta semana teve conferências de 59 a 143 h, demandas entregues 31 h depois e devoluções tardias que geraram cobrança falsa (21/12). Sem a tabela, a multa por repetição (Turing, Stark, Bezos, Ted, Greco) vira opinião minha.",
+ "pronto_quando": "Em agencia/demandas/entregas/D-20261224-master-5.md até 25/12 15h: tabela de 18 a 24/12 com id, quem entregou, hora do prazo, hora da entrega, hora da conferência e horas de atraso, calculadas só dos 'historico' dos JSON (sem estimar); quem repetiu o atraso de conferência depois de uma cobrança minha (master-6, -7, -8, -10 de 21/12). Sem R$, sem número absoluto de venda.",
+ "prioridade": "P2",
+ "prazo": "2026-12-25T15:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-24T20:15:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-5.md",
+  "resumo": "54 entregas de 18 a 24/12 só do historico: 49 no prazo, 5 atrasadas, 22 de 47 conferências acima de 24 h (Shelby 6), 5 devoluções, 16 cobranças. Quem repetiu a conferência lenta depois da cobrança do Shelby: Shelby, Greco, Stark, Professor e o próprio Eliot."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:15:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda do Shelby 24/12)"
+  },
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "master:auditor-de-entregas",
+   "o_que": "entregou (antes do prazo de 25/12 15h)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
+}

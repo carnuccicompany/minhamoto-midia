@@ -1,0 +1,27 @@
+{
+ "id": "D-20261224-produto-3",
+ "de": "produto",
+ "para": "dados",
+ "copia": [
+  "produto",
+  "master"
+ ],
+ "titulo": "Definir 2 eventos de PostHog pra 1.0.10: \"km atualizado\" (origem: aviso, dica ou botão) e \"aviso de km aberto\"",
+ "por_que": "O app pede o km a cada 7 ou 30 dias (planejador.ts) mas o PostHog tem zero evento de km ou notificação em 30 dias (consulta de 24/12): não dá para saber se o aviso mantém o pagante ativo. Retenção do pago é parte da meta de pagantes.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/ com nome, propriedades (sem dado pessoal), onde dispara e a consulta que daria \"% dos que receberam o aviso e atualizaram em 7 dias\"; junto da pergunta sim/não pro Davi sobre versao_nome. Só proposta; nada muda no app.",
+ "prioridade": "P3",
+ "prazo": "2026-12-31T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-24T21:30:00-03:00",
+ "fio": "F-002",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T21:30:00-03:00",
+   "quem": "produto",
+   "o_que": "criou (Mesa de Demandas 24/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-24T21:30:00-03:00"
+}

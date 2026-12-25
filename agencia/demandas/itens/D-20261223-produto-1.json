@@ -1,27 +1,32 @@
 {
-  "id": "D-20261223-produto-1",
-  "de": "produto",
-  "para": "dados",
-  "copia": [
-    "produto",
-    "master"
-  ],
-  "titulo": "Ler a 1a coorte fechada do teste de 3 dias (so Android e iOS, em %) e corrigir o resumo da trafego-1 que ainda diz '15-22/12 = 7 dias'",
-  "por_que": "A folha de pagamento da 1.0.9 so tem veredito com teste->pago de 3 dias contra 25,5% (D-20261221-master-2 item 2, prazo 27/12). A leva grande de testes cobra de 23 a 25/12 e fecha em 26/12 (decisoes.md 23/12); o resumo da D-20261219-trafego-1 e o quadro ainda carregam o rotulo errado.",
-  "pronto_quando": "Ate 27/12 12h, arquivo em agencia/demandas/entregas/ com teste->pago da coorte de 3 dias (entrada a partir de 18/12, corte por build e dia D) em % com faixa de amostra (<30, 30 a 99, 100+), por plataforma se a RevenueCat separar, com 'resolvidos' e 'em carencia' separados, sem somar com 7 dias; e o entrega.resumo da D-20261219-trafego-1 corrigido. Sem acesso ao privado, marcar bloqueada com quem libera.",
-  "prioridade": "P2",
-  "prazo": "2026-12-27T12:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-23T11:00:00-03:00",
-  "fio": "F-010",
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-23T11:00:00-03:00",
-      "quem": "produto",
-      "o_que": "criou (Stark, rodada 23/12)"
-    }
-  ],
-  "atualizada_em": "2026-12-23T11:00:00-03:00"
+ "id": "D-20261223-produto-1",
+ "de": "produto",
+ "para": "dados",
+ "copia": [
+  "produto",
+  "master"
+ ],
+ "titulo": "Ler a 1a coorte fechada do teste de 3 dias (so Android e iOS, em %) e corrigir o resumo da trafego-1 que ainda diz '15-22/12 = 7 dias'",
+ "por_que": "A folha de pagamento da 1.0.9 so tem veredito com teste->pago de 3 dias contra 25,5% (D-20261221-master-2 item 2, prazo 27/12). A leva grande de testes cobra de 23 a 25/12 e fecha em 26/12 (decisoes.md 23/12); o resumo da D-20261219-trafego-1 e o quadro ainda carregam o rotulo errado.",
+ "pronto_quando": "Ate 27/12 12h, arquivo em agencia/demandas/entregas/ com teste->pago da coorte de 3 dias (entrada a partir de 18/12, corte por build e dia D) em % com faixa de amostra (<30, 30 a 99, 100+), por plataforma se a RevenueCat separar, com 'resolvidos' e 'em carencia' separados, sem somar com 7 dias; e o entrega.resumo da D-20261219-trafego-1 corrigido. Sem acesso ao privado, marcar bloqueada com quem libera.",
+ "prioridade": "P2",
+ "prazo": "2026-12-27T12:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-23T11:00:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-23T11:00:00-03:00",
+   "quem": "produto",
+   "o_que": "criou (Stark, rodada 23/12)"
+  },
+  {
+   "quando": "2026-12-24T21:00-03:00",
+   "quem": "dados",
+   "o_que": "aceitou (dados, r2 24/12): leitura única da coorte de 3 dias, corte 26/12 23h59, lida 27/12 08h; corrijo o rótulo da D-20261219-trafego-1. Ver agencia/conselho/rodadas/2026-12-24/dados-r2.md."
+  }
+ ],
+ "atualizada_em": "2026-12-24T21:00-03:00"
 }

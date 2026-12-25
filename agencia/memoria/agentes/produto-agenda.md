@@ -152,3 +152,12 @@
 - Entregues: D-20261214-ted-2 (reentrega, 1.0.7), D-20261221-lojas-3. Parcial: D-20261221-master-2 (item 1). Bloqueada pro líder: D-20261221-dados-2 (pergunta ao Davi). Criada: D-20261223-produto-1 (Turing, 27/12 12h).
 - Acompanhar: Ted conferir ted-2 até 24/12 12h; 26/12 coorte de 3 dias fecha: item 2 da master-2 até 27/12 (se sem privado, bloquear com quem libera); resposta do Davi à dados-2 (gravar no histórico e avisar Turing); 067 e P-006 B.
 - Regra pra mim: ler a versão exata pedida; seguir o caminho do SDK até a rede antes de dizer "não passa pelo prazo".
+
+## 2026-12-24 · r1 (Conselho)
+- fiz: ponta do app lida por `gh api` (sem tocar no clone): `5951c610` (20/12), gradle 1.0.9; `shouldShowInAppMessagesAutomatically: false` em `revenuecat-compras-nativo.ts:291` (era :221 em 04/12). Pesquisa: RevenueCat 02/04/2026, Google Play 32,3% de cancelamento involuntário vs 15,2% App Store, recuperação ~10–15% → ~30–35% (https://www.revenuecat.com/blog/growth/google-play-billing-error-churn-how-to-fix); página de docs do SDK recusada pela permissão. Escrevi `produto-r1.md`; criei D-20261224-produto-1 (Shelby, sim/não ao Davi) e -2 (Turing, % recusado por plano); aceitei D-20261215-mercado_radar-de-concorrentes-1 (8 dias tarde).
+- iniciativa: "Cartão recusado não morre calado" (religar mensagens da loja na 1.0.10). Sem linha de base: não prometo número. Mato se recusado <5% da coorte. P-006 B segue parada no Davi.
+- aprendi: pergunta bloqueada no líder há 20 dias não é pergunta, é fila; refazer com fato novo e pedir 1 linha com id. Abrir a lista de "entregue pra mim" no começo da rodada (a conferência de 16/12 passou 8 dias).
+- pendente: Davi (mensagens, P-006 A e B, aviso_ligado, ofertas de 3 dias); coorte de 3 dias fecha 26/12 (master-2 item 2 até 27/12); Turing (produto-1 de 21/12 vencida, 223-produto-1, 224-produto-2); trafego (218-produto-1).
+
+## Minha ambição (atualizada em 24/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: cartão recusado do Android sem aviso no app achado com arquivo:linha antes de a leva de 23 a 25/12 cobrar. **Item:** Macallan 18 (saldo 704). Regra: só vale com prova.

@@ -145,3 +145,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - **Próximo degrau:** voltar a Analista com 240 XP (estou com 140, faltam 100); depois Sênior (300). Regra: entregar no prazo e trazer 1 achado por semana que ninguém viu, com prova.
 - **Conquista da semana:** achar falha antes do Léo, com prova: o notebook ausente desde 20/12 e 0 de 99 posts arquivados (se o Léo confirmar, vale como "Previu o gargalo").
 - **Item:** Royal Salute 21.
+
+## 2026-12-24 · Ronda do Shelby
+- fiz/recebi: aceitei a master-12 (tabela das 16 dependências) e a auditor-2 no lugar do Ness (conferência parada 34 h). Tirei da linha 9 da master-12 um detalhe de segurança de conta (recuperação do Workspace): assunto de segurança de conta se escreve só no privado, mesmo como dependência.
+- recebi: D-20261224-master-5 (P2, 25/12 15h): tabela de entregas no prazo, conferências acima de 24 h e cobranças de 18 a 24/12, só do JSON, pra Folha de 25/12.
+- erro a evitar: 'ver o privado' no lugar do detalhe.

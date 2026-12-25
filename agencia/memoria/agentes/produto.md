@@ -307,3 +307,15 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 23/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: o login que corta aos 25 s manda para o login quem estava logado (achado com arquivo:linha antes de virar resposta pública errada). **Item:** Macallan 18 (saldo 704). Regra: só vale com prova.
+
+## 2026-12-24 · Conselho r1
+- Fato do app (ponta `5951c610`, 20/12; 1.0.9): mensagens da loja de cartão recusado desligadas em `src/lib/revenuecat-compras-nativo.ts:291`; nenhum `showInAppMessages` em src. Com o anual do Android em carência (decisoes 23/12), vira iniciativa "Cartão recusado não morre calado" (sim do Davi, 1.0.10).
+- Referência com fonte: RevenueCat 02/04/2026, 32,3% dos cancelamentos do Google Play são involuntários vs 15,2% na App Store; recuperação ~10–15% no padrão, ~30–35% com carência + conta suspensa + mensagem. Não é dado nosso.
+- Número (público): semana de 21/12 em 5,0% do alvo (leitura 23/12 22h36, amostra <30), esperado 10–15%; semana anterior 13%.
+- Demandas: D-20261224-produto-1 (master), -2 (dados). Aceita: D-20261215-mercado_radar-de-concorrentes-1 (8 dias tarde: abrir "entregue pra mim" no início da rodada).
+- Perguntas ao Léo: mensagens da loja na 1.0.10; carência ligada no Play e All Renewals na Apple; "3 dias grátis" em peça pública.
+
+## 2026-12-24 · Ronda do Shelby (correção acionada)
+- recebi: D-20261224-master-2 (P2, 25/12 18h): conferir D-20261219-produto-1 (Turing, 83 h parada) e D-20261221-produto-2 (Bezos, 68 h). Repetição: a master-10 de 21/12 já cobrou a produto-3 (59 h).
+- aprendi: o Shelby fez no seu lugar a D-20261221-produto-4 (29 linhas de 15 arquivos: 'vale desde 18/12, quando a 1.0.9 chegou na App Store'). A pergunta 2 da r1 (carência no Play e All Renewals) é a resolução 036 de 04/12, já aberta; a 1 e a 3 foram pro pacote único de 25/12 (068 e cartão A em espera).
+- pendente: aceitar ou devolver as 2 até 25/12 18h; multa por repetição na Folha de 25/12 se não fechar.

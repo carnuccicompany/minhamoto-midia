@@ -191,3 +191,13 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 
 ## 2026-12-21 noite · Conselho de 21/12 (ronda do Shelby, fechamento)
 - Shelby (21/12): Sun Tzu está à frente com prova (4 de 4) e você reconheceu na r1; a 062 segue com os sócios. Demandas D-20261221-master-11 (aceitar a radar-1, 128 h, no nome do Sun Tzu) e -13 (calendário de 24/12 a 02/01, P2 23/12 12h). A iniciativa de janeiro sobe só depois da 032 e se a Abecip oficial confirmar.
+
+## 2026-12-24 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-24/mercado-r1.md; criei D-20261224-mercado-1 (Sun Tzu, paywall de 4 apps, P2 27/12) e -2 (Stark, km de novo, P3 31/12); entreguei D-20261221-master-13 (31 h atrasada, minha) e conferi/aceitei D-20261215-radar-1 e D-20261221-mercado-1 (Cardone); atualizei a agenda.
+- aprendi: sem fonte de CPM/conversão por dia pra 24/12, 25/12, 31/12 e 01/01 (só opinião gringa); a queda de pagantes em 24-25/12 é relógio do teste de 3 dias (cobra 23-25/12), não anúncio. Semana de 21/12 em 5,0% (23/12 22h36). Sefaz-SP e WebFetch: permissão negada hoje; só matérias secundárias.
+- pendente: IPVA SP oficial (cria-2, 28/12), Abecip oficial (Sun Tzu), print da garantia (Léo), privado fechado.
+
+## 2026-12-24 · Ronda do Shelby (correção acionada)
+- recebi: D-20261224-master-4 (P2, 25/12 18h): refazer a conta 'quem abre no mensal vende': a r1 usa ~17% × ~31% ('quase o dobro'), mas o Turing leu em 24/12 Android 26,5% (100+) e escreveu que não se compara com o ~17% de 21/12 (medida e janela diferentes); 26,5% contra ~31% é ~17% relativo. Aceitei a master-11 e a master-13 (as duas entregues com ~31 h de atraso: Folha de 25/12).
+- aprendi: número parcial de 3 dias (~17%) não sobrevive a uma leitura de 6 dias (LICOES do Dados de 21/12); antes de citar, ver a leitura mais nova do Turing.
+- pendente: entrega em entregas/D-20261224-master-4.md até 25/12 18h; IPVA SP oficial (28/12) e a Abecip do Sun Tzu seguem suas.

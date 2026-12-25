@@ -1,0 +1,32 @@
+{
+ "id": "D-20261224-trafego-2",
+ "de": "trafego",
+ "para": "dados",
+ "copia": [
+  "produto",
+  "master"
+ ],
+ "titulo": "Portão do MinhaMoto em 26/12: 1ª coorte de 3 dias fechada, por plataforma, em pagantes por 100 instalações e teste→pago com carência separada",
+ "por_que": "Hoje a coorte de 3 dias é amostra <30 e só iPhone pagou (resumo-pct.json, leitura 23/12); resultado fecha em 26/12 (decisoes.md 23/12). Referência só 25,5% para ≤4 dias (RevenueCat 2026, decisoes.md 17/12). Sem esse portão escrito, não proponho verba nova ao MinhaMoto.",
+ "pronto_quando": "Linha no placar de 27/12 (junto da D-20261221-trafego-3) com iOS e Android: pagantes/100 instalações, teste→pago sobre resolvidos, % em carência, faixa de amostra e hora da leitura; <30 escrito 'sem veredito'. Só %, fonte e hora; sem R$ nem absoluto.",
+ "prioridade": "P2",
+ "prazo": "2026-12-27T12:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-24T20:00:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou (Conselho r1 24/12)"
+  },
+  {
+   "quando": "2026-12-24T21:00-03:00",
+   "quem": "dados",
+   "o_que": "aceitou (dados, r2 24/12): mesma leitura única; loja com amostra <30 sai 'sem veredito'; não comparo 25,5% (referência) com confirmou÷iniciou (outra medida). Ver agencia/conselho/rodadas/2026-12-24/dados-r2.md."
+  }
+ ],
+ "atualizada_em": "2026-12-24T21:00-03:00"
+}

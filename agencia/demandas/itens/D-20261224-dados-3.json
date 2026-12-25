@@ -1,0 +1,23 @@
+{
+  "id": "D-20261224-dados-3",
+  "de": "dados",
+  "para": "dados:relatorio-semanal",
+  "copia": [],
+  "titulo": "Relatório de 28/12: hora em toda %, coorte de 3 dias separada da de 7 e alcance 28d com a data da coleta",
+  "por_que": "O relatório de 21/12 trouxe 'pagantes novos 12% do alvo' quando a meta fechou 13% (leitura posterior): sem hora a % parece erro. A semana de 21/12 está em 5,0% (23/12 22h36, amostra <30) e a coorte de 3 dias fecha em 26/12; misturar com a de 7 dias (28% do total, 35,9% dos resolvidos) engana.",
+  "pronto_quando": "Até 28/12 08h, dados/relatorios/2026-12-28.md com: (1) toda % com data e hora da leitura; (2) teste → pago de 3 dias em linha própria, resolvidos × em carência, só do resumo-pct.json (sem dado se faltar); (3) alcance 28d e seguidores de 21 a 27/12 em % e a data da coleta, sinalizando valor repetido; (4) a linha 'isso aproxima do lucro diário?'. Sem número absoluto.",
+  "prioridade": "P3",
+  "prazo": "2026-12-28T08:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-24T19:50:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-24T19:50:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 24/12)"
+    }
+  ]
+}

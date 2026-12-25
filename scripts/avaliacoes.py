@@ -23,11 +23,17 @@ def play():
         info, scopes=["https://www.googleapis.com/auth/androidpublisher"])
     cred.refresh(Request())
     url = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PLAY_PKG}/reviews"
-    r = requests.get(url, headers={"Authorization": f"Bearer {cred.token}"},
-                     params={"maxResults": 100, "translationLanguage": "pt-BR"}, timeout=30)
-    r.raise_for_status()
+    revs, token = [], None
+    for _ in range(20):  # segue a paginação; antes só a 1ª página (100) era lida
+        params = {"maxResults": 100, "translationLanguage": "pt-BR"}
+        if token: params["token"] = token
+        r = requests.get(url, headers={"Authorization": f"Bearer {cred.token}"}, params=params, timeout=30)
+        r.raise_for_status()
+        j = r.json(); revs += j.get("reviews", [])
+        token = (j.get("tokenPagination") or {}).get("nextPageToken")
+        if not token: break
     out = []
-    for rv in r.json().get("reviews", []):
+    for rv in revs:
         cs = [c for c in rv.get("comments", [])]
         u = next((c["userComment"] for c in cs if "userComment" in c), {})
         d = next((c["developerComment"] for c in cs if "developerComment" in c), None)
@@ -62,10 +68,15 @@ def apple():
     url = f"https://api.appstoreconnect.apple.com/v1/apps/{APPLE_APP_ID}/customerReviews"
     r = requests.get(url, headers=h, params={"sort": "-createdDate", "limit": 200, "include": "response"}, timeout=30)
     r.raise_for_status()
-    j = r.json()
-    resp = {i["id"]: i for i in j.get("included", []) if i["type"] == "customerReviewResponses"}
+    j = r.json(); data, inc = list(j.get("data", [])), list(j.get("included", []))
+    for _ in range(20):  # segue links.next; antes só os 200 primeiros
+        nxt = (j.get("links") or {}).get("next")
+        if not nxt: break
+        r = requests.get(nxt, headers=h, timeout=30); r.raise_for_status()
+        j = r.json(); data += j.get("data", []); inc += j.get("included", [])
+    resp = {i["id"]: i for i in inc if i["type"] == "customerReviewResponses"}
     out = []
-    for rv in j.get("data", []):
+    for rv in data:
         a = rv["attributes"]
         rel = (rv.get("relationships", {}).get("response", {}) or {}).get("data")
         rr = resp.get(rel["id"]) if rel else None
@@ -121,5 +132,15 @@ if __name__ == "__main__":
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(res, open(OUT, "w"), ensure_ascii=False, indent=1)
     print(json.dumps(res["status"], ensure_ascii=False))
+    if not any(v.startswith("ERRO") for v in res["status"].values()):  # só grava o banco se NENHUMA loja falhou
+        try:  # o banco é acréscimo: se der erro aqui, a coleta do dia (ultimas.json) já está gravada e não pode cair junto
+            import banco_frases as bf
+            resp = json.load(open("dados/avaliacoes/respostas.json")).get("respostas", []) if os.path.exists("dados/avaliacoes/respostas.json") else []
+            b = bf.carregar()
+            if not b["itens"]: bf.semear(resp, res["coletado_em"], b)  # semente 1x, só no banco vazio
+            bf.acumular(res["avaliacoes"], resp, res["coletado_em"], b); bf.gravar(b)
+            print(f"banco de frases: {len(b['itens'])} registros")
+        except Exception as e:
+            print("ERRO banco de frases (coleta do dia preservada):", e)
     if len(sys.argv) > 1 and sys.argv[1] == "responder":
         responder()

@@ -1,0 +1,36 @@
+{
+ "id": "D-20261224-master-2",
+ "de": "master",
+ "para": "produto",
+ "copia": [
+  "master",
+  "dados",
+  "lojas"
+ ],
+ "titulo": "Conferir (aceitar ou devolver com motivo) D-20261219-produto-1 (consultas do Turing, parada há 83 h) e D-20261221-produto-2 (temas das avaliações, do Bezos, 68 h)",
+ "por_que": "Repetição: em 21/12 a master-10 cobrou a produto-3 (59 h) e hoje há 2 conferências do Produto passadas de 24 h. A produto-1 destrava a leitura única de 27/12 (Turing r2) e a produto-2 é a prova de que nenhuma avaliação nova fala de cobrança (F-010).",
+ "pronto_quando": "Até 25/12 18h, no histórico de cada uma: aceita ou devolvida, dizendo o item do pronto_quando que bate ou que falta (na produto-1: rodar 1 consulta no PostHog e comparar x, n e % com o que o Turing escreveu). Sem R$ e sem número absoluto.",
+ "prioridade": "P2",
+ "prazo": "2026-12-25T18:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-24T20:15:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-2.md",
+  "resumo": "produto-1 ACEITA: reroda da consulta no PostHog bate com o ensaio do Turing (Android 0%/67,7%/95,3%, iOS 2,4%/58,5%). produto-2 ACEITA: 2 avaliacoes novas, nenhuma de cobranca, confere com ultimas.json de 24/12."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:15:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda do Shelby 24/12)"
+  },
+  {
+   "quando": "2026-12-24T21:30:00-03:00",
+   "quem": "produto",
+   "o_que": "entregue (Stark): aceitas D-20261219-produto-1 (consulta rodada no PostHog) e D-20261221-produto-2"
+  }
+ ],
+ "atualizada_em": "2026-12-24T21:30:00-03:00"
+}

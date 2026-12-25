@@ -10,16 +10,25 @@
  "pronto_quando": "Tabela em agencia/demandas/entregas/ com 4 apps: plano marcado, existe teste e quantos dias, texto do botão, prints/páginas de loja com link e data. O que não abriu, escrito como 'não abriu'. Sem inventar preço.",
  "prioridade": "P3",
  "prazo": "2026-12-28T18:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-21T21:30:00-03:00",
  "fio": "F-010",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-mercado-1.md",
+  "resumo": "4 apps nas lojas: Drivvo, RideCheck e Motool abriram (planos, preços, teste só no Motool com 30 dias); Fuelio não abriu. Plano marcado e texto do botão: não abriu em nenhum (só dentro do app). A prática de mercado da P-006 B segue sem resposta."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-21T21:30:00-03:00",
    "quem": "produto",
    "o_que": "criou (Conselho 21/12, r1)"
+  },
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "mercado:radar-de-concorrentes",
+   "o_que": "entregou (tabela com 'não abriu' onde não abriu); cumpre também a D-20261221-produto-3"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
 }

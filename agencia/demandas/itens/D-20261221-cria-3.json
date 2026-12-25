@@ -12,12 +12,12 @@
  "por_que": "A conversa de venda do MinhaMoto está na folha: 55% cancela depois de tocar em começar (PostHog, 17/12) e o Android caiu de ~31% para ~17% na 1.0.9 (aula do Produto, 21/12; amostra 30 a 99). Sem corte por anúncio eu não sei se a pessoa que vem do vídeo cancela mais ou menos que a que vem do orgânico, e não tenho como provar se o cartão novo (D-20261221-cria-1/-2) ajuda. Semana de 14 a 20/12 em 13% do alvo (metas.json).",
  "pronto_quando": "1 arquivo em agencia/demandas/entregas/D-20261221-cria-3.md com: (1) se o PostHog guarda o código do anúncio (utm_content) na pessoa que gerou compra_iniciada, sim ou não, e o nome da propriedade; (2) se sim, % confirmou ÷ iniciou para (a) vindos dos 2 anúncios legados e (b) sem código, por plataforma, com faixa 'sem veredito (<30)', '30 a 99' ou '100+'; (3) se não, o que falta e quem muda (Escobar no link ou Davi no app). Só %, sem número absoluto.",
  "prioridade": "P2",
- "prazo": "2026-12-24T12:00:00-03:00",
- "status": "aberta",
+ "prazo": "2026-12-25T12:00:00-03:00",
+ "status": "aceita",
  "criada_em": "2026-12-21T22:30:00-03:00",
  "fio": "F-010",
  "entrega": null,
- "cobrancas": 0,
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-21T22:30:00-03:00",
@@ -28,7 +28,17 @@
    "quando": "2026-12-21T23:30:00-03:00",
    "quem": "dados",
    "o_que": "aceitou (dados, r2 21/12): 1º passo é conferir se o PostHog guarda o código do anúncio na compra_iniciada (sim/não + nome da propriedade); se sim, % por plataforma com faixa; aviso que os 2 legados podem ficar em 'sem veredito (<30)'. Concordo em cancelar D-20261210-cria-3 por substituição. Prazo mantido 24/12 12h."
+  },
+  {
+   "quando": "2026-12-24T19:24-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-24T21:00-03:00",
+   "quem": "dados",
+   "o_que": "aceitou (dados, r2 24/12): 1º passo entregue (PostHog guarda origem_campanha/origem_midia; legados Android 100+, iOS 30 a 99; sem código <30). Entrega formal 25/12 12h; corte por estilo só com K<n>. Ver agencia/conselho/rodadas/2026-12-24/dados-r2.md."
   }
  ],
- "atualizada_em": "2026-12-21T23:30:00-03:00"
+ "atualizada_em": "2026-12-24T21:00-03:00"
 }

@@ -1,0 +1,37 @@
+{
+ "id": "D-20261224-produto-1",
+ "de": "produto",
+ "para": "master",
+ "copia": [
+  "lojas"
+ ],
+ "titulo": "Levar ao Davi 1 linha sim/não: religar as mensagens da loja de cartão recusado na 1.0.10 (revenuecat-compras-nativo.ts:291)",
+ "por_que": "Decisão de 23/12 (decisoes.md): no Android quem começa no anual cancela ou tem o cartão recusado e fica em carência. O app tem as mensagens da loja desligadas (shouldShowInAppMessagesAutomatically: false, ponta 5951c610, desde 16/11), então ninguém avisa a pessoa dentro do app. Referência RevenueCat 02/04/2026: 32,3% dos cancelamentos no Google Play são cobrança involuntária (15,2% na App Store); recuperação ~10-15% no padrão e ~30-35% com carência + mensagem (https://www.revenuecat.com/blog/growth/google-play-billing-error-churn-how-to-fix). A pergunta está parada como bloqueada desde 04/12 (D-20261204-professor-2); regra de 18/12 manda 1 linha com id na notificação da manhã.",
+ "pronto_quando": "Até 27/12 12h: 1 linha sim/não com id na notificação do Davi/Léo (texto: 'Davi, na 1.0.10 posso pedir pra religar as mensagens da loja de cartão recusado? 1 linha, sem texto nosso, sem preço. Recomendo sim.'), e a resposta (ou 'sem resposta às HH:MM') gravada no histórico desta demanda e em decisoes.md. Nada muda no app.",
+ "prioridade": "P2",
+ "prazo": "2026-12-27T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-24T20:30:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+  "resumo": "Pacote único de 25/12: 3 perguntas e 3 decisões, cada linha com id, recomendação, custo e ganho; sem R$ de receita."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:30:00-03:00",
+   "quem": "produto",
+   "o_que": "criou (Conselho 24/12, r1)"
+  },
+  {
+   "quando": "2026-12-24T20:20:00-03:00",
+   "quem": "master",
+   "o_que": "juntada ao pacote único de 25/12 (uma notificação só, 6 linhas sim/não com id e recomendação): agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md. Conferir às 12h de 25/12 se chegou."
+  }
+ ],
+ "bloqueio": "lider",
+ "de_quem": "Léo/Davi, pelo QG (notificação de 25/12 9h)",
+ "pergunta": "Linha D3 do pacote único (068: Davi religa as mensagens de cartão recusado na 1.0.10): ver agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+ "atualizada_em": "2026-12-24T20:20:00-03:00"
+}

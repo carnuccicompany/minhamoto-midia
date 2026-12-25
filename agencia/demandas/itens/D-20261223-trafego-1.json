@@ -11,17 +11,25 @@
  "pronto_quando": "Texto do aviso da manhã (modelo da seção 'O que entra na notificação da manhã' de agencia/demandas/entregas/D-20261223-professor-1.md) incluído no playbook de Dados junto do alerta da D-20261223-professor-2, e coluna 'cobertura em dias' no modelo do placar de 27/12 (D-20261221-trafego-3). Só %, dias e fonte; sem R$; se o saldo não for lido, escrever SEM DADO e por quê.",
  "prioridade": "P2",
  "prazo": "2026-12-26T12:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-23T11:00:00-03:00",
  "fio": "F-009",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261223-trafego-1.md",
+  "resumo": "Texto do aviso da manha (saldo/limite cobre N dias + gasto de ontem em % da media) e coluna cobertura em dias no playbook de Dados; sem leitura de saldo hoje: SEM DADO, Leo libera."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-23T11:00:00-03:00",
    "quem": "trafego",
    "o_que": "criou (rodada de demandas 23/12)"
+  },
+  {
+   "quando": "2026-12-24T21:30:00-03:00",
+   "quem": "dados",
+   "o_que": "entregue (Turing): aviso e coluna definidos em 02-dados.md; saldo SEM DADO"
   }
  ],
- "atualizada_em": "2026-12-23T11:00:00-03:00"
+ "atualizada_em": "2026-12-24T21:30:00-03:00"
 }

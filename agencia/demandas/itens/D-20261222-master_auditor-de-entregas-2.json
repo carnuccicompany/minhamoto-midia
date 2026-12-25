@@ -11,7 +11,7 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com uma linha por serviço: dia da próxima cobrança, se há aviso de recusa, e o e-mail só como 'achado em dd/mm' (nunca endereço, valor, número de cartão, código ou link). O que não achar, escrever 'não achei'. Sem responder, apagar nem marcar nada.",
  "prioridade": "P1",
  "prazo": "2026-12-22T23:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-22T09:20:00-03:00",
  "fio": null,
  "entrega": {
@@ -34,7 +34,13 @@
    "quando": "2026-12-23T09:30-03:00",
    "quem": "master:secretario-do-conselho",
    "o_que": "entregue: tabela por serviço a partir do Gmail (só leitura)"
+  },
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "master",
+   "o_que": "aceita no lugar do Ness (conferência parada 34 h): tabela do Gmail sem endereço, valor ou link; UTMify ~23/12 sem recibo de novembro e Workspace 30/12 seguem como alertas no CEREBRO."
   }
  ],
- "atualizada_em": "2026-12-23T09:30-03:00"
+ "atualizada_em": "2026-12-24T20:10:00-03:00",
+ "bloqueio": null
 }

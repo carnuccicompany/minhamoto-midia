@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261221-mercado-1.md com 3 ganchos de até 12 palavras cada, sem estatística, sem R$, sem 'garantido', sem promessa de comissão ('pode custar', como a régua libera); cada um com a linha de DESIGN-CORRETORES.md ou corretores.md que o autoriza (arquivo e linha) e a frase de leitura: qual % medir (clique → início de checkout, mesma janela de 7 dias fechados do lote G). Sem nada subido ou gasto.",
   "prioridade": "P2",
   "prazo": "2026-12-24T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-21T21:00:00-03:00",
   "fio": "F-009",
   "entrega": {
@@ -28,6 +28,12 @@
       "quando": "2026-12-21T23:30:00-03:00",
       "quem": "mkt",
       "o_que": "entregou"
+    },
+    {
+      "quando": "2026-12-24T20:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita: 3 ganchos com arquivo e linha, leitura em % definida; J1 e J3 caem se a Abecip oficial (mercado-2) não mostrar o vale de janeiro"
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-24T20:00:00-03:00"
 }

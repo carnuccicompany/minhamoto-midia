@@ -1,0 +1,26 @@
+{
+ "id": "D-20261225-mercado-1",
+ "de": "mercado",
+ "para": "dados",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Dizer o denominador, o filtro de anúncio e o build do '~31% do mensal de 7 dias' (06 a 17/12, Android) pra poder comparar com o 26,5% de 24/12",
+ "por_que": "Sem isso o ~31% e o 26,5% não se comparam e a P-006 B pesa por uma distância que ninguém sabe medir (entregas/D-20261224-master-4.md §7).",
+ "pronto_quando": "Uma linha em demandas/entregas/ com a definição exata do ~31% (evento no numerador e no denominador, janela, build, filtro) e, se for a mesma medida do 26,5%, a conta lado a lado. Sem número absoluto.",
+ "prioridade": "P2",
+ "prazo": "2026-12-28T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-25T01:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "criou (Mesa de Demandas 24/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
+}

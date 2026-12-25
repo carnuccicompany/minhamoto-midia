@@ -151,3 +151,9 @@
 ## 2026-12-23
 - Esperar: OK do Léo (bio org-ig-reels por 7 dias, dados-3) e (produzir carrosséis IPVA SP 30/12, 04/01, 07/01, mercado-3); Turing (D-20261223-cria-1); Mercado (D-20261223-cria-2, tabela na Sefaz/DOE até 28/12).
 - Próximo: se o Léo disser sim, produzir pauta 2 (30/12) primeiro, uma peça por vez; pauta 4 (09/01) só com gancho B salvo confirmação do Davi da build.
+
+## 2026-12-24 · Conselho (r1)
+- Iniciativa: "Cartão B no ar-zero" (re-render dos 5 estilos, cartão sem prazo e sem preço, F2-1 primeiro, nada sobe). Critério antes: 30+ iniciados por braço, Android e iOS separados, contra os 2 legados; abaixo, "sem veredito". Sem baseline, sem % prometido.
+- Criadas: D-20261224-cria-1 (Escobar, texto dos 2 legados, P1 25/12 12h), D-20261224-cria-2 (Shelby, sim/não do cartão A, P2 27/12, bloqueada pro líder).
+- Devo: o re-render do B (liberado 22/12, ainda não feito: mm.py:392-397 segue com "7 dias grátis"). Cobrar: D-20261221-cria-3 e D-20261214-cria-1 (Turing).
+- Aguardando: Léo (cartão A, legados, Quiz 02/03; viaja), Turing, Mercado (cria-2), Dados (cria-1).

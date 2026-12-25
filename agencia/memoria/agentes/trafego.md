@@ -389,3 +389,8 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e subir o aceite (50%).
 - **Conquista da semana:** "Previu o gargalo": o saldo da escala escrito antes do degrau 1, na viagem do Léo.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-24 · Conselho r1
+- fiz: trafego-r1.md de 24/12 e 2 demandas (D-20261224-trafego-1 e -2). Pesquisa: nada novo oficial de 18 a 24/12; admakeai para em 07/12.
+- aprendi: alcance 28d caiu −1,4% de 23 para 24/12 (insights-2026-12-24.json); semana de 21/12 em 5,0% do alvo (resumo-pct.json, 23/12 22h36), abaixo dos 10–15% esperados.
+- pendente: 053, token UTMify, 064 sem resposta; sem número de campanha do MinhaMoto (22ª rodada); Greco deve master-13.

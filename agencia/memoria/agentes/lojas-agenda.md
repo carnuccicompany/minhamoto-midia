@@ -135,3 +135,10 @@
 ## Atualização 22/12 (produto-5)
 - Aguardando o Davi: oferta de 3 dias no Play e no App Store Connect (produto-5, bloqueada). Ao responder, avisar Stark/Cria.
 - Calendário mantido: 24/12 pagamento do Play; 29/12 lembrar Apple 12/01/2027; 01/02/2027 trader; 15/02/2027 DEX.
+
+## Atualização 24/12 (r1)
+- Iniciativa nova: "1–3★ com OK do Léo em 72 h, pelo celular" (a de 21/12 falhou: 3★ do Play com 4 dias sem OK). Barra: 0 avaliação de 1–3★ há mais de 72 h sem sim/não até 31/12; teste: adc1303f (sai da janela ~27/12). Mato em 07/01/2027 se o Léo seguir sem responder por celular.
+- "Loja sem promessa quebrada" encerrada hoje: 0 relato de carregando na coleta de 24/12 (iOS 3★ de 08/12 é o último), sem prova de correção; não conto como vitória.
+- Novas: D-20261224-lojas-1 (Shelby, P1 25/12 12h), D-20261224-lojas-2 (Ted, P3 31/12).
+- Cobrar: lojas-5 (Ted, vencida 24/12 18h, cobrança 1), lojas-1 de 21/12 e 14/12 (Léo), lojas-4, professor-2/3 (Davi, trader 01/02/2027), produto-5 (Davi).
+- Calendário: 24/12 pagamento do Play (Vigia: sem confirmação); 27/12 Play adc1303f sai da janela; 29/12 lembrar Apple 12/01/2027; 15/01 prazo interno trader; 01/02 trader; 15/02 DEX.

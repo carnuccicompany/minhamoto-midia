@@ -192,3 +192,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Aposta: R2 (entrega parada às 14h) avisa antes de qualquer saldo/limite virar um dia perdido; hipótese minha, sem histórico.
 - Devo: nada vencido. Me devem: Dados (D-20261221-trafego-1, -3; D-20261223-professor-2); Léo (053, token).
 - Pergunta pro Léo: aprova 053 com conta de saldo e as 3 regras só em notificar (recomendo sim).
+
+## 2026-12-24 · Conselho r1
+- Meta pessoal: coorte de 3 dias do MinhaMoto lida por plataforma em 26/12 e verba nova só com teste→pago ≥ 25,5% (hipótese minha); Léo responder 053 até 25/12.
+- Criadas: D-20261224-trafego-1 (Shelby, P1 25/12 12h, sim/não de 3 linhas) e -2 (Turing, P2 27/12 12h, portão da coorte de 3 dias). Só 2, de propósito.
+- Devo: aceite de D-20261223-professor-1 (entregue, dentro de 24 h). Me devem: Greco (D-20261221-master-13, venceu 23/12), Turing (D-20261223-trafego-1, D-20261221-trafego-3), Produto (D-20261218-produto-1, vence hoje).
+- Aposta: Portão de 26/12; pagantes novos da semana de 28/12 de 5% pra ≥ 10% do alvo (chute, sem histórico).

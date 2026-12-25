@@ -11,7 +11,7 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261223-professor-1.md com: (1) a pergunta pronta, respondível em sim/não, pra notificação da manhã (a conta da Ana Paula é pré-paga? o saldo ou o pagamento travou em 21/12? há limite de gasto da conta? alguém pausou?); (2) o pacote da 053 acrescido de: saldo que a semana pede com o multiplicador do tributo (valor só no privado) e o dia em que o saldo acaba no ritmo atual; (3) as 3 regras modelo da aula (R1 corte, R2 entrega parada, R3 escala) em modo 'notificar', pra o Léo aprovar ou não. Nenhuma mudança na conta; nenhum R$ no público.",
  "prioridade": "P1",
  "prazo": "2026-12-24T09:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-23T07:30:00-03:00",
  "fio": null,
  "entrega": {
@@ -34,7 +34,13 @@
    "quando": "2026-12-23T11:00:00-03:00",
    "quem": "trafego",
    "o_que": "entregou (itens 2 e 3; item 1 dispensado pelo Shelby); só proposta, nada aplicado"
+  },
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "master",
+   "o_que": "aceita no lugar do Professor (item 1 dispensado por mim em 23/12; itens 2 e 3 entregues no prazo, só proposta)."
   }
  ],
- "atualizada_em": "2026-12-23T11:00:00-03:00"
+ "atualizada_em": "2026-12-24T20:10:00-03:00",
+ "bloqueio": null
 }

@@ -10,16 +10,25 @@
  "pronto_quando": "Linha em agencia/demandas/entregas/D-20261221-mercado-3.md ou arquivo novo: 'tabela conferida em [link oficial], igual/diferente', com a página da Sefaz ou o DOE de 09/11/2026.",
  "prioridade": "P2",
  "prazo": "2026-12-28T12:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-23T11:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261223-cria-2.md",
+  "resumo": "As 10 datas (11/01 a 22/01, 3% em janeiro) batem no PDF do Decreto 70.960/2026 e na CNN; Sefaz-SP e DOE continuam sem abrir pra mim: oficial pendente, quem libera descrito no arquivo."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-23T11:00:00-03:00",
    "quem": "cria",
    "o_que": "criou (rodada 23/12)"
+  },
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "entregou parcial: tabela conferida em cópia do decreto e imprensa; página oficial da Sefaz/DOE pendente (acesso negado)"
   }
- ]
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
 }

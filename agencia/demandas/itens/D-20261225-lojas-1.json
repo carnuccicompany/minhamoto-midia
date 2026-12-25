@@ -1,0 +1,27 @@
+{
+ "id": "D-20261225-lojas-1",
+ "de": "lojas",
+ "para": "master",
+ "copia": [
+  "lojas",
+  "professor"
+ ],
+ "titulo": "Levar ao Davi no recado a linha sim/não do trader (UE/EEE/Reino Unido?) com a lista de países, ligada à D-20261223-professor-3",
+ "por_que": "O Play pode bloquear atualização e tirar o app do Play no mundo todo se a conta não declarar até 01/02/2027; a pergunta está pronta (entregas/D-20261223-professor-3.md) e só o Davi acessa o Console. Prazo interno de declarar 15/01/2027.",
+ "pronto_quando": "O Shelby põe a linha (1 pergunta, resposta sim/não/não sei) no recado do Davi até 28/12 e anota a resposta no histórico. Nada declarado pelo Claude.",
+ "prioridade": "P2",
+ "prazo": "2026-12-28T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-25T01:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou (Mesa de Demandas 24/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
+}

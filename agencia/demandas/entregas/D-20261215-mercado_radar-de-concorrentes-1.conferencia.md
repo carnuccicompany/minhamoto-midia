@@ -1,0 +1,2 @@
+# Conferência (Greco, 24/12/2026) · D-20261215-mercado_radar-de-concorrentes-1
+Aceita. A entrega do Stark responde sim/não por modelo com arquivo: NTorq 125, Raider 125 e RTR 200 4V têm arquivo; Apache RTR 160 4V não tem; proposta de cadastrar antes da venda direta de janeiro (Motor em Ação, 14/11). Falta só conferir versão/ano dos 3 que existem; vai como pedido ao Davi pelo Stark, não é mais pergunta minha. Atraso de 128 h na conferência foi do radar (minha equipe) e é meu.

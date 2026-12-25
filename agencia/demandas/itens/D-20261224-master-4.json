@@ -1,0 +1,36 @@
+{
+ "id": "D-20261224-master-4",
+ "de": "master",
+ "para": "mercado",
+ "copia": [
+  "master",
+  "dados",
+  "produto"
+ ],
+ "titulo": "Refazer a conta da iniciativa 'quem abre no mensal vende': trocar '~17% contra ~31%, quase o dobro' pela leitura de 24/12 do Turing e marcar o que não é comparável",
+ "por_que": "A r1 de 24/12 usa o ~17% de 21/12 (parcial de 3 dias, amostra 30 a 99). O Turing leu em 24/12, com a janela de 18/12 12h a 24/12 19h: Android 26,5% (100+) e iOS 39,4% (30 a 99) de confirmou ÷ iniciou compra nos anúncios legados, e escreveu que NÃO se compara com o ~17% (medida e janela diferentes). Com 26,5% contra ~31% a distância é de ~17% relativo, não 'quase o dobro': a frase exagera o efeito e leva o Davi a pesar a P-006 B pelo número errado.",
+ "pronto_quando": "Em agencia/demandas/entregas/D-20261224-master-4.md até 25/12 18h: a frase da iniciativa reescrita com a fonte e a hora de cada número (Turing 24/12 e a base do ~31%: dizer de onde veio e de que janela), a divisão refeita por escrito, e a marca 'não comparável' onde as medidas diferirem. A r1 de 24/12 do Greco ganha a correção riscada, sem apagar. Sem R$ e sem número absoluto.",
+ "prioridade": "P2",
+ "prazo": "2026-12-25T18:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-24T20:15:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-4.md",
+  "resumo": "Conta refeita: 31 ÷ 17 = 1,82 cai; com o 26,5% do Turing (24/12) 31 ÷ 26,5 = 1,17 e a diferença é ~4,5 pontos; as duas medidas não são comparáveis. Frase reescrita e correção riscada na r1 de 24/12."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:15:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda do Shelby 24/12)"
+  },
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "entregou; r1 de 24/12 com a correção riscada (mercado-r1.md item c)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
+}

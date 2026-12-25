@@ -1,0 +1,35 @@
+{
+ "id": "D-20261224-mercado-1",
+ "de": "mercado",
+ "para": "mercado:radar-de-concorrentes",
+ "copia": [
+  "produto",
+  "master"
+ ],
+ "titulo": "Executar a D-20261221-produto-3 (paywall de Drivvo, Fuelio e 2 apps de moto) com 2Shocks, RideCheck e WrenchTime como candidatos de moto",
+ "por_que": "A P-006 B (paywall abrir no mensal no Android) vai ao Davi sem prática de mercado. Dado da casa: 'Assinar' direto vende Android 0% e iOS <5% no PostHog; loja confirma ~17% no Android contra ~31% do mensal de 7 dias (decisoes.md 21/12, parcial, amostra 30 a 99). O radar de 22/12 achou 3 apps de moto 'grátis pra 1 moto, pago pra mais' sem ver o paywall. Mexe em assinantes pagos novos por semana via % do Android.",
+ "pronto_quando": "Tabela em agencia/demandas/entregas/D-20261224-mercado-1.md, uma linha por app (Drivvo, Fuelio, 2 de moto escolhidos entre 2Shocks, RideCheck, WrenchTime): plano marcado, teste e dias, texto do botão, link e data da página lida; 'não abriu' onde não abrir. Cumpre também a D-20261221-produto-3. Sem preço inventado.",
+ "prioridade": "P2",
+ "prazo": "2026-12-27T18:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-24T20:00:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-mercado-1.md",
+  "resumo": "4 apps nas lojas: Drivvo, RideCheck e Motool abriram (planos, preços, teste só no Motool com 30 dias); Fuelio não abriu. Plano marcado e texto do botão: não abriu em nenhum (só dentro do app). A prática de mercado da P-006 B segue sem resposta."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "criou (Conselho 24/12)"
+  },
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "mercado:radar-de-concorrentes",
+   "o_que": "entregou (tabela com 'não abriu' onde não abriu); cumpre também a D-20261221-produto-3"
+  }
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
+}

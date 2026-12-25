@@ -1,0 +1,31 @@
+{
+ "id": "D-20261224-produto-2",
+ "de": "produto",
+ "para": "dados",
+ "copia": [
+  "master"
+ ],
+ "titulo": "% de testes de 3 dias em cartão recusado/carência, por plataforma e por plano (anual × mensal), com o robô revenuecat_testes",
+ "por_que": "A leva grande de testes de 20 a 22/12 cobra de 23 a 25/12 e fecha em 26/12; a RevenueCat conta carência como teste ativo (decisoes.md 23/12). Sem a % de recusado por plano não há linha de base nem pra religar as mensagens da loja (D-20261224-produto-1) nem pro 50/50 anual × mensal (P-006 B, D-20261221-master-2). Semana de 21/12 em 5,0% do alvo às 22h36 de 23/12 (esperado 10 a 15%).",
+ "pronto_quando": "Até 27/12 18h, na mesma entrega da D-20261223-produto-1 (uma coluna a mais, não leitura nova): % da coorte de 3 dias (entrada a partir de 18/12) em 'cartão recusado/carência', por plataforma e por plano, com faixa de amostra (<30, 30 a 99, 100+), data e hora da leitura. Só %. Onde o robô não separar plano ou plataforma, 'sem dado' + quem libera.",
+ "prioridade": "P2",
+ "prazo": "2026-12-27T18:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-24T20:30:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:30:00-03:00",
+   "quem": "produto",
+   "o_que": "criou (Conselho 24/12, r1)"
+  },
+  {
+   "quando": "2026-12-24T21:00-03:00",
+   "quem": "dados",
+   "o_que": "aceitou condicionado (dados, r2 24/12): coluna extra da mesma leitura; se o robô revenuecat_testes não separar plano/loja, 'sem dado' + quem libera. Ver agencia/conselho/rodadas/2026-12-24/dados-r2.md."
+  }
+ ],
+ "atualizada_em": "2026-12-24T21:00-03:00"
+}

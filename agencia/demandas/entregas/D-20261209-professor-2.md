@@ -42,7 +42,7 @@ Se a tabela 1 não render 3 "ok" que cubram as 3 vagas: sobe só os que cobrirem
 
 ## 5. Pergunta ao Léo (sim/não, com recomendação)
 "Léo, posso te mandar a lista dos 10 depoimentos da página com marca ok/tirar/borrar (preciso que você libere os prints originais e as autorizações do privado, ou me passe o print da página de hoje) e, com os 3 melhores, você sobe esses 3 logo abaixo da 1ª tela, sem mexer em mais nada, e a gente lê clique → início de checkout em 14 dias e 100 compras pela UTMify?"
-Recomendação: **SIM**, nessa ordem (primeiro o check, depois o teste). Aproxima da meta de lucro diário porque ataca a etapa mais fraca do funil (13%); se chegar a 20%, o custo por venda cai ~35% (conta da demanda, sobre NOTAS 02/12) sem gastar mais verba. Custo: poucas horas do Léo/Ana Paula. Risco: ficar com menos de 3 "ok"; resposta já prevista na seção 2.
+Recomendação: **SIM**, nessa ordem (primeiro o check, depois o teste). Aproxima da meta de lucro diário porque ataca a etapa mais fraca do funil (13%); se chegar a 20%, o custo por venda cai ~35% (conta da demanda, sobre NOTAS 02/12) [base 13%, novembro; da base de 08–14/12 (~16%) pra 20% são ~20%, hipótese: marcado pelo Shelby em 24/12] sem gastar mais verba. Custo: poucas horas do Léo/Ana Paula. Risco: ficar com menos de 3 "ok"; resposta já prevista na seção 2.
 
 ---
 ## Atualização 10/12/2026 (Cardone, após a devolução do Shelby)

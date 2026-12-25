@@ -87,6 +87,21 @@ Hoje roda de verdade como **MM: Relatório semanal de resultados** (playbook `ag
 - **Entrega:** `dados/relatorios/AAAA-MM-DD.md` + resumo de 10 linhas pro Léo.
 
 
+## Alerta "entrega parada" e aviso da manhã de cobertura (Turing, 24/12/2026; demandas D-20261223-professor-2 e D-20261223-trafego-1)
+**Só proposta e regra de leitura. Nenhum robô muda e nada mexe em campanha ou saldo sem revisão do Claude e OK do Léo** (regra do carnucci-dados). Ainda não existe código pra isso: hoje quem aplica é o Turing lendo o diário.
+
+**Regra (1 por produto, por dia fechado):**
+1. Conta: gasto do dia ÷ média do gasto dos 7 dias anteriores (sem contar o dia avaliado). Fonte: diário da Meta no `carnucci-dados` (só ele tem o gasto; este repositório público não tem).
+2. **Se < 50%: alerta "entrega parada".** Se ≥ 50%, nada. Se o produto estava pausado de propósito por decisão do Léo (ex.: pausa do MinhaMoto no pago, `decisoes.md` 01/12), o alerta não vale pra ele: escrever "pausado por decisão, sem alerta".
+3. Antes de gritar, olhar o que é normal: dia da semana (comparar com o mesmo dia quando houver 4 semanas), fim de mês e queda geral da Meta (pesquisa permanente).
+4. **Texto do alerta (sem R$, sem número absoluto):** `<Produto> · entrega parada: gasto de <dia> em X% da média de 7 dias. Ver saldo, pagamento, limite, reprovação, pausa.` + hipótese em 1 linha + "desde quando".
+5. Quem recebe: Léo e Davi (via Shelby), cópia Escobar (tráfego). O Escobar responde com a causa em até 24 h.
+6. Falso alarme: se avisar 3 dias seguidos sem causa, o Turing propõe mexer no 50% (hipótese minha, sem histórico; não há dado público pra calibrar).
+
+**Aviso da manhã (junto do alerta):** `<Produto> · saldo/limite cobre N dias no ritmo de hoje. [Se N < 2: RECARREGAR HOJE.] Gasto de ontem: X% da média de 7 dias [se < 50%: ver saldo, pagamento, limite, reprovação, pausa].` N sai de saldo ou limite ÷ gasto diário atual (modelo e fator k em `entregas/D-20261223-professor-1.md`). **Se o saldo não for lido, escrever "SEM DADO" e por quê** (quem libera: Léo, que vê a tela da Meta). Nunca mover dinheiro nem pôr saldo.
+
+**Coluna do placar de 27/12:** "cobertura em dias" por produto, no formato do aviso (N em dias, fonte, hora da leitura). Sem leitura: "SEM DADO (privado fechado; Léo libera)".
+
 ## Lapidado com o Léo em 20/11/2026 (Alan Turing e Ernest Hemingway)
 - **Turing entrega:** placar diário da meta (novos pagantes do dia e da semana × meta), funil completo por canal e campanha (clique → instalação → pagante), financeiro (receita, gasto em anúncio, CPA, lucro por assinante: absolutos só no `carnucci-dados`) e alerta de número estranho (queda ou pico fora do normal).
 - **Fiscal dos números:** confere os números que os outros agentes citam; número sem fonte ou errado faz a entrega voltar.

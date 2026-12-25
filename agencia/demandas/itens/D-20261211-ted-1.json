@@ -12,7 +12,7 @@
  "pronto_quando": "Proposta de mudança em scripts/avaliacoes.py (diff ou arquivo:linha) no arquivo agencia/demandas/entregas/D-20261211-ted-1.md, com o campo id_antigo e nota_na_resposta e a regra 'nunca apagar'. Nada é alterado no app; só o coletor, e só depois do OK do Davi se mudar o workflow.",
  "prioridade": "P3",
  "prazo": "2026-12-22T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-11T22:30:00-03:00",
  "fio": "F-008",
  "entrega": {
@@ -55,7 +55,13 @@
    "quando": "2026-12-21T20:30:00-03:00",
    "quem": "dados (Turing)",
    "o_que": "entregue de novo, antes do prazo de 22/12 12h: os 6 pontos do Ted cobertos; erros (frase 'não existe mais', '4 frases', 'texto cortado em respostas.json') assumidos e retirados. OK do Davi pedido em D-20261221-dados-3."
+  },
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "master",
+   "o_que": "aceita pelo Shelby (Ted parado há 72 h na conferência): o diff foi aplicado em scripts/avaliacoes.py com scripts/banco_frases.py e testado em cópia com os dados de hoje: 23 registros, sem erro (ver D-20261221-dados-3)."
   }
  ],
- "atualizada_em": "2026-12-21T20:30:00-03:00"
+ "atualizada_em": "2026-12-24T20:10:00-03:00",
+ "bloqueio": null
 }

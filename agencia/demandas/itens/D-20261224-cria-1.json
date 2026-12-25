@@ -1,0 +1,32 @@
+{
+ "id": "D-20261224-cria-1",
+ "de": "cria",
+ "para": "trafego",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Os 2 anúncios legados do MinhaMoto: estão no ar e o texto ainda diz \"7 dias grátis\"? (sim/não por anúncio, com a fonte)",
+ "por_que": "O teste vigente é de 3 dias desde 18/12 (decisoes.md 21/12) e \"7 dias grátis\" é promessa falsa em anúncio; 3 diretores (Disney, Escobar, Turing) perguntam isso desde 21/12 e o Léo viaja desde 23/12 (decisoes.md 23/12), sem resposta no repositório. Cada dia no ar com a promessa errada alimenta o abandono na folha da loja (~55% cancela depois de tocar em começar, PostHog 17/12).",
+ "pronto_quando": "1 arquivo em agencia/demandas/entregas/D-20261224-cria-1.md com, para cada um dos 2 anúncios: ativo ou pausado (com a hora da leitura), o texto literal do cartão/legenda/CTA que contém ou não \"7 dias\", e a fonte (API da Meta, relatório ou registro do Escobar; nada pelo Gerenciador no navegador). Sem acesso: 'sem dado + quem libera'. Sem R$ e sem número absoluto.",
+ "prioridade": "P1",
+ "prazo": "2026-12-25T12:00:00-03:00",
+ "status": "cancelada",
+ "criada_em": "2026-12-24T20:00:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (Conselho r1 24/12)"
+  },
+  {
+   "quando": "2026-12-24T20:25:00-03:00",
+   "quem": "master",
+   "o_que": "cancelada pelo Shelby: duplicada pela 064 e sem acesso do destinatário; a pergunta vai ao Léo no pacote de 25/12 (entregas/D-20261224-master-pacote-leo-25-12.md)"
+  }
+ ],
+ "motivo_cancelamento": "Duplicada pela 064 (pacote único de 25/12). O Escobar não tem como ler o texto dos 2 anúncios: o Gerenciador e as páginas oficiais da Meta estão fechados pra ele e o diário da Meta mora no privado; a leitura é do Léo (1 minuto no Gerenciador). Resposta 'sem dado + quem libera' já está escrita no pacote.",
+ "atualizada_em": "2026-12-24T20:25:00-03:00"
+}

@@ -67,3 +67,9 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - 064: os anúncios "3 coisas" e "Se você não quer se piii" dizem "7 dias grátis" no Gerenciador? Se sim, pausa até trocar pra 3 dias? (Escobar, Disney, Turing, Stark)
 - 026: você ou a Ana Paula mandam o material aos 2 compradores dos Corretores sem acesso e fazem a compra de teste de 10 minutos? (Cardone, Escobar)
 - 050: o Ted pode publicar as respostas aos 3★ do Play (preço, adc1303f) e do iOS (7784-313e) e trocar o texto do 7b68d472 por um agradecimento curto? (Bezos)
+
+## Aprovadas pelo Shelby, Conselho 24/12/2026 (sim/não; detalhes em conselho/rodadas/2026-12-24/master.md)
+- 064: os anúncios legados dizem "7 dias grátis"? Se sim, pausar (Escobar, Disney, Turing, Stark).
+- 047 e 050: o aviso de pagamento do Play sumiu do Console? O Ted pode publicar o rascunho do 3★ de preço? (Bezos)
+- UTMify: login no Chrome ou 1 print por dia; o plano tem API Oficial? (Turing, Cardone, Escobar)
+- Decisões de dono: 053+026 (compradores sem acesso), 032 (página dos Corretores), 067/068 (RevenueCat→PostHog; mensagens de cartão recusado na 1.0.10).

@@ -168,3 +168,9 @@
 - Criadas: D-20261221-dados-1 (Stark, P1 22/12 12h: sim/não ao Davi, passo a passo, conferir ID), D-20261221-dados-2 (Stark, P2 24/12 12h: dia, hora e build da 1.0.9 por loja).
 - Devo: D-20261211-ted-1 (devolvida 21/12, 6 pontos; refazer até 22/12 12h); master-2 de 21/12 item 3 (rótulo corrigido em D-20261219-trafego-1, esperar aceite) e item 2 (coorte de 3 dias, 27/12). Mkt-1 segue 'sem dado + quem libera'.
 - 22/12: rodar a consulta do PostHog de novo (ensaio de pago direto) e ler dados-1/-2 do Stark. 27/12: leitura da integração.
+
+## Atualização 2026-12-24 (rodada 1 do Conselho)
+- Iniciativa: "Teste → pago por loja sem o privado" segue; PostHog sem nenhum `rc_*` em 30 dias (integração desligada). Leitura 27/12 só se o Davi/Léo responder o sim/não (D-20261224-dados-1, Shelby leva 25/12 12h).
+- Criadas: D-20261224-dados-1 (Shelby, P1 25/12 12h), -2 (Escobar, P2 27/12 12h, registro com hora de religação/pausa/recarga), -3 (Hemingway, P3 28/12 08h).
+- Devo: produto-1 (venceu 24/12 18h; 4 linhas 7×3 dias até 25/12 12h), cria-3 (venceu 12h; 1º passo feito: `origem_campanha` guarda nome|id do anúncio; ensaio Android 26,5%, iOS 39,4%), professor-2 e trafego-1 (26/12), produto-1 de 23/12 e trafego-3 (27/12), 26/12 coorte de 3 dias fecha.
+- Esperar: Davi (integração, dados-2 builds), Léo (UTMify logada, 064), alguém com escrita em scripts/ pro diff do banco de frases (dados-3, SIM do Shelby em 22/12).

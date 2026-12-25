@@ -1,0 +1,25 @@
+{
+  "id": "D-20261224-dados-2",
+  "de": "dados",
+  "para": "trafego",
+  "copia": [
+    "trafego"
+  ],
+  "titulo": "Registro com data e hora de toda religação, pausa, troca de criativo e recarga do MinhaMoto de 08 a 24/12",
+  "por_que": "A queda de 21/12 (gasto ~97% abaixo de 20/12, resumo-pct.json) passou 48 h sem causa; religações de 15/12 e 20/12 saíram 'sem registro de quem religou' (fios F-008). Sem changelog a autópsia de 6 linhas (aula 23/12, NUCLEO §2.5 e §2.11) não fecha a conta e o alcance 28d (+66% de 14 a 24/12, dados/insights) não tem causa escrita.",
+  "pronto_quando": "Até 27/12 12h, arquivo em agencia/demandas/entregas/D-20261224-dados-2.md com 1 linha por mudança: data e hora, o que mudou (ligou, pausou, trocou, recarregou), código do anúncio, quem fez, fonte. Onde não souber: 'sem dado + quem libera'. Sem R$ nem número absoluto; só texto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-27T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-24T19:50:00-03:00",
+  "fio": "F-001",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-24T19:50:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 24/12)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "D-20261224-mkt-2",
+ "de": "mkt",
+ "para": "dados",
+ "copia": [
+  "trafego",
+  "master"
+ ],
+ "titulo": "Campo 'vendas da semana ÷ semana anterior (%)' dos Corretores no resumo-pct.json, com hora, fonte e faixa de amostra",
+ "por_que": "A meta do Cardone é vendas dos infoprodutos por semana e ela não existe em % no repositório público: hoje só há custo por venda e lucro/dia. Pista da Meta: compras 16 a 22/12 +15% contra 15 a 21/12 (30 a 99, resumo-pct.json), mas a UTMify, fonte da verdade (02/12), está deslogada desde 20/12. Sem esse campo, a semana de 20 a 26/12 não tem placar de volume.",
+ "pronto_quando": "Até 27/12 12h, bloco corretores do resumo-pct.json com 'vendas_semana_vs_anterior_pct' (20 a 26/12 contra 13 a 19/12, mesma fonte nas duas janelas), hora da leitura, fonte e faixa (<30, 30 a 99, 100+), só %. Se a UTMify seguir sem leitura, usar Meta nas duas janelas e dizer isso no campo; se nem isso, escrever 'SEM DADO' com o nome de quem libera. Sem R$ nem número absoluto.",
+ "prioridade": "P2",
+ "prazo": "2026-12-27T12:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-24T10:00:00-03:00",
+ "fio": "F-009",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T10:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-24T21:00-03:00",
+   "quem": "dados",
+   "o_que": "aceitou com ressalva (dados, r2 24/12): sem UTMify o campo sai com Meta nas duas janelas, fonte e faixa escritas; sem Meta, 'SEM DADO' + libera o Léo. Ver agencia/conselho/rodadas/2026-12-24/dados-r2.md."
+  }
+ ],
+ "atualizada_em": "2026-12-24T21:00-03:00"
+}

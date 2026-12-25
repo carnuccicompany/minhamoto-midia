@@ -1,0 +1,26 @@
+{
+ "id": "D-20261225-master_auditor-de-entregas-1",
+ "de": "master:auditor-de-entregas",
+ "para": "dados",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Gravar no histórico o horário real do ato (aceita, devolvida, entregue) e não só a hora da ronda, no gerador do quadro",
+ "por_que": "Na prova de 25/12 (entregas/D-20261224-master-5.md §6) muitas conferências aparecem como 20:10 ou 10:00 e a conta de horas só vale ±1 h; a multa por conferência lenta precisa do minuto.",
+ "pronto_quando": "Proposta de 1 campo 'quando_real' no historico e o ajuste em scripts/quadro_demandas.py, com 1 demanda de teste; só leitura do repositório.",
+ "prioridade": "P3",
+ "prazo": "2027-01-01T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-25T01:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "master:auditor-de-entregas",
+   "o_que": "criou (Mesa de Demandas 24/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
+}

@@ -11,17 +11,27 @@
  "pronto_quando": "(1) Regra do alerta escrita no playbook de Dados (agencia/diretoria/02-dados.md, seção de alertas) (fonte: diário da Meta no carnucci-dados; texto do aviso diz 'ver saldo, pagamento, limite, reprovação, pausa' e não traz R$); (2) autópsia de 21/12 nas 6 linhas da aula no carnucci-dados/desempenho/NOTAS.md, com hipóteses e descartadas; sem acesso ao privado, escrever SEM DADO com os 3 caminhos tentados. Nada de mudança em robô sem revisão do Claude e OK do Léo (regra do carnucci-dados): se o alerta pedir código, entregar só a proposta.",
  "prioridade": "P2",
  "prazo": "2026-12-26T12:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-23T07:30:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261223-professor-2.md",
+  "resumo": "Item 1 feito: regra do alerta entrega parada (<50% da media de 7 dias, por produto, sem R$) no playbook 02-dados.md. Item 2 SEM DADO: carnucci-dados 403; precisa do Leo liberar o repositorio ou colar print da Meta de 21/12."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-23T07:30:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 23/12)"
+  },
+  {
+   "quando": "2026-12-24T21:30:00-03:00",
+   "quem": "dados",
+   "o_que": "item 1 entregue; item 2 (autopsia de 21/12) bloqueada: carnucci-dados 403; 3 caminhos tentados, todos sem dado"
   }
  ],
- "atualizada_em": "2026-12-23T07:30:00-03:00"
+ "atualizada_em": "2026-12-24T21:30:00-03:00",
+ "bloqueio": "lider",
+ "pergunta_lider": "Léo, libera o repositório carnucci-dados na sessão dos agentes (ou cola o print do histórico da conta da Meta de 21/12) para a autópsia de 21/12? Sim/não."
 }

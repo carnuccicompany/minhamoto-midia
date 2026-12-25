@@ -10,7 +10,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com temas (cobrança inesperada, teste, preço, login, outros), nº de avaliações por tema em %, 3 citações curtas com data e loja (sem nome nem e-mail de cliente) e a versão citada quando houver. Se nenhuma avaliação nova citar cobrança, dizer isso.",
   "prioridade": "P2",
   "prazo": "2026-12-24T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-21T21:30:00-03:00",
   "fio": "F-010",
   "entrega": {
@@ -28,7 +28,12 @@
       "quando": "2026-12-21T23:30:00-03:00",
       "quem": "lojas",
       "o_que": "entregue: temas, % (n=2), 2 citações e limite da amostra; nada publicado"
+    },
+    {
+      "quando": "2026-12-24T10:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: temas, % (n=2 declarado), citações com data e loja, versão quando houve, sem dado de cliente; ausência da 3ª citação explicada e 'nenhuma de cobrança' dito"
     }
   ],
-  "atualizada_em": "2026-12-21T23:30:00-03:00"
+  "atualizada_em": "2026-12-24T10:00:00-03:00"
 }

@@ -1,0 +1,25 @@
+{
+  "id": "D-20261224-mkt-1",
+  "de": "mkt",
+  "para": "cria",
+  "copia": [
+    "master"
+  ],
+  "titulo": "3 roteiros de 15 a 30 s dos ganchos de janeiro (J1, J2, J3) dos Corretores, só texto, prontos pra o Léo dizer sim/não",
+  "por_que": "Ganchos J1 a J3 aceitos com parecer do Shelby (D-20261221-mkt-4: J1 e J3 liberam com a condição Abecip oficial; J3 vira 'custar uma comissão'). Plano de 21/12: a 053 sobe só 2 anúncios; sem criativo novo na fila o custo por venda (Meta, 16 a 22/12 ~41% do teto, fonte resumo-pct.json) fica preso nos mesmos 5 anúncios, e 21/12 mostrou o risco (gasto -83% contra 20/12, sem compra).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261224-mkt-1.md com 3 roteiros (1 por gancho), cada um com: gancho palavra a palavra, 15 a 30 s, voz só da Ana Paula, 'Clique em Saiba Mais', sem preço, sem número de mercado enquanto mercado-2 (Abecip oficial) não fechar, sem promessa de renda, sem IA de voz ou rosto; e a linha de DESIGN-CORRETORES/corretores.md que autoriza cada trecho. Só texto: nada gravado, subido ou gasto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-27T10:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-24T10:00:00-03:00",
+  "fio": "F-009",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-24T10:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    }
+  ]
+}

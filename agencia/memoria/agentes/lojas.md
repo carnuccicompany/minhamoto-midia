@@ -306,3 +306,14 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - **Conquista:** Nota subiu: Play 3,82 → 4,05; sustentar até 20/01.
 - **Item:** Creed Aventus.
 - **Regra:** só vale o que tem prova; build não é oferta.
+
+## 2026-12-24 · r1 do Conselho
+- fiz: lojas-r1.md (2026-12-24); criei D-20261224-lojas-1 (Shelby) e -2 (Ted); atualizei lojas-agenda.md.
+- aprendi: nada novo nas fontes oficiais (Play deadlines: 27/01 e 15/02/2027; Apple: só o boletim de 08/12 sem item de loja). O gargalo da nota não é a loja, é o OK do Léo no celular: pergunta com texto dentro e data limite.
+- recebi: nada novo; carnucci-dados segue recusado, sem número real do privado.
+- pendente: OK do Léo (3★ Play até 27/12); Davi (trader, produto-5); Play pagamento 24/12.
+
+## 2026-12-24 · Ronda do Shelby (correção acionada)
+- recebi: D-20261224-master-3 (P2, 25/12 18h): conferir D-20261221-lojas-2 (Ted, 59 h parada) e cobrar a lojas-5 do Ted (venceu 24/12 18h). Repetição: a master-7 de 21/12 cobrou a lojas-1 (94 h).
+- aprendi: o rascunho do 3★ do Play e a pergunta do 047 foram juntos no pacote único de 25/12 (linha 2); a r1 só pediu 3 coisas ao Léo, uma delas (título e subtítulo das lojas) ficou fora por falta de proposta de ASO pronta.
+- pendente: lojas-2 aceita/devolvida e lojas-5 entregue até 25/12 18h.

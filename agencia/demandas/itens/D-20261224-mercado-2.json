@@ -1,0 +1,34 @@
+{
+ "id": "D-20261224-mercado-2",
+ "de": "mercado",
+ "para": "produto",
+ "copia": [
+  "master"
+ ],
+ "titulo": "O app pede o km da moto de novo depois do cadastro? Onde, e com que frequência (idéia do 2Shocks)",
+ "por_que": "2Shocks (UK, 22/12/2026, Modern Classic Bikes) pede o km a cada 90 dias e mostra a peça certa pelo modelo; sem km novo o plano de revisão fica errado e o motoqueiro para de abrir o app. Quero saber se já existe, antes de propor qualquer coisa. Efeito em assinantes: retenção do pago, não entrada; por isso P3.",
+ "pronto_quando": "Resposta em agencia/demandas/entregas/D-20261224-mercado-2.md: sim/não por item (pede km depois do cadastro; lembra de atualizar; mostra óleo/filtro/vela por modelo), com arquivo e linha do código. Nada é alterado no app.",
+ "prioridade": "P3",
+ "prazo": "2026-12-31T18:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-24T20:00:00-03:00",
+ "fio": "F-002",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-mercado-2.md",
+  "resumo": "Sim/sim/sim com arquivo e linha: o app ja pede km a cada 7 ou 30 dias por notificacao, tem dica e botao, estima km pela media e mostra pecas por modelo (385 modelos; nem todos com codigo OEM). Sem dado: PostHog nao tem evento de km/notificacao, pedido criado."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "criou (Conselho 24/12)"
+  },
+  {
+   "quando": "2026-12-24T21:30:00-03:00",
+   "quem": "produto",
+   "o_que": "entregue (Stark): resposta por item com arquivo e linha; nada alterado no app"
+  }
+ ],
+ "atualizada_em": "2026-12-24T21:30:00-03:00"
+}

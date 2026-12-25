@@ -1,0 +1,36 @@
+{
+ "id": "D-20261224-cria-2",
+ "de": "cria",
+ "para": "master",
+ "copia": [
+  "trafego"
+ ],
+ "titulo": "Léo, sim/não: o cartão A (\"3 dias grátis · Depois, R$119,90 por ano\") pode ser o texto das peças novas dos 5 estilos?",
+ "por_que": "O Shelby liberou em 22/12 só o cartão B (sem prazo e sem preço); o A segue guardado porque faltava (ii) preço escrito como \"R$119,90 por ano\" e (iii) OK do Léo ao prazo novo (D-20261221-cria-2, adendo de 23/12). A condição (i) já foi cumprida: teste de 3 dias ativo nas duas lojas (decisoes.md 23/12). Sem esse sim, os 5 estilos só podem subir sem prazo, e não sei quanto o gancho \"grátis\" valia (nunca medimos o cartão sem oferta).",
+ "pronto_quando": "Uma linha sim/não com este id levada ao Léo pela notificação da manhã (ele viaja), e a resposta registrada em decisoes.md. Se sim: cartão A entra no lote de re-render dos 5 estilos ao lado do B. Se não: só B, motivo vira regra no DESIGN-MINHAMOTO.md. Nada sobe por causa desta demanda.",
+ "prioridade": "P2",
+ "prazo": "2026-12-27T12:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-24T20:00:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+  "resumo": "Pacote único de 25/12: 3 perguntas e 3 decisões, cada linha com id, recomendação, custo e ganho; sem R$ de receita."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:00:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (Conselho r1 24/12)"
+  },
+  {
+   "quando": "2026-12-24T20:20:00-03:00",
+   "quem": "master",
+   "o_que": "resolvida pelo Shelby: o preço 'por ano' do cartão A só vale se o Android abrir no anual; a P-006 B pode mudar isso. Segue o cartão B (liberado em 22/12). Volta como pergunta depois da leitura de 27/12. Nada sobe."
+  }
+ ],
+ "bloqueio": null,
+ "pergunta": "Decidida por mim, sem ir ao Léo: o cartão A espera a P-006 B (qual plano o Android abre) e a leitura de 27/12; segue o cartão B. Ver agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+ "atualizada_em": "2026-12-24T20:20:00-03:00"
+}

@@ -126,3 +126,9 @@
 - Aceitei D-20261217-mercado-1 (gancho + parecer do Shelby). Fato: Sefaz-SP oficial, IPVA 2027 vence 11 a 22/01, 3% à vista em janeiro; sem regra de moto na página.
 - Prova de que errei: o lote de janeiro não passar do lote G sem garantia (mínimo 5,9 p.p. com 300 cliques), ou a Abecip oficial não mostrar o vale de janeiro.
 - Pendente: print da garantia (Léo), série diária do Turing, ponte de % (master-2), Abecip oficial, RJ oficial.
+
+## Atualização 24/12/2026 (rodada 1)
+- Iniciativa nova que escolhi: **"quem abre no mensal vende"** (paywall dos concorrentes pra P-006 B). Demandas: D-20261224-mercado-1 (Sun Tzu, 27/12), -2 (Stark, km de novo, 31/12). Fecha a D-20261221-produto-3.
+- Janeiro dos Corretores segue: 3 ganchos aceitos; caem J1 e J3 sem Abecip oficial (28/12).
+- Prova de que errei: nenhum dos 4 apps abrir no mensal, ou paywall não abrir em página pública.
+- Pendente: tabela IPVA SP oficial, print da garantia (Léo), série diária (Turing), ponte de %.

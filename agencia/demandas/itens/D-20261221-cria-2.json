@@ -12,7 +12,7 @@
   "pronto_quando": "(1) Parecer do Shelby em agencia/demandas/entregas/D-20261221-cria-2.md sobre as 2 opções de cartão que escrevo depois do texto do Stark (cria-1): A = '3 dias grátis · Depois, <preço que a folha mostra>' e B = sem prazo e sem preço no asset ('Experimente o MinhaMoto Pro'); veredito por opção em 1 linha, sem alterar o que o Léo já travou ('por mês' e 'vitalício' nunca); (2) a linha sim/não com este id registrada como enviada ao Léo na notificação de 22/12 e, às 12h, o histórico com a resposta ou 'sem resposta'. Só texto, nada renderizado nem no ar.",
   "prioridade": "P1",
   "prazo": "2026-12-22T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-21T22:30:00-03:00",
   "fio": "F-010",
   "entrega": {
@@ -45,10 +45,15 @@
       "quando": "2026-12-23T09:35:00-03:00",
       "quem": "master",
       "o_que": "fechada como entregue: a resolução SIM do Shelby (22/12 09:00, só texto, nada sobe) já consta em decisoes.md; pergunta removida (não vai aos sócios). Novidade 23/12: o teste de 3 dias foi conferido nas duas lojas pelo Claude (RevenueCat, decisoes.md 23/12), o que cumpre a condição (i) do cartão A; segue faltando o OK do Léo ao prazo novo e o preço 'por ano'. Adendo no fim da entrega."
+    },
+    {
+      "quando": "2026-12-24T10:00:00-03:00",
+      "quem": "cria",
+      "o_que": "aceita: parecer com veredito por opção (A condicional, B liberável) e linha sim/não; o item (2) foi substituído pela resolução do Shelby de 22/12 (registrada em decisoes.md, nada sobe). Ajuste de forma, não bloqueia: na entrega, a seção 'Estado' ainda diz que a linha foi levada pelo Bilhete de 22/12, o que contradiz o histórico (não foi aos sócios); corrigir a frase"
     }
   ],
   "bloqueio": null,
   "de_quem": null,
   "pergunta": null,
-  "atualizada_em": "2026-12-23T08:51-03:00"
+  "atualizada_em": "2026-12-24T10:00:00-03:00"
 }

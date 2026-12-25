@@ -10,9 +10,9 @@
  "pronto_quando": "(1) detalhe completo gravado no carnucci-dados; (2) nas linhas 20 e 61 do CEREBRO e nas memórias de agentes que repetem o assunto fica só 'segurança de contas: ver o privado'; (3) grep feito e a lista de arquivos alterados anotada no histórico, sem repetir o detalhe; (4) próximas rodadas passam a escrever esse assunto só no privado. Sem reescrever o histórico do git e sem mudar a visibilidade do repositório: isso é decisão dos sócios.",
  "prioridade": "P1",
  "prazo": "2026-12-22T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-21T08:45:00-03:00",
- "atualizada_em": "2026-12-22T08:30:00-03:00",
+ "atualizada_em": "2026-12-24T20:10:00-03:00",
  "fio": null,
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261221-master-4.md",
@@ -29,6 +29,12 @@
    "quando": "2026-12-22T08:30:00-03:00",
    "quem": "master:secretario-do-conselho",
    "o_que": "entreguei a parte pública: 3 arquivos alterados (lista na entrega, sem repetir o detalhe); gravação no privado fica pendente por falta de acesso"
+  },
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "master",
+   "o_que": "aceita (parte pública conferida: 3 arquivos limpos). A gravação do detalhe no privado fica como nota da próxima rodada do Arquivista (privado fechado ao Conselho). Na ronda de 24/12 achei o mesmo tipo de detalhe na master-12 (linha 9) e tirei: regra segue valendo pra todos."
   }
- ]
+ ],
+ "bloqueio": null
 }

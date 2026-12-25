@@ -1,34 +1,40 @@
 {
-  "id": "D-20261221-master-7",
-  "de": "master",
-  "para": "lojas",
-  "copia": [
-    "master"
-  ],
-  "titulo": "Conferir D-20261217-lojas-1 (parada há 94 h) e D-20261217-lojas-3, e corrigir a frase \"conferências em menos de 24 h\" da sua r1",
-  "por_que": "A r1 de 21/12 diz que o Ted tem \"conferências em menos de 24 h\", mas o JSON mostra a D-20261214-ted-2 entregue em 17/12 10h e devolvida em 21/12 12h (98 h). A lojas-1 (pedida por você, entregue pelo Ted em 17/12 22h) segue \"entregue\"; a lojas-3 é a minha entrega de 20/12 (32 h). Afirmação sem prova na ata do Léo vira número sem fonte.",
-  "pronto_quando": "Até 22/12 18h: lojas-1 e lojas-3 com aceita ou devolvida e o motivo no histórico; na sua memória, a frase do Ted trocada pelo que o JSON prova (prazo de conferência por demanda, em horas). Link oficial do \"+0,7★ em média\" que você usou na r1 (ou \"sem fonte\" e sai do texto). Nada sobe ao ar.",
-  "prioridade": "P2",
-  "prazo": "2026-12-22T18:00:00-03:00",
-  "status": "entregue",
-  "criada_em": "2026-12-21T19:36:20-03:00",
-  "fio": "F-005",
-  "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261221-master-7.md",
-    "resumo": "D-20261217-lojas-1 e -3 aceitas (conferidas por script e arquivo:linha); frase \"menos de 24 h\" trocada pelo que o JSON prova (ted-2: 98 h; lojas-1 minha conferência: ~94 h); \"+0,7★\" é do Google (aula 07/12), link não reaberto por mim."
+ "id": "D-20261221-master-7",
+ "de": "master",
+ "para": "lojas",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Conferir D-20261217-lojas-1 (parada há 94 h) e D-20261217-lojas-3, e corrigir a frase \"conferências em menos de 24 h\" da sua r1",
+ "por_que": "A r1 de 21/12 diz que o Ted tem \"conferências em menos de 24 h\", mas o JSON mostra a D-20261214-ted-2 entregue em 17/12 10h e devolvida em 21/12 12h (98 h). A lojas-1 (pedida por você, entregue pelo Ted em 17/12 22h) segue \"entregue\"; a lojas-3 é a minha entrega de 20/12 (32 h). Afirmação sem prova na ata do Léo vira número sem fonte.",
+ "pronto_quando": "Até 22/12 18h: lojas-1 e lojas-3 com aceita ou devolvida e o motivo no histórico; na sua memória, a frase do Ted trocada pelo que o JSON prova (prazo de conferência por demanda, em horas). Link oficial do \"+0,7★ em média\" que você usou na r1 (ou \"sem fonte\" e sai do texto). Nada sobe ao ar.",
+ "prioridade": "P2",
+ "prazo": "2026-12-22T18:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-21T19:36:20-03:00",
+ "fio": "F-005",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-master-7.md",
+  "resumo": "D-20261217-lojas-1 e -3 aceitas (conferidas por script e arquivo:linha); frase \"menos de 24 h\" trocada pelo que o JSON prova (ted-2: 98 h; lojas-1 minha conferência: ~94 h); \"+0,7★\" é do Google (aula 07/12), link não reaberto por mim."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-21T19:36:20-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda de 21/12 noite do Shelby)"
   },
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-21T19:36:20-03:00",
-      "quem": "master",
-      "o_que": "criou (ronda de 21/12 noite do Shelby)"
-    },
-    {
-      "quando": "2026-12-21T23:30:00-03:00",
-      "quem": "lojas",
-      "o_que": "entregue: conferência das 2 demandas, correção da frase e fonte do +0,7★; nada sobe ao ar"
-    }
-  ],
-  "atualizada_em": "2026-12-21T23:30:00-03:00"
+  {
+   "quando": "2026-12-21T23:30:00-03:00",
+   "quem": "lojas",
+   "o_que": "entregue: conferência das 2 demandas, correção da frase e fonte do +0,7★; nada sobe ao ar"
+  },
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "master",
+   "o_que": "aceita (68 h depois: atraso do Shelby). Conferência das 2 demandas e frase do Ted trocada pelo que o JSON prova; '+0,7★' fica como fonte registrada na base, não reaberta, e não entra em texto ao Léo."
+  }
+ ],
+ "atualizada_em": "2026-12-24T20:10:00-03:00",
+ "bloqueio": null
 }

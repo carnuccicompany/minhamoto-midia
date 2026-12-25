@@ -1,0 +1,38 @@
+{
+ "id": "D-20261224-lojas-1",
+ "de": "lojas",
+ "para": "master",
+ "copia": [
+  "lojas",
+  "master:secretario-do-conselho"
+ ],
+ "titulo": "Levar ao Léo no recado de 25/12 de manhã UMA linha sim/não com o texto inteiro do rascunho do 3★ do Play (adc1303f), dizendo que sai da janela da API em ~27/12",
+ "por_que": "O 3★ do Play de 20/12 ('muito caro') está há 4 dias sem resposta; a meta de OK em 72 h já foi perdida. A lojas-1 de 21/12 (3 linhas, bloqueada) não teve resposta e o Léo viaja desde 23/12, no celular: pergunta curta com o texto dentro responde em 1 palavra. Play tem 2 avaliações na janela, então cada resposta pesa na nota (4,05 contra meta 4,7+; fonte: dados/avaliacoes/ultimas.json, coleta 24/12 16h20Z; Console 18/12).",
+ "pronto_quando": "Em demandas/entregas/D-20261224-lojas-1.md: a linha pronta (texto do rascunho de até 350 caracteres, conferido por script de preço e palavras vetadas, sem 'teste', 'grátis' ou dias; data limite 27/12) + prova de que foi no recado de 25/12 (print ou trecho). Se o Léo responder sim, o Ted publica no mesmo dia. Nada publicado por esta demanda.",
+ "prioridade": "P1",
+ "prazo": "2026-12-25T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-24T20:10:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+  "resumo": "Pacote único de 25/12: 3 perguntas e 3 decisões, cada linha com id, recomendação, custo e ganho; sem R$ de receita."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-24T20:20:00-03:00",
+   "quem": "master",
+   "o_que": "juntada ao pacote único de 25/12 (uma notificação só, 6 linhas sim/não com id e recomendação): agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md. Conferir às 12h de 25/12 se chegou."
+  }
+ ],
+ "bloqueio": "lider",
+ "de_quem": "Léo/Davi, pelo QG (notificação de 25/12 9h)",
+ "pergunta": "Linha 2 do pacote único (047 + texto do 3★ do Play, 050): ver agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+ "atualizada_em": "2026-12-24T20:20:00-03:00"
+}

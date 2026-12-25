@@ -10,7 +10,7 @@
  "pronto_quando": "Em agencia/demandas/entregas/D-20261221-master-12.md, até 22/12 20h: tabela com todas as tarefas MM e rotinas que usam Chrome, notebook, login do Léo ou cartão, o que acontece se pararem, o plano B de cada uma (sessão na nuvem Default, API, 1 print por dia, pausar) e o dia da próxima renovação ou prazo. Só texto; sem segredo, senha, e-mail ou dado de cliente. Fonte de cada linha (arquivo ou log).",
  "prioridade": "P1",
  "prazo": "2026-12-22T20:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-21T19:36:20-03:00",
  "fio": null,
  "entrega": {
@@ -28,6 +28,13 @@
    "quando": "2026-12-22T09:20:00-03:00",
    "quem": "master:auditor-de-entregas",
    "o_que": "entregou: tabela em entregas/D-20261221-master-12.md; abri master_auditor-de-entregas-1 (Shelby, corrigir texto e 1 pergunta ao Léo) e -2 (Moneypenny, datas de cobrança no Gmail)"
+  },
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "master",
+   "o_que": "aceita: tabela de 16 dependências com fonte; 3 tarefas presas ao notebook confirmadas. Corrigi na linha 9 um detalhe de segurança de conta que não pode ficar no público."
   }
- ]
+ ],
+ "atualizada_em": "2026-12-24T20:10:00-03:00",
+ "bloqueio": null
 }

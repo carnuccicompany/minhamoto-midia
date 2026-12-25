@@ -1,0 +1,27 @@
+{
+ "id": "D-20261225-lojas_respostas-as-avaliacoes-1",
+ "de": "lojas:respostas-as-avaliacoes",
+ "para": "dados",
+ "copia": [
+  "lojas",
+  "master"
+ ],
+ "titulo": "Pôr na coleta (scripts/avaliacoes.py) a marcação 'cobr|assin|teste|dias|trial' e a linha 'dias parada + data de saída da janela do Play' nas avaliações",
+ "por_que": "Hoje o Ted faz a marcação e o contador de dias à mão, depois da coleta; a 3★ do Play sai da janela da API em 27/12 19:37Z e a conta de dias não está no JSON (fonte: entregas/D-20261224-lojas-2.md e D-20261221-lojas-5.md).",
+ "pronto_quando": "Em demandas/entregas/: o diff proposto (só leitura de ultimas.json, sem tocar na publicação de respostas) e uma coleta de teste com a marcação impressa. Quem mexe no script é o Turing; nada sobe ao ar.",
+ "prioridade": "P3",
+ "prazo": "2027-01-01T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-25T01:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "criou (Mesa de Demandas 24/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "D-20261224-dados-4",
+ "de": "dados",
+ "para": "master",
+ "copia": [
+  "dados",
+  "lojas"
+ ],
+ "titulo": "Disparar o workflow avaliacoes.yml (modo listar) em 25/12 e 26/12 e avisar o Turing",
+ "por_que": "O workflow só tem workflow_dispatch (sem agenda). O 3★ do Play de 20/12 sai da janela de 7 dias da API por volta de 27/12; sem coleta com o patch do banco de frases, a frase se perde (D-20261221-dados-3).",
+ "pronto_quando": "Até 26/12 12h: 1 execução de avaliacoes.yml no modo listar disparada, e dados/avaliacoes/banco-frases.json no repositório com 23 ou mais registros e status sem ERRO. Se não houver quem dispare, escrever bloqueada com o motivo. Sem R$.",
+ "prioridade": "P2",
+ "prazo": "2026-12-26T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-24T21:30:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T21:30:00-03:00",
+   "quem": "dados",
+   "o_que": "criou (Mesa de Demandas 24/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-24T21:30:00-03:00"
+}

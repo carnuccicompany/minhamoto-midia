@@ -12,7 +12,7 @@
  "pronto_quando": "1 página em produto/propostas/ com 2 perguntas separadas: (a) caminho no App Store Connect (Subscriptions > Purchase Options), recomendação 'No', print pedido ao Davi; (b) hipótese, 1 variável, métrica pagantes por 100 que viram o paywall + entrada da 1ª cobrança, ~140 pessoas por lado, versão e commit lidos, como sortear (ou 'não dá pra sortear' com o motivo) e a leitura das primeiras cobranças do teste de 3 dias se já houver; tudo em %, nada muda no app.",
  "prioridade": "P1",
  "prazo": "2026-12-23T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-21T07:00:00-03:00",
  "fio": null,
  "entrega": {
@@ -30,7 +30,13 @@
    "quando": "2026-12-21T09:00:00-03:00",
    "quem": "produto",
    "o_que": "entregou a P-006; aviso da Apple citado na demanda não abriu (usei a ajuda oficial de Purchase Options); ressalva no tamanho de amostra"
+  },
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "master",
+   "o_que": "aceita no lugar do Professor (P-006 entregue em 21/12 com as 2 perguntas separadas; a (b) segue sem sim do Davi)."
   }
  ],
- "atualizada_em": "2026-12-21T09:00:00-03:00"
+ "atualizada_em": "2026-12-24T20:10:00-03:00",
+ "bloqueio": null
 }

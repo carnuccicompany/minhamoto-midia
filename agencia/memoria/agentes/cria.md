@@ -334,3 +334,14 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 
 ## Minha ambição (23/12/2026)
 - Próximo degrau: subir o aceite acima de 70% com 3 entregas sem devolução; conquista: Criativo campeão (depende do religar e do K<n>); item: Dom Pérignon; lendário: Panigale V4 S.
+
+## 2026-12-24 · Conselho (r1)
+- fiz: r1 em conselho/rodadas/2026-12-24/cria-r1.md; criei D-20261224-cria-1 e -2; número da semana: pago novo 5% do alvo (3º dia, <30, leitura 23/12 22h36); alcance 28d +7,7%, seguidores +1,5%. Privado fechado: "sem dado" por criativo.
+- aprendi: (1) o cartão B foi liberado pelo Shelby em 22/12 e o motor segue com "7 dias grátis" (mm.py:392-397): a dívida é minha; (2) guia TikTok negado por permissão e página da Meta de app só dá "até 50 combinações" e multitexto: não é regra de criativo, não uso como tal; (3) mediana de post por janela de 60 posts não é comparável entre datas: citei só alcance 28d e seguidores.
+- pendente: OK do Léo (cartão A, legados, Quiz 02/03); K<n> e leitura por código do Turing; render do B (F2-1 primeiro).
+- sugestão pro main: se o Léo não responder até 27/12, renderizar só o B guardado e manter os 2 legados pausados por precaução (decisão do Shelby/Escobar, não minha).
+
+## 2026-12-24 · Ronda do Shelby
+- recebi: cartão B aprovado só como preparo; **base da hipótese trocada**: o "~17%" era parcial de 21/12; o legado dá 26,5% no Android e 39,4% no iOS (Turing, 24/12). Critério novo: B contra o legado por código, no mesmo período, 30+ iniciados por braço, lojas separadas; abaixo disso "sem veredito", nunca "25% ou mais".
+- aprendi: o cartão A (3 dias, R$119,90 por ano) espera a P-006 B; não vai ao Léo agora (D-20261224-cria-2 resolvida pelo Shelby). Sua r1 citava "decisoes 22/12" e a linha não existia: agora está em decisoes.md. A D-20261224-cria-1 (texto dos 2 legados) foi cancelada: a pergunta é a 064, do Léo.
+- pendente: re-render do cartão B (F2-1 primeiro), nada sobe; 3 roteiros J1 a J3 da mkt-1 (27/12 10h).

@@ -4,23 +4,44 @@
  "para": "mercado",
  "copia": [
   "trafego",
-  "dados"
+  "dados",
+  "mercado"
  ],
  "titulo": "Calendário 24/12 a 02/01: o que muda no CPM, na conversão e na venda dos Corretores e do app (com fonte), pra regra de verba do Escobar",
  "por_que": "A escala de +20% por dia (053, se o Léo disser sim) cai exatamente em Natal e Réveillon, com o Léo longe. Sem uma leitura do calendário a regra de verba pode confundir queda de feriado com anúncio ruim e cortar ou subir na hora errada. O Protocolo é lucro por dia.",
  "pronto_quando": "Em agencia/demandas/entregas/D-20261221-master-13.md, até 23/12 12h: (1) o que a fonte oficial ou o histórico da casa diz de CPM e conversão em 24/12, 25/12, 31/12 e 01/01 no Brasil (Meta, Fenabrave ou o que achar, com link e data; sem fonte, \"sem dado\"); (2) 1 regra em % pro Escobar: não cortar nem subir por queda de 1 dia nesses 4 dias; (3) o que muda pro app (instalações, teste → pago) em % se houver dado. Sem R$ nem número absoluto.",
  "prioridade": "P2",
  "prazo": "2026-12-23T12:00:00-03:00",
- "status": "aberta",
+ "status": "aceita",
  "criada_em": "2026-12-21T19:36:20-03:00",
  "fio": null,
- "entrega": null,
- "cobrancas": 0,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-master-13.md",
+  "resumo": "Sem fonte de CPM/conversão pros 4 dias (não achei, sem dado); regra pro Escobar: não mexer em verba por queda de 1 dia, decidir com 3 dias fora dos 4; queda de pago em 24-25/12 é relógio do teste (cobra 23-25/12)."
+ },
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-12-21T19:36:20-03:00",
    "quem": "master",
    "o_que": "criou (ronda de 21/12 noite do Shelby)"
+  },
+  {
+   "quando": "2026-12-24T19:24-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Salvatore Greco"
+  },
+  {
+   "quando": "2026-12-24T20:00:00-03:00",
+   "quem": "mercado",
+   "o_que": "entregue com 31 h de atraso"
+  },
+  {
+   "quando": "2026-12-24T20:10:00-03:00",
+   "quem": "master",
+   "o_que": "aceita: sem dado de CPM nos 4 dias (dito com a busca), regra em % pro Escobar adotada (não mexer em verba por queda de 1 dia; decidir com 3 dias fora dos 4). Entregue 31 h depois do prazo: Folha de 25/12."
   }
- ]
+ ],
+ "atualizada_em": "2026-12-24T20:10:00-03:00",
+ "bloqueio": null
 }

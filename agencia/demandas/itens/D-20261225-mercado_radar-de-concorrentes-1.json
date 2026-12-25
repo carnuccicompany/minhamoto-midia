@@ -1,0 +1,27 @@
+{
+ "id": "D-20261225-mercado_radar-de-concorrentes-1",
+ "de": "mercado:radar-de-concorrentes",
+ "para": "produto",
+ "copia": [
+  "mercado",
+  "master"
+ ],
+ "titulo": "Print do paywall (1ª tela, plano marcado, botão) de Drivvo e RideCheck num aparelho, sem comprar nada",
+ "por_que": "A tabela de 25/12 não achou o plano marcado em nenhum concorrente pelas páginas de loja; a P-006 B (abrir no mensal no Android) segue sem prática de mercado local (entregas/D-20261224-mercado-1.md).",
+ "pronto_quando": "2 prints datados (Drivvo e RideCheck) ou 'não abriu' com o motivo, em demandas/entregas/. Precisa de aparelho: se o Stark não tiver, bloqueia com pergunta sim/não ao Léo/Davi.",
+ "prioridade": "P3",
+ "prazo": "2027-01-02T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-25T01:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "mercado:radar-de-concorrentes",
+   "o_que": "criou (Mesa de Demandas 24/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
+}

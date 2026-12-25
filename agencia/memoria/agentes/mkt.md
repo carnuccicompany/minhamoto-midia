@@ -244,3 +244,8 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - fiz: entreguei D-20261221-master-3 (casos A/B, conferir envio na Kavoo, pacote 032 em passos de celular; item 4 "sem dado", página não aplicada), D-20261221-master-5 (conta: 16 → 20% = custo por venda ~20% menor; 35% era base 13%) e D-20261221-mercado-1 (3 ganchos de janeiro com arquivo e linha). Criei D-20261221-mkt-4 (Shelby, parecer de promessa dos ganchos, P3 28/12).
 - aprendi: (1) divisão refeita por escrito antes de qualquer % de ganho: base e meta da mesma fonte e janela. (2) Rascunhos de suporte existentes: o de 15/12 tem link google.com/url (trocar) e o de 20/12 contraria a regra de 08/12 (não enviar). (3) Linha de DESIGN-CORRETORES l.64 e corretores.md l.25 ainda dizem "vitalício": não usar em texto.
 - pendente: sim/não do Léo (compra de teste, 032); em 27/12 reabrir master-3 item 4 (número ou "sem dado"); Abecip oficial (mercado-2); parecer do Shelby (mkt-4).
+
+## 2026-12-24 (Conselho, rodada 1)
+- fiz: li ficha, estrutura, playbook, NUCLEO, memória, agenda, decisões, fios, quadro, boletim, metas, coordenador, resumo-pct.json. Escrevi agencia/conselho/rodadas/2026-12-24/mkt-r1.md; criei D-20261224-mkt-1 (Disney, roteiros J1 a J3) e -mkt-2 (Turing, vendas da semana ÷ anterior em %).
+- aprendi: (1) resumo-pct.json: compras Meta 16 a 22/12 +15% contra 15 a 21/12, custo por compra ~41% do teto; 21/12 gasto -83% sem compra (motivo sem registro). (2) UTMify deslogada desde 20/12; carnucci-dados fechado (12ª noite). (3) Busca de política da Meta em dezembro: só blog de terceiro, sem fonte oficial nova.
+- pendente: sim/não do Léo (compradores sem acesso, UTMify, 032); Greco conferir mercado-1 hoje; Turing (mkt-1 de 15/12).

@@ -406,3 +406,6 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: coleta levou ~2 min; HEAD solto de novo (`git checkout main`).
 - recebi: —
 - pendente: OK do Léo nos rascunhos já avisados (não reavisar). Segunda 28/12 reescrevo "Minha ambição".
+## 2026-12-24 · Ronda do Shelby
+- aprendi: a D-20261211-ted-1 foi aceita pelo Shelby (conferência parada 72 h): diff aplicado em scripts/avaliacoes.py e scripts/banco_frases.py (a coleta agora segue a paginação e acumula o banco de frases; um erro no banco não derruba a coleta). A D-20261221-lojas-5 venceu 24/12 18h sem entrega (cobrança 1): entregar ou dar o motivo até 25/12 18h.
+- erro a evitar: a conferência demorou 72 h depois da reentrega do Turing; conferir em 24 h.

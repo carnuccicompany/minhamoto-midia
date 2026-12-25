@@ -1,0 +1,37 @@
+{
+ "id": "D-20261224-trafego-1",
+ "de": "trafego",
+ "para": "master",
+ "copia": [
+  "dados"
+ ],
+ "titulo": "1 sim/não só, na notificação da manhã de 25/12, com 3 linhas: 053 (escala +20% AP-1/LC8), token da UTMify, anúncios legados do MinhaMoto com '7 dias grátis'",
+ "por_que": "053 sem resposta há 9 dias (decisoes.md 15/12); semana de 21/12 em 5,0% do alvo na leitura de 23/12 22h36 (resumo-pct.json), o plano esperava 10 a 15%; Corretores com lucro/dia ~8% da meta contra 13% do plano (decisoes.md 18/12). Sem resposta o Léo viaja com a escala parada.",
+ "pronto_quando": "Mensagem de 25/12 com as 3 linhas sim/não, cada uma com id e a minha recomendação, conferida pelo Shelby às 12h; resposta (ou ausência) anotada em decisoes.md. Sem R$.",
+ "prioridade": "P1",
+ "prazo": "2026-12-25T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-24T20:00:00-03:00",
+ "fio": "F-009",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+  "resumo": "Pacote único de 25/12: 3 perguntas e 3 decisões, cada linha com id, recomendação, custo e ganho; sem R$ de receita."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou (Conselho r1 24/12)"
+  },
+  {
+   "quando": "2026-12-24T20:20:00-03:00",
+   "quem": "master",
+   "o_que": "juntada ao pacote único de 25/12 (uma notificação só, 6 linhas sim/não com id e recomendação): agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md. Conferir às 12h de 25/12 se chegou."
+  }
+ ],
+ "bloqueio": "lider",
+ "de_quem": "Léo/Davi, pelo QG (notificação de 25/12 9h)",
+ "pergunta": "Linhas 1 (064), 3 (UTMify/token) e D1 (053+026) do pacote único: ver agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+ "atualizada_em": "2026-12-24T20:20:00-03:00"
+}

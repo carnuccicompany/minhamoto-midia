@@ -1,34 +1,44 @@
 {
- "id": "D-20261215-mercado_radar-de-concorrentes-1",
- "de": "mercado:radar-de-concorrentes",
- "para": "produto",
- "copia": [
-  "mercado"
- ],
- "titulo": "Confirmar se a TVS Apache RTR 160 4V está no catálogo e se Raider 125 e NTorq 125 cobrem as versões vendidas em 2027",
- "por_que": "A TVS terá venda direta no Brasil a partir de janeiro de 2027 (Motor em Ação, 14/11/2026: https://www.motoremacao.com.br/noticia/mottu-e-tvs-apresentam-quatro-modelos-com-aluguel-a-partir-de-r-610-por-mes-e-opcao-de-compra). Não achei arquivo da Apache RTR 160 em src/data/models (commit 70341381). Quem compra e não acha a moto não assina.",
- "pronto_quando": "Resposta em agencia/demandas/entregas/ com sim/não por modelo (NTorq 125, Raider 125, Apache RTR 160 4V, Apache RTR 200 4V), arquivo do catálogo e, se faltar, proposta pro Davi. Nada é alterado no app.",
- "prioridade": "P3",
- "prazo": "2026-12-22T12:00:00-03:00",
- "status": "entregue",
- "criada_em": "2026-12-15T09:55:00-03:00",
- "fio": "F-005",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261215-mercado_radar-de-concorrentes-1.md",
-  "resumo": "NTorq 125 (só Race XP, 2024-25), Raider 125 e RTR 200 4V (2024-25) têm arquivo; Apache RTR 160 4V não tem (só RTR 150 Dafra 2009-14 e RTR 200 Dafra). Proposta: cadastrar a 160 4V antes da venda direta de janeiro e conferir versão/ano dos outros três."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-15T09:55:00-03:00",
-   "quem": "mercado:radar-de-concorrentes",
-   "o_que": "criou (radar de 15/12)"
+  "id": "D-20261215-mercado_radar-de-concorrentes-1",
+  "de": "mercado:radar-de-concorrentes",
+  "para": "produto",
+  "copia": [
+    "mercado"
+  ],
+  "titulo": "Confirmar se a TVS Apache RTR 160 4V está no catálogo e se Raider 125 e NTorq 125 cobrem as versões vendidas em 2027",
+  "por_que": "A TVS terá venda direta no Brasil a partir de janeiro de 2027 (Motor em Ação, 14/11/2026: https://www.motoremacao.com.br/noticia/mottu-e-tvs-apresentam-quatro-modelos-com-aluguel-a-partir-de-r-610-por-mes-e-opcao-de-compra). Não achei arquivo da Apache RTR 160 em src/data/models (commit 70341381). Quem compra e não acha a moto não assina.",
+  "pronto_quando": "Resposta em agencia/demandas/entregas/ com sim/não por modelo (NTorq 125, Raider 125, Apache RTR 160 4V, Apache RTR 200 4V), arquivo do catálogo e, se faltar, proposta pro Davi. Nada é alterado no app.",
+  "prioridade": "P3",
+  "prazo": "2026-12-22T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-15T09:55:00-03:00",
+  "fio": "F-005",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261215-mercado_radar-de-concorrentes-1.md",
+    "resumo": "NTorq 125 (só Race XP, 2024-25), Raider 125 e RTR 200 4V (2024-25) têm arquivo; Apache RTR 160 4V não tem (só RTR 150 Dafra 2009-14 e RTR 200 Dafra). Proposta: cadastrar a 160 4V antes da venda direta de janeiro e conferir versão/ano dos outros três."
   },
-  {
-   "quando": "2026-12-16T11:20:00-03:00",
-   "quem": "mercado:radar-de-concorrentes",
-   "o_que": "entregou (auto-resposta da pergunta que eu mesmo abri): 3 de 4 no catálogo, falta a RTR 160 4V"
-  }
- ],
- "atualizada_em": "2026-12-16T11:20:00-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-15T09:55:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "criou (radar de 15/12)"
+    },
+    {
+      "quando": "2026-12-16T11:20:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "entregou (auto-resposta da pergunta que eu mesmo abri): 3 de 4 no catálogo, falta a RTR 160 4V"
+    },
+    {
+      "quando": "2026-12-24T20:00:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceita (conferência em entregas/D-20261215-mercado_radar-de-concorrentes-1.conferencia.md)"
+    },
+    {
+      "quando": "2026-12-24T20:30:00-03:00",
+      "quem": "produto",
+      "o_que": "aceitou (Stark, 24/12; conferência 8 dias depois do prazo, erro meu): 4 modelos respondidos com arquivo; RTR 160 4V fora do catálogo vira proposta ao Davi"
+    }
+  ],
+  "atualizada_em": "2026-12-24T20:30:00-03:00"
 }

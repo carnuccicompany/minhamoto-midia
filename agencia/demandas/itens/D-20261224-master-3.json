@@ -1,0 +1,35 @@
+{
+ "id": "D-20261224-master-3",
+ "de": "master",
+ "para": "lojas",
+ "copia": [
+  "master",
+  "lojas:respostas-as-avaliacoes"
+ ],
+ "titulo": "Conferir D-20261221-lojas-2 (rascunho do 3★ do Play do Ted, parada há 59 h) e cobrar do Ted a D-20261221-lojas-5 (venceu 24/12 18h)",
+ "por_que": "Repetição: em 21/12 a master-7 cobrou a conferência da lojas-1 (94 h) e a frase 'conferências do Ted em menos de 24 h'; hoje a lojas-2 passou de 24 h de novo e a lojas-5 do Ted venceu sem entrega. O 3★ de preço do Play sai da janela da API em ~27/12 e o rascunho aprovado é a linha da D-20261224-lojas-1.",
+ "pronto_quando": "Até 25/12 18h: lojas-2 aceita ou devolvida com o motivo (rascunho de até 350 caracteres, sem 'teste', 'grátis' nem dias, preço certo da 1.0.9); lojas-5 com a entrega do Ted ou o motivo do atraso no histórico. Nada sobe ao ar.",
+ "prioridade": "P2",
+ "prazo": "2026-12-25T18:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-24T20:15:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-3.md",
+  "resumo": "lojas-2 conferida e ACEITA (289 caracteres, sem palavra vetada, preço bate; 59 h de conferência, erro meu). lojas-5 cobrada e entregue pelo Ted em 25/12. Limite do 3★ do Play: 27/12 19:37Z."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:15:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda do Shelby 24/12)"
+  },
+  {
+   "quando": "2026-12-25T01:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "entregou. Conferi a lojas-2 (aceita) e a lojas-5 (entregue pelo Ted)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T01:00:00-03:00"
+}

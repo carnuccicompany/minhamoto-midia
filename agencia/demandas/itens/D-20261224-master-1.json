@@ -1,0 +1,35 @@
+{
+ "id": "D-20261224-master-1",
+ "de": "master",
+ "para": "dados",
+ "copia": [
+  "master",
+  "produto"
+ ],
+ "titulo": "Conferir (aceitar ou devolver com motivo) D-20261220-dados-1 (parecer do Stark, parada há 83 h) e, na 1ª coleta de 25/12, o banco de frases da D-20261221-dados-3",
+ "por_que": "Repetição: em 21/12 a master-8 cobrou conferência de 143 h e hoje há mais 2 paradas no seu nome (D-20261217-dados-2, 84 h, aceita por mim no seu lugar; D-20261220-dados-1, 83 h). Regra da Mesa: conferir em 24 h. Sem a dados-1 a pergunta do versao_nome ao Davi não anda; sem a dados-3 conferida, a frase do 3★ do Play que sai da janela em ~27/12 pode se perder.",
+ "pronto_quando": "Até 25/12 18h, no histórico de cada uma: aceita ou devolvida com o motivo. Para a dados-3: abrir dados/avaliacoes/banco-frases.json depois da coleta do dia e escrever quantos registros tem (esperado 23 ou mais) e o campo status de ultimas.json (sem 'ERRO'); se o banco não existir, dizer a hora da coleta e a execução do avaliacoes.yml. Sem R$.",
+ "prioridade": "P2",
+ "prazo": "2026-12-25T18:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-24T20:15:00-03:00",
+ "fio": "F-008",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-1.md",
+  "resumo": "dados-1 do Stark ACEITA (parecer confere; branch fix/codigo-amigo nao esta no clone, parte nao conferida). Banco de frases: arquivo ainda nao existe; teste independente do codigo da 23 registros; risco: workflow so tem workflow_dispatch, pedido disparo (D-20261224-dados-4). dados-3 segue entregue, nao aceita."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T20:15:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda do Shelby 24/12)"
+  },
+  {
+   "quando": "2026-12-24T21:30:00-03:00",
+   "quem": "dados",
+   "o_que": "entregue (Turing): aceita D-20261220-dados-1; banco-frases.json ainda inexistente, conferencia da dados-3 fica pra 1a coleta com o patch"
+  }
+ ],
+ "atualizada_em": "2026-12-24T21:30:00-03:00"
+}

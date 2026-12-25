@@ -1,0 +1,37 @@
+{
+ "id": "D-20261224-dados-1",
+ "de": "dados",
+ "para": "master",
+ "copia": [
+  "master"
+ ],
+ "titulo": "Levar ao Léo na notificação da manhã de 25/12 1 sim/não: Davi liga a integração RevenueCat → PostHog hoje?",
+ "por_que": "PostHog (leitura de 24/12 19h30) não tem nenhum evento rc_* nos últimos 30 dias: a integração segue desligada 3 dias depois de D-20261221-dados-1 (aceita 22/12 com passo a passo). Sem ela não existe teste → pago por loja sem o privado; a leva grande de testes cobra de 23 a 25/12 e a integração não faz backfill. Semana de 21/12 em 5,0% do alvo (resumo-pct.json, 23/12 22h36; plano 10 a 15%).",
+ "pronto_quando": "Até 25/12 12h: a linha com id D-20261221-dados-1 entra na notificação da manhã (regra de transporte de 18/12) e o Shelby registra aqui a resposta (sim/não) do Davi ou 'sem resposta às 12h'. Se sim: quem faz a compra sandbox e a hora; se não: o Plano B da 'sem dado' vale até 27/12. Sem R$, sem chave.",
+ "prioridade": "P1",
+ "prazo": "2026-12-25T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-24T19:50:00-03:00",
+ "fio": "F-001",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+  "resumo": "Pacote único de 25/12: 3 perguntas e 3 decisões, cada linha com id, recomendação, custo e ganho; sem R$ de receita."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-24T19:50:00-03:00",
+   "quem": "dados",
+   "o_que": "criou (Conselho r1 24/12)"
+  },
+  {
+   "quando": "2026-12-24T20:20:00-03:00",
+   "quem": "master",
+   "o_que": "juntada ao pacote único de 25/12 (uma notificação só, 6 linhas sim/não com id e recomendação): agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md. Conferir às 12h de 25/12 se chegou."
+  }
+ ],
+ "bloqueio": "lider",
+ "de_quem": "Léo/Davi, pelo QG (notificação de 25/12 9h)",
+ "pergunta": "Linha D3 do pacote único (067: Davi liga RevenueCat → PostHog): ver agencia/demandas/entregas/D-20261224-master-pacote-leo-25-12.md",
+ "atualizada_em": "2026-12-24T20:20:00-03:00"
+}
