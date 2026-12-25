@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-24T08:39:00-03:00",
+ "rodada": "2026-12-24T21:39:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "todas as MM SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado por falha.",
+  "resumo": "todas as MM SUCCEEDED (Vigia PENDING = esta rodada). Exceção: \"MM: Reunião do Conselho\" (fired 24/12 19h23) parada esperando permissão do dono na sessão; NÃO re-disparada (faria em dobro). Nada re-disparado por falha.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,22 +17,23 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: só P1 aberta é master-2 (em andamento, prazo 27/12, não atrasada), 0 atrasadas",
+  "Mesa de Demandas NÃO disparada: só P1 aberta é master-2 (em andamento, prazo 27/12), maior atraso 1 dia (master-13, master-11), nenhuma 2+ dias",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada pelo Léo em 11/12; já avisado)",
   "trocar.yml: duplicatas no Instagram antigo (U021, DV15), correção espera OK do Léo (PENDENCIAS; não urgente)",
-  "🚨 Google Play (047) vence HOJE 24/12: sem confirmação de que o aviso de remoção do perfil sumiu; notificado ao Léo nesta rodada",
-  "3 tarefas do Chrome do Léo suspensas por device_absent (já no Bilhete; sem notificação extra)"
+  "3 tarefas do Chrome do Léo suspensas por device_absent (já no Bilhete; sem notificação extra)",
+  "Google Play (047) venceu hoje 24/12: aviso já feito na rodada das 8h39, sem nova confirmação; segue na PENDENCIAS",
+  "Conselho de 24/12 parado aguardando permissão na sessão (não é falha de tarefa; Léo pode responder na sessão)"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-24",
+  "data_utc_hoje": "2026-12-25",
   "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-12-24.json",
   "coletado_em_brt": "2026-12-24T06:26-03:00",
   "erros": [],
-  "linha": "insights-2026-12-24.json presente · sem erro"
+  "linha": "insights-2026-12-24.json presente · aguardando cron das 23h41 BRT · sem erro"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
@@ -47,7 +48,7 @@
    "aceitas": 224,
    "bloqueadas_lider": 54
   },
-  "mesa": "rodou 23/12 10h40; hoje não disparada (sem P1 atrasada)"
+  "mesa": "rodou 23/12 10h40; hoje não disparada (sem P1 atrasada nem demanda 2d+)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
