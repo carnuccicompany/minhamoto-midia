@@ -1,6 +1,17 @@
 # Criativos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 18/12/2026. Pesquisado em 24/11, 25/11, 02/12, 07/12, 11/12/2026 e 18/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 25/12/2026. Pesquisado em 24/11, 25/11, 02/12, 07/12, 11/12, 18/12 e 25/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 25/12/2026 (professor-chefe)
+> Janela 18/12 a 25/12/2026 (feriado). **Resumo:** nenhuma mudança oficial datada nesta janela encontrada para criativo na Meta/Instagram, TikTok ou YouTube Shorts. **Nenhum leitor de página funcionou** (o proxy recusou about.fb.com e os blogs; o agente de leitura não estava disponível nesta rodada): tudo abaixo vem só de títulos de busca e **nada muda regra**. Na próxima rodada, abrir primeiro os agregadores de dezembro listados aqui e o newsroom da Meta paginado (FONTES 18/12).
+
+### 16/12/2026 · TikTok lança "Campaign Assistant" (assistente de campanha com IA) para anunciantes e criadores [imprensa, lida em 25/12]
+- MediaPost (16/12/2026, lida 25/12): assistente de IA "Promi" dentro do TikTok Promote ("personal TikTok Promote Sales Agent"): monta campanha, lê desempenho, recomenda anúncio, orçamento, motivo de reprovação e vouchers. Mercados não informados. **O que muda pra nós:** nada agora (TikTok Ads sem chave, sem campanha). Se um dia ligar, IA que monta campanha e texto segue a regra "melhorias automáticas desligadas" e "aprovar antes".
+- Fonte: https://www.mediapost.com/publications/article/420150/tiktok-rolls-out-ai-campaign-assistant-to-advertis.html
+
+### Dez/2026 · Agregadores de mudanças da Meta com edição de dezembro (pista, não lidos)
+- "Meta Ads Updates and News: December 2026 (Updated Dec 15)" (adsuploader), "Meta Ads Updates: December 2026 (All 76 Changes)" (powerads), changelog de dezembro (admakeai) e "December 2026 Outage & Reporting" (adliftr: o título sugere uma pane/erro de relatório da Meta em dezembro). **O que muda pra nós:** nada até ler. Se houve pane de relatório em dezembro, os placares de dezembro dos Corretores (Meta) podem ter buraco; o Escobar/Turing conferem antes de usar um dia ruim como veredito de criativo.
+- Fontes: https://adsuploader.com/blog/meta-ads-updates · https://powerads.group/news/2026-12/ · https://admakeai.com/blog/meta-ads-updates-december-2026 · https://adliftr.com/blog/meta-ads-updates-monthly · Instagram dezembro: https://postd.ai/blog/news/instagram-new-features-december-2026
 
 ## Rodada de 18/12/2026 (professor-chefe)
 > Janela 10/12 a 18/12/2026. **Resumo:** nenhuma mudança oficial nova no algoritmo do Instagram/Reels, no TikTok (criativo, Symphony, política de IA) nem no YouTube Shorts nesta janela. A novidade oficial que mexe em criativo é a **Meta lançar Muse Video 2 / Muse Image 2 (16/12)**, que vão alimentar o Advantage+ creative e o Ads Creative Studio, com marca d'água invisível de IA. Abaixo também entra um **esclarecimento importante pro mascote** sobre a regra de rótulo de IA de 02/12 (agora lida na TechCrunch: desenho/cartoon estilizado não precisa de rótulo).

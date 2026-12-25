@@ -2,6 +2,22 @@
 
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. A régua completa do Léo está em `agencia/DESIGN-MINHAMOTO.md` e `agencia/DESIGN-CORRETORES.md` (estas lições resumem, não substituem). Nada se apaga. Mais novo em cima.
 
+## Rodada de 25/12/2026 (professor-chefe) · lições de 18 a 25/12
+> Nenhuma correção nova do Léo registrada na janela (decisoes.md sem linha de criativo depois de 18/12 16h15; o Léo viaja desde 23/12). As lições abaixo vêm das entregas, da memória do cria e do ERROS.
+
+### Erros e riscos (nunca repetir)
+- **18–25/12 · Troca de oferta inventariou os motores, não os anúncios no ar.** A cria-4 (17/12) contou linha por linha onde o "7 dias grátis" é desenhado (`mm.py:392-397`), mas os 2 anúncios legados do MinhaMoto que seguem gastando ("3 coisas" e "Se você não quer se piii") ficaram sem leitura do vídeo **e do texto** (texto principal, opções de texto, título) desde 18/12: virou a resolução 064, sem resposta. **Regra:** quando a oferta muda, o inventário cobre também **cada anúncio no ar, campo por campo** (vídeo, cartão, texto principal, cada opção de texto, título, descrição, texto na imagem), com a linha "diz / não diz" e a prova; o que não dá pra ler daqui vira 1 pergunta sim/não no mesmo dia. **Prova:** `agencia/conselho/2026-12-21.md` l.211; `memoria/decisoes.md` l.216 (21/12); CEREBRO 24/12; aula `aulas/2026-12-25-texto-do-anuncio-fora-do-video.md`.
+- **18/12 · Isca de engajamento estava gravada em voz e na tela, não só no roteiro.** Ao tirar "marque o amigo" (D-20261218-professor-1), a mesma frase aparecia em `voz.py`, nos JSON dos episódios e em `estilo_5.py`/`estilo_9.py`. **Regra:** toda correção de texto busca em roteiro, áudio gravado, JSON e motor de render; o que já foi renderizado entra na lista de re-render. **Prova:** `memoria/agentes/cria.md` (18/12, "aprendi" 1).
+- **20/12 · Ronco que some no meio da contagem.** Gravação com trechos quase mudos vira um risco na onda. **Regra:** medir o volume a cada 0,5 s dos 7,2 s antes de renderizar; mais de 20 dB de variação troca o trecho. **Prova:** `estudio/ERROS-QUE-NAO-SE-REPETEM.md` nº 42.
+- **23/12 · Gatilho de linha com palavra repetida parou o render do Quiz 06.** **Regra:** gatilho que repete na mesma fala vai com a ocorrência (`("de", 1)`); rodar `linha_do_tempo` de cada episódio novo antes da fila. **Prova:** ERROS nº 43; commit 09bfa92.
+- **22/12 · "Depois, apenas R$ 19,90" não bate com a folha que abre no anual.** O app abre no anual (R$ 9,99/mês equivalente, R$ 119,90 por ano); o preço do mensal no cartão leva a uma folha com outro preço. **Regra:** o cartão (e o texto do anúncio) repete o plano que a folha abre e o prazo de teste provado nas duas lojas; sem print da folha por loja, o cartão não sai. **Prova:** `demandas/entregas/D-20261221-cria-1.md` §1–3; `demandas/entregas/D-20261221-cria-2.md` (veredito A condicional).
+- **23/12 · 2 prazos de conferência venceram por falta de rodada.** **Regra:** entrega de colega se confere em até 24 h, mesmo fora da Mesa; página oficial negada (Sefaz-SP) → dizer na entrega de onde veio a cópia. **Prova:** `memoria/agentes/cria.md` (23/12).
+
+### Acertos (repetir)
+- **23/12 · Quiz 02–06 e Desafio do ronco 02–06 renderizados com a voz Gabriel, sem nada no ar.** Ficam esperando o OK do Léo (regra "uma peça por vez": a 1ª aprovada vira referência; as outras podem precisar de ajuste). **Regra:** lote pronto não publica nem entra na fila antes do OK da primeira. **Prova:** commits 2eac4c4 e 09bfa92; CEREBRO 24/12 (conteúdo orgânico).
+- **23/12 · Devolução respondida pelo que foi apontado** (dados-3: foi direto ao código do link, sem refazer o resto) e aceita. **Prova:** `memoria/agentes/cria.md` (23/12); Mesa 23/12 (ce03789).
+- **21–22/12 · Dúvida real virou demanda com dono** (cria-1 pro Stark: texto literal da folha; cria-2 pro Shelby: parecer) antes de renderizar o cartão novo: nenhum "7 dias" subiu. **Prova:** `demandas/entregas/D-20261221-cria-1.md`, `D-20261221-cria-2.md`.
+
 ## Rodada de 18/12/2026 (professor-chefe) · lições de 12 a 18/12
 
 ### Correções do Léo (nunca repetir)

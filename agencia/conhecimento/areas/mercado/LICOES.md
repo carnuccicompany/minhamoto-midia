@@ -3,6 +3,18 @@
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga. Mais novo em cima.
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 
+## Rodada de 25/12/2026 (professor-chefe) · lições de 19 a 25/12
+
+### Lições da equipe
+- **20–22/12 · Título de página oficial na busca não é leitura.** O Sun Tzu não escreveu "sem mudança" nas 13 páginas de concorrentes nem no RJ porque não conseguiu abrir; escreveu bloqueio. **Regra:** sem página aberta, o status é "bloqueada: <o quê>, <de quem>"; "sem mudança" ou "não existe" só com leitura. **Prova:** D-20261217-mercado-2 (bloqueada 20/12 e 22/12) e D-20261217-mercado-3 (aceita 20/12 com "não achei aberta até 20/12").
+- **22/12 · Página que sumiu da busca não abre; URL nova vinda da busca abre.** **Regra:** pra recheque de concorrente, buscar primeiro o nome exato do produto e usar a URL que a busca devolve hoje; se não aparecer, pedir navegador (não insistir na URL velha). **Prova:** memória mercado_radar-de-concorrentes.md 22/12; radar/2026-12-22.md.
+- **21/12 · Cópia velha de página não vale como leitura do mês.** Cópias das fichas do Play (MotorManage 09/10, Drivvo 25/10) foram descartadas pelo Greco; a Fenabrave oficial abriu sem data de corte e só a ordem do top 4 valeu. **Regra:** leitura vale com a data de dentro da página; sem data de corte, só o que não depende dela (ordem, não número). **Prova:** memória mercado.md 21/12; D-20261221-mercado-2.
+- **23/12 · Acerto: aceite com ressalva vira demanda, e nada sai antes dela.** A pauta 1 de IPVA SP usou o Decreto 70.960 lido em cópia de site jurídico; o Greco aceitou com "moto: não confirmado" e abriu a conferência no DOE/Sefaz-SP (D-20261223-cria-2) antes de qualquer peça. **Regra:** fonte secundária de norma = aceite condicionado + demanda de conferência com prazo antes da data da peça. **Prova:** D-20261221-mercado-3 (aceita 23/12).
+- **21/12 · Gancho preso a dado oficial espera o dado.** Dos 3 ganchos de janeiro (J1–J3), só o J2 (sem número de mercado) foi liberado; J1 e J3 esperam a Abecip oficial. **Regra:** gancho que cita mercado só sobe com a fonte oficial aberta; ter um gancho sem número no lote garante que o lote não trava inteiro. **Prova:** D-20261221-mercado-1 (entregue), D-20261221-mercado-2 (aberta).
+- **19/12 · Sem série diária não há regra de vitória por oscilação.** A D-20261217-mercado-4 voltou bloqueada: o Turing entregou a regra de leitura por n (número de vendas), não a oscilação diária. **Regra:** teste com poucas vendas se lê por n (aula de trafego 09/12), não por variação de dia. **Prova:** D-20261217-mercado-4 (bloqueada 19/12).
+- **25/12 (rodada) · Leitura de página bloqueada → novidade entra só como título.** Nenhuma página abriu (proxy); as 6 novidades da rodada entraram como [confirmar: só título]. O título da Gazeta SP sobre isenção de moto com exigência de documento mudou uma regra de ângulo do NÚCLEO (isenção SP deixou de ser ângulo liberado). **Regra:** título pode **travar** uma regra (por precaução), nunca **liberar** uma. **Prova:** NOVIDADES.md 25/12; D-20261225-professor-4.
+- **25/12 (aula) · Escala sem teto de mercado é chute.** **Regra:** parecer de escala só com 1 linha de alcance único 30 dias em % do SAM e alcance novo por real (7 dias); teto atingido = abrir conceito/persona, não verba. **Prova:** aulas/2026-12-25-publico-enderecavel-e-teto-de-escala.md.
+
 ## Rodada de 18/12/2026 (professor-chefe) · lições de 10 a 18/12
 
 ### Correções e decisões

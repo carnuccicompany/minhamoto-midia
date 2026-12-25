@@ -1,0 +1,28 @@
+{
+ "id": "D-20261225-professor-5",
+ "de": "professor",
+ "para": "dados",
+ "copia": [
+  "mercado",
+  "trafego",
+  "master"
+ ],
+ "titulo": "Linha de teto antes da escala dos Corretores: alcance único 30 dias em % do SAM e alcance novo por real (7 dias contra 7 anteriores)",
+ "por_que": "A escala de +20% por dia (053) espera o Léo. Sem saber quanto do público endereçável já viu o anúncio, a escala pode só repetir o mesmo anúncio pras mesmas pessoas e subir o custo por compra. Aula de mercado de 25/12 (público endereçável e teto de escala).",
+ "pronto_quando": "No carnucci-dados (privado; nada absoluto no público): (1) SAM dos Corretores em 3 linhas com fonte por linha (inscritos Cofeci ~654 mil [OF*], fração no feed, fração com a dor; premissas marcadas), (2) alcance único 30 dias da conta dos Corretores e frequência 7 dias, (3) alcance novo por real dos últimos 7 dias contra os 7 anteriores, (4) veredito em 1 linha: 'cabe escalar' / 'abrir conceito antes' / 'sem dado'. No público, só a linha em %. Sem acesso ao alcance da Meta: escrever SEM DADO com os caminhos tentados. Nada de mudança em robô sem revisão do Claude e OK do Léo.",
+ "prioridade": "P2",
+ "prazo": "2026-12-28T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-25T06:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-25T06:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 25/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T06:30:00-03:00"
+}

@@ -1,6 +1,23 @@
 # Infoprodutos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 21/12/2026. Pesquisado em 24/11, 25/11, 02/12, 04/12, 09/12, 16/12 e 21/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 25/12/2026. Pesquisado em 24/11, 25/11, 02/12, 04/12, 09/12, 16/12, 21/12 e 25/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 25/12/2026 (professor-chefe)
+> Janela 21/12 a 25/12. Busca em Pix/BC, Meta, Senacon/Procon, Kavoo e checkout. **Nenhuma página abriu nesta rodada** (proxy bloqueia a leitura; só títulos e endereços da busca): tudo marcado [confirmar]. Nada novo achado em Kavoo, order bump ou política da Meta pra infoproduto. Nenhuma muda regra hoje.
+
+### 19/12/2026 · Banco Central fixa três datas para as novas regras do Pix em 2027; contestação do MED muda em 01/03/2027 (triagem) [imprensa; só título][confirmar no BC]
+- **O que muda pra nós:** a contestação de Pix (MED) ganha triagem a partir de 01/03/2027, segundo a imprensa. Nossa defesa continua a mesma: prova de entrega guardada no privado e "não recebi" resolvido no mesmo dia (aula 21/12). Quando abrir a resolução oficial, ver se muda prazo de bloqueio (hoje até 11 dias) ou o que o recebedor precisa mandar.
+- Fontes: https://www.mixvale.com.br/2026/12/19/banco-central-fixa-tres-datas-para-novas-regras-do-pix-em-2027/ · https://www.letsmoney.com.br/banco-central/pix-med-contestacao-triagem-marco-2027/ · https://www.opovo.com.br/noticias/economia/2026/12/18/pix-sera-taxado-saiba-o-que-muda-nas-regras-para-2027.html · oficial a abrir: https://www.bcb.gov.br/estabilidadefinanceira/pix
+
+### 22–23/12/2026 · Senacon manda retirar 2,4 mil anúncios irregulares em 7 plataformas, com 48 h e multa diária [OF] (gov.br/MJ lido em 25/12)
+- Alvo: marketplaces (Amazon, Mercado Livre, Shopee e outros, pela imprensa), produtos com indício de irregularidade. Não é infoproduto nem Meta.
+- **O que muda pra nós:** nada na regra; sinal de que o governo fiscaliza anúncio online em lote no fim de ano. Reforça o check de texto (promessa, prova de número, garantia conforme Kavoo).
+- Lido no gov.br (22/12, 16h59): cautelar do DPDC/Senacon, 2.486 anúncios (MAPA 1.331, Anvisa 572, Anatel 548, Secom 35), prazo de 48 h da intimação e multa diária por plataforma; produtos físicos (telecom não homologado, suplemento sem registro, dispositivo médico, infantil, alimentos). Infoproduto não aparece. Recado: a Senacon está ativa em fiscalizar anúncio online no fim de ano; nossas regras de promessa honesta seguem como estão.
+- Fontes: https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-determina-retirada-de-2-4-mil-anuncios-de-produtos-com-indicios-de-irregularidades-em-sete-plataformas · https://agenciagov.ebc.com.br/noticias/202612/senacon-determina-retirada-de-2-4-mil-anuncios-de-produtos-com-indicios-de-irregularidades-em-sete-plataformas · https://www.mobilebit.com.br/noticias/2026/12/23/senacon-marketplaces-anuncios-irregulares-multa/
+
+### 19–21/12/2026 · Pix bate novo recorde: ~331 milhões de transações num dia [imprensa citando o BC; só título][contexto]
+- **O que muda pra nós:** nada; confirma o Pix como meio principal (o nosso ~85% dos pedidos). Base da aula de hoje (checkout no celular).
+- Fontes: https://www.opovo.com.br/noticias/economia/2026/12/21/amp/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia.html · https://www.tnh1.com.br/noticia/nid/pix-bate-novo-recorde-e-chega-a-3313-milhoes-de-transferencias-em-um-dia-afirma-bc/
 
 ## Rodada de 21/12/2026 (professor-chefe)
 > Janela 16/12 a 21/12. Nada novo achado em order bump, Kavoo ou Procon.

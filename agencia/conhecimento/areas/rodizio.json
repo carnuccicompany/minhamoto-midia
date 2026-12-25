@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-23",
- "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados. Em 30/11 (teste ainda 'planejado'): dados-financas e mercado (nunca treinados) + trafego (prioridade e treino mais antigo, empatado com criativos e infoprodutos). Em 02/12 (teste de 6 criativos dos Corretores subindo em ABO 1-2-1; Corretores único no pago): criativos e infoprodutos (prioridade e treino mais antigo, 25/11) + direcao-geral (empatado em 27/11 com produto e lojas; escolhido por tocar a venda dos Corretores: CDC, garantia e atendimento). Em 04/12 (teste dos Corretores rodando na estrutura CBO nova desde 03/12; Protocolo Recuperação Financeira): trafego (prioridade e treino mais antigo entre os 3, 30/11; hipótese nº 1 do diagnóstico é estrutura/verba) + infoprodutos (prioridade; alavanca 2 do Protocolo, oferta nova de 03/12) + produto (mais antigo, 27/11, empatado com lojas; religamento do MinhaMoto ~05/12 com teste→pago). Lojas fica para a próxima rodada (mais antigo). Em 07/12 (teste dos Corretores rodando; TESTE B quase sem venda; UTMify parada desde 29/11): criativos (prioridade e treino mais antigo entre os 3, 02/12) + lojas (mais antigo, 27/11, prometido em 04/12) + dados-financas (30/11, empatado com mercado; escolhido pelo Protocolo: lucro diário sem leitura). Em 09/12 (teste dos Corretores de volta ao ABO 1-2-1; Protocolo): trafego e infoprodutos (prioridade e treino mais antigo entre os 3, 04/12) + mercado (mais antigo, 30/11; aula voltada aos Corretores). Direcao-geral (02/12) fica para a próxima rodada. Em 11/12 (teste dos Corretores no ABO 1-2-1; Protocolo): criativos (prioridade e treino mais antigo entre os 3, 07/12) + direcao-geral (mais antigo, 02/12; prazo tributário de 20/12) + produto (04/12; ativação dos testes do MinhaMoto). Próxima rodada: dados-financas e lojas (07/12) + prioridade. Em 16/12 (ABO dos Corretores no lucro, escala 053 pendente; sem rodada entre 12 e 15/12, pane da plataforma em 13-14/12): dados-financas e lojas (mais antigos, 07/12) + infoprodutos (prioridade, 09/12, empatado com trafego; escolhido porque há bump novo em decisão). Próxima rodada: trafego e mercado (09/12) + criativos (prioridade, 11/12). Em 18/12 (escala 053 dos Corretores esperando o Léo; MinhaMoto religado em 15/12; quadros orgânicos de janeiro): trafego e mercado (mais antigos, 09/12) + criativos (prioridade, 11/12; quadros e mascote em produção). Próxima rodada: direcao-geral e produto (11/12) + prioridade. Em 21/12 (1.0.9 na App Store desde 18/12; Léo viaja em 23/12; 2 compradores dos Corretores sem acesso): direcao-geral e produto (mais antigos, 11/12) + infoprodutos (prioridade, treino mais antigo entre os 3, 16/12). Próxima rodada: dados-financas e lojas (16/12) + prioridade (trafego ou criativos, 18/12). Em 23/12 (Léo viaja; anúncios quase parados em 21/12 sem causa escrita; UTMify sem leitura desde 20/12): dados-financas e lojas (mais antigos, 16/12) + trafego (prioridade, 18/12, empatado com criativos; escolhido pela entrega parada e pela escala 053 durante a viagem). Próxima rodada: criativos e mercado (18/12) + prioridade (infoprodutos, 21/12) ou direcao-geral/produto (21/12).",
+ "atualizado": "2026-12-25",
+ "regra": "Toda rodada treina 3 setores: os treinados há mais tempo (null = nunca). Tráfego, criativos e infoprodutos têm prioridade enquanto houver teste de criativo rodando (EXP-20261123-1). Tema de aula nunca se repete. Prioridade dos 3 vale com o teste RODANDO; com EXP-20261123-1 ainda 'planejado' (27/11), o rodízio cobriu os nunca treinados. Em 30/11 (teste ainda 'planejado'): dados-financas e mercado (nunca treinados) + trafego (prioridade e treino mais antigo, empatado com criativos e infoprodutos). Em 02/12 (teste de 6 criativos dos Corretores subindo em ABO 1-2-1; Corretores único no pago): criativos e infoprodutos (prioridade e treino mais antigo, 25/11) + direcao-geral (empatado em 27/11 com produto e lojas; escolhido por tocar a venda dos Corretores: CDC, garantia e atendimento). Em 04/12 (teste dos Corretores rodando na estrutura CBO nova desde 03/12; Protocolo Recuperação Financeira): trafego (prioridade e treino mais antigo entre os 3, 30/11; hipótese nº 1 do diagnóstico é estrutura/verba) + infoprodutos (prioridade; alavanca 2 do Protocolo, oferta nova de 03/12) + produto (mais antigo, 27/11, empatado com lojas; religamento do MinhaMoto ~05/12 com teste→pago). Lojas fica para a próxima rodada (mais antigo). Em 07/12 (teste dos Corretores rodando; TESTE B quase sem venda; UTMify parada desde 29/11): criativos (prioridade e treino mais antigo entre os 3, 02/12) + lojas (mais antigo, 27/11, prometido em 04/12) + dados-financas (30/11, empatado com mercado; escolhido pelo Protocolo: lucro diário sem leitura). Em 09/12 (teste dos Corretores de volta ao ABO 1-2-1; Protocolo): trafego e infoprodutos (prioridade e treino mais antigo entre os 3, 04/12) + mercado (mais antigo, 30/11; aula voltada aos Corretores). Direcao-geral (02/12) fica para a próxima rodada. Em 11/12 (teste dos Corretores no ABO 1-2-1; Protocolo): criativos (prioridade e treino mais antigo entre os 3, 07/12) + direcao-geral (mais antigo, 02/12; prazo tributário de 20/12) + produto (04/12; ativação dos testes do MinhaMoto). Próxima rodada: dados-financas e lojas (07/12) + prioridade. Em 16/12 (ABO dos Corretores no lucro, escala 053 pendente; sem rodada entre 12 e 15/12, pane da plataforma em 13-14/12): dados-financas e lojas (mais antigos, 07/12) + infoprodutos (prioridade, 09/12, empatado com trafego; escolhido porque há bump novo em decisão). Próxima rodada: trafego e mercado (09/12) + criativos (prioridade, 11/12). Em 18/12 (escala 053 dos Corretores esperando o Léo; MinhaMoto religado em 15/12; quadros orgânicos de janeiro): trafego e mercado (mais antigos, 09/12) + criativos (prioridade, 11/12; quadros e mascote em produção). Próxima rodada: direcao-geral e produto (11/12) + prioridade. Em 21/12 (1.0.9 na App Store desde 18/12; Léo viaja em 23/12; 2 compradores dos Corretores sem acesso): direcao-geral e produto (mais antigos, 11/12) + infoprodutos (prioridade, treino mais antigo entre os 3, 16/12). Próxima rodada: dados-financas e lojas (16/12) + prioridade (trafego ou criativos, 18/12). Em 23/12 (Léo viaja; anúncios quase parados em 21/12 sem causa escrita; UTMify sem leitura desde 20/12): dados-financas e lojas (mais antigos, 16/12) + trafego (prioridade, 18/12, empatado com criativos; escolhido pela entrega parada e pela escala 053 durante a viagem). Próxima rodada: criativos e mercado (18/12) + prioridade (infoprodutos, 21/12) ou direcao-geral/produto (21/12). Em 25/12 (feriado; Léo viajando; 064 do MinhaMoto com o Léo): criativos e mercado (mais antigos, 18/12) + infoprodutos (prioridade, 21/12; compradores sem acesso travam a escala). Próxima rodada: direcao-geral e produto (21/12) + prioridade (trafego, 23/12).",
  "prioridade_enquanto_teste_de_criativo": [
   "trafego",
   "criativos",
@@ -26,27 +26,29 @@
     "cria",
     "mkt:publicador"
    ],
-   "ultimo_treino": "2026-12-18",
+   "ultimo_treino": "2026-12-25",
    "temas": [
     "2026-11-25 retenção de vídeo: taxa de gancho, retenção e iteração de ganchos",
     "2026-12-02 criativo modular com a expert: roteiro e direção de gravação em blocos (gancho × corpo × CTA)",
     "2026-12-07 fadiga e refresh do criativo vencedor: fadiga por vídeo, frequência no Andromeda, publicação existente, escada de refresh, teste justo e cadência",
     "2026-12-11 níveis de consciência (Schwartz), sofisticação de mercado e mapa nível × persona × ângulo (diversidade de conceito no Andromeda)",
-    "2026-12-18 série de vídeo curto orgânico: quadro repetível, envios por alcance, isca sem engagement bait, originalidade e rótulo de IA, leitura por quadro, orgânico → venda"
+    "2026-12-18 série de vídeo curto orgânico: quadro repetível, envios por alcance, isca sem engagement bait, originalidade e rótulo de IA, leitura por quadro, orgânico → venda",
+    "2026-12-25 texto do anúncio fora do vídeo: texto principal, título, opções de texto, melhorias de texto por IA desligadas, pacote de texto e inventário dos anúncios no ar quando a oferta muda"
    ]
   },
   "infoprodutos": {
    "quem": [
     "mkt"
    ],
-   "ultimo_treino": "2026-12-21",
+   "ultimo_treino": "2026-12-25",
    "temas": [
     "2026-11-25 valor médio do pedido: order bump, upsell 1 clique, downsell, funil autoliquidável",
     "2026-12-02 página de vendas low ticket no celular: estrutura, prova e velocidade",
     "2026-12-04 urgência, escassez e ancoragem honestas em oferta única low ticket (contador, 'De/Por', bônus com prazo)",
     "2026-12-09 prova social honesta: depoimentos, prints e números com prova (CDC, Conar, Meta, LGPD)",
     "2026-12-16 order bump em plano único: mapa de entrega, quais, ordem, preço por aceite × preço, texto e amostra",
-    "2026-12-21 entrega e primeiro acesso: onde quebra o \"não recebi\", atendimento e compra de teste"
+    "2026-12-21 entrega e primeiro acesso: onde quebra o \"não recebi\", atendimento e compra de teste",
+    "2026-12-25 checkout no celular: compra ÷ início em 2 degraus por meio de pagamento, tela do Pix copia e cola, nome do recebedor, e-mail e campos, navegador do Instagram, 8 checks somados à compra de teste"
    ]
   },
   "direcao-geral": {
@@ -106,11 +108,12 @@
     "mercado",
     "mercado:radar-de-concorrentes"
    ],
-   "ultimo_treino": "2026-12-18",
+   "ultimo_treino": "2026-12-25",
    "temas": [
     "2026-11-30 Jobs to be Done do motoqueiro com entrevistas e avaliações",
     "2026-12-09 inteligência de concorrência do infoproduto low ticket pra corretor: Biblioteca de Anúncios, sinais de vencedor, ficha de oferta, mapa de ângulos",
-    "2026-12-18 calendário de demanda e sazonalidade: IPVA por estado, 13º, chuva, Fenabrave e Abecip mês a mês, calendário jan–mar/2027"
+    "2026-12-18 calendário de demanda e sazonalidade: IPVA por estado, 13º, chuva, Fenabrave e Abecip mês a mês, calendário jan–mar/2027",
+    "2026-12-25 público endereçável e teto de escala: TAM/SAM/SOM de baixo pra cima (Cofeci, frota), público estimado da Meta ≠ contagem, alcance que a verba compra, saturação, linha de teto antes de escalar, abrir conceito em vez de verba"
    ]
   }
  },

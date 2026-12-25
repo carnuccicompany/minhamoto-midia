@@ -49,3 +49,10 @@
 - **Releasebot, notas de versão do TikTok** (agregador com link pro newsroom oficial e data): https://releasebot.io/updates/tiktok
 - **Meta Transparency, "Engagement bait"** (definição oficial; diz "no Facebook"): https://transparency.meta.com/en-gb/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/
 - Pista útil (especialista, atualizado em 07/12/2026): rótulo de IA em TikTok, Meta e YouTube, pago e orgânico, com links oficiais: https://billo.app/blog/ai-labeling/
+
+## Acrescentadas em 25/12/2026 (professor-chefe)
+- Especificação de texto de anúncio da Meta (limites e corte por posicionamento; especialista, conferir no oficial): https://adsuploader.com/blog/meta-ad-copy-specs
+- Jon Loomer, opções de texto, otimizar texto por pessoa, melhorias de criativo e reescrita do texto da imagem: https://www.jonloomer.com/facebook-ads-multiple-text-options/ · https://www.jonloomer.com/meta-ads-creative-enhancements/ · https://www.jonloomer.com/meta-rewrite-text-ad-images/
+- Meta for Developers, recursos de IA generativa no criativo (oficial): https://developers.facebook.com/documentation/ads-commerce/marketing-api/creative/generative-ai-features
+- Agregadores mensais de mudanças da Meta (pista, sempre confirmar no oficial): https://adsuploader.com/blog/meta-ads-updates · https://powerads.group/news/2026-12/ · https://adliftr.com/blog/meta-ads-updates-monthly
+- Obs. (25/12): neste ambiente o proxy recusou about.fb.com e os blogs e não havia leitor de página; rodada só com títulos.

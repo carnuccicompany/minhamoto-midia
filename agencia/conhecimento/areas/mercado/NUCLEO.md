@@ -1,42 +1,44 @@
 # Mercado e concorrência · NÚCLEO (ler em TODA tarefa)
 
-Para: Salvatore Greco e Sun Tzu. Reescrito em 18/12/2026 pelo professor-chefe. **Protocolo: primeiro "isso aproxima a gente do lucro diário?"; quem paga as contas são os Corretores.** Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/mercado/`.
+Para: Salvatore Greco e Sun Tzu. Reescrito em 25/12/2026 pelo professor-chefe. **Protocolo: primeiro "isso aproxima a gente do lucro diário?"; quem paga as contas são os Corretores.** Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/mercado/`.
 
 ## 1. Correções e decisões (nunca repetir)
 - **Caixa curto (07/12):** pesquisa que ajuda os Corretores passa na frente de MinhaMoto e expansão.
-- **Teste do MinhaMoto 7 → 3 dias na 1.0.9 (Davi, 17/12).** Hoje vale 7. Prazo não vai pra pauta, gancho ou resposta sem OK do Léo (D-20261217-produto-3).
-- **Instagram do MinhaMoto vende no orgânico (08/12)**; quadros de janeiro (17/12): Quiz sem marca, Raiz com ponte de valor, objetivo viralizar.
+- **MinhaMoto 1.0.9 na App Store desde 18/12 (Davi, 17/12): teste de 3 dias, cobra na hora no anual.** Nada de "7 dias" em pauta nova; prazo em gancho/resposta só com OK do Léo; coorte de 3 dias não se compara com a de 7.
+- **Instagram do MinhaMoto vende no orgânico (08/12)**; quadros de janeiro (17/12): objetivo viralizar, Quiz sem marca, Raiz com ponte de valor.
 - Preço "R$19,90", nunca "por mês"; nunca "vitalício"; sem Black Friday; estatística sem prova não sobe (01/12).
-- MinhaMoto anuncia pra landing → loja (IC). Norte (25/11): Carnucci lá fora, hoje atrás dos Corretores.
 - Não perguntar de novo o que está em decisoes.md. Público: sem R$ da empresa, nº de assinantes ou dado de cliente.
 
 ## 2. As regras que mais mexem em venda
-1. **Corretores: varredura semanal da Biblioteca de Anúncios** (terça): Brasil, ativos, frase exata. Vencedor = 30+ dias ou várias versões. Entrega: tabela + **3 ângulos priorizados**. "Indício", nunca "vende X".
+1. **Corretores: varredura semanal da Biblioteca de Anúncios** (terça): Brasil, ativos, frase exata. Vencedor = 30+ dias ou várias versões. Entrega: tabela + **3 ângulos priorizados**, em "indício".
 2. **Ficha de oferta** por anunciante vencedor (preço, bumps, garantia, promessa literal, mecanismo, prova). Copiar ângulo e formato, nunca o criativo.
-3. **Calendário (aula 18/12):** crédito imobiliário tem vale em jan–fev e pico em março (Abecip 2026: jan 12,1 · fev 11,8 · mar 18,5 bi) → **janeiro = prospectar e se preparar, março = assinar**; criativo de janeiro vende "chegue em março pronto pra fechar". **Sazonalidade escolhe ângulo, não corta verba** (verba segue o custo por venda).
-4. **IPVA é por estado e só com Sefaz/Detran aberto:** RS dez–mar, SP/PR/RJ janeiro, BA até 12/02, MG desde 15/02, ES abril. SP (até 180 cc) e PR (até 170 cc): moto popular isenta → ângulo "sem IPVA, o dinheiro vai pra manter a moto em dia".
-5. **MinhaMoto: gancho nasce de um trabalho do motoqueiro** com frase exata; produto só no que o código prova ("escolha a moto sem digitar").
-6. **O texto diz só o que a fonte prova:** frase copiada + escopo (motos x duas rodas; "veículos" ≠ moto); data de dentro da página; **uma fonte por número e dizer de quem é** (Fenabrave ≠ Abraciclo).
-7. **Linha de base = janela mais recente e mesma fonte da medição**, com data; meta acima dela.
-8. **Citação = aspas + arquivo + linha conferida.** Tabela = uma linha por item pedido, inclusive "sem fonte". "Não achei até <data>", nunca "não existe".
-9. Prazo de demanda depois do radar; conferência em até 24 h.
+3. **Teto de escala (aula 25/12):** parecer de escala (053 ou outra) só com **1 linha**: alcance único 30 dias da conta em **% do SAM** + **alcance novo por real** (7 dias) subindo/estável/caindo. **Público estimado da Meta ≠ contagem de gente.** Teto atingido (alcance novo caindo 2 semanas com frequência subindo) = **abrir conceito/persona, não verba**. SAM dos Corretores: inscritos Cofeci × no feed × com a dor, uma fonte por linha, no privado.
+4. **Calendário (aula 18/12):** crédito tem vale em jan–fev e pico em março → **janeiro = prospectar, março = assinar**; criativo de janeiro vende "chegue em março pronto pra fechar". Sazonalidade escolhe ângulo, não corta verba.
+5. **IPVA é por estado e só com Sefaz/Detran aberto:** RS dez–abr, SP 11–22/01, PR 12–18/01, RJ 19/01–03/02, BA até 12/02, MG desde 15/02. **Isenção de moto em SP (até 180 cc) não é ângulo liberado (25/12):** continua em 2027 **só com registro e licenciamento em dia em 1º/01** (Lei 18.386/2025, imprensa lida) → nunca prometer isenção sem a condição; travado até ler a Sefaz-SP. PR (até 170 cc) segue [OF].
+6. **MinhaMoto: gancho nasce de um trabalho do motoqueiro** com frase exata; produto só no que o código prova.
+7. **O texto diz só o que a fonte prova:** frase copiada + escopo; data de dentro da página; **uma fonte por número e dizer de quem é** (Fenabrave ≠ Abraciclo; inscrito ≠ ativo).
+8. **Sem página aberta não há fato:** título de busca pode **travar** uma regra, nunca **liberar**; status "bloqueada: <o quê>, <de quem>", nunca "sem mudança". Recheque: buscar o nome exato do produto e usar a URL de hoje; cópia velha não vale como leitura do mês.
+9. **Norma lida em secundária = aceite condicionado + demanda de conferência** antes da data da peça. Gancho que cita mercado espera a fonte oficial; o lote leva sempre 1 gancho sem número.
+10. **Linha de base = janela mais recente, mesma fonte da medição**, com data; teste com poucas vendas se lê por n, não por oscilação diária.
+11. Citação = aspas + arquivo + linha. Tabela = uma linha por item pedido, inclusive "sem fonte". "Não achei até <data>", nunca "não existe".
 
 ## 3. Novidades que mudam o trabalho (NOVIDADES.md)
-- 15–16/12 [OF]: **IPVA 2027 oficial** de MG (escala 15/02, 3% à vista, moto 2%), RS (desde 16/12, moto 2%), PR (12–18/01, moto até 170 cc isenta). RJ (19/01–03/02) e BA [OF*]; SP/RJ licenciamento: não achado até 18/12.
-- Abecip outubro R$ 15,1 bi [OF] (resolve 15,1 x 14,8); Copom manteve a Selic em 13,75% [OF]; MCMV ~2,9 mi moradias [OF].
-- ~654 mil corretores (Cofeci citado) [OF*] → resolve o "650 mil".
-- Abraciclo novembro: jan–nov produção +8,7% [OF*]; Fenabrave parcial dez e Mottu unicórnio [confirmar].
+- 25/12 [confirmar: só título; leitura bloqueada]: Abecip novembro/2026 ~+27% (base não dita) → J1/J3 seguem esperando a Abecip oficial (D-20261221-mercado-2); MCMV com juros de 9% pra parte da classe média e teto de R$ 600 mil em 2027; IPVA 2027 publicado em SC, AL e GO; SP: isenção de moto com exigência de documento (D-20261225-professor-4).
+- 15–16/12 [OF]: IPVA 2027 de MG (escala 15/02, 3% à vista, moto 2%), RS (desde 16/12, moto 2%), PR (12–18/01, moto até 170 cc isenta). RJ e BA [OF*].
+- Abecip outubro R$ 15,1 bi [OF]; Copom manteve a Selic em 13,75% [OF]; ~654 mil corretores (Cofeci citado) [OF*]; ativos: não achado.
+- Projeção 2026 de motos: Fenabrave 2.416.980 x Abraciclo 2,35 mi (dizer de quem é).
 
 ## 4. Lições recentes (LICOES.md)
-- 17/12: linha de base de novembro (13%) numa iniciativa de dezembro (~16%) → janela recente, mesma fonte.
-- 15–16/12: devoluções firmes de citação (Greco conferente) → aspas + arquivo:linha.
-- 15–16/12: tabela de manual sem meses e sem linha por faixa; 22 h de atraso.
+- 20–22/12: bloqueio escrito como bloqueio (Sun Tzu) → nada de "sem mudança" sem leitura.
+- 23/12: aceite condicionado da pauta IPVA SP + conferência no DOE antes da peça (acerto).
+- 21/12: J1/J3 presos à Abecip oficial; J2 sem número liberado.
+- 17/12: linha de base velha (13% x ~16%) → janela recente, mesma fonte.
 - 15/12: 11 fichas de oferta aceitas (acerto).
-- 03–07/12: frase copiada + escopo; "não achei até <data>".
 
 ## 5. Índice da biblioteca
 - `FUNDAMENTOS.md`: §1 JTBD · §2 posicionamento · §3 concorrente · §4 tamanho e momento · §5 preço · §6 expansão · §7 rotina.
 - `aulas/2026-11-30-jtbd-do-motoqueiro-com-avaliacoes.md` · forças, entrevista, avaliações.
 - `aulas/2026-12-09-inteligencia-de-concorrencia-infoproduto-corretor.md` · Biblioteca de Anúncios, ficha de oferta, ângulos.
-- `aulas/2026-12-18-calendario-de-demanda-e-sazonalidade.md` · IPVA por estado, 13º, chuva, Fenabrave e Abecip mês a mês, calendário jan–mar/2027.
+- `aulas/2026-12-18-calendario-de-demanda-e-sazonalidade.md` · IPVA por estado, 13º, Fenabrave e Abecip mês a mês.
+- `aulas/2026-12-25-publico-enderecavel-e-teto-de-escala.md` · TAM/SAM/SOM, alcance que a verba compra, saturação, checklist de escala.
 - `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: decisoes.md, `conhecimento/04-concorrentes.md`, `agencia/radar/`, `carnucci-dados/metas/PLANO-1000.md`.

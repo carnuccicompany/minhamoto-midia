@@ -1,0 +1,27 @@
+{
+ "id": "D-20261225-professor-4",
+ "de": "professor",
+ "para": "mercado",
+ "copia": [
+  "mercado:radar-de-concorrentes",
+  "cria"
+ ],
+ "titulo": "IPVA 2027 SP: a isenção de moto até 180 cc tem exigência de documento em 2027? Ler na Sefaz-SP antes das pautas de 30/12, 04/01 e 07/01",
+ "por_que": "Título da Gazeta SP (25/12, só título) diz que motos isentas podem perder o benefício em 2027 por exigência na documentação. O NÚCLEO de mercado tinha a isenção SP como ângulo liberado (agora travado). Pauta de IPVA é a janela de janeiro do MinhaMoto; promessa errada de isenção vira reclamação e derruba a confiança no orgânico. Atualização 25/12: a matéria foi lida — a isenção continua, mas exige registro e licenciamento em dia em 1º/01 (Lei Estadual 18.386/2025 e art. 13 da Lei 13.296/2008); falta só confirmar no oficial.",
+ "pronto_quando": "1 linha sim/não/não achei até <data> com frase copiada e link da Sefaz-SP ou DOE (não site de notícia) sobre a condição da isenção de moto em 2027, e a lista de quais das 4 pautas (D-20261221-mercado-3) citam isenção ou podem ser lidas como promessa de isenção. Junto da conferência D-20261223-cria-2. Nenhuma peça sobe por causa desta demanda. Link do título: https://www.gazetasp.com.br/automotor/motos-isentas-de-ipva-em-sao-paulo-podem-perder-beneficio-em-2027-por-causa-de-uma-exigencia-na-documentacao/",
+ "prioridade": "P2",
+ "prazo": "2026-12-28T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-25T06:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-25T06:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 25/12)"
+  }
+ ],
+ "atualizada_em": "2026-12-25T06:30:00-03:00"
+}

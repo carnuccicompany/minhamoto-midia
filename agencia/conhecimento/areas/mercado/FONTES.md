@@ -43,3 +43,9 @@
 - Abecip, informativos mensais (série mensal do SBPE em uma página; oficial): https://www.abecip.org.br/imprensa/informativos-mensais
 - Fazendas estaduais com IPVA 2027 oficial: SEF-MG https://www.fazenda.mg.gov.br/noticias/ · Governo do RS https://estado.rs.gov.br/ · Sefa-PR https://www.fazenda.pr.gov.br/ (todas abriram sem bloqueio; a Sefaz-RJ bloqueia leitura automática).
 - Banco Central, comunicados do Copom em PDF (juros oficiais): https://www.bcb.gov.br/ (ex.: https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf) · DIEESE notas à imprensa (13º): https://www.dieese.org.br/notaaimprensa/2026/decimoTerceiroSalario2026.html
+
+## Acrescentadas em 25/12/2026 (professor-chefe)
+- Meta for Developers, mudança nas estimativas de público antes da campanha (30/09/2021; público estimado é faixa, não contagem): https://developers.facebook.com/blog/post/2021/09/30/updates-potential-reach-pre-campaign-estimates/
+- Dimensionamento de mercado de baixo pra cima (método): Umbrex https://umbrex.com/resources/market-sizing-playbook/bottom-up-market-sizing-methodology/ · HubSpot TAM/SAM/SOM https://blog.hubspot.com/marketing/tam-sam-som
+- Fazendas com IPVA 2027 ainda não lidas: SEF-SC https://www.sef.sc.gov.br/noticias/ · Sefaz-AL e Economia-GO (via LegisWeb https://www.legisweb.com.br/, secundária com o texto da norma).
+- Cuidado: leitura automática de abecip.org.br e sef.sc.gov.br bloqueada pelo proxy em 25/12 → pedir navegador ou liberação de rede pra fonte oficial.

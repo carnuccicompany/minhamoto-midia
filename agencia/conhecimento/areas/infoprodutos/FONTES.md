@@ -62,3 +62,13 @@
 - Kavoo no Reclame Aqui (como a plataforma responde a acesso): link na aula de 21/12
 - OnProfit e Applyfy, ajuda de acesso ao produto: links na aula de 21/12
 - Meta Ads mês a mês em português (fornecedor; pista): https://adsuploader.com/pt/blog/meta-ads-updates
+
+## Acrescentadas em 25/12/2026 (professor-chefe)
+- Ministério da Justiça/Senacon, notícias (fiscalização de anúncio online): https://www.gov.br/mj/pt-br/assuntos/noticias
+- Visa, Panorama e-commerce 2026 (desistência no pagamento, Brasil): https://review.visa.com.br/content/dam/VCOM/regional/lac/brazil/visa-conecta/panorama-ecommerce-2026.pdf
+- Mercado Pago, blog de checkout no celular (é onde cai o nosso dinheiro): https://www.mercadopago.com.br/blog/otimizacao-checkout-mobile-vender-pelo-smartphone
+- Banco Central, relatório de gestão do Pix 2026 (PDF): https://www.bcb.gov.br/content/estabilidadefinanceira/pix/relatorio_de_gestao_pix/relatorio_gestao_pix_2026.pdf
+- MDN, `autocomplete` em formulários (o que conferir no checkout): https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
+- Pista de imprensa pra Pix 2027 (confirmar no BC): https://www.letsmoney.com.br/banco-central/pix-med-contestacao-triagem-marco-2027/
+- Aviso de 25/12: nesta rotina o leitor de páginas não estava disponível e o proxy bloqueia sites fora da lista; novidades entraram só com título e endereço, marcadas [confirmar]. A próxima rodada com leitor abre o BC (MED 2027) primeiro.
+

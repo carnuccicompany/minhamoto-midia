@@ -29,6 +29,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Regras de marca 
 - **Como aplicamos aqui:** hoje o alcance mediano do feed é baixo (~0,7% dos seguidores por post): orgânico de carrossel serve pra marca e prova; venda vem do pago. Reels e trends com dado do radar.
 
 ## 5. Copy
+- Texto do anúncio (texto principal, título, botão) tem a mesma régua de promessa do vídeo e vai em pacote com a peça: ver `aulas/2026-12-25-texto-do-anuncio-fora-do-video.md`.
 - Uma ideia por peça. Benefício antes de recurso. Palavra do cliente (tirar das avaliações e comentários).
 - Legenda de post: pensada pra viralizar, com CTA imperativo (regra do Léo).
 - Sem "grátis" no MinhaMoto; sem promessa de renda nos Corretores; "o app avisa na Garagem", nunca "te notifica" (o app não manda push de documento).
@@ -46,7 +47,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Regras de marca 
 - Lê o radar de tendências e as NOVIDADES das plataformas.
 
 ---
-## Índice da biblioteca completa (atualizado em 11/12/2026)
+## Índice da biblioteca completa (atualizado em 25/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -56,3 +57,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 2026-12-07 | `aulas/2026-12-07-fadiga-e-refresh-de-criativo-vencedor.md` | Fadiga e refresh do vencedor: fadiga por vídeo contra o próprio passado, por que a frequência engana, cópia nova não herda veredito, publicação existente (ID do post), escada de refresh, teste justo de novatos e cadência |
 | 2026-12-11 | `aulas/2026-12-11-niveis-de-consciencia-e-mapa-de-angulos.md` | Níveis de consciência (Schwartz) e sofisticação de mercado: mapa nível × persona × ângulo, iteração × diversificação de conceito no Andromeda, o que abrir em cada nível, buracos do mapa dos Corretores e estilos × nível do MinhaMoto |
 | 2026-12-18 | `aulas/2026-12-18-serie-organica-de-video-curto.md` | Série de vídeo curto orgânico que cresce: quadro repetível, gancho do 1º segundo, retenção e loop, envios por alcance, isca de comentário sem engagement bait, originalidade e rótulo de IA (mascote), leitura por quadro com pouca amostra, orgânico → venda |
+| 2026-12-25 | `aulas/2026-12-25-texto-do-anuncio-fora-do-video.md` | Texto do anúncio fora do vídeo: texto principal (1ª frase ≤ ~125 caracteres), título, descrição, botão, até 5 opções de texto como diversificação de conceito, melhorias de texto por IA desligadas, pacote de texto na entrega, busca de palavras proibidas no texto e inventário dos textos no ar quando a oferta muda |

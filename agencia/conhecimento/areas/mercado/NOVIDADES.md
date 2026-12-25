@@ -1,8 +1,43 @@
 # Mercado: novidades (últimos 90 dias)
 
-Janela: 26/08/2026 a 18/12/2026. Pesquisado em 24/11, 30/11, 09/12/2026 e 18/12/2026. Mais novo em cima. Números de mercado são públicos (Fenabrave), não da Carnucci.
+Janela: 26/08/2026 a 25/12/2026. Pesquisado em 24/11, 30/11, 09/12, 18/12 e 25/12/2026. Mais novo em cima. Números de mercado são públicos (Fenabrave), não da Carnucci.
 
 
+
+## Rodada de 25/12/2026 (professor-chefe) · 18/12 a 25/12
+
+> **Leitura de páginas bloqueada nesta rodada** (sem WebFetch e o proxy recusa abecip.org.br, sef.sc.gov.br e outros). Tudo abaixo vem de **título e URL de busca** → marca **[confirmar: só título]**; nenhum número daqui vai pra peça antes de abrir a página (oficial primeiro). 0 [OF] nesta rodada.
+
+## 23/12/2026 · Abecip: crédito imobiliário com poupança (SBPE) sobe ~27% em novembro/2026 [confirmar: só título]
+- Títulos: "Crédito imobiliário sobe 26,9% em novembro de 2026" (Guaíra News, 23/12) e "crédito imobiliário sobe 26,8% novembro 17,5 bi" (Mais Retorno, slug da URL). Títulos não dizem contra quê (mês anterior ou novembro/2025) nem se 17,5 bi é novembro ou outra base. Atenção: "SBPE somaram R$ 12,4 bilhões em novembro" (Prognum) pode ser de outro ano.
+- **O que muda pra nós:** se confirmar na Abecip, novembro forte reforça o ângulo "crédito voltando, março assina" (ganchos J1 e J3, D-20261221-mkt-4). **Não destrava J1/J3 sozinho:** D-20261221-mercado-2 segue pedindo a Abecip oficial (informativos mensais).
+- Links: https://www.guairanews.com/2026/12/23/credito-imobiliario-poupanca-novembro-2026-abecip/ · https://maisretorno.com/portal/credito-imobiliario-sobe-268-novembro-175-bi · https://prognum.com.br/financiamentos-imobiliarios-com-recursos-das-cadernetas-do-sbpe-somaram-r-124-bilhoes-em-novembro-informa-a-abecip/ · oficial a abrir: https://www.abecip.org.br/imprensa/informativos-mensais
+
+## 23/12/2026 · MCMV: "juros de 9% pra parte da classe média" e teto de imóvel de até R$ 600 mil em 2027 [confirmar: só título]
+- Títulos: Mix Vale (23/12) "Minha Casa Minha Vida tem juros de 9% para parte da classe média"; NSC Total "MCMV 2027 terá novo teto de imóveis e pode financiar casas e apartamentos de até R$ 600 mil".
+- **O que muda pra nós:** se confirmar no gov.br/Caixa, é munição pros Corretores ("mais cliente de classe média cabendo no programa"), sem prometer aprovação de crédito.
+- Links: https://www.mixvale.com.br/2026/12/23/minha-casa-minha-vida-tem-juros-de-9-para-parte-da-classe-media/ · https://www.nsctotal.com.br/economia/minha-casa-minha-vida-2027-tera-novo-teto-de-imoveis-e-pode-financiar-casas-e-apartamentos-de-ate-r-600-mil
+
+## 04/11 e 18/12/2026 · São Paulo: isenção de moto até 180 cc segue em 2027, mas só com registro e licenciamento em dia em 1º/01 [imprensa lida em 25/12; lei citada, Sefaz-SP não aberta] · PRIORIDADE (pautas de IPVA SP)
+- Gazeta SP (04/11/2026, lida 25/12): isenção vale pra motos "de até 180 cm³" de pessoa física, mas os veículos "devem estar em situação regular" de registro e licenciamento; moto usada é checada na data do fato gerador (1º de janeiro). Base: Lei Estadual 18.386/2025 (em vigor desde 01/01/2026) e art. 13 da Lei 13.296/2008 alterada. A isenção "não elimina a obrigatoriedade do licenciamento anual".
+- Seu Dinheiro (18/12/2026, lida 25/12): Sefaz-SP publicou a tabela de 2027 em 18/12; cota única com 3% em janeiro no dia do final da placa (final 1 = 11/01 … 5 = 15/01, 6 = 18/01 … 0 = 22/01); até 5 parcelas jan–mai sem desconto; "Motos de até 180 cilindradas de pessoas físicas continuam isentas"; acima de 180 cc, 2%.
+- **O que muda pra nós:** a isenção continua, com condição: licenciamento em dia. Ângulo honesto liberável depois da Sefaz-SP aberta: "moto até 180 cc não paga IPVA em SP, mas só se o licenciamento estiver em dia" (bom gancho pro lembrete de licenciamento do app). Até ler a Sefaz-SP/ALESP, a peça não promete isenção (D-20261225-professor-4 segue). Nada de sair dizendo "vai perder a isenção": o título é alarmista.
+- Links: https://www.gazetasp.com.br/automotor/motos-isentas-de-ipva-em-sao-paulo-podem-perder-beneficio-em-2027-por-causa-de-uma-exigencia-na-documentacao/ · https://www.legisweb.com.br/noticia/?id=35318 · https://www.seudinheiro.com/2026/financas-pessoais/ipva-2027-sp-divulga-tabela-de-valores-e-datas-para-pagamento-carro-hibrido-flex-perde-isencao-rmjk/
+
+## 22/12/2026 · IPVA 2027 publicado em SC, AL e GO [confirmar: só título; SC é página oficial achada, não aberta]
+- SC: notícia da SEF-SC "Fazenda divulga calendário do IPVA para 2027 em Santa Catarina". AL: "Sefaz-AL divulga calendário do IPVA 2027 com parcelamento em até 10 vezes" (Tribuna do Sertão, 22/12). GO: LegisWeb "Confira o calendário de pagamento do IPVA para 2027".
+- **O que muda pra nós:** completa o mapa de estados do calendário (aula 18/12). Datas e regra de moto só depois de abrir as fazendas.
+- Links: https://www.sef.sc.gov.br/noticias/fazenda-divulga-calendario-do-ipva-para-2027-em-santa-catarina · https://www.tribunadosertao.com.br/geral/2026/12/22/1051119-sefaz-al-divulga-calendario-do-ipva-2027-com-parcelamento-em-ate-10-vezes · https://legisweb.com.br/noticia/?id=35247
+
+## 23/12/2026 · Parcial de dezembro da Fenabrave (car.blog.br, dia 23) e projeção do ano [confirmar: só título]
+- Existe parcial até o dia 23 (car.blog.br). Projeção do ano: Fenabrave 2.416.980 motos x Abraciclo 2,35 milhões (radar 22/12, secundária). Fechamento de dezembro sai no começo de janeiro.
+- **O que muda pra nós:** nada até o fechamento oficial; uma fonte por número, com o nome de quem projeta.
+- Link: https://www.car.blog.br/2026/12/motos-mais-vendidas-dezembro-2026-dia-23.html
+
+## Corretores · contagem por estado [confirmar: só título]
+- PE "mais de 156 mil registros ativos no setor de corretagem" (Diario de Pernambuco, 11/2026); SP "ganha 91 mil profissionais em 7 anos" (Portas). Nenhum número novo do Cofeci nacional na busca (segue ~654 mil [OF*] de 18/12; ativos: não achado até 25/12).
+- **O que muda pra nós:** entra no SAM da aula 25/12 só como indício de crescimento; "registro" pode incluir pessoa jurídica e inativo.
+- Links: https://www.diariodepernambuco.com.br/economia/2026/11/11729696-pernambuco-tem-mais-de-156-mil-registros-ativos-no-setor-de-corretagem-imobiliaria.html · https://portas.com.br/noticias/dia-do-corretor-mercado-imobiliario-de-sp-ganha-91-mil-profissionais-em-7-anos/
 
 ## Rodada de 18/12/2026 (professor-chefe) · 08/12 a 18/12
 

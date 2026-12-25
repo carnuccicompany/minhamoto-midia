@@ -40,7 +40,7 @@ Anúncio → página → checkout → compra → bumps → entrega → (reembols
 - Lê NOVIDADES (Meta, pagamentos, WhatsApp).
 
 ---
-## Índice da biblioteca completa (atualizado em 21/12/2026)
+## Índice da biblioteca completa (atualizado em 25/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -51,3 +51,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 2026-12-09 | `aulas/2026-12-09-prova-social-honesta-depoimentos-e-numeros-com-prova.md` | Prova social honesta em low ticket: depoimentos, prints e números com prova (CDC arts. 36-38, Conar Anexo Q, Meta resultados irreais e atributos pessoais, LGPD), prova colada na objeção, 2-3 provas na 1ª tela, coleta e arquivo de prova, teste nº 1 da página |
 | 2026-12-16 | `aulas/2026-12-16-order-bump-em-plano-unico.md` | Order bump em plano único: mapa de entrega (não vender o que já foi entregue), quais, ordem, preço por aceite × preço, texto honesto, amostra e freio |
 | 2026-12-21 | `aulas/2026-12-21-entrega-e-primeiro-acesso.md` | Entrega e primeiro acesso: onde quebra o "não recebi", ordem do atendimento, compra de teste até abrir o material, régua e causa |
+| 2026-12-25 | `aulas/2026-12-25-checkout-no-celular-do-inicio-a-compra-paga.md` | Checkout no celular: compra ÷ início em 2 degraus (pedido gerado, pago) por meio de pagamento, tela do Pix copia e cola, nome do recebedor, campos e e-mail, navegador do Instagram, 8 checks somados à compra de teste (sem recuperação de Pix) |

@@ -1,0 +1,23 @@
+{
+ "id": "D-20261225-professor-7",
+ "de": "professor",
+ "para": "mkt",
+ "copia": [],
+ "titulo": "Somar os 8 checks de checkout no celular ao roteiro da compra de teste (professor-3) e abrir o placar do checkout em 2 degraus",
+ "por_que": "~48% de quem inicia o checkout dos Corretores não compra e ~85% dos pedidos são Pix (LICOES 23/11; NUCLEO §2.1). A compra de teste ainda não foi feita (D-20261221-mkt-1 bloqueada no Léo): somar os checks agora custa zero e, quando o Léo ou a Ana Paula fizerem, sai de uma vez o diagnóstico da entrega e do checkout. Base: aulas/2026-12-25-checkout-no-celular-do-inicio-a-compra-paga.md §6.",
+ "pronto_quando": "(1) entregas/D-20261221-professor-3.md (ou um anexo citado nela) com os 8 checks da aula §6.2 no roteiro de 10 minutos, feito no navegador do Instagram, cada um com 'anote' e print; (2) uma linha do placar semanal com 'pedido gerado ÷ checkout iniciado' e 'pago ÷ pedido gerado', Pix e cartão separados, em %, com a fonte no nome, ou 'sem dado' e de onde viria (Kavoo/UTMify); (3) nenhuma pergunta nova ao Léo além da que já está na D-20261221-mkt-1.",
+ "prioridade": "P2",
+ "prazo": "2026-12-28T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-25T07:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-25T07:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 25/12, setor infoprodutos)"
+  }
+ ]
+}
