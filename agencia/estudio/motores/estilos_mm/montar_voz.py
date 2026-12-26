@@ -8,6 +8,9 @@
 import sys, os, json, re, difflib, subprocess, numpy as np
 import voz, alinhar, episodios as E
 SR = 44100; RONC = "C:/Users/repal/estudio-mm/_tmp/roncos"; G = 7.2
+# sons em que a queda de volume É a resposta (moto que apaga): não nivelar
+SEM_NIVELAR = {"450034": 99.0}
+
 def corta_ronco(sid, ss, saida, g=7.2, faixa=9.0):
     """10 s do som real a partir de ss. Só mexe no volume: se variar mais que 'faixa' dB nos 7,2 s que tocam, sobe as partes baixas (moto passando ao longe some no celular)."""
     sr = 44100; x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-ss", str(ss), "-t", "10.0", "-i", f"{RONC}/{sid}.mp3", "-af", "highpass=f=45", "-ar", str(sr), "-ac", "2", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
@@ -76,7 +79,7 @@ def monta(kind, ep, mp3):
             fala(k, k, ini_f(k), fim_f(k))
             if 1 <= k <= 9 and k % 2:
                 q = k // 2; sid, ss, autor, lic = e["SOM"][q]; t0 = round(n / SR, 3); poe(sil(G)); arq = f"roncos/{ep:02d}-{q + 1}-{sid}.mp3"
-                corta_ronco(sid, ss, os.path.join(voz.PECAS, arq), G)
+                corta_ronco(sid, ss, os.path.join(voz.PECAS, arq), G, SEM_NIVELAR.get(sid, 9.0))
                 R.append(dict(n=q + 1, moto=e["NIVEIS"][q]["linha"] if ep in (2, 3) else e["NIVEIS"][q]["nome"], arquivo=arq, t0=t0, t1=round(t0 + G, 3), contagem_t0=round(t0 + 2.2, 3), contagem_de=5, fonte=f"https://freesound.org/s/{sid}/", inicio=ss, autor=autor, licenca=lic))
             else: poe(sil(.16 if k < len(falas) - 1 else .3))
         for q, r in enumerate(R): r["revela"] = next(p["t0"] for p in pal if p["fala"] == 2 + 2 * q)
