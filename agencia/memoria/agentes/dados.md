@@ -407,3 +407,7 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - pets: fraco: a Marnevali passou acuadinha e o Carnucci não foi (era foda); a Fartuzzi encarou mais tempo.
 - movimento: último do setor pela 2ª semana: aviso. 1ª recomendação de punição. Hemingway 2 de 4 na tomada de cadeira.
 - pra subir: Conferir em 24 h e entregar a leitura única de 27/12 sem refação.
+
+## 2026-12-25 noite · Conferência D-20261221-dados-3
+- fiz: devolvi a dados-3: banco-frases.json não existe; a coleta de 25/12 (4167b1b, 13:16 -03) rodou antes do patch (bba9778, 16:22 -03). Reconferir após a coleta de ~26/12 13:16 -03: 23+ registros, status sem ERRO.
+- aprendi: antes de aceitar "conferir na 1ª coleta", comparar a hora do commit da coleta com a do commit do patch.

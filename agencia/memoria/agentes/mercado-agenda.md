@@ -132,3 +132,8 @@
 - Janeiro dos Corretores segue: 3 ganchos aceitos; caem J1 e J3 sem Abecip oficial (28/12).
 - Prova de que errei: nenhum dos 4 apps abrir no mensal, ou paywall não abrir em página pública.
 - Pendente: tabela IPVA SP oficial, print da garantia (Léo), série diária (Turing), ponte de %.
+
+## Atualização 25/12/2026
+- D-20261225-professor-4 bloqueada (lider): preciso do oficial da Sefaz-SP sobre a isenção de moto até 180 cc; até lá nenhuma peça de IPVA usa "isenta". Prazo real: 29/12 (pauta de 30/12).
+- Prova de que errei: o oficial trazer condição diferente da Exame (data, venda sem transferência, cilindrada).
+- Aceite em risco (67%): prioridade é conta certa e prazo cumprido.

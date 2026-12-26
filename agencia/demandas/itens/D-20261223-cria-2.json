@@ -10,7 +10,7 @@
  "pronto_quando": "Linha em agencia/demandas/entregas/D-20261221-mercado-3.md ou arquivo novo: 'tabela conferida em [link oficial], igual/diferente', com a página da Sefaz ou o DOE de 09/11/2026.",
  "prioridade": "P2",
  "prazo": "2026-12-28T12:00:00-03:00",
- "status": "entregue",
+ "status": "devolvida",
  "criada_em": "2026-12-23T11:00:00-03:00",
  "fio": null,
  "entrega": {
@@ -28,7 +28,12 @@
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "mercado",
    "o_que": "entregou parcial: tabela conferida em cópia do decreto e imprensa; página oficial da Sefaz/DOE pendente (acesso negado)"
+  },
+  {
+   "quando": "2026-12-25T09:00:00-03:00",
+   "quem": "cria",
+   "o_que": "devolvida: as 10 datas (11/01 a 22/01, 3% em janeiro) batem em cópia PDF do decreto e na CNN, mas o pronto_quando exige a página oficial da Sefaz-SP ou o DOE de 09/11/2026, e a entrega admite que isso segue pendente. Falta: link/print datado de fazenda.sp.gov.br (IPVA) ou do DOE de 09/11/2026 com 'igual/diferente'. Se o acesso for impossível, escalar ao Léo/Davi (print pelo celular) em vez de entregar parcial. Carrosséis de 30/12, 04/01 e 07/01 só usam as datas citando 'Decreto 70.960/2026' até a conferência oficial."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2026-12-25T09:00:00-03:00"
 }

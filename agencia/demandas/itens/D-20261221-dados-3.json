@@ -4,21 +4,22 @@
  "para": "dados",
  "copia": [
   "master",
-  "lojas"
+  "lojas",
+  "dados"
  ],
  "titulo": "Davi: pode entrar no scripts/avaliacoes.py a paginação do Play e da App Store e o banco de frases só de acréscimo (diff pronto)?",
  "por_que": "A janela do Play é de 7 dias e a coleta regrava ultimas.json por cima: frase que sai não volta (F-008, F-005). O diff e o código foram testados fora do repositório (D-20261211-ted-1). Mexer em scripts/avaliacoes.py exige OK do Davi.",
  "pronto_quando": "Davi responde sim ou não; se sim, o diff em agencia/demandas/entregas/D-20261211-ted-1-avaliacoes.diff é aplicado junto com scripts/banco_frases.py e a 1ª coleta mostra dados/avaliacoes/banco-frases.json com 23 ou mais registros e erros vazio.",
  "prioridade": "P2",
  "prazo": "2026-12-24T12:00:00-03:00",
- "status": "entregue",
+ "status": "devolvida",
  "criada_em": "2026-12-21T20:30:00-03:00",
  "fio": "F-008",
  "entrega": {
   "arquivo": "scripts/avaliacoes.py e scripts/banco_frases.py",
   "resumo": "Diff do Ted aplicado e testado; o banco só acrescenta. Conferir na 1ª coleta (25/12): banco-frases.json com 23+ registros e status sem ERRO."
  },
- "cobrancas": 1,
+ "cobrancas": 2,
  "historico": [
   {
    "quando": "2026-12-21T20:30:00-03:00",
@@ -44,9 +45,19 @@
    "quando": "2026-12-24T20:10:00-03:00",
    "quem": "master",
    "o_que": "aplicado pelo Shelby (SIM dele em 22/12 já valia; o robô é da agência e não toca no app): patch do diff em scripts/avaliacoes.py + scripts/banco_frases.py, com o bloco do banco dentro de try/except pra um erro dele nunca derrubar a coleta do dia. Teste em cópia fora do repositório com ultimas.json e respostas.json de hoje: 23 registros. Falta a 1ª coleta do GitHub (próxima janela) mostrar dados/avaliacoes/banco-frases.json com 23+ registros e erros vazio; Turing confere e aceita."
+  },
+  {
+   "quando": "2026-12-25T21:45:00-03:00",
+   "quem": "dados",
+   "o_que": "devolvida por dados (Turing): falta a prova do pronto_quando. dados/avaliacoes/banco-frases.json NÃO existe no repositório. A coleta de 25/12 (commit 4167b1b, 16:16 UTC = 13:16 -03) rodou ANTES do patch, que só entrou no commit bba9778 às 16:22:57 -03 (scripts/avaliacoes.py e scripts/banco_frases.py), e só mexeu em ultimas.json. O teste do Shelby (23 registros em cópia) não vale como 1ª coleta. Falta: a próxima coleta do GitHub (~26/12 13:16 -03) gerar banco-frases.json com 23+ registros e status sem ERRO; reentregar citando o commit dessa coleta e a contagem; aceito na conferência seguinte."
+  },
+  {
+   "quando": "2026-12-25T21:49-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 2: prazo vencido há 33 h; cobrado Alan Turing"
   }
  ],
- "atualizada_em": "2026-12-24T20:10:00-03:00",
+ "atualizada_em": "2026-12-25T21:49-03:00",
  "bloqueio": null,
  "pergunta": null
 }

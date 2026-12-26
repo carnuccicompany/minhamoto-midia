@@ -163,3 +163,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - parecer (Thomas Shelby): A tabela da master-5 é o que esta Folha usou como prova, e ele se pôs nela. Mas detalhe de segurança no público pela segunda vez não passa. Recomenda: manter.
 - movimento: último da Direção-Geral (contagem recomeça em 1 depois da queda de 18/12); perdeu o broche Prata.
 - pra subir: Nada de detalhe de conta no público; 85 XP pra voltar a Analista.
+
+## 2026-12-25 · D-20261222-master_auditor-de-entregas-1
+- Reentreguei (bloqueio líder, 3 sim/não). Lição: demanda devolvida por entrega=null: gravar o arquivo em entregas/ antes de dizer "feito". Texto das resoluções está no repo privado; no público só o bilhetes.md prova o que foi ao Léo.
+## Minha ambição (25/12/2026)
+- Próximo degrau: Sênior (300 XP). Conquista: Auditor implacável. Item: Royal Salute 21. Regra: zero entrega sem arquivo.

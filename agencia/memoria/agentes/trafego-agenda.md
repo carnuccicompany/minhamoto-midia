@@ -198,3 +198,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Criadas: D-20261224-trafego-1 (Shelby, P1 25/12 12h, sim/não de 3 linhas) e -2 (Turing, P2 27/12 12h, portão da coorte de 3 dias). Só 2, de propósito.
 - Devo: aceite de D-20261223-professor-1 (entregue, dentro de 24 h). Me devem: Greco (D-20261221-master-13, venceu 23/12), Turing (D-20261223-trafego-1, D-20261221-trafego-3), Produto (D-20261218-produto-1, vence hoje).
 - Aposta: Portão de 26/12; pagantes novos da semana de 28/12 de 5% pra ≥ 10% do alvo (chute, sem histórico).
+
+## 2026-12-25 · Rodada de demandas
+- Entregue (aguarda aceite do Turing/Dados): D-20261224-dados-2. Nenhuma demanda nova criada.
+- Meta pessoal: toda mudança de campanha com 1 linha no mesmo dia; Léo/Ana Paula passarem o Histórico da conta de 08 a 24/12 pra fechar as linhas sem autor.
+- Aposta: a queda de 21/12 foi saldo ou limite (hipótese minha, sem prova; a leitura do Histórico/Faturamento decide).
+- Devo: nada vencido. Me devem: Léo (053, 064, token UTMify); Greco (master-13).

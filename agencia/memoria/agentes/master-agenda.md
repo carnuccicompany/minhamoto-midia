@@ -75,3 +75,8 @@
 - Acompanhar D-20261221-mercado-2 (Abecip oficial): se não confirmar o vale de janeiro, J1 e J3 caem.
 - Lembrar o QG: a cria-2 não vai mais na notificação (resolvida em 22/12); corrigir o quadro.
 - Janela: criativos de janeiro dos Corretores saem do ar até 31/01.
+
+## 25/12 · pendências (noite)
+- 26/12 até 12h: 2ª execução de avaliacoes.yml (modo listar) só pra confirmar acúmulo do banco-frases (D-20261224-dados-4, já entregue).
+- 27/12 20h: master-2 vence; se privado fechado, cobrar bloqueada com leitura em %.
+- 28/12 9h: linha do trader (UE/EEE/RU?) no recado do Davi; 12h conferir; anotar resposta em decisoes.md e no histórico da D-20261225-lojas-1.

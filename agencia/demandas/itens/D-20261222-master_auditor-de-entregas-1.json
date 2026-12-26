@@ -10,10 +10,13 @@
  "pronto_quando": "(1) COMO-TRABALHAR-PELO-CELULAR.md:35, decisoes.md:127 e cadastro/itens.json:141 corrigidos com o fato de 22/12 (as 3 tarefas presas ao notebook estão suspensas; a regra 'sem UTMify do dia a verba não sobe' vale desde 21/12). (2) Uma pergunta ao Léo no Bilhete/notificação de 22/12 com 3 sims ou nãos: print diário da UTMify às 9h; arquivar os velhos pelo app do celular ou pausar a troca; teto de verba por dia escrito antes de sair. Sem R$ nem dado de cliente.",
  "prioridade": "P1",
  "prazo": "2026-12-22T18:00:00-03:00",
- "status": "devolvida",
+ "status": "bloqueada",
  "criada_em": "2026-12-22T09:20:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261222-master_auditor-de-entregas-1.md",
+  "resumo": "Itens (1) e decisoes.md:127 conferidos e explicados; prova dos 3 pontos nas linhas de 21 e 22/12 do bilhetes.md (sem bilhete único de 3 sim/não); pergunta de 3 sim/não com recomendação pronta para o próximo Bilhete."
+ },
  "cobrancas": 3,
  "historico": [
   {
@@ -35,8 +38,15 @@
    "quando": "2026-12-25T16:22-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 3: prazo vencido há 70 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-25T17:00:00-03:00",
+   "quem": "master:auditor-de-entregas",
+   "o_que": "reentrega gravada em entregas/; prova dos 3 pontos nas linhas de 21 e 22/12 do bilhetes.md; decisoes.md:127 mantido e explicado; bloqueio lider: pergunta de 3 sim/não ao Léo"
   }
  ],
- "atualizada_em": "2026-12-25T16:22-03:00",
- "motivo_devolucao": "Falta entrega registrada (entrega=null) e prova de que os 3 sim/não chegaram ao Léo (resoluções 053, 057, 043 no Bilhete). Itens corrigidos conferem; decisoes.md:127 mantido é aceito se explicado na entrega."
+ "atualizada_em": "2026-12-25T17:00:00-03:00",
+ "motivo_devolucao": "Falta entrega registrada (entrega=null) e prova de que os 3 sim/não chegaram ao Léo (resoluções 053, 057, 043 no Bilhete). Itens corrigidos conferem; decisoes.md:127 mantido é aceito se explicado na entrega.",
+ "bloqueio": "lider",
+ "pergunta": "Léo: antes da viagem, 3 sim/não: (1) print diário da UTMify às 9h (sem ele a verba não sobe)? (2) arquivar os posts velhos pelo app do celular? (3) teto de verba por dia escrito antes de sair (043 e 053)? Recomendação: sim nos 3."
 }

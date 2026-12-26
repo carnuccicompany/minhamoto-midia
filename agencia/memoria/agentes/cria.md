@@ -359,3 +359,13 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - pets: fraco: a Marnevali passou acuadinha (era ok); a Fartuzzi encarou mais tempo.
 - movimento: sozinho no setor; humor fraco.
 - pra subir: Entregar no prazo e trocar a base do cartão B.
+
+## 2026-12-25 · D-20261225-professor-1 (064 pelo repositório)
+- fiz: inventário campo a campo dos 2 legados em `entregas/D-20261225-professor-1.md`. O repositório não guarda vídeo, legenda, cartão nem texto deles (só no PC do Léo e no Gerenciador): 7 de 8 campos por anúncio "sem dado". Indício, não prova, de "7 dias grátis" no cartão final: molde dos vencedores do Davi (DESIGN-MINHAMOTO.md:68). Reescrevi a pergunta da 064 pra cobrir os 8 campos (continua 1 sim/não, recomendo pausar se aparecer em qualquer um).
+- aprendi: (1) a peça "3 coisas que todo mundo fala" do LOTE2 (TikTok) não é o anúncio "3 coisas" da Meta; não usar como prova; (2) quando a prova só existe fora do repositório, entregar o roteiro de olhada vale mais que adivinhar.
+- não fiz: D-20261224-mkt-1 (3 roteiros J1 a J3 dos Corretores, P2 27/12 10h) por tempo; segue aberta.
+
+## Minha ambição (atualizada em 25/12/2026)
+- **Próximo degrau:** Diretor da Semana; prova = entrega da professor-1 no prazo e aceita, sem erro de status de peça.
+- **Conquista:** Criativo campeão (7 dias no custo-alvo, 10+ assinantes); o cartão B sem prazo é o caminho depois da 064.
+- **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.

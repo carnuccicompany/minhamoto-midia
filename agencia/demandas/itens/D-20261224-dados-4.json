@@ -11,17 +11,25 @@
  "pronto_quando": "Até 26/12 12h: 1 execução de avaliacoes.yml no modo listar disparada, e dados/avaliacoes/banco-frases.json no repositório com 23 ou mais registros e status sem ERRO. Se não houver quem dispare, escrever bloqueada com o motivo. Sem R$.",
  "prioridade": "P2",
  "prazo": "2026-12-26T12:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-24T21:30:00-03:00",
  "fio": "F-010",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261224-dados-4.md",
+  "resumo": "Workflow avaliacoes.yml (listar) disparado 25/12 21h43: sucesso; banco-frases.json criado no remoto com 23 registros, Play e App Store ok, sem ERRO. 2a execucao de 26/12 fica pra quem abrir a Mesa antes de 12h (so confirma que o banco acumula)."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-24T21:30:00-03:00",
    "quem": "dados",
    "o_que": "criou (Mesa de Demandas 24/12)"
+  },
+  {
+   "quando": "2026-12-25T21:50:00-03:00",
+   "quem": "master",
+   "o_que": "entregue (Shelby): 1 execucao disparada e conferida (23 registros, sem ERRO). Turing avisado por aqui: o banco nao existia no remoto antes (a coleta de 25/12 13h rodou antes do patch); disparar de novo em 26/12 so pra confirmar o acumulo."
   }
  ],
- "atualizada_em": "2026-12-24T21:30:00-03:00"
+ "atualizada_em": "2026-12-25T21:50:00-03:00"
 }

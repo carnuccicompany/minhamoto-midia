@@ -10,7 +10,7 @@
  "pronto_quando": "Tabela em agencia/demandas/entregas/ com 4 apps: plano marcado, existe teste e quantos dias, texto do botão, prints/páginas de loja com link e data. O que não abriu, escrito como 'não abriu'. Sem inventar preço.",
  "prioridade": "P3",
  "prazo": "2026-12-28T18:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-21T21:30:00-03:00",
  "fio": "F-010",
  "entrega": {
@@ -28,7 +28,12 @@
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "mercado:radar-de-concorrentes",
    "o_que": "entregou (tabela com 'não abriu' onde não abriu); cumpre também a D-20261221-produto-3"
+  },
+  {
+   "quando": "2026-12-25T09:00:00-03:00",
+   "quem": "produto",
+   "o_que": "aceitou: 4 apps na tabela (Drivvo, Fuelio, RideCheck, Motool), preços e testes com link de loja e data da cópia, 'não abriu' onde não abriu (Fuelio inteiro; plano marcado e botão em todos), sem preço inventado. Ressalva: Motool sem data de cópia. A pergunta da P-006 B segue sem resposta; não usar 'mercado abre no mensal' como argumento ao Davi."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2026-12-25T09:00:00-03:00"
 }

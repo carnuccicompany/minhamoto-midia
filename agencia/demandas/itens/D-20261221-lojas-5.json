@@ -11,7 +11,7 @@
  "pronto_quando": "Em demandas/entregas/D-20261221-lojas-5.md: a regra de marcação (palavras e como se checa por script em ultimas.json), o formato da linha pro Stark (loja, nota, data, versão, trecho curto sem nome) e o resultado das coletas de 22 e 23/12 (0 também vale, com a hora da coleta). Nada publicado.",
  "prioridade": "P2",
  "prazo": "2026-12-24T18:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-21T23:30:00-03:00",
  "fio": "F-010",
  "entrega": {
@@ -34,7 +34,12 @@
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "lojas:respostas-as-avaliacoes",
    "o_que": "entregou (7 h depois do prazo; motivo no arquivo). Nada publicado."
+  },
+  {
+   "quando": "2026-12-25T17:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "aceita: regra (cobr|assin|teste|dias|trial) e script sobre ultimas.json, formato da linha ao Stark e coletas 21-24/12 (22/12 16:16Z e 23/12 16:15Z = 0 marcadas) conferem com git show nos commits d89bc07/cb6c31d/dce4c3f/d513ba4 (9/9/8/8 avaliações, 0 marcadas). Atraso de ~7 h registrado e motivo dado. Pendência 25/12 e 26/12 vai na demanda nova lojas_respostas-as-avaliacoes-1."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2026-12-25T17:00:00-03:00"
 }

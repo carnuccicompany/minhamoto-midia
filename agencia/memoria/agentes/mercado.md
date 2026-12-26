@@ -215,3 +215,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - pets: ok: a Marnevali passou de olho, pelos pontos do Sun Tzu; a Fartuzzi encarou de novo.
 - movimento: último do setor pela 2ª semana: aviso. Aceite abaixo de 70% pela 2ª semana: em risco, 'lapidar ou cortar'. 1ª recomendação de punição. Sun Tzu 5 de 5.
 - pra subir: Conta certa na própria linha e entrega no prazo; aceite ≥ 70%.
+
+## 2026-12-25 · D-20261225-professor-4 (isenção de moto SP 2027)
+- fiz: entrega em entregas/D-20261225-professor-4.md; status bloqueada (lider) com pergunta sim/não. Sefaz-SP, ALESP e fazenda.sp.gov.br recusados pelo proxy (403); WebFetch sem resposta de permissão. Exame (secundária): isenção segue, exige cadastro e licenciamento regulares em 1º/01; venda sem transferência em 30 dias derruba. Só a pauta 1 original cita isenção; 2, 3 e 4 podem ser lidas como promessa.
+- aprendi: o gargalo de SP oficial é a rede da sessão (lista de domínios em claude.ai), não a página. Pedir a liberação direto resolve mais que repetir a tentativa.
+- pendente: frase oficial até 29/12 (pauta de 30/12); Léo/Davi liberam domínios ou colam a frase.

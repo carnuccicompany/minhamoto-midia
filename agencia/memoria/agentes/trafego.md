@@ -408,3 +408,14 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - pets: foda: a Marnevali soltou fogo pro alto e o Carnucci deitou do seu lado (era fraco na semana passada).
 - movimento: Diretor da Semana.
 - pra subir: Conferir as entregas que pede em 24 h.
+
+## 2026-12-25 noite · D-20261224-dados-2 (registro de religação/pausa/troca/recarga, 08 a 24/12)
+- fiz: entreguei agencia/demandas/entregas/D-20261224-dados-2.md (20 linhas, fonte e confiança; modo proposta, sem mexer em campanha). Só a pausa de 01/12 tem autor escrito; religações de 06, 15 e 20/12 e a queda de 21/12 sem autor/causa; recarga e limite sem registro algum. Fecha com o Histórico da conta + Faturamento (Léo/Ana Paula, só leitura) e a regra de 1 linha por mudança.
+- aprendi: alcance 28d é pista atrasada de gasto, nunca registro de ação; a 017 do Briefing cita "duas recargas abertas" sem data nem conta.
+- erro a evitar: não afirmar causa de 21/12 nem autor de religação sem registro.
+- pendente: Léo/Ana Paula abrirem o Histórico da conta (menus [confirmar]); 064, 053, token UTMify.
+
+## Minha ambição (atualizada em 25/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e manter aceite 100%.
+- **Conquista da semana:** "Previu o gargalo": o registro de mudança de campanha escrito antes de a próxima religação.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

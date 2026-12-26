@@ -10,16 +10,24 @@
   "pronto_quando": "Até 27/12 12h, arquivo em agencia/demandas/entregas/D-20261224-dados-2.md com 1 linha por mudança: data e hora, o que mudou (ligou, pausou, trocou, recarregou), código do anúncio, quem fez, fonte. Onde não souber: 'sem dado + quem libera'. Sem R$ nem número absoluto; só texto.",
   "prioridade": "P2",
   "prazo": "2026-12-27T12:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-24T19:50:00-03:00",
   "fio": "F-001",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261224-dados-2.md",
+    "resumo": "20 linhas de 01 a 24/12 com fonte e confiança; só 1 mudança tem autor escrito (pausa de 01/12). Religações de 06, 15 e 20/12 e a queda de 21/12 seguem sem autor e sem causa; recarga/limite sem registro algum. Fecha com 1 leitura do Histórico da conta e Faturamento (Léo/Ana Paula) e regra de 1 linha por mudança."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-24T19:50:00-03:00",
       "quem": "dados",
       "o_que": "criou (Conselho r1 24/12)"
+    },
+    {
+      "quando": "2026-12-25T21:45:00-03:00",
+      "quem": "trafego",
+      "o_que": "entregou (modo proposta; sem mexer em campanha)"
     }
   ]
 }

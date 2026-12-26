@@ -321,3 +321,13 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - parecer (Thomas Shelby): Cabe ao Léo e ao Davi. Recomenda: cabe ao Léo e ao Davi.
 - movimento: sem movimento; o Diretor-Geral é avaliado pelo Léo e pelo Davi.
 - pra subir: Conferir as entregas da equipe em menos de 24 h e fechar a auditor-1.
+
+## 2026-12-25 21:50 · Rodada noturna do Shelby
+- fiz: D-20261224-dados-4 entregue (disparei avaliacoes.yml em modo listar; banco-frases.json criado no remoto com 23 registros, sem ERRO; antes dele o arquivo nem existia porque a coleta de 13h rodou antes do patch). D-20261225-lojas-1 em andamento (linha do trader pronta pro recado do Davi de 28/12, entregas/D-20261225-lojas-1.md). D-20261221-master-2: conferi, item 2 segue sem dado, lembrete no histórico.
+- aprendi: patch aplicado no clone local só vale quando está no remoto; conferir `gh api .../contents/` antes de dizer que "o banco existe". Workflow só roda o que está commitado.
+- pendente: 26/12 12h segunda execução da avaliações (quem abrir a Mesa); 28/12 9h linha do trader no recado, 12h conferir; 27/12 20h cobrar o fechamento da master-2.
+
+## Minha ambição (atualizada em 25/12/2026, sexta à noite)
+- **Próximo degrau:** Diretor-Geral não sobe; manter a cadeira rumo a Conselheiro.
+- **Conquista da semana:** zero cobrança aberta no meu nome; conferir as entregas em menos de 24 h (a Folha apontou 59 a 69 h).
+- **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.

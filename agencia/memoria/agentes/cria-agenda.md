@@ -157,3 +157,8 @@
 - Criadas: D-20261224-cria-1 (Escobar, texto dos 2 legados, P1 25/12 12h), D-20261224-cria-2 (Shelby, sim/não do cartão A, P2 27/12, bloqueada pro líder).
 - Devo: o re-render do B (liberado 22/12, ainda não feito: mm.py:392-397 segue com "7 dias grátis"). Cobrar: D-20261221-cria-3 e D-20261214-cria-1 (Turing).
 - Aguardando: Léo (cartão A, legados, Quiz 02/03; viaja), Turing, Mercado (cria-2), Dados (cria-1).
+
+## 2026-12-25
+- Entreguei D-20261225-professor-1 (064 pelo repositório, 7 de 8 campos sem dado, indício no cartão final). Aguardando: Léo na 064 (pacote de 25/12).
+- Próximo: D-20261224-mkt-1 (roteiros J1 a J3, P2 27/12 10h); re-render do cartão B (mm.py:392-397 ainda com "7 dias grátis"; nada sobe sem OK do Léo).
+- Sugestão pro Shelby: trocar o texto da 064 no pacote pela versão de 8 campos da entrega.

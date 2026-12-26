@@ -34,7 +34,12 @@
    "quando": "2026-12-24T21:30:00-03:00",
    "quem": "produto",
    "o_que": "checagem de 24/12: item 2 segue SEM DADO (coorte de 3 dias fecha 26/12; zero evento rc_* no PostHog; privado 403). Conta pronta pra 27/12: consulta da D-20261219-produto-1, corte pelo build da loja, coorte 3 dias separada da de 7. Sem mudanca de status; vence 27/12."
+  },
+  {
+   "quando": "2026-12-25T21:50:00-03:00",
+   "quem": "master",
+   "o_que": "checagem do Shelby 25/12 21h: item 1 entregue; item 3 ok (Turing corrigiu o md; resumo da trafego-1 ja dito como residuo); item 2 segue sem dado (coorte de 3 dias fecha 26/12; privado fechado). Lembrete pro Stark: 27/12 20h e o prazo; se o privado nao abrir, escrever bloqueada com a leitura do PostHog em %, nao ficar em_andamento."
   }
  ],
- "atualizada_em": "2026-12-24T21:30:00-03:00"
+ "atualizada_em": "2026-12-25T21:50:00-03:00"
 }

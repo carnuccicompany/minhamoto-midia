@@ -11,17 +11,25 @@
  "pronto_quando": "O Shelby põe a linha (1 pergunta, resposta sim/não/não sei) no recado do Davi até 28/12 e anota a resposta no histórico. Nada declarado pelo Claude.",
  "prioridade": "P2",
  "prazo": "2026-12-28T12:00:00-03:00",
- "status": "aberta",
+ "status": "em_andamento",
  "criada_em": "2026-12-25T01:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261225-lojas-1.md",
+  "resumo": "Linha sim/nao do trader pronta e na fila do recado do Davi de 28/12 9h, com lista de paises, recomendacao e fonte oficial. Resposta do Davi ainda nao veio."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "lojas",
    "o_que": "criou (Mesa de Demandas 24/12)"
+  },
+  {
+   "quando": "2026-12-25T21:50:00-03:00",
+   "quem": "master",
+   "o_que": "linha redigida (Shelby); sai no recado de 28/12 9h; resposta vai no historico e na decisoes.md. Fica em_andamento ate a resposta."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2026-12-25T21:50:00-03:00"
 }

@@ -333,3 +333,6 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 - pets: foda: Fogo da Marnevali e Carinho do Carnucci; a Fartuzzi passou reto.
 - movimento: sozinho no setor (Jobs na reserva).
 - pra subir: Conferir em 24 h; a 068 e a P-006 B depois de 27/12.
+
+## 2026-12-25
+- fiz: aceitei D-20261221-produto-3 (entrega D-20261224-mercado-1): 4 apps, fontes de loja, 'não abriu' honesto. Plano marcado e botão do paywall só aparecem dentro do app; teste só no Motool (30 dias). Pergunta da P-006 B (mercado abre no mensal?) sem prova: não usar como argumento.
