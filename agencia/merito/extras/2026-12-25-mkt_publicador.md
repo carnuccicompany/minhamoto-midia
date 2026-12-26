@@ -6,3 +6,7 @@
 - tipo: risco
 - o quê: o workflow publicar.yml está desativado manualmente desde 11/12 e o disparo das 15h02 falhou (HTTP 422); sem ele nenhum post sai no Instagram/Facebook.
 - prova: gh api repos/carnuccicompany/minhamoto-midia/actions/workflows/publicar.yml → state "disabled_manually", updated_at 2026-12-11T15:38:53-03:00; último run em 2026-12-11T18:03:52Z
+## mkt:publicador · 2026-12-25 21:02
+- tipo: risco
+- o quê: o workflow publicar.yml está desativado manualmente desde 11/12 e nenhum post do Instagram/Facebook sai pelo publicador há ~14 dias; o disparo das 21h02 foi recusado (HTTP 422).
+- prova: `gh api repos/carnuccicompany/minhamoto-midia/actions/workflows/publicar.yml` retorna state=disabled_manually, updated_at 2026-12-11T15:38:53-03:00; última execução registrada em 2026-12-11T18:03:52Z.
