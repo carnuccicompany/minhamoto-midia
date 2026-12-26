@@ -1,0 +1,445 @@
+{
+ "_regra": "só de acréscimo: nunca apagar registro, nunca trocar texto por versão mais curta terminada em reticências",
+ "itens": {
+  "google_play:c28f1858-a4fd-44ed-85c4-b73acf4c74dd": {
+   "loja": "google_play",
+   "id": "c28f1858-a4fd-44ed-85c4-b73acf4c74dd",
+   "id_antigo": [
+    "c28f1858"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "App sensacional! Muito funcional e útil! E os desenvolvedores são super atenciosos, dando sempre o suporte necessário. Vale muito à pena! Super recomendo!",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 5,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:8fdb9c98-de81-44a2-9978-bf60e1e3fc0d": {
+   "loja": "google_play",
+   "id": "8fdb9c98-de81-44a2-9978-bf60e1e3fc0d",
+   "id_antigo": [
+    "8fdb9c98"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Muito bom o app, estou acompanhando o desenvolvimento, tende a ser um dos melhores app para controle gastos e consumos da moto",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 5,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:1e827411-c5a7-4973-8fbd-4646b8207677": {
+   "loja": "google_play",
+   "id": "1e827411-c5a7-4973-8fbd-4646b8207677",
+   "id_antigo": [
+    "1e827411"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "estou usando des do modo de test, paguei por ele e valeu mto apena, mto bom, o modo beta estava funcionando mto bem",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 5,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:a99845f6-0581-4990-b19d-3a2d9b127bd7": {
+   "loja": "google_play",
+   "id": "a99845f6-0581-4990-b19d-3a2d9b127bd7",
+   "id_antigo": [
+    "a99845f6"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "não abre",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 1,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:7a7fae0c-c50a-4e95-900f-d7d586396218": {
+   "loja": "google_play",
+   "id": "7a7fae0c-c50a-4e95-900f-d7d586396218",
+   "id_antigo": [
+    "7a7fae0c"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "eu baixei mas n funciona!",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 1,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "app_store:00000196-3b7b-1103-7127-8c2e00000000": {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-7127-8c2e00000000",
+   "id_antigo": [
+    "7127-8c2e"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Sou mulher tenho moto, mas não entendo muito, esse app tá me facilitando demais.",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 4,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "app_store:00000196-3b7b-1103-70cb-781d00000000": {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-70cb-781d00000000",
+   "id_antigo": [
+    "70cb-781d"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Gostei bastante e já indiquei pros amigos. Tipo de app que vale cada centavo.",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 5,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "app_store:00000196-3b7b-1103-70a7-7e6300000000": {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-70a7-7e6300000000",
+   "id_antigo": [
+    "70a7-7e63"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Rápido, fácil e prático. Parabéns a equipe",
+   "texto_origem": "api",
+   "nota": 5,
+   "nota_na_resposta": 5,
+   "data": "2026-11-10T13:09:16-08:00",
+   "data_utc": "2026-11-10T21:09:16Z",
+   "ultima_vista_em": "2026-12-26T00:44:36.551364Z",
+   "versao_app": null,
+   "titulo": "Muito bom",
+   "pais": "BRA",
+   "respondida": true
+  },
+  "app_store:00000196-3b7b-1103-7094-64a700000000": {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-7094-64a700000000",
+   "id_antigo": [
+    "7094-64a7"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "O mais confiavel, finalmente algum app que eu consigo ver tudo que eu preciso! ❤️🏍️",
+   "texto_origem": "api",
+   "nota": 5,
+   "nota_na_resposta": 5,
+   "data": "2026-11-10T06:27:57-08:00",
+   "data_utc": "2026-11-10T14:27:57Z",
+   "ultima_vista_em": "2026-12-26T00:44:36.551364Z",
+   "versao_app": null,
+   "titulo": "Melhor app pra quem ama motos!",
+   "pais": "BRA",
+   "respondida": true
+  },
+  "app_store:00000196-3b7b-1103-7075-067800000000": {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-7075-067800000000",
+   "id_antigo": [
+    "7075-0678"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Meu marido adorou !",
+   "texto_origem": "api",
+   "nota": 5,
+   "nota_na_resposta": 5,
+   "data": "2026-11-09T16:48:28-08:00",
+   "data_utc": "2026-11-10T00:48:28Z",
+   "ultima_vista_em": "2026-12-26T00:44:36.551364Z",
+   "versao_app": null,
+   "titulo": "Aplicativo fora da curva",
+   "pais": "BRA",
+   "respondida": true
+  },
+  "app_store:00000196-3b7b-1103-7074-be2a00000000": {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-7074-be2a00000000",
+   "id_antigo": [
+    "7074-be2a"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Aplicativo totalmente custo benefício, pro que entrega ta barato, top demais, recomendo",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 5,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:ec124592-a2a3-4200-a44c-49852d1ef791": {
+   "loja": "google_play",
+   "id": "ec124592-a2a3-4200-a44c-49852d1ef791",
+   "id_antigo": [
+    "ec124592"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "app não funciona, baixei, consegui logar e da falha ao sincronizar.",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 1,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:9cf8bcc9-6483-466e-a3ac-1d0e7ab1f5b0": {
+   "loja": "google_play",
+   "id": "9cf8bcc9-6483-466e-a3ac-1d0e7ab1f5b0",
+   "id_antigo": [
+    "9cf8bcc9"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Não conecta após o login",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 1,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:f99c85f9-f057-498e-8ff5-b65f55ccf99c": {
+   "loja": "google_play",
+   "id": "f99c85f9-f057-498e-8ff5-b65f55ccf99c",
+   "id_antigo": [
+    "f99c85f9"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "O app é bem bacana, tem muitas funcionalidades legais e te dá uma noção legal de quando trocar e fazer ajustes nos componentes da moto. eu acho que você deveria ter pelo menos uma opção de comprar o APP em vez de apenas fazer uma assinatura. mas em geral é um app bom e prático",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 5,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:0a2d444d-0637-4c11-a0df-6f4e572d429e": {
+   "loja": "google_play",
+   "id": "0a2d444d-0637-4c11-a0df-6f4e572d429e",
+   "id_antigo": [
+    "0a2d444d"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Não esta acessando após o cadastro. Lamento informar, o app após o cadastro simplesmente não consegue acessar.",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 1,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "app_store:00000196-3b7b-1103-74fd-7fc000000000": {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-74fd-7fc000000000",
+   "id_antigo": [
+    "74fd-7fc0"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Mais está travando quando vou mudar as manutenção fica carregando infinitamente",
+   "texto_origem": "api",
+   "nota": 3,
+   "nota_na_resposta": 3,
+   "data": "2026-11-28T18:31:46-08:00",
+   "data_utc": "2026-11-29T02:31:46Z",
+   "ultima_vista_em": "2026-12-26T00:44:36.551364Z",
+   "versao_app": null,
+   "titulo": "Aplicativo excelente",
+   "pais": "BRA",
+   "respondida": true
+  },
+  "google_play:e22f3332-df36-4bd0-bb8f-97559be11061": {
+   "loja": "google_play",
+   "id": "e22f3332-df36-4bd0-bb8f-97559be11061",
+   "id_antigo": [
+    "e22f3332"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "App com interface moderna e de fácil uso! Tive um probleminha, enviei email e resolveram no mesmo dia. Realizei a assinatura do plano e a partir disso vou poder organizar melhor os cuidados com minha motooo. Desde ja obg pelo app e pelo atendimento.",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 5,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:c27bc698-25a4-4295-adf8-0d1625d60f73": {
+   "loja": "google_play",
+   "id": "c27bc698-25a4-4295-adf8-0d1625d60f73",
+   "id_antigo": [
+    "c27bc698"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Porque tudo tem que ter assinatura hoje em dia? na minha vez de ser adulto tem essa safadeza, colocar uns anúncios e quem não quiser ver assina. oxi",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 1,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "app_store:00000196-3b7b-1103-7784-313e00000000": {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-7784-313e00000000",
+   "id_antigo": [
+    "7784-313e"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [
+    {
+     "texto": "O app trava e fica somente como se estivesse carregando... Também é necessário atualizar as trocas de óleo e demais manutenções para que fique de acordo com o manual do fabricante. Minha moto é uma nc750x",
+     "origem": "respostas.json:avaliacao",
+     "ate": "2026-12-26T00:44:36.551364Z"
+    }
+   ],
+   "texto": "O app trava e fica somente como se estivesse carregando, vc precisa reiniciar constantemente o app e mesmo assim fica muito difícil de utilizar.\nTambém é necessário atualizar as trocas de óleo e demais manutenções para que fique de acordo com o manual do fabricante. Minha moto é uma nc750x",
+   "texto_origem": "api",
+   "nota": 3,
+   "nota_na_resposta": 3,
+   "data": "2026-12-08T21:55:13-08:00",
+   "data_utc": "2026-12-09T05:55:13Z",
+   "ultima_vista_em": "2026-12-26T00:44:36.551364Z",
+   "versao_app": null,
+   "titulo": "O app trava",
+   "pais": "BRA",
+   "respondida": false
+  },
+  "google_play:7b68d472-a0bc-44bd-88a3-7cac4b854886": {
+   "loja": "google_play",
+   "id": "7b68d472-a0bc-44bd-88a3-7cac4b854886",
+   "id_antigo": [
+    "7b68d472"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Total o desprezo pelos compradores e usuários!!!! Comprei a versão web e vitalícia anunciada no Instagram. Agora não consigo acessar pela web e o app me cobra. Suporte não responde. Furada.",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 1,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:a2c08f55-941d-43f4-b32d-a15f1d714bdb": {
+   "loja": "google_play",
+   "id": "a2c08f55-941d-43f4-b32d-a15f1d714bdb",
+   "id_antigo": [
+    "a2c08f55"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "O APP é muito bom. Acompanho desde o desenvolvimento e tem ajudado muito com o controle dos dados da moto. Há uma excelente interação e comunicação com o desenvolvedor e outros usuários, o que vai tornando o app cada vez mais útil e funcional para os diversos tipos de motos. Recomendo para os apaixonados pelas duas rodas.",
+   "texto_origem": "respostas.json:avaliacao",
+   "nota": null,
+   "nota_na_resposta": 5,
+   "data": null,
+   "data_utc": null,
+   "semente": true,
+   "ultima_vista_em": null
+  },
+  "google_play:adc1303f-a64e-4142-82b5-a8c9ba679ee0": {
+   "loja": "google_play",
+   "id": "adc1303f-a64e-4142-82b5-a8c9ba679ee0",
+   "id_antigo": [
+    "adc1303f"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "a ideia e ótima porém o valor considero muito caro para algo que esta em desenvolvimento",
+   "texto_origem": "api",
+   "nota": 3,
+   "nota_na_resposta": 3,
+   "data": "2026-12-20T19:37:16Z",
+   "data_utc": "2026-12-20T19:37:16Z",
+   "ultima_vista_em": "2026-12-26T00:44:36.551364Z",
+   "versao_app": null,
+   "titulo": null,
+   "pais": null,
+   "respondida": false
+  },
+  "app_store:00000196-3b7b-1103-726a-cc7300000000": {
+   "loja": "app_store",
+   "id": "00000196-3b7b-1103-726a-cc7300000000",
+   "id_antigo": [
+    "726a-cc73"
+   ],
+   "primeira_vista_em": "2026-12-26T00:44:36.551364Z",
+   "notas_anteriores": [],
+   "textos_anteriores": [],
+   "texto": "Sou mulher tenho moto, mas não entendo muito, esse app tá me facilitando demais.",
+   "texto_origem": "api",
+   "nota": 5,
+   "data": "2026-11-18T03:51:52-08:00",
+   "data_utc": "2026-11-18T11:51:52Z",
+   "versao_app": null,
+   "titulo": "Recomendo",
+   "pais": "BRA",
+   "respondida": true,
+   "ultima_vista_em": "2026-12-26T00:44:36.551364Z"
+  }
+ }
+}
