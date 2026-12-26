@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-25T08:39:00-03:00",
+ "rodada": "2026-12-25T21:39:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "todas as MM SUCCEEDED (Vigia PENDING = esta rodada). Exceção: \"MM: Reunião do Conselho\" (fired 24/12 19h23) segue bloqueada esperando permissão do dono na sessão; NÃO re-disparada (faria em dobro). Nada re-disparado por falha.",
+  "resumo": "todas as MM SUCCEEDED (Vigia PENDING = esta rodada). Conselho de 24/12 terminou 25/12 19h23 (SUCCEEDED). Nada re-disparado por falha.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,14 +17,13 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: só P1 aberta é master-2 (em andamento, prazo 27/12), 0 atrasadas 2d+",
+  "Mesa de Demandas DISPARADA 1x (21h40): P1 D-20261222-master_auditor-de-entregas-1 devolvida e atrasada 3d (prazo 22/12) + P1 D-20261225-professor-1 aberta (prazo 26/12); Mesa não rodou hoje",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada pelo Léo em 11/12; já avisado)",
   "trocar.yml: duplicatas no Instagram antigo (U021, DV15), correção espera OK do Léo (PENDENCIAS; não urgente)",
   "3 tarefas do Chrome do Léo suspensas por device_absent (já no Bilhete; sem notificação extra)",
-  "Conselho de 24/12 parado aguardando permissão na sessão (não é falha de tarefa; Léo pode responder na sessão)",
   "Google Play (047): prazo de 24/12 passou sem confirmação nos arquivos; já avisado em 24/12, sem novo aviso; segue na PENDENCIAS/Briefing"
  ],
  "insights_diario": {
@@ -33,22 +32,26 @@
   "ultimo_arquivo": "dados/insights-2026-12-25.json",
   "coletado_em_brt": "2026-12-25T06:32-03:00",
   "erros": [],
-  "linha": "insights-2026-12-25.json presente · coletado 06h32 BRT · sem erro"
+  "linha": "insights-2026-12-25.json presente · sem erro"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [
+   "D-20261222-master_auditor-de-entregas-1 (devolvida, atrasada 3d)",
+   "D-20261225-professor-1 (aberta, prazo 26/12)",
    "D-20261221-master-2 (em_andamento, prazo 27/12)"
   ],
-  "atrasadas_2d+": [],
+  "atrasadas_2d+": [
+   "D-20261222-master_auditor-de-entregas-1"
+  ],
   "quadro": {
-   "abertas": 18,
-   "atrasadas": 0,
-   "entregues": 20,
-   "aceitas": 224,
-   "bloqueadas_lider": 54
+   "abertas": 21,
+   "atrasadas": 1,
+   "entregues": 9,
+   "aceitas": 258,
+   "bloqueadas_lider": 58
   },
-  "mesa": "rodou 23/12 10h40; hoje não disparada (sem P1 atrasada nem demanda 2d+)"
+  "mesa": "rodou 23/12 10h40; disparada 25/12 21h40 pela Vigia"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
