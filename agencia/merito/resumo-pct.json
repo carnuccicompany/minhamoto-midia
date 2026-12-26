@@ -1,14 +1,14 @@
 {
  "_leia": "Ponte de % (resolução 048, liberada pela decisão do Léo de 15/12 16h40 depois do teste falho de 17/12). Gravado pelo Arquivista a partir do carnucci-dados (privado). Só % e faixa de amostra (<30, 30 a 99, 100+); nunca R$ nem número absoluto. % sem data e hora não vale (Shelby, 17/12).",
- "gravado_em": "2026-12-24T23:05-03:00",
+ "gravado_em": "2026-12-25T23:10-03:00",
  "minhamoto": {
   "meta_semana": {
    "semana": "2026-12-21 a 2026-12-27",
-   "pct_do_alvo_assinantes_pagos_novos": 12.0,
-   "leitura": "2026-12-24T22:29-03:00",
+   "pct_do_alvo_assinantes_pagos_novos": 15.0,
+   "leitura": "2026-12-25T22:21-03:00",
    "fonte": "carnucci-dados/resumo/meta_pct.json",
    "amostra": "<30",
-   "obs": "4º dia da semana (era 5,0% em 23/12 22h36 e 2,0% em 22/12); já dentro da hipótese do plano de 21/12 (10 a 15%); a leva de testes de 20 a 22/12 cobra de 23 a 27/12, com o maior dia previsto em 25/12 (revenuecat_testes 24/12 22h29)",
+   "obs": "5º dia da semana (12,0% em 24/12 22h29, 5,0% em 23/12, 2,0% em 22/12); no topo da hipótese do plano de 21/12 (10 a 15%). Cobranças previstas pelo robô revenuecat_testes (25/12 22h21): poucas em 25/12, a maior parte de 26 a 28/12 (maior dia previsto 28/12); a entrada de teste real de 3 dias cresceu dia a dia de 23 a 25/12.",
    "semana_anterior": "2026-12-14 a 2026-12-20",
    "semana_anterior_pct": 13.0,
    "semana_anterior_obs": "fechou em 13% (leitura de 21/12 06h05, metas.json e plano da semana); a leitura de 20/12 21h30 dava 12,0%: é a hora, não erro. A de 07/12 fechou em 11,0%."
@@ -58,11 +58,11 @@
    }
   },
   "anuncio": {
-   "gasto_por_dia": "gastou todo dia de 15 a 20/12; 21/12 quase parado (causa não provada); 22 e 23/12 normais",
-   "custo_por_clique_na_loja_piii_vs_3_coisas_7_dias_pct": -24,
-   "periodo": "17 a 23/12",
-   "leitura": "2026-12-24T22:29-03:00",
-   "fonte": "carnucci-dados/desempenho/semanal.md e diario/2026-12-23.md",
+   "gasto_por_dia": "gastou todo dia de 15 a 20/12; 21/12 quase parado (causa não provada); 22 e 23/12 normais; 24/12 ~1/3 acima de 22 e 23/12, com um 3º anúncio legado (Bento x Mauricio lojas) gastando pouco, sem registro de quem ligou",
+   "custo_por_clique_na_loja_piii_vs_3_coisas_7_dias_pct": -34,
+   "periodo": "18 a 24/12",
+   "leitura": "2026-12-25T22:21-03:00",
+   "fonte": "carnucci-dados/desempenho/semanal.md e diario/2026-12-24.md",
    "amostra": "100+"
   },
   "cortes_teste_por_plataforma_e_dia": {
@@ -119,6 +119,14 @@
    "abriu_3_dias_gratis_android_pct": 67.7,
    "abriu_3_dias_gratis_ios_pct": 58.5,
    "obs": "ensaio; o dinheiro sai só do teste"
+  },
+  "mrr_meta_fim_de_ano": {
+   "pct_da_meta": 89,
+   "leitura": "2026-12-25T22:21-03:00",
+   "fonte": "carnucci-dados/dados/revenuecat_testes/ultimo.json (campo mrr) e NOTAS.md 25/12",
+   "obs": "meta do Léo de 25/12 (valor só no privado); mensal recorrente pesa ~94% do MRR, anual entra como 1/12 por mês; só com a renovação ligada o MRR cai pra ~66% da meta",
+   "retencao_turma_nov_2o_mes_pct": 67,
+   "retencao_amostra": "<30"
   }
  },
  "corretores": {
@@ -152,11 +160,11 @@
   },
   "vencedores_7_dias_meta": [
    "LC7",
-   "AP-4",
-   "AP-1 (os dois)"
+   "AP-1 (os dois)",
+   "AP-4"
   ],
   "abaixo_da_media": [
-   "C07",
+   "C07 (7 dias)",
    "LC8 (7 dias)",
    "AP-4 (14 dias)",
    "C03",
@@ -164,8 +172,7 @@
   ],
   "sem_resultado": [
    "C-10",
-   "K-13",
-   "C04 (14 dias)"
+   "K-13"
   ],
   "acumulado_08_a_18_12": {
    "custo_por_venda_pct_do_teto": 57,
@@ -186,7 +193,7 @@
    "fonte": "UTMify (leitura 20/12 09h52)",
    "obs": "a Meta registrou ~60% das vendas da UTMify nesse dia"
   },
-  "obs_utmify": "última leitura da UTMify: 20/12 09h52. UTMify deslogada no Chrome (placares de 23/12); sem placar de 24/12 (Vigia 24/12 21h39: tarefas do Chrome do Léo suspensas de novo). custo_por_venda e lucro da UTMify acima estão desatualizados",
+  "obs_utmify": "última leitura da UTMify: 20/12 09h52 (deslogada no Chrome Browser 1; placar de 24/12 saiu pela Meta em 25/12 ~08h20). custo_por_venda e lucro da UTMify acima estão desatualizados",
   "dia_20_12_meta_pixel": {
    "custo_por_compra_vs_media_7_dias_pct": -42,
    "com_gasto": [
@@ -206,7 +213,7 @@
    "amostra": "30 a 99",
    "fonte": "plano da semana 21/12 e carnucci-dados/desempenho/semanal.md (coleta 21/12 21h24)"
   },
-  "periodo_7_dias_meta": "17 a 23/12 (coleta 24/12 22h29); em 14 dias, VENCEDOR C07, LC8, LC7 e os dois AP-1",
+  "periodo_7_dias_meta": "18 a 24/12 (coleta 25/12 22h21); em 14 dias, VENCEDOR C07, LC8, LC7 e os dois AP-1",
   "dia_21_12_meta_pixel": {
    "gasto_vs_20_12_pct": -83,
    "compras": "nenhuma",
@@ -266,7 +273,6 @@
   "dia_23_12_meta_pixel": {
    "custo_por_compra_pct_do_teto": 30,
    "lucro_estimado_pct_da_meta": 32,
-   "gasto_vs_22_12_pct": 0,
    "com_gasto": [
     "AP-1",
     "LC7",
@@ -276,8 +282,8 @@
    ],
    "todos_venderam": true,
    "amostra": "<30",
-   "fonte": "carnucci-dados/desempenho/diario/2026-12-23.md (coleta 24/12 22h29)",
-   "obs": "estimativa pela Meta, não UTMify; lucro pela mesma regra do placar do NOTAS; empata com 20/12"
+   "fonte": "carnucci-dados/desempenho/NOTAS.md 25/12 08h24",
+   "obs": "estimativa pela Meta; empatado com 20/12 como melhor dia desde 08/12"
   },
   "meta_pixel_17_a_23_12": {
    "custo_por_compra_pct_do_teto": 36,
@@ -293,6 +299,37 @@
    "amostra": "100+",
    "obs": "UTMify em 08/12 + Meta de 09 a 23/12; acumulado do NOTAS 23/12 somado ao diário de 23/12 pelo Arquivista",
    "leitura": "2026-12-24T22:29-03:00"
+  },
+  "dia_24_12_meta_pixel": {
+   "custo_por_compra_pct_do_teto": 66,
+   "lucro_estimado_pct_da_meta": 8,
+   "com_gasto": [
+    "C07",
+    "LC7",
+    "AP-1",
+    "AP-4",
+    "LC8"
+   ],
+   "sem_venda": [
+    "AP-4",
+    "LC8"
+   ],
+   "amostra": "<30",
+   "fonte": "carnucci-dados/desempenho/diario/2026-12-24.md (coleta 25/12 22h21) e NOTAS.md 25/12",
+   "obs": "estimativa pela Meta, não UTMify; nenhum conjunto passou do corte sem venda"
+  },
+  "meta_pixel_18_a_24_12": {
+   "custo_por_compra_pct_do_teto": 40,
+   "gasto_vs_17_a_23_pct": 10,
+   "compras_vs_17_a_23_pct": 0,
+   "lucro_estimado_por_dia_pct_da_meta": 16,
+   "amostra": "30 a 99",
+   "fonte": "carnucci-dados/desempenho/semanal.md (coleta 25/12 22h21)"
+  },
+  "acumulado_08_a_24_12": {
+   "lucro_por_dia_pct_da_meta": 12,
+   "amostra": "100+",
+   "fonte": "carnucci-dados/desempenho/NOTAS.md 25/12 (08 UTMify + 09 a 24 Meta)"
   }
  }
 }
