@@ -422,3 +422,9 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - parecer (Jeff Bezos): Semana limpa, sem erro e com aceite de 100%. É a condição da 062 cumprida, e eu reconheço. Recomenda: manter.
 - movimento: 1º de Lojas pela 5ª semana; 5 de 5 na tomada de cadeira; cumpriu a condição da 062 (aceite 100%). Broche Bronze.
 - pra subir: Entregar a lojas-2 de 31/12 no prazo; 55 XP pra Sênior.
+
+## 2026-12-26 13:30
+- fiz: coleta 26/12 16:20Z (Play 1, App Store 6). Nenhuma avaliação nova sem resposta na loja: as não respondidas (Play adc1303f 3★ preço; App Store 3★ "trava carregando", id ...7784) já têm rascunho e já foram avisadas. Nada escrito nem publicado. Sem extra novo.
+- aprendi: coleta levou ~4 min; um loop de espera dentro de um único comando estourou os 2 min do Bash, então usar sleeps curtos separados. HEAD solto de novo (`git checkout main`).
+- recebi: —
+- pendente: OK do Léo nos rascunhos já avisados (não reavisar). Segunda 28/12 reescrevo "Minha ambição".
