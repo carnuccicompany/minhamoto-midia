@@ -1,10 +1,21 @@
 {
- "coletado_em": "2026-12-26T16:20:03.191707Z",
+ "coletado_em": "2026-12-27T16:17:35.239813Z",
  "status": {
-  "google_play": "ok (1 avaliações)",
+  "google_play": "ok (2 avaliações)",
   "app_store": "ok (6 avaliações)"
  },
  "avaliacoes": [
+  {
+   "loja": "google_play",
+   "id": "d891710e-4454-454d-ad12-c25fd9b07cd5",
+   "nota": 1,
+   "texto": "sagrado",
+   "data": "2026-12-26T20:29:20Z",
+   "versao_app": "1.0.9",
+   "aparelho": "m55xq (Galaxy F55 5G)",
+   "respondida": false,
+   "resposta_atual": null
+  },
   {
    "loja": "google_play",
    "id": "adc1303f-a64e-4142-82b5-a8c9ba679ee0",
