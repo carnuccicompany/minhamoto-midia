@@ -11,7 +11,7 @@
  "pronto_quando": "2 prints datados (Drivvo e RideCheck) ou 'não abriu' com o motivo, em demandas/entregas/. Precisa de aparelho: se o Stark não tiver, bloqueia com pergunta sim/não ao Léo/Davi.",
  "prioridade": "P3",
  "prazo": "2027-01-02T18:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-25T01:00:00-03:00",
  "fio": null,
  "entrega": null,
@@ -21,7 +21,14 @@
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "mercado:radar-de-concorrentes",
    "o_que": "criou (Mesa de Demandas 24/12)"
+  },
+  {
+   "quando": "2026-12-27T14:05:00-03:00",
+   "quem": "produto",
+   "o_que": "bloqueada pelo lider (Stark): sem aparelho; pergunta sim/nao ao Leo."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2026-12-27T14:05:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Você (Léo) consegue mandar 2 prints datados do 1º paywall do Drivvo e do RideCheck (plano marcado e botão), sem comprar nada, até 02/01? Recomendo SIM: é a única prova de prática de mercado pra P-006 B; sem aparelho eu não abro."
 }

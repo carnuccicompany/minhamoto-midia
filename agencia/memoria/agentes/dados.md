@@ -411,3 +411,13 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 ## 2026-12-25 noite · Conferência D-20261221-dados-3
 - fiz: devolvi a dados-3: banco-frases.json não existe; a coleta de 25/12 (4167b1b, 13:16 -03) rodou antes do patch (bba9778, 16:22 -03). Reconferir após a coleta de ~26/12 13:16 -03: 23+ registros, status sem ERRO.
 - aprendi: antes de aceitar "conferir na 1ª coleta", comparar a hora do commit da coleta com a do commit do patch.
+
+## 2026-12-27 · Rodada de demandas
+- fiz: reentreguei D-20261221-dados-3 (banco-frases.json com 23 registros na coleta 0aa3d1c, 26/12 13:20 -03, sem erro; aceito pela prova, acréscimo real ainda por provar). Entreguei D-20261221-trafego-3 (placar 27/12 = SEM DADO, UTMify sem leitura 20 a 26/12; tabela da master-1 preenchida assim), D-20261225-professor-5 (veredito sem dado, SAM com base ~730 mil) e D-20261225-mercado-1 (PostHog: ~31% reconstruído como pessoas confirmou ÷ iniciou, Android 06 a 17/12 = 33,1%; 18 a 24/12 = 27,2%; no anúncio 36,7% contra 25,0%).
+- aprendi: o PostHog consulta (execute-sql, propriedades via properties.x) responde definição de medida sem o privado; build é id (mx...), não versão. Antes de reentregar demanda devolvida, abrir o arquivo e o git log do que era a prova.
+- pendente: print da UTMify/Gerenciador com o Léo; contagem do banco de frases subir em coleta futura; mapa build→versão com o Davi.
+
+## Minha ambição (atualizada em 27/12/2026)
+- **Próximo degrau:** Diretor → Conselheiro; só com entrega aceita e número provado.
+- **Conquista da semana:** Previu o gargalo: a distância confirma/iniciou no anúncio (37 → 25%) é maior que no total (33 → 27%).
+- **Item que quero:** Omega Speedmaster Moonwatch.

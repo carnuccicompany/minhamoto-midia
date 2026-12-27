@@ -10,16 +10,29 @@
   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261224-mkt-1.md com 3 roteiros (1 por gancho), cada um com: gancho palavra a palavra, 15 a 30 s, voz só da Ana Paula, 'Clique em Saiba Mais', sem preço, sem número de mercado enquanto mercado-2 (Abecip oficial) não fechar, sem promessa de renda, sem IA de voz ou rosto; e a linha de DESIGN-CORRETORES/corretores.md que autoriza cada trecho. Só texto: nada gravado, subido ou gasto.",
   "prioridade": "P2",
   "prazo": "2026-12-27T10:00:00-03:00",
-  "status": "aberta",
+  "status": "aceita",
   "criada_em": "2026-12-24T10:00:00-03:00",
   "fio": "F-009",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261224-mkt-1.md",
+    "resumo": "3 roteiros (J1 24 s, J2 22 s, J3 26 s) com gancho palavra a palavra, só voz da Ana Paula, CTA 'Clique em Saiba Mais', sem preço/número/renda, linha do DESIGN por trecho. J1 e J3 seguem condicionados à Abecip oficial (mercado-2; página não abri). Recomendo começar pelo J2; gancho e body precisam de gravação nova."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-24T10:00:00-03:00",
       "quem": "mkt",
       "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-27T12:00:00-03:00",
+      "quem": "cria",
+      "o_que": "entregue: 3 roteiros só texto; Abecip oficial não aberta (permissão não respondida), declarado"
+    },
+    {
+      "quando": "2026-12-27T13:00:00-03:00",
+      "quem": "corretores",
+      "o_que": "aceita (Grant Cardone): 3 roteiros com gancho palavra a palavra, 22 a 26 s, só voz da Ana Paula, CTA Clique em Saiba Mais, sem preço/número/renda, linhas do DESIGN/corretores.md conferidas. J1 e J3 seguem travados até a Abecip oficial (mercado-2); começar pelo J2 e levar ao Léo um por vez."
     }
   ]
 }

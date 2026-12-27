@@ -263,3 +263,11 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - pets: ok: a Marnevali passou de olho (era fraco).
 - movimento: saiu do 'lapidar ou cortar' (aceite 100%).
 - pra subir: Venda medida assim que a UTMify voltar.
+
+## 2026-12-27 (D-20261225-professor-7)
+- fiz: li cultura, ficha, aula de 25/12, professor-3, mkt-1, dados/. Escrevi entregas/D-20261225-professor-7.md (8 checks no roteiro de 10 min, navegador do Instagram, print) e liguei na professor-3. Demanda entregue. Sem pergunta nova.
+- aprendi: o repo público não tem "pedido gerado ÷ iniciado" nem "pago ÷ pedido gerado" por Pix/cartão; linha do placar ficou "sem dado", origem UTMify (caiu em 26/12) e Kavoo (robô zerado desde 23/12).
+- pendente: Léo/Ana Paula fazerem a compra de teste (mkt-1); Turing preencher a linha em %.
+
+## Minha ambição (atualizada em 27/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: a compra de teste sair com o diagnóstico de checkout, sem inventar número.

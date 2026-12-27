@@ -174,3 +174,8 @@
 - Criadas: D-20261224-dados-1 (Shelby, P1 25/12 12h), -2 (Escobar, P2 27/12 12h, registro com hora de religação/pausa/recarga), -3 (Hemingway, P3 28/12 08h).
 - Devo: produto-1 (venceu 24/12 18h; 4 linhas 7×3 dias até 25/12 12h), cria-3 (venceu 12h; 1º passo feito: `origem_campanha` guarda nome|id do anúncio; ensaio Android 26,5%, iOS 39,4%), professor-2 e trafego-1 (26/12), produto-1 de 23/12 e trafego-3 (27/12), 26/12 coorte de 3 dias fecha.
 - Esperar: Davi (integração, dados-2 builds), Léo (UTMify logada, 064), alguém com escrita em scripts/ pro diff do banco de frases (dados-3, SIM do Shelby em 22/12).
+
+## 2026-12-27
+- [ ] 28/12: conferir se o banco-frases.json passou de 23 registros (acréscimo real).
+- [ ] Cobrar print UTMify 7 dias (20 a 26/12) e alcance 30 dias da Meta com o Léo; preencher trafego-3 e professor-5 quando chegar.
+- [ ] Pedir ao Davi o mapa build→versão (mx9s6v0g etc.) pra fechar a conta do ~31%.

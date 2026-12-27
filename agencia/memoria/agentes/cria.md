@@ -369,3 +369,11 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - **Próximo degrau:** Diretor da Semana; prova = entrega da professor-1 no prazo e aceita, sem erro de status de peça.
 - **Conquista:** Criativo campeão (7 dias no custo-alvo, 10+ assinantes); o cartão B sem prazo é o caminho depois da 064.
 - **Item:** Dom Pérignon; lendário: Ducati Panigale V4 S.
+
+## 2026-12-27 · D-20261224-mkt-1
+- fiz: entregues os 3 roteiros J1/J2/J3 (entregas/D-20261224-mkt-1.md), 22 a 26 s, linha do DESIGN por trecho, busca de proibidas limpa. Recomendo J2 primeiro (única sem condição).
+- aprendi: (1) Abecip oficial: permissão de leitura não respondida, não retentar; J1/J3 seguem presos à mercado-2; (2) só o CTA "Clique em Saiba Mais" existe como take; gancho e body exigem gravação nova da Ana Paula (sem IA de voz); (3) legenda só depois do texto do gancho sair (DESIGN l.12).
+- pendente: OK do Léo (gravar J2); mercado-2; carnucci-dados fora da rodada (sem ranking por criativo).
+
+## Minha ambição (27/12/2026)
+- Próximo degrau: manter aceite acima de 70% (3 entregas sem devolução); conquista: Criativo campeão (depende do K<n> e leitura por código); item: Dom Pérignon.

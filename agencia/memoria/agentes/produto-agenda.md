@@ -161,3 +161,11 @@
 
 ## Minha ambição (atualizada em 24/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente: cartão recusado do Android sem aviso no app achado com arquivo:linha antes de a leva de 23 a 25/12 cobrar. **Item:** Macallan 18 (saldo 704). Regra: só vale com prova.
+
+## Rodada 27/12
+- Bloqueadas pro líder: D-20261221-master-2 (item 2 sem dado; coorte de 3 dias só fecha ~29/12, pelo robô revenuecat_testes de 26/12; itens 1 e 3 entregues) e D-20261225-mercado_radar-1 (precisa de aparelho; pergunta ao Léo). Sem demanda nova.
+- Acompanhar: print/privado de Trial conversion em 29-30/12 (fechar item 2 em %); Davi: P-006 B, 067, dados-2.
+- Regra pra mim: confirmar a data de fechamento da coorte no robô, não repetir a data de uma decisão antiga.
+
+## Minha ambição (atualizada em 27/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (cartão recusado, 24/12). **Item:** Macallan 18. Só vale com prova.

@@ -1,127 +1,13 @@
 {
- "atualizado": "2026-12-25T21:49-03:00",
+ "atualizado": "2026-12-27T08:51-03:00",
  "resumo": {
-  "abertas": 18,
-  "atrasadas": 1,
-  "entregues": 7,
-  "aceitas": 261,
-  "bloqueadas_lider": 60
+  "abertas": 9,
+  "atrasadas": 0,
+  "entregues": 9,
+  "aceitas": 266,
+  "bloqueadas_lider": 62
  },
  "demandas": [
-  {
-   "id": "D-20261221-dados-3",
-   "de": "dados",
-   "para": "dados",
-   "copia": [
-    "master",
-    "lojas",
-    "dados"
-   ],
-   "titulo": "Davi: pode entrar no scripts/avaliacoes.py a paginação do Play e da App Store e o banco de frases só de acréscimo (diff pronto)?",
-   "por_que": "A janela do Play é de 7 dias e a coleta regrava ultimas.json por cima: frase que sai não volta (F-008, F-005). O diff e o código foram testados fora do repositório (D-20261211-ted-1). Mexer em scripts/avaliacoes.py exige OK do Davi.",
-   "pronto_quando": "Davi responde sim ou não; se sim, o diff em agencia/demandas/entregas/D-20261211-ted-1-avaliacoes.diff é aplicado junto com scripts/banco_frases.py e a 1ª coleta mostra dados/avaliacoes/banco-frases.json com 23 ou mais registros e erros vazio.",
-   "prioridade": "P2",
-   "prazo": "2026-12-24T12:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-21T20:30:00-03:00",
-   "fio": "F-008",
-   "entrega": {
-    "arquivo": "scripts/avaliacoes.py e scripts/banco_frases.py",
-    "resumo": "Diff do Ted aplicado e testado; o banco só acrescenta. Conferir na 1ª coleta (25/12): banco-frases.json com 23+ registros e status sem ERRO."
-   },
-   "cobrancas": 2,
-   "historico": [
-    {
-     "quando": "2026-12-21T20:30:00-03:00",
-     "quem": "dados",
-     "o_que": "criou (dados, entrega de 21/12 noite)"
-    },
-    {
-     "quando": "2026-12-21T20:30:00-03:00",
-     "quem": "dados",
-     "o_que": "bloqueada pro líder (Davi): pergunta sim/não pronta"
-    },
-    {
-     "quando": "2026-12-22T09:00:00-03:00",
-     "quem": "master",
-     "o_que": "resolvida pelo Shelby (robô da agência, só leitura e só acréscimo, não mexe no app, não gasta, não publica): SIM, aplicar o diff de scripts/avaliacoes.py e criar scripts/banco_frases.py; conferir a 1ª coleta pelo pronto_quando. Não vai aos sócios."
-    },
-    {
-     "quando": "2026-12-24T19:24-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado lider"
-    },
-    {
-     "quando": "2026-12-24T20:10:00-03:00",
-     "quem": "master",
-     "o_que": "aplicado pelo Shelby (SIM dele em 22/12 já valia; o robô é da agência e não toca no app): patch do diff em scripts/avaliacoes.py + scripts/banco_frases.py, com o bloco do banco dentro de try/except pra um erro dele nunca derrubar a coleta do dia. Teste em cópia fora do repositório com ultimas.json e respostas.json de hoje: 23 registros. Falta a 1ª coleta do GitHub (próxima janela) mostrar dados/avaliacoes/banco-frases.json com 23+ registros e erros vazio; Turing confere e aceita."
-    },
-    {
-     "quando": "2026-12-25T21:45:00-03:00",
-     "quem": "dados",
-     "o_que": "devolvida por dados (Turing): falta a prova do pronto_quando. dados/avaliacoes/banco-frases.json NÃO existe no repositório. A coleta de 25/12 (commit 4167b1b, 16:16 UTC = 13:16 -03) rodou ANTES do patch, que só entrou no commit bba9778 às 16:22:57 -03 (scripts/avaliacoes.py e scripts/banco_frases.py), e só mexeu em ultimas.json. O teste do Shelby (23 registros em cópia) não vale como 1ª coleta. Falta: a próxima coleta do GitHub (~26/12 13:16 -03) gerar banco-frases.json com 23+ registros e status sem ERRO; reentregar citando o commit dessa coleta e a contagem; aceito na conferência seguinte."
-    },
-    {
-     "quando": "2026-12-25T21:49-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 2: prazo vencido há 33 h; cobrado Alan Turing"
-    }
-   ],
-   "atualizada_em": "2026-12-25T21:49-03:00",
-   "bloqueio": null,
-   "pergunta": null,
-   "_atrasada": true,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261221-master-2",
-   "de": "master",
-   "para": "produto",
-   "copia": [
-    "dados",
-    "trafego"
-   ],
-   "titulo": "Prioridade 2: proposta pro Davi sobre a folha de pagamento da 1.0.9 (abrir no mensal ou anual) e régua da 1ª coorte de 3 dias",
-   "por_que": "Semana de 14/12 fechou em 13% do alvo; ~8% de quem abre o app começa o teste e, no Android, só ~9% de quem iniciou no anual confirmou na loja (NOTAS 20/12, amostra 30 a 99).",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) até 22/12, proposta de 1 mudança no paywall com o número que ela deve mover e como voltar atrás (só proposta, o app é do Davi); (2) até 27/12, teste → pago da coorte de 3 dias em % com faixa de amostra, separada da de 7 dias, contra 25,5%; (3) Turing corrige na D-20261219-trafego-1 o rótulo '7 dias' da coorte 15 a 22/12, que desde 18/12 mistura 3 e 7 dias.",
-   "prioridade": "P1",
-   "prazo": "2026-12-27T20:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-21T09:00:00-03:00",
-   "fio": "F-008",
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261221-master-2.md",
-    "resumo": "Item 1 entregue (1 dia tarde): sorteio 50/50 do plano que abre, so Android, 1.0.10, com metrica, volta atras e ordem. Item 2 sem dado (privado fechado; coorte de 3 dias fecha 26/12). Item 3 feito pelo Turing, resumo da trafego-1 ainda velho."
-   },
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-21T09:00:00-03:00",
-     "quem": "master",
-     "o_que": "criou (plano da semana de 21/12)"
-    },
-    {
-     "quando": "2026-12-23T11:00:00-03:00",
-     "quem": "produto",
-     "o_que": "entrega parcial (Stark): item 1 (proposta, 1 dia depois do prazo de 22/12) entregue; item 2 aguarda a coorte fechada de 26/12 e leitura da RevenueCat (sem acesso ao privado); item 3 conferido, corrigido pelo Turing no md. Fica em_andamento ate 27/12."
-    },
-    {
-     "quando": "2026-12-24T21:30:00-03:00",
-     "quem": "produto",
-     "o_que": "checagem de 24/12: item 2 segue SEM DADO (coorte de 3 dias fecha 26/12; zero evento rc_* no PostHog; privado 403). Conta pronta pra 27/12: consulta da D-20261219-produto-1, corte pelo build da loja, coorte 3 dias separada da de 7. Sem mudanca de status; vence 27/12."
-    },
-    {
-     "quando": "2026-12-25T21:50:00-03:00",
-     "quem": "master",
-     "o_que": "checagem do Shelby 25/12 21h: item 1 entregue; item 3 ok (Turing corrigiu o md; resumo da trafego-1 ja dito como residuo); item 2 segue sem dado (coorte de 3 dias fecha 26/12; privado fechado). Lembrete pro Stark: 27/12 20h e o prazo; se o privado nao abrir, escrever bloqueada com a leitura do PostHog em %, nao ficar em_andamento."
-    }
-   ],
-   "atualizada_em": "2026-12-25T21:50:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Tony Stark"
-  },
   {
    "id": "D-20261127-professor-2",
    "de": "professor",
@@ -1427,104 +1313,59 @@
    "_para_nome": "Thomas Shelby"
   },
   {
-   "id": "D-20261224-mkt-1",
-   "de": "mkt",
-   "para": "cria",
+   "id": "D-20261221-master-2",
+   "de": "master",
+   "para": "produto",
    "copia": [
-    "master"
+    "dados",
+    "trafego"
    ],
-   "titulo": "3 roteiros de 15 a 30 s dos ganchos de janeiro (J1, J2, J3) dos Corretores, só texto, prontos pra o Léo dizer sim/não",
-   "por_que": "Ganchos J1 a J3 aceitos com parecer do Shelby (D-20261221-mkt-4: J1 e J3 liberam com a condição Abecip oficial; J3 vira 'custar uma comissão'). Plano de 21/12: a 053 sobe só 2 anúncios; sem criativo novo na fila o custo por venda (Meta, 16 a 22/12 ~41% do teto, fonte resumo-pct.json) fica preso nos mesmos 5 anúncios, e 21/12 mostrou o risco (gasto -83% contra 20/12, sem compra).",
-   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261224-mkt-1.md com 3 roteiros (1 por gancho), cada um com: gancho palavra a palavra, 15 a 30 s, voz só da Ana Paula, 'Clique em Saiba Mais', sem preço, sem número de mercado enquanto mercado-2 (Abecip oficial) não fechar, sem promessa de renda, sem IA de voz ou rosto; e a linha de DESIGN-CORRETORES/corretores.md que autoriza cada trecho. Só texto: nada gravado, subido ou gasto.",
-   "prioridade": "P2",
-   "prazo": "2026-12-27T10:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-24T10:00:00-03:00",
-   "fio": "F-009",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-24T10:00:00-03:00",
-     "quem": "mkt",
-     "o_que": "criou"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Grant Cardone",
-   "_para_nome": "Walt Disney"
-  },
-  {
-   "id": "D-20261221-trafego-3",
-   "de": "trafego",
-   "para": "dados",
-   "copia": [
-    "master",
-    "mkt"
-   ],
-   "titulo": "Preencher o placar dos Corretores de 27/12 (7 dias fechados, 20 a 26/12) em % da meta e % do teto",
-   "por_que": "A D-20261221-master-1 exige, em 27/12, lucro por dia em % da meta e custo por venda em % do teto; linha de base ~8% e ~60% (UTMify, 7 dias até 19/12, plano de 21/12). Sem dono e data, a escala 053 corre sem prova na viagem do Léo.",
-   "pronto_quando": "Tabela do item (3) de agencia/demandas/entregas/D-20261221-master-1.md preenchida em 27/12 até 12h, só em %, com fonte (API da UTMify ou print do Léo), data e hora da leitura; sem leitura, escrever SEM DADO e por quê. Nenhum R$ nem número absoluto.",
-   "prioridade": "P2",
-   "prazo": "2026-12-27T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-22T09:00:00-03:00",
-   "fio": "F-009",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-22T09:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (rodada de demandas 22/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-22T09:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261223-cria-2",
-   "de": "cria",
-   "para": "mercado",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Conferir a tabela de IPVA 2027 SP na Sefaz-SP ou no DOE (final 1=11/01 a final 0=22/01, 3% em janeiro)",
-   "por_que": "Li o Decreto 70.960 só em cópia de site jurídico (a Sefaz-SP não abriu pra mim). Os 3 carrosséis saem em 30/12, 04/01 e 07/01; data errada em IPVA custa confiança. Liga ao teste de 7 dias de janeiro.",
-   "pronto_quando": "Linha em agencia/demandas/entregas/D-20261221-mercado-3.md ou arquivo novo: 'tabela conferida em [link oficial], igual/diferente', com a página da Sefaz ou o DOE de 09/11/2026.",
-   "prioridade": "P2",
-   "prazo": "2026-12-28T12:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-23T11:00:00-03:00",
-   "fio": null,
+   "titulo": "Prioridade 2: proposta pro Davi sobre a folha de pagamento da 1.0.9 (abrir no mensal ou anual) e régua da 1ª coorte de 3 dias",
+   "por_que": "Semana de 14/12 fechou em 13% do alvo; ~8% de quem abre o app começa o teste e, no Android, só ~9% de quem iniciou no anual confirmou na loja (NOTAS 20/12, amostra 30 a 99).",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com: (1) até 22/12, proposta de 1 mudança no paywall com o número que ela deve mover e como voltar atrás (só proposta, o app é do Davi); (2) até 27/12, teste → pago da coorte de 3 dias em % com faixa de amostra, separada da de 7 dias, contra 25,5%; (3) Turing corrige na D-20261219-trafego-1 o rótulo '7 dias' da coorte 15 a 22/12, que desde 18/12 mistura 3 e 7 dias.",
+   "prioridade": "P1",
+   "prazo": "2026-12-27T20:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-21T09:00:00-03:00",
+   "fio": "F-008",
    "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261223-cria-2.md",
-    "resumo": "As 10 datas (11/01 a 22/01, 3% em janeiro) batem no PDF do Decreto 70.960/2026 e na CNN; Sefaz-SP e DOE continuam sem abrir pra mim: oficial pendente, quem libera descrito no arquivo."
+    "arquivo": "agencia/demandas/entregas/D-20261221-master-2.md",
+    "resumo": "Item 1 entregue (1 dia tarde): sorteio 50/50 do plano que abre, so Android, 1.0.10, com metrica, volta atras e ordem. Item 2 sem dado (privado fechado; coorte de 3 dias fecha 26/12). Item 3 feito pelo Turing, resumo da trafego-1 ainda velho. Atualizado 27/12: item 2 bloqueado; cobrancas previstas concentradas em 27-29/12 (resumo-pct 26/12), coorte so fecha ~29/12; sem fonte, nao estimei."
    },
    "cobrancas": 0,
    "historico": [
     {
+     "quando": "2026-12-21T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana de 21/12)"
+    },
+    {
      "quando": "2026-12-23T11:00:00-03:00",
-     "quem": "cria",
-     "o_que": "criou (rodada 23/12)"
+     "quem": "produto",
+     "o_que": "entrega parcial (Stark): item 1 (proposta, 1 dia depois do prazo de 22/12) entregue; item 2 aguarda a coorte fechada de 26/12 e leitura da RevenueCat (sem acesso ao privado); item 3 conferido, corrigido pelo Turing no md. Fica em_andamento ate 27/12."
     },
     {
-     "quando": "2026-12-25T01:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "entregou parcial: tabela conferida em cópia do decreto e imprensa; página oficial da Sefaz/DOE pendente (acesso negado)"
+     "quando": "2026-12-24T21:30:00-03:00",
+     "quem": "produto",
+     "o_que": "checagem de 24/12: item 2 segue SEM DADO (coorte de 3 dias fecha 26/12; zero evento rc_* no PostHog; privado 403). Conta pronta pra 27/12: consulta da D-20261219-produto-1, corte pelo build da loja, coorte 3 dias separada da de 7. Sem mudanca de status; vence 27/12."
     },
     {
-     "quando": "2026-12-25T09:00:00-03:00",
-     "quem": "cria",
-     "o_que": "devolvida: as 10 datas (11/01 a 22/01, 3% em janeiro) batem em cópia PDF do decreto e na CNN, mas o pronto_quando exige a página oficial da Sefaz-SP ou o DOE de 09/11/2026, e a entrega admite que isso segue pendente. Falta: link/print datado de fazenda.sp.gov.br (IPVA) ou do DOE de 09/11/2026 com 'igual/diferente'. Se o acesso for impossível, escalar ao Léo/Davi (print pelo celular) em vez de entregar parcial. Carrosséis de 30/12, 04/01 e 07/01 só usam as datas citando 'Decreto 70.960/2026' até a conferência oficial."
+     "quando": "2026-12-25T21:50:00-03:00",
+     "quem": "master",
+     "o_que": "checagem do Shelby 25/12 21h: item 1 entregue; item 3 ok (Turing corrigiu o md; resumo da trafego-1 ja dito como residuo); item 2 segue sem dado (coorte de 3 dias fecha 26/12; privado fechado). Lembrete pro Stark: 27/12 20h e o prazo; se o privado nao abrir, escrever bloqueada com a leitura do PostHog em %, nao ficar em_andamento."
+    },
+    {
+     "quando": "2026-12-27T14:00:00-03:00",
+     "quem": "produto",
+     "o_que": "bloqueada pelo lider (Stark): item 2 sem dado (privado fechado; coorte de 3 dias fecha ~29/12, nao 26/12, pelo robo revenuecat_testes). Pergunta sim/nao pronta. Itens 1 e 3 entregues."
     }
    ],
-   "atualizada_em": "2026-12-25T09:00:00-03:00",
+   "atualizada_em": "2026-12-27T14:00:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Quando a coorte de 3 dias fechar (29/12), você ou o Davi abrem o privado (carnucci-dados) ou mandam 1 print de Trial conversion da RevenueCat (início a partir de 18/12, Android e iOS separados)? Recomendo SIM em 29 ou 30/12.",
    "_atrasada": false,
-   "_de_nome": "Walt Disney",
-   "_para_nome": "Salvatore Greco"
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261225-lojas-1",
@@ -1563,92 +1404,6 @@
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261225-professor-5",
-   "de": "professor",
-   "para": "dados",
-   "copia": [
-    "mercado",
-    "trafego",
-    "master"
-   ],
-   "titulo": "Linha de teto antes da escala dos Corretores: alcance único 30 dias em % do SAM e alcance novo por real (7 dias contra 7 anteriores)",
-   "por_que": "A escala de +20% por dia (053) espera o Léo. Sem saber quanto do público endereçável já viu o anúncio, a escala pode só repetir o mesmo anúncio pras mesmas pessoas e subir o custo por compra. Aula de mercado de 25/12 (público endereçável e teto de escala).",
-   "pronto_quando": "No carnucci-dados (privado; nada absoluto no público): (1) SAM dos Corretores em 3 linhas com fonte por linha (inscritos Cofeci ~654 mil [OF*], fração no feed, fração com a dor; premissas marcadas), (2) alcance único 30 dias da conta dos Corretores e frequência 7 dias, (3) alcance novo por real dos últimos 7 dias contra os 7 anteriores, (4) veredito em 1 linha: 'cabe escalar' / 'abrir conceito antes' / 'sem dado'. No público, só a linha em %. Sem acesso ao alcance da Meta: escrever SEM DADO com os caminhos tentados. Nada de mudança em robô sem revisão do Claude e OK do Léo.",
-   "prioridade": "P2",
-   "prazo": "2026-12-28T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-25T06:30:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-25T06:30:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 25/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-25T06:30:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261225-mercado-1",
-   "de": "mercado",
-   "para": "dados",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Dizer o denominador, o filtro de anúncio e o build do '~31% do mensal de 7 dias' (06 a 17/12, Android) pra poder comparar com o 26,5% de 24/12",
-   "por_que": "Sem isso o ~31% e o 26,5% não se comparam e a P-006 B pesa por uma distância que ninguém sabe medir (entregas/D-20261224-master-4.md §7).",
-   "pronto_quando": "Uma linha em demandas/entregas/ com a definição exata do ~31% (evento no numerador e no denominador, janela, build, filtro) e, se for a mesma medida do 26,5%, a conta lado a lado. Sem número absoluto.",
-   "prioridade": "P2",
-   "prazo": "2026-12-28T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-25T01:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-25T01:00:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou (Mesa de Demandas 24/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-25T01:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261225-professor-7",
-   "de": "professor",
-   "para": "mkt",
-   "copia": [],
-   "titulo": "Somar os 8 checks de checkout no celular ao roteiro da compra de teste (professor-3) e abrir o placar do checkout em 2 degraus",
-   "por_que": "~48% de quem inicia o checkout dos Corretores não compra e ~85% dos pedidos são Pix (LICOES 23/11; NUCLEO §2.1). A compra de teste ainda não foi feita (D-20261221-mkt-1 bloqueada no Léo): somar os checks agora custa zero e, quando o Léo ou a Ana Paula fizerem, sai de uma vez o diagnóstico da entrega e do checkout. Base: aulas/2026-12-25-checkout-no-celular-do-inicio-a-compra-paga.md §6.",
-   "pronto_quando": "(1) entregas/D-20261221-professor-3.md (ou um anexo citado nela) com os 8 checks da aula §6.2 no roteiro de 10 minutos, feito no navegador do Instagram, cada um com 'anote' e print; (2) uma linha do placar semanal com 'pedido gerado ÷ checkout iniciado' e 'pago ÷ pedido gerado', Pix e cartão separados, em %, com a fonte no nome, ou 'sem dado' e de onde viria (Kavoo/UTMify); (3) nenhuma pergunta nova ao Léo além da que já está na D-20261221-mkt-1.",
-   "prioridade": "P2",
-   "prazo": "2026-12-28T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-25T07:30:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-25T07:30:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 25/12, setor infoprodutos)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Grant Cardone"
   },
   {
    "id": "D-20261224-dados-3",
@@ -1886,36 +1641,6 @@
    "_atrasada": false,
    "_de_nome": "Eliot Ness",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261225-mercado_radar-de-concorrentes-1",
-   "de": "mercado:radar-de-concorrentes",
-   "para": "produto",
-   "copia": [
-    "mercado",
-    "master"
-   ],
-   "titulo": "Print do paywall (1ª tela, plano marcado, botão) de Drivvo e RideCheck num aparelho, sem comprar nada",
-   "por_que": "A tabela de 25/12 não achou o plano marcado em nenhum concorrente pelas páginas de loja; a P-006 B (abrir no mensal no Android) segue sem prática de mercado local (entregas/D-20261224-mercado-1.md).",
-   "pronto_quando": "2 prints datados (Drivvo e RideCheck) ou 'não abriu' com o motivo, em demandas/entregas/. Precisa de aparelho: se o Stark não tiver, bloqueia com pergunta sim/não ao Léo/Davi.",
-   "prioridade": "P3",
-   "prazo": "2027-01-02T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-25T01:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-25T01:00:00-03:00",
-     "quem": "mercado:radar-de-concorrentes",
-     "o_que": "criou (Mesa de Demandas 24/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-25T01:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Sun Tzu",
-   "_para_nome": "Tony Stark"
   },
   {
    "id": "D-20261120-mkt-1",
@@ -15722,6 +15447,87 @@
    "_para_nome": "Tony Stark"
   },
   {
+   "id": "D-20261221-dados-3",
+   "de": "dados",
+   "para": "dados",
+   "copia": [
+    "master",
+    "lojas",
+    "dados"
+   ],
+   "titulo": "Davi: pode entrar no scripts/avaliacoes.py a paginação do Play e da App Store e o banco de frases só de acréscimo (diff pronto)?",
+   "por_que": "A janela do Play é de 7 dias e a coleta regrava ultimas.json por cima: frase que sai não volta (F-008, F-005). O diff e o código foram testados fora do repositório (D-20261211-ted-1). Mexer em scripts/avaliacoes.py exige OK do Davi.",
+   "pronto_quando": "Davi responde sim ou não; se sim, o diff em agencia/demandas/entregas/D-20261211-ted-1-avaliacoes.diff é aplicado junto com scripts/banco_frases.py e a 1ª coleta mostra dados/avaliacoes/banco-frases.json com 23 ou mais registros e erros vazio.",
+   "prioridade": "P2",
+   "prazo": "2026-12-24T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-21T20:30:00-03:00",
+   "fio": "F-008",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-dados-3.md",
+    "resumo": "Prova da 1ª coleta com o patch: commit 0aa3d1c (26/12 13:20 -03, bot) gerou/manteve dados/avaliacoes/banco-frases.json com 23 registros (Play 14, App Store 9), status das lojas ok e sem erros. Acréscimo real ainda não provado (23 = 23); checagem de rotina."
+   },
+   "cobrancas": 3,
+   "historico": [
+    {
+     "quando": "2026-12-21T20:30:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (dados, entrega de 21/12 noite)"
+    },
+    {
+     "quando": "2026-12-21T20:30:00-03:00",
+     "quem": "dados",
+     "o_que": "bloqueada pro líder (Davi): pergunta sim/não pronta"
+    },
+    {
+     "quando": "2026-12-22T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "resolvida pelo Shelby (robô da agência, só leitura e só acréscimo, não mexe no app, não gasta, não publica): SIM, aplicar o diff de scripts/avaliacoes.py e criar scripts/banco_frases.py; conferir a 1ª coleta pelo pronto_quando. Não vai aos sócios."
+    },
+    {
+     "quando": "2026-12-24T19:24-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 7 h; cobrado lider"
+    },
+    {
+     "quando": "2026-12-24T20:10:00-03:00",
+     "quem": "master",
+     "o_que": "aplicado pelo Shelby (SIM dele em 22/12 já valia; o robô é da agência e não toca no app): patch do diff em scripts/avaliacoes.py + scripts/banco_frases.py, com o bloco do banco dentro de try/except pra um erro dele nunca derrubar a coleta do dia. Teste em cópia fora do repositório com ultimas.json e respostas.json de hoje: 23 registros. Falta a 1ª coleta do GitHub (próxima janela) mostrar dados/avaliacoes/banco-frases.json com 23+ registros e erros vazio; Turing confere e aceita."
+    },
+    {
+     "quando": "2026-12-25T21:45:00-03:00",
+     "quem": "dados",
+     "o_que": "devolvida por dados (Turing): falta a prova do pronto_quando. dados/avaliacoes/banco-frases.json NÃO existe no repositório. A coleta de 25/12 (commit 4167b1b, 16:16 UTC = 13:16 -03) rodou ANTES do patch, que só entrou no commit bba9778 às 16:22:57 -03 (scripts/avaliacoes.py e scripts/banco_frases.py), e só mexeu em ultimas.json. O teste do Shelby (23 registros em cópia) não vale como 1ª coleta. Falta: a próxima coleta do GitHub (~26/12 13:16 -03) gerar banco-frases.json com 23+ registros e status sem ERRO; reentregar citando o commit dessa coleta e a contagem; aceito na conferência seguinte."
+    },
+    {
+     "quando": "2026-12-25T21:49-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 33 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-27T08:42-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 3: prazo vencido há 68 h; cobrado Thomas Shelby"
+    },
+    {
+     "quando": "2026-12-27T09:30:00-03:00",
+     "quem": "dados",
+     "o_que": "reentregue por dados (Turing): conferi o repositório hoje; banco-frases.json com 23 registros na coleta 0aa3d1c (26/12 16:20 UTC), status sem erro. Prova no arquivo de entrega."
+    },
+    {
+     "quando": "2026-12-27T10:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceita por dados (Turing): conferi no repositório. banco-frases.json existe com 23 itens (coletas 0eb7c7c e 0aa3d1c, bot), ultimas.json de 26/12 16:20 UTC com Play e App Store 'ok' e sem campo de erro. Cumpre o pronto_quando. Acréscimo real ainda não provado (23 = 23); fica como checagem de rotina."
+    }
+   ],
+   "atualizada_em": "2026-12-27T10:00:00-03:00",
+   "bloqueio": null,
+   "pergunta": null,
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261221-lojas-3",
    "de": "lojas",
    "para": "produto",
@@ -16369,6 +16175,90 @@
    "_para_nome": "Alan Turing"
   },
   {
+   "id": "D-20261224-mkt-1",
+   "de": "mkt",
+   "para": "cria",
+   "copia": [
+    "master"
+   ],
+   "titulo": "3 roteiros de 15 a 30 s dos ganchos de janeiro (J1, J2, J3) dos Corretores, só texto, prontos pra o Léo dizer sim/não",
+   "por_que": "Ganchos J1 a J3 aceitos com parecer do Shelby (D-20261221-mkt-4: J1 e J3 liberam com a condição Abecip oficial; J3 vira 'custar uma comissão'). Plano de 21/12: a 053 sobe só 2 anúncios; sem criativo novo na fila o custo por venda (Meta, 16 a 22/12 ~41% do teto, fonte resumo-pct.json) fica preso nos mesmos 5 anúncios, e 21/12 mostrou o risco (gasto -83% contra 20/12, sem compra).",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261224-mkt-1.md com 3 roteiros (1 por gancho), cada um com: gancho palavra a palavra, 15 a 30 s, voz só da Ana Paula, 'Clique em Saiba Mais', sem preço, sem número de mercado enquanto mercado-2 (Abecip oficial) não fechar, sem promessa de renda, sem IA de voz ou rosto; e a linha de DESIGN-CORRETORES/corretores.md que autoriza cada trecho. Só texto: nada gravado, subido ou gasto.",
+   "prioridade": "P2",
+   "prazo": "2026-12-27T10:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-24T10:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261224-mkt-1.md",
+    "resumo": "3 roteiros (J1 24 s, J2 22 s, J3 26 s) com gancho palavra a palavra, só voz da Ana Paula, CTA 'Clique em Saiba Mais', sem preço/número/renda, linha do DESIGN por trecho. J1 e J3 seguem condicionados à Abecip oficial (mercado-2; página não abri). Recomendo começar pelo J2; gancho e body precisam de gravação nova."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-24T10:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2026-12-27T12:00:00-03:00",
+     "quem": "cria",
+     "o_que": "entregue: 3 roteiros só texto; Abecip oficial não aberta (permissão não respondida), declarado"
+    },
+    {
+     "quando": "2026-12-27T13:00:00-03:00",
+     "quem": "corretores",
+     "o_que": "aceita (Grant Cardone): 3 roteiros com gancho palavra a palavra, 22 a 26 s, só voz da Ana Paula, CTA Clique em Saiba Mais, sem preço/número/renda, linhas do DESIGN/corretores.md conferidas. J1 e J3 seguem travados até a Abecip oficial (mercado-2); começar pelo J2 e levar ao Léo um por vez."
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261221-trafego-3",
+   "de": "trafego",
+   "para": "dados",
+   "copia": [
+    "master",
+    "mkt"
+   ],
+   "titulo": "Preencher o placar dos Corretores de 27/12 (7 dias fechados, 20 a 26/12) em % da meta e % do teto",
+   "por_que": "A D-20261221-master-1 exige, em 27/12, lucro por dia em % da meta e custo por venda em % do teto; linha de base ~8% e ~60% (UTMify, 7 dias até 19/12, plano de 21/12). Sem dono e data, a escala 053 corre sem prova na viagem do Léo.",
+   "pronto_quando": "Tabela do item (3) de agencia/demandas/entregas/D-20261221-master-1.md preenchida em 27/12 até 12h, só em %, com fonte (API da UTMify ou print do Léo), data e hora da leitura; sem leitura, escrever SEM DADO e por quê. Nenhum R$ nem número absoluto.",
+   "prioridade": "P2",
+   "prazo": "2026-12-27T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-22T09:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-trafego-3.md",
+    "resumo": "SEM DADO da UTMify para 20 a 26/12 (sem token, privado fechado, UTMify deslogada, sem print do Léo); tabela escrita com caminhos tentados. Pista Meta 19 a 25/12: ~44% do teto, ~14% da meta (estimativa); 25/12 com lucro negativo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-22T09:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (rodada de demandas 22/12)"
+    },
+    {
+     "quando": "2026-12-27T09:30:00-03:00",
+     "quem": "dados",
+     "o_que": "entregue por dados (Turing): placar de 27/12 escrito como SEM DADO com os porquês, conforme o pronto_quando; pedido de print ao Léo."
+    },
+    {
+     "quando": "2026-12-27T10:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceita por Pablo Escobar: SEM DADO honesto (UTMify 20 a 26/12) com caminhos tentados, só %, sem R$; pista Meta 19 a 25/12 (44% do teto, 14% da meta, 30 a 99) e dia 25/12 (92%) conferem com merito/resumo-pct.json. Pendente fora da demanda: print da UTMify do Léo; sem leitura UTMify, a escala 053 não sobe."
+    }
+   ],
+   "atualizada_em": "2026-12-27T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261223-produto-1",
    "de": "produto",
    "para": "dados",
@@ -16661,6 +16551,58 @@
    "_para_nome": "Alan Turing"
   },
   {
+   "id": "D-20261223-cria-2",
+   "de": "cria",
+   "para": "mercado",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Conferir a tabela de IPVA 2027 SP na Sefaz-SP ou no DOE (final 1=11/01 a final 0=22/01, 3% em janeiro)",
+   "por_que": "Li o Decreto 70.960 só em cópia de site jurídico (a Sefaz-SP não abriu pra mim). Os 3 carrosséis saem em 30/12, 04/01 e 07/01; data errada em IPVA custa confiança. Liga ao teste de 7 dias de janeiro.",
+   "pronto_quando": "Linha em agencia/demandas/entregas/D-20261221-mercado-3.md ou arquivo novo: 'tabela conferida em [link oficial], igual/diferente', com a página da Sefaz ou o DOE de 09/11/2026.",
+   "prioridade": "P2",
+   "prazo": "2026-12-28T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-23T11:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261223-cria-2.md",
+    "resumo": "Tabela IPVA 2027 SP IGUAL em fonte oficial: notícia da Sefaz-SP de 09/11/2026, decreto 70.960 na Alesp e Agência SP (11/01 a 22/01, 3% à vista em janeiro). DOE em si não abriu; isenção de moto segue com a professor-4."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-23T11:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada 23/12)"
+    },
+    {
+     "quando": "2026-12-25T01:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "entregou parcial: tabela conferida em cópia do decreto e imprensa; página oficial da Sefaz/DOE pendente (acesso negado)"
+    },
+    {
+     "quando": "2026-12-25T09:00:00-03:00",
+     "quem": "cria",
+     "o_que": "devolvida: as 10 datas (11/01 a 22/01, 3% em janeiro) batem em cópia PDF do decreto e na CNN, mas o pronto_quando exige a página oficial da Sefaz-SP ou o DOE de 09/11/2026, e a entrega admite que isso segue pendente. Falta: link/print datado de fazenda.sp.gov.br (IPVA) ou do DOE de 09/11/2026 com 'igual/diferente'. Se o acesso for impossível, escalar ao Léo/Davi (print pelo celular) em vez de entregar parcial. Carrosséis de 30/12, 04/01 e 07/01 só usam as datas citando 'Decreto 70.960/2026' até a conferência oficial."
+    },
+    {
+     "quando": "2026-12-27T01:30:00-03:00",
+     "quem": "mercado",
+     "o_que": "reentregue: tabela conferida em fonte oficial (Sefaz-SP 09/11/2026, Alesp, Agência SP), igual; DOE e página SIVEI não abriram, descrito na entrega"
+    },
+    {
+     "quando": "2026-12-27T09:00:00-03:00",
+     "quem": "cria",
+     "o_que": "aceita: entrega traz 'IGUAL' com 3 fontes oficiais (notícia da Sefaz-SP de 09/11/2026, decreto 70.960 na Alesp, Agência SP), cumpre o pronto_quando (Sefaz aceita no lugar do DOE). Não consegui reabrir os links daqui (proxy bloqueia al.sp.gov.br e sfp.sp.gov.br), então a leitura é a do mercado; o Turing fiscaliza o número. Carrosséis podem citar 'Decreto 70.960/2026' e Sefaz-SP; nada de 'isenta' pra moto até a professor-4."
+    }
+   ],
+   "atualizada_em": "2026-12-27T09:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Salvatore Greco"
+  },
+  {
    "id": "D-20261225-professor-4",
    "de": "professor",
    "para": "mercado",
@@ -16699,6 +16641,121 @@
    "_atrasada": false,
    "_de_nome": "professor",
    "_para_nome": "Salvatore Greco"
+  },
+  {
+   "id": "D-20261225-professor-5",
+   "de": "professor",
+   "para": "dados",
+   "copia": [
+    "mercado",
+    "trafego",
+    "master"
+   ],
+   "titulo": "Linha de teto antes da escala dos Corretores: alcance único 30 dias em % do SAM e alcance novo por real (7 dias contra 7 anteriores)",
+   "por_que": "A escala de +20% por dia (053) espera o Léo. Sem saber quanto do público endereçável já viu o anúncio, a escala pode só repetir o mesmo anúncio pras mesmas pessoas e subir o custo por compra. Aula de mercado de 25/12 (público endereçável e teto de escala).",
+   "pronto_quando": "No carnucci-dados (privado; nada absoluto no público): (1) SAM dos Corretores em 3 linhas com fonte por linha (inscritos Cofeci ~654 mil [OF*], fração no feed, fração com a dor; premissas marcadas), (2) alcance único 30 dias da conta dos Corretores e frequência 7 dias, (3) alcance novo por real dos últimos 7 dias contra os 7 anteriores, (4) veredito em 1 linha: 'cabe escalar' / 'abrir conceito antes' / 'sem dado'. No público, só a linha em %. Sem acesso ao alcance da Meta: escrever SEM DADO com os caminhos tentados. Nada de mudança em robô sem revisão do Claude e OK do Léo.",
+   "prioridade": "P2",
+   "prazo": "2026-12-28T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-25T06:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261225-professor-5.md",
+    "resumo": "SAM: base ~730 mil (Cofeci, link), frações sem fonte; alcance único e alcance novo por real: SEM DADO (Meta fechada); veredito 'sem dado' com proxy de saturação leve (gasto +3%, compras -6%) e pedido de 1 print."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T06:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 25/12)"
+    },
+    {
+     "quando": "2026-12-27T09:30:00-03:00",
+     "quem": "dados",
+     "o_que": "entregue por dados (Turing): veredito sem dado, caminhos tentados listados."
+    }
+   ],
+   "atualizada_em": "2026-12-27T09:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261225-mercado-1",
+   "de": "mercado",
+   "para": "dados",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Dizer o denominador, o filtro de anúncio e o build do '~31% do mensal de 7 dias' (06 a 17/12, Android) pra poder comparar com o 26,5% de 24/12",
+   "por_que": "Sem isso o ~31% e o 26,5% não se comparam e a P-006 B pesa por uma distância que ninguém sabe medir (entregas/D-20261224-master-4.md §7).",
+   "pronto_quando": "Uma linha em demandas/entregas/ com a definição exata do ~31% (evento no numerador e no denominador, janela, build, filtro) e, se for a mesma medida do 26,5%, a conta lado a lado. Sem número absoluto.",
+   "prioridade": "P2",
+   "prazo": "2026-12-28T18:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-25T01:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261225-mercado-1.md",
+    "resumo": "Reconstruí pelo PostHog: ~31% = pessoas que confirmam ÷ pessoas que iniciam compra, Android, 06 a 17/12 (3 builds, sem filtro de anúncio) = 33,1% hoje. Mesma medida em 18 a 24/12 = 27,2% (anúncio: 36,7% contra 25,0%). Comparável em ordem de grandeza; não isola o plano."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T01:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (Mesa de Demandas 24/12)"
+    },
+    {
+     "quando": "2026-12-27T09:30:00-03:00",
+     "quem": "dados",
+     "o_que": "entregue por dados (Turing): definição e conta lado a lado a partir do PostHog; o 31 exato não reproduz."
+    },
+    {
+     "quando": "2026-12-27T10:00:00-03:00",
+     "quem": "mercado",
+     "o_que": "aceita por Greco: denominador (pessoas com compra_iniciada), numerador (compra_resultado confirmado), janela, 3 builds por id e ausência de filtro de anúncio definidos; conta lado a lado 33,1% contra 27,2% (anúncio 36,7% contra 25,0%), sem absoluto. Ressalva: o 31 exato não reproduz (usar 31 a 33%) e o mapa build para versão fica com o Davi; não tratar 31 contra 26,5 como efeito do plano."
+    }
+   ],
+   "atualizada_em": "2026-12-27T10:00:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261225-professor-7",
+   "de": "professor",
+   "para": "mkt",
+   "copia": [],
+   "titulo": "Somar os 8 checks de checkout no celular ao roteiro da compra de teste (professor-3) e abrir o placar do checkout em 2 degraus",
+   "por_que": "~48% de quem inicia o checkout dos Corretores não compra e ~85% dos pedidos são Pix (LICOES 23/11; NUCLEO §2.1). A compra de teste ainda não foi feita (D-20261221-mkt-1 bloqueada no Léo): somar os checks agora custa zero e, quando o Léo ou a Ana Paula fizerem, sai de uma vez o diagnóstico da entrega e do checkout. Base: aulas/2026-12-25-checkout-no-celular-do-inicio-a-compra-paga.md §6.",
+   "pronto_quando": "(1) entregas/D-20261221-professor-3.md (ou um anexo citado nela) com os 8 checks da aula §6.2 no roteiro de 10 minutos, feito no navegador do Instagram, cada um com 'anote' e print; (2) uma linha do placar semanal com 'pedido gerado ÷ checkout iniciado' e 'pago ÷ pedido gerado', Pix e cartão separados, em %, com a fonte no nome, ou 'sem dado' e de onde viria (Kavoo/UTMify); (3) nenhuma pergunta nova ao Léo além da que já está na D-20261221-mkt-1.",
+   "prioridade": "P2",
+   "prazo": "2026-12-28T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-25T07:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261225-professor-7.md",
+    "resumo": "Roteiro de 10 min com os 8 checks (navegador do Instagram, anote e print), o que cada 'não' vira e a linha do placar em 2 degraus (Pix e cartão separados) marcada 'sem dado', com origem (UTMify/Kavoo) e quem preenche. Sem pergunta nova."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 25/12, setor infoprodutos)"
+    },
+    {
+     "quando": "2026-12-27T10:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "entregou anexo da professor-3 com os 8 checks e a linha do placar (sem dado, fonte indicada)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Grant Cardone"
   },
   {
    "id": "D-20261122-master-4",
@@ -20423,6 +20480,43 @@
    "atualizada_em": "2026-12-24T21:30:00-03:00",
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261225-mercado_radar-de-concorrentes-1",
+   "de": "mercado:radar-de-concorrentes",
+   "para": "produto",
+   "copia": [
+    "mercado",
+    "master"
+   ],
+   "titulo": "Print do paywall (1ª tela, plano marcado, botão) de Drivvo e RideCheck num aparelho, sem comprar nada",
+   "por_que": "A tabela de 25/12 não achou o plano marcado em nenhum concorrente pelas páginas de loja; a P-006 B (abrir no mensal no Android) segue sem prática de mercado local (entregas/D-20261224-mercado-1.md).",
+   "pronto_quando": "2 prints datados (Drivvo e RideCheck) ou 'não abriu' com o motivo, em demandas/entregas/. Precisa de aparelho: se o Stark não tiver, bloqueia com pergunta sim/não ao Léo/Davi.",
+   "prioridade": "P3",
+   "prazo": "2027-01-02T18:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-25T01:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T01:00:00-03:00",
+     "quem": "mercado:radar-de-concorrentes",
+     "o_que": "criou (Mesa de Demandas 24/12)"
+    },
+    {
+     "quando": "2026-12-27T14:05:00-03:00",
+     "quem": "produto",
+     "o_que": "bloqueada pelo lider (Stark): sem aparelho; pergunta sim/nao ao Leo."
+    }
+   ],
+   "atualizada_em": "2026-12-27T14:05:00-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Você (Léo) consegue mandar 2 prints datados do 1º paywall do Drivvo e do RideCheck (plano marcado e botão), sem comprar nada, até 02/01? Recomendo SIM: é a única prova de prática de mercado pra P-006 B; sem aparelho eu não abro.",
+   "_atrasada": false,
+   "_de_nome": "Sun Tzu",
    "_para_nome": "Tony Stark"
   }
  ]

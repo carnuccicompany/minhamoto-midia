@@ -76,3 +76,7 @@ Falha sistemática **não está provada**: são 2 relatos, sem registro de envio
 > **Trava de entrega:** o "checkout testado de ponta a ponta" (03/12) só termina no **material aberto no celular**. Sem esse teste feito e os casos de 14 e 19/12 atendidos, não se sobe verba; um novo "não enviado" confirmado na Kavoo segura o próximo passo de +20% até o teste passar.
 
 É proposta: a 053 continua sendo decisão do Léo.
+
+
+## Anexo (27/12): 8 checks de checkout no celular
+O roteiro de 10 minutos acima ganhou os 8 checks de checkout, feitos no navegador do Instagram, em `entregas/D-20261225-professor-7.md`. Mesma compra, mesma pergunta ao Léo.

@@ -123,3 +123,6 @@
 - Iniciativa: "Lote J, janeiro prepara, março assina" (J1 a J3, parecer do Shelby em mkt-4). Alvo (hipótese): 1 gancho J com custo por venda abaixo de 70% do teto em 7 dias fechados e 5 vendas (046); senão corto o ângulo. Depende de: Disney (D-20261224-mkt-1, 27/12), Abecip oficial (mercado-2), OK do Léo, Escobar, UTMify logada.
 - Criei D-20261224-mkt-2 (Turing, vendas da semana ÷ anterior em %, 27/12 12h) pra ter meu número de volta.
 - Cobrar: Turing (D-20261215-mkt-1, D-20261203-mkt-2), Greco (conferir mercado-1 hoje 18h; mercado-4/-2), Shelby (aceite master-5; 032 e compradores ao Léo). Black Friday: NÃO. Pix: cancelado.
+
+## Atualização 2026-12-27
+- Eu devo: conferir se o Léo/Ana Paula fizeram a compra de teste (D-20261221-mkt-1); com os prints, abrir uma linha sim/não por "não" dos 8 checks; cobrar Turing (D-20261224-mkt-2) pela linha do placar do checkout em % (Pix e cartão separados).

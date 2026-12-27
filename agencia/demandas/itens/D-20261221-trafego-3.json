@@ -11,17 +11,30 @@
  "pronto_quando": "Tabela do item (3) de agencia/demandas/entregas/D-20261221-master-1.md preenchida em 27/12 até 12h, só em %, com fonte (API da UTMify ou print do Léo), data e hora da leitura; sem leitura, escrever SEM DADO e por quê. Nenhum R$ nem número absoluto.",
  "prioridade": "P2",
  "prazo": "2026-12-27T12:00:00-03:00",
- "status": "aberta",
+ "status": "aceita",
  "criada_em": "2026-12-22T09:00:00-03:00",
  "fio": "F-009",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261221-trafego-3.md",
+  "resumo": "SEM DADO da UTMify para 20 a 26/12 (sem token, privado fechado, UTMify deslogada, sem print do Léo); tabela escrita com caminhos tentados. Pista Meta 19 a 25/12: ~44% do teto, ~14% da meta (estimativa); 25/12 com lucro negativo."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-22T09:00:00-03:00",
    "quem": "trafego",
    "o_que": "criou (rodada de demandas 22/12)"
+  },
+  {
+   "quando": "2026-12-27T09:30:00-03:00",
+   "quem": "dados",
+   "o_que": "entregue por dados (Turing): placar de 27/12 escrito como SEM DADO com os porquês, conforme o pronto_quando; pedido de print ao Léo."
+  },
+  {
+   "quando": "2026-12-27T10:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "aceita por Pablo Escobar: SEM DADO honesto (UTMify 20 a 26/12) com caminhos tentados, só %, sem R$; pista Meta 19 a 25/12 (44% do teto, 14% da meta, 30 a 99) e dia 25/12 (92%) conferem com merito/resumo-pct.json. Pendente fora da demanda: print da UTMify do Léo; sem leitura UTMify, a escala 053 não sobe."
   }
  ],
- "atualizada_em": "2026-12-22T09:00:00-03:00"
+ "atualizada_em": "2026-12-27T10:00:00-03:00"
 }

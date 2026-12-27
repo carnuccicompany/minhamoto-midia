@@ -162,3 +162,7 @@
 - Entreguei D-20261225-professor-1 (064 pelo repositório, 7 de 8 campos sem dado, indício no cartão final). Aguardando: Léo na 064 (pacote de 25/12).
 - Próximo: D-20261224-mkt-1 (roteiros J1 a J3, P2 27/12 10h); re-render do cartão B (mm.py:392-397 ainda com "7 dias grátis"; nada sobe sem OK do Léo).
 - Sugestão pro Shelby: trocar o texto da 064 no pacote pela versão de 8 campos da entrega.
+
+## 2026-12-27
+- Entreguei D-20261224-mkt-1 (3 roteiros J1 a J3, só texto). Aguardando: Léo (sim/não gravar J2); Sun Tzu (mercado-2, Abecip oficial) pra liberar J1/J3.
+- Próximo: re-render do cartão B (mm.py:392-397 ainda com "7 dias grátis"; nada sobe sem OK do Léo); montar o 1º criativo de janeiro quando a gravação existir.

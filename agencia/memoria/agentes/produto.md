@@ -336,3 +336,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## 2026-12-25
 - fiz: aceitei D-20261221-produto-3 (entrega D-20261224-mercado-1): 4 apps, fontes de loja, 'não abriu' honesto. Plano marcado e botão do paywall só aparecem dentro do app; teste só no Motool (30 dias). Pergunta da P-006 B (mercado abre no mensal?) sem prova: não usar como argumento.
+
+## 2026-12-27 (rodada solo)
+- fiz: atualizei entregas/D-20261221-master-2.md; master-2 e radar-1 bloqueadas pro líder com pergunta sim/não. Sem privado, não estimei a coorte de 3 dias.
+- aprendi: resumo-pct de 26/12 mostra cobranças de 27 a 29/12; a coorte só fecha ~29/12 (a data de 26/12 estava errada em decisoes 23/12 e na minha entrega de 23/12).
+- pendente: print RevenueCat em 29-30/12; Davi (P-006 B).
+
+## Minha ambição (atualizada em 27/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente. **Item:** Macallan 18. Só com prova.

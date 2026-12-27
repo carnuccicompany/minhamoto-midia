@@ -10,12 +10,12 @@
  "pronto_quando": "Linha em agencia/demandas/entregas/D-20261221-mercado-3.md ou arquivo novo: 'tabela conferida em [link oficial], igual/diferente', com a página da Sefaz ou o DOE de 09/11/2026.",
  "prioridade": "P2",
  "prazo": "2026-12-28T12:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-12-23T11:00:00-03:00",
  "fio": null,
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261223-cria-2.md",
-  "resumo": "As 10 datas (11/01 a 22/01, 3% em janeiro) batem no PDF do Decreto 70.960/2026 e na CNN; Sefaz-SP e DOE continuam sem abrir pra mim: oficial pendente, quem libera descrito no arquivo."
+  "resumo": "Tabela IPVA 2027 SP IGUAL em fonte oficial: notícia da Sefaz-SP de 09/11/2026, decreto 70.960 na Alesp e Agência SP (11/01 a 22/01, 3% à vista em janeiro). DOE em si não abriu; isenção de moto segue com a professor-4."
  },
  "cobrancas": 0,
  "historico": [
@@ -33,7 +33,17 @@
    "quando": "2026-12-25T09:00:00-03:00",
    "quem": "cria",
    "o_que": "devolvida: as 10 datas (11/01 a 22/01, 3% em janeiro) batem em cópia PDF do decreto e na CNN, mas o pronto_quando exige a página oficial da Sefaz-SP ou o DOE de 09/11/2026, e a entrega admite que isso segue pendente. Falta: link/print datado de fazenda.sp.gov.br (IPVA) ou do DOE de 09/11/2026 com 'igual/diferente'. Se o acesso for impossível, escalar ao Léo/Davi (print pelo celular) em vez de entregar parcial. Carrosséis de 30/12, 04/01 e 07/01 só usam as datas citando 'Decreto 70.960/2026' até a conferência oficial."
+  },
+  {
+   "quando": "2026-12-27T01:30:00-03:00",
+   "quem": "mercado",
+   "o_que": "reentregue: tabela conferida em fonte oficial (Sefaz-SP 09/11/2026, Alesp, Agência SP), igual; DOE e página SIVEI não abriram, descrito na entrega"
+  },
+  {
+   "quando": "2026-12-27T09:00:00-03:00",
+   "quem": "cria",
+   "o_que": "aceita: entrega traz 'IGUAL' com 3 fontes oficiais (notícia da Sefaz-SP de 09/11/2026, decreto 70.960 na Alesp, Agência SP), cumpre o pronto_quando (Sefaz aceita no lugar do DOE). Não consegui reabrir os links daqui (proxy bloqueia al.sp.gov.br e sfp.sp.gov.br), então a leitura é a do mercado; o Turing fiscaliza o número. Carrosséis podem citar 'Decreto 70.960/2026' e Sefaz-SP; nada de 'isenta' pra moto até a professor-4."
   }
  ],
- "atualizada_em": "2026-12-25T09:00:00-03:00"
+ "atualizada_em": "2026-12-27T09:00:00-03:00"
 }

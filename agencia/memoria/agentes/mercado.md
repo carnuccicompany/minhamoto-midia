@@ -220,3 +220,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - fiz: entrega em entregas/D-20261225-professor-4.md; status bloqueada (lider) com pergunta sim/não. Sefaz-SP, ALESP e fazenda.sp.gov.br recusados pelo proxy (403); WebFetch sem resposta de permissão. Exame (secundária): isenção segue, exige cadastro e licenciamento regulares em 1º/01; venda sem transferência em 30 dias derruba. Só a pauta 1 original cita isenção; 2, 3 e 4 podem ser lidas como promessa.
 - aprendi: o gargalo de SP oficial é a rede da sessão (lista de domínios em claude.ai), não a página. Pedir a liberação direto resolve mais que repetir a tentativa.
 - pendente: frase oficial até 29/12 (pauta de 30/12); Léo/Davi liberam domínios ou colam a frase.
+
+## 2026-12-27 · D-20261223-cria-2 (reentrega)
+- fiz: conferi o IPVA 2027 SP em fonte oficial: notícia da Sefaz-SP de 09/11 (sfp.sp.gov.br/sefaz/noticias/calendarioipva), decreto na Alesp e Agência SP. Igual: 11 a 22/01, 3% em janeiro. Entreguei em entregas/D-20261223-cria-2.md.
+- aprendi: a devolução era por faltar link oficial; o caminho que abriu foi sfp.sp.gov.br/sefaz e al.sp.gov.br, não fazenda.sp.gov.br (robots/permissão). Decreto não fala de moto: isenção continua sem prova.
+- pendente: ler Lei 13.296/2008 art. 9º pra professor-4 (isenção de moto); DOE em si.

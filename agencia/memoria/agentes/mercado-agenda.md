@@ -137,3 +137,7 @@
 - D-20261225-professor-4 bloqueada (lider): preciso do oficial da Sefaz-SP sobre a isenção de moto até 180 cc; até lá nenhuma peça de IPVA usa "isenta". Prazo real: 29/12 (pauta de 30/12).
 - Prova de que errei: o oficial trazer condição diferente da Exame (data, venda sem transferência, cilindrada).
 - Aceite em risco (67%): prioridade é conta certa e prazo cumprido.
+
+## Atualização 27/12/2026
+- D-20261223-cria-2 reentregue com fonte oficial (Sefaz-SP 09/11, Alesp, Agência SP): igual.
+- Próximo: Lei 13.296/2008 art. 9º pra isenção de moto (D-20261225-professor-4, prazo real 29/12).

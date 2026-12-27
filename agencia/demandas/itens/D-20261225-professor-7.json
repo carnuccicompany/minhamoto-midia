@@ -8,16 +8,24 @@
  "pronto_quando": "(1) entregas/D-20261221-professor-3.md (ou um anexo citado nela) com os 8 checks da aula §6.2 no roteiro de 10 minutos, feito no navegador do Instagram, cada um com 'anote' e print; (2) uma linha do placar semanal com 'pedido gerado ÷ checkout iniciado' e 'pago ÷ pedido gerado', Pix e cartão separados, em %, com a fonte no nome, ou 'sem dado' e de onde viria (Kavoo/UTMify); (3) nenhuma pergunta nova ao Léo além da que já está na D-20261221-mkt-1.",
  "prioridade": "P2",
  "prazo": "2026-12-28T18:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-25T07:30:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261225-professor-7.md",
+  "resumo": "Roteiro de 10 min com os 8 checks (navegador do Instagram, anote e print), o que cada 'não' vira e a linha do placar em 2 degraus (Pix e cartão separados) marcada 'sem dado', com origem (UTMify/Kavoo) e quem preenche. Sem pergunta nova."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-25T07:30:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 25/12, setor infoprodutos)"
+  },
+  {
+   "quando": "2026-12-27T10:00:00-03:00",
+   "quem": "mkt",
+   "o_que": "entregou anexo da professor-3 com os 8 checks e a linha do placar (sem dado, fonte indicada)"
   }
  ]
 }

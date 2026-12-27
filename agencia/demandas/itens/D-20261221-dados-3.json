@@ -12,14 +12,14 @@
  "pronto_quando": "Davi responde sim ou não; se sim, o diff em agencia/demandas/entregas/D-20261211-ted-1-avaliacoes.diff é aplicado junto com scripts/banco_frases.py e a 1ª coleta mostra dados/avaliacoes/banco-frases.json com 23 ou mais registros e erros vazio.",
  "prioridade": "P2",
  "prazo": "2026-12-24T12:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-12-21T20:30:00-03:00",
  "fio": "F-008",
  "entrega": {
-  "arquivo": "scripts/avaliacoes.py e scripts/banco_frases.py",
-  "resumo": "Diff do Ted aplicado e testado; o banco só acrescenta. Conferir na 1ª coleta (25/12): banco-frases.json com 23+ registros e status sem ERRO."
+  "arquivo": "agencia/demandas/entregas/D-20261221-dados-3.md",
+  "resumo": "Prova da 1ª coleta com o patch: commit 0aa3d1c (26/12 13:20 -03, bot) gerou/manteve dados/avaliacoes/banco-frases.json com 23 registros (Play 14, App Store 9), status das lojas ok e sem erros. Acréscimo real ainda não provado (23 = 23); checagem de rotina."
  },
- "cobrancas": 2,
+ "cobrancas": 3,
  "historico": [
   {
    "quando": "2026-12-21T20:30:00-03:00",
@@ -55,9 +55,24 @@
    "quando": "2026-12-25T21:49-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 2: prazo vencido há 33 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-27T08:42-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 3: prazo vencido há 68 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2026-12-27T09:30:00-03:00",
+   "quem": "dados",
+   "o_que": "reentregue por dados (Turing): conferi o repositório hoje; banco-frases.json com 23 registros na coleta 0aa3d1c (26/12 16:20 UTC), status sem erro. Prova no arquivo de entrega."
+  },
+  {
+   "quando": "2026-12-27T10:00:00-03:00",
+   "quem": "dados",
+   "o_que": "aceita por dados (Turing): conferi no repositório. banco-frases.json existe com 23 itens (coletas 0eb7c7c e 0aa3d1c, bot), ultimas.json de 26/12 16:20 UTC com Play e App Store 'ok' e sem campo de erro. Cumpre o pronto_quando. Acréscimo real ainda não provado (23 = 23); fica como checagem de rotina."
   }
  ],
- "atualizada_em": "2026-12-25T21:49-03:00",
+ "atualizada_em": "2026-12-27T10:00:00-03:00",
  "bloqueio": null,
  "pergunta": null
 }
