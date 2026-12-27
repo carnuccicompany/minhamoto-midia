@@ -428,3 +428,8 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - aprendi: coleta levou ~4 min; um loop de espera dentro de um único comando estourou os 2 min do Bash, então usar sleeps curtos separados. HEAD solto de novo (`git checkout main`).
 - recebi: —
 - pendente: OK do Léo nos rascunhos já avisados (não reavisar). Segunda 28/12 reescrevo "Minha ambição".
+
+## 2026-12-27 13:30
+- fiz: coleta 27/12 16:17Z (Play 2, App Store 6). 1 avaliação nova: Play 1★ "sagrado" (d891710e, v1.0.9, Galaxy F55); escrevi rascunho (texto contraditório com a nota, provável toque errado; ofereci suporte e ajuste da nota). Avisei o Léo. Sem extra novo.
+- aprendi: coleta leva ~3 min (dois sleeps curtos).
+- pendente: OK do Léo no rascunho novo e nos já avisados (adc1303f, App Store ...7784).
