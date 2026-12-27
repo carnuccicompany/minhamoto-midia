@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-26T21:39:00-03:00",
+ "rodada": "2026-12-27T08:39:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as MM SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado por falha.",
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: já rodou hoje 00h40 (SUCCEEDED); P1 só master-2 (em andamento, prazo 27/12 20h) e professor-1 (entregue, aguardando conferência); nenhuma atrasada 2d+",
+  "Mesa de Demandas disparada 1x (P1 master-2 em andamento, prazo hoje 20h, e professor-1 entregue aguardando conferência; Mesa não rodou em 27/12)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -29,10 +29,10 @@
  "insights_diario": {
   "data_utc_hoje": "2026-12-27",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-26.json",
-  "coletado_em_brt": "2026-12-26T06:07-03:00",
+  "ultimo_arquivo": "dados/insights-2026-12-27.json",
+  "coletado_em_brt": "2026-12-27T06:30-03:00",
   "erros": [],
-  "linha": "insights-2026-12-26.json presente · sem erro; próximo no cron 23h41 BRT"
+  "linha": "insights-2026-12-27.json presente · sem erro"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
@@ -48,7 +48,7 @@
    "aceitas": 261,
    "bloqueadas_lider": 60
   },
-  "mesa": "rodou 26/12 00h40; não disparada nesta rodada"
+  "mesa": "disparada 27/12 08h39 (1x)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
