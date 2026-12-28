@@ -1,0 +1,27 @@
+{
+ "id": "D-20261228-master-2",
+ "de": "master",
+ "para": "produto",
+ "copia": [
+  "dados",
+  "trafego",
+  "master"
+ ],
+ "titulo": "MinhaMoto: com a coorte de 3 dias lida por loja (Turing, 30/12), escrever a linha sim/não da P-006 B (Android abrir no mensal) pro Davi, com o número e a regra de morte",
+ "por_que": "Prioridade 2 do plano de 28/12: a coorte de 3 dias fecha em 29 e 30/12; comparar só com 25,5% (RevenueCat, ≤4 dias), n ≥ 30 por loja, carência fora da conta. O Turing já deve a leitura (D-20261223-produto-1 e D-20261224-trafego-2); sem a linha ao Davi o paywall segue como está.",
+ "pronto_quando": "Linha de 3 a 5 linhas em demandas/entregas/ com id, % por loja e amostra (<30, 30 a 99, 100+), recomendação do Stark e o que muda se n<30 ('sem veredito'). Sem R$ nem número absoluto; hora em toda %.",
+ "prioridade": "P1",
+ "prazo": "2026-12-31T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-28T09:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-28T09:00:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano da semana de 28/12)"
+  }
+ ]
+}

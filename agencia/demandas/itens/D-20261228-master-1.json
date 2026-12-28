@@ -1,0 +1,26 @@
+{
+ "id": "D-20261228-master-1",
+ "de": "master",
+ "para": "trafego",
+ "copia": [
+  "dados",
+  "master"
+ ],
+ "titulo": "Corretores: calendário dos degraus da 053 (+20% em AP-1 e LC8, até 5 degraus) pronto pra ligar no minuto do sim, com a conta de saldo antes de cada degrau e a regra pro dia sem UTMify",
+ "por_que": "Prioridade 1 do plano de 28/12: lucro por dia dos Corretores em ~15% da meta (Meta, 21 a 27/12) e meta de 20% a 25% na semana; a 053 está sem resposta há 13 dias e, sem a UTMify lida, a regra de 21/12 proíbe subir.",
+ "pronto_quando": "Arquivo em demandas/entregas/ com: degraus por dia, saldo mínimo antes de cada um (conta do professor-1 de 23/12), os 3 freios, e a leitura de substituição quando a UTMify estiver deslogada (Meta com fator de correção, só em %, dizendo a hora). Sem R$ absoluto. Nada sobe sem o sim dos sócios.",
+ "prioridade": "P1",
+ "prazo": "2026-12-29T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-28T09:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-28T09:00:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano da semana de 28/12)"
+  }
+ ]
+}

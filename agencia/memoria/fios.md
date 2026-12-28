@@ -166,3 +166,9 @@ Reuniões do Conselho até hoje: 20/11, 22/11, 23/11, 24/11 e 26/11 (5). Fio que
 - **F-002** modelo: dormente; fecho em 28/12 se ninguém falar.
 - **Registro do Conselho 24/12 (1 linha por fala):** Disney: cartão B no ar-zero (re-render, F2-1 primeiro), nada sobe. Turing: integração RevenueCat → PostHog ou a hipótese morre; leitura única de 27/12 com corte 26/12 23h59. Escobar: portão de 26/12 (verba nova só com coorte de 3 dias ≥ 25,5% por loja, n ≥ 30). Stark: cartão recusado sem aviso no app (mensagens da loja desligadas desde 16/11). Bezos: 1–3★ com OK em 72 h; 3★ do Play sai da janela em ~27/12. Greco: "quem abre no mensal vende" (conta a refazer, ver F-010). Cardone: lote J (janeiro prepara, março assina).
 - **Mudanças de posição:** Turing (corte e hora da leitura única fixados; deixou de esperar 26/12 sem data), Escobar (comparar só com 25,5%, nunca 37,4%), Bezos (matou a aposta "Loja sem promessa quebrada").
+
+## Estado em 28/12 (plano da semana; ronda do Shelby)
+- **F-002** modelo: **FECHADO em 28/12.** Sem passo desde 07/12 e ninguém falou até hoje, como avisado nas atas de 21/12 e 24/12. Reabre só com pedido novo (SEU modelo vira ideia de depois).
+- **F-009** Corretores: 053 sem resposta há 13 dias; 032 há mais de 3 semanas; UTMify sem dado desde 26/12 ~20h35. Meta, 21 a 27/12: custo por compra ~49% do teto, lucro por dia ~15% da meta (plano esperava 13%: bateu). Plano de 28/12: D-20261228-master-1 (Escobar) e -3 (Cardone).
+- **F-010** 1.0.9 (3 dias): semana de 21/12 fechou em 22% do alvo (esperado 10% a 15%). A coorte de 3 dias fecha em **29 e 30/12** (Arquivista, leitura 27/12 21h29), não em 26/12 como a ata de 24/12 dizia. Portão de verba do app em 30/12. Plano de 28/12: D-20261228-master-2 (Stark).
+- **Registro do plano de 28/12:** pacote de 25/12 segue sem resposta (3 dias); o recado de hoje leva só a 053.

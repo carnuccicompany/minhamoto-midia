@@ -1,13 +1,101 @@
 {
- "atualizado": "2026-12-27T08:51-03:00",
+ "atualizado": "2026-12-28T08:46-03:00",
  "resumo": {
-  "abertas": 9,
+  "abertas": 14,
   "atrasadas": 0,
-  "entregues": 9,
+  "entregues": 10,
   "aceitas": 266,
   "bloqueadas_lider": 62
  },
  "demandas": [
+  {
+   "id": "D-20261228-master-1",
+   "de": "master",
+   "para": "trafego",
+   "copia": [
+    "dados",
+    "master"
+   ],
+   "titulo": "Corretores: calendário dos degraus da 053 (+20% em AP-1 e LC8, até 5 degraus) pronto pra ligar no minuto do sim, com a conta de saldo antes de cada degrau e a regra pro dia sem UTMify",
+   "por_que": "Prioridade 1 do plano de 28/12: lucro por dia dos Corretores em ~15% da meta (Meta, 21 a 27/12) e meta de 20% a 25% na semana; a 053 está sem resposta há 13 dias e, sem a UTMify lida, a regra de 21/12 proíbe subir.",
+   "pronto_quando": "Arquivo em demandas/entregas/ com: degraus por dia, saldo mínimo antes de cada um (conta do professor-1 de 23/12), os 3 freios, e a leitura de substituição quando a UTMify estiver deslogada (Meta com fator de correção, só em %, dizendo a hora). Sem R$ absoluto. Nada sobe sem o sim dos sócios.",
+   "prioridade": "P1",
+   "prazo": "2026-12-29T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-28T09:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana de 28/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261228-master-3",
+   "de": "master",
+   "para": "infoprodutos",
+   "copia": [
+    "mkt",
+    "master"
+   ],
+   "titulo": "Corretores: pacote de 10 minutos pelo celular pra aplicar a 032 (página) e a 026 (acesso dos 2 compradores), com o print datado da garantia de 30 dias",
+   "por_que": "Prioridade 3 do plano de 28/12: a 032 tem mais de 3 semanas sem resposta e o Léo viaja; versão curta e de um toque aumenta a chance de sair. Hipótese: clique → checkout de ~16% para 20%. Cardone segue em 'lapidar ou cortar' na Folha de 01/01.",
+   "pronto_quando": "Arquivo em demandas/entregas/ com os 8 itens em ordem de 1 toque cada, o texto pronto da 026 pro comprador, e a leitura que ele fará em 03/01 (14 dias ou 100 compras). Ganchos de janeiro só com a Abecip oficial (D-20261221-mercado-2).",
+   "prioridade": "P1",
+   "prazo": "2026-12-30T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-28T09:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana de 28/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "infoprodutos"
+  },
+  {
+   "id": "D-20261228-master-2",
+   "de": "master",
+   "para": "produto",
+   "copia": [
+    "dados",
+    "trafego",
+    "master"
+   ],
+   "titulo": "MinhaMoto: com a coorte de 3 dias lida por loja (Turing, 30/12), escrever a linha sim/não da P-006 B (Android abrir no mensal) pro Davi, com o número e a regra de morte",
+   "por_que": "Prioridade 2 do plano de 28/12: a coorte de 3 dias fecha em 29 e 30/12; comparar só com 25,5% (RevenueCat, ≤4 dias), n ≥ 30 por loja, carência fora da conta. O Turing já deve a leitura (D-20261223-produto-1 e D-20261224-trafego-2); sem a linha ao Davi o paywall segue como está.",
+   "pronto_quando": "Linha de 3 a 5 linhas em demandas/entregas/ com id, % por loja e amostra (<30, 30 a 99, 100+), recomendação do Stark e o que muda se n<30 ('sem veredito'). Sem R$ nem número absoluto; hora em toda %.",
+   "prioridade": "P1",
+   "prazo": "2026-12-31T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-28T09:00:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana de 28/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Tony Stark"
+  },
   {
    "id": "D-20261127-professor-2",
    "de": "professor",
@@ -1406,30 +1494,91 @@
    "_para_nome": "Thomas Shelby"
   },
   {
-   "id": "D-20261224-dados-3",
-   "de": "dados",
-   "para": "dados:relatorio-semanal",
-   "copia": [],
-   "titulo": "Relatório de 28/12: hora em toda %, coorte de 3 dias separada da de 7 e alcance 28d com a data da coleta",
-   "por_que": "O relatório de 21/12 trouxe 'pagantes novos 12% do alvo' quando a meta fechou 13% (leitura posterior): sem hora a % parece erro. A semana de 21/12 está em 5,0% (23/12 22h36, amostra <30) e a coorte de 3 dias fecha em 26/12; misturar com a de 7 dias (28% do total, 35,9% dos resolvidos) engana.",
-   "pronto_quando": "Até 28/12 08h, dados/relatorios/2026-12-28.md com: (1) toda % com data e hora da leitura; (2) teste → pago de 3 dias em linha própria, resolvidos × em carência, só do resumo-pct.json (sem dado se faltar); (3) alcance 28d e seguidores de 21 a 27/12 em % e a data da coleta, sinalizando valor repetido; (4) a linha 'isso aproxima do lucro diário?'. Sem número absoluto.",
-   "prioridade": "P3",
-   "prazo": "2026-12-28T08:00:00-03:00",
+   "id": "D-20261228-professor-1",
+   "de": "professor",
+   "para": "master",
+   "copia": [
+    "dados",
+    "master:secretario-do-conselho"
+   ],
+   "titulo": "Calendário tributário 2027 mudou: cobrança de CBS/IBS em 01/03/2027 (Ato Conjunto RFB/CGIBS 27, 22/12). Corrigir onde a casa diz '01/01: CBS cheia' e levar 1 pergunta ao contador via Léo",
+   "por_que": "O NÚCLEO de direção-geral, a aula de 11/12 e o NÚCLEO do Tráfego diziam que a CBS cheia começava em 01/01/2027 e que a fatura da Meta de janeiro recalculava o CPA de equilíbrio. Pela imprensa especializada (esimplesauditoria 24/12, Portal Reforma Tributária 23/12), a cobrança só começa em 01/03/2027 e o Simples puro não muda nada até 28/02. Conta errada de imposto muda o lucro diário do Protocolo e a escala 053. Fontes em conhecimento/areas/direcao-geral/NOVIDADES.md (28/12).",
+   "pronto_quando": "(1) grep em agencia/ e diretoria/ por '01/01/2027' ligado a CBS/imposto e cada linha corrigida ou marcada 'mudou em 22/12' (lista arquivo:linha na entrega); (2) 1 pergunta sim/não pronta pro Léo levar ao contador: 'a empresa segue no Simples puro em 2027 e o infoproduto e o app entram na NFS-e nova só em 01/03/2027?'; (3) texto oficial (DOU ou Receita) aberto ou 'não abriu' dito. Sem R$. Entrega em agencia/demandas/entregas/D-20261228-professor-1.md.",
+   "prioridade": "P2",
+   "prazo": "2026-12-31T08:00:00-03:00",
    "status": "aberta",
-   "criada_em": "2026-12-24T19:50:00-03:00",
-   "fio": "F-001",
+   "criada_em": "2026-12-28T07:30:00-03:00",
+   "fio": null,
    "entrega": null,
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-24T19:50:00-03:00",
-     "quem": "dados",
-     "o_que": "criou (Conselho r1 24/12)"
+     "quando": "2026-12-28T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 28/12)"
     }
    ],
    "_atrasada": false,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Ernest Hemingway"
+   "_de_nome": "professor",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261228-professor-2",
+   "de": "professor",
+   "para": "trafego",
+   "copia": [
+    "dados",
+    "mkt"
+   ],
+   "titulo": "Portão S (sinal) no pacote da escala 053: 4 linhas sim/não pro Léo ler no Gerenciador de Eventos (EMQ da compra, Pixel+servidor deduplicados, uma Purchase com valor, compras Meta ÷ pedidos pagos) e trocar 'fatura de janeiro' por 'fatura de março' no CPA de equilíbrio",
+   "por_que": "Escalar com sinal duplicado ou sem correspondência faz a Meta otimizar pro público errado e o CPA sobe justo na escala que paga o Protocolo. Hoje ninguém sabe se a Kavoo manda a compra pela API de Conversões, qual o EMQ, nem se há Purchase automática (prazo dos eventos automáticos até 10/01). Base: aula conhecimento/areas/trafego/aulas/2026-12-28-qualidade-do-sinal-capi-emq-e-deduplicacao.md §6; doc oficial da Meta (EMQ 0–10, cobertura 75%).",
+   "pronto_quando": "(1) as 4 linhas do portão S, cada uma respondível com print/sim/não pelo Léo pelo celular (com o caminho no Gerenciador marcado [confirmar] onde não for conhecido), juntas da conferência dos eventos automáticos numa única mensagem; (2) a regra 'razão Meta ÷ pedidos pagos > 1,1 por 2 dias = congela escala' escrita no pacote da 053; (3) memoria/agentes/trafego.md e o pacote sem 'fatura de janeiro' recalculando o CPA (passa a março). Nada sobe, nada se liga. Só %.",
+   "prioridade": "P2",
+   "prazo": "2026-12-31T08:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-28T07:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 28/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261228-professor-3",
+   "de": "professor",
+   "para": "master",
+   "copia": [
+    "mkt",
+    "trafego"
+   ],
+   "titulo": "Mapa de uso de dado de marketing (3 linhas) e conferência da política de privacidade da página dos Corretores: lista de compradores na Meta, Pixel/API de Conversões com e-mail/telefone em hash, e-mail de pós-venda",
+   "por_que": "A exclusão 'Compradores Mapa' e a API de Conversões (regras de venda do Tráfego) usam dado pessoal; pela ANPD (Guia de Legítimo Interesse, 2024) só valem com aviso, dado mínimo, teste de balanceamento e opt-out fácil. Reclamação ou denúncia por uso sem aviso é risco pra conta de anúncio que paga o Protocolo. Aula: conhecimento/areas/direcao-geral/aulas/2026-12-28-lgpd-no-marketing-publico-de-clientes-pixel-e-recuperacao.md §5.",
+   "pronto_quando": "(1) tabela de 3 linhas (uso, finalidade, base legal, onde está o aviso hoje, como a pessoa diz 'não', prazo de guarda); (2) a política de privacidade da página de vendas/checkout lida e dita: cita ou não o envio de dados à Meta pra medir anúncio (frase copiada ou 'não cita'), com link; (3) se faltar, 1 sim/não pro Léo com o texto proposto (2 frases) e a recomendação de advogado se for o caso. Nenhum dado de cliente no arquivo. Entrega em agencia/demandas/entregas/D-20261228-professor-3.md.",
+   "prioridade": "P2",
+   "prazo": "2026-12-31T08:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2026-12-28T07:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 28/12)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261221-mercado-2",
@@ -20282,6 +20431,37 @@
    "_atrasada": false,
    "_de_nome": "Alan Turing",
    "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261224-dados-3",
+   "de": "dados",
+   "para": "dados:relatorio-semanal",
+   "copia": [],
+   "titulo": "Relatório de 28/12: hora em toda %, coorte de 3 dias separada da de 7 e alcance 28d com a data da coleta",
+   "por_que": "O relatório de 21/12 trouxe 'pagantes novos 12% do alvo' quando a meta fechou 13% (leitura posterior): sem hora a % parece erro. A semana de 21/12 está em 5,0% (23/12 22h36, amostra <30) e a coorte de 3 dias fecha em 26/12; misturar com a de 7 dias (28% do total, 35,9% dos resolvidos) engana.",
+   "pronto_quando": "Até 28/12 08h, dados/relatorios/2026-12-28.md com: (1) toda % com data e hora da leitura; (2) teste → pago de 3 dias em linha própria, resolvidos × em carência, só do resumo-pct.json (sem dado se faltar); (3) alcance 28d e seguidores de 21 a 27/12 em % e a data da coleta, sinalizando valor repetido; (4) a linha 'isso aproxima do lucro diário?'. Sem número absoluto.",
+   "prioridade": "P3",
+   "prazo": "2026-12-28T08:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-24T19:50:00-03:00",
+   "fio": "F-001",
+   "entrega": "dados/relatorios/2026-12-28.md",
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-24T19:50:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (Conselho r1 24/12)"
+    },
+    {
+     "quando": "2026-12-28T08:45:00-03:00",
+     "quem": "dados:relatorio-semanal",
+     "o_que": "entregou: (1) % com data e hora; (2) coorte de 3 dias em linha própria, sem dado fechado (fecha ~29-30/12; resolvidos x carência sem dado na ponte); (3) alcance 28d e seguidores 21 a 27/12 em %, com hora da coleta e 'repetido' marcado; (4) linha do lucro diário. Sem número absoluto de negócio. Atraso de ~45 min: a tarefa dispara às 08h26."
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Ernest Hemingway"
   },
   {
    "id": "D-20261221-mercado-3",

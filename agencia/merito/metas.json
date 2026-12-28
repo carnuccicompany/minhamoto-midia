@@ -4,8 +4,8 @@
  "status": "ativa",
  "onde_fica_o_numero": "Alvo e resultado absolutos ficam no repositório privado carnucci-dados (metas/metas.json e resumo/meta_pct.json). Aqui só a % e o degrau.",
  "semana_atual": {
-  "inicio": "2026-12-21",
-  "pct": 12.0
+  "inicio": "2026-12-28",
+  "pct": 0.0
  },
  "historico": [
   {
@@ -46,9 +46,15 @@
   },
   {
    "semana": "2026-12-21",
+   "status": "fechada",
+   "pct": 22.0,
+   "nota": "Semana aberta em 21/12 (resumo/meta_pct.json, 0,0% às 06h05). Plano de 21/12 espera 10% a 15% (hipótese). Folha de 25/12: 12,0% do alvo na leitura de 24/12 22h29 (merito/resumo-pct.json, amostra <30, 4º dia); a leva de testes de 20 a 22/12 cobra de 23 a 27/12. Avaliada na Folha de 01/01. Fechamento do Shelby (28/12): 22,0% do alvo (merito/resumo-pct.json, leitura de 27/12 21h30, amostra <30, semana fechada; 12% em 24/12, 15% em 25/12, 19% em 26/12). Esperado 10% a 15%: bateu. Degrau 1 não batido; avaliação na Folha de 01/01."
+  },
+  {
+   "semana": "2026-12-28",
    "status": "em andamento",
-   "pct": 12.0,
-   "nota": "Semana aberta em 21/12 (resumo/meta_pct.json, 0,0% às 06h05). Plano de 21/12 espera 10% a 15% (hipótese). Folha de 25/12: 12,0% do alvo na leitura de 24/12 22h29 (merito/resumo-pct.json, amostra <30, 4º dia); a leva de testes de 20 a 22/12 cobra de 23 a 27/12. Avaliada na Folha de 01/01."
+   "pct": 0.0,
+   "nota": "Semana aberta em 28/12 (resumo/meta_pct.json, 0,0% às 07h31). Plano de 28/12 espera 15% a 25% (hipótese: fim da leva de testes de 20 a 22/12, que cobra até 30/12, com entrada baixa e estável). Coorte de 3 dias fecha em 29 e 30/12. Avaliada na Folha de 08/01."
   }
  ],
  "degrau": {
@@ -56,6 +62,6 @@
   "de": 4,
   "regra": "Bateu o degrau 2 semanas seguidas, sobe pro próximo. O degrau 4 é o alvo do império."
  },
- "pct": 12.0,
- "desde": "2026-12-21"
+ "pct": 0.0,
+ "desde": "2026-12-28"
 }

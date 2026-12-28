@@ -1,0 +1,26 @@
+{
+ "id": "D-20261228-master-3",
+ "de": "master",
+ "para": "infoprodutos",
+ "copia": [
+  "mkt",
+  "master"
+ ],
+ "titulo": "Corretores: pacote de 10 minutos pelo celular pra aplicar a 032 (página) e a 026 (acesso dos 2 compradores), com o print datado da garantia de 30 dias",
+ "por_que": "Prioridade 3 do plano de 28/12: a 032 tem mais de 3 semanas sem resposta e o Léo viaja; versão curta e de um toque aumenta a chance de sair. Hipótese: clique → checkout de ~16% para 20%. Cardone segue em 'lapidar ou cortar' na Folha de 01/01.",
+ "pronto_quando": "Arquivo em demandas/entregas/ com os 8 itens em ordem de 1 toque cada, o texto pronto da 026 pro comprador, e a leitura que ele fará em 03/01 (14 dias ou 100 compras). Ganchos de janeiro só com a Abecip oficial (D-20261221-mercado-2).",
+ "prioridade": "P1",
+ "prazo": "2026-12-30T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-28T09:00:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-28T09:00:00-03:00",
+   "quem": "master",
+   "o_que": "criou (plano da semana de 28/12)"
+  }
+ ]
+}

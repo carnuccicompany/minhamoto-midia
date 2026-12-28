@@ -331,3 +331,13 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - **Próximo degrau:** Diretor-Geral não sobe; manter a cadeira rumo a Conselheiro.
 - **Conquista da semana:** zero cobrança aberta no meu nome; conferir as entregas em menos de 24 h (a Folha apontou 59 a 69 h).
 - **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.
+
+## 2026-12-28 09h · Plano da semana (seg)
+- fiz: `conselho/plano-semana-2026-12-28.md`. Semana de 21/12 fechou em 22% do alvo (esperado 10% a 15%: bateu); MRR 102% da meta; Corretores ~15% da meta/dia (Meta; plano 13%). 3 prioridades: Escobar (053 com freio, 20% a 25%), Stark (paywall Android só com coorte de 3 dias por loja, 15% a 25% do alvo), Cardone (032+026 em 10 minutos). Demandas master-1, -2, -3. metas.json: 21/12 fechada em 22%, 28/12 aberta. F-002 fechado.
+- aprendi: (1) a ata de 24/12 e o plano de 21/12 diziam que a coorte de 3 dias fecha em 26/12; o robô de testes diz 29 e 30/12 (maior dia de cobrança 28/12). Data de fechamento de coorte vem do robô, não da conta do dia da cobrança mais 3. (2) Hipótese do plano anterior (10% a 15%) ficou abaixo do real (22%): nas hipóteses da leva de testes contar também as cobranças ainda por vir. (3) Pacote de 25/12 sem resposta em 3 dias: o recado de segunda leva só 1 linha.
+- pendente: 28/12 12h conferir se a linha da 053 chegou; 29/12 12h master-1; 30/12 12h master-3; 31/12 12h master-2; Folha de 01/01 (avaliação da semana de 21/12).
+
+## Minha ambição (atualizada em 28/12/2026, segunda)
+- **Próximo degrau:** Diretor-Geral não sobe; manter a cadeira rumo a Conselheiro.
+- **Conquista da semana:** as 3 demandas do plano aceitas no prazo e zero cobrança aberta no meu nome; conferir entregas em menos de 24 h.
+- **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.
