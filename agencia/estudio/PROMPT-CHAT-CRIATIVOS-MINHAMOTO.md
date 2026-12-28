@@ -41,6 +41,9 @@ Repo `carnuccicompany/minhamoto-midia`:
 4. `agencia/DESIGN-CORRETORES.md`, seções 0 e 0b: o que o Léo aprovou nos criativos dos Corretores também vale aqui como padrão de acabamento. O K6 nasceu lá.
 5. `agencia/memoria/decisoes.md`: decisões da empresa.
 6. **Criativos que já existem:** antes de inventar, assista/estude o acervo.
+   - **Os 5 criativos de venda NOVOS, aprovados pelo Léo em dez/2026 (comece por eles):** ficam em `agencia/estudio/pecas/ESTILOS-MM-Leo/`, arquivos que começam com **F** (F = família de criativo; os R1-5/R1-10 e os quizzes/roncos dessa pasta são Reels/TikTok, não criativo de venda). A ficha de cada um (estilo, roteiro, como renderizar, adendos do Léo) está em `agencia/estudio/pecas/ESTILOS-MM-Leo/FAMILIAS.md`.
+     - F1-1 Antes x depois · F2-1 Acendeu no painel · F3-1 Quanto custa cada km · F4-1 Leve isso pra oficina · F5-1 Carteirinha (cada um com `.mp4`, `- folha.jpg` e `- recortes.jpg`; a folha é o jeito mais rápido de ver o vídeo sem abrir).
+     - Link direto: https://github.com/carnuccicompany/minhamoto-midia/tree/main/agencia/estudio/pecas/ESTILOS-MM-Leo
    - Os criativos de venda antigos do MinhaMoto: os "Bento", "Se você não quer se piii", "3 coisas", os "Curtos" e os G0x.
    - O lote VENDA-MM-R1 (`agencia/estudio/pecas/VENDA-MM-R1/`), com o que foi reprovado e por quê.
    - Os K aprovados dos Corretores (`agencia/estudio/motores/corretores/`).
