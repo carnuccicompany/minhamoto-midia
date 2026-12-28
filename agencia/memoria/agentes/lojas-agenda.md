@@ -142,3 +142,8 @@
 - Novas: D-20261224-lojas-1 (Shelby, P1 25/12 12h), D-20261224-lojas-2 (Ted, P3 31/12).
 - Cobrar: lojas-5 (Ted, vencida 24/12 18h, cobrança 1), lojas-1 de 21/12 e 14/12 (Léo), lojas-4, professor-2/3 (Davi, trader 01/02/2027), produto-5 (Davi).
 - Calendário: 24/12 pagamento do Play (Vigia: sem confirmação); 27/12 Play adc1303f sai da janela; 29/12 lembrar Apple 12/01/2027; 15/01 prazo interno trader; 01/02 trader; 15/02 DEX.
+
+## Atualização 28/12 (relatório semanal)
+- Play 4,0 (Console 25/12), iOS 4,3 na janela; sem proposta de ASO; sem demanda nova. 5 rascunhos parados no Léo (iOS 3★ de 08/12 há 20 dias; Play 3★ adc1303f/ba679ee0 fora da janela, só Console; Play 1★ d9b07cd5 sai da janela ~02/01).
+- Aposta "3★ respondido em 72 h" fora do rumo (nota foi pra baixo); decidir manter ou matar em 07/01/2027 conforme o OK do Léo.
+- Calendário: 28/12 12h conferir se a linha do trader chegou ao Davi; 28/12 20h D-20261221-dados-4 (3 ids do iOS: são respostas publicadas fora da janela da coleta); 29/12 lembrar Apple 12/01/2027; 15/01 prazo interno trader; 01/02 trader; 15/02 DEX.

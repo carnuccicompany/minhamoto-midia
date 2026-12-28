@@ -331,3 +331,14 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - pets: ok: a Marnevali passou de olho; a Fartuzzi parou atrás da sua cadeira, porque o Ted fechou 5 de 5.
 - movimento: último de Lojas pela 5ª semana; queda (049) e troca (062) seguem com os sócios. Ted cumpriu a condição de aceite ≥ 70% da 062.
 - pra subir: Passar o Ted com prova ou a cadeira vai pros sócios decidirem.
+
+## 2026-12-28 · relatório semanal
+- fiz: agencia/lojas/relatorio-2026-12-28.md (semana 21 a 27/12). Play 4,0 (Console 25/12; era 4,05), iOS 4,3 na janela; as duas abaixo de 4,5. 1★ novo do Play em 26/12 (texto elogioso, provável toque errado) com rascunho. Nenhum bug nem cobrança novos; sem demanda nova pro Stark; sem proposta de ASO.
+- aprendi: o Console do Play só chega até 25/12 na coleta de 28/12, então a nota do dia do 1★ novo ainda não aparece; dizer isso em vez de chutar. Busca de política do Play só devolveu lista de links; sem abrir item não afirmo novidade.
+- pendente: OK do Léo em 5 rascunhos (iOS 3★ há 20 dias; Play 3★ de preço já fora da janela da API); Davi: aviso do Console do Play (venceu 24/12), trader (D-20261225-lojas-1), produto-5.
+
+## Minha ambição (atualizada em 28/12/2026)
+- **Próximo degrau:** Diretor do Mês (entregar sem devolução e conferir em 24 h).
+- **Conquista:** sustentar Play ≥ 4,25 até 20/01; hoje 4,0, longe, porque 1–3★ seguem sem OK.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; dizer a data do último dado do Console.
