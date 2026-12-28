@@ -1,0 +1,35 @@
+{
+  "id": "D-20261228-mkt-2",
+  "de": "mkt",
+  "para": "cria",
+  "copia": [
+    "mkt",
+    "cria",
+    "master"
+  ],
+  "titulo": "Corretores: pacote de gravação do J2 ('caminho do aceite às chaves') pro celular da Ana Paula, 1 gancho por vez",
+  "por_que": "Os 3 roteiros de janeiro estão aceitos (D-20261224-mkt-1), mas J1 e J3 esperam a Abecip oficial (D-20261221-mercado-2, em cobrança) e só o J2 está liberado sem condição. Gancho e corpo são falas novas e só a voz da Ana Paula vale (DESIGN-CORRETORES): sem gravação não existe criativo novo, e hoje o custo por venda depende de poucos anúncios (plano de 28/12, prioridade 1). Hipótese do lote J: pelo menos 1 gancho com custo por venda abaixo de 70% do teto em 7 dias fechados e 5 vendas.",
+  "pronto_quando": "Arquivo em demandas/entregas/ com: fala do J2 palavra a palavra em blocos de até 2 frases (ela grava de frente, no celular), enquadramento e luz em 3 linhas, nome de arquivo sugerido, e a lista do que já existe aproveitável (CTA 'Clique em Saiba Mais'). Cada fala com a linha do DESIGN-CORRETORES que a autoriza. Só texto: nada gravado, subido ou gasto; nada de IA de voz ou rosto.",
+  "prioridade": "P2",
+  "prazo": "2026-12-31T18:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-28T20:30:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-mkt-2.md",
+    "resumo": "Pacote de gravação do J2: 3 blocos (gancho 11 palavras, corpo, fecho) com a linha do DESIGN que autoriza cada um, enquadramento/luz em 3 linhas, nomes de arquivo, lista do que já existe (CTA Saiba Mais). Só texto; pergunta sim/não ao Léo pronta."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T20:30:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-28T23:10:00-03:00",
+      "quem": "cria",
+      "o_que": "entregou: Pacote de gravação do J2: 3 blocos (gancho 11 palavras, corpo, fecho) com a linha do DESIGN que autoriza cada um, enquad"
+    }
+  ]
+}

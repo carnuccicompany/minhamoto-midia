@@ -166,3 +166,10 @@
 ## 2026-12-27
 - Entreguei D-20261224-mkt-1 (3 roteiros J1 a J3, só texto). Aguardando: Léo (sim/não gravar J2); Sun Tzu (mercado-2, Abecip oficial) pra liberar J1/J3.
 - Próximo: re-render do cartão B (mm.py:392-397 ainda com "7 dias grátis"; nada sobe sem OK do Léo); montar o 1º criativo de janeiro quando a gravação existir.
+
+## 2026-12-28 · Conselho (r1)
+- Iniciativa: "Cartão B pronto antes do portão de 30/12" (re-render F2-1, depois F1-1, cartão "Experimente o MinhaMoto Pro"; pacote de texto da aula de 25/12 com busca de proibidas). Critério antes: 30+ iniciados por braço, Android e iOS separados, contra os 2 legados; abaixo disso "sem veredito". Sem baseline, sem % prometido.
+- Criadas: D-20261228-cria-1 (Shelby, sim/não condicional ao Léo, P2 30/12 12h, bloqueada pro líder), D-20261228-cria-2 (Turing, coorte de 3 dias por loja e por origem, P2 31/12 12h).
+- Cobrar: D-20261214-cria-1 (K<n>, 13 dias), D-20261217-cria-3, conferência da D-20261225-professor-1.
+- Devo: render do B (mm.py:392-397 ainda "7 dias grátis"). PIL e ffmpeg existem na nuvem: fazer na próxima rodada de demandas, guardado, nada sobe.
+- Próximo: pacote de texto dos 5 estilos; ler a coorte de 30/12 antes de falar de verba.

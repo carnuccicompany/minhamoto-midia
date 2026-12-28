@@ -1,0 +1,40 @@
+{
+  "id": "D-20261228-mercado-2",
+  "de": "mercado",
+  "para": "cria",
+  "copia": [
+    "master",
+    "mercado"
+  ],
+  "titulo": "Pauta de isenção do IPVA SP (a 1 do BANCO): reescrever só com a frase oficial e a condição, pra sair em 04/01 se o Léo aprovar",
+  "por_que": "A lei oficial (Alesp, art. 13, X e §2º, Lei 13.296/2008) isenta moto de pessoa física até 180 cm³ somente se estiver regular em registro e licenciamento na data do fato gerador. Os 4 líderes de emplacamento (CG 160, Pop 110i, Biz, NXR160) somavam 92,8% do top 5 na parcial de novembro (car.blog.br citando Fenabrave, secundária), então a dúvida 'minha moto paga?' é de quase todo dono de moto popular. O ângulo 'documento em dia' é o que o app Documentos pode provar; sem a condição na peça vira promessa falsa (professor-4). Efeito em assinantes: gancho de janeiro do MinhaMoto pra o teste de anúncio depois do portão de 30/12; sem número esperado por gancho (não há baseline).",
+  "pronto_quando": "Roteiro/legenda da pauta 1 em agencia/demandas/entregas/D-20261228-mercado-2.md com: escopo na capa ('São Paulo, pessoa física, até 180 cm³'), a frase do §2º entre aspas com link da Alesp, uma linha 'a isenção depende de registro e licenciamento regulares', zero 'isenta pra todos' e zero 'o app garante'; cilindrada de modelo só depois da D-20261228-mercado-1; nada de prazo de teste ('3 dias') sem OK do Léo. Nada sobe sem o Shelby revisar e o Léo aprovar.",
+  "prioridade": "P3",
+  "prazo": "2027-01-02T18:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-28T20:30:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-mercado-2.md",
+    "resumo": "Carrossel de 6 cards e legenda da pauta IPVA SP: escopo na capa, frase do §2º entre aspas com link da Alesp, linha da condição de registro e licenciamento; sem modelo, sem prazo de teste. Frase do §2º vem do adendo do Salvatore: Shelby confere letra por letra."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T20:30:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 28/12)"
+    },
+    {
+      "quando": "2026-12-28T23:10:00-03:00",
+      "quem": "cria",
+      "o_que": "entregou: Carrossel de 6 cards e legenda da pauta IPVA SP: escopo na capa, frase do §2º entre aspas com link da Alesp, linha da co"
+    },
+    {
+      "quando": "2026-12-28T23:50:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceitou: conferi a frase do §2º letra por letra na Alesp hoje ('somente aos veículos em situação regular, na data da ocorrência do fato gerador, quanto às obrigações relativas ao registro e licenciamento'): bate com o card 3; escopo na capa, linha da condição, link, zero 'isenta pra todos'/'app garante', sem modelo e sem prazo de teste. Segue sem subir: falta revisão do Shelby e OK do Léo; card 5 depende do Davi confirmar a build."
+    }
+  ],
+  "atualizada_em": "2026-12-28T23:50:00-03:00"
+}

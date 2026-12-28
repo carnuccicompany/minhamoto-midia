@@ -1,26 +1,39 @@
 {
- "id": "D-20261228-master-3",
- "de": "master",
- "para": "infoprodutos",
- "copia": [
-  "mkt",
-  "master"
- ],
- "titulo": "Corretores: pacote de 10 minutos pelo celular pra aplicar a 032 (página) e a 026 (acesso dos 2 compradores), com o print datado da garantia de 30 dias",
- "por_que": "Prioridade 3 do plano de 28/12: a 032 tem mais de 3 semanas sem resposta e o Léo viaja; versão curta e de um toque aumenta a chance de sair. Hipótese: clique → checkout de ~16% para 20%. Cardone segue em 'lapidar ou cortar' na Folha de 01/01.",
- "pronto_quando": "Arquivo em demandas/entregas/ com os 8 itens em ordem de 1 toque cada, o texto pronto da 026 pro comprador, e a leitura que ele fará em 03/01 (14 dias ou 100 compras). Ganchos de janeiro só com a Abecip oficial (D-20261221-mercado-2).",
- "prioridade": "P1",
- "prazo": "2026-12-30T12:00:00-03:00",
- "status": "aberta",
- "criada_em": "2026-12-28T09:00:00-03:00",
- "fio": null,
- "entrega": null,
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-28T09:00:00-03:00",
-   "quem": "master",
-   "o_que": "criou (plano da semana de 28/12)"
-  }
- ]
+  "id": "D-20261228-master-3",
+  "de": "master",
+  "para": "infoprodutos",
+  "copia": [
+    "mkt",
+    "master"
+  ],
+  "titulo": "Corretores: pacote de 10 minutos pelo celular pra aplicar a 032 (página) e a 026 (acesso dos 2 compradores), com o print datado da garantia de 30 dias",
+  "por_que": "Prioridade 3 do plano de 28/12: a 032 tem mais de 3 semanas sem resposta e o Léo viaja; versão curta e de um toque aumenta a chance de sair. Hipótese: clique → checkout de ~16% para 20%. Cardone segue em 'lapidar ou cortar' na Folha de 01/01.",
+  "pronto_quando": "Arquivo em demandas/entregas/ com os 8 itens em ordem de 1 toque cada, o texto pronto da 026 pro comprador, e a leitura que ele fará em 03/01 (14 dias ou 100 compras). Ganchos de janeiro só com a Abecip oficial (D-20261221-mercado-2).",
+  "prioridade": "P1",
+  "prazo": "2026-12-30T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-28T09:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-master-3.md",
+    "resumo": "Pacote de 10 min pelo celular: 3 perguntas sim/não, texto da 026 pros 2 compradores (modelo de 08/12), os 8 itens da 032 em 1 toque cada com T0 e print datado da garantia de 30 dias, e a leitura de 03/01 (T0, Meta com Meta, freio de 5%, 14 dias e 100 compras). Nada aplicado nem enviado."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T09:00:00-03:00",
+      "quem": "master",
+      "o_que": "criou (plano da semana de 28/12)"
+    },
+    {
+      "quando": "2026-12-28T23:30:00-03:00",
+      "quem": "infoprodutos",
+      "o_que": "entregou o pacote em demandas/entregas/D-20261228-master-3.md; propôs trocar a ordem (página antes da compra de teste, que segue portão da 053); sem número da Abecip; criou D-20261228-mkt-3 (leitura de 03/01 pro Turing)"
+    },
+    {
+      "quando": "2026-12-28T23:55:00-03:00",
+      "quem": "master",
+      "o_que": "aceitou (Shelby): 8 itens da 032 em 1 toque, com T0 e print datado da garantia de 30 dias; texto da 026 sem pedir e-mail/comprovante; leitura de 03/01 com fonte, freio de 5%, 14 dias e 100 compras (avisa que 03/01 é só primeira leitura); nenhum número da Abecip; nada aplicado ou enviado. A troca de ordem (página antes da compra de teste) fica pro Léo decidir. Faltam só as 3 respostas sim/não do Léo."
+    }
+  ]
 }

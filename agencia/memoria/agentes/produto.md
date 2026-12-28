@@ -344,3 +344,8 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 27/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente. **Item:** Macallan 18. Só com prova.
+
+## 2026-12-28 · Conselho r1
+- fiz: r1 + 2 demandas (produto-1 dados, produto-2 lojas). Semana de 21/12 = 22% do alvo (amostra <30), anterior 13% (resumo-pct, 27/12). Coorte de 3 dias fecha 29–30/12.
+- aprendi: três demandas minhas ao dados (23/12-produto-1, 24/12-trafego-2, 24/12-produto-2) constam "aceita" sem arquivo em entregas/; status "aceita" não é entrega. Docs RevenueCat Experiments não dão regra de amostra.
+- pendente: Davi (067, 068, P-006 B); Turing (30/12); master-2 até 31/12 12h; 3 perguntas ao Léo na r1.

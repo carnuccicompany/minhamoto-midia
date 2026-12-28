@@ -1,0 +1,32 @@
+{
+ "id": "D-20261228-lojas-2",
+ "de": "lojas",
+ "para": "lojas:respostas-as-avaliacoes",
+ "copia": [],
+ "titulo": "Redigir 3 textos-modelo de resposta pública (1–2★ com texto elogioso/estrela errada; 3★ de preço sem bug; 3★ de pedido de recurso), de até 350 caracteres, conferidos por script",
+ "por_que": "É o texto que vai dentro da pergunta ao Léo (D-20261228-lojas-1); sem texto dentro ele não responde em 1 palavra. Fonte: rascunhos parados em dados/avaliacoes/ultimas.json (coleta 28/12 16h18Z) e guia agencia/avaliacoes/guia.md; regra 6 do NUCLEO (até 350 caracteres, preço 'R$19,90' sem 'por mês').",
+ "pronto_quando": "Em demandas/entregas/D-20261228-lojas-2.md: os 3 textos, a saída do script (preço e palavras vetadas: 0 achados) e a regra de quando a avaliação NÃO cabe na classe (bug, cobrança, acesso, 'teste'/dias). Sem trecho de cliente nem id completo.",
+ "prioridade": "P2",
+ "prazo": "2026-12-29T12:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-28T20:00:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261228-lojas-2.md",
+  "resumo": "3 textos-modelo (estrela errada, preço sem bug, pedido de recurso) de 206 a 243 caracteres, 0 achados de preço/palavras vetadas no script, com a regra de quando a avaliação sai da classe e a pergunta sim/não pronta. Nada publicado."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-28T20:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "criou (r1 de 28/12)"
+  },
+  {
+   "quando": "2026-12-28T23:30:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "entregou os 3 textos-modelo conferidos por script; nada publicado"
+  }
+ ],
+ "atualizada_em": "2026-12-28T23:30:00-03:00"
+}

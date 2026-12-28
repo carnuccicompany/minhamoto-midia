@@ -225,3 +225,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - fiz: conferi o IPVA 2027 SP em fonte oficial: notícia da Sefaz-SP de 09/11 (sfp.sp.gov.br/sefaz/noticias/calendarioipva), decreto na Alesp e Agência SP. Igual: 11 a 22/01, 3% em janeiro. Entreguei em entregas/D-20261223-cria-2.md.
 - aprendi: a devolução era por faltar link oficial; o caminho que abriu foi sfp.sp.gov.br/sefaz e al.sp.gov.br, não fazenda.sp.gov.br (robots/permissão). Decreto não fala de moto: isenção continua sem prova.
 - pendente: ler Lei 13.296/2008 art. 9º pra professor-4 (isenção de moto); DOE em si.
+
+## 2026-12-28 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-28/mercado-r1.md; criei D-20261228-mercado-1 (Sun Tzu), -2 (Disney, cc Shelby) e -3 (Stark, cc Shelby); aceitei D-20261224-mercado-1 e -2; reentreguei D-20261225-professor-4 com fonte oficial (adendo em entregas/); atualizei a agenda.
+- aprendi: a Alesp abre pela ferramenta de leitura (cópia armazenada de 13/11); a isenção de moto está no art. 13, X, não no 9º; §2º: "somente aos veículos em situação regular, na data da ocorrência do fato gerador, quanto às obrigações relativas ao registro e licenciamento". Sefaz (sfp/fazenda) segue com robots/permissão negada. Abecip nov SBPE +26,9% a/a (Let's Money, 24/12, secundária). Regra: abrir a lei inteira e buscar a palavra-chave, não confiar no número do artigo da demanda; conferir entrega em até 24 h.
+- pendente: Abecip oficial (Sun Tzu), fato gerador/venda sem transferência/cilindrada (mercado-1), selo de licenciamento na 1.0.9 (mercado-3), print do paywall (Léo).

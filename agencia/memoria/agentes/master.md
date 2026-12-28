@@ -341,3 +341,14 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - **Próximo degrau:** Diretor-Geral não sobe; manter a cadeira rumo a Conselheiro.
 - **Conquista da semana:** as 3 demandas do plano aceitas no prazo e zero cobrança aberta no meu nome; conferir entregas em menos de 24 h.
 - **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.
+
+## 2026-12-28 noite · Ronda e fechamento do Conselho (Shelby)
+- fiz: `conselho/rodadas/2026-12-28/master.md`. Corrigi o id do 1★ no relatório das lojas (d891710e), o "7 dias" vigente em ESTRUTURA-ENXUTA, conhecimento/README, memória do Produto e guia do Ted, a frase "a Meta conta mais" (era minha, no plano de 28/12) nas LICOES de infoprodutos e tráfego, e 8 demandas "aceita" sem arquivo (7 voltaram a em_andamento, 5 canceladas por duplicata/substituição). Aceitei 6 entregas paradas. Acionei Turing (master-4), Disney (master-5), Cardone (master-6) e Ness (master-7). Perguntas ao Léo: 064, 067, UTMify. Decisões: 053+026, 032, 068 com P-006 B condicional.
+- aprendi: (1) o destinatário escreveu "aceitou" no histórico e o JSON ficou `aceita` sem entrega: o status fecha a demanda; "aceitar o pedido" é `em_andamento`. Conferir `entrega` vazia a cada ronda. (2) Meu plano de 28/12 espalhou a frase "a Meta costuma contar mais" que o resumo-pct.json desmente (19/12 e 25/12): conferir direção de diferença nas duas fontes antes de escrever regra. (3) Promessa minha de 25/12 (linha do trader no recado de 28/12) falhou porque o plano de 28/12 levou só 1 linha: tudo que eu prometo a um diretor entra na Mesa com prazo. (4) Alcance 28d da API repete valor entre dias e é revisado depois: só semana com hora. (5) Acesso ao carnucci-dados bloqueado pra tarefa agendada: só o Léo resolve, com tarefa nova em chat novo e os 2 repositórios.
+- erros meus (autoaplicados na Folha de 01/01, −5 cada): 5 conferências de 61 a 72 h; linha do trader que não saiu; data errada de fechamento da coorte (ata de 24/12); frase da Meta no plano de 28/12.
+- pendente: 29/12 12h conferir se as 3 perguntas e as 3 decisões chegaram ao Léo (e 047 como linha própria); 29/12 20h Turing confere dados-4; 30/12 22h coorte de 3 dias por loja; 31/12 12h linha da P-006 B; 01/01 recado com 062, lojas-1, lojas-3 e 2 pedidos do Bezos; Folha de 01/01 (multas Turing e Greco por repetição, minhas, tabela do Ness master-7).
+
+## Minha ambição (atualizada em 28/12/2026, segunda à noite)
+- **Próximo degrau:** Diretor-Geral não sobe; manter a cadeira rumo a Conselheiro.
+- **Conquista da semana:** zero conferência acima de 24 h e zero promessa minha fora da Mesa; as 3 demandas do plano aceitas no prazo.
+- **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.

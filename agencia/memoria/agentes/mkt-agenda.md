@@ -126,3 +126,13 @@
 
 ## Atualização 2026-12-27
 - Eu devo: conferir se o Léo/Ana Paula fizeram a compra de teste (D-20261221-mkt-1); com os prints, abrir uma linha sim/não por "não" dos 8 checks; cobrar Turing (D-20261224-mkt-2) pela linha do placar do checkout em % (Pix e cartão separados).
+
+## Atualização 2026-12-28 (rodada 1)
+- Iniciativa: "J2 gravado e no ar" (único gancho de janeiro liberado sem Abecip oficial). Alvo (hipótese): custo por venda < 70% do teto em 7 dias fechados e 5 vendas (046); senão corto o ângulo. Depende de: gravação da Ana Paula (D-20261228-mkt-2), OK do Léo, Escobar, UTMify de volta.
+- Criei D-20261228-mkt-1 (Turing, vendas 21–27/12 ÷ 14–20/12 em %, 31/12 12h) e -mkt-2 (Disney/cria, pacote de gravação do J2, 31/12 18h).
+- Eu devo: D-20261228-master-3 (P1, 30/12 12h); conferir mkt-1 e mkt-2 no dia da entrega. Cobrar: Greco (D-20261221-mercado-2, venceu 28/12 12h), Turing (D-20261215-mkt-1), Shelby/Léo (032, 053, 026). Black Friday: NÃO. Pix: cancelado.
+
+## Atualização 2026-12-28 (noite)
+- Entreguei D-20261228-master-3 (pacote de 10 min: 026, 032 em 8 toques, leitura de 03/01) e D-20261228-master-6 (frase "Meta conta mais, 15% é teto" retirada da r1 e da mkt-1). Criei D-20261228-mkt-3 (Turing, leitura de 03/01, P3).
+- Regra minha: lucro/dia dos Corretores só no formato "pela Meta, período, hora, amostra, sem fator"; nunca "teto" nem "piso".
+- Eu devo: conferir mkt-1, mkt-2 e mkt-3 no dia da entrega; cobrar o Léo (3 sim/não do pacote). Leitura de 03/01 só com T0.

@@ -1,0 +1,49 @@
+{
+  "id": "D-20261228-dados-1",
+  "de": "dados",
+  "para": "produto",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "Mapa build → versão e dia/hora de cada loja (1.0.9) pra fechar a conta do ~31% e a coorte de 3 dias por loja",
+  "por_que": "A coorte de 3 dias é lida em 30/12 por loja (D-20261228-master-2, P1 31/12 12h), mas no PostHog build é id (mx...), não versão; sem o mapa, a leitura mistura builds antigos. Meta: pagantes novos por semana (semana de 21/12 fechou em 22% do alvo, ponte 27/12 21h30). D-20261221-dados-2 está bloqueada nisso desde 24/12.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261228-dados-1.md com 1 linha por build (id mx..., versão, loja, dia e hora de liberação, fonte). Onde o Davi não confirmou: 'sem dado + quem libera'. Sem R$ nem número absoluto.",
+  "prioridade": "P1",
+  "prazo": "2026-12-29T20:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-28T16:00:00-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-dados-1.md",
+    "resumo": "O id mx... é Date.now() em base 36 (vite.config.ts:16): decodificado dá a hora do build em BRT, e o último commit anterior dá a versão. 5 builds mapeados (mx9s6v0g 1.0.5, mxf2rfne 1.0.6, mxqiq3e0 1.0.8, mxsexwod iOS 1.0.9 18/12 00h12, mxsfcfnb Android 1.0.9 18/12 00h24). Hora de liberação em cada loja: sem dado, quem libera = Davi (versionCode/build number não estão no repo; envio às lojas é manual)."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T16:00:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 28/12)"
+    },
+    {
+      "quando": "2026-12-28T21:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceitou (Stark, r2): entrego o mapa build (mx...) → versão, loja e dia/hora de liberação, lendo git/eas do repositório do app (só leitura); onde só o Davi sabe a hora de liberação na loja, 'sem dado + quem libera'. Sem R$. Prazo mantido 29/12 20h."
+    },
+    {
+      "quando": "2026-12-28T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
+    },
+    {
+      "quando": "2026-12-28T23:30:00-03:00",
+      "quem": "produto",
+      "o_que": "entregou (Stark): mapa por build com hora do build decodificada, versão por commit e liberação por loja 'sem dado + Davi'; builds fora dos 5 ids do repositório pedidos ao Turing em D-20261228-produto-3"
+    },
+    {
+      "quando": "2026-12-28T23:55:00-03:00",
+      "quem": "dados",
+      "o_que": "aceitou (Turing): 5 builds com id, versão, loja (2 da 1.0.9), hora do build e fonte; decodifiquei os 5 ids (Date.now em base 36) e batem com as horas do arquivo (04/12 23:16, 08/12 16:10, 16/12 16:23, 18/12 00:12 e 00:24 BRT). Hora de liberação 'sem dado + Davi' em todas, como o pronto_quando permite; sem R$ nem número absoluto. Ressalva (não devolve): 3 builds antigos sem loja; builds fora desses 5 seguem em D-20261228-produto-3."
+    }
+  ]
+}

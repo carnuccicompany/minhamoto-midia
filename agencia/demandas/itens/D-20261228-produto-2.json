@@ -1,0 +1,26 @@
+{
+ "id": "D-20261228-produto-2",
+ "de": "produto",
+ "para": "lojas",
+ "copia": [
+  "produto",
+  "master"
+ ],
+ "titulo": "Avaliações de 1 a 3 estrelas desde 18/12 (1.0.9) que falam de cobrança, teste, preço ou 'caro', por loja e versão, em % e com citação datada",
+ "por_que": "É o gatilho de morte da F-010 e o sinal mais cedo de que o botão 'Assinar' ou o teste de 3 dias confunde. A última leitura (D-20261221-produto-2, 24/12) tinha n=2; com a coorte de 3 dias fechando em 29 e 30/12 as primeiras cobranças já geraram reclamação ou não. Entra na linha ao Davi da D-20261228-master-2.",
+ "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261228-produto-2.md: contagem por tema (cobrança inesperada, 'caro', teste, login) sobre o total de avaliações novas da janela 18/12 a 30/12, por loja, com versão, citação curta datada e 'n=' declarado; sem dado de cliente. Se n<30, dizer 'sem veredito', não 'sem problema'.",
+ "prioridade": "P2",
+ "prazo": "2026-12-31T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-28T20:00:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-28T20:00:00-03:00",
+   "quem": "produto",
+   "o_que": "criou (Conselho 28/12, r1)"
+  }
+ ]
+}

@@ -169,3 +169,13 @@
 
 ## Minha ambição (atualizada em 27/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (cartão recusado, 24/12). **Item:** Macallan 18. Só vale com prova.
+
+## Rodada 28/12 (Conselho, r1)
+- Escrevi `conselho/rodadas/2026-12-28/produto-r1.md`; criei D-20261228-produto-1 (dados, coorte de 3 dias por loja, 30/12 22h) e -2 (lojas, 1–3★ desde 18/12, 31/12 20h). Pesquisa: docs RevenueCat Experiments (sem limite de tempo e sem regra de amostra: a regra é nossa, 30 por lado).
+- Acompanhar: coorte de 3 dias (29 e 30/12) → master-2 (31/12 12h); resposta do Davi ao pacote de 25/12 (067, 068, P-006 B); dados-produto-3 (eventos de km, 31/12).
+- Regra pra mim: não aceitar nem citar "aceita sem arquivo" como entregue; conferir se há arquivo em entregas/.
+
+## Rodada 28/12 (noite, solo)
+- Entregues: D-20261228-mercado-3 (1.0.9 avisa licenciamento: sim nos 4 itens; selo a 30 dias, push local 30/7/no dia 7h30, sem CRLV; ressalva dos 14 dias; corrige a resposta de 24/11 que dizia "sem push") e D-20261228-dados-1 (mapa 5 builds; hora de liberação nas lojas: sem dado, Davi). Criada: D-20261228-produto-3 (dados, PostHog por build, 30/12 12h).
+- Aprendi: o id `mx...` de `versao_app` é `Date.now()` em base 36 (`vite.config.ts:16`): decodificar dá a hora do build em BRT (iOS `mxsexwod` 18/12 00h12, Android `mxsfcfnb` 18/12 00h24); o commit anterior dá a versão. Hora de loja continua só com o Davi. Resposta de código tem data: a de 24/11 valia pra 1.0.1 e estava velha.
+- Acompanhar: Turing em produto-3 (30/12 12h); dados-2 (pergunta ao Davi); conferir no aparelho o push de documento (não executei o app).

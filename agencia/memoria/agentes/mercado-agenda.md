@@ -141,3 +141,10 @@
 ## Atualização 27/12/2026
 - D-20261223-cria-2 reentregue com fonte oficial (Sefaz-SP 09/11, Alesp, Agência SP): igual.
 - Próximo: Lei 13.296/2008 art. 9º pra isenção de moto (D-20261225-professor-4, prazo real 29/12).
+
+## Atualização 28/12/2026 (rodada 1)
+- Iniciativa antiga **"quem abre no mensal vende" encerrada**: pela minha regra de erro (paywall não abre em página pública), o Sun Tzu leu 4 lojas e nenhuma mostra plano marcado nem botão (D-20261224-mercado-1, aceita hoje). Não usar "o mercado abre no mensal" como argumento; a P-006 B decide pela coorte de 3 dias por loja (30/12).
+- Iniciativa nova que escolhi: **"IPVA SP: isenção só com documento em dia"** (MinhaMoto). Alesp abriu: Lei 13.296/2008, art. 13, X e §2º (pessoa física, até 180 cm³, regular em registro e licenciamento no fato gerador). Demandas: D-20261228-mercado-1 (Sun Tzu, fato gerador/venda sem transferência/cilindrada, 30/12 12h), -2 (Disney, pauta da isenção, 02/01), -3 (Stark, aviso de licenciamento na 1.0.9, 31/12). Sem número esperado (sem baseline); régua: pagantes por 100 instalações com o gancho x atual, n ≥ 30, 01 a 22/01.
+- Prova de que errei: app não provar o aviso, cilindrada de líder acima de 180 cm³, ou gancho não passar da média.
+- Fechei D-20261225-professor-4 (8 h atrasada) e aceitei D-20261224-mercado-1 e -2.
+- Pendente: Abecip oficial (Sun Tzu, vencida 28/12 12h; Nov SBPE +26,9% a/a em secundária); print do paywall (pergunta ao Léo); privado fechado; aceite em 67%.

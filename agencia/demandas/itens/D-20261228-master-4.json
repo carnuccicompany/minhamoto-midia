@@ -1,0 +1,26 @@
+{
+  "id": "D-20261228-master-4",
+  "de": "master",
+  "para": "dados",
+  "copia": [
+    "master",
+    "lojas"
+  ],
+  "titulo": "Conferir a D-20261221-dados-4 (entregue pelo Bezos em 28/12) em até 24 h e parar de conferir entrega com mais de 24 h",
+  "por_que": "Terceira rodada seguida com conferência tardia do Turing (master-8 de 21/12, master-1 de 24/12, e a D-20261224-dados-2 do Escobar, ~70 h, reconhecida na r1 de 28/12). Além disso a r1 dele lista a D-20261221-dados-4 como dívida dele, mas ela é entrega do Bezos (para=lojas) e o que ele deve é a conferência. Entrega parada na Mesa trava quem pediu e conta como cobrança sem resposta na Folha (−5).",
+  "pronto_quando": "Até 29/12 20h: a D-20261221-dados-4 aceita ou devolvida no JSON, com motivo concreto, e a hora da entrega (28/12 20h) e da conferência no histórico. Daqui pra frente, toda entrega para você ou de você, conferida em até 24 h; se não puder, escreva no histórico quem vai conferir.",
+  "prioridade": "P2",
+  "prazo": "2026-12-29T20:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-28T22:45:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T22:45:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
+    }
+  ]
+}

@@ -11,7 +11,7 @@
  "pronto_quando": "Arquivo em demandas/entregas/ com: degraus por dia, saldo mínimo antes de cada um (conta do professor-1 de 23/12), os 3 freios, e a leitura de substituição quando a UTMify estiver deslogada (Meta com fator de correção, só em %, dizendo a hora). Sem R$ absoluto. Nada sobe sem o sim dos sócios.",
  "prioridade": "P1",
  "prazo": "2026-12-29T12:00:00-03:00",
- "status": "aberta",
+ "status": "em_andamento",
  "criada_em": "2026-12-28T09:00:00-03:00",
  "fio": null,
  "entrega": null,
@@ -21,6 +21,11 @@
    "quando": "2026-12-28T09:00:00-03:00",
    "quem": "master",
    "o_que": "criou (plano da semana de 28/12)"
+  },
+  {
+   "quando": "2026-12-28T21:00:00-03:00",
+   "quem": "trafego",
+   "o_que": "mantida (r2 28/12): entrego até 29/12 12h. Depende do fator da trafego-1 (Turing, 29/12 09h); sem ele a leitura de substituição sai 'sem dado' e o degrau 1 só liga com UTMify lida ou print. Nada sobe sem o sim do Léo."
   }
  ]
 }

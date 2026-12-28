@@ -11,7 +11,7 @@
   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261225-professor-1.md com uma tabela por anúncio: campo (vídeo falado, legenda queimada, cartão final, texto principal, título, descrição) × 'diz 7 dias / não diz / sem dado', cada linha com a prova (arquivo:linha, quadro do vídeo ou 'não está no repositório'). Campos 'sem dado' viram 1 pergunta sim/não pronta pro Léo, juntada à 064 (não abre pergunta nova). Nada sobe, nada pausa, ninguém entra na conta por causa desta demanda.",
   "prioridade": "P1",
   "prazo": "2026-12-26T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-25T06:30:00-03:00",
   "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261225-professor-1.md",
@@ -28,6 +28,11 @@
       "quando": "2026-12-25T09:00:00-03:00",
       "quem": "cria",
       "o_que": "entregue: inventário campo a campo, 7 de 8 sem dado, indício no cartão final"
+    },
+    {
+      "quando": "2026-12-28T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "aceita pelo Shelby (conferência de ~61 h; a Disney entregou a 064 pelo repositório: tabela por campo, 7 de 8 campos \"sem dado\", indício só no cartão final; pergunta ao Léo segue na 064)."
     }
   ]
 }

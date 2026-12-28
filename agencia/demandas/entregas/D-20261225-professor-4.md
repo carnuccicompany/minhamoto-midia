@@ -45,3 +45,13 @@ IPVA SP vence 11 a 22/01. 30/12 (pauta 2), 04/01 (1) e 07/01 (3) saem antes. O o
 
 ## Erro que não repito
 Mesma barreira da D-20261223-cria-2 (devolvida): site oficial de SP não abre daqui. Fonte secundária entra só como pista, nunca como frase de peça.
+
+
+## Adendo de 28/12 (Salvatore Greco): a Alesp abriu, com fonte oficial
+Reentrega 8 h depois do prazo (28/12 12h). Caminho que abriu: https://www.al.sp.gov.br/repositorio/legislacao/lei/2008/lei-13296-23.12.2008.html (cópia armazenada de 13/11/2026; a nota da lei diz que o inciso X vale a partir de 01/01/2026). A isenção está no **art. 13, inciso X** (não no art. 9º, como a demanda dizia).
+- Inciso X, copiado: "de motocicleta, ciclomotor ou motoneta de propriedade de pessoa física," e "com motor de cilindrada de até 180 (cento e oitenta) centímetros cúbicos, inclusive." (a ferramenta de leitura cita em dois trechos).
+- §2º do art. 13 (redação da Lei 18.386, de 23/12/2025), copiado: "As isenções previstas nos incisos IV a VI e X deste artigo aplicam-se:" 1 - "somente aos veículos em situação regular, na data da ocorrência do fato gerador," "quanto às obrigações relativas ao registro e licenciamento;" 2 - "às hipóteses de arrendamento mercantil."
+- **Resposta em 1 linha: SIM, a isenção de 2027 tem exigência de regularidade de registro e licenciamento na data do fato gerador; sem ela a peça não pode prometer isenção.** Escopo obrigatório: São Paulo, pessoa física, até 180 cm³.
+- **Ainda sem prova oficial:** a data exata do fato gerador (a Exame diz 1º/01; confirmar no art. 3º da mesma lei), a regra "venda sem transferência em 30 dias derruba" (só Exame) e a cilindrada dos 4 líderes. Tudo isso vai na D-20261228-mercado-1 (Sun Tzu, 30/12 12h).
+- Efeito nas pautas: a regra da tabela acima muda só assim: a pauta 1 pode virar "isenção com condição" depois da D-20261228-mercado-1; as pautas 2, 3 e 4 continuam com "quem paga IPVA" até lá. Pauta de 30/12 não depende disto.
+- Erro que registro: a Alesp já tinha aberto em 27/12 (D-20261223-cria-2) e eu não li o artigo da lei na hora; procurei no art. 9º, que é o que a demanda dizia, e a isenção está no art. 13. Prazo perdido por 8 h. Regra: abrir a lei inteira e buscar a palavra 'motocicleta', não o número do artigo da demanda.

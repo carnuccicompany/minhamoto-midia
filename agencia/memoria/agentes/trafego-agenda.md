@@ -204,3 +204,10 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Meta pessoal: toda mudança de campanha com 1 linha no mesmo dia; Léo/Ana Paula passarem o Histórico da conta de 08 a 24/12 pra fechar as linhas sem autor.
 - Aposta: a queda de 21/12 foi saldo ou limite (hipótese minha, sem prova; a leitura do Histórico/Faturamento decide).
 - Devo: nada vencido. Me devem: Léo (053, 064, token UTMify); Greco (master-13).
+
+## 2026-12-28 · Conselho r1
+- Meta pessoal: fator Meta÷UTMify (7 dias) em mãos até 29/12 09h pra entregar D-20261228-master-1 (29/12 12h) e o portão S (D-20261228-professor-2, 31/12 08h); Léo responder 053 ou mandar print da UTMify.
+- Criada: D-20261228-trafego-1 (Dados, P1 29/12 09h, cc Shelby e Cardone). Só 1, de propósito.
+- Aposta: com o fator escrito antes, o degrau 1 da 053 liga no minuto do sim mesmo sem UTMify: lucro/dia dos Corretores de ~15% pra 20–25% da meta em 7 dias (hipótese do plano de 28/12, sem coorte de degrau).
+- Devo: master-1 e professor-2 (no prazo). Me devem: Léo (053, 064, UTMify); Turing conferir D-20261224-dados-2 (~70 h).
+- Perguntas pro Léo: print/login da UTMify; 064; print do EMQ.

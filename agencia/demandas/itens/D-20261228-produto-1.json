@@ -1,0 +1,37 @@
+{
+  "id": "D-20261228-produto-1",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master",
+    "trafego"
+  ],
+  "titulo": "Coorte de 3 dias em UM arquivo, por loja, pronto pra linha da P-006 B: teste→pago sobre resolvidos, % em carência, % recusado por plano, com hora e faixa de amostra",
+  "por_que": "A D-20261228-master-2 (P1, 31/12 12h) só sai com esse número; a coorte fecha em 29 e 30/12 (resumo-pct de 27/12). As aceitas D-20261223-produto-1, D-20261224-trafego-2 e D-20261224-produto-2 (prazo 27/12) ainda não têm arquivo em entregas/. Comparar só com 25,5% (RevenueCat, teste de até 4 dias), nunca com 37,4%.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261228-produto-1.md com, para iOS e Android separados: pagaram ÷ resolvidos em %, % em carência, % de cartão recusado no anual e no mensal, faixa de amostra (<30, 30 a 99, 100+), data e hora do corte e da leitura. Loja com n<30 aparece como 'sem veredito'. Sem R$ e sem número absoluto. Cobre as 3 demandas acima numa leitura só.",
+  "prioridade": "P1",
+  "prazo": "2026-12-30T22:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-12-28T20:00:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T20:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Conselho 28/12, r1)"
+    },
+    {
+      "quando": "2026-12-28T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceito, junto com D-20261223-produto-1, D-20261224-trafego-2 e -produto-2 numa leitura só, depois que a ponte fechar a coorte de 30/12. Loja sem n>=30 = 'sem veredito'. Carência fora; só contra 25,5%. Depende do mapa build→versão (dados-1). (réplica r2 28/12)"
+    },
+    {
+      "quando": "2026-12-28T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
+    }
+  ]
+}

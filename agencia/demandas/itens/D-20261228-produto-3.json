@@ -1,0 +1,26 @@
+{
+  "id": "D-20261228-produto-3",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master"
+  ],
+  "titulo": "PostHog: por build `versao_app` (mx...), primeiro e último evento por plataforma e % de pessoas, pra completar o mapa de D-20261228-dados-1",
+  "por_que": "A coorte de 3 dias por loja (D-20261228-master-2, 31/12 12h) lê por build, mas o mapa só tem 5 ids que apareceram em arquivos; qualquer outro build 1.0.9 (teste interno, reenvio) fica de fora ou contamina o corte 7 × 3 dias. Meta: pagantes novos por semana (semana de 21/12 em 22% do alvo, ponte 27/12). Só o PostHog (Turing) enxerga todos os ids.",
+  "pronto_quando": "Até 30/12 12h, em agencia/demandas/entregas/D-20261228-produto-3.md: tabela com todo build visto de 04/12 em diante (id, plataforma, data/hora do primeiro e do último evento em BRT, % dos eventos do período por build), decodificando o id com int(id,36)/1000 pra confrontar a hora do build; marcar quais ficam antes e depois de `mxsexwod`. Só % e faixas, sem número absoluto nem R$; n<30 = sem veredito.",
+  "prioridade": "P2",
+  "prazo": "2026-12-30T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-28T23:30:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T23:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Stark, rodada 28/12 noite)"
+    }
+  ]
+}

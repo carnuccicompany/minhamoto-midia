@@ -342,3 +342,15 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - **Conquista:** sustentar Play ≥ 4,25 até 20/01; hoje 4,0, longe, porque 1–3★ seguem sem OK.
 - **Item:** Creed Aventus.
 - **Regra:** só vale o que tem prova; dizer a data do último dado do Console.
+
+## 2026-12-28 · r1 do Conselho
+- fiz: lojas-r1.md (2026-12-28); criei D-20261228-lojas-1 (Shelby), -2 (Ted), -3 (Turing); entreguei D-20261221-dados-4 (sem dado + quem libera); atualizei lojas-agenda.md.
+- aprendi: Play anuncia só até 09/12 (prazo 15/02/2027), nada novo. Os 3 ids da App Store de dados-4 foram respondidos em 18/11 na 1ª rodada do robô; sumiram da coleta sem causa provada. Meu relatório trocou o id do 1★ de 26/12 (d9b07cd5 em vez de d891710e): conferir id contra ultimas.json antes de citar. decisoes.md de 23/12 prova o teste de 3 dias nas duas lojas via RevenueCat (insumo pra produto-5).
+- recebi: F-002 fechado pelo Shelby; cobrança 1 na D-20261225-lojas-1.
+- pendente: sim/não do Léo (classes, ficha, 2 textos no ar); Davi (trader, 047, produto-5); Ted (linha 28/12).
+
+## Minha ambição (atualizada em 28/12/2026)
+- **Próximo degrau:** Diretor do Mês (entregar sem devolução e conferir em 24 h).
+- **Conquista:** Nota subiu: Play ≥ 4,25 no Console até 20/01; hoje 4,0, e o gargalo é o OK do Léo, por isso a pergunta virou OK de classe.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; id e data conferidos contra ultimas.json.

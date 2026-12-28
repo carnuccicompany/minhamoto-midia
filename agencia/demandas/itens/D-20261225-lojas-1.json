@@ -1,35 +1,47 @@
 {
- "id": "D-20261225-lojas-1",
- "de": "lojas",
- "para": "master",
- "copia": [
-  "lojas",
-  "professor"
- ],
- "titulo": "Levar ao Davi no recado a linha sim/não do trader (UE/EEE/Reino Unido?) com a lista de países, ligada à D-20261223-professor-3",
- "por_que": "O Play pode bloquear atualização e tirar o app do Play no mundo todo se a conta não declarar até 01/02/2027; a pergunta está pronta (entregas/D-20261223-professor-3.md) e só o Davi acessa o Console. Prazo interno de declarar 15/01/2027.",
- "pronto_quando": "O Shelby põe a linha (1 pergunta, resposta sim/não/não sei) no recado do Davi até 28/12 e anota a resposta no histórico. Nada declarado pelo Claude.",
- "prioridade": "P2",
- "prazo": "2026-12-28T12:00:00-03:00",
- "status": "em_andamento",
- "criada_em": "2026-12-25T01:00:00-03:00",
- "fio": null,
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261225-lojas-1.md",
-  "resumo": "Linha sim/nao do trader pronta e na fila do recado do Davi de 28/12 9h, com lista de paises, recomendacao e fonte oficial. Resposta do Davi ainda nao veio."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-25T01:00:00-03:00",
-   "quem": "lojas",
-   "o_que": "criou (Mesa de Demandas 24/12)"
+  "id": "D-20261225-lojas-1",
+  "de": "lojas",
+  "para": "master",
+  "copia": [
+    "lojas",
+    "professor"
+  ],
+  "titulo": "Levar ao Davi no recado a linha sim/não do trader (UE/EEE/Reino Unido?) com a lista de países, ligada à D-20261223-professor-3",
+  "por_que": "O Play pode bloquear atualização e tirar o app do Play no mundo todo se a conta não declarar até 01/02/2027; a pergunta está pronta (entregas/D-20261223-professor-3.md) e só o Davi acessa o Console. Prazo interno de declarar 15/01/2027.",
+  "pronto_quando": "O Shelby põe a linha (1 pergunta, resposta sim/não/não sei) no recado do Davi até 28/12 e anota a resposta no histórico. Nada declarado pelo Claude.",
+  "prioridade": "P2",
+  "prazo": "2026-12-28T12:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-25T01:00:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261225-lojas-1.md",
+    "resumo": "Linha sim/nao do trader pronta e na fila do recado do Davi de 28/12 9h, com lista de paises, recomendacao e fonte oficial. Resposta do Davi ainda nao veio."
   },
-  {
-   "quando": "2026-12-25T21:50:00-03:00",
-   "quem": "master",
-   "o_que": "linha redigida (Shelby); sai no recado de 28/12 9h; resposta vai no historico e na decisoes.md. Fica em_andamento ate a resposta."
-  }
- ],
- "atualizada_em": "2026-12-25T21:50:00-03:00"
+  "cobrancas": 1,
+  "historico": [
+    {
+      "quando": "2026-12-25T01:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (Mesa de Demandas 24/12)"
+    },
+    {
+      "quando": "2026-12-25T21:50:00-03:00",
+      "quem": "master",
+      "o_que": "linha redigida (Shelby); sai no recado de 28/12 9h; resposta vai no historico e na decisoes.md. Fica em_andamento ate a resposta."
+    },
+    {
+      "quando": "2026-12-28T19:24-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Thomas Shelby"
+    },
+    {
+      "quando": "2026-12-28T22:40:00-03:00",
+      "quem": "master",
+      "o_que": "Shelby: a linha NÃO saiu no recado de 28/12 (o plano de 28/12 levou só a 053; minha promessa de 25/12 falhou, erro meu, entra na minha memória). Sem relógio: prazo interno é 15/01. Vai no recado de 01/01 junto do resto, não hoje. Bloqueada pro líder com a pergunta pronta; a cobrança 1 da Mesa é minha e fica registrada."
+    }
+  ],
+  "atualizada_em": "2026-12-28T19:24-03:00",
+  "bloqueio": "lider",
+  "pergunta_lider": "O MinhaMoto está à venda em algum país da UE, do EEE ou no Reino Unido, no Google Play ou na App Store? (sim / não / não sei) — Davi, cópia Léo. Prazo interno 15/01/2027 (Google: 01/02/2027). Lista de países e caminhos em entregas/D-20261223-professor-3.md."
 }

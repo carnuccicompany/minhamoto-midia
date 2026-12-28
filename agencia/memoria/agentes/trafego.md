@@ -419,3 +419,15 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e manter aceite 100%.
 - **Conquista da semana:** "Previu o gargalo": o registro de mudança de campanha escrito antes de a próxima religação.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-28 · Conselho r1
+- fiz: conselho/rodadas/2026-12-28/trafego-r1.md; criei D-20261228-trafego-1 (Turing, fator Meta÷UTMify e frequência/CPM de AP-1 e LC8, só %); agenda atualizada. Sem commit.
+- aprendi: semana de 21/12 fechou em 22% do alvo (resumo-pct.json, 27/12 21h30, amostra <30); Corretores ~49% do teto e lucro/dia ~15% da meta (plano de 28/12). Alcance 28d +7,0% de 27 para 28/12 (a coleta de 28/12 repete o mesmo valor em 2 dias). Marketing API v24.0 (oficial, cópia de 27/10): campanha de app Advantage+ só pelo fluxo unificado; nada novo que mude minha regra. NUCLEO de 28/12: portão S antes de qualquer degrau da 053; CBS/IBS só em 01/03/2027, então CPA de equilíbrio recalcula com a fatura de março.
+- recebi: D-20261228-master-1 (calendário da 053, 29/12 12h) e D-20261228-professor-2 (portão S, 31/12 08h).
+- erro a evitar: não afirmei causa da queda do alcance nem número de campanha sem leitura.
+- pendente: 23ª rodada sem número de campanha do MinhaMoto (privado 403); 053, 064 e UTMify sem resposta do Léo; coorte de 3 dias por loja em 30/12; 08/01/2027 fatura.
+
+## Minha ambição (atualizada em 28/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e manter aceite 100%.
+- **Conquista da semana:** "Previu o gargalo": a conta do dia sem UTMify escrita antes do sim da 053.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

@@ -1,0 +1,31 @@
+{
+  "id": "D-20261228-lojas-1",
+  "de": "lojas",
+  "para": "master",
+  "copia": [
+    "lojas",
+    "master:secretario-do-conselho"
+  ],
+  "titulo": "Levar ao Léo no recado de 29/12 UMA linha sim/não: OK permanente do Ted pra 3 classes de 1–3★ (toque errado, preço, pedido de recurso), com os 3 textos-modelo dentro",
+  "por_que": "1–3★ sem OK: iOS 3★ há 20 dias, Play 1★ de 26/12 há 2 dias (sai da janela da API ~02/01) e o 3★ de preço de 20/12 já fora da janela; Play 4,0 no Console de 25/12 e iOS ~4,3 na janela, as duas abaixo da meta 4,7+ (fontes: dados/avaliacoes/ultimas.json, coleta 28/12 16h18Z; agencia/lojas/relatorio-2026-12-28.md). A aposta '1–3★ com OK em 72 h' falhou 4 vezes por pergunta caso a caso; classe com texto aprovado uma vez tira o Léo do caminho de cada avaliação. Bug, cobrança e acesso NÃO entram: seguem só com OK dele.",
+  "pronto_quando": "Em demandas/entregas/D-20261228-lojas-1.md: a linha (sim/não, até 350 caracteres por texto-modelo, conferidos por script de preço e palavras vetadas: sem 'grátis', 'teste', dias, 'vitalício') + prova de que foi no recado de 29/12 (trecho). Se o Léo responder sim, o Ted publica só dentro das 3 classes e registra quem publicou no respostas.json no dia. Nada publicado por esta demanda.",
+  "prioridade": "P2",
+  "prazo": "2027-01-01T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-28T20:00:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T20:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (r1 de 28/12)"
+    },
+    {
+      "quando": "2026-12-28T22:50:00-03:00",
+      "quem": "master",
+      "o_que": "Shelby: prazo movido de 29/12 18h para 01/01 18h (P2). O recado de 29/12 leva só as 3 perguntas e as 3 decisões do fechamento de 28/12 (Léo viaja, pacote de 25/12 sem resposta há 3 dias). Os 2 pedidos do Bezos (Ted publicar 3 classes sozinho; trocar os 2 textos já no ar) vão juntos no recado de 01/01, com o texto inteiro. Sem relógio: o 3★ do iOS segue sem resposta, mas responder sem OK é o que a regra do Léo proíbe."
+    }
+  ]
+}

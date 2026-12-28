@@ -16,7 +16,7 @@
  "fio": "F-010",
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261224-lojas-2.md",
-  "resumo": "Formato da linha e linha de 24/12: Play 3★ parada há 3 dias, sai da janela da API em 27/12 19:37Z; App Store 3★ parada há 15 dias (sem janela). Linhas de 28 e 29/12 pendentes (data futura)."
+  "resumo": "Formato da linha + linhas de 24/12 e 28/12 (Play 1★ parada há 1 dia, sai da janela da API em 02/01 20:29Z; App Store 3★ parada há 19 dias, sem janela; o 3★ de preço do Play sumiu da coleta). Falta só a linha de 29/12 (data futura)."
  },
  "cobrancas": 0,
  "historico": [
@@ -29,7 +29,12 @@
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "lojas:respostas-as-avaliacoes",
    "o_que": "entrega parcial: formato + linha de 24/12; 28 e 29/12 só depois das coletas"
+  },
+  {
+   "quando": "2026-12-28T23:35:00-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "acrescentou a linha de 28/12 (coleta 16h18Z); 29/12 só depois da coleta"
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2026-12-28T23:35:00-03:00"
 }

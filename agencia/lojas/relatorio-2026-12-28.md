@@ -40,7 +40,7 @@ A aposta "3★ respondido em 72 h, nota 4,05 → 4,3" (Play ≥ 4,25 até 20/01/
   |---|---|---|---|
   | iOS 3★ de 08/12 (travando + intervalos NC750X) | 20 dias | segue visível | **Aprovar.** Texto pede versão do app, modelo e iOS ao suporte. |
   | Play 3★ de 20/12 (preço, ba679ee0) | 8 dias | **já saiu da janela de 7 dias**; só pelo Console | **Aprovar.** Cita R$ 119,90 e R$ 19,90, conferido pela regra de preço da casa. |
-  | Play 1★ de 26/12 (d9b07cd5) | 2 dias | sai ~02/01 | Aprovar (curto, sem promessa). |
+  | Play 1★ de 26/12 (d891710e) | 2 dias | sai ~02/01 | Aprovar (curto, sem promessa). |
   | Play 1★ 7ab1f5b0 e 25d60f73 | antigos | fora da janela | Só pelo Console; recomendo descartar o 25d60f73 se o Léo preferir não responder preço duas vezes. |
 - **No ar e fora do padrão (seguem sem troca):** Play 7b68d472 ("Achamos precipitado" + "lista de vitalícios") e iOS 3★ de 28/11 ("corrigido nas versões mais novas", sem prova). Recomendo trocar os dois por agradecimento curto.
 - **Conferência de dados:** 3 respostas publicadas da App Store (4★ e dois 5★) não aparecem na `ultimas.json` por limite da coleta (D-20261221-dados-4, minha, vence 28/12 20h); não é falta de resposta, é a janela da API.

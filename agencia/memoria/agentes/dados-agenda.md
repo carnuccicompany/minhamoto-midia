@@ -179,3 +179,10 @@
 - [ ] 28/12: conferir se o banco-frases.json passou de 23 registros (acréscimo real).
 - [ ] Cobrar print UTMify 7 dias (20 a 26/12) e alcance 30 dias da Meta com o Léo; preencher trafego-3 e professor-5 quando chegar.
 - [ ] Pedir ao Davi o mapa build→versão (mx9s6v0g etc.) pra fechar a conta do ~31%.
+
+## 2026-12-28 (rodada 1 do Conselho)
+- Criadas: D-20261228-dados-1 (Stark, P1 29/12 20h), -2 (Hemingway, P3 04/01), -3 (Escobar, P2 30/12 12h). Aceitas: D-20261224-dados-2 e -3.
+- [ ] Hoje 20h: entregar D-20261221-dados-4 (sem fonte: "sem dado + quem libera").
+- [ ] 30/12: ler coorte de 3 dias por loja (ponte) e entregar a linha da master-2 até 31/12 12h; senão "sem dado".
+- [ ] 30 e 31/12: cria-1 e produto-3; 01/01: lojas_respostas-1 (diff avaliacoes.py).
+- Esperar: Davi (067, mapa de builds), Léo (print UTMify, 064).

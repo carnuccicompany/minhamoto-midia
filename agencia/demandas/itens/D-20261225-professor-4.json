@@ -1,37 +1,45 @@
 {
- "id": "D-20261225-professor-4",
- "de": "professor",
- "para": "mercado",
- "copia": [
-  "mercado:radar-de-concorrentes",
-  "cria"
- ],
- "titulo": "IPVA 2027 SP: a isenção de moto até 180 cc tem exigência de documento em 2027? Ler na Sefaz-SP antes das pautas de 30/12, 04/01 e 07/01",
- "por_que": "Título da Gazeta SP (25/12, só título) diz que motos isentas podem perder o benefício em 2027 por exigência na documentação. O NÚCLEO de mercado tinha a isenção SP como ângulo liberado (agora travado). Pauta de IPVA é a janela de janeiro do MinhaMoto; promessa errada de isenção vira reclamação e derruba a confiança no orgânico. Atualização 25/12: a matéria foi lida — a isenção continua, mas exige registro e licenciamento em dia em 1º/01 (Lei Estadual 18.386/2025 e art. 13 da Lei 13.296/2008); falta só confirmar no oficial.",
- "pronto_quando": "1 linha sim/não/não achei até <data> com frase copiada e link da Sefaz-SP ou DOE (não site de notícia) sobre a condição da isenção de moto em 2027, e a lista de quais das 4 pautas (D-20261221-mercado-3) citam isenção ou podem ser lidas como promessa de isenção. Junto da conferência D-20261223-cria-2. Nenhuma peça sobe por causa desta demanda. Link do título: https://www.gazetasp.com.br/automotor/motos-isentas-de-ipva-em-sao-paulo-podem-perder-beneficio-em-2027-por-causa-de-uma-exigencia-na-documentacao/",
- "prioridade": "P2",
- "prazo": "2026-12-28T12:00:00-03:00",
- "status": "bloqueada",
- "criada_em": "2026-12-25T06:30:00-03:00",
- "fio": null,
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261225-professor-4.md",
-  "resumo": "Não achei no oficial (Sefaz/DOE/ALESP recusados pela rede da sessão). Exame: isenção segue, exige cadastro e licenciamento regulares em 1º/01 (venda sem transferência em 30 dias derruba). Só a pauta 1 original cita isenção; 2, 3 e 4 podem ser lidas como promessa: nenhuma peça usa \"isenta\" até o oficial."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-25T06:30:00-03:00",
-   "quem": "professor",
-   "o_que": "criou (treino de 25/12)"
+  "id": "D-20261225-professor-4",
+  "de": "professor",
+  "para": "mercado",
+  "copia": [
+    "mercado:radar-de-concorrentes",
+    "cria"
+  ],
+  "titulo": "IPVA 2027 SP: a isenção de moto até 180 cc tem exigência de documento em 2027? Ler na Sefaz-SP antes das pautas de 30/12, 04/01 e 07/01",
+  "por_que": "Título da Gazeta SP (25/12, só título) diz que motos isentas podem perder o benefício em 2027 por exigência na documentação. O NÚCLEO de mercado tinha a isenção SP como ângulo liberado (agora travado). Pauta de IPVA é a janela de janeiro do MinhaMoto; promessa errada de isenção vira reclamação e derruba a confiança no orgânico. Atualização 25/12: a matéria foi lida — a isenção continua, mas exige registro e licenciamento em dia em 1º/01 (Lei Estadual 18.386/2025 e art. 13 da Lei 13.296/2008); falta só confirmar no oficial.",
+  "pronto_quando": "1 linha sim/não/não achei até <data> com frase copiada e link da Sefaz-SP ou DOE (não site de notícia) sobre a condição da isenção de moto em 2027, e a lista de quais das 4 pautas (D-20261221-mercado-3) citam isenção ou podem ser lidas como promessa de isenção. Junto da conferência D-20261223-cria-2. Nenhuma peça sobe por causa desta demanda. Link do título: https://www.gazetasp.com.br/automotor/motos-isentas-de-ipva-em-sao-paulo-podem-perder-beneficio-em-2027-por-causa-de-uma-exigencia-na-documentacao/",
+  "prioridade": "P2",
+  "prazo": "2026-12-28T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-25T06:30:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261225-professor-4.md",
+    "resumo": "Alesp abriu (cópia de 13/11): isenção no art. 13, X (pessoa física, até 180 cm³ inclusive); §2º: só 'veículos em situação regular, na data da ocorrência do fato gerador, quanto às obrigações relativas ao registro e licenciamento'. Faltam data do fato gerador, venda sem transferência (só Exame) e cilindrada dos 4 líderes: D-20261228-mercado-1."
   },
-  {
-   "quando": "2026-12-25T18:30:00-03:00",
-   "quem": "mercado",
-   "o_que": "bloqueada (bloqueio lider): oficial não abre da sessão; condição vinda da Exame (secundária); lista das pautas e pergunta sim/não em entregas/D-20261225-professor-4.md"
-  }
- ],
- "atualizada_em": "2026-12-25T18:30:00-03:00",
- "bloqueio": "lider",
- "pergunta": "Léo/Davi: vocês liberam sfp.sp.gov.br, fazenda.sp.gov.br, al.sp.gov.br e doe.sp.gov.br na rede da sessão (ou colam a frase da página da Sefaz sobre a isenção de moto até 180 cc) até 29/12, pra eu fechar com fonte oficial antes da pauta de 30/12? (sim/não) Recomendo: sim."
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-25T06:30:00-03:00",
+      "quem": "professor",
+      "o_que": "criou (treino de 25/12)"
+    },
+    {
+      "quando": "2026-12-25T18:30:00-03:00",
+      "quem": "mercado",
+      "o_que": "bloqueada (bloqueio lider): oficial não abre da sessão; condição vinda da Exame (secundária); lista das pautas e pergunta sim/não em entregas/D-20261225-professor-4.md"
+    },
+    {
+      "quando": "2026-12-28T20:40:00-03:00",
+      "quem": "mercado",
+      "o_que": "reentrega com fonte oficial (Alesp, cópia de 13/11) 8 h depois do prazo: art. 13, X e §2º da Lei 13.296/2008 copiados; data do fato gerador, venda sem transferência e cilindrada dos 4 líderes seguem na D-20261228-mercado-1. Sem pergunta ao Léo."
+    },
+    {
+      "quando": "2026-12-28T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "aceita pelo Shelby: reentrega com artigo e parágrafo da lei copiados da Alesp (art. 13, X e §2º da Lei 13.296/2008); a entrega nasceu 8 h depois do prazo (registrado). Data do fato gerador e cilindrada seguem na D-20261228-mercado-1."
+    }
+  ],
+  "atualizada_em": "2026-12-28T20:40:00-03:00"
 }

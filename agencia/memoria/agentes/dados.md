@@ -421,3 +421,9 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - **Próximo degrau:** Diretor → Conselheiro; só com entrega aceita e número provado.
 - **Conquista da semana:** Previu o gargalo: a distância confirma/iniciou no anúncio (37 → 25%) é maior que no total (33 → 27%).
 - **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-28 · Rodada 1 do Conselho
+- fiz: escrevi dados-r1; criei D-20261228-dados-1 (Stark), -2 (Hemingway), -3 (Escobar); aceitei D-20261224-dados-2 e -3. PostHog: zero `rc_*` em 30 dias (de novo). Banco de frases: 24 registros.
+- aprendi: semana de 21/12 = 22% do alvo (27/12 21h30); coorte de 3 dias só fecha 29 e 30/12.
+- erro a evitar: deixei dados-2 (Escobar) 3 dias entregue sem conferir; conferir em 24 h.
+- pendente: D-20261221-dados-4 hoje 20h; leitura por loja 30/12.

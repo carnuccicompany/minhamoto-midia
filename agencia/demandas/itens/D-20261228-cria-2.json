@@ -1,0 +1,36 @@
+{
+  "id": "D-20261228-cria-2",
+  "de": "cria",
+  "para": "dados",
+  "copia": [
+    "master",
+    "trafego"
+  ],
+  "titulo": "Na leitura da coorte de 3 dias (29 e 30/12), separar em % quem veio dos 2 anúncios legados e quem veio de fora do anúncio, por loja, com n",
+  "por_que": "Meu cartão B só tem veredito contra o legado, por loja, com 30+ iniciados por braço (r1 24/12; Ronda do Shelby 24/12). A D-20261221-cria-3 já provou que o PostHog guarda origem_campanha/origem_midia (legados Android 100+, iOS 30 a 99). Sem a coorte de 3 dias cortada por origem na mesma leitura que o Turing já faz em 30/12, o B nasce sem base e vira 'sem veredito' por falta de linha de comparação.",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261228-cria-2.md: para Android e iOS, % teste → pago da coorte de 3 dias (início em 18/12), com hora da leitura e faixa de n (<30, 30 a 99, 100+), em duas linhas (origem anúncio legado / origem sem anúncio), carência fora da conta. Sem R$ nem número absoluto. Faixa <30 vira 'sem veredito', sem arredondar.",
+  "prioridade": "P2",
+  "prazo": "2026-12-31T12:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-12-28T20:00:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T20:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (Conselho r1 28/12)"
+    },
+    {
+      "quando": "2026-12-28T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceito, mas só o que a ponte separar: origem legado x sem anúncio só existe se o PostHog/ponte cortar em 29-30/12; senão linha 'sem dado + quem libera'. n<30 = sem veredito. (réplica r2 28/12)"
+    },
+    {
+      "quando": "2026-12-28T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
+    }
+  ]
+}

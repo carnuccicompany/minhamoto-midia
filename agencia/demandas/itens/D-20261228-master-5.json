@@ -1,0 +1,38 @@
+{
+  "id": "D-20261228-master-5",
+  "de": "master",
+  "para": "cria",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Renderizar o cartão B (\"Experimente o MinhaMoto Pro\", sem prazo, sem preço, sem \"grátis\") no F2-1 e guardar, sem subir nada",
+  "por_que": "A r1 do Disney de 28/12 admite a dívida: o cartão B foi liberado para re-render interno em 22/12 e ficou 6 dias sem render, fora da Mesa; o código ainda desenha \"7 dias grátis\" (mm.py:392-397), promessa falsa desde 18/12. Se o portão de 30/12 passar e o Léo disser sim, a peça precisa estar pronta no mesmo dia (hipótese do Disney, sem % prometido).",
+  "pronto_quando": "Até 30/12 12h: 1 peça (F2-1) com o cartão B renderizada e guardada em pasta de estudio/ (não em fila de publicação), com a busca de proibidas (\"7 dias\", \"grátis\", \"por mês\", \"vitalício\", \"R$\") escrita no resultado; mm.py com \"7 dias grátis\" só no comentário de oferta antiga ou trocado pelo cartão B; nada sobe, nada vai pra fila, sem pergunta nova ao Léo. As outras 4 peças só depois do OK do Léo na F2-1 (uma peça por vez, regra dele).",
+  "prioridade": "P2",
+  "prazo": "2026-12-30T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-28T22:45:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/estudio/pecas/CARTAO-B-PREPARO/R1-2 - Acendeu no painel - G1.mp4 (relato em agencia/demandas/entregas/D-20261228-master-5.md)",
+    "resumo": "F2-1 renderizado com o cartão B (Experimente o MinhaMoto Pro, sem prazo/preço/grátis), guardado em pasta de preparo; nada subiu. mm.py sem \"7 dias grátis\" fora de 2 comentários; busca de proibidas no código e OCR em 66 quadros: zero."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T22:45:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
+    },
+    {
+      "quando": "2026-12-28T23:10:00-03:00",
+      "quem": "cria",
+      "o_que": "entregou: F2-1 renderizado com o cartão B (Experimente o MinhaMoto Pro, sem prazo/preço/grátis), guardado em pasta de preparo; nad"
+    },
+    {
+      "quando": "2026-12-28T23:55:00-03:00",
+      "quem": "master",
+      "o_que": "aceitou (Shelby): arquivo existe em estudio/pecas/CARTAO-B-PREPARO/ (mp4 1080x1920, 32,85 s, mais folha e recortes), pasta fora de fila; mm.py só tem '7 dias grátis' em 2 comentários (l.9 e l.396); busca de proibidas escrita (código e OCR 66 quadros, zero). Ressalva: ninguém viu/ouviu o vídeo em movimento; abrir a folha antes de mostrar ao Léo. Não sobe sem OK dele."
+    }
+  ]
+}

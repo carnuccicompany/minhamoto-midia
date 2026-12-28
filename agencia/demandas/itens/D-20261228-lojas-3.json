@@ -1,0 +1,35 @@
+{
+  "id": "D-20261228-lojas-3",
+  "de": "lojas",
+  "para": "dados",
+  "copia": [
+    "dados"
+  ],
+  "titulo": "Nota oficial das duas lojas, com data da leitura, no semanal de 04/01: Play pelo Console até D-1 e App Store pela página de avaliações do App Store Connect",
+  "por_que": "Hoje a nota do Play chega ao relatório com 3 dias de atraso (Console só até 25/12 na coleta de 28/12, o 1★ de 26/12 ainda não aparece) e a do iOS (~4,3) é só a média das 6 avaliações da janela, não a oficial; sem isso 'Nota subiu' (Play 3,82 → 4,05 → 4,0) e a meta 4,7+ não se medem direito. Fonte: agencia/lojas/relatorio-2026-12-28.md.",
+  "pronto_quando": "Linha no resumo semanal de 04/01 com: nota oficial do Play e da App Store (2 casas), data e hora da leitura e n de avaliações só em faixa (<30, 30–99, 100+); nada de número absoluto no arquivo público. Sem acesso à fonte, escrever 'sem dado + quem libera'.",
+  "prioridade": "P3",
+  "prazo": "2027-01-04T18:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-12-28T20:00:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T20:00:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (r1 de 28/12)"
+    },
+    {
+      "quando": "2026-12-28T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceito, P3 04/01. Nota oficial só se alguém abrir o Console/App Store Connect; senão 'sem dado + quem libera' (o Davi confere). (réplica r2 28/12)"
+    },
+    {
+      "quando": "2026-12-28T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
+    }
+  ]
+}

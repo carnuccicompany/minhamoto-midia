@@ -73,3 +73,8 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - 047 e 050: o aviso de pagamento do Play sumiu do Console? O Ted pode publicar o rascunho do 3★ de preço? (Bezos)
 - UTMify: login no Chrome ou 1 print por dia; o plano tem API Oficial? (Turing, Cardone, Escobar)
 - Decisões de dono: 053+026 (compradores sem acesso), 032 (página dos Corretores), 067/068 (RevenueCat→PostHog; mensagens de cartão recusado na 1.0.10).
+
+## Aprovadas pelo Shelby, Conselho 28/12/2026 (sim/não; detalhes em conselho/rodadas/2026-12-28/master.md)
+- 064: os 2 anúncios legados do MinhaMoto dizem "7 dias grátis"? Se sim, pausar; no mesmo minuto, 1 print do Gerenciador de Eventos (EMQ) (Disney, Turing, Escobar, Stark, Bezos).
+- 067: o Davi liga a integração RevenueCat → PostHog (Turing, Stark).
+- UTMify: logar no Chrome da Carnucci ou 1 print dos 7 dias em % (Turing, Escobar, Cardone).

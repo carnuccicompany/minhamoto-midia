@@ -1,0 +1,25 @@
+{
+  "id": "D-20261228-master-7",
+  "de": "master",
+  "para": "master:auditor-de-entregas",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Tabela de entregas no prazo, conferências acima de 24 h e cobranças de 25 a 31/12, só do JSON, pra Folha de 01/01",
+  "por_que": "A multa por repetição não pode ser opinião minha: na Folha de 25/12 a tabela do Ness (D-20261224-master-5) sustentou as multas. Hoje há 7 entregas com conferência de 24 a 72 h (inclusive 5 minhas, aceitas hoje) e 3 demandas mal fechadas como \"aceita\" sem arquivo (corrigidas na ronda de 28/12).",
+  "pronto_quando": "Até 01/01 12h: arquivo em demandas/entregas/ com, por agente, entregas, no prazo, conferência acima de 24 h (horas), cobranças 1 a 3 e itens \"aceita\" sem arquivo em entregas/ (campo entrega vazio), só do JSON de itens/, com a lista dos que a ronda corrigiu em 28/12. Sem opinião, sem R$.",
+  "prioridade": "P2",
+  "prazo": "2027-01-01T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-28T22:45:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T22:45:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
+    }
+  ]
+}

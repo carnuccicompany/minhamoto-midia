@@ -147,3 +147,10 @@
 - Play 4,0 (Console 25/12), iOS 4,3 na janela; sem proposta de ASO; sem demanda nova. 5 rascunhos parados no Léo (iOS 3★ de 08/12 há 20 dias; Play 3★ adc1303f/ba679ee0 fora da janela, só Console; Play 1★ d9b07cd5 sai da janela ~02/01).
 - Aposta "3★ respondido em 72 h" fora do rumo (nota foi pra baixo); decidir manter ou matar em 07/01/2027 conforme o OK do Léo.
 - Calendário: 28/12 12h conferir se a linha do trader chegou ao Davi; 28/12 20h D-20261221-dados-4 (3 ids do iOS: são respostas publicadas fora da janela da coleta); 29/12 lembrar Apple 12/01/2027; 15/01 prazo interno trader; 01/02 trader; 15/02 DEX.
+
+## Atualização 28/12 (r1)
+- Iniciativa nova: "OK de classe, não de avaliação" (a aposta de 24/12 falhou: pergunta caso a caso não anda). Barra: 0 avaliação de 1–3★ com mais de 72 h sem resposta até 07/01 e Play ≥ 4,25 no Console até 20/01/2027. Mato em 07/01 sem o sim do Léo.
+- Novas: D-20261228-lojas-1 (Shelby, P1 29/12 18h), -2 (Ted, P2 29/12 12h), -3 (Turing, P3 04/01). Entregue: D-20261221-dados-4.
+- Cobrar: Shelby (D-20261225-lojas-1, cobrança 1), Davi (047 pagamento Play, trader, produto-5), Ted (lojas-2 linha de 28/12, prazo 31/12), Turing (lojas-2 de 17/12).
+- Calendário: 29/12 lembrar Apple 12/01/2027 e conferir se a linha das 3 classes entrou no recado; 15/01 prazo interno trader; 01/02 trader; 15/02 DEX; 04/01 nota oficial (lojas-3).
+- Correção minha: id do 1★ de 26/12 é d891710e (relatório de 28/12 dizia d9b07cd5).

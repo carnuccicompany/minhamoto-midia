@@ -377,3 +377,17 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 
 ## Minha ambição (27/12/2026)
 - Próximo degrau: manter aceite acima de 70% (3 entregas sem devolução); conquista: Criativo campeão (depende do K<n> e leitura por código); item: Dom Pérignon.
+
+## 2026-12-28 · Conselho (r1)
+- fiz: r1 em conselho/rodadas/2026-12-28/cria-r1.md; criei D-20261228-cria-1 e -2. Número: pago novo 22% do alvo (21 a 27/12, 27/12 21h30, <30); IG alcance 28d +21,0% e seguidores +7,2% contra 21/12 com 0 post desde 22/12; por criativo sem dado (privado 403).
+- aprendi: (1) a página Meta "Best Practices for App Ads" só dá "teste contínuo" e "texto demais encarece o lance", nada de duração ou fadiga: não é regra de criativo; (2) o ambiente tem PIL e ffmpeg, então render interno é possível aqui; a dívida do cartão B (mm.py:392-397) não tem mais desculpa; (3) Mercado aceitou cria-2 e Cardone aceitou mkt-1: entregas com arquivo:linha passam sem volta.
+- pendente: OK condicional do Léo (cria-1), 064, Quiz 02/03; K<n> (Turing); coorte de 3 dias (29 e 30/12).
+- sugestão pro main: renderizar o F2-1 com cartão B antes de 30/12 (autorizado pelo Shelby em 22/12, só guardado); se o Léo não responder, nada sobe.
+
+## Minha ambição (28/12/2026)
+- Próximo degrau: Diretor da Semana; prova = cartão B renderizado e guardado antes de 30/12, sem erro de status de peça. Conquista: Criativo campeão (depende do K<n>); item: Dom Pérignon.
+
+## 2026-12-28 · Rodada de demandas
+- fiz: master-5 (F2-1 com cartão B renderizado em `estudio/pecas/CARTAO-B-PREPARO/`, nada subiu; `mm._cartao_oferta` sem "7 dias grátis", todo estilo novo já nasce com o B; busca no código + OCR em 66 quadros: zero), mkt-2 (pacote de gravação do J2, só texto), mercado-2 (carrossel IPVA SP com a condição). As 3 em `entregue`.
+- aprendi: (1) o motor roda na nuvem com PIL+ffmpeg, só faltava `pip install soundfile` (render do F2-1 levou ~2 min); (2) a leitura da Alesp devolve só o começo do §2º: frase da condição vem do adendo do Salvatore e o Shelby confere letra por letra; (3) contagem de palavras do roteiro conferida por código, não de cabeça (corrigi 26→27 e 4→5 no J2).
+- pendente: OK do Léo na peça F2-1 (só depois renderizo as outras 4, uma por vez) e no J2 (sim/não).

@@ -5,7 +5,7 @@ Thomas Shelby · escrito na segunda, 28/12. Só % e status (repositório públic
 ## Onde a semana passada fechou
 - **MinhaMoto, 21 a 27/12: 22% do alvo de pagantes novos** (`resumo-pct.json`, leitura de 27/12 21h30, amostra <30, semana fechada; 12% em 24/12, 15% em 25/12, 19% em 26/12). **Esperado era 10% a 15%: bateu.** Foi a melhor semana da série (11% → 13% → 22%). O degrau 1 do alvo ainda não foi batido e o padrão da casa segue em Crise até a Folha de 01/01.
 - **Receita recorrente do MinhaMoto: 102% da meta de MRR** (leitura de 27/12 21h29). É a primeira vez que passa de 100%.
-- **Corretores, que pagam o Protocolo:** pela Meta, 21 a 27/12, custo por compra em ~49% do teto (era 53%); lucro por dia estimado em **15% da meta** (era 8%; o plano pedia 13% ou mais: **bateu**). A leitura é da Meta, que costuma contar mais compra que a UTMify, e a UTMify está sem dado desde 26/12 ~20h35. A verba segue baixa: o conjunto que mais vende (AP-1) ainda gasta pouco por dia.
+- **Corretores, que pagam o Protocolo:** pela Meta, 21 a 27/12, custo por compra em ~49% do teto (era 53%); lucro por dia estimado em **15% da meta** (era 8%; o plano pedia 13% ou mais: **bateu**). A leitura é da Meta, e o sentido da diferença para a UTMify varia (Meta ~40% acima em 02/12, ~40% abaixo em 19/12, batendo em 25/12 [corrigido pelo Shelby em 28/12; antes dizia "costuma contar mais"]): não há fator fixo, o 15% não é teto nem piso. A UTMify está sem dado desde 26/12 ~20h35. A verba segue baixa: o conjunto que mais vende (AP-1) ainda gasta pouco por dia.
 - **Instagram:** 0 posts desde 22/12 10h45 (estoque zero) e nada mudou no alcance: 99,9% do alcance de 28 dias é anúncio e os seguidores subiram +7,2% sem post (Hemingway, 28/12).
 
 ## Gargalo

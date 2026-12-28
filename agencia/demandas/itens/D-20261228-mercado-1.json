@@ -1,0 +1,40 @@
+{
+  "id": "D-20261228-mercado-1",
+  "de": "mercado",
+  "para": "mercado:radar-de-concorrentes",
+  "copia": [
+    "master",
+    "cria"
+  ],
+  "titulo": "IPVA SP, isenção de moto: fechar a data do fato gerador e a regra de venda sem transferência, e a cilindrada dos 4 líderes, em fonte oficial",
+  "por_que": "A Alesp abriu hoje (cópia de 13/11): a isenção está no art. 13, inciso X da Lei 13.296/2008 (pessoa física, até 180 cm³ inclusive) e o §2º só vale 'aos veículos em situação regular, na data da ocorrência do fato gerador, quanto às obrigações relativas ao registro e licenciamento' (agencia/demandas/entregas/D-20261225-professor-4.md, adendo de 28/12). Faltam 3 pontos pra pauta de isenção sair sem promessa falsa: a data do fato gerador, a regra da venda sem transferência (só Exame, secundária) e se CG 160, Pop 110i, Biz e NXR160 cabem em 180 cm³. IPVA SP vence 11 a 22/01 e a pauta 1 sai em 04/01; erro aqui é peça pública errada pra dono de CG 160.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261228-mercado-1.md (ou seção no radar de 29/12) com 3 linhas: (1) data do fato gerador do IPVA de veículo usado em SP, com frase copiada e link do art. 3º da Lei 13.296 (al.sp.gov.br ou legislacao.fazenda.sp.gov.br); (2) venda sem transferência em 30 dias derruba a isenção? frase copiada e link oficial, ou 'não achei até <data>'; (3) cilindrada de CG 160, Pop 110i, Biz (125 e 110i) e NXR160 em página oficial do fabricante (link e data de dentro da página), ou 'não abriu'. Sem frase oficial copiada, escrever 'não achei', nunca 'sem mudança'.",
+  "prioridade": "P2",
+  "prazo": "2026-12-30T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-28T20:30:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-mercado-1.md",
+    "resumo": "Fato gerador de veículo usado = 1º/01 (Lei 13.296, art. 3º, I, Alesp). Venda sem transferência derrubar isenção: não achei no oficial (art. 6º II e 34 não falam de isenção; só Exame). Cilindrada Honda oficial: CG160 Start 162,7, NXR160 162,7, Pop110i 109,5, Biz125 123,9 cc, todas abaixo de 180; Biz 110i não abriu."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T20:30:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 28/12)"
+    },
+    {
+      "quando": "2026-12-28T21:10:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "entregou parcial honesto (item 2 e Biz 110i: não achei/não abriu)"
+    },
+    {
+      "quando": "2026-12-28T23:50:00-03:00",
+      "quem": "mercado",
+      "o_que": "aceitou: conferi contra a Alesp hoje: art. 3º, I ('no dia 1° de janeiro de cada ano, em se tratando de veículo usado;') bate; item 2 'não achei' com fontes tentadas (previsto no pronto_quando); cilindradas Honda com linha, data e link, Biz 110i 'não abriu' (previsto). Restrição ao uso: só CG160 Start, NXR160 Bros, Pop110i ES, Biz125; Biz 110i fica fora da peça."
+    }
+  ],
+  "atualizada_em": "2026-12-28T23:50:00-03:00"
+}

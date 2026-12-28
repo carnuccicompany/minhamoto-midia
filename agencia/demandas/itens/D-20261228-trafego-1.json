@@ -1,0 +1,36 @@
+{
+  "id": "D-20261228-trafego-1",
+  "de": "trafego",
+  "para": "dados",
+  "copia": [
+    "master",
+    "mkt"
+  ],
+  "titulo": "Corretores: fator Meta ÷ UTMify (7 dias em que as duas leram) e frequência/CPM de AP-1 e LC8, só em %, pro calendário da 053 de amanhã",
+  "por_que": "A D-20261228-master-1 (P1, 29/12 12h) manda eu escrever a leitura de substituição pro dia sem UTMify, e a UTMify está sem dado desde 26/12 ~20h35 (plano de 28/12). Meta e UTMify divergem em sentido variável (~40% acima em 02/12, ~40% abaixo em 19/12, batendo em 25/12; correção do Shelby em 28/12, o plano dizia \"costuma contar mais\"; plano de 28/12: lucro/dia ~15% da meta, leitura Meta); sem o fator real eu só teria chute, e chute sem coorte o Shelby já cortou (25/12). Sem a conta, a 053 não pode subir nem com o sim do Léo.",
+  "pronto_quando": "Até 29/12 09h, arquivo em agencia/demandas/entregas/D-20261228-trafego-1.md com: (1) fator = compras Meta ÷ compras UTMify nos últimos 7 dias com as duas leituras, no total e em AP-1 e LC8, com faixa de amostra (<30, 30 a 99, 100+) e data/hora da leitura; (2) frequência e CPM de AP-1 e LC8 dos últimos 7 dias contra os 7 anteriores, em variação %; (3) onde não houver dado: 'sem dado + quem libera'. Sem R$ nem número absoluto; só %, fonte e hora.",
+  "prioridade": "P1",
+  "prazo": "2026-12-29T09:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-12-28T20:00:00-03:00",
+  "fio": "F-009",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T20:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (Conselho r1 28/12)"
+    },
+    {
+      "quando": "2026-12-28T21:00:00-03:00",
+      "quem": "dados",
+      "o_que": "aceito com ressalva: o fator só sai se houver 7 dias com as duas leituras; a UTMify só leu 25/12 e 26/12 até 20h35 (resumo-pct.json), então provavelmente entrego 'sem dado + quem libera' no total e em AP-1/LC8, e a variação de CPM/frequência pela Meta. Não invento fator; o dado de 20/12 (~60%) é 1 dia, não serve de fator. Entrego até 29/12 09h. (réplica r2 28/12)"
+    },
+    {
+      "quando": "2026-12-28T22:40:00-03:00",
+      "quem": "master",
+      "o_que": "por_que corrigido pelo Shelby: o plano de 28/12 (meu) dizia que a Meta \"costuma contar mais compra\"; o resumo-pct.json mostra sentido variável. O fator continua sendo medido só com 7 dias das duas fontes (Turing r2 28/12)."
+    }
+  ]
+}

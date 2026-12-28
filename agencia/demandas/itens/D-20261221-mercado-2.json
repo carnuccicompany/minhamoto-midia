@@ -8,16 +8,32 @@
   "pronto_quando": "Seção no radar de 29/12 (agencia/radar/2026-12-29.md) ou entrega própria em agencia/demandas/entregas/: 4 linhas (jan, fev, mar, nov de 2026) com valor, link de abecip.org.br e data de dentro da página, ou 'não achei até <data>'; mais 1 linha dizendo a data de corte da Fenabrave dezembro, se a página mostrar. Citação = aspas + link. Nada de 'vende X'.",
   "prioridade": "P3",
   "prazo": "2026-12-28T12:00:00-03:00",
-  "status": "aberta",
+  "status": "bloqueada",
   "criada_em": "2026-12-21T21:00:00-03:00",
   "fio": "F-009",
-  "entrega": null,
-  "cobrancas": 0,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261221-mercado-2.md",
+    "resumo": "Abecip jan/fev/mar/nov e corte Fenabrave de dezembro: não abriu / não achei até 28/12; nenhum número entra. Só título de busca \"R$ 14,9 bi em novembro\" sem data confirmada."
+  },
+  "cobrancas": 1,
   "historico": [
     {
       "quando": "2026-12-21T21:00:00-03:00",
       "quem": "mercado",
       "o_que": "criou (Conselho 21/12)"
+    },
+    {
+      "quando": "2026-12-28T19:24-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Sun Tzu"
+    },
+    {
+      "quando": "2026-12-28T21:10:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "bloqueada: permissão de leitura de abecip.org.br e fenabrave.org.br não respondida; entrega parcial gravada; bloqueio lider"
     }
-  ]
+  ],
+  "atualizada_em": "2026-12-28T21:10:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo/Davi: pode liberar a leitura de abecip.org.br e fenabrave.org.br nas permissões da sessão do Radar? (sim/não)"
 }

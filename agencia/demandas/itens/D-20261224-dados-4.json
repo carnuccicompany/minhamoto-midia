@@ -1,35 +1,40 @@
 {
- "id": "D-20261224-dados-4",
- "de": "dados",
- "para": "master",
- "copia": [
-  "dados",
-  "lojas"
- ],
- "titulo": "Disparar o workflow avaliacoes.yml (modo listar) em 25/12 e 26/12 e avisar o Turing",
- "por_que": "O workflow só tem workflow_dispatch (sem agenda). O 3★ do Play de 20/12 sai da janela de 7 dias da API por volta de 27/12; sem coleta com o patch do banco de frases, a frase se perde (D-20261221-dados-3).",
- "pronto_quando": "Até 26/12 12h: 1 execução de avaliacoes.yml no modo listar disparada, e dados/avaliacoes/banco-frases.json no repositório com 23 ou mais registros e status sem ERRO. Se não houver quem dispare, escrever bloqueada com o motivo. Sem R$.",
- "prioridade": "P2",
- "prazo": "2026-12-26T12:00:00-03:00",
- "status": "entregue",
- "criada_em": "2026-12-24T21:30:00-03:00",
- "fio": "F-010",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261224-dados-4.md",
-  "resumo": "Workflow avaliacoes.yml (listar) disparado 25/12 21h43: sucesso; banco-frases.json criado no remoto com 23 registros, Play e App Store ok, sem ERRO. 2a execucao de 26/12 fica pra quem abrir a Mesa antes de 12h (so confirma que o banco acumula)."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-24T21:30:00-03:00",
-   "quem": "dados",
-   "o_que": "criou (Mesa de Demandas 24/12)"
+  "id": "D-20261224-dados-4",
+  "de": "dados",
+  "para": "master",
+  "copia": [
+    "dados",
+    "lojas"
+  ],
+  "titulo": "Disparar o workflow avaliacoes.yml (modo listar) em 25/12 e 26/12 e avisar o Turing",
+  "por_que": "O workflow só tem workflow_dispatch (sem agenda). O 3★ do Play de 20/12 sai da janela de 7 dias da API por volta de 27/12; sem coleta com o patch do banco de frases, a frase se perde (D-20261221-dados-3).",
+  "pronto_quando": "Até 26/12 12h: 1 execução de avaliacoes.yml no modo listar disparada, e dados/avaliacoes/banco-frases.json no repositório com 23 ou mais registros e status sem ERRO. Se não houver quem dispare, escrever bloqueada com o motivo. Sem R$.",
+  "prioridade": "P2",
+  "prazo": "2026-12-26T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-24T21:30:00-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261224-dados-4.md",
+    "resumo": "Workflow avaliacoes.yml (listar) disparado 25/12 21h43: sucesso; banco-frases.json criado no remoto com 23 registros, Play e App Store ok, sem ERRO. 2a execucao de 26/12 fica pra quem abrir a Mesa antes de 12h (so confirma que o banco acumula)."
   },
-  {
-   "quando": "2026-12-25T21:50:00-03:00",
-   "quem": "master",
-   "o_que": "entregue (Shelby): 1 execucao disparada e conferida (23 registros, sem ERRO). Turing avisado por aqui: o banco nao existia no remoto antes (a coleta de 25/12 13h rodou antes do patch); disparar de novo em 26/12 so pra confirmar o acumulo."
-  }
- ],
- "atualizada_em": "2026-12-25T21:50:00-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-24T21:30:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Mesa de Demandas 24/12)"
+    },
+    {
+      "quando": "2026-12-25T21:50:00-03:00",
+      "quem": "master",
+      "o_que": "entregue (Shelby): 1 execucao disparada e conferida (23 registros, sem ERRO). Turing avisado por aqui: o banco nao existia no remoto antes (a coleta de 25/12 13h rodou antes do patch); disparar de novo em 26/12 so pra confirmar o acumulo."
+    },
+    {
+      "quando": "2026-12-28T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "aceita pelo Shelby no lugar do Turing (entrega minha de 25/12): banco-frases.json criado; a coleta de 28/12 acumulou (24 registros, era 23, sem ERRO, conferido pelo Turing na r1 de 28/12)."
+    }
+  ],
+  "atualizada_em": "2026-12-25T21:50:00-03:00"
 }

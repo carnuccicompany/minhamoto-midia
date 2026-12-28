@@ -10,7 +10,7 @@
   "pronto_quando": "Até 27/12 12h, arquivo em agencia/demandas/entregas/D-20261224-dados-2.md com 1 linha por mudança: data e hora, o que mudou (ligou, pausou, trocou, recarregou), código do anúncio, quem fez, fonte. Onde não souber: 'sem dado + quem libera'. Sem R$ nem número absoluto; só texto.",
   "prioridade": "P2",
   "prazo": "2026-12-27T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-24T19:50:00-03:00",
   "fio": "F-001",
   "entrega": {
@@ -28,6 +28,11 @@
       "quando": "2026-12-25T21:45:00-03:00",
       "quem": "trafego",
       "o_que": "entregou (modo proposta; sem mexer em campanha)"
+    },
+    {
+      "quando": "2026-12-28T16:10:00-03:00",
+      "quem": "dados",
+      "o_que": "aceita por dados (Turing): 20 linhas com fonte e confiança, 'sem dado + quem libera' onde falta; conferência atrasada (entregue 25/12 21h45), reconheço. Regra de 1 linha por mudança vira D-20261228-dados-3."
     }
   ]
 }

@@ -6,7 +6,7 @@ Segue a régua do DESIGN-MINHAMOTO.md:
 - Poppins; azuis oficiais + verde-limão só em detalhe; vermelho/laranja só em alerta;
 - o app só aparece como tela REAL (telas-app/v1.0.2) inteira dentro de UM mockup de celular;
 - CTA: "Baixe agora o MinhaMoto na App Store e no Google Play", selos mais embaixo e separados, botão que recebe o toque;
-- oferta (Léo, 08/12): "7 dias grátis" + "R$ 19,90", NUNCA "por mês". [OFERTA MUDOU pra 3 dias (Davi, 17/12), prazo só com OK do Léo]
+- oferta (Léo, 08/12), oferta antiga, não vale mais: "7 dias grátis" + "R$ 19,90", NUNCA "por mês". Cartão atual = B ("Experimente o MinhaMoto Pro", sem prazo e sem preço). [OFERTA MUDOU pra 3 dias (Davi, 17/12), prazo só com OK do Léo]
 Só Python + PIL + numpy + scipy + ffmpeg (mesma pilha do motor do K6).
 """
 import os, math, subprocess, json, functools
@@ -392,8 +392,11 @@ def _botao(s):
 def _cartao_oferta():
     w, h = 720, 190; lay = novo(tam=(w, h)); d = ImageDraw.Draw(lay)
     d.rounded_rectangle((0, 0, w - 1, h - 1), 38, fill=(255, 255, 255, 30), outline=(255, 255, 255, 70), width=2)
-    t1 = _linha("7 dias grátis", 800, 66, LIMAO, "", LIMAO, 0); lay.alpha_composite(t1, ((w - t1.width) // 2, 14))  # ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale desde 18/12, 1.0.9 na loja): trocar este texto so com OK do Leo (D-20261217-produto-3)
-    t2 = _linha("Depois, apenas R$ 19,90", 600, 40, (226, 234, 248), "", LIMAO, 0); lay.alpha_composite(t2, ((w - t2.width) // 2, 112))
+    # CARTÃO B (aprovado só como preparo em 22 e 24/12; render de 28/12): sem prazo, sem preço, sem "grátis".
+    # Cartão antigo (7 dias grátis · Depois, apenas R$ 19,90) REMOVIDO: promessa falsa desde 18/12 (1.0.9 na loja, teste de 3 dias).
+    # Nada sobe sem o OK do Léo na peça (D-20261228-master-5).
+    t1 = _linha("Experimente", 600, 44, (226, 234, 248), "", LIMAO, 0); lay.alpha_composite(t1, ((w - t1.width) // 2, 22))
+    t2 = _linha("o MinhaMoto Pro", 800, 66, LIMAO, "", LIMAO, 0); lay.alpha_composite(t2, ((w - t2.width) // 2, 88))
     return lay
 
 

@@ -1,0 +1,8 @@
+# Tony Stark (Produto) · Conselho 28/12, r2
+1. **Greco (mercado):** concordo, e fica registrado que a P-006 B nunca se apoiou em "o mercado abre no mensal". Minha base é a mediana da RevenueCat (teste→pago do mensal acima do anual), que não é dado nosso. Decide a coorte de 30/12, não loja de terceiro.
+2. **Turing (Android 26,5% × iOS 39,4%) e Bezos (Android 33,1% → 27,2%):** discordo de usar como veredito. Isso é confirmou ÷ iniciou compra (ensaio de 18–24/12), outra medida. O portão é teste→pago de 3 dias contra 25,5%, n ≥ 30 por loja. Os dois números só reforçam que o Android merece ser lido primeiro, nada além disso.
+3. **Disney (cartão B):** concordo, sem prazo e sem preço no cartão. Cartão novo só com "3 dias" depois do OK do Léo; sem OK fica "Experimente o MinhaMoto Pro".
+4. **Bezos (aceitar a decisão de 23/12 como prova da oferta):** mudo em parte. A decisão prova a oferta na RevenueCat, não o texto que a loja mostra ao usuário. Aceito para cartão e print, e a janela da loja continua pendente de print do Davi.
+5. **Turing (067):** sigo sem poder ler pagante por loja no app. O Davi precisa ligar a integração; pergunta já está no pacote de 25/12.
+6. **Demandas recebidas:** `D-20261228-dados-1` (mapa build → versão, 29/12 20h): ACEITA. `D-20261228-master-2` (linha da P-006 B, 31/12 12h): ACEITA, sem coorte lida entrego "sem veredito". `D-20261228-mercado-3` (aviso de licenciamento na 1.0.9, 31/12 18h): ACEITA; leio o código com arquivo:linha, não prometo nada sem prova.
+7. **Posição que mantenho:** a P-006 B só vai ao Davi se o Android ler abaixo de 25,5% com n ≥ 30 em 30/12. Mato se o mensal não passar o anual em 2 semanas. Sem número prometido, só hipótese.
