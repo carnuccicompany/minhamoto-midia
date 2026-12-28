@@ -281,3 +281,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - parecer (Thomas Shelby): Melhor da casa pela 4ª semana e segue Imaculada: 6 semanas sem erro. Os 9 rascunhos parados no Gmail são o tipo de coisa que só ela vê. Passou todos os diretores por 4 semanas. Recomenda: aumento.
 - movimento: liderança +20 XP (1ª 4 semanas); aumento_pct 10 → 20 (2 boletins com 'aumento'); fechou 4 de 4 passando todos os diretores (vai aos sócios, sem cadeira natural).
 - pra subir: Um extra que vire número medido (+30). 235 XP pra Braço-direito.
+
+## 2026-12-28 07:55
+- fiz: resumo da caixa de 28/12; 11 conversas em 24h. 2 assuntos novos (Turing: cobrança mensal da Spedy falhou no cartão em 27/12; Stark: pedido de modelo que já existe no app, rascunho pronto com o caminho de cadastro). Nada enviado pelo Léo; nenhum item baixado. Correspondência atualizada no repositório privado. Nenhum extra (fila de rascunhos já registrada em 24/12).
+- aprendi: "Honda Start" sem cilindrada = CG 160 Start no catálogo atual; o rascunho pede o modelo completo caso seja outra. Falha de "Coletar dados" de 27/12 18h38 foi pontual (coleta de 28/12 no log), não entra na caixa.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); rascunhos de cliente sem envio.
