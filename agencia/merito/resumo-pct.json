@@ -1,14 +1,14 @@
 {
  "_leia": "Ponte de % (resolução 048, liberada pela decisão do Léo de 15/12 16h40 depois do teste falho de 17/12). Gravado pelo Arquivista a partir do carnucci-dados (privado). Só % e faixa de amostra (<30, 30 a 99, 100+); nunca R$ nem número absoluto. % sem data e hora não vale (Shelby, 17/12).",
- "gravado_em": "2026-12-26T23:05-03:00",
+ "gravado_em": "2026-12-27T23:00-03:00",
  "minhamoto": {
   "meta_semana": {
    "semana": "2026-12-21 a 2026-12-27",
-   "pct_do_alvo_assinantes_pagos_novos": 19.0,
-   "leitura": "2026-12-26T21:30-03:00",
+   "pct_do_alvo_assinantes_pagos_novos": 22.0,
+   "leitura": "2026-12-27T21:30-03:00",
    "fonte": "carnucci-dados/resumo/meta_pct.json",
    "amostra": "<30",
-   "obs": "6º dia da semana (15,0% em 25/12 22h21, 12,0% em 24/12, 5,0% em 23/12, 2,0% em 22/12); acima da hipótese do plano de 21/12 (10 a 15%). Cobranças previstas pelo robô revenuecat_testes (26/12 21h29): quase nada em 26/12 e a maior parte de 27 a 29/12 (maior dia previsto 28/12).",
+   "obs": "7º dia, semana fechada (19,0% em 26/12, 15,0% em 25/12, 12,0% em 24/12); acima da hipótese do plano de 21/12 (10 a 15%). Cobranças previstas pelo robô revenuecat_testes (27/12 21h29): pouco em 27/12, maior dia 28/12, o resto em 29 e 30/12; a coorte de 3 dias só fecha ~29–30/12.",
    "semana_anterior": "2026-12-14 a 2026-12-20",
    "semana_anterior_pct": 13.0,
    "semana_anterior_obs": "fechou em 13% (leitura de 21/12 06h05, metas.json e plano da semana); a leitura de 20/12 21h30 dava 12,0%: é a hora, não erro. A de 07/12 fechou em 11,0%."
@@ -108,7 +108,8 @@
    "fonte": "carnucci-dados/dados/app_store_connect/ultimo.json e desempenho/NOTAS.md (20/12)",
    "paywall_anual_android_confirmou_na_loja_pct": 17,
    "amostra": "30 a 99, 18/12 até a manhã de 21/12, parcial (o ~9% de 20/12 eram 2 dias; aula do Produto de 21/12)",
-   "mensal_7_dias_android_confirmou_na_loja_pct_referencia": 31
+   "mensal_7_dias_android_confirmou_na_loja_pct_referencia": 31,
+   "mensal_7_dias_referencia_obs": "o 31 não foi reproduzido (D-20261225-mercado-1, PostHog 27/12): pessoas confirmou ÷ iniciou, Android, 06–17/12 = 33,1% (100+); 18–24/12 = 27,2% (100+); só anúncio 36,7% contra 25,0%"
   },
   "posthog_1_0_9_ensaio": {
    "leitura": "Conselho 21/12 (Turing), builds de 18 a 20/12",
@@ -121,10 +122,10 @@
    "obs": "ensaio; o dinheiro sai só do teste"
   },
   "mrr_meta_fim_de_ano": {
-   "pct_da_meta": 96,
-   "leitura": "2026-12-26T21:29-03:00",
+   "pct_da_meta": 102,
+   "leitura": "2026-12-27T21:29-03:00",
    "fonte": "carnucci-dados/dados/revenuecat_testes/ultimo.json (campo mrr) e NOTAS.md 25/12",
-   "obs": "meta do Léo de 25/12 (valor só no privado); mensal recorrente pesa ~94% do MRR, anual entra como 1/12 por mês; só com a renovação ligada o MRR cai pra ~71% da meta (era 89% e ~66% em 25/12)",
+   "obs": "meta do Léo de 25/12 (valor só no privado); passou da meta em 27/12; mensal recorrente pesa ~94% do MRR, anual entra como 1/12 por mês; só com a renovação ligada o MRR fica em ~77% da meta (era 96% e ~71% em 26/12)",
    "retencao_turma_nov_2o_mes_pct": 67,
    "retencao_amostra": "<30"
   }
@@ -159,18 +160,17 @@
    "obs": "estimativa pela Meta, não UTMify (deslogada desde 17/12); NOTAS.md 19/12 19h45"
   },
   "vencedores_7_dias_meta": [
-   "LC7",
    "AP-1 (os dois)",
+   "LC7",
    "AP-4"
   ],
   "abaixo_da_media": [
-   "C07 (7 dias)",
+   "C07 (7 e 14 dias)",
    "LC8 (7 dias)",
-   "AP-4 (14 dias)",
-   "C03",
-   "C-02"
+   "C-02 (14 dias)"
   ],
   "sem_resultado": [
+   "C03",
    "C-10",
    "K-13"
   ],
@@ -193,7 +193,7 @@
    "fonte": "UTMify (leitura 20/12 09h52)",
    "obs": "a Meta registrou ~60% das vendas da UTMify nesse dia"
   },
-  "obs_utmify": "UTMify logou em 26/12 06h50 (placar de 25/12 saiu por ela) e caiu de novo ~20h35; custo_por_venda e lucro da UTMify do topo seguem de 20/12",
+  "obs_utmify": "UTMify logou em 26/12 06h50 (placar de 25/12 saiu por ela) e caiu de novo ~20h35; placar UTMify de 27/12 = sem dado (D-20261221-trafego-3); custo_por_venda e lucro da UTMify do topo seguem de 20/12",
   "dia_20_12_meta_pixel": {
    "custo_por_compra_vs_media_7_dias_pct": -42,
    "com_gasto": [
@@ -213,7 +213,7 @@
    "amostra": "30 a 99",
    "fonte": "plano da semana 21/12 e carnucci-dados/desempenho/semanal.md (coleta 21/12 21h24)"
   },
-  "periodo_7_dias_meta": "19 a 25/12 (coleta 26/12 21h30); em 14 dias, VENCEDOR C07, LC8, LC7 e os dois AP-1",
+  "periodo_7_dias_meta": "20 a 26/12 (coleta 27/12 21h30); em 14 dias, VENCEDOR LC8, LC7, os dois AP-1 e AP-4",
   "dia_21_12_meta_pixel": {
    "gasto_vs_20_12_pct": -83,
    "compras": "nenhuma",
@@ -363,6 +363,39 @@
    "lucro_por_dia_pct_da_meta": 11,
    "amostra": "100+",
    "fonte": "carnucci-dados/desempenho/NOTAS.md 26/12 (08 e 25 UTMify + 09 a 24 Meta)"
+  },
+  "dia_26_12_meta_pixel": {
+   "custo_por_compra_pct_do_teto": 44,
+   "lucro_estimado_pct_da_meta": 14,
+   "com_gasto": [
+    "AP-1",
+    "LC7",
+    "LC8",
+    "C07"
+   ],
+   "sem_venda": [
+    "C07"
+   ],
+   "sem_entrega": [
+    "AP-4"
+   ],
+   "amostra": "<30",
+   "fonte": "carnucci-dados/desempenho/diario/2026-12-26.md (coleta 27/12 21h30)",
+   "obs": "estimativa pela Meta, não UTMify; AP-4 sem entrega pelo 2º dia"
+  },
+  "meta_pixel_20_a_26_12": {
+   "custo_por_compra_pct_do_teto": 43,
+   "gasto_vs_19_a_25_pct": 5,
+   "compras_vs_19_a_25_pct": 8,
+   "lucro_estimado_por_dia_pct_da_meta": 15,
+   "amostra": "30 a 99",
+   "fonte": "carnucci-dados/desempenho/semanal.md (coleta 27/12 21h30)"
+  },
+  "acumulado_08_a_26_12": {
+   "lucro_por_dia_pct_da_meta": 11,
+   "amostra": "100+",
+   "fonte": "NOTAS.md 26/12 (08 a 25/12) + diario/2026-12-26.md pela Meta, somado pelo Arquivista",
+   "leitura": "2026-12-27T23:00-03:00"
   }
  }
 }
