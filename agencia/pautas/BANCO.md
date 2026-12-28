@@ -4,12 +4,12 @@
 > Formato: `- [ ] {LINHA} | {gancho} | ângulo: {diferencial} | prova no app: {tela, se linha produto}`
 
 ## Diretrizes da semana
-**21/12/2026 · Analista (relatório `dados/relatorios/2026-12-21.md`)** · substitui a de 15/12
-- DOBRAR (mantido): **Dicas e hacks em vídeo** (Reels + TikTok). Mediana histórica de 28,5 contra 12 do resto. Nenhum Reels no ar ainda, então sem leitura nova. Começar por A03, B11, B04, A12 e B15.
-- CORTAR (mantido): **Tutorial do app** e **Educacional**, só de pauta nova. Foram as piores medianas da semana (3 e 3). Os refeitos que faltam na troca seguem, aprovados pelo Léo.
-- TESTAR (novo, só com o OK do Léo): **ritmo de 3 por dia contra 15**, com a mesma estética e as mesmas linhas. Métrica: alcance aos 2,5 dias, base 6, mínimo de 8 posts.
-- ENCERRADO: estética refeita contra a antiga. Sem ganho de alcance: 4 contra 7,6 na mesma idade (34 pares). Não refazer mais carrossel antigo esperando alcance; ritmo e tema repetido também podem pesar.
-- Estoque: restam 19 posts na troca (21/12, 08h22). Acaba em 22/12 de manhã a 15 por dia, e nada está agendado depois.
+**28/12/2026 · Analista (relatório `dados/relatorios/2026-12-28.md`)** · substitui a de 21/12
+- DOBRAR (mantido): **Dicas e hacks em vídeo** (Reels + TikTok). Sem leitura nova: 0 Reels no ar. Quiz 02 a 16 e Desafio do ronco 02 a 06 prontos, esperando o OK do Léo.
+- EM OBSERVAÇÃO: **Temas gerais**. Melhor linha na mesma idade (14 de alcance aos 6 dias, contra 4 do Tutorial), mas só 7 posts. Pauteiro: a próxima pauta de Temas gerais é o 8º post e decide.
+- CORTAR (mantido): **Tutorial do app** e **Educacional**, de pauta nova. Piores medianas de novo (4 e 3 aos 3 dias, 29 e 10 posts).
+- TESTAR (mantido, só com o OK do Léo, resolução 063): **ritmo de 3 por dia contra 15**, mesma estética e mesmas linhas. Métrica: alcance aos 3 dias, base 6, mínimo 8 posts. Pista: 22/12, com 5 posts, deu 14 contra 6 de 21/12, com 15 (p = 0,004).
+- Estoque: **0**. A troca acabou em 22/12 10h45 e nada foi ao ar depois. Nenhum post novo entra sem o OK do Léo.
 
 ## Pautas prontas
 

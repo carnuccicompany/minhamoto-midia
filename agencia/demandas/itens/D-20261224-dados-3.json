@@ -8,16 +8,21 @@
   "pronto_quando": "Até 28/12 08h, dados/relatorios/2026-12-28.md com: (1) toda % com data e hora da leitura; (2) teste → pago de 3 dias em linha própria, resolvidos × em carência, só do resumo-pct.json (sem dado se faltar); (3) alcance 28d e seguidores de 21 a 27/12 em % e a data da coleta, sinalizando valor repetido; (4) a linha 'isso aproxima do lucro diário?'. Sem número absoluto.",
   "prioridade": "P3",
   "prazo": "2026-12-28T08:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2026-12-24T19:50:00-03:00",
   "fio": "F-001",
-  "entrega": null,
+  "entrega": "dados/relatorios/2026-12-28.md",
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-24T19:50:00-03:00",
       "quem": "dados",
       "o_que": "criou (Conselho r1 24/12)"
+    },
+    {
+      "quando": "2026-12-28T08:45:00-03:00",
+      "quem": "dados:relatorio-semanal",
+      "o_que": "entregou: (1) % com data e hora; (2) coorte de 3 dias em linha própria, sem dado fechado (fecha ~29-30/12; resolvidos x carência sem dado na ponte); (3) alcance 28d e seguidores 21 a 27/12 em %, com hora da coleta e 'repetido' marcado; (4) linha do lucro diário. Sem número absoluto de negócio. Atraso de ~45 min: a tarefa dispara às 08h26."
     }
   ]
 }

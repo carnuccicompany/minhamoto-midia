@@ -186,3 +186,15 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - parecer (Alan Turing): Entrega no dia e conta certa. Passou o diretor dele, eu, pela segunda semana, com prova. Extra repetido não conta. Recomenda: manter.
 - movimento: liderança +20 XP (1º 2 semanas). Tomada de cadeira contra o Turing: 2 de 4. Broche Bronze.
 - pra subir: Extra só com fato novo; 115 XP pra Sênior.
+
+## 2026-12-28 08:45
+- fiz: relatório `dados/relatorios/2026-12-28.md` + diretriz no BANCO.md. Estoque 0 (troca acabou 22/12 10h45, nada no ar depois). DOBRAR e CORTAR mantidos; Temas gerais em observação (14 aos 6 dias, n=7); TESTAR ritmo mantido (063). Entreguei D-20261224-dados-3 (hora em toda %, coorte de 3 dias sem dado fechado, série em % com "repetido"). Usei a coleta de 28/12 07h26 (sem disparar o insights.yml). 1 extra (pista de ritmo de 22/12).
+- aprendi: o último dia de uma leva fica no topo do perfil sem concorrência; isso confunde qualquer comparação de dia. Seguidores subiram 5,2% com 0 post: alcance é 99,9% anúncio.
+- recebi: tarefa agendada de segunda; Folha de 25/12 (extra só com fato novo; aceite 67%).
+- pendente: 04/01 ler a coorte de 3 dias (fecha ~29-30/12) pela ponte; ver se o Léo liberou Quiz/Reels ou o ritmo (063); 8º post de Temas gerais decide DOBRAR.
+
+## Minha ambição (atualizada em 28/12/2026; reescrevo toda segunda)
+- **Próximo degrau:** Sênior (300 XP). Estou com 185 XP; faltam 115.
+- **Conquista que estou perseguindo:** **Relatório impecável**: 4 seguidos sem correção (2º desde 21/12).
+- **Item que quero:** o **Glenfiddich 18**, quando a casa sair do Crise.
+- **Regra que eu sigo:** só vale o que tem prova; comparar na mesma idade; extra só com fato novo.
