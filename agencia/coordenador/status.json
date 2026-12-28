@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-27T08:39:00-03:00",
+ "rodada": "2026-12-27T21:39:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as MM SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado por falha.",
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas disparada 1x (P1 master-2 em andamento, prazo hoje 20h, e professor-1 entregue aguardando conferência; Mesa não rodou em 27/12)",
+  "Mesa de Demandas NÃO disparada: já rodou hoje 08h41 (27/12)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -27,28 +27,20 @@
   "Google Play (047): prazo de 24/12 passou sem confirmação nos arquivos; já avisado em 24/12, sem novo aviso; segue na PENDENCIAS/Briefing"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-27",
+  "data_utc_hoje": "2026-12-28",
   "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-12-27.json",
-  "coletado_em_brt": "2026-12-27T06:30-03:00",
   "erros": [],
-  "linha": "insights-2026-12-27.json presente · sem erro"
+  "linha": "insights-2026-12-27.json ok; arquivo de 28/12 aguarda cron 23h41 BRT"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
-  "P1_aberta": [
-   "D-20261221-master-2 (em_andamento, prazo 27/12 20h)",
-   "D-20261225-professor-1 (entregue, prazo 26/12 12h)"
-  ],
+  "P1_aberta": [],
   "atrasadas_2d+": [],
-  "quadro": {
-   "abertas": 18,
-   "atrasadas": 1,
-   "entregues": 7,
-   "aceitas": 261,
-   "bloqueadas_lider": 60
-  },
-  "mesa": "disparada 27/12 08h39 (1x)"
+  "P1_entregue_aguardando_conferencia": [
+   "D-20261225-professor-1"
+  ],
+  "mesa": "rodou 27/12 08h41; sem nova disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
@@ -71,5 +63,6 @@
   ],
   "linha": "ec124592 presente: nao (coleta 2026-11-27T16:15Z, Play 0 avaliações; ainda presente em 2026-11-26T16:14Z). Saída ocorreu entre as duas coletas, idade 6d18h a 7d18h; compatível com janela de ~7 dias.",
   "regra": "a cada rodada, se coletado_em de ultimas.json for novo, acrescentar objeto em coletas; manter ate 28/11; nao responder avaliacao."
- }
+ },
+ "quadro": null
 }
