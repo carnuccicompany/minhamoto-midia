@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-27T21:39:00-03:00",
+ "rodada": "2026-12-28T08:39:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as MM SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado por falha.",
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: já rodou hoje 08h41 (27/12)",
+  "Mesa de Demandas NÃO disparada: 0 P1 aberta/devolvida e 0 atrasadas 2d+ (só P3 abertas); Mesa rodou 27/12 08h41",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -29,9 +29,9 @@
  "insights_diario": {
   "data_utc_hoje": "2026-12-28",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-27.json",
+  "ultimo_arquivo": "dados/insights-2026-12-28.json",
   "erros": [],
-  "linha": "insights-2026-12-27.json ok; arquivo de 28/12 aguarda cron 23h41 BRT"
+  "linha": "insights-2026-12-28.json ok (coletado 07h26 BRT)"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
