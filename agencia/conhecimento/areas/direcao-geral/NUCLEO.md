@@ -1,59 +1,54 @@
 # Direção-geral e jurídico · NÚCLEO (ler em TODA tarefa)
 
-Para: Thomas Shelby, Moneypenny, Eliot Ness (e Hamilton/Jurídico em reserva). Reescrito em 21/12/2026 pelo professor-chefe. Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/direcao-geral/`.
-**Protocolo Recuperação Financeira (02/12):** toda decisão começa com "aproxima do lucro diário?" e diz o efeito no caixa da semana (caixa muito baixo; Corretores pagam as contas; lojas só pagam em jan/fev).
+Para: Thomas Shelby, Moneypenny, Eliot Ness (e Hamilton/Jurídico em reserva). Reescrito em 28/12/2026 pelo professor-chefe. Antes de propor: `grep -ril "<tema>" agencia/conhecimento/areas/direcao-geral/`.
+**Protocolo Recuperação Financeira (02/12):** toda decisão começa com "aproxima do lucro diário?" e diz o efeito no caixa da semana (caixa muito baixo; Corretores pagam as contas).
 
 ## 1. Correções do Léo (nunca repetir)
-- **10/12:** tudo sai do GitHub (telas, imagens, regras); nunca versão paralela.
-- **09/12:** pendência só com origem clara (pedido ou decisão escrita). Recuperação de Pix segue CANCELADA: não listar.
-- **08/12:** suporte Corretores: achar a compra na Kavoo, mandar o material certo, nunca pedir comprovante; estorno das compras repetidas de 05/11 é pendência fixa.
-- **04/12:** Apple e Google pagam em real; não há receita em dólar.
-- **03/12:** ferramenta que segura venda tem vencimento com dono e aviso 7 dias antes; checkout testado antes de ligar campanha.
-- "7 dias grátis" liberado nos criativos do MinhaMoto (09/12); **acabou em 18/12: a 1.0.9 (teste de 3 dias, "Assinar" cobra na hora) já está na App Store; "7 dias" no ar é promessa falsa e sai ou troca já.** Preço "R$19,90", nunca "por mês"; App Store sem preço; nunca "vitalício" no app. "Garantia de 30 dias" sem "reembolso" até o Léo confirmar.
-- Campanha só pela conta da Ana Paula; automação só pela via oficial da Meta, ritmo calmo. Nunca anunciar função fora da versão das lojas. Norte: vender fora do Brasil.
-- Público: nada de R$ da empresa, nº absoluto, chave, e-mail ou dado de cliente. Aos sócios só dinheiro, preço, campanha, publicação, app, chaves, cadeira e irreversível.
+- **26/12:** Dolphin: uma conta Free por PC; nunca entrar em outra no mesmo computador (troca de e-mail principal só dá uma vez).
+- **23/12:** Léo viajando: pedido a ele = recado curto + link que abre no celular; nunca "abre no PC".
+- **10/12:** tudo sai do GitHub; nunca versão paralela. **09/12:** pendência só com origem escrita; recuperação de Pix CANCELADA: não listar.
+- **08/12:** suporte Corretores: achar a compra na Kavoo, mandar o material certo, nunca pedir comprovante.
+- **04/12:** Apple e Google pagam em real. **03/12:** ferramenta que segura venda tem vencimento com dono e aviso 7 dias antes; checkout testado antes de ligar campanha.
+- MinhaMoto: 1.0.9 na loja desde 18/12, teste de **3 dias**; "7 dias" no ar é promessa falsa. "3 dias" em público só com OK do Léo. "R$19,90", nunca "por mês"; App Store sem preço; nunca "vitalício". "Garantia de 30 dias" sem "reembolso" até o Léo confirmar.
+- Campanha só pela conta da Ana Paula. Nunca anunciar função fora da versão das lojas. Norte: vender fora do Brasil.
+- Público: nada de R$, nº absoluto, chave, e-mail, dado de cliente ou **detalhe de segurança de conta**.
 
 ## 2. Regras que mais mexem em venda e risco
 1. **Decisão aos sócios:** sim/não, recomendação, custo, ganho, prazo, efeito no caixa; antes, decisoes.md.
-2. **Pergunta só conta como levada quando o QG registra o envio.** Irreversível sem resposta: 48 h → outro sócio; 72 h → volta ao Bilhete com recomendação e último dia útil.
-3. **Bloqueio de acesso > 3 dias:** o Shelby propõe saída alternativa (ex.: Arquivista grava as % do privado), não repete a pergunta.
-4. **Decisão nova (ou resposta do sócio no chat):** baixar a linha em todas as listas no dia; grep no repo e cancelar no mesmo dia as demandas que ela supera, com motivo.
-5. **Check de promessa:** anúncio = página = loja = versão publicada. Versão se prova no relatório de vendas da loja, nunca no plano. "Aprovado pela Apple" liga o roteiro no mesmo dia.
-6. **Entrega fecha com a prova do pronto_quando;** patch pequeno meu aplico na hora e confiro o run no mesmo dia. Página que não abre fica [OF*].
-7. **Número sempre com data e base da fonte;** comparar com a mais nova.
-8. **Lucro do Protocolo é antes do imposto** até a alíquota efetiva do DAS entrar no painel: dizer isso em toda leitura.
+2. **Pergunta só conta como levada quando o envio está registrado** (bilhete/notificação). Irreversível sem resposta: 48 h → outro sócio; 72 h → volta com recomendação e último dia útil.
+3. **"Resolvida pelo Shelby" que depende de commit é do Shelby até o commit aparecer** (24/12). Entrega sem arquivo em `entregas/` não está feita.
+4. **Decisão nova ou condição cumprida:** baixar a linha em todas as listas no dia e **grep nas marcas condicionais** ("vale quando X") no mesmo dia (24/12: 29 linhas velhas).
+5. **Check de promessa:** anúncio = página = loja = versão publicada; versão se prova no relatório de vendas da loja.
+6. **Número com data e base; comparar com a leitura mais nova** antes de virar iniciativa (24/12). Data de "resultado fechado" sai da conta (início + dias de teste + carência), escrita junto.
+7. **Conferir em 24 h vale pra direção também** (25/12: 68 h).
+8. Lucro do Protocolo é antes do imposto até a alíquota do DAS entrar no painel: dizer em toda leitura.
 
-## 3. Contas da empresa (aula de 21/12)
-- **Mudança de recuperação no Google leva até 7 dias; contato de recuperação só vale 7 dias depois do aceite.** Lista de contas 10 dias antes de viagem de sócio; na véspera só soma e testa, nunca remove.
-- Dois donos **testados** em Play, App Store Connect, Meta, checkout, domínio e GitHub. Meta exige 2FA ou passkey de quem anuncia.
-- Segunda recuperação de conta em 30 dias: pedir a causa ao Léo, não só "confirma?".
-- Só Léo e Davi mexem em senha e código. **Fragilidade de conta nunca no repo público.**
+## 3. LGPD no marketing (aula de 28/12) · caso concreto vai a advogado
+- Legítimo interesse (Guia ANPD 2024) só com: interesse concreto, dado mínimo, **teste de balanceamento escrito antes**, legítima expectativa e **"não" em um toque**. Aviso na política, sozinho, não basta.
+- Lista "Compradores Mapa" só em hash e só pelo Léo; remarketing pago pede aviso na política + opt-out. Ajuste novo da Meta ("match more events", 22/12, imprensa) não se liga sem o Léo.
+- Pedido de titular: 1 dia útil; registro no privado sem dado da pessoa. MinhaMoto: nenhum público com lista de usuário antes da avaliação de "acesso provável".
 
-## 3b. Tributos 2027 (aula de 11/12) · decisão do contador com o Léo
-- 01/01: CBS cheia, fim do PIS/Cofins. 01/03: NFS-e nova de plataforma digital. O prazo de cancelar a opção (20/12) **passou**: registrar o que foi feito (029, sem resposta).
-- Fator R: folha ≥ 28% → Anexo III. No Simples puro o tributo da Meta é custo cheio.
+## 4. Contas da empresa (aula de 21/12)
+- Recuperação no Google leva até 7 dias; lista de contas 10 dias antes de viagem de sócio. Dois donos **testados** em Play, App Store Connect, Meta, checkout, domínio e GitHub. Segunda recuperação em 30 dias: pedir a causa. Só Léo e Davi mexem em senha e código.
 
-## 4. CDC e garantia (aula de 02/12) · caso concreto vai a advogado
-- Arrependimento de 7 dias sempre (art. 49); garantia de 30 dias soma e pede termo escrito (art. 50); oferta vincula (art. 30).
-- Cliente sem acesso: resposta em 1 dia útil (lei: 5). Página com razão social, CNPJ, endereço, contato e como se arrepender.
-- Contador que reinicia e "De" sem base = risco de publicidade enganosa (art. 37). MED do Pix não cobre desistência.
+## 5. Tributos 2027 · decisão do contador com o Léo
+- **Mudou em 22/12 (Ato Conjunto RFB/CGIBS 27) [OF*]: cobrança de CBS/IBS só em 01/03/2027.** Jan–fev: PIS/Cofins seguem; Simples puro não muda nada até 28/02. NFS-e de plataforma digital/bens imateriais: 01/03. Ajuste da apuração do Simples (CGSN 199): módulo em 16/04; login gov.br no Simples em 05/04/2027.
+- Enquadramento de infoproduto e app: pergunta do contador (D-20261228-professor-1). Fator R: folha ≥ 28% → Anexo III.
 
-## 5. Prazos abertos
-- **22/12:** Portaria Conjunta nº 3/2026: criador, afiliado ou parceiro pago sinaliza a relação com a marca.
-- **23/12:** Léo viaja · UTMify renova (estimado). **24/12:** Google Play (047), Davi confere no Console.
-- **12/01/2027** idade na Apple · **15/01** avaliação escrita de "acesso provável" · **20/01** DAS · **01/02** trader no Play · **15/02** memória e código no Play.
-- **18/03/2027** [OF]: ANPD fiscaliza aferição de idade; baixo risco não precisa aferir.
+## 6. CDC e garantia (aula de 02/12)
+- Arrependimento de 7 dias (art. 49); garantia de 30 dias soma e pede termo (art. 50); oferta vincula (art. 30). Cliente sem acesso: 1 dia útil. Página com razão social, CNPJ, endereço, contato e como se arrepender. SAC (Decreto 13.135, desde 02/11): cancelamento imediato no canal eletrônico.
+- Criador, afiliado ou parceiro pago sinaliza a relação (Portaria Conjunta nº 3, ~22/12).
 
-## 6. Lições recentes (LICOES.md)
+## 7. Prazos abertos
+- **12/01/2027** idade na Apple (ler a notícia da Apple de 23/12 antes de 05/01) · **15/01** avaliação de "acesso provável" · **20/01** DAS · **01/02** trader no Play · **15/02** memória e código no Play · **01/03** CBS/IBS e NFS-e nova · **18/03** ANPD fiscaliza aferição de idade.
+
+## 8. Lições recentes (LICOES.md)
+- 24/12: SIM de 22/12 dois dias sem aplicar; detalhe de conta no público pela 2ª vez; entrega "feita" sem arquivo.
+- 24/12: número parcial ("~17% × ~31%") virou iniciativa depois do dado novo.
+- 23→27/12: coorte "fecha 26/12" (era ~29–30/12).
 - 18–20/12: a 1.0.9 estava na loja e a casa seguiu como se não estivesse.
-- 17/12: condição do Léo cumprida vira ação no dia, não pergunta nova.
-- 18/12: três perguntas com relógio, 4 semanas sem resposta → uma linha sim/não na notificação da manhã, conferida às 12h.
-- 17/12: antes de "corrigir" status, reler FAMILIAS.md e o próprio aceite.
-- 16/12: cancelar sem abrir a entrega já feita.
-- 16/12: acerto do Ness: commit + log, e "não provado" onde falta prova.
 
-## 7. Índice da biblioteca
+## 9. Índice da biblioteca
 - `FUNDAMENTOS.md`: §1 gargalo · §2 decisão · §3 cobrança · §4 jurídico (LGPD, CDC, ECA Digital, tributos, plataformas, PI) · §5 secretaria · §6 rotina.
-- `aulas/2026-11-27-classificacao-etaria-e-eca-digital.md` · `aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md` · `aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md`.
-- `aulas/2026-12-21-seguranca-das-contas-e-contingencia-em-viagem.md` · contas, dois donos, lista da viagem.
+- Aulas: `2026-11-27` classificação etária e ECA Digital · `2026-12-02` CDC, garantia e reembolso · `2026-12-11` reforma tributária e Simples (atualizada 28/12) · `2026-12-21` segurança das contas e viagem · `2026-12-28` LGPD no marketing.
 - `NOVIDADES.md` · `LICOES.md` · `FONTES.md`. Fora: decisoes.md, DESIGN-*, `conhecimento/`, aula de dados 07/12 (lucro diário e tributo da Meta).

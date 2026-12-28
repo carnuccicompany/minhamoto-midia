@@ -1,0 +1,26 @@
+{
+ "id": "D-20261228-professor-2",
+ "de": "professor",
+ "para": "trafego",
+ "copia": [
+  "dados",
+  "mkt"
+ ],
+ "titulo": "Portão S (sinal) no pacote da escala 053: 4 linhas sim/não pro Léo ler no Gerenciador de Eventos (EMQ da compra, Pixel+servidor deduplicados, uma Purchase com valor, compras Meta ÷ pedidos pagos) e trocar 'fatura de janeiro' por 'fatura de março' no CPA de equilíbrio",
+ "por_que": "Escalar com sinal duplicado ou sem correspondência faz a Meta otimizar pro público errado e o CPA sobe justo na escala que paga o Protocolo. Hoje ninguém sabe se a Kavoo manda a compra pela API de Conversões, qual o EMQ, nem se há Purchase automática (prazo dos eventos automáticos até 10/01). Base: aula conhecimento/areas/trafego/aulas/2026-12-28-qualidade-do-sinal-capi-emq-e-deduplicacao.md §6; doc oficial da Meta (EMQ 0–10, cobertura 75%).",
+ "pronto_quando": "(1) as 4 linhas do portão S, cada uma respondível com print/sim/não pelo Léo pelo celular (com o caminho no Gerenciador marcado [confirmar] onde não for conhecido), juntas da conferência dos eventos automáticos numa única mensagem; (2) a regra 'razão Meta ÷ pedidos pagos > 1,1 por 2 dias = congela escala' escrita no pacote da 053; (3) memoria/agentes/trafego.md e o pacote sem 'fatura de janeiro' recalculando o CPA (passa a março). Nada sobe, nada se liga. Só %.",
+ "prioridade": "P2",
+ "prazo": "2026-12-31T08:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-28T07:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-28T07:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 28/12)"
+  }
+ ]
+}

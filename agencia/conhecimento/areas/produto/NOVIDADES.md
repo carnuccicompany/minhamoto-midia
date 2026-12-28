@@ -1,7 +1,20 @@
 # Produto: novidades (últimos 90 dias)
 
-Janela: 29/08/2026 a 21/12/2026. Pesquisado em 24/11/2026, 27/11/2026, 04/12/2026, 11/12/2026 e 21/12/2026 (treino do setor). Mais novo em cima.
+Janela: 29/08/2026 a 28/12/2026. Pesquisado em 24/11/2026, 27/11/2026, 04/12/2026, 11/12/2026 21/12/2026 e 28/12/2026 (treino do setor). Mais novo em cima.
 Checado em 27/11/2026: Apple Developer News (último item 18/11, nada novo desde 24/11), App Review Guidelines (3.1.2 e 2.3.14 lidas), Apple HIG In-App Purchase (versão .md), página de assinaturas da Apple, Google Play (play-policies, política de assinaturas, blog Android Developers), RevenueCat blog (itens até 26/11), AppsFlyer (sem item datado relevante achado). Itens marcados "buraco da janela" são anteriores a 24/11 e faltavam aqui.
+
+## Rodada de 28/12/2026 (professor-chefe)
+Checado de 21/12 a 28/12. Lidos: lista de notícias da Apple Developer, play-policies (cópia de 27/12) e tabela de prazos do Play (cópia de 25/12), relatório State of Subscription Apps 2026 (parte literal + resumo), blog de benchmarks 2026 da RevenueCat, heise. **Nada novo de assinatura na Apple ou no Play nesta janela.**
+
+## 23/12/2026 · Apple: "Age assurance frameworks and updates" [OF, só título]
+- Único item da Apple na janela; o texto não abriu aqui. **O que muda pra nós:** cruzar com o prazo de 12/01/2027 antes de 05/01 (Lojas). Fonte: https://developer.apple.com/news/age-assurance-frameworks-and-updates
+
+## Até 25/12/2026 · Google Play: nenhum anúncio depois de 09/12 [OF]
+- Prazos do 1º tri conferidos: 27/01/2027 (contatos, localização, call log, foreground de geofence, assinatura com desconto por elegibilidade: nada disso existe no MinhaMoto) e **15/02/2027** (memória e DEX). Fontes: https://developer.android.com/distribute/play-policies · https://support.google.com/googleplay/android-developer/table/12921780?hl=en
+
+## Referência lida (vale até o relatório de 2027) · RevenueCat 2026: retenção e reativação
+- 35% dos cancelamentos de anual acontecem no 1º mês; teste de 3 dias tem 55,4% dos cancelamentos no dia 0 (7 dias: 39,8%); ~5% de quem cancela o anual volta, ~20% dos mensais voltam em 12 meses; cobrança recusada ≈ 1/3 dos cancelamentos no Play e ~14% na App Store. Detalhe e ressalvas na aula de 28/12.
+- **O que muda pra nós:** a régua do mês 2 do MinhaMoto (métrica principal do Léo desde 25/12) passa a ter referência escrita. Fontes: https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026 · https://heise.de/-11310636 · https://www.revenuecat.com/state-of-subscription-apps-2026/
 
 ## Rodada de 21/12/2026 (professor-chefe)
 Checado de 11/12 a 21/12. Lidos: anúncio da Apple de 14/12, Play Console (anúncio de 09/12 e tabela de prazos), RevenueCat, Adapty, Superwall. A página de notícias da Apple abriu numa cópia velha; o artigo da RevenueCat sobre tela pós-compra segue sem abrir.

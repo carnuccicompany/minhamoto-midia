@@ -4,6 +4,19 @@ Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · 
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 Treino de 27/11/2026 (professor-chefe): lidas as demandas e entregas do setor de 20 a 26/11 (aceitas, devolvidas, canceladas), decisoes.md, DESIGN-MINHAMOTO.md e a memória do Stark e do Jobs. Lições novas marcadas com a data do fato.
 
+## Rodada de 28/12/2026 (professor-chefe) · lições de 21 a 27/12
+Lidos: demandas do Produto de 21 a 25/12 e entregas (produto-2, produto-5, master-2), decisoes.md até 26/12, CEREBRO de 27/12, memória do Stark (Folha de 25/12 e rodada de 27/12).
+### Decisões dos donos
+- **25/12 (Léo) · Meta de MRR e retenção mês a mês viram métricas principais do MinhaMoto** ("isso vai ser umas das métricas mais importantes pra gente"). Mensal conta cheio; anual conta 1/12 por mês. **Regra:** toda proposta de produto diz o efeito esperado em MRR e em retenção do 2º mês, em %. **Prova:** decisoes.md 25/12; aula de 28/12.
+- **23/12 (Léo/Claude) · Painel separa quem está em teste de quem teve cartão recusado; o "Active Trials" da RevenueCat fica inflado com a carência.** **Regra:** nunca usar "Active Trials" como número de testes. **Prova:** decisoes.md 23/12 (duas linhas).
+### Lições da equipe
+- **23/12 · Acerto: "pouca gente paga" foi conferido cliente a cliente antes de virar "bug".** O teste de 3 dias funciona nas duas lojas; a leva grande só cobra depois. **Regra:** suspeita de bug na cobrança se confere em cliente real na RevenueCat antes de ir ao Davi. **Prova:** decisoes.md 23/12.
+- **23 → 27/12 · Data de fechamento da coorte errada (26/12 em vez de ~29–30/12) na entrega do próprio Stark.** **Regra:** "coorte fechada" = último início + dias de teste + carência; escrever a conta junto da data. **Prova:** memoria/agentes/produto.md 27/12.
+- **25/12 · Acerto: o Stark aceitou o comparativo de apps com a ressalva "não usar 'mercado abre no mensal' como argumento ao Davi"** (prova não cobre). **Regra:** argumento sem fonte que cubra o escopo não vai na proposta. **Prova:** itens/D-20261221-produto-3.json.
+- **25/12 · Conferência tardia repetida (58,5 h; 8 dias no radar-1) e a ted-2 devolvida.** **Regra:** conferir em 24 h; o Shelby já cobrou na master-10. **Prova:** Folha de 25/12 (memoria/agentes/produto.md).
+- **24/12 · As 29 marcas "vale quando a 1.0.9 chegar" foram trocadas pelo Shelby no lugar do Produto.** **Regra:** trocar a marca condicional no dia em que a condição se cumpre é do dono da marca. **Prova:** decisoes.md 24/12 (2).
+- **16/11 → 24/12 · Mensagem de cartão recusado da loja desligada desde 16/11 virou a 068** (elogio da Folha: "o cartão recusado calado pode ser o pagante que some"). **Regra:** com 1/3 dos cancelamentos do Play por cobrança, essa é a primeira alavanca de retenção a levar ao Davi. **Prova:** D-20261224-produto-1; aula de 28/12.
+
 ## Rodada de 21/12/2026 (professor-chefe) · lições de 14 a 20/12
 Lidos: demandas do Produto de 14 a 20/12 e as entregas D-20261217-produto-1 e -2, D-20261219-produto-1; decisoes.md até 18/12; código em `origin/fix/codigo-amigo` até `5951c61` (só leitura); PostHog (só leitura).
 ### Decisões dos donos

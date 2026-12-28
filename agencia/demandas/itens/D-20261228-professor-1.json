@@ -1,0 +1,26 @@
+{
+ "id": "D-20261228-professor-1",
+ "de": "professor",
+ "para": "master",
+ "copia": [
+  "dados",
+  "master:secretario-do-conselho"
+ ],
+ "titulo": "Calendário tributário 2027 mudou: cobrança de CBS/IBS em 01/03/2027 (Ato Conjunto RFB/CGIBS 27, 22/12). Corrigir onde a casa diz '01/01: CBS cheia' e levar 1 pergunta ao contador via Léo",
+ "por_que": "O NÚCLEO de direção-geral, a aula de 11/12 e o NÚCLEO do Tráfego diziam que a CBS cheia começava em 01/01/2027 e que a fatura da Meta de janeiro recalculava o CPA de equilíbrio. Pela imprensa especializada (esimplesauditoria 24/12, Portal Reforma Tributária 23/12), a cobrança só começa em 01/03/2027 e o Simples puro não muda nada até 28/02. Conta errada de imposto muda o lucro diário do Protocolo e a escala 053. Fontes em conhecimento/areas/direcao-geral/NOVIDADES.md (28/12).",
+ "pronto_quando": "(1) grep em agencia/ e diretoria/ por '01/01/2027' ligado a CBS/imposto e cada linha corrigida ou marcada 'mudou em 22/12' (lista arquivo:linha na entrega); (2) 1 pergunta sim/não pronta pro Léo levar ao contador: 'a empresa segue no Simples puro em 2027 e o infoproduto e o app entram na NFS-e nova só em 01/03/2027?'; (3) texto oficial (DOU ou Receita) aberto ou 'não abriu' dito. Sem R$. Entrega em agencia/demandas/entregas/D-20261228-professor-1.md.",
+ "prioridade": "P2",
+ "prazo": "2026-12-31T08:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-28T07:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-28T07:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 28/12)"
+  }
+ ]
+}

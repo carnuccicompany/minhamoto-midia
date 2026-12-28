@@ -55,3 +55,9 @@
 - Meta, Proteção Avançada: https://www.meta.com/help/meta-account/1791497342067051/
 - Apple, recuperação de conta e titular: https://support.apple.com/en-euro/118574 · https://developer.apple.com/support/account-holder-transfer/
 - Portaria Conjunta nº 3/2026 (análises; falta abrir o DOU de 23/09/2026): https://vezzilapolla.legal/publicidade-digital-em-plataformas-novas-regras-da-senacon/
+
+## Acrescentadas em 28/12/2026 (professor-chefe)
+- ANPD, Guia de Legítimo Interesse (v1.0, fev/2024), oficial: https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/guia_legitimo_interesse.pdf · cópia que abre: https://tce.pb.gov.br/wp-content/uploads/2025/03/guia_legitimo_interesse.pdf
+- IAB Brasil, parecer LGPD e publicidade personalizada (Leonardi, 2021), pista de especialista: https://iabbrasil.com.br/wp-content/uploads/2021/08/IAB-BRASIL_PARECER-JURIDICO_LGPD-E-PUBLICIDADE-PERSONALIZADA_MARCEL-LEONARDI.pdf
+- Reforma tributária, imprensa especializada que abre (cita DOU e comunicados): https://www.esimplesauditoria.com/ · https://www.reformatributaria.com/ · https://www.contabeis.com.br/noticias/
+- MPCON (balanço da Senacon): https://mpcon.org.br/noticias/

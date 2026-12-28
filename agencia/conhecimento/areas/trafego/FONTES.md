@@ -71,3 +71,8 @@ Fonte oficial primeiro. Blog de agência só como pista, nunca como regra.
 - Oficiais a abrir no navegador: regras da Marketing API https://developers.facebook.com/docs/marketing-api/ad-rules · Central de Ajuda, limites/ações das regras https://www.facebook.com/business/help/222640851458826 · https://www.facebook.com/business/help/192277077825914
 - Entrega parada por dinheiro: LeadEnforce (limite de gasto da conta) https://leadenforce.com/blog/meta-ad-account-spending-limits-explained · AGrowth (falha de pagamento e limite de pagamento) https://agrowth.io/blogs/facebook-ads/facebook-ads-payment-failure · https://agrowth.io/blogs/facebook-ads/facebook-ads-payment-threshold · PhotonPay (04/12/2026; vende cartão virtual) https://www.photonpay.com/blog/facebook-ads-payment-failed (pistas)
 - PPC Times (imprensa especializada, interface nova vista antes da documentação): https://ppctimes.com/ (pista)
+
+## Acrescentadas em 28/12/2026 (professor-chefe)
+- Meta, API de Conversões, boas práticas (versão .md abre): https://developers.facebook.com/documentation/ads-commerce/conversions-api/best-practices.md
+- Meta, Dataset Quality API (EMQ, cobertura 75%, freshness): https://developers.facebook.com/documentation/ads-commerce/conversions-api/dataset-quality-api
+- G2, checagem de saúde da CAPI (especialista, números não oficiais): https://learn.g2.com/meta-conversions-api-troubleshooting

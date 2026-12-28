@@ -38,6 +38,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`.
 - **Aprofundado na aula de 27/11/2026** (`aulas/2026-11-27-classificacao-etaria-e-eca-digital.md`): tabela do Brasil na Apple (AL a A18), IARC/ClassInd no Play, régua do "acesso provável" (art. 1º), prazos 11/12/2026 (Play) e 12/01/2027 (Apple), fiscalização da ANPD a partir de jan/2027 (**atualização 11/12: guia definitivo publicado em 09/12 e fiscalização adiada pra março de 2027 [OF*], ver NOVIDADES**) e checklist com dono.
 
 ### Tributos (Simples e reforma CBS/IBS)
+- **Atualizado em 28/12/2026 (Ato Conjunto RFB/CGIBS 27, 22/12) [OF*]:** cobrança de CBS/IBS só a partir de **01/03/2027**; jan–fev só destaque em teste (não vale pro Simples puro, que não muda nada até 28/02); PIS/Cofins até 28/02. Ver NOVIDADES 28/12.
 - **Aula de 11/12/2026** (`aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md`): CBS cheia e fim do PIS/Cofins em 01/01/2027; optante do Simples escolhe "Simples puro" ou regime regular de IBS/CBS (B2C quase sempre fica no puro); fator R 28% (Anexo III x V); imposto entra no lucro do dia. Decisão é do contador com o Léo.
 
 ### Plataformas
@@ -56,7 +57,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`.
 - Lê NOVIDADES (leis, ANPD, regras das plataformas).
 
 ---
-## Índice da biblioteca completa (atualizado em 21/12/2026)
+## Índice da biblioteca completa (atualizado em 28/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -65,3 +66,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 02/12/2026 | `aulas/2026-12-02-cdc-arrependimento-garantia-e-reembolso.md` | CDC e arrependimento em infoproduto e assinatura: garantia, reembolso, chargeback/MED, cancelamento nas lojas, Decreto 7.962 e checklist com dono |
 | 11/12/2026 | `aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md` | Reforma tributária (CBS/IBS) e Simples pra infoproduto e app: linha do tempo 2026–2033, Simples puro x regime regular (cancelar até 20/12/2026), fator R e anexos, imposto no lucro diário, pergunta pronta ao contador |
 | 21/12/2026 | `aulas/2026-12-21-seguranca-das-contas-e-contingencia-em-viagem.md` | Segurança das contas (Google, Meta, Apple): esperas de até 7 dias, segundo dono, passkey, códigos de backup, lista antes da viagem, o que fazer se a conta cair |
+| 28/12/2026 | `aulas/2026-12-28-lgpd-no-marketing-publico-de-clientes-pixel-e-recuperacao.md` | LGPD no marketing: legítimo interesse (Guia ANPD 2024, 3 fases, legítima expectativa, oposição), lista de compradores na Meta em hash, Pixel/CAPI, recuperação por WhatsApp/e-mail, pedido de titular, mapa de uso de dado |

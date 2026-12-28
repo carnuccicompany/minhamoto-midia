@@ -1,0 +1,26 @@
+{
+ "id": "D-20261228-professor-3",
+ "de": "professor",
+ "para": "master",
+ "copia": [
+  "mkt",
+  "trafego"
+ ],
+ "titulo": "Mapa de uso de dado de marketing (3 linhas) e conferência da política de privacidade da página dos Corretores: lista de compradores na Meta, Pixel/API de Conversões com e-mail/telefone em hash, e-mail de pós-venda",
+ "por_que": "A exclusão 'Compradores Mapa' e a API de Conversões (regras de venda do Tráfego) usam dado pessoal; pela ANPD (Guia de Legítimo Interesse, 2024) só valem com aviso, dado mínimo, teste de balanceamento e opt-out fácil. Reclamação ou denúncia por uso sem aviso é risco pra conta de anúncio que paga o Protocolo. Aula: conhecimento/areas/direcao-geral/aulas/2026-12-28-lgpd-no-marketing-publico-de-clientes-pixel-e-recuperacao.md §5.",
+ "pronto_quando": "(1) tabela de 3 linhas (uso, finalidade, base legal, onde está o aviso hoje, como a pessoa diz 'não', prazo de guarda); (2) a política de privacidade da página de vendas/checkout lida e dita: cita ou não o envio de dados à Meta pra medir anúncio (frase copiada ou 'não cita'), com link; (3) se faltar, 1 sim/não pro Léo com o texto proposto (2 frases) e a recomendação de advogado se for o caso. Nenhum dado de cliente no arquivo. Entrega em agencia/demandas/entregas/D-20261228-professor-3.md.",
+ "prioridade": "P2",
+ "prazo": "2026-12-31T08:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-28T07:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-28T07:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 28/12)"
+  }
+ ]
+}

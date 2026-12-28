@@ -51,3 +51,7 @@
 - Superwall, transação abandonada: https://superwall.com/docs/dashboard/guides/tips-abandoned-transaction-paywall.md
 - Adapty, testes de paywall e planos (fornecedor; dado observacional): https://adapty.io/blog/paywall-optimization-tests/ · https://adapty.io/blog/weekly-monthly-annual-subscription-plan/
 - Classmethod, resumo semanal de iOS (pista): https://dev.classmethod.jp/en/articles/ios-dev-weekly-changes-20261218/
+
+## Acrescentadas em 28/12/2026 (professor-chefe)
+- RevenueCat, benchmarks 2026 (abre inteiro): https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026
+- heise, resumo do relatório RevenueCat (cancelamento no D0, reativação): https://heise.de/-11310636

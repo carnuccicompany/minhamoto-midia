@@ -2,6 +2,20 @@
 
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
 
+## Rodada de 28/12/2026 (professor-chefe) · lições de 23 a 27/12
+Lidos: demandas trafego* de 21 a 24/12 e entregas (trafego-1, -3, D-20261223-trafego-1, D-20261224-dados-2), decisoes.md até 26/12, CEREBRO de 27/12, memória do Escobar (Folha de 25/12).
+### Correções e decisões dos donos
+- **26/12 (Léo) · Dolphin: uma conta Free por PC; o PC agora tem a conta que sobe as campanhas.** **Regra:** nunca entrar em outra conta Free do Dolphin nesse PC; pacote de campanha nunca pede isso. **Prova:** decisoes.md 26/12.
+- Seguem sem resposta: 053 (escala), token da UTMify, 064 ("7 dias grátis" no ar). Sem resposta não é OK: nada sobe.
+### Lições da equipe
+- **26 a 27/12 · UTMify deslogada desde 26/12 ~20h35; o placar de 27/12 saiu "SEM DADO" com os caminhos tentados (acerto).** **Regra:** sem leitura UTMify do dia, a verba não sobe; "SEM DADO" honesto vale mais que número da Meta no lugar. **Prova:** itens/D-20261221-trafego-3.json; CEREBRO 27/12.
+- **25 e 26/12 · AP-4 sem entrega 2 dias seguidos, causa não conferida.** **Regra:** a trava de entrega parada (NUCLEO §2.1) vale também por **conjunto**: conjunto ativo com 0 gasto 2 dias vira sim/não ao Léo (pausado? reprovado? limite?), não "observação". **Prova:** CEREBRO 27/12 (Corretores).
+- **25/12 · Registro de mudanças de 08 a 24/12: só a pausa de 01/12 tem autor; religações de 06, 15 e 20/12 sem autor; recarga sem registro.** **Regra:** alcance 28 dias é pista atrasada de gasto, nunca registro de ação; o registro é 1 linha por mudança, no dia. **Prova:** entregas/D-20261224-dados-2.md.
+- **25/12 · "A verba vai pros Corretores" e "5% pra ≥ 10%" cortados pelo Shelby: chute sem coorte.** **Regra:** número de proposta tem fonte e coorte, ou sai. **Prova:** Folha de 25/12 (memoria/agentes/trafego.md).
+- **25/12 · As 2 trafego-3 do Stark ficaram 95 h sem conferência.** **Regra:** conferir em 24 h também o que a equipe de outro setor entrega pra você. **Prova:** Folha de 25/12.
+- **26/12 · 3 anúncios legados do MinhaMoto no ar (~35% do gasto) sem registro de quem ligou e sem leitura do texto (064).** **Regra:** anúncio no ar sem texto lido não entra em escala nem em ranking de oferta. **Prova:** CEREBRO 27/12 (MinhaMoto: tráfego).
+- **28/12 (treino) · A linha "1ª fatura de janeiro recalcula o CPA de equilíbrio" ficou velha: a cobrança de CBS/IBS foi pra 01/03/2027 (Ato Conjunto 27).** **Regra:** prazo de imposto no NUCLEO segue a direção-geral/NOVIDADES mais nova. **Prova:** NOVIDADES 28/12.
+
 ## Rodada de 23/12/2026 (professor-chefe) · lições de 19 a 23/12
 ### Correções e decisões dos donos
 - Nenhuma correção nova do Léo ou do Davi registrada de 19 a 23/12 (`decisoes.md` sem linha nova dos sócios desde 21/12). Seguem sem resposta: 053 (escala), token da UTMify, 064 ("7 dias grátis" no ar). Sem resposta não é OK: nada sobe.

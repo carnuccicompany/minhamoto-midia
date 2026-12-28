@@ -1,6 +1,24 @@
 # Tráfego: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 23/12/2026. Pesquisado em 24/11, 25/11, 30/11, 04/12, 09/12, 18/12 e 23/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+Janela coberta: 26/08/2026 a 28/12/2026. Pesquisado em 24/11, 25/11, 30/11, 04/12, 09/12, 18/12, 23/12 e 28/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+
+## Rodada de 28/12/2026 (professor-chefe) · 23/12 a 28/12
+> Lidos: adsuploader (cópia de 27/12, última atualização 15/12), admakeai (para em 07/12, "volta no início de janeiro"), adaptivemarketers (modificada 22/12), documentação oficial da API de Conversões (best practices .md e Dataset Quality API). Não abriu: Social Media Today (pedido de leitura sem resposta). **Conclusão honesta: nenhuma mudança oficial da Meta nesta janela; nada muda regra de campanha.** Festas: as fontes de imprensa pararam.
+
+### 22/12/2026 · Events Manager: ajuste "match more events to your customers" (liga visitante que volta a dados que ele deu nos últimos 90 dias) [imprensa, "não confirmado em página da Meta"]
+- Relato do Social Media Today repetido pelo Adaptive Marketers. Não se sabe se vem ligado por padrão.
+- **O que muda pra nós:** entra na mesma conferência do Gerenciador de Eventos dos eventos automáticos (até 10/01/2027): anotar se aparece e em que estado, sem ligar nada sem o OK do Léo. Política de privacidade da página dos Corretores precisa cobrir isso (aula de direção-geral de 28/12).
+- Fontes: https://blog.adaptivemarketers.com/meta-ads-updates.html · https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/ (não aberto)
+
+### 22/12/2026 · Interesses no Muse vão alimentar segmentação, não antes de 31/03/2027 [imprensa]
+- **O que muda pra nós:** nada agora. Fonte: https://blog.adaptivemarketers.com/meta-ads-updates.html
+
+### 22–23/12/2026 · Imposto: CBS/IBS só cobrados a partir de 01/03/2027 (Ato Conjunto 27) [OF* via imprensa especializada]
+- **O que muda pra nós:** corrige o item de 18/12 ("1ª fatura de janeiro recalcula o CPA de equilíbrio"): a conta muda com a fatura de **março**; janeiro e fevereiro seguem com o tributo de hoje. Detalhe em direcao-geral/NOVIDADES 28/12. Fonte: https://www.esimplesauditoria.com/ato-conjunto-27-simples-nacional.md
+
+### Referência oficial lida · API de Conversões: o que a Meta mede na qualidade do sinal [OF]
+- EMQ de 0 a 10 (só eventos web); **cobertura** da API de Conversões com meta de **75%** dos eventos do Pixel (média de 7 dias, com chave de deduplicação); deduplicação por mesmo `event_name` + `event_id` (ou `external_id` com `fbp`); `data_freshness` (tempo real × de hora em hora). Base da aula de 28/12. Fontes: https://developers.facebook.com/documentation/ads-commerce/conversions-api/best-practices.md · https://developers.facebook.com/documentation/ads-commerce/conversions-api/dataset-quality-api
+- TikTok: nada novo oficial de 23 a 28/12.
 
 ## Rodada de 23/12/2026 (professor-chefe) · 18/12 a 23/12
 > Lidos: JXT (15–21/12), adsuploader, admakeai, adaptivemarketers, digitalmarketingclues (cópias de 22–23/12). Oficial da Meta não abriu de novo (Central de Ajuda, Marketing API). **Conclusão honesta: nada nesta janela muda regra de campanha dos Corretores.** O que pede ação é interno: a entrega quase parou em 21/12 sem causa escrita (aula de hoje).

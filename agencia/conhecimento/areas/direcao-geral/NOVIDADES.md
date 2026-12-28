@@ -1,7 +1,29 @@
 # Direção-geral e jurídico: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 21/12/2026. Pesquisado em 24/11, 27/11, 02/12, 11/12 e 21/12/2026. Nada se apaga. Só entra o que tem fonte e data.
+Janela coberta: 26/08/2026 a 28/12/2026. Pesquisado em 24/11, 27/11, 02/12, 11/12, 21/12 e 28/12/2026. Nada se apaga. Só entra o que tem fonte e data.
 Legenda: **[OF]** oficial lido direto · **[OF*]** link oficial citado por fonte séria, não aberto aqui (conferir antes de virar regra dura) · **[ESP]** análise de especialista.
+
+## Rodada de 28/12/2026 (professor-chefe, treino do setor)
+> Janela 21/12 a 28/12. Lidos: esimplesauditoria (24/12), Contabilidade Scalabrini (24/12), Portal Reforma Tributária (23/12), Contábeis (23/12), MPCON (17/11), Vasconcelos & Ramalho (13/10). Texto oficial (DOU, Receita, CGIBS) **não aberto**: os itens abaixo são [OF*]. A notícia da Apple de 23/12 sobre idade só teve o título lido (pedido de leitura sem resposta). Sem mudança achada no CDC.
+
+### 22–23/12/2026 · Ato Conjunto RFB/CGIBS nº 27/2026 e Comunicado Conjunto: **cobrança de CBS/IBS só começa em 01/03/2027**; Simples puro não muda nada até 28/02 [OF*]
+- Ato de 22/12, DOU extra de 23/12, vigência na publicação. Até 28/02/2027 seguem PIS/Cofins; de 01/01 a 28/02 quem não é do Simples só **destaca** CBS 10,4% e IBS 0,1% na nota, em teste, sem recolher. **Simples Nacional puro** (fora do regime regular) não precisa mudar procedimento nem destacar CBS/IBS até 28/02; documento com CBS/IBS passa a ser exigido em **01/03/2027**. NFS-e de padrão nacional já é obrigatória pro ME/EPP desde 01/11/2026 (Resolução CGSN 191). NFS-e de plataformas digitais e "bens imateriais" fora da lista do ISS: **01/03/2027**. Programa de Conformidade deve ir até 28/02 (falta ato). STF homologou acordo em 21/12, referendo do plenário sem data.
+- **O que muda pra nós:** a linha "01/01: CBS cheia" do NUCLEO e da aula de 11/12 está **velha**: o primeiro mês com tributo novo de verdade é **março/2027**. O imposto da Meta e o CPA de equilíbrio recalculam com a fatura de **março**, não a de janeiro (aviso ao Tráfego e ao Dados). Enquadramento de infoproduto e do app não aparece nas fontes: é pergunta do contador. Demanda D-20261228-professor-1 (Shelby, P2).
+- Fontes: https://www.esimplesauditoria.com/ato-conjunto-27-simples-nacional.md · https://www.contabilidadescalabrini.com.br/cbs-ibs-nota-janeiro-teste-ato-conjunto-27-2026/ · https://www.reformatributaria.com/documentos-fiscais/cronograma-documentos-fiscais-cbs-ibs-2027/
+
+### 18–22/12/2026 · Resolução CGSN nº 199: ajuste da apuração assistida de IBS/CBS no Simples [OF*]
+- De 18/12, DOU extra de 22/12, efeitos em 01/01/2027: ME/EPP corrige a apuração quando a nota não permite calcular certo; protótipo de treino do ajuste no início de janeiro e módulo definitivo em **16/04/2027** (competência de março). **05/04/2027:** acesso ao Simples exige autenticação gov.br.
+- **O que muda pra nós:** nota emitida com dado errado vira retrabalho no DAS a partir de março; o login gov.br de quem acessa o Simples entra na lista de contas (aula de 21/12). Nada pra fazer antes do contador.
+- Fonte: https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/
+
+### Registro · Portaria Conjunta nº 3/2026: prazos lidos de novo [ESP]
+- Obrigações gerais desde ~22/10; ferramenta de "relação material" do criador em ~21–22/12 (90 dias); o texto da portaria segue sem leitura. SAC (Decreto 13.135) vale desde 02/11: cancelamento imediato no canal eletrônico e atendimento humano em tempo real. Nada novo entra até março nas fontes lidas.
+- **O que muda pra nós:** nada além do que está no NUCLEO (§5). Cancelamento do MinhaMoto é pela loja; nos Corretores, o pedido de arrependimento por e-mail/WhatsApp tem que ter saída rápida.
+- Fontes: https://www.vasconcelosramalho.com.br/blog/portaria-conjunta-3-2026-anuncios-pagos-influenciadores-lojas-virtuais · https://mpcon.org.br/noticias/senacon-em-2026-amplia-fiscalizacao-de-combustiveis-e-avanca-em-regras-para-aplicativos-eventos-e-atendimento-ao-consumidor
+
+### 23/12/2026 · Apple: "Age assurance frameworks and updates" [OF, só título]
+- Item novo na lista oficial; conteúdo não lido nesta rodada. Toca o prazo de **12/01/2027** (classificação etária) e a avaliação de "acesso provável" (15/01).
+- **O que muda pra nós:** ler antes de 05/01 (Lojas/Produto). Fonte: https://developer.apple.com/news/age-assurance-frameworks-and-updates
 
 ## Rodada de 21/12/2026 (professor-chefe, treino do setor)
 > Janela 11/12 a 21/12. As páginas voltaram a abrir. Não abriram: Agência Brasil (Pix 2027) e uma notícia sobre cancelamento de compra online. Sem mudança achada no CDC.

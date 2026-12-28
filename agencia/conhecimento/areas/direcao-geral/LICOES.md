@@ -3,6 +3,21 @@
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga. Mais novo em cima.
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11. Treinos: 11/12/2026 (demandas master* de 04 a 11/12, decisoes.md 03 a 10/12, memórias do setor, PLANO-1000 privado só como texto). Treino completo em 27/11/2026 (professor-chefe): demandas e entregas do master, master_* e juridico* de 20 a 26/11, decisoes.md, DESIGN-MINHAMOTO.md, memórias do setor e conselho de 26/11.
 
+## Rodada de 28/12/2026 (professor-chefe) · lições de 21 a 27/12
+Lidos: demandas master* de 21 a 25/12 e entregas, decisoes.md até 26/12, CEREBRO de 27/12, memórias do Shelby, Ness e Moneypenny (Folha de 25/12).
+### Decisões dos donos
+- **23/12 (Léo) · Viajando, trabalha pelo celular:** tudo que precisar dele vai como recado curto e link que abre no celular; nada de pedir pra abrir arquivo no PC. **Regra:** pergunta ao Léo sem link de celular não conta como levada. **Prova:** decisoes.md 23/12.
+- **26/12 (Léo) · Dolphin: uma conta Free por computador.** O "Alterar e-mail principal" só dá uma vez; entrar em outra conta Free no mesmo PC bloqueia de novo. **Regra:** entra na lista de contas (aula de 21/12) como trava permanente; nenhum agente sugere "entrar em outra conta" no Dolphin. **Prova:** decisoes.md 26/12.
+### Lições da equipe
+- **22 a 24/12 · O SIM do Shelby na dados-3 ficou 2 dias sem ninguém aplicar.** **Regra:** "resolvida pelo Shelby" que depende de commit é do Shelby até o commit aparecer; aplicar na hora. **Prova:** memoria/agentes/master.md 24/12; decisoes.md 24/12 (1).
+- **24/12 · Detalhe de segurança de conta no repositório público pela 2ª vez (master-12, linha 9).** **Regra:** antes de todo commit que fala de conta, ler o diff procurando e-mail, aparelho, recuperação, acesso; detalhe vai só pro privado. **Prova:** itens/D-20261221-master-12.json; Folha 25/12 do Ness.
+- **24/12 · Devolvida: entrega "feita" sem arquivo e sem prova do envio ao Léo** (auditor-1, Ness). **Regra:** o arquivo em `entregas/` vem antes do "feito"; pergunta levada prova-se no bilhete/notificação. **Prova:** itens/D-20261222-master_auditor-de-entregas-1.json.
+- **24/12 · Marca "vale quando a 1.0.9 chegar" seguia em 29 linhas de 15 arquivos 6 dias depois de a condição se cumprir.** **Regra:** marca condicional ganha um grep no dia em que a condição se cumpre (lista de arquivos no fechamento). **Prova:** decisoes.md 24/12 (2); D-20261221-produto-4.
+- **24/12 · Número parcial virou iniciativa ("~17% contra ~31%, quase o dobro") depois de o dado mais novo dizer 26,5%.** **Regra:** na ronda, conferir a base de cada iniciativa contra a leitura mais nova antes de levar. **Prova:** memoria/agentes/master.md 24/12; D-20261224-master-4.
+- **25/12 · Conferências do próprio Shelby com 68 h (master-5 e -7).** **Regra:** o prazo de 24 h pra conferir vale pra direção também; a Folha cobra. **Prova:** itens/D-20261221-master-5.json e -7.json.
+- **23 → 27/12 · Data de "resultado fechado" escrita sem conta (coorte de 3 dias "fecha 26/12"; fecha ~29–30/12).** **Regra:** data de fechamento sai da regra (início + dias de teste + carência), escrita com a conta. **Prova:** CEREBRO 27/12; memoria/agentes/produto.md 27/12.
+- **28/12 (treino) · Calendário tributário mudou em 22/12 (cobrança de CBS/IBS em 01/03/2027) e o NUCLEO dizia "01/01: CBS cheia".** **Regra:** prazo legal do NUCLEO é relido em toda rodada contra a notícia mais nova antes de virar pergunta ao contador. **Prova:** NOVIDADES 28/12.
+
 ## Rodada de 21/12/2026 (professor-chefe) · lições de 14 a 20/12
 Lidos: demandas do master e do Ness de 14 a 20/12, decisoes.md até 18/12, CEREBRO de 20/12, memórias do Shelby, Ness e Moneypenny.
 - **18 a 20/12 · A 1.0.9 estava na App Store desde 18/12 e a casa inteira trabalhou dois dias como se nenhuma loja tivesse.** O roteiro do dia da troca (7 → 3 dias) não rodou e ninguém conferiu os anúncios que falam "7 dias". Quem achou foi o relatório de vendas da Apple. **Regra:** estado de loja se prova todo dia pelo relatório de vendas por versão ou pela página da loja, nunca por decisão escrita ou plano. "Aprovado pela Apple" liga o roteiro no mesmo dia. **Prova:** CEREBRO.md (20/12, ponta 1); D-20261217-master-4.

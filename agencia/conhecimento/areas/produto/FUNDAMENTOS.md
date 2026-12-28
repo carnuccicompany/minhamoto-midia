@@ -51,7 +51,7 @@ Instalação → abertura → cadastro → ativação (primeiro valor) → paywa
 - Confere novidades da Apple, Google e RevenueCat (NOVIDADES).
 
 ---
-## Índice da biblioteca completa (atualizado em 21/12/2026)
+## Índice da biblioteca completa (atualizado em 28/12/2026)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -60,3 +60,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 04/12/2026 | `aulas/2026-12-04-teste-ao-pago-e-cobranca-recusada.md` | Do teste de 7 dias ao pago: as 4 saídas do teste, carência/nova tentativa/suspensão de conta na Apple e no Google, mensagem da loja no app, números com fonte, régua teste→pago por coorte de 7 dias, quem decide o quê | ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale desde 18/12, quando a 1.0.9 chegou na App Store, decisoes.md): prazo só com OK do Léo (D-20261217-produto-3).
 | 11/12/2026 | `aulas/2026-12-11-ativacao-no-dia-0-do-teste.md` | Ativação no dia 0 do teste: momento "aha", tela pós-compra, cancelamento no D0–D1 (64% dos cancelamentos de teste de 7 dias; ~1/3 das nossas coortes de 06–10/12 com renovação desligada cedo), candidato a "aha" do MinhaMoto, régua e ordem das propostas | ⚠️ OFERTA MUDOU pra 3 dias (Davi, 17/12; vale desde 18/12, quando a 1.0.9 chegou na App Store, decisoes.md): prazo só com OK do Léo (D-20261217-produto-3).
 | 21/12/2026 | `aulas/2026-12-21-plano-padrao-e-abandono-na-folha-da-loja.md` | Plano que abre marcado (anual × mensal) e abandono na folha da loja: nosso número em %, conta pagante × caixa, teste 50/50, erros de leitura |
+| 28/12/2026 | `aulas/2026-12-28-retencao-mes-a-mes-e-mrr.md` | Retenção mês a mês e MRR: coorte do 1º pagamento, mensal × anual (renovação desligada no mês 1), churn voluntário × cobrança recusada (1/3 no Play), dia 0 do teste de 3 dias (55%), reativação, referências RevenueCat 2026 com escopo |

@@ -1,5 +1,7 @@
 # Aula 11/12/2026 · Reforma tributária (CBS/IBS) e Simples Nacional pra infoproduto e app: o que decidir até 20/12 e como o imposto entra no lucro diário
 
+> ⚠️ **Atualização 28/12/2026 (Ato Conjunto RFB/CGIBS nº 27, de 22/12, e Comunicado Conjunto de 23/12) [OF* via imprensa especializada]:** a cobrança de CBS/IBS foi adiada pra **01/03/2027**. Jan e fev/2027: PIS/Cofins seguem; quem não é do Simples só destaca CBS 10,4% e IBS 0,1% em teste; Simples puro não muda nada até 28/02. Onde esta aula diz "01/01/2027: CBS cheia", leia **01/03/2027**. Ver `NOVIDADES.md` 28/12.
+
 Para: Thomas Shelby (direção e jurídico), Moneypenny (prazos e cobranças) e Eliot Ness (auditoria). Professor-chefe, treino de 11/12/2026.
 **Estudo interno, não é parecer contábil.** Enquadramento, anexo e opção de regime são do contador (DCON) com o Léo; esta aula serve pra levar a pergunta certa, no prazo, e pra não deixar o imposto fora da conta do lucro diário.
 Legenda: **[OF]** oficial lido · **[OF*]** link oficial achado, não aberto nesta rodada (o ambiente bloqueou gov.br) · **[ESP]** análise de especialista/contabilidade · **[CASA]** fato da Carnucci com prova no repositório.
