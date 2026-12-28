@@ -433,3 +433,8 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - fiz: coleta 27/12 16:17Z (Play 2, App Store 6). 1 avaliação nova: Play 1★ "sagrado" (d891710e, v1.0.9, Galaxy F55); escrevi rascunho (texto contraditório com a nota, provável toque errado; ofereci suporte e ajuste da nota). Avisei o Léo. Sem extra novo.
 - aprendi: coleta leva ~3 min (dois sleeps curtos).
 - pendente: OK do Léo no rascunho novo e nos já avisados (adc1303f, App Store ...7784).
+
+## 2026-12-28 13:20
+- fiz: coleta 28/12 16:18Z (Play 1, App Store 6). Nenhuma avaliação nova sem resposta na loja; as pendentes (Play adc1303f 3★, Play d891710e 1★, App Store 3★ ...7784) já têm rascunho e já foram avisadas. Nada escrito nem publicado. Sem extra novo.
+- aprendi: coleta levou ~6 min hoje (a execução do workflow demorou); usar sleeps curtos e checar `gh api .../runs` em vez de só olhar coletado_em.
+- pendente: OK do Léo nos rascunhos já avisados (não reavisar).
