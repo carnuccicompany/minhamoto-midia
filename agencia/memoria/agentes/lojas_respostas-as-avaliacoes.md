@@ -443,3 +443,8 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - fiz: D-20261228-lojas-2 entregue (3 textos-modelo A estrela errada 243, B preço sem bug 236, C pedido de recurso 206 caracteres; script: 0 achados; regra de quando sai da classe; pergunta sim/não pronta; arquivo em demandas/entregas). D-20261224-lojas-2: linha de 28/12 acrescentada (Play 1★ d9b07cd5 parada 1 dia, janela até 02/01 20:29Z; iOS 3★ ...7784 parada 19 dias). Nada publicado.
 - aprendi: o 3★ de preço do Play (20/12) sumiu da coleta de 28/12; não afirmar a causa sem prova. Script de checagem rejeita dígitos: "1 estrela" no texto-modelo conta como achado.
 - pendente: linha de 29/12 na lojas-2 de 24/12 depois da coleta; OK do Léo nos 3 textos (recado de 01/01 pelo Shelby).
+
+## 2026-12-29 13:30
+- fiz: coleta 29/12 16:17Z (Play 1, App Store 6). Nenhuma avaliação nova sem resposta na loja; pendentes (Play d891710e 1★, App Store 3★ ...7784) já têm rascunho e já foram avisadas. Nada escrito nem publicado. Sem extra novo.
+- aprendi: coleta levou ~4 min (dois sleeps curtos). HEAD solto de novo (`git checkout main`).
+- pendente: OK do Léo nos rascunhos já avisados (não reavisar).
