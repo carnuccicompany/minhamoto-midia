@@ -241,3 +241,10 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - parecer (Salvatore Greco): Subiu a Sênior. Cinco semanas na minha frente, com prova. O atraso da master-11 é a única mancha. Recomenda: manter.
 - movimento: promovido a Sênior (340 XP). 5 de 5 na tomada de cadeira contra o Greco (062 com os sócios).
 - pra subir: Entregar no prazo (a master-11 atrasou 32 h); 360 XP pra Braço-direito.
+
+## 2026-12-29 · Radar de terça (agendado)
+- fiz: radar/2026-12-29.md, index.json, 4 pautas em BANCO.md ("Do radar (29/12)"), 3 extras, 3 achados na memória do setor.
+- achei: IPVA 2027 RJ por placa (moto 2%, 19/01 a 03/02; secundária citando DO 15/12); SP reconfirmado (11 a 22/01); Factor DX Connected 2027 com cronograma de revisão no Yamaha Motor On (R$ 19.590); Suzuki Always (Índia) com fidelidade por níveis; MotoDeck com compra única.
+- aprendi: busca de "etanol sobe em 19 estados" devolve matéria de 30/12/2025 com data de exibição de 2026: conferir a semana citada no texto antes de usar número de combustível.
+- sem acesso: carnucci-dados; Sefaz-RJ; Portal do Trânsito (PL dos capacetes); síntese ANP 20–26/12; 13 páginas dos Corretores.
+- pendente: Fenabrave fechado de dezembro/2026 (início de janeiro); oficial do RJ; número e etapa do PL dos capacetes e cursos gratuitos.
