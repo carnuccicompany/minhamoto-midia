@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-28T21:39:00-03:00",
+ "rodada": "2026-12-29T08:39:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "todas as MM SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado por falha.",
+  "resumo": "todas as MM habilitadas com último run SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado por falha.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: 0 P1 aberta/devolvida (4 P1 em_andamento, prazos 29-31/12) e 0 atrasadas 2d+ ativas; Mesa rodou 27/12 08h41",
+  "Mesa de Demandas NÃO disparada: 0 P1 aberta/devolvida (4 P1 em_andamento, prazos 29-31/12) e 0 atrasadas 2d+; Mesa rodou 28/12 23h",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -29,9 +29,9 @@
  "insights_diario": {
   "data_utc_hoje": "2026-12-29",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-28.json",
+  "ultimo_arquivo": "dados/insights-2026-12-29.json",
   "erros": [],
-  "linha": "insights-2026-12-28.json ok; aguardando cron 23h41 BRT"
+  "linha": "último insights-2026-12-29.json coletado 2026-12-29T07:04-03:00 BRT · arquivo de hoje existe · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
@@ -40,7 +40,7 @@
   "P1_entregue_aguardando_conferencia": [
    "D-20261225-professor-1"
   ],
-  "mesa": "rodou 27/12 08h41; sem nova disparada"
+  "mesa": "rodou 28/12 23h; sem nova disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
