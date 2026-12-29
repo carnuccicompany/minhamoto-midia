@@ -286,3 +286,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 28/12; 11 conversas em 24h. 2 assuntos novos (Turing: cobrança mensal da Spedy falhou no cartão em 27/12; Stark: pedido de modelo que já existe no app, rascunho pronto com o caminho de cadastro). Nada enviado pelo Léo; nenhum item baixado. Correspondência atualizada no repositório privado. Nenhum extra (fila de rascunhos já registrada em 24/12).
 - aprendi: "Honda Start" sem cilindrada = CG 160 Start no catálogo atual; o rascunho pede o modelo completo caso seja outra. Falha de "Coletar dados" de 27/12 18h38 foi pontual (coleta de 28/12 no log), não entra na caixa.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); rascunhos de cliente sem envio.
+
+## 2026-12-29 07:55
+- fiz: resumo da caixa de 29/12; 18 conversas em 24h. 4 assuntos novos (Cardone: Kavoo em carência até 31/12 17h41; Cardone: comprador do Perfect Class achou 3 trechos trocados num PDF, rascunho pronto; Stark: pedido da Dafra Next 2014, que já existe como Next 250, rascunho pronto; Stark: 2º pedido da Pop 100 em 4 dias, rascunho pronto). Atualizei 2 itens (aviso semanal de notas rejeitadas, 8ª semana; WhatsApp falhou de novo em 28/12). Nada enviado pelo Léo; nenhum item baixado. Correspondência atualizada no repositório privado. 1 extra (Kavoo: suspensão 3 dias antes do previsto).
+- aprendi: o Perfect Class também é produto nosso (infoproduto antigo, aparece no dashboard junto com os Corretores), então é do Cardone. Ao regravar o `edicao.json`, manter `indent=1` como o original, senão o diff vira o arquivo inteiro.
+- pendente: cobranças abertas em briefing/correspondencia.json (privado); Kavoo até 31/12 17h41.
