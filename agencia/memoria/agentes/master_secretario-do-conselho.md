@@ -291,3 +291,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 29/12; 18 conversas em 24h. 4 assuntos novos (Cardone: Kavoo em carência até 31/12 17h41; Cardone: comprador do Perfect Class achou 3 trechos trocados num PDF, rascunho pronto; Stark: pedido da Dafra Next 2014, que já existe como Next 250, rascunho pronto; Stark: 2º pedido da Pop 100 em 4 dias, rascunho pronto). Atualizei 2 itens (aviso semanal de notas rejeitadas, 8ª semana; WhatsApp falhou de novo em 28/12). Nada enviado pelo Léo; nenhum item baixado. Correspondência atualizada no repositório privado. 1 extra (Kavoo: suspensão 3 dias antes do previsto).
 - aprendi: o Perfect Class também é produto nosso (infoproduto antigo, aparece no dashboard junto com os Corretores), então é do Cardone. Ao regravar o `edicao.json`, manter `indent=1` como o original, senão o diff vira o arquivo inteiro.
 - pendente: cobranças abertas em briefing/correspondencia.json (privado); Kavoo até 31/12 17h41.
+
+## 2026-12-30 07:55
+- fiz: resumo da caixa de 30/12. 2 assuntos novos (2 pedidos de modelo de clientes do app, rascunhos prontos) e 2 itens atualizados. Detalhe só no repositório privado.
+- aprendi: o `correspondencia.json` usa indent=2 e item novo vai no fim; o `edicao.json` usa indent=1 e item novo vai no topo. Conferir o recuo antes do commit.
+- pendente: ver o privado.
