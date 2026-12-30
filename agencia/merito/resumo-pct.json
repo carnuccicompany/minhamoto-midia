@@ -1,14 +1,14 @@
 {
  "_leia": "Ponte de % (resolução 048, liberada pela decisão do Léo de 15/12 16h40 depois do teste falho de 17/12). Gravado pelo Arquivista a partir do carnucci-dados (privado). Só % e faixa de amostra (<30, 30 a 99, 100+); nunca R$ nem número absoluto. % sem data e hora não vale (Shelby, 17/12).",
- "gravado_em": "2026-12-28T23:00-03:00",
+ "gravado_em": "2026-12-29T22:55-03:00",
  "minhamoto": {
   "meta_semana": {
    "semana": "2026-12-28 a 2027-01-03",
-   "pct_do_alvo_assinantes_pagos_novos": 0.0,
-   "leitura": "2026-12-28T21:32-03:00",
+   "pct_do_alvo_assinantes_pagos_novos": 5.0,
+   "leitura": "2026-12-29T21:31-03:00",
    "fonte": "carnucci-dados/resumo/meta_pct.json",
    "amostra": "<30",
-   "obs": "1º dia da semana; o 0,0% ficou parado o dia todo (07h31 a 21h32) enquanto o robô revenuecat_testes contou primeiros pagamentos em 28/12: o resumo semanal vem do gráfico da RevenueCat, que chega com atraso. Não ler como zero antes da leitura de 29/12.",
+   "obs": "2º dia da semana; saiu do 0,0% de 28/12 (era atraso do gráfico da RevenueCat, não zero). O robô revenuecat_testes contou primeiros pagamentos em 28 e 29/12.",
    "semana_anterior": "2026-12-21 a 2026-12-27",
    "semana_anterior_pct": 22.0,
    "semana_anterior_obs": "fechou em 22% (leitura de 27/12 21h30); a de 14–20/12 fechou em 13% e a de 07/12 em 11,0%."
@@ -58,12 +58,12 @@
    }
   },
   "anuncio": {
-   "gasto_por_dia": "27/12 ~16% abaixo de 26/12; 3 legados no ar (piii, 3 coisas, Bento x Mauricio lojas ~33% do gasto do dia), sem registro de quem ligou",
-   "gasto_7_dias_vs_anterior_pct": 4,
-   "custo_por_clique_na_loja_piii_vs_3_coisas_7_dias_pct": -37,
-   "periodo": "21 a 27/12",
-   "leitura": "2026-12-28T21:32-03:00",
-   "fonte": "carnucci-dados/desempenho/semanal.md e diario/2026-12-27.md",
+   "gasto_por_dia": "28/12 ~89% acima de 27/12; 5 anúncios no ar: os 3 legados (piii, 3 coisas, Bento x Mauricio lojas) e, pela 1ª vez, F4-1 'Leve isso pra oficina' e F2-1 'Acendeu no painel' (~34% do gasto do dia), sem registro de quem ligou nem de qual cartão (antigo '7 dias grátis' ou B) está no ar",
+   "periodo": "22 a 28/12",
+   "vencedor_7_dias": "piii; 3 coisas, Bento, F4-1 e F2-1 abaixo da média",
+   "custo_por_clique_na_loja_piii_vs_media_7_dias_pct": -24,
+   "leitura": "2026-12-29T21:31-03:00",
+   "fonte": "carnucci-dados/desempenho/semanal.md, CRIATIVOS.md e diario/2026-12-28.md",
    "amostra": "100+"
   },
   "cortes_teste_por_plataforma_e_dia": {
@@ -123,19 +123,19 @@
    "obs": "ensaio; o dinheiro sai só do teste"
   },
   "mrr_meta_fim_de_ano": {
-   "pct_da_meta": 110,
-   "leitura": "2026-12-28T21:31-03:00",
+   "pct_da_meta": 116,
+   "leitura": "2026-12-29T21:30-03:00",
    "fonte": "carnucci-dados/dados/revenuecat_testes/ultimo.json (campo mrr) e NOTAS.md 25/12",
-   "obs": "meta do Léo de 25/12 (valor só no privado); 102% em 27/12, 110% em 28/12; mensal recorrente pesa ~94% do MRR, anual entra como 1/12 por mês; só com a renovação ligada o MRR fica em ~83% da meta (era ~77% em 27/12)",
+   "obs": "meta do Léo de 25/12 (valor só no privado); 102% em 27/12, 110% em 28/12, 116% em 29/12; mensal pesa ~94% do MRR; só com a renovação ligada ~87% da meta (83% em 28/12)",
    "retencao_turma_nov_2o_mes_pct": 67,
    "retencao_amostra": "<30"
   },
   "testes_robo_revenuecat_testes": {
-   "leitura": "2026-12-28T21:31-03:00",
+   "leitura": "2026-12-29T21:30-03:00",
    "fonte": "carnucci-dados/dados/revenuecat_testes/ultimo.json",
-   "dia_28_12": "dia com mais testes iniciados da janela de 45 dias do robô (Android ~62%, iOS ~38%), quase todos de 3 dias",
-   "cobrancas_previstas": "29, 30 e 31/12 (31/12 entrou com os testes de 28/12), quase nada em 04/01",
-   "obs": "o fechamento da coorte de 18 a 24/12 segue em 29–30/12; teste iniciado depois de 25/12 cobra até 31/12. Comparar só com 25,5%."
+   "dia_29_12": "2º dia com mais testes da janela (28/12 segue o maior), quase todos de 3 dias; houve primeiros pagamentos e assinaturas diretas no dia",
+   "cobrancas_previstas": "pico em 30/12, 31/12 e 01/01; quase nada depois",
+   "obs": "a coorte de 18 a 24/12 não tem mais teste em andamento no robô: a leitura por loja do portão é de 30/12 (Turing). Comparar só com 25,5%."
   }
  },
  "corretores": {
@@ -202,7 +202,7 @@
    "fonte": "UTMify (leitura 20/12 09h52)",
    "obs": "a Meta registrou ~60% das vendas da UTMify nesse dia"
   },
-  "obs_utmify": "UTMify LOGADA de novo em 28/12 ~10h50 (Chrome 'Browser 1'): placar de 27/12 fechado e de 28/12 parcial saíram por ela (NOTAS 28/12). Estava deslogada de 26/12 ~20h35 até então. Não se sabe se segue logada à noite.",
+  "obs_utmify": "Última leitura da UTMify: 28/12 ~10h50 (logada). Nenhum placar novo no NOTAS em 28/12 à noite nem em 29/12; status.json segue 'manual'. Não se sabe se segue logada.",
   "dia_20_12_meta_pixel": {
    "custo_por_compra_vs_media_7_dias_pct": -42,
    "com_gasto": [
@@ -222,7 +222,7 @@
    "amostra": "30 a 99",
    "fonte": "plano da semana 21/12 e carnucci-dados/desempenho/semanal.md (coleta 21/12 21h24)"
   },
-  "periodo_7_dias_meta": "21 a 27/12 (coleta 28/12 21h32); em 7 dias VENCEDOR um AP-1 e AP-4; C07, LC8, LC7 e o outro AP-1 abaixo da média; em 14 dias VENCEDOR LC8, LC7, os dois AP-1 e AP-4",
+  "periodo_7_dias_meta": "22 a 28/12 (coleta 29/12 21h31): VENCEDOR um AP-1 e AP-4; C07, LC8, LC7 e o outro AP-1 abaixo da média; em 14 dias VENCEDOR LC8, LC7, um AP-1 e AP-4",
   "dia_21_12_meta_pixel": {
    "gasto_vs_20_12_pct": -83,
    "compras": "nenhuma",
@@ -455,6 +455,30 @@
    "amostra": "100+",
    "fonte": "carnucci-dados/desempenho/NOTAS.md 28/12 (notas até 25/12 + Meta 26/12 + UTMify 27 e 28/12 parcial)",
    "leitura": "2026-12-28T10:50-03:00"
+  },
+  "meta_pixel_22_a_28_12": {
+   "custo_por_compra_pct_do_teto": 49,
+   "lucro_estimado_por_dia_pct_da_meta": 13,
+   "amostra": "30 a 99",
+   "fonte": "carnucci-dados/desempenho/semanal.md (coleta 29/12 21h31)",
+   "obs": "estimativa pela Meta com o valor fixo por venda do NOTAS; não é UTMify"
+  },
+  "dia_28_12_meta_pixel": {
+   "custo_por_compra_pct_do_teto": 57,
+   "lucro_estimado_pct_da_meta": 9,
+   "com_gasto": [
+    "C07",
+    "LC7",
+    "LC8",
+    "AP-1"
+   ],
+   "todos_venderam": true,
+   "sem_entrega": [
+    "AP-4 (4º dia, 25 a 28/12)"
+   ],
+   "amostra": "<30",
+   "fonte": "carnucci-dados/desempenho/diario/2026-12-28.md (coleta 29/12 21h31)",
+   "obs": "estimativa pela Meta; a UTMify parcial de 28/12 10h50 deu ~7%"
   }
  }
 }
