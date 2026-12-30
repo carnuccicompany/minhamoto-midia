@@ -11,16 +11,26 @@
  "pronto_quando": "(1) tabela de 3 linhas (uso, finalidade, base legal, onde está o aviso hoje, como a pessoa diz 'não', prazo de guarda); (2) a política de privacidade da página de vendas/checkout lida e dita: cita ou não o envio de dados à Meta pra medir anúncio (frase copiada ou 'não cita'), com link; (3) se faltar, 1 sim/não pro Léo com o texto proposto (2 frases) e a recomendação de advogado se for o caso. Nenhum dado de cliente no arquivo. Entrega em agencia/demandas/entregas/D-20261228-professor-3.md.",
  "prioridade": "P2",
  "prazo": "2026-12-31T08:00:00-03:00",
- "status": "aberta",
+ "status": "bloqueada",
  "criada_em": "2026-12-28T07:30:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261228-professor-3.md",
+  "resumo": "Mapa de 3 linhas pronto; política da página dos Corretores NÃO lida (leitura bloqueada pelo ambiente), então não cito frase; 2 frases propostas pro Léo."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-28T07:30:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 28/12)"
+  },
+  {
+   "quando": "2026-12-30T09:00:00-03:00",
+   "quem": "master",
+   "o_que": "Shelby: mapa entregue; item (2) da política não cumprido por leitura bloqueada; sim/não ao Léo com texto de 2 frases e recomendação de advogado."
   }
- ]
+ ],
+ "bloqueio": "lider",
+ "pergunta": "Posso mandar ao Léo/Ana Paula o texto de 2 frases pra política de privacidade da página e do checkout dos Corretores (envio de e-mail/telefone em hash à Meta pra medir anúncio e excluir quem já comprou) e o Léo me passa o link da política online pra eu conferir? Recomendação: sim, com revisão de 1 hora do advogado. (sim/não)"
 }

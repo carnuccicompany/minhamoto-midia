@@ -349,3 +349,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 - fiz: r1 + 2 demandas (produto-1 dados, produto-2 lojas). Semana de 21/12 = 22% do alvo (amostra <30), anterior 13% (resumo-pct, 27/12). Coorte de 3 dias fecha 29–30/12.
 - aprendi: três demandas minhas ao dados (23/12-produto-1, 24/12-trafego-2, 24/12-produto-2) constam "aceita" sem arquivo em entregas/; status "aceita" não é entrega. Docs RevenueCat Experiments não dão regra de amostra.
 - pendente: Davi (067, 068, P-006 B); Turing (30/12); master-2 até 31/12 12h; 3 perguntas ao Léo na r1.
+
+## Rodada 30/12
+- fiz: entreguei D-20261228-master-2 (`entregas/D-20261228-master-2.md`): P-006 B = sem veredito, recomendo NÃO por enquanto; SIM só se Android <25,5% com n≥30; morte em 2 semanas. Sem número por loja porque a leitura do Turing e o privado não estão disponíveis; usei só `resumo-pct.json` (29/12 22h55).
+- aprendi: o robô diz que a coorte de 18–24/12 não tem mais teste em andamento, mas cobranças previstas têm pico em 30/12 a 01/01 (são de testes posteriores); não confundir as duas coortes.
+- pendente: Turing (produto-1, produto-3), Davi (067, 068, P-006 B).
+
+## Minha ambição (atualizada em 30/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (cartão recusado, 24/12). **Item:** Macallan 18 (saldo 862). Só vale com prova.

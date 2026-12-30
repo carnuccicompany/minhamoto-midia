@@ -12,10 +12,13 @@
   "pronto_quando": "Linha de 3 a 5 linhas em demandas/entregas/ com id, % por loja e amostra (<30, 30 a 99, 100+), recomendação do Stark e o que muda se n<30 ('sem veredito'). Sem R$ nem número absoluto; hora em toda %.",
   "prioridade": "P1",
   "prazo": "2026-12-31T12:00:00-03:00",
-  "status": "em_andamento",
+  "status": "entregue",
   "criada_em": "2026-12-28T09:00:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-master-2.md",
+    "resumo": "Linha pro Davi pronta, com veredito SEM VEREDITO: a leitura da coorte de 3 dias por loja (Turing) não chegou ao repositório e o privado dá 403; sem número inventado. Recomendação: NÃO por enquanto (anual segue aberto); vira SIM só se Android < 25,5% com n ≥ 30; n<30 = sem veredito, não reprovada; morre se o mensal não passar o anual em 2 semanas."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -32,6 +35,11 @@
       "quando": "2026-12-28T22:30:00-03:00",
       "quem": "master",
       "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
+    },
+    {
+      "quando": "2026-12-30T12:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregou (Stark, 30/12): linha sim/não da P-006 B como SEM VEREDITO, sem número por loja (leitura do Turing ausente; privado 403). Regra de morte e limiares de amostra escritos. Reabrir a linha quando D-20261228-produto-1 chegar."
     }
   ]
 }

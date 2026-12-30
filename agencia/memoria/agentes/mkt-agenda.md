@@ -136,3 +136,6 @@
 - Entreguei D-20261228-master-3 (pacote de 10 min: 026, 032 em 8 toques, leitura de 03/01) e D-20261228-master-6 (frase "Meta conta mais, 15% é teto" retirada da r1 e da mkt-1). Criei D-20261228-mkt-3 (Turing, leitura de 03/01, P3).
 - Regra minha: lucro/dia dos Corretores só no formato "pela Meta, período, hora, amostra, sem fator"; nunca "teto" nem "piso".
 - Eu devo: conferir mkt-1, mkt-2 e mkt-3 no dia da entrega; cobrar o Léo (3 sim/não do pacote). Leitura de 03/01 só com T0.
+
+## Atualização 2026-12-30
+- Entreguei D-20261230-professor-1 (P1). Eu devo: ver se o Léo respondeu os 2 sim/não (checkout reserva; link aberto dos 4 bumps) e se a Kavoo-Base foi renovada antes de 31/12 17h41; depois da virada, compra de teste antes de qualquer verba nova (053). Cobrar: Léo (sim/não), Moneypenny (calendário por plano, 2 linhas Kavoo). Black Friday: NÃO. Pix: cancelado.

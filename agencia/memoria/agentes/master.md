@@ -352,3 +352,13 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - **Próximo degrau:** Diretor-Geral não sobe; manter a cadeira rumo a Conselheiro.
 - **Conquista da semana:** zero conferência acima de 24 h e zero promessa minha fora da Mesa; as 3 demandas do plano aceitas no prazo.
 - **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.
+
+## 2026-12-30 · Demandas para o master
+- fiz: professor-1 entregue (Ato Conjunto 27 aberto no PDF do CGIBS: março/2027 confirmado; 21 linhas de CBS/01-01 marcadas "mudou em 22/12"; pergunta ao contador pronta). professor-3 e lojas-1 bloqueadas (lider) com sim/não e recomendação: texto de 2 frases pra política dos Corretores (não consegui ler a política: página bloqueada, não cito frase) e OK permanente do Ted em 3 classes de 1–3★ (3 textos conferidos, sem palavras vetadas).
+- aprendi: (1) sem a política lida, o item "diz ou não diz" não fecha: dizer "não li" é entrega honesta, não invenção. (2) Fontes da própria casa se contradizem (1º DAS com IBS/CBS em 20/02 x "Simples puro não muda até 28/02"): vai pro contador, não escolho. (3) O ato oficial fixa a obrigatoriedade do documento fiscal; "PIS/Cofins seguem" vem do comunicado, ainda [OF*].
+- pendente: levar os 2 sim/não e a pergunta do contador no recado de 01/01 (transporte é meu histórico de falha: conferir 01/01 12h); alguém abrir a política da página dos Corretores e o Comunicado Conjunto de 23/12.
+
+## Minha ambição (atualizada em 30/12/2026)
+- **Próximo degrau:** manter a cadeira rumo a Conselheiro.
+- **Conquista da semana:** conferência dentro de 24 h e os 3 sim/não no recado de 01/01.
+- **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.

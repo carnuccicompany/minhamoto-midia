@@ -153,7 +153,7 @@ Obs.: as faixas de MER e margem de e-commerce físico não valem direto pra info
 7. Tratar o dia como **fechado** antes da janela de reembolso (dia 31).
 8. Ficar **dias sem fonte** e continuar decidindo como se ela estivesse lá (nosso 29/11 a 07/12).
 9. Escalar pelo **MER médio** sem olhar o marginal: a verba nova pode estar no prejuízo enquanto a média ainda parece boa.
-10. Recalcular o equilíbrio só "quando lembrar": ele muda com preço, aceite de bump, reembolso, taxa e **tributo (janeiro de 2027)**.
+10. Recalcular o equilíbrio só "quando lembrar": ele muda com preço, aceite de bump, reembolso, taxa e **tributo (janeiro de 2027)**. ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
 
 ## 10. Como aplicamos aqui (regras práticas)
 > Proposta do professor-chefe pro setor. Valores em R$, meta e teto ficam no privado; no público só % e razões (MER, ROAS, "x de 7").
@@ -163,7 +163,7 @@ Obs.: as faixas de MER e margem de e-commerce físico não valem direto pra info
 3. **Por criativo sem UTMify:** CPA Meta × fator Meta/UTMify da última semana com as duas fontes (~1,4 na semana de 29/11 [CASA]), marcado "estimado". Só serve pra pausar o que queima; **escalar criativo só com a UTMify de volta** (ou com o Léo aceitando o risco por escrito).
 4. **Margem de contribuição recalculada toda segunda** com a Kavoo dos 7 dias: ticket médio, aceite de cada bump, taxa efetiva do checkout (taxa total ÷ receita), reembolso 30 dias, aprovação do Pix. Daí saem CPA e ROAS de equilíbrio e alvo da semana (privado) e as razões (público).
 5. **Multiplicador do tributo da Meta tirado da fatura**, não do comunicado: total cobrado no mês ÷ gasto do Gerenciador. Até conferir, usar **1,138** (pior caso), não 1,1215.
-6. **Janeiro de 2027: recalcular tudo na 1ª fatura da Meta e no 1º DAS.** O repasse da Meta é PIS/Cofins + ISS, e o PIS/Cofins vira CBS em 01/01; a Meta ainda não anunciou a regra de 2027 [ESP] (sea-ads, 17/11). Como a Carnucci é do Simples Nacional [CASA] (D-20261204-leo-1), **não aproveita crédito** do tributo da Meta: todo ele é custo.
+6. **Janeiro de 2027: recalcular tudo na 1ª fatura da Meta e no 1º DAS.** O repasse da Meta é PIS/Cofins + ISS, e o PIS/Cofins vira CBS em 01/01; a Meta ainda não anunciou a regra de 2027 [ESP] (sea-ads, 17/11). Como a Carnucci é do Simples Nacional [CASA] (D-20261204-leo-1), **não aproveita crédito** do tributo da Meta: todo ele é custo. ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
 7. **Painel das 8h com os 7 números do §7** (dia anterior + MM7 + "x de 7 acima do equilíbrio") e a data da última coleta de cada fonte. Número com fonte de mais de 24h vai com aviso, não como fato.
 8. **Conciliação diária Kavoo x UTMify x Meta** (cobertura U÷A e fator F÷U) numa linha do NOTAS (privado). Quando a UTMify voltar e reenviar o passado, marcar **quebra de série** de 29/11 até a volta.
 9. **Placar por competência, com provisão de reembolso**; uma vez por semana, olhar o caixa (o que a Kavoo liberou x o que a Meta cobrou) pra não escalar além do caixa.

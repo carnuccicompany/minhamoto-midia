@@ -10,16 +10,25 @@
  "pronto_quando": "Linha nova em agencia/demandas/entregas/D-20261210-dados-1.md: 'bio = org-ig-reels de [início] a [fim]; volta a org-ig-bio no dia 8', mais 1 parágrafo de como ler (teto Reels+perfil). Só texto; só vale se o Léo disser sim.",
  "prioridade": "P3",
  "prazo": "2026-12-30T12:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-23T11:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261223-cria-1.md",
+  "resumo": "Linha da janela (bio = org-ig-reels do dia 1 ao dia 7, volta a org-ig-bio no dia 8; comentário fixado sem link) e 1 parágrafo de leitura (teto Reels+perfil). Só texto; só vale com o sim do Léo."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-23T11:00:00-03:00",
    "quem": "cria",
    "o_que": "criou (rodada 23/12)"
+  },
+  {
+   "quando": "2026-12-30T11:05-03:00",
+   "quem": "dados",
+   "o_que": "entregue 30/12 (prazo 12h); pergunta sim/não ao Léo reaproveitada de D-20261210-dados-3, sem inventar data."
   }
- ]
+ ],
+ "atualizada_em": "2026-12-30T11:05-03:00"
 }

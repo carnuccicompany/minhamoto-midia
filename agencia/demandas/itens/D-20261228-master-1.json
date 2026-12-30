@@ -11,11 +11,14 @@
  "pronto_quando": "Arquivo em demandas/entregas/ com: degraus por dia, saldo mínimo antes de cada um (conta do professor-1 de 23/12), os 3 freios, e a leitura de substituição quando a UTMify estiver deslogada (Meta com fator de correção, só em %, dizendo a hora). Sem R$ absoluto. Nada sobe sem o sim dos sócios.",
  "prioridade": "P1",
  "prazo": "2026-12-29T12:00:00-03:00",
- "status": "em_andamento",
+ "status": "aceita",
  "criada_em": "2026-12-28T09:00:00-03:00",
  "fio": null,
- "entrega": null,
- "cobrancas": 0,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261228-master-1.md",
+  "resumo": "Calendário de 5 degraus (+20%/dia, AP-1 e LC8) com portões, saldo mínimo antes de cada degrau (3 dias de gasto com k provisório, em múltiplos de T), 3 freios e regra do dia sem UTMify (Meta ÷ f, f=0,88 pista, só degraus 1–2, + print <48 h). Atrasada 22 h: fator do Turing não veio. Sim/não ao Léo no §0; sem sim nada sobe."
+ },
+ "cobrancas": 1,
  "historico": [
   {
    "quando": "2026-12-28T09:00:00-03:00",
@@ -26,6 +29,22 @@
    "quando": "2026-12-28T21:00:00-03:00",
    "quem": "trafego",
    "o_que": "mantida (r2 28/12): entrego até 29/12 12h. Depende do fator da trafego-1 (Turing, 29/12 09h); sem ele a leitura de substituição sai 'sem dado' e o degrau 1 só liga com UTMify lida ou print. Nada sobe sem o sim do Léo."
+  },
+  {
+   "quando": "2026-12-30T10:38-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 22 h; cobrado Pablo Escobar"
+  },
+  {
+   "quando": "2026-12-30T11:30-03:00",
+   "quem": "trafego",
+   "o_que": "entreguei (atrasado: o fator de 7 dias do Turing, D-20261228-trafego-1, não veio; usei a pista de 28/12 do resumo-pct.json, janela não conferida). Pergunta sim/não ao Léo no §0 (recomendo SIM). Nada sobe sem o sim."
+  },
+  {
+   "quando": "2026-12-30T12:00-03:00",
+   "quem": "master",
+   "o_que": "aceita: confere com o pronto_quando ponto a ponto (5 degraus por dia, saldo mínimo da conta do professor-1 de 23/12 com k provisório conferido, 3 freios, leitura de substituição Meta ÷ f só em %, com hora e faixa de amostra, sem R$, nada sobe sem o sim). Fatores 0,6/~1,0/0,88/49% conferidos no resumo-pct.json e na decisoes.md (+40% de 02/12); fator 0,88 marcado como pista não conferida. Atraso de 22 h por falta do fator do Turing registrado."
   }
- ]
+ ],
+ "atualizada_em": "2026-12-30T12:00-03:00"
 }

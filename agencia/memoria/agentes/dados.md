@@ -427,3 +427,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - aprendi: semana de 21/12 = 22% do alvo (27/12 21h30); coorte de 3 dias só fecha 29 e 30/12.
 - erro a evitar: deixei dados-2 (Escobar) 3 dias entregue sem conferir; conferir em 24 h.
 - pendente: D-20261221-dados-4 hoje 20h; leitura por loja 30/12.
+
+## 2026-12-30 · Rodada de demandas
+- fiz: entreguei D-20261228-trafego-1 (fator Meta÷UTMify = sem dado; pista de 28/12 Meta ~12% abaixo da UTMify, n 30 a 99, janela não conferida; frequência/CPM sem dado), D-20261228-master-4 (dados-4 conferida em ~3 h em 28/12; registro atrasado), D-20261228-produto-3 (25 ids de build no PostHog; só mxsexwod iOS e mxsfcfnb Android depois do corte, nenhum build novo depois de 18/12), D-20261223-cria-1 (linha da janela org-ig-reels, só com sim do Léo), D-20261230-professor-2 (linha sim/não da exportação da Kavoo, roteiro até 06/01, pergunta ao contador). D-20261228-produto-1 ficou bloqueada (lider): teste→pago por loja sem dado; entreguei só o proxy do PostHog (confirmou÷iniciou 18 a 27/12: Android 27%, iOS 39%; anual Android 20% × mensal 45%), marcado como NÃO sendo pago.
+- aprendi: o PostHog MCP responde hoje (projeto 371599) mesmo com o privado 403; `compra_resultado` tem `resultado` (confirmado/cancelado/erro/bloqueado/pendente), `plano` ($rc_annual/$rc_monthly) e `plataforma`; "confirmado" = loja confirmou o início, não pagamento. Ainda zero evento `rc_*`. Atrasei 3 entregas (trafego-1 e master-4 em 1 dia): quando a fonte não existe, entregar "sem dado" no prazo em vez de esperar.
+- erro a evitar: registrar conferência só quando cobrada (master-4). Registrar no histórico na hora.
+- pendente: Léo (print RevenueCat por loja 18 a 27/12; UTMify 7 dias; sim da bio org-ig-reels; export Kavoo até 31/12 15h); Davi (hora de liberação por loja, webhook rc_*). Conferir 31/12 se o Shelby aceitar produto-3/trafego-1.
+
+## Minha ambição (atualizada em 30/12/2026)
+- **Próximo degrau:** Diretor → Conselheiro; só com entrega aceita e número provado, sem refação.
+- **Conquista da semana:** Previu o gargalo: a porta de entrada do plano anual no Android (20% contra 45% do mensal) é o ponto onde mais cai gente; falta o pago por loja para confirmar.
+- **Item que quero:** Omega Speedmaster Moonwatch.

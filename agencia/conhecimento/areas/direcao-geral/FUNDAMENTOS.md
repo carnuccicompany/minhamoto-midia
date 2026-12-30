@@ -39,7 +39,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`.
 
 ### Tributos (Simples e reforma CBS/IBS)
 - **Atualizado em 28/12/2026 (Ato Conjunto RFB/CGIBS 27, 22/12) [OF*]:** cobrança de CBS/IBS só a partir de **01/03/2027**; jan–fev só destaque em teste (não vale pro Simples puro, que não muda nada até 28/02); PIS/Cofins até 28/02. Ver NOVIDADES 28/12.
-- **Aula de 11/12/2026** (`aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md`): CBS cheia e fim do PIS/Cofins em 01/01/2027; optante do Simples escolhe "Simples puro" ou regime regular de IBS/CBS (B2C quase sempre fica no puro); fator R 28% (Anexo III x V); imposto entra no lucro do dia. Decisão é do contador com o Léo.
+- **Aula de 11/12/2026** (`aulas/2026-12-11-reforma-tributaria-e-simples-para-infoproduto-e-app.md`): CBS cheia e fim do PIS/Cofins em 01/01/2027; optante do Simples escolhe "Simples puro" ou regime regular de IBS/CBS (B2C quase sempre fica no puro); fator R 28% (Anexo III x V); imposto entra no lucro do dia. Decisão é do contador com o Léo. ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
 
 ### Plataformas
 - Termos da Meta, TikTok, Apple e Google valem tanto quanto a lei na prática: violação derruba conta. Política de anúncio (promessa, antes/depois, dados pessoais) e diretrizes das lojas (2.3, 3.1, 5.1 da Apple) são leitura obrigatória antes de aprovar peça.

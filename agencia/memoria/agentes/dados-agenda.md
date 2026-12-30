@@ -186,3 +186,10 @@
 - [ ] 30/12: ler coorte de 3 dias por loja (ponte) e entregar a linha da master-2 até 31/12 12h; senão "sem dado".
 - [ ] 30 e 31/12: cria-1 e produto-3; 01/01: lojas_respostas-1 (diff avaliacoes.py).
 - Esperar: Davi (067, mapa de builds), Léo (print UTMify, 064).
+
+## 2026-12-30
+- [ ] 31/12 cedo: Léo responder export da Kavoo (professor-2) e print RevenueCat por loja (produto-1); se vier, refazer a linha da P-006 B antes do portão de 12h.
+- [ ] 31/12: conferir aceite de trafego-1, produto-3, cria-1, professor-2 em até 24 h e registrar no histórico.
+- [ ] 01/01: congelar MinhaMoto (RevenueCat) para a DRE de dezembro; Arquivista coleta Meta 31/12.
+- [ ] Quando a UTMify voltar: 7 dias com as duas leituras e calcular o fator (total, AP-1, LC8); pedir frequência/CPM do Gerenciador.
+- [ ] Rodar de novo a consulta de `compra_resultado` por build quando a coorte de 28 a 30/12 fechar.

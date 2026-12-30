@@ -80,3 +80,8 @@
 - 26/12 até 12h: 2ª execução de avaliacoes.yml (modo listar) só pra confirmar acúmulo do banco-frases (D-20261224-dados-4, já entregue).
 - 27/12 20h: master-2 vence; se privado fechado, cobrar bloqueada com leitura em %.
 - 28/12 9h: linha do trader (UE/EEE/RU?) no recado do Davi; 12h conferir; anotar resposta em decisoes.md e no histórico da D-20261225-lojas-1.
+
+## 30/12 · pendências
+- 01/01 12h: conferir se o recado levou professor-1 (pergunta ao contador), professor-3 (texto de 2 frases) e lojas-1 (OK das 3 classes); registrar resposta em decisoes.md e no histórico das 3.
+- Se o Léo disser sim em lojas-1: avisar o Ted (publica só A/B/C) e o Bezos (conferir na semana). Se sim em professor-3: pedir o link da política pra conferir a frase.
+- Quando o Comunicado Conjunto de 23/12 e a CGSN 199 abrirem: tirar [OF*] das linhas de NOVIDADES e resolver o "1º DAS 20/02".

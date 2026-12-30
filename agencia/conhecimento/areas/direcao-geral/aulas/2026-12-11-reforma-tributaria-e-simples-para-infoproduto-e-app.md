@@ -8,7 +8,7 @@ Legenda: **[OF]** oficial lido · **[OF*]** link oficial achado, não aberto nes
 
 ## 1. Por que isso mexe na meta de lucro diário
 - O Protocolo mede lucro = receita − taxa da plataforma − anúncio. **Imposto sobre a receita fica fora da conta do plano** [CASA] (fórmula do `PLANO-1000.md`, privado). No Simples, a alíquota efetiva começa em 6% (Anexo III) ou 15,5% (Anexo V) da receita (LC 123/2006, anexos) [OF*]. Em low ticket com margem fina, 6 a 15 pontos de receita podem ser a diferença entre lucro e prejuízo do dia.
-- 2027 muda três coisas ao mesmo tempo: PIS/Cofins viram CBS (01/01/2027), a nota fiscal de serviço digital muda (NFS-e de plataformas e conteúdo pela internet em 01/03/2027, Ato Conjunto RFB/CGIBS 7) e o optante do Simples ganha uma escolha nova (ficar com tudo no DAS ou recolher IBS/CBS por fora, no "regime regular").
+- 2027 muda três coisas ao mesmo tempo: PIS/Cofins viram CBS (01/01/2027), a nota fiscal de serviço digital muda (NFS-e de plataformas e conteúdo pela internet em 01/03/2027, Ato Conjunto RFB/CGIBS 7) e o optante do Simples ganha uma escolha nova (ficar com tudo no DAS ou recolher IBS/CBS por fora, no "regime regular"). ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
 - **A janela de arrependimento dessa escolha pra 2027 fecha em 20/12/2026** [ESP] (vários escritórios; notícia oficial da Receita de set/2026 sobre os novos prazos [OF*]). Hoje é 11/12: faltam 9 dias, e **20/12 cai num domingo**: tratar **sexta, 18/12**, como último dia útil pro contador agir.
 
 ## 2. O que é (o mínimo que um sênior precisa saber)
@@ -16,7 +16,7 @@ Legenda: **[OF]** oficial lido · **[OF*]** link oficial achado, não aberto nes
 | Ano | O que acontece |
 |---|---|
 | 2026 | Ano de teste: CBS 0,9% e IBS 0,1% destacados na nota, compensáveis; nada muda no DAS do Simples. |
-| **2027** | **CBS cheia; PIS e Cofins extintos;** IPI zerado (salvo Zona Franca); IBS ainda simbólico (0,1%) em 2027–2028. |
+| **2027** | **CBS cheia; PIS e Cofins extintos;** IPI zerado (salvo Zona Franca); IBS ainda simbólico (0,1%) em 2027–2028. | ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
 | 2029–2032 | IBS sobe, ICMS e ISS caem 10% ao ano. |
 | 2033 | Só CBS + IBS (+ Imposto Seletivo). |
 - Alíquota de referência da CBS é fixada por resolução do Senado; estimativas públicas giram em ~8,5% a 9% pra CBS e ~26,5% a 28% somando CBS+IBS no fim da transição [ESP] (conferir o número oficial de 2027 com o contador antes de usar em conta).
@@ -47,7 +47,7 @@ Legenda: **[OF]** oficial lido · **[OF*]** link oficial achado, não aberto nes
 | Fator R pra Anexo III | folha ≥ 28% da receita (12 meses) | LC 123/2006 art. 18 [OF*]; Unclik [ESP] |
 | Alíquota inicial Anexo III / V | 6% / 15,5% | LC 123/2006, anexos [OF*] |
 | Teste 2026 | CBS 0,9% + IBS 0,1% | LC 214/2025 [OF*] |
-| PIS/Cofins extintos e CBS cheia | 01/01/2027 | LC 214/2025 [OF*] |
+| PIS/Cofins extintos e CBS cheia | 01/01/2027 | LC 214/2025 [OF*] | ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
 | Cancelar opção regime regular 1º sem. 2027 | até 20/12/2026 | Gilli Adv., Jusbrasil [ESP]; Receita set/2026 [OF*] |
 | NFS-e de plataformas/conteúdo pela internet | 01/03/2027 | Ato Conjunto RFB/CGIBS 7 [OF*] (NOVIDADES 27/11) |
 | Tributo repassado pela Meta desde 2026 | 12,15% (multiplicador real ~1,138) | aula dados-financas 07/12 [ESP] |
@@ -65,8 +65,8 @@ Legenda: **[OF]** oficial lido · **[OF*]** link oficial achado, não aberto nes
 ## 6. Como aplicamos aqui (regras práticas)
 1. **Até 15/12:** o Shelby leva ao Léo, no Bilhete, 1 pergunta sim/não pro contador: "Marcamos a opção pelo regime regular de IBS/CBS pra 2027? Se sim, cancelar até 20/12 (recomendação: cancelar, porque vendemos pra consumidor final), salvo se o contador mostrar conta contrária". Junto: anexo e CNAE de cada receita (Kavoo e lojas). Liga com D-20261202-professor-2 (resolução 029), D-20261130-professor-2 e D-20261204-leo-1. Demanda D-20261211-professor-3.
 2. **Imposto no lucro do dia:** a alíquota efetiva do último DAS entra como % da receita no painel e na régua do Protocolo (dono: Turing; número só no privado). Até isso existir, toda leitura de lucro diz "antes do imposto".
-3. **Calendário fiscal da Moneypenny:** 15/12 DeRE, 20/12 cancelamento da opção, dia 20 de todo mês DAS, janeiro 1º DAS com CBS, 01/03/2027 NFS-e nova; aviso 7 dias antes, como as ferramentas.
-4. **Janeiro de 2027:** recalcular CPA e ROAS de equilíbrio no 1º DAS e na 1ª fatura da Meta (regra 6 da aula de dados de 07/12).
+3. **Calendário fiscal da Moneypenny:** 15/12 DeRE, 20/12 cancelamento da opção, dia 20 de todo mês DAS, janeiro 1º DAS com CBS, 01/03/2027 NFS-e nova; aviso 7 dias antes, como as ferramentas. ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
+4. **Janeiro de 2027:** recalcular CPA e ROAS de equilíbrio no 1º DAS e na 1ª fatura da Meta (regra 6 da aula de dados de 07/12). ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
 5. **Escala dos Corretores muda a faixa do Simples:** quando a receita de 12 meses subir de faixa, o Shelby pede ao contador a alíquota nova antes de aprovar verba maior.
 6. **Norte da gringa:** vender em dólar/euro no futuro muda a conta (exportação, imposto no país do cliente). Pergunta fica pro dossiê da gringa, não pra decisão de 20/12.
 7. Repositório público: só % e texto; valores, DAS e respostas do contador no `carnucci-dados`.

@@ -27,7 +27,7 @@ Para: Alan Turing e Ernest Hemingway (e Michael Burry, lucro e alertas). Reescri
 ## 3. Novidades que mudam a forma de trabalhar (NOVIDADES.md)
 - **Calendário de 2027 [confirmar com o contador]:** cobrança de CBS/IBS só em 01/03/2027 (Ato Conjunto 27, 22–23/12; em direcao-geral); DAS de dezembro (20/01) leva as vendas a receber de 31/12 (CGSN 196); 1º DAS com IBS/CBS 20/02; Defis 31/03. **CGSN 199 (22/12):** nota errada ou faltando = a empresa corrige a apuração assistida → conferir nota × venda no fechamento.
 - **Res. BCB 639 [confirmar no BC]:** Pix recebido à noite/fim de semana com teto de R$ 30 mil por período pra PJ a partir de 01/03/2027; perguntar à Kavoo/Mercado Pago se nos toca.
-- Opções do Simples encerradas em 20/12, irretratável. Tributo da Meta em 2027 sem regra: recalcular na 1ª fatura de janeiro.
+- Opções do Simples encerradas em 20/12, irretratável. Tributo da Meta em 2027 sem regra: recalcular na 1ª fatura de janeiro. ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
 - Repasses de dezembro: Google ~15/01; Apple 04/02 no cenário ruim.
 
 ## 4. Lições recentes da casa (LICOES.md)

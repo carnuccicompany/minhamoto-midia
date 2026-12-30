@@ -276,3 +276,11 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 - fiz: li ficha, estrutura, playbook, NUCLEO, memória, agenda, decisões, fios, quadro, plano de 28/12, boletim, metas, resumo-pct.json, coordenador. Escrevi agencia/conselho/rodadas/2026-12-28/mkt-r1.md; criei D-20261228-mkt-1 (Turing) e -mkt-2 (cria).
 - aprendi: (1) resumo-pct.json: UTMify caiu de novo em 26/12 ~20h35; plano de 28/12: Corretores custo por compra ~49% do teto, lucro/dia ~15% da meta (Meta). (2) Crédito SBPE nov/2026 +26,9% a/a e +3,6% m/m, via Paraíba Business citando Abecip (secundária; Abecip oficial não abriu). (3) carnucci-dados segue 403.
 - pendente: sim/não do Léo (026, 032, 053); master-3 até 30/12 12h; Abecip oficial (mercado-2).
+
+## 2026-12-30 (D-20261230-professor-1)
+- fiz: entreguei Plano B de 1 página (3 cenários, 1º passo = pedir pausa dos anúncios, nunca pausar sozinho), conferência do material no Drive pelo tipo de compartilhamento e 2 sim/não ao Léo (2ª plataforma desligada; link aberto nos 4 bumps).
+- aprendi: (1) o completo tem cópia com link aberto de cada item, mas os 4 PDFs de bump existem só privados: quem comprou bump não recebe por link. (2) há 9 a 15 cópias de cada arquivo no Drive; não sei qual o suporte usa. (3) não testei link como anônimo; disse na entrega.
+- pendente: Léo responder os 2 sim/não; renovar Kavoo-Base até 31/12 17h41 (sem dado se já foi); teste anônimo dos links por quem tem acesso.
+
+## Minha ambição (atualizada em 30/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: Plano B aceito sem devolução e a Kavoo sem queda na virada.

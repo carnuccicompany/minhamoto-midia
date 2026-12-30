@@ -11,16 +11,24 @@
  "pronto_quando": "(1) grep em agencia/ e diretoria/ por '01/01/2027' ligado a CBS/imposto e cada linha corrigida ou marcada 'mudou em 22/12' (lista arquivo:linha na entrega); (2) 1 pergunta sim/não pronta pro Léo levar ao contador: 'a empresa segue no Simples puro em 2027 e o infoproduto e o app entram na NFS-e nova só em 01/03/2027?'; (3) texto oficial (DOU ou Receita) aberto ou 'não abriu' dito. Sem R$. Entrega em agencia/demandas/entregas/D-20261228-professor-1.md.",
  "prioridade": "P2",
  "prazo": "2026-12-31T08:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-28T07:30:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261228-professor-1.md",
+  "resumo": "21 linhas com '01/01 CBS' marcadas 'mudou em 22/12' (lista arquivo:linha); pergunta sim/não ao contador pronta; texto oficial do Ato 27 (PDF do CGIBS) aberto, Comunicado de 23/12 e CGSN 199 não abertos."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-28T07:30:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 28/12)"
+  },
+  {
+   "quando": "2026-12-30T09:00:00-03:00",
+   "quem": "master",
+   "o_que": "Shelby: entregue. Ato Conjunto 27 aberto no CGIBS (março/2027 confirmado no Art. 1º); linhas marcadas; pergunta ao contador pronta; ponto aberto 1º DAS 20/02 x Simples puro."
   }
  ]
 }

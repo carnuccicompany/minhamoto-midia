@@ -11,10 +11,13 @@
  "pronto_quando": "Até 30/12 12h, linhas novas no arquivo agencia/demandas/entregas/D-20261224-dados-2.md (ou arquivo irmão), 1 por mudança: data, hora, o que mudou, código do anúncio, quem fez, fonte. Sem mudança: 'nenhuma mudança de 25 a 30/12, fonte X'. Só texto, sem R$.",
  "prioridade": "P2",
  "prazo": "2026-12-30T12:00:00-03:00",
- "status": "em_andamento",
+ "status": "entregue",
  "criada_em": "2026-12-28T16:00:00-03:00",
  "fio": "F-010",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261228-dados-3.md",
+  "resumo": "Arquivo irmão com as linhas 21–25: nenhuma mudança registrada de 25 a 27/12; em 28/12 gasto +~89% e F4-1/F2-1 no ar pela 1ª vez sem registro de autor; 064, recarga e 29–30/12 = sem dado + quem libera (Léo/Ana Paula, Histórico da conta)."
+ },
  "cobrancas": 0,
  "historico": [
   {
@@ -26,6 +29,12 @@
    "quando": "2026-12-28T21:00:00-03:00",
    "quem": "trafego",
    "o_que": "aceitei (Conselho r2 28/12). Entrego até 30/12 12h, em linhas no arquivo irmão, só o que a conta e os arquivos mostram. O que a Meta não mostrar ao público sai 'sem dado + quem libera'. Não faço mudança de campanha pra preencher o registro; nenhuma mudança minha de 25 a 30/12 até agora."
+  },
+  {
+   "quando": "2026-12-30T11:30-03:00",
+   "quem": "trafego",
+   "o_que": "entreguei só com o que o repositório mostra; lacunas viram sem dado + quem libera. Nenhuma mudança minha."
   }
- ]
+ ],
+ "atualizada_em": "2026-12-30T11:30-03:00"
 }

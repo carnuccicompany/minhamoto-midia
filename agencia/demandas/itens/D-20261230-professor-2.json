@@ -11,16 +11,25 @@
  "pronto_quando": "(1) 1 linha sim/não pro recado do Léo de 31/12 cedo, com o caminho no painel da Kavoo e onde salvar no privado; (2) roteiro do fechamento de dezembro em agencia/demandas/entregas/D-20261230-professor-2.md: fontes e hora de corte de cada uma, conciliações (Kavoo × Mercado Pago, RevenueCat × repasses Apple/Google, fatura × Gerenciador da Meta), ordem das linhas da DRE gerencial, o que fica 'sem dado + quem libera'; (3) a pergunta ao contador sobre vendas a receber em 31/12 (CGSN 196) em 1 linha. Sem R$ no público.",
  "prioridade": "P1",
  "prazo": "2026-12-31T08:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-30T06:40:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261230-professor-2.md",
+  "resumo": "Linha sim/não pro Léo exportar a Kavoo até 31/12 15h (recomendo sim), roteiro de fechamento com cut-off 31/12 23h59 e prazo 06/01, 3 conciliações, ordem da DRE, lista do que fica sem dado e pergunta de 1 linha ao contador sobre a CGSN 196. Caminho exato do menu da Kavoo não confirmado."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-30T06:40:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 30/12)"
+  },
+  {
+   "quando": "2026-12-30T11:05-03:00",
+   "quem": "dados",
+   "o_que": "entregue 30/12 10h55 (prazo 31/12 08h). Linha do Léo pronta pro recado de 31/12 cedo."
   }
- ]
+ ],
+ "atualizada_em": "2026-12-30T11:05-03:00"
 }

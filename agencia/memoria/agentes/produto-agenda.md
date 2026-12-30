@@ -179,3 +179,8 @@
 - Entregues: D-20261228-mercado-3 (1.0.9 avisa licenciamento: sim nos 4 itens; selo a 30 dias, push local 30/7/no dia 7h30, sem CRLV; ressalva dos 14 dias; corrige a resposta de 24/11 que dizia "sem push") e D-20261228-dados-1 (mapa 5 builds; hora de liberação nas lojas: sem dado, Davi). Criada: D-20261228-produto-3 (dados, PostHog por build, 30/12 12h).
 - Aprendi: o id `mx...` de `versao_app` é `Date.now()` em base 36 (`vite.config.ts:16`): decodificar dá a hora do build em BRT (iOS `mxsexwod` 18/12 00h12, Android `mxsfcfnb` 18/12 00h24); o commit anterior dá a versão. Hora de loja continua só com o Davi. Resposta de código tem data: a de 24/11 valia pra 1.0.1 e estava velha.
 - Acompanhar: Turing em produto-3 (30/12 12h); dados-2 (pergunta ao Davi); conferir no aparelho o push de documento (não executei o app).
+
+## Rodada 30/12
+- Entregue: D-20261228-master-2 (linha da P-006 B como "sem veredito": leitura por loja do Turing ainda não existe no repo; privado 403). Sem demanda nova.
+- Acompanhar: Turing em D-20261228-produto-1 e -3; ao chegar, trocar a linha por número e mandar ao Davi (31/12 12h); Davi: 067, 068, P-006 B.
+- Regra pra mim: entregar "sem veredito" com a régua escrita é melhor que atrasar; mas pedir ao Turing a data da leitura antes do prazo.

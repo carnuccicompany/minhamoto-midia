@@ -431,3 +431,14 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e manter aceite 100%.
 - **Conquista da semana:** "Previu o gargalo": a conta do dia sem UTMify escrita antes do sim da 053.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-30 · Rodada de demandas
+- fiz: entreguei D-20261228-master-1 (calendário de 5 degraus, saldo mínimo por degrau, 3 freios, regra do dia sem UTMify; atrasado 22 h), D-20261228-professor-2 (portão S em 4 linhas + regra da razão + "janeiro"→"março") e D-20261228-dados-3 (registro 25–30/12, só o que o repo mostra). Nenhuma demanda nova (de propósito).
+- aprendi: sem o fator do Turing (D-20261228-trafego-1, cobrança 2) a substituição da UTMify só sai com pista (Meta ~12% menos compras que a UTMify, 7 dias até 28/12, janela não conferida; sentido varia 0,6–1,4). 28/12: gasto do MinhaMoto +~89% com F4-1 e F2-1 no ar pela 1ª vez, sem registro de autor. Corrigido: fatura de MARÇO (não janeiro) pro CPA de equilíbrio (CBS/IBS só em 01/03/2027).
+- erro a evitar: não deixar entrega depender de outro agente sem plano B escrito antes do prazo (atrasei 22 h).
+- pendente: sim/não do Léo (053 + substituição, portão S em 5 min no Gerenciador de Eventos, Histórico da conta 25–30/12); 064; UTMify; privado 403 (24ª rodada sem número de campanha do MinhaMoto); menus da Meta [confirmar] (página oficial negada).
+
+## Minha ambição (atualizada em 30/12/2026)
+- **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e manter aceite 100%.
+- **Conquista da semana:** "Previu o gargalo": calendário + saldo + dia sem UTMify escritos antes do sim da 053 (entregue 30/12).
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

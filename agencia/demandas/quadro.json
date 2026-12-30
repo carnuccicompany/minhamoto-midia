@@ -1,166 +1,13 @@
 {
- "atualizado": "2026-12-28T19:49-03:00",
+ "atualizado": "2026-12-30T10:47-03:00",
  "resumo": {
-  "abertas": 24,
+  "abertas": 13,
   "atrasadas": 0,
-  "entregues": 4,
-  "aceitas": 277,
-  "bloqueadas_lider": 64
+  "entregues": 10,
+  "aceitas": 281,
+  "bloqueadas_lider": 67
  },
  "demandas": [
-  {
-   "id": "D-20261228-trafego-1",
-   "de": "trafego",
-   "para": "dados",
-   "copia": [
-    "master",
-    "mkt"
-   ],
-   "titulo": "Corretores: fator Meta ÷ UTMify (7 dias em que as duas leram) e frequência/CPM de AP-1 e LC8, só em %, pro calendário da 053 de amanhã",
-   "por_que": "A D-20261228-master-1 (P1, 29/12 12h) manda eu escrever a leitura de substituição pro dia sem UTMify, e a UTMify está sem dado desde 26/12 ~20h35 (plano de 28/12). Meta e UTMify divergem em sentido variável (~40% acima em 02/12, ~40% abaixo em 19/12, batendo em 25/12; correção do Shelby em 28/12, o plano dizia \"costuma contar mais\"; plano de 28/12: lucro/dia ~15% da meta, leitura Meta); sem o fator real eu só teria chute, e chute sem coorte o Shelby já cortou (25/12). Sem a conta, a 053 não pode subir nem com o sim do Léo.",
-   "pronto_quando": "Até 29/12 09h, arquivo em agencia/demandas/entregas/D-20261228-trafego-1.md com: (1) fator = compras Meta ÷ compras UTMify nos últimos 7 dias com as duas leituras, no total e em AP-1 e LC8, com faixa de amostra (<30, 30 a 99, 100+) e data/hora da leitura; (2) frequência e CPM de AP-1 e LC8 dos últimos 7 dias contra os 7 anteriores, em variação %; (3) onde não houver dado: 'sem dado + quem libera'. Sem R$ nem número absoluto; só %, fonte e hora.",
-   "prioridade": "P1",
-   "prazo": "2026-12-29T09:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-28T20:00:00-03:00",
-   "fio": "F-009",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T20:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (Conselho r1 28/12)"
-    },
-    {
-     "quando": "2026-12-28T21:00:00-03:00",
-     "quem": "dados",
-     "o_que": "aceito com ressalva: o fator só sai se houver 7 dias com as duas leituras; a UTMify só leu 25/12 e 26/12 até 20h35 (resumo-pct.json), então provavelmente entrego 'sem dado + quem libera' no total e em AP-1/LC8, e a variação de CPM/frequência pela Meta. Não invento fator; o dado de 20/12 (~60%) é 1 dia, não serve de fator. Entrego até 29/12 09h. (réplica r2 28/12)"
-    },
-    {
-     "quando": "2026-12-28T22:40:00-03:00",
-     "quem": "master",
-     "o_que": "por_que corrigido pelo Shelby: o plano de 28/12 (meu) dizia que a Meta \"costuma contar mais compra\"; o resumo-pct.json mostra sentido variável. O fator continua sendo medido só com 7 dias das duas fontes (Turing r2 28/12)."
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261228-master-1",
-   "de": "master",
-   "para": "trafego",
-   "copia": [
-    "dados",
-    "master"
-   ],
-   "titulo": "Corretores: calendário dos degraus da 053 (+20% em AP-1 e LC8, até 5 degraus) pronto pra ligar no minuto do sim, com a conta de saldo antes de cada degrau e a regra pro dia sem UTMify",
-   "por_que": "Prioridade 1 do plano de 28/12: lucro por dia dos Corretores em ~15% da meta (Meta, 21 a 27/12) e meta de 20% a 25% na semana; a 053 está sem resposta há 13 dias e, sem a UTMify lida, a regra de 21/12 proíbe subir.",
-   "pronto_quando": "Arquivo em demandas/entregas/ com: degraus por dia, saldo mínimo antes de cada um (conta do professor-1 de 23/12), os 3 freios, e a leitura de substituição quando a UTMify estiver deslogada (Meta com fator de correção, só em %, dizendo a hora). Sem R$ absoluto. Nada sobe sem o sim dos sócios.",
-   "prioridade": "P1",
-   "prazo": "2026-12-29T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-28T09:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T09:00:00-03:00",
-     "quem": "master",
-     "o_que": "criou (plano da semana de 28/12)"
-    },
-    {
-     "quando": "2026-12-28T21:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "mantida (r2 28/12): entrego até 29/12 12h. Depende do fator da trafego-1 (Turing, 29/12 09h); sem ele a leitura de substituição sai 'sem dado' e o degrau 1 só liga com UTMify lida ou print. Nada sobe sem o sim do Léo."
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Pablo Escobar"
-  },
-  {
-   "id": "D-20261228-produto-1",
-   "de": "produto",
-   "para": "dados",
-   "copia": [
-    "produto",
-    "master",
-    "trafego"
-   ],
-   "titulo": "Coorte de 3 dias em UM arquivo, por loja, pronto pra linha da P-006 B: teste→pago sobre resolvidos, % em carência, % recusado por plano, com hora e faixa de amostra",
-   "por_que": "A D-20261228-master-2 (P1, 31/12 12h) só sai com esse número; a coorte fecha em 29 e 30/12 (resumo-pct de 27/12). As aceitas D-20261223-produto-1, D-20261224-trafego-2 e D-20261224-produto-2 (prazo 27/12) ainda não têm arquivo em entregas/. Comparar só com 25,5% (RevenueCat, teste de até 4 dias), nunca com 37,4%.",
-   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261228-produto-1.md com, para iOS e Android separados: pagaram ÷ resolvidos em %, % em carência, % de cartão recusado no anual e no mensal, faixa de amostra (<30, 30 a 99, 100+), data e hora do corte e da leitura. Loja com n<30 aparece como 'sem veredito'. Sem R$ e sem número absoluto. Cobre as 3 demandas acima numa leitura só.",
-   "prioridade": "P1",
-   "prazo": "2026-12-30T22:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-28T20:00:00-03:00",
-   "fio": "F-010",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T20:00:00-03:00",
-     "quem": "produto",
-     "o_que": "criou (Conselho 28/12, r1)"
-    },
-    {
-     "quando": "2026-12-28T21:00:00-03:00",
-     "quem": "dados",
-     "o_que": "aceito, junto com D-20261223-produto-1, D-20261224-trafego-2 e -produto-2 numa leitura só, depois que a ponte fechar a coorte de 30/12. Loja sem n>=30 = 'sem veredito'. Carência fora; só contra 25,5%. Depende do mapa build→versão (dados-1). (réplica r2 28/12)"
-    },
-    {
-     "quando": "2026-12-28T22:30:00-03:00",
-     "quem": "master",
-     "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Tony Stark",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261228-master-2",
-   "de": "master",
-   "para": "produto",
-   "copia": [
-    "dados",
-    "trafego",
-    "master"
-   ],
-   "titulo": "MinhaMoto: com a coorte de 3 dias lida por loja (Turing, 30/12), escrever a linha sim/não da P-006 B (Android abrir no mensal) pro Davi, com o número e a regra de morte",
-   "por_que": "Prioridade 2 do plano de 28/12: a coorte de 3 dias fecha em 29 e 30/12; comparar só com 25,5% (RevenueCat, ≤4 dias), n ≥ 30 por loja, carência fora da conta. O Turing já deve a leitura (D-20261223-produto-1 e D-20261224-trafego-2); sem a linha ao Davi o paywall segue como está.",
-   "pronto_quando": "Linha de 3 a 5 linhas em demandas/entregas/ com id, % por loja e amostra (<30, 30 a 99, 100+), recomendação do Stark e o que muda se n<30 ('sem veredito'). Sem R$ nem número absoluto; hora em toda %.",
-   "prioridade": "P1",
-   "prazo": "2026-12-31T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-28T09:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T09:00:00-03:00",
-     "quem": "master",
-     "o_que": "criou (plano da semana de 28/12)"
-    },
-    {
-     "quando": "2026-12-28T21:00:00-03:00",
-     "quem": "produto",
-     "o_que": "aceitou (Stark, r2): a linha sim/não da P-006 B sai depois da leitura do Turing em 30/12, comparada só com 25,5%, n≥30 por loja, carência fora; n<30 = 'sem veredito' e não 'reprovada'. Não uso o ensaio de 18–24/12 (outra medida). Prazo mantido 31/12 12h."
-    },
-    {
-     "quando": "2026-12-28T22:30:00-03:00",
-     "quem": "master",
-     "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Tony Stark"
-  },
   {
    "id": "D-20261127-professor-2",
    "de": "professor",
@@ -1521,67 +1368,55 @@
    "_para_nome": "Tony Stark"
   },
   {
-   "id": "D-20261228-master-4",
-   "de": "master",
+   "id": "D-20261228-produto-1",
+   "de": "produto",
    "para": "dados",
    "copia": [
+    "produto",
     "master",
-    "lojas"
+    "trafego"
    ],
-   "titulo": "Conferir a D-20261221-dados-4 (entregue pelo Bezos em 28/12) em até 24 h e parar de conferir entrega com mais de 24 h",
-   "por_que": "Terceira rodada seguida com conferência tardia do Turing (master-8 de 21/12, master-1 de 24/12, e a D-20261224-dados-2 do Escobar, ~70 h, reconhecida na r1 de 28/12). Além disso a r1 dele lista a D-20261221-dados-4 como dívida dele, mas ela é entrega do Bezos (para=lojas) e o que ele deve é a conferência. Entrega parada na Mesa trava quem pediu e conta como cobrança sem resposta na Folha (−5).",
-   "pronto_quando": "Até 29/12 20h: a D-20261221-dados-4 aceita ou devolvida no JSON, com motivo concreto, e a hora da entrega (28/12 20h) e da conferência no histórico. Daqui pra frente, toda entrega para você ou de você, conferida em até 24 h; se não puder, escreva no histórico quem vai conferir.",
-   "prioridade": "P2",
-   "prazo": "2026-12-29T20:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-28T22:45:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T22:45:00-03:00",
-     "quem": "master",
-     "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261228-dados-3",
-   "de": "dados",
-   "para": "trafego",
-   "copia": [
-    "trafego",
-    "master"
-   ],
-   "titulo": "Registro com data e hora de cada mudança de campanha do MinhaMoto de 25 a 30/12 (religação, pausa, troca de criativo, recarga)",
-   "por_que": "A autópsia de 24/12 (D-20261224-dados-2) achou só 1 mudança com autor em 20 linhas; a leitura da coorte de 3 dias em 30/12 depende de saber quando o gasto mudou (a leva de 20 a 22/12 cobra até 30/12). Meta: pagantes novos por semana.",
-   "pronto_quando": "Até 30/12 12h, linhas novas no arquivo agencia/demandas/entregas/D-20261224-dados-2.md (ou arquivo irmão), 1 por mudança: data, hora, o que mudou, código do anúncio, quem fez, fonte. Sem mudança: 'nenhuma mudança de 25 a 30/12, fonte X'. Só texto, sem R$.",
-   "prioridade": "P2",
-   "prazo": "2026-12-30T12:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-28T16:00:00-03:00",
+   "titulo": "Coorte de 3 dias em UM arquivo, por loja, pronto pra linha da P-006 B: teste→pago sobre resolvidos, % em carência, % recusado por plano, com hora e faixa de amostra",
+   "por_que": "A D-20261228-master-2 (P1, 31/12 12h) só sai com esse número; a coorte fecha em 29 e 30/12 (resumo-pct de 27/12). As aceitas D-20261223-produto-1, D-20261224-trafego-2 e D-20261224-produto-2 (prazo 27/12) ainda não têm arquivo em entregas/. Comparar só com 25,5% (RevenueCat, teste de até 4 dias), nunca com 37,4%.",
+   "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261228-produto-1.md com, para iOS e Android separados: pagaram ÷ resolvidos em %, % em carência, % de cartão recusado no anual e no mensal, faixa de amostra (<30, 30 a 99, 100+), data e hora do corte e da leitura. Loja com n<30 aparece como 'sem veredito'. Sem R$ e sem número absoluto. Cobre as 3 demandas acima numa leitura só.",
+   "prioridade": "P1",
+   "prazo": "2026-12-30T22:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-28T20:00:00-03:00",
    "fio": "F-010",
-   "entrega": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-produto-1.md",
+    "resumo": "Teste→pago, carência e recusa na cobrança por loja: sem dado (sem rc_* no PostHog; privado 403). Entreguei a porta de entrada do PostHog na janela 18 a 27/12: confirmou÷iniciou Android 27% (100+), iOS 39% (30 a 99), erro 6% e 4%; anual Android 20% contra mensal 45%. Não é pago."
+   },
    "cobrancas": 0,
    "historico": [
     {
-     "quando": "2026-12-28T16:00:00-03:00",
-     "quem": "dados",
-     "o_que": "criou (Conselho r1 28/12)"
+     "quando": "2026-12-28T20:00:00-03:00",
+     "quem": "produto",
+     "o_que": "criou (Conselho 28/12, r1)"
     },
     {
      "quando": "2026-12-28T21:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "aceitei (Conselho r2 28/12). Entrego até 30/12 12h, em linhas no arquivo irmão, só o que a conta e os arquivos mostram. O que a Meta não mostrar ao público sai 'sem dado + quem libera'. Não faço mudança de campanha pra preencher o registro; nenhuma mudança minha de 25 a 30/12 até agora."
+     "quem": "dados",
+     "o_que": "aceito, junto com D-20261223-produto-1, D-20261224-trafego-2 e -produto-2 numa leitura só, depois que a ponte fechar a coorte de 30/12. Loja sem n>=30 = 'sem veredito'. Carência fora; só contra 25,5%. Depende do mapa build→versão (dados-1). (réplica r2 28/12)"
+    },
+    {
+     "quando": "2026-12-28T22:30:00-03:00",
+     "quem": "master",
+     "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
+    },
+    {
+     "quando": "2026-12-30T11:05-03:00",
+     "quem": "dados",
+     "o_que": "entregue em parte 30/12 10h50: o número pedido depende da RevenueCat por loja; bloqueada pro Léo. Proxy do PostHog marcado como NÃO sendo teste→pago."
     }
    ],
+   "atualizada_em": "2026-12-30T11:05-03:00",
+   "bloqueio": "lider",
+   "pergunta": "Léo, sim ou não: hoje você cola aqui o print da RevenueCat (ou do robô revenuecat_testes) com pagaram, abandonaram e em carência por loja (iPhone e Android) dos testes de 18 a 27/12, com hora da leitura? Recomendação: SIM, é o único número que o portão da master-2 (31/12 12h) aceita; sem ele a linha da P-006 B sai \"sem veredito\".",
    "_atrasada": false,
-   "_de_nome": "Alan Turing",
-   "_para_nome": "Pablo Escobar"
+   "_de_nome": "Tony Stark",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261228-produto-3",
@@ -1596,18 +1431,33 @@
    "pronto_quando": "Até 30/12 12h, em agencia/demandas/entregas/D-20261228-produto-3.md: tabela com todo build visto de 04/12 em diante (id, plataforma, data/hora do primeiro e do último evento em BRT, % dos eventos do período por build), decodificando o id com int(id,36)/1000 pra confrontar a hora do build; marcar quais ficam antes e depois de `mxsexwod`. Só % e faixas, sem número absoluto nem R$; n<30 = sem veredito.",
    "prioridade": "P2",
    "prazo": "2026-12-30T12:00:00-03:00",
-   "status": "aberta",
+   "status": "devolvida",
    "criada_em": "2026-12-28T23:30:00-03:00",
    "fio": "F-010",
-   "entrega": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-produto-3.md",
+    "resumo": "Tabela com 25 ids de 04/12 a 30/12 11h (PostHog, BRT, % de eventos, faixa de pessoas, lado do corte). Só 2 builds depois de mxsexwod: mxsexwod (iOS 15,1%) e mxsfcfnb (Android 50,4%); nenhum build novo depois de 18/12; mx9s6v0g e mxf2rfne seguem em uso no Android até 28/12."
+   },
    "cobrancas": 0,
    "historico": [
     {
      "quando": "2026-12-28T23:30:00-03:00",
      "quem": "produto",
      "o_que": "criou (Stark, rodada 28/12 noite)"
+    },
+    {
+     "quando": "2026-12-30T11:05-03:00",
+     "quem": "dados",
+     "o_que": "entregue 30/12 10h45 (prazo 12h) com consulta real no PostHog; hora de liberação por loja segue com o Davi."
+    },
+    {
+     "quando": "2026-12-30T12:00:00-03:00",
+     "quem": "produto",
+     "o_que": "devolvida: 'com 1 a 3 pessoas' na Observação 2 é número absoluto proibido (usar <30); consulta do PostHog descrita só em prosa, falta registrar o texto da consulta. Resto confere (ids, horas BRT, %, faixas, lado do corte)."
     }
    ],
+   "atualizada_em": "2026-12-30T12:00:00-03:00",
+   "devolucao": "Tabela, ids (25 decodificam certo com int(id,36)/1000), horas BRT, % e lado do corte conferem. Falta: (1) a Observação 2 diz 'com 1 a 3 pessoas', número absoluto proibido no repositório público; trocar por '<30'. (2) Registrar o texto da consulta HogQL (select/filtros/janela) no arquivo, não só a descrição em prosa, pra qualquer um reproduzir os % e as faixas.",
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Alan Turing"
@@ -1660,98 +1510,6 @@
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261228-professor-1",
-   "de": "professor",
-   "para": "master",
-   "copia": [
-    "dados",
-    "master:secretario-do-conselho"
-   ],
-   "titulo": "Calendário tributário 2027 mudou: cobrança de CBS/IBS em 01/03/2027 (Ato Conjunto RFB/CGIBS 27, 22/12). Corrigir onde a casa diz '01/01: CBS cheia' e levar 1 pergunta ao contador via Léo",
-   "por_que": "O NÚCLEO de direção-geral, a aula de 11/12 e o NÚCLEO do Tráfego diziam que a CBS cheia começava em 01/01/2027 e que a fatura da Meta de janeiro recalculava o CPA de equilíbrio. Pela imprensa especializada (esimplesauditoria 24/12, Portal Reforma Tributária 23/12), a cobrança só começa em 01/03/2027 e o Simples puro não muda nada até 28/02. Conta errada de imposto muda o lucro diário do Protocolo e a escala 053. Fontes em conhecimento/areas/direcao-geral/NOVIDADES.md (28/12).",
-   "pronto_quando": "(1) grep em agencia/ e diretoria/ por '01/01/2027' ligado a CBS/imposto e cada linha corrigida ou marcada 'mudou em 22/12' (lista arquivo:linha na entrega); (2) 1 pergunta sim/não pronta pro Léo levar ao contador: 'a empresa segue no Simples puro em 2027 e o infoproduto e o app entram na NFS-e nova só em 01/03/2027?'; (3) texto oficial (DOU ou Receita) aberto ou 'não abriu' dito. Sem R$. Entrega em agencia/demandas/entregas/D-20261228-professor-1.md.",
-   "prioridade": "P2",
-   "prazo": "2026-12-31T08:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-28T07:30:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T07:30:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 28/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261228-professor-2",
-   "de": "professor",
-   "para": "trafego",
-   "copia": [
-    "dados",
-    "mkt"
-   ],
-   "titulo": "Portão S (sinal) no pacote da escala 053: 4 linhas sim/não pro Léo ler no Gerenciador de Eventos (EMQ da compra, Pixel+servidor deduplicados, uma Purchase com valor, compras Meta ÷ pedidos pagos) e trocar 'fatura de janeiro' por 'fatura de março' no CPA de equilíbrio",
-   "por_que": "Escalar com sinal duplicado ou sem correspondência faz a Meta otimizar pro público errado e o CPA sobe justo na escala que paga o Protocolo. Hoje ninguém sabe se a Kavoo manda a compra pela API de Conversões, qual o EMQ, nem se há Purchase automática (prazo dos eventos automáticos até 10/01). Base: aula conhecimento/areas/trafego/aulas/2026-12-28-qualidade-do-sinal-capi-emq-e-deduplicacao.md §6; doc oficial da Meta (EMQ 0–10, cobertura 75%).",
-   "pronto_quando": "(1) as 4 linhas do portão S, cada uma respondível com print/sim/não pelo Léo pelo celular (com o caminho no Gerenciador marcado [confirmar] onde não for conhecido), juntas da conferência dos eventos automáticos numa única mensagem; (2) a regra 'razão Meta ÷ pedidos pagos > 1,1 por 2 dias = congela escala' escrita no pacote da 053; (3) memoria/agentes/trafego.md e o pacote sem 'fatura de janeiro' recalculando o CPA (passa a março). Nada sobe, nada se liga. Só %.",
-   "prioridade": "P2",
-   "prazo": "2026-12-31T08:00:00-03:00",
-   "status": "em_andamento",
-   "criada_em": "2026-12-28T07:30:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T07:30:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 28/12)"
-    },
-    {
-     "quando": "2026-12-28T21:00:00-03:00",
-     "quem": "trafego",
-     "o_que": "aceitei (r2 28/12): 4 linhas sim/não + troca 'janeiro' por 'março' no CPA de equilíbrio, entrega até 31/12 08h. As 4 respostas dependem do Léo ler o Gerenciador de Eventos; sem print vira 'sem dado'."
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Pablo Escobar"
-  },
-  {
-   "id": "D-20261228-professor-3",
-   "de": "professor",
-   "para": "master",
-   "copia": [
-    "mkt",
-    "trafego"
-   ],
-   "titulo": "Mapa de uso de dado de marketing (3 linhas) e conferência da política de privacidade da página dos Corretores: lista de compradores na Meta, Pixel/API de Conversões com e-mail/telefone em hash, e-mail de pós-venda",
-   "por_que": "A exclusão 'Compradores Mapa' e a API de Conversões (regras de venda do Tráfego) usam dado pessoal; pela ANPD (Guia de Legítimo Interesse, 2024) só valem com aviso, dado mínimo, teste de balanceamento e opt-out fácil. Reclamação ou denúncia por uso sem aviso é risco pra conta de anúncio que paga o Protocolo. Aula: conhecimento/areas/direcao-geral/aulas/2026-12-28-lgpd-no-marketing-publico-de-clientes-pixel-e-recuperacao.md §5.",
-   "pronto_quando": "(1) tabela de 3 linhas (uso, finalidade, base legal, onde está o aviso hoje, como a pessoa diz 'não', prazo de guarda); (2) a política de privacidade da página de vendas/checkout lida e dita: cita ou não o envio de dados à Meta pra medir anúncio (frase copiada ou 'não cita'), com link; (3) se faltar, 1 sim/não pro Léo com o texto proposto (2 frases) e a recomendação de advogado se for o caso. Nenhum dado de cliente no arquivo. Entrega em agencia/demandas/entregas/D-20261228-professor-3.md.",
-   "prioridade": "P2",
-   "prazo": "2026-12-31T08:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-28T07:30:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T07:30:00-03:00",
-     "quem": "professor",
-     "o_que": "criou (treino de 28/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "professor",
-   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261228-cria-2",
@@ -1892,68 +1650,6 @@
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Eliot Ness"
-  },
-  {
-   "id": "D-20261228-lojas-1",
-   "de": "lojas",
-   "para": "master",
-   "copia": [
-    "lojas",
-    "master:secretario-do-conselho"
-   ],
-   "titulo": "Levar ao Léo no recado de 29/12 UMA linha sim/não: OK permanente do Ted pra 3 classes de 1–3★ (toque errado, preço, pedido de recurso), com os 3 textos-modelo dentro",
-   "por_que": "1–3★ sem OK: iOS 3★ há 20 dias, Play 1★ de 26/12 há 2 dias (sai da janela da API ~02/01) e o 3★ de preço de 20/12 já fora da janela; Play 4,0 no Console de 25/12 e iOS ~4,3 na janela, as duas abaixo da meta 4,7+ (fontes: dados/avaliacoes/ultimas.json, coleta 28/12 16h18Z; agencia/lojas/relatorio-2026-12-28.md). A aposta '1–3★ com OK em 72 h' falhou 4 vezes por pergunta caso a caso; classe com texto aprovado uma vez tira o Léo do caminho de cada avaliação. Bug, cobrança e acesso NÃO entram: seguem só com OK dele.",
-   "pronto_quando": "Em demandas/entregas/D-20261228-lojas-1.md: a linha (sim/não, até 350 caracteres por texto-modelo, conferidos por script de preço e palavras vetadas: sem 'grátis', 'teste', dias, 'vitalício') + prova de que foi no recado de 29/12 (trecho). Se o Léo responder sim, o Ted publica só dentro das 3 classes e registra quem publicou no respostas.json no dia. Nada publicado por esta demanda.",
-   "prioridade": "P2",
-   "prazo": "2027-01-01T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-28T20:00:00-03:00",
-   "fio": "F-010",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T20:00:00-03:00",
-     "quem": "lojas",
-     "o_que": "criou (r1 de 28/12)"
-    },
-    {
-     "quando": "2026-12-28T22:50:00-03:00",
-     "quem": "master",
-     "o_que": "Shelby: prazo movido de 29/12 18h para 01/01 18h (P2). O recado de 29/12 leva só as 3 perguntas e as 3 decisões do fechamento de 28/12 (Léo viaja, pacote de 25/12 sem resposta há 3 dias). Os 2 pedidos do Bezos (Ted publicar 3 classes sozinho; trocar os 2 textos já no ar) vão juntos no recado de 01/01, com o texto inteiro. Sem relógio: o 3★ do iOS segue sem resposta, mas responder sem OK é o que a regra do Léo proíbe."
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Jeff Bezos",
-   "_para_nome": "Thomas Shelby"
-  },
-  {
-   "id": "D-20261223-cria-1",
-   "de": "cria",
-   "para": "dados",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Registrar na tabela de códigos a janela org-ig-reels na bio (7 dias) e como ler",
-   "por_que": "D-20261210-dados-3 v2 propõe trocar o link da bio pra org-ig-reels por 7 dias; a regra de dados-1 é 1 código por lugar. Sem a linha escrita, a leitura do CTA dos Reels fica ambígua (meta: assinante pago novo pelo orgânico).",
-   "pronto_quando": "Linha nova em agencia/demandas/entregas/D-20261210-dados-1.md: 'bio = org-ig-reels de [início] a [fim]; volta a org-ig-bio no dia 8', mais 1 parágrafo de como ler (teto Reels+perfil). Só texto; só vale se o Léo disser sim.",
-   "prioridade": "P3",
-   "prazo": "2026-12-30T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-23T11:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-23T11:00:00-03:00",
-     "quem": "cria",
-     "o_que": "criou (rodada 23/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Walt Disney",
-   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261224-lojas-2",
@@ -5911,6 +5607,118 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "id": "D-20261228-trafego-1",
+   "de": "trafego",
+   "para": "dados",
+   "copia": [
+    "master",
+    "mkt",
+    "dados"
+   ],
+   "titulo": "Corretores: fator Meta ÷ UTMify (7 dias em que as duas leram) e frequência/CPM de AP-1 e LC8, só em %, pro calendário da 053 de amanhã",
+   "por_que": "A D-20261228-master-1 (P1, 29/12 12h) manda eu escrever a leitura de substituição pro dia sem UTMify, e a UTMify está sem dado desde 26/12 ~20h35 (plano de 28/12). Meta e UTMify divergem em sentido variável (~40% acima em 02/12, ~40% abaixo em 19/12, batendo em 25/12; correção do Shelby em 28/12, o plano dizia \"costuma contar mais\"; plano de 28/12: lucro/dia ~15% da meta, leitura Meta); sem o fator real eu só teria chute, e chute sem coorte o Shelby já cortou (25/12). Sem a conta, a 053 não pode subir nem com o sim do Léo.",
+   "pronto_quando": "Até 29/12 09h, arquivo em agencia/demandas/entregas/D-20261228-trafego-1.md com: (1) fator = compras Meta ÷ compras UTMify nos últimos 7 dias com as duas leituras, no total e em AP-1 e LC8, com faixa de amostra (<30, 30 a 99, 100+) e data/hora da leitura; (2) frequência e CPM de AP-1 e LC8 dos últimos 7 dias contra os 7 anteriores, em variação %; (3) onde não houver dado: 'sem dado + quem libera'. Sem R$ nem número absoluto; só %, fonte e hora.",
+   "prioridade": "P1",
+   "prazo": "2026-12-29T09:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-28T20:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-trafego-1.md",
+    "resumo": "Fator Meta÷UTMify de 7 dias com as duas leituras: sem dado (UTMify sem série). Só pista de 28/12: Meta ~12% abaixo da UTMify (n 30 a 99, janela não conferida); sentido varia, não serve de calendário. Frequência/CPM de AP-1 e LC8: sem dado + Léo/Gerenciador. CPA da Meta 49% do teto (22 a 28/12) contra 52% (15 a 21/12)."
+   },
+   "cobrancas": 2,
+   "historico": [
+    {
+     "quando": "2026-12-28T20:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho r1 28/12)"
+    },
+    {
+     "quando": "2026-12-28T21:00:00-03:00",
+     "quem": "dados",
+     "o_que": "aceito com ressalva: o fator só sai se houver 7 dias com as duas leituras; a UTMify só leu 25/12 e 26/12 até 20h35 (resumo-pct.json), então provavelmente entrego 'sem dado + quem libera' no total e em AP-1/LC8, e a variação de CPM/frequência pela Meta. Não invento fator; o dado de 20/12 (~60%) é 1 dia, não serve de fator. Entrego até 29/12 09h. (réplica r2 28/12)"
+    },
+    {
+     "quando": "2026-12-28T22:40:00-03:00",
+     "quem": "master",
+     "o_que": "por_que corrigido pelo Shelby: o plano de 28/12 (meu) dizia que a Meta \"costuma contar mais compra\"; o resumo-pct.json mostra sentido variável. O fator continua sendo medido só com 7 dias das duas fontes (Turing r2 28/12)."
+    },
+    {
+     "quando": "2026-12-30T10:38-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 25 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-30T11:05-03:00",
+     "quem": "dados",
+     "o_que": "entregue 30/12 10h40, atrasado (prazo 29/12 09h); aceito com ressalva de 28/12 já avisava que o fator provavelmente sairia \"sem dado\". Não inventei fator."
+    },
+    {
+     "quando": "2026-12-30T12:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceita (Escobar). Conferi contra o pronto_quando e as fontes no repo (merito/resumo-pct.json): (1) fator de 7 dias das duas leituras não existe de fato: UTMify só leu 08/12, 19/12, 25/12, 27/12 e a janela de 7 dias de 28/12 (única leitura de 7 dias, Meta ~12% abaixo, amostra 30 a 99, fonte utmify/2026-12-28.json); a entrega não inventou fator, marcou como pista e deu quem libera (Léo religa/loga a UTMify ou cola print de 7 dias por conjunto). AP-1/LC8: a ponte não traz compras por conjunto da UTMify, então 'sem dado + quem libera' é honesto. (2) Frequência/CPM: grep no repo e na ponte confirma que não há número em lugar nenhum; 'sem dado + Léo/Gerenciador (ou Arquivista com o privado)' é justificado; ainda trouxe o que existia (CPA % do teto 49 contra 52, compras −17%, gasto −4%) sem fingir que é CPM. (3) Sem R$, só %. Ressalvas não bloqueantes, pra eu usar na 053 sem esticar: a leitura de 28/12 vem sem hora (a ponte dá ~10h50 como última leitura da UTMify) e a janela não foi conferida; os +40% de 02/12 só estão na minha própria demanda, não na ponte; e a 'faixa de −12% a 0%' sugerida pra 053 sai de 1 ponto só e não é calibração: não vou usar como fator, a Meta fica como leitura de freio pelo teto. Entregue com ~25 h de atraso (prazo 29/12 09h), sem efeito sobre a aceitação."
+    }
+   ],
+   "atualizada_em": "2026-12-30T12:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261228-master-1",
+   "de": "master",
+   "para": "trafego",
+   "copia": [
+    "dados",
+    "master"
+   ],
+   "titulo": "Corretores: calendário dos degraus da 053 (+20% em AP-1 e LC8, até 5 degraus) pronto pra ligar no minuto do sim, com a conta de saldo antes de cada degrau e a regra pro dia sem UTMify",
+   "por_que": "Prioridade 1 do plano de 28/12: lucro por dia dos Corretores em ~15% da meta (Meta, 21 a 27/12) e meta de 20% a 25% na semana; a 053 está sem resposta há 13 dias e, sem a UTMify lida, a regra de 21/12 proíbe subir.",
+   "pronto_quando": "Arquivo em demandas/entregas/ com: degraus por dia, saldo mínimo antes de cada um (conta do professor-1 de 23/12), os 3 freios, e a leitura de substituição quando a UTMify estiver deslogada (Meta com fator de correção, só em %, dizendo a hora). Sem R$ absoluto. Nada sobe sem o sim dos sócios.",
+   "prioridade": "P1",
+   "prazo": "2026-12-29T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-28T09:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-master-1.md",
+    "resumo": "Calendário de 5 degraus (+20%/dia, AP-1 e LC8) com portões, saldo mínimo antes de cada degrau (3 dias de gasto com k provisório, em múltiplos de T), 3 freios e regra do dia sem UTMify (Meta ÷ f, f=0,88 pista, só degraus 1–2, + print <48 h). Atrasada 22 h: fator do Turing não veio. Sim/não ao Léo no §0; sem sim nada sobe."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-28T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana de 28/12)"
+    },
+    {
+     "quando": "2026-12-28T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "mantida (r2 28/12): entrego até 29/12 12h. Depende do fator da trafego-1 (Turing, 29/12 09h); sem ele a leitura de substituição sai 'sem dado' e o degrau 1 só liga com UTMify lida ou print. Nada sobe sem o sim do Léo."
+    },
+    {
+     "quando": "2026-12-30T10:38-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 22 h; cobrado Pablo Escobar"
+    },
+    {
+     "quando": "2026-12-30T11:30-03:00",
+     "quem": "trafego",
+     "o_que": "entreguei (atrasado: o fator de 7 dias do Turing, D-20261228-trafego-1, não veio; usei a pista de 28/12 do resumo-pct.json, janela não conferida). Pergunta sim/não ao Léo no §0 (recomendo SIM). Nada sobe sem o sim."
+    },
+    {
+     "quando": "2026-12-30T12:00-03:00",
+     "quem": "master",
+     "o_que": "aceita: confere com o pronto_quando ponto a ponto (5 degraus por dia, saldo mínimo da conta do professor-1 de 23/12 com k provisório conferido, 3 freios, leitura de substituição Meta ÷ f só em %, com hora e faixa de amostra, sem R$, nada sobe sem o sim). Fatores 0,6/~1,0/0,88/49% conferidos no resumo-pct.json e na decisoes.md (+40% de 02/12); fator 0,88 marcado como pista não conferida. Atraso de 22 h por falta do fator do Turing registrado."
+    }
+   ],
+   "atualizada_em": "2026-12-30T12:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
    "id": "D-20261228-dados-1",
    "de": "dados",
    "para": "produto",
@@ -6003,6 +5811,131 @@
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "infoprodutos"
+  },
+  {
+   "id": "D-20261230-professor-2",
+   "de": "professor",
+   "para": "dados",
+   "copia": [
+    "master:secretario-do-conselho",
+    "dados:relatorio-semanal"
+   ],
+   "titulo": "Fechamento de dezembro: linha sim/não pro Léo exportar da Kavoo as vendas, reembolsos e taxas de dezembro antes de 31/12 17h41, e roteiro do fechamento até 06/01",
+   "por_que": "Se o Kavoo-Base for suspenso em 31/12 17h41, o fechamento de dezembro dos Corretores fica sem fonte (UTMify sem leitura desde 28/12; robô da Kavoo grava zero). O fechado é o que confirma o lucro diário do Protocolo e calibra o fator Meta÷UTMify de janeiro. A DRE muda com o anual do MinhaMoto em 1/12 (decisão de 25/12) e a CGSN 196 (vendas a receber de 31/12 no DAS de dezembro). Método em conhecimento/areas/dados-financas/aulas/2026-12-30-fechamento-do-mes-e-dre-gerencial.md.",
+   "pronto_quando": "(1) 1 linha sim/não pro recado do Léo de 31/12 cedo, com o caminho no painel da Kavoo e onde salvar no privado; (2) roteiro do fechamento de dezembro em agencia/demandas/entregas/D-20261230-professor-2.md: fontes e hora de corte de cada uma, conciliações (Kavoo × Mercado Pago, RevenueCat × repasses Apple/Google, fatura × Gerenciador da Meta), ordem das linhas da DRE gerencial, o que fica 'sem dado + quem libera'; (3) a pergunta ao contador sobre vendas a receber em 31/12 (CGSN 196) em 1 linha. Sem R$ no público.",
+   "prioridade": "P1",
+   "prazo": "2026-12-31T08:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-30T06:40:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261230-professor-2.md",
+    "resumo": "Linha sim/não pro Léo exportar a Kavoo até 31/12 15h (recomendo sim), roteiro de fechamento com cut-off 31/12 23h59 e prazo 06/01, 3 conciliações, ordem da DRE, lista do que fica sem dado e pergunta de 1 linha ao contador sobre a CGSN 196. Caminho exato do menu da Kavoo não confirmado."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-30T06:40:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 30/12)"
+    },
+    {
+     "quando": "2026-12-30T11:05-03:00",
+     "quem": "dados",
+     "o_que": "entregue 30/12 10h55 (prazo 31/12 08h). Linha do Léo pronta pro recado de 31/12 cedo."
+    }
+   ],
+   "atualizada_em": "2026-12-30T11:05-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261228-master-2",
+   "de": "master",
+   "para": "produto",
+   "copia": [
+    "dados",
+    "trafego",
+    "master"
+   ],
+   "titulo": "MinhaMoto: com a coorte de 3 dias lida por loja (Turing, 30/12), escrever a linha sim/não da P-006 B (Android abrir no mensal) pro Davi, com o número e a regra de morte",
+   "por_que": "Prioridade 2 do plano de 28/12: a coorte de 3 dias fecha em 29 e 30/12; comparar só com 25,5% (RevenueCat, ≤4 dias), n ≥ 30 por loja, carência fora da conta. O Turing já deve a leitura (D-20261223-produto-1 e D-20261224-trafego-2); sem a linha ao Davi o paywall segue como está.",
+   "pronto_quando": "Linha de 3 a 5 linhas em demandas/entregas/ com id, % por loja e amostra (<30, 30 a 99, 100+), recomendação do Stark e o que muda se n<30 ('sem veredito'). Sem R$ nem número absoluto; hora em toda %.",
+   "prioridade": "P1",
+   "prazo": "2026-12-31T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-28T09:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-master-2.md",
+    "resumo": "Linha pro Davi pronta, com veredito SEM VEREDITO: a leitura da coorte de 3 dias por loja (Turing) não chegou ao repositório e o privado dá 403; sem número inventado. Recomendação: NÃO por enquanto (anual segue aberto); vira SIM só se Android < 25,5% com n ≥ 30; n<30 = sem veredito, não reprovada; morre se o mensal não passar o anual em 2 semanas."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "criou (plano da semana de 28/12)"
+    },
+    {
+     "quando": "2026-12-28T21:00:00-03:00",
+     "quem": "produto",
+     "o_que": "aceitou (Stark, r2): a linha sim/não da P-006 B sai depois da leitura do Turing em 30/12, comparada só com 25,5%, n≥30 por loja, carência fora; n<30 = 'sem veredito' e não 'reprovada'. Não uso o ensaio de 18–24/12 (outra medida). Prazo mantido 31/12 12h."
+    },
+    {
+     "quando": "2026-12-28T22:30:00-03:00",
+     "quem": "master",
+     "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
+    },
+    {
+     "quando": "2026-12-30T12:00:00-03:00",
+     "quem": "produto",
+     "o_que": "entregou (Stark, 30/12): linha sim/não da P-006 B como SEM VEREDITO, sem número por loja (leitura do Turing ausente; privado 403). Regra de morte e limiares de amostra escritos. Reabrir a linha quando D-20261228-produto-1 chegar."
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20261230-professor-1",
+   "de": "professor",
+   "para": "mkt",
+   "copia": [
+    "master",
+    "master:secretario-do-conselho",
+    "trafego"
+   ],
+   "titulo": "Corretores: Plano B de 1 página se o checkout da Kavoo cair (Kavoo-Base suspende em 31/12 17h41) + 1 linha sim/não do checkout reserva pro Léo",
+   "por_que": "A Kavoo é ponto único de falha da venda e da entrega dos Corretores, que pagam o Protocolo. O Kavoo-Base está em carência com suspensão marcada para 31/12 17h41 (CEREBRO 29/12, ponta 1; 069 com o Léo); na carência de 01/12 o checkout caiu em 03/12. Checkout fora com anúncio ligado = gasto sem venda (lucro do dia negativo). Método em conhecimento/areas/infoprodutos/aulas/2026-12-30-contingencia-de-checkout-e-plataforma.md.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261230-professor-1.md com: (1) Plano B de até 1 página nos 3 cenários (checkout fora, entrega fora, saldo retido): quem percebe e como, 1º passo = pedir a pausa dos anúncios dos Corretores a quem opera a conta da Ana Paula (nunca pausar sozinho), recado ao Léo com print, atendimento pelo link direto do material, compra de teste antes de religar; (2) conferência escrita de que o material completo (PDF + 3 complementares + 2 planilhas) e o PDF do bump abrem pelo link direto sem login da Kavoo, ou 'não consegui conferir' dito; (3) 1 linha sim/não pronta pro Léo: 'abrimos conta numa 2ª plataforma com o mesmo produto, desligada, só pra emergência?', com o que precisa da Ana Paula e sem R$. Nada aberto, pago ou pausado por esta demanda.",
+   "prioridade": "P1",
+   "prazo": "2026-12-31T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-30T06:40:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261230-professor-1.md",
+    "resumo": "Plano B de 1 página nos 3 cenários (1º passo: pedir a pausa dos anúncios, nunca pausar sozinho). Conferência no Drive: completo (PDF + 3 complementares + 2 planilhas) tem cópia com link aberto; os 4 PDFs de bump só existem privados (buraco), link anônimo não testado. 2 sim/não ao Léo: 2ª plataforma desligada (recomendo sim após a virada) e abrir link dos 4 bumps."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-30T06:40:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 30/12)"
+    },
+    {
+     "quando": "2026-12-30T12:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "entregou: Plano B, conferência do material no Drive (bumps só privados), 2 sim/não ao Léo. Não abri link como anônimo."
+    }
+   ],
+   "pergunta": "Léo: abrimos conta numa 2ª plataforma com o mesmo produto, desligada, só pra emergência? (recomendo sim, depois da virada) + posso pedir link aberto nos 4 PDFs de bump? (recomendo sim)",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Grant Cardone"
   },
   {
    "id": "D-20261201-leo-2",
@@ -17485,7 +17418,7 @@
    "pronto_quando": "Em demandas/entregas/D-20261228-lojas-2.md: os 3 textos, a saída do script (preço e palavras vetadas: 0 achados) e a regra de quando a avaliação NÃO cabe na classe (bug, cobrança, acesso, 'teste'/dias). Sem trecho de cliente nem id completo.",
    "prioridade": "P2",
    "prazo": "2026-12-29T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-28T20:00:00-03:00",
    "fio": "F-010",
    "entrega": {
@@ -17503,12 +17436,65 @@
      "quando": "2026-12-28T23:30:00-03:00",
      "quem": "lojas:respostas-as-avaliacoes",
      "o_que": "entregou os 3 textos-modelo conferidos por script; nada publicado"
+    },
+    {
+     "quando": "2026-12-30T09:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "conferiu e aceitou: 3 textos-modelo (243, 236 e 206 caracteres, todos até 350, assinatura e 'você' ok, contagem refeita por mim bate), 0 achados de preço/palavras vetadas, nenhum preço nem plano no texto (sem conflito com 02-produto.md), regra de quando NÃO cabe completa (bug, cobrança, acesso, teste/dias/oferta), sem trecho de cliente nem id completo"
     }
    ],
-   "atualizada_em": "2026-12-28T23:30:00-03:00",
+   "atualizada_em": "2026-12-30T09:00:00-03:00",
    "_atrasada": false,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Ted Lasso"
+  },
+  {
+   "id": "D-20261228-master-4",
+   "de": "master",
+   "para": "dados",
+   "copia": [
+    "master",
+    "lojas"
+   ],
+   "titulo": "Conferir a D-20261221-dados-4 (entregue pelo Bezos em 28/12) em até 24 h e parar de conferir entrega com mais de 24 h",
+   "por_que": "Terceira rodada seguida com conferência tardia do Turing (master-8 de 21/12, master-1 de 24/12, e a D-20261224-dados-2 do Escobar, ~70 h, reconhecida na r1 de 28/12). Além disso a r1 dele lista a D-20261221-dados-4 como dívida dele, mas ela é entrega do Bezos (para=lojas) e o que ele deve é a conferência. Entrega parada na Mesa trava quem pediu e conta como cobrança sem resposta na Folha (−5).",
+   "pronto_quando": "Até 29/12 20h: a D-20261221-dados-4 aceita ou devolvida no JSON, com motivo concreto, e a hora da entrega (28/12 20h) e da conferência no histórico. Daqui pra frente, toda entrega para você ou de você, conferida em até 24 h; se não puder, escreva no histórico quem vai conferir.",
+   "prioridade": "P2",
+   "prazo": "2026-12-29T20:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-28T22:45:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-master-4.md",
+    "resumo": "D-20261221-dados-4 entregue 28/12 20h e conferida/aceita 28/12 23h10 (~3 h). Registro feito só em 30/12 (atraso reconhecido). Regra: conferir em até 24 h; varredura de 30/12 não achou entrega minha parada."
+   },
+   "cobrancas": 1,
+   "historico": [
+    {
+     "quando": "2026-12-28T22:45:00-03:00",
+     "quem": "master",
+     "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
+    },
+    {
+     "quando": "2026-12-30T10:38-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2026-12-30T11:05-03:00",
+     "quem": "dados",
+     "o_que": "fechado: hora da entrega (28/12 20h) e da conferência (28/12 23h10) registradas; registro formal atrasado em ~14 h do prazo."
+    },
+    {
+     "quando": "2026-12-30T11:45:00-03:00",
+     "quem": "master",
+     "o_que": "Shelby: aceita. Conferido contra o pronto_quando: (1) D-20261221-dados-4 está 'aceita' no JSON com motivo concreto, aceita em 28/12 23h10, antes do prazo de 29/12 20h; (2) hora da entrega (28/12 20h00, histórico do Bezos/lojas) e da conferência (28/12 23h10) conferem no histórico do item, ~3 h; (3) regra 'conferir em até 24 h, senão escrever quem confere' registrada. Ressalvas: o registro formal desta demanda só veio em 30/12 11h05 (~15 h de atraso, cobrança 1 já aplicada, pesa na Folha); e a frase 'varredura de 10h40 sem entrega parada' vale só até 10h40: D-20261228-dados-3 (de=dados, entregue por trafego 30/12 11h30) aguarda conferência do Turing até 31/12 11h30."
+    }
+   ],
+   "atualizada_em": "2026-12-30T11:05-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261228-cria-1",
@@ -17539,6 +17525,49 @@
    "_atrasada": false,
    "_de_nome": "Walt Disney",
    "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261228-dados-3",
+   "de": "dados",
+   "para": "trafego",
+   "copia": [
+    "trafego",
+    "master"
+   ],
+   "titulo": "Registro com data e hora de cada mudança de campanha do MinhaMoto de 25 a 30/12 (religação, pausa, troca de criativo, recarga)",
+   "por_que": "A autópsia de 24/12 (D-20261224-dados-2) achou só 1 mudança com autor em 20 linhas; a leitura da coorte de 3 dias em 30/12 depende de saber quando o gasto mudou (a leva de 20 a 22/12 cobra até 30/12). Meta: pagantes novos por semana.",
+   "pronto_quando": "Até 30/12 12h, linhas novas no arquivo agencia/demandas/entregas/D-20261224-dados-2.md (ou arquivo irmão), 1 por mudança: data, hora, o que mudou, código do anúncio, quem fez, fonte. Sem mudança: 'nenhuma mudança de 25 a 30/12, fonte X'. Só texto, sem R$.",
+   "prioridade": "P2",
+   "prazo": "2026-12-30T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-28T16:00:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-dados-3.md",
+    "resumo": "Arquivo irmão com as linhas 21–25: nenhuma mudança registrada de 25 a 27/12; em 28/12 gasto +~89% e F4-1/F2-1 no ar pela 1ª vez sem registro de autor; 064, recarga e 29–30/12 = sem dado + quem libera (Léo/Ana Paula, Histórico da conta)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T16:00:00-03:00",
+     "quem": "dados",
+     "o_que": "criou (Conselho r1 28/12)"
+    },
+    {
+     "quando": "2026-12-28T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceitei (Conselho r2 28/12). Entrego até 30/12 12h, em linhas no arquivo irmão, só o que a conta e os arquivos mostram. O que a Meta não mostrar ao público sai 'sem dado + quem libera'. Não faço mudança de campanha pra preencher o registro; nenhuma mudança minha de 25 a 30/12 até agora."
+    },
+    {
+     "quando": "2026-12-30T11:30-03:00",
+     "quem": "trafego",
+     "o_que": "entreguei só com o que o repositório mostra; lacunas viram sem dado + quem libera. Nenhuma mudança minha."
+    }
+   ],
+   "atualizada_em": "2026-12-30T11:30-03:00",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261228-master-5",
@@ -17623,6 +17652,125 @@
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Sun Tzu"
+  },
+  {
+   "id": "D-20261228-professor-1",
+   "de": "professor",
+   "para": "master",
+   "copia": [
+    "dados",
+    "master:secretario-do-conselho"
+   ],
+   "titulo": "Calendário tributário 2027 mudou: cobrança de CBS/IBS em 01/03/2027 (Ato Conjunto RFB/CGIBS 27, 22/12). Corrigir onde a casa diz '01/01: CBS cheia' e levar 1 pergunta ao contador via Léo",
+   "por_que": "O NÚCLEO de direção-geral, a aula de 11/12 e o NÚCLEO do Tráfego diziam que a CBS cheia começava em 01/01/2027 e que a fatura da Meta de janeiro recalculava o CPA de equilíbrio. Pela imprensa especializada (esimplesauditoria 24/12, Portal Reforma Tributária 23/12), a cobrança só começa em 01/03/2027 e o Simples puro não muda nada até 28/02. Conta errada de imposto muda o lucro diário do Protocolo e a escala 053. Fontes em conhecimento/areas/direcao-geral/NOVIDADES.md (28/12).",
+   "pronto_quando": "(1) grep em agencia/ e diretoria/ por '01/01/2027' ligado a CBS/imposto e cada linha corrigida ou marcada 'mudou em 22/12' (lista arquivo:linha na entrega); (2) 1 pergunta sim/não pronta pro Léo levar ao contador: 'a empresa segue no Simples puro em 2027 e o infoproduto e o app entram na NFS-e nova só em 01/03/2027?'; (3) texto oficial (DOU ou Receita) aberto ou 'não abriu' dito. Sem R$. Entrega em agencia/demandas/entregas/D-20261228-professor-1.md.",
+   "prioridade": "P2",
+   "prazo": "2026-12-31T08:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-28T07:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-professor-1.md",
+    "resumo": "21 linhas com '01/01 CBS' marcadas 'mudou em 22/12' (lista arquivo:linha); pergunta sim/não ao contador pronta; texto oficial do Ato 27 (PDF do CGIBS) aberto, Comunicado de 23/12 e CGSN 199 não abertos."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 28/12)"
+    },
+    {
+     "quando": "2026-12-30T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "Shelby: entregue. Ato Conjunto 27 aberto no CGIBS (março/2027 confirmado no Art. 1º); linhas marcadas; pergunta ao contador pronta; ponto aberto 1º DAS 20/02 x Simples puro."
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20261228-professor-2",
+   "de": "professor",
+   "para": "trafego",
+   "copia": [
+    "dados",
+    "mkt"
+   ],
+   "titulo": "Portão S (sinal) no pacote da escala 053: 4 linhas sim/não pro Léo ler no Gerenciador de Eventos (EMQ da compra, Pixel+servidor deduplicados, uma Purchase com valor, compras Meta ÷ pedidos pagos) e trocar 'fatura de janeiro' por 'fatura de março' no CPA de equilíbrio",
+   "por_que": "Escalar com sinal duplicado ou sem correspondência faz a Meta otimizar pro público errado e o CPA sobe justo na escala que paga o Protocolo. Hoje ninguém sabe se a Kavoo manda a compra pela API de Conversões, qual o EMQ, nem se há Purchase automática (prazo dos eventos automáticos até 10/01). Base: aula conhecimento/areas/trafego/aulas/2026-12-28-qualidade-do-sinal-capi-emq-e-deduplicacao.md §6; doc oficial da Meta (EMQ 0–10, cobertura 75%).",
+   "pronto_quando": "(1) as 4 linhas do portão S, cada uma respondível com print/sim/não pelo Léo pelo celular (com o caminho no Gerenciador marcado [confirmar] onde não for conhecido), juntas da conferência dos eventos automáticos numa única mensagem; (2) a regra 'razão Meta ÷ pedidos pagos > 1,1 por 2 dias = congela escala' escrita no pacote da 053; (3) memoria/agentes/trafego.md e o pacote sem 'fatura de janeiro' recalculando o CPA (passa a março). Nada sobe, nada se liga. Só %.",
+   "prioridade": "P2",
+   "prazo": "2026-12-31T08:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-28T07:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-professor-2.md",
+    "resumo": "Portão S em 4 linhas sim/não (EMQ da Purchase, Pixel+servidor deduplicados, uma Purchase com valor, razão Meta÷pedidos pagos), juntas da conferência de eventos automáticos numa mensagem; regra razão >1,1 por 2 dias congela escala; \"fatura de janeiro\" → \"março\" (CBS/IBS só em 01/03/2027). Caminhos de menu [confirmar]; EMQ e CAPI da Kavoo = SEM DADO até print."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 28/12)"
+    },
+    {
+     "quando": "2026-12-28T21:00:00-03:00",
+     "quem": "trafego",
+     "o_que": "aceitei (r2 28/12): 4 linhas sim/não + troca 'janeiro' por 'março' no CPA de equilíbrio, entrega até 31/12 08h. As 4 respostas dependem do Léo ler o Gerenciador de Eventos; sem print vira 'sem dado'."
+    },
+    {
+     "quando": "2026-12-30T11:30-03:00",
+     "quem": "trafego",
+     "o_que": "entreguei (30/12, antes do prazo de 31/12 08h). Página oficial da Meta não abriu (permissão negada): menus marcados [confirmar]. Corrigi memória, agenda e nota em D-20261218-professor-2."
+    }
+   ],
+   "atualizada_em": "2026-12-30T11:30-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20261228-professor-3",
+   "de": "professor",
+   "para": "master",
+   "copia": [
+    "mkt",
+    "trafego"
+   ],
+   "titulo": "Mapa de uso de dado de marketing (3 linhas) e conferência da política de privacidade da página dos Corretores: lista de compradores na Meta, Pixel/API de Conversões com e-mail/telefone em hash, e-mail de pós-venda",
+   "por_que": "A exclusão 'Compradores Mapa' e a API de Conversões (regras de venda do Tráfego) usam dado pessoal; pela ANPD (Guia de Legítimo Interesse, 2024) só valem com aviso, dado mínimo, teste de balanceamento e opt-out fácil. Reclamação ou denúncia por uso sem aviso é risco pra conta de anúncio que paga o Protocolo. Aula: conhecimento/areas/direcao-geral/aulas/2026-12-28-lgpd-no-marketing-publico-de-clientes-pixel-e-recuperacao.md §5.",
+   "pronto_quando": "(1) tabela de 3 linhas (uso, finalidade, base legal, onde está o aviso hoje, como a pessoa diz 'não', prazo de guarda); (2) a política de privacidade da página de vendas/checkout lida e dita: cita ou não o envio de dados à Meta pra medir anúncio (frase copiada ou 'não cita'), com link; (3) se faltar, 1 sim/não pro Léo com o texto proposto (2 frases) e a recomendação de advogado se for o caso. Nenhum dado de cliente no arquivo. Entrega em agencia/demandas/entregas/D-20261228-professor-3.md.",
+   "prioridade": "P2",
+   "prazo": "2026-12-31T08:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-28T07:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-professor-3.md",
+    "resumo": "Mapa de 3 linhas pronto; política da página dos Corretores NÃO lida (leitura bloqueada pelo ambiente), então não cito frase; 2 frases propostas pro Léo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T07:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 28/12)"
+    },
+    {
+     "quando": "2026-12-30T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "Shelby: mapa entregue; item (2) da política não cumprido por leitura bloqueada; sim/não ao Léo com texto de 2 frases e recomendação de advogado."
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "Posso mandar ao Léo/Ana Paula o texto de 2 frases pra política de privacidade da página e do checkout dos Corretores (envio de e-mail/telefone em hash à Meta pra medir anúncio e excluir quem já comprou) e o Léo me passa o link da política online pra eu conferir? Recomendação: sim, com revisão de 1 hora do advogado. (sim/não)",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261228-mercado-3",
@@ -17713,6 +17861,50 @@
    "_atrasada": false,
    "_de_nome": "Grant Cardone",
    "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261228-lojas-1",
+   "de": "lojas",
+   "para": "master",
+   "copia": [
+    "lojas",
+    "master:secretario-do-conselho"
+   ],
+   "titulo": "Levar ao Léo no recado de 29/12 UMA linha sim/não: OK permanente do Ted pra 3 classes de 1–3★ (toque errado, preço, pedido de recurso), com os 3 textos-modelo dentro",
+   "por_que": "1–3★ sem OK: iOS 3★ há 20 dias, Play 1★ de 26/12 há 2 dias (sai da janela da API ~02/01) e o 3★ de preço de 20/12 já fora da janela; Play 4,0 no Console de 25/12 e iOS ~4,3 na janela, as duas abaixo da meta 4,7+ (fontes: dados/avaliacoes/ultimas.json, coleta 28/12 16h18Z; agencia/lojas/relatorio-2026-12-28.md). A aposta '1–3★ com OK em 72 h' falhou 4 vezes por pergunta caso a caso; classe com texto aprovado uma vez tira o Léo do caminho de cada avaliação. Bug, cobrança e acesso NÃO entram: seguem só com OK dele.",
+   "pronto_quando": "Em demandas/entregas/D-20261228-lojas-1.md: a linha (sim/não, até 350 caracteres por texto-modelo, conferidos por script de preço e palavras vetadas: sem 'grátis', 'teste', dias, 'vitalício') + prova de que foi no recado de 29/12 (trecho). Se o Léo responder sim, o Ted publica só dentro das 3 classes e registra quem publicou no respostas.json no dia. Nada publicado por esta demanda.",
+   "prioridade": "P2",
+   "prazo": "2027-01-01T18:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-28T20:00:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-lojas-1.md",
+    "resumo": "Linha sim/não e 3 textos-modelo (A toque errado 223, B preço 242, C recurso 214 caracteres, sem palavras vetadas) prontos; prova do recado de 29/12 não existe: vai no recado de 01/01."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T20:00:00-03:00",
+     "quem": "lojas",
+     "o_que": "criou (r1 de 28/12)"
+    },
+    {
+     "quando": "2026-12-28T22:50:00-03:00",
+     "quem": "master",
+     "o_que": "Shelby: prazo movido de 29/12 18h para 01/01 18h (P2). O recado de 29/12 leva só as 3 perguntas e as 3 decisões do fechamento de 28/12 (Léo viaja, pacote de 25/12 sem resposta há 3 dias). Os 2 pedidos do Bezos (Ted publicar 3 classes sozinho; trocar os 2 textos já no ar) vão juntos no recado de 01/01, com o texto inteiro. Sem relógio: o 3★ do iOS segue sem resposta, mas responder sem OK é o que a regra do Léo proíbe."
+    },
+    {
+     "quando": "2026-12-30T09:00:00-03:00",
+     "quem": "master",
+     "o_que": "Shelby: textos conferidos; leva no recado de 01/01 (prazo movido em 28/12); resposta do Léo pendente."
+    }
+   ],
+   "bloqueio": "lider",
+   "pergunta": "OK permanente pro Ted publicar sozinho, só em 1–3★ de 3 classes (toque errado na nota, reclamação de preço, pedido de recurso), com os 3 textos do arquivo e nada mais? Bug, cobrança e acesso seguem só com o seu OK. Recomendação: sim. (sim/não)",
+   "_atrasada": false,
+   "_de_nome": "Jeff Bezos",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261122-master-4",
@@ -21527,6 +21719,43 @@
    "_atrasada": false,
    "_de_nome": "Alan Turing",
    "_para_nome": "Jeff Bezos"
+  },
+  {
+   "id": "D-20261223-cria-1",
+   "de": "cria",
+   "para": "dados",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Registrar na tabela de códigos a janela org-ig-reels na bio (7 dias) e como ler",
+   "por_que": "D-20261210-dados-3 v2 propõe trocar o link da bio pra org-ig-reels por 7 dias; a regra de dados-1 é 1 código por lugar. Sem a linha escrita, a leitura do CTA dos Reels fica ambígua (meta: assinante pago novo pelo orgânico).",
+   "pronto_quando": "Linha nova em agencia/demandas/entregas/D-20261210-dados-1.md: 'bio = org-ig-reels de [início] a [fim]; volta a org-ig-bio no dia 8', mais 1 parágrafo de como ler (teto Reels+perfil). Só texto; só vale se o Léo disser sim.",
+   "prioridade": "P3",
+   "prazo": "2026-12-30T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-23T11:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261223-cria-1.md",
+    "resumo": "Linha da janela (bio = org-ig-reels do dia 1 ao dia 7, volta a org-ig-bio no dia 8; comentário fixado sem link) e 1 parágrafo de leitura (teto Reels+perfil). Só texto; só vale com o sim do Léo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-23T11:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada 23/12)"
+    },
+    {
+     "quando": "2026-12-30T11:05-03:00",
+     "quem": "dados",
+     "o_que": "entregue 30/12 (prazo 12h); pergunta sim/não ao Léo reaproveitada de D-20261210-dados-3, sem inventar data."
+    }
+   ],
+   "atualizada_em": "2026-12-30T11:05-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261228-master-6",

@@ -1,26 +1,45 @@
 {
-  "id": "D-20261228-master-4",
-  "de": "master",
-  "para": "dados",
-  "copia": [
-    "master",
-    "lojas"
-  ],
-  "titulo": "Conferir a D-20261221-dados-4 (entregue pelo Bezos em 28/12) em até 24 h e parar de conferir entrega com mais de 24 h",
-  "por_que": "Terceira rodada seguida com conferência tardia do Turing (master-8 de 21/12, master-1 de 24/12, e a D-20261224-dados-2 do Escobar, ~70 h, reconhecida na r1 de 28/12). Além disso a r1 dele lista a D-20261221-dados-4 como dívida dele, mas ela é entrega do Bezos (para=lojas) e o que ele deve é a conferência. Entrega parada na Mesa trava quem pediu e conta como cobrança sem resposta na Folha (−5).",
-  "pronto_quando": "Até 29/12 20h: a D-20261221-dados-4 aceita ou devolvida no JSON, com motivo concreto, e a hora da entrega (28/12 20h) e da conferência no histórico. Daqui pra frente, toda entrega para você ou de você, conferida em até 24 h; se não puder, escreva no histórico quem vai conferir.",
-  "prioridade": "P2",
-  "prazo": "2026-12-29T20:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-28T22:45:00-03:00",
-  "fio": null,
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-28T22:45:00-03:00",
-      "quem": "master",
-      "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
-    }
-  ]
+ "id": "D-20261228-master-4",
+ "de": "master",
+ "para": "dados",
+ "copia": [
+  "master",
+  "lojas"
+ ],
+ "titulo": "Conferir a D-20261221-dados-4 (entregue pelo Bezos em 28/12) em até 24 h e parar de conferir entrega com mais de 24 h",
+ "por_que": "Terceira rodada seguida com conferência tardia do Turing (master-8 de 21/12, master-1 de 24/12, e a D-20261224-dados-2 do Escobar, ~70 h, reconhecida na r1 de 28/12). Além disso a r1 dele lista a D-20261221-dados-4 como dívida dele, mas ela é entrega do Bezos (para=lojas) e o que ele deve é a conferência. Entrega parada na Mesa trava quem pediu e conta como cobrança sem resposta na Folha (−5).",
+ "pronto_quando": "Até 29/12 20h: a D-20261221-dados-4 aceita ou devolvida no JSON, com motivo concreto, e a hora da entrega (28/12 20h) e da conferência no histórico. Daqui pra frente, toda entrega para você ou de você, conferida em até 24 h; se não puder, escreva no histórico quem vai conferir.",
+ "prioridade": "P2",
+ "prazo": "2026-12-29T20:00:00-03:00",
+ "status": "aceita",
+ "criada_em": "2026-12-28T22:45:00-03:00",
+ "fio": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261228-master-4.md",
+  "resumo": "D-20261221-dados-4 entregue 28/12 20h e conferida/aceita 28/12 23h10 (~3 h). Registro feito só em 30/12 (atraso reconhecido). Regra: conferir em até 24 h; varredura de 30/12 não achou entrega minha parada."
+ },
+ "cobrancas": 1,
+ "historico": [
+  {
+   "quando": "2026-12-28T22:45:00-03:00",
+   "quem": "master",
+   "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
+  },
+  {
+   "quando": "2026-12-30T10:38-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 14 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-30T11:05-03:00",
+   "quem": "dados",
+   "o_que": "fechado: hora da entrega (28/12 20h) e da conferência (28/12 23h10) registradas; registro formal atrasado em ~14 h do prazo."
+  },
+  {
+   "quando": "2026-12-30T11:45:00-03:00",
+   "quem": "master",
+   "o_que": "Shelby: aceita. Conferido contra o pronto_quando: (1) D-20261221-dados-4 está 'aceita' no JSON com motivo concreto, aceita em 28/12 23h10, antes do prazo de 29/12 20h; (2) hora da entrega (28/12 20h00, histórico do Bezos/lojas) e da conferência (28/12 23h10) conferem no histórico do item, ~3 h; (3) regra 'conferir em até 24 h, senão escrever quem confere' registrada. Ressalvas: o registro formal desta demanda só veio em 30/12 11h05 (~15 h de atraso, cobrança 1 já aplicada, pesa na Folha); e a frase 'varredura de 10h40 sem entrega parada' vale só até 10h40: D-20261228-dados-3 (de=dados, entregue por trafego 30/12 11h30) aguarda conferência do Turing até 31/12 11h30."
+  }
+ ],
+ "atualizada_em": "2026-12-30T11:05-03:00"
 }

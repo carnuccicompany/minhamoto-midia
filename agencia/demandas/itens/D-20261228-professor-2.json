@@ -11,10 +11,13 @@
  "pronto_quando": "(1) as 4 linhas do portão S, cada uma respondível com print/sim/não pelo Léo pelo celular (com o caminho no Gerenciador marcado [confirmar] onde não for conhecido), juntas da conferência dos eventos automáticos numa única mensagem; (2) a regra 'razão Meta ÷ pedidos pagos > 1,1 por 2 dias = congela escala' escrita no pacote da 053; (3) memoria/agentes/trafego.md e o pacote sem 'fatura de janeiro' recalculando o CPA (passa a março). Nada sobe, nada se liga. Só %.",
  "prioridade": "P2",
  "prazo": "2026-12-31T08:00:00-03:00",
- "status": "em_andamento",
+ "status": "entregue",
  "criada_em": "2026-12-28T07:30:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261228-professor-2.md",
+  "resumo": "Portão S em 4 linhas sim/não (EMQ da Purchase, Pixel+servidor deduplicados, uma Purchase com valor, razão Meta÷pedidos pagos), juntas da conferência de eventos automáticos numa mensagem; regra razão >1,1 por 2 dias congela escala; \"fatura de janeiro\" → \"março\" (CBS/IBS só em 01/03/2027). Caminhos de menu [confirmar]; EMQ e CAPI da Kavoo = SEM DADO até print."
+ },
  "cobrancas": 0,
  "historico": [
   {
@@ -26,6 +29,12 @@
    "quando": "2026-12-28T21:00:00-03:00",
    "quem": "trafego",
    "o_que": "aceitei (r2 28/12): 4 linhas sim/não + troca 'janeiro' por 'março' no CPA de equilíbrio, entrega até 31/12 08h. As 4 respostas dependem do Léo ler o Gerenciador de Eventos; sem print vira 'sem dado'."
+  },
+  {
+   "quando": "2026-12-30T11:30-03:00",
+   "quem": "trafego",
+   "o_que": "entreguei (30/12, antes do prazo de 31/12 08h). Página oficial da Meta não abriu (permissão negada): menus marcados [confirmar]. Corrigi memória, agenda e nota em D-20261218-professor-2."
   }
- ]
+ ],
+ "atualizada_em": "2026-12-30T11:30-03:00"
 }

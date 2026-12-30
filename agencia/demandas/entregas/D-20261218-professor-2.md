@@ -16,6 +16,8 @@
 - **Base legal:** subir e-mail/telefone de cliente para anúncio precisa da política de privacidade da Ana Paula cobrir esse uso. **Não sei se cobre**; é pergunta para o Jurídico, não decido [confirmar].
 - **Nome do público:** `Compradores Mapa` + data; sem nome de pessoa em lugar nenhum.
 
+> **Correção 30/12/2026:** a cobrança de CBS/IBS só começa em 01/03/2027 (Ato Conjunto 27); o recálculo do CPA de equilíbrio vale na **fatura de MARÇO**, não de janeiro (D-20261228-professor-2).
+
 ## (3) Fatura de janeiro: data e dono
 - **Data (proposta):** a primeira fatura ou recibo de anúncio emitido **a partir de 01/01/2027**, olhada em até **08/01/2027** (a Meta não tem comunicado sobre 2027 que eu tenha achado; o dia exato da cobrança da conta não está no repositório: sem dado).
 - **Dono:** o **Léo** abre o recibo na conta da Ana Paula (só ele tem acesso) e manda o print só da linha de tributos para o **Turing (dados)**, que recalcula o CPA de equilíbrio. Eu leio o resultado em %.

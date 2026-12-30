@@ -8,7 +8,7 @@
  "pronto_quando": "Em demandas/entregas/D-20261228-lojas-2.md: os 3 textos, a saída do script (preço e palavras vetadas: 0 achados) e a regra de quando a avaliação NÃO cabe na classe (bug, cobrança, acesso, 'teste'/dias). Sem trecho de cliente nem id completo.",
  "prioridade": "P2",
  "prazo": "2026-12-29T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-28T20:00:00-03:00",
  "fio": "F-010",
  "entrega": {
@@ -26,7 +26,12 @@
    "quando": "2026-12-28T23:30:00-03:00",
    "quem": "lojas:respostas-as-avaliacoes",
    "o_que": "entregou os 3 textos-modelo conferidos por script; nada publicado"
+  },
+  {
+   "quando": "2026-12-30T09:00:00-03:00",
+   "quem": "lojas",
+   "o_que": "conferiu e aceitou: 3 textos-modelo (243, 236 e 206 caracteres, todos até 350, assinatura e 'você' ok, contagem refeita por mim bate), 0 achados de preço/palavras vetadas, nenhum preço nem plano no texto (sem conflito com 02-produto.md), regra de quando NÃO cabe completa (bug, cobrança, acesso, teste/dias/oferta), sem trecho de cliente nem id completo"
   }
  ],
- "atualizada_em": "2026-12-28T23:30:00-03:00"
+ "atualizada_em": "2026-12-30T09:00:00-03:00"
 }

@@ -167,17 +167,17 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 
 ## 2026-12-18 · r3
 - Entregues (aguardam aceite): D-20261217-cria-2 (reentrega), D-20261217-mkt-2, D-20261218-professor-2, D-20261217-cria-4.
-- Próximos: sim/não do Léo (lote G; 4º portão A ou B); D-20261217-master-4 (roteiro 7→3 dias, prazo 22/12 20h); 08/01/2027: conferir fatura de janeiro (Léo abre, Turing recalcula); responder devolução se a Cria devolver de novo.
+- Próximos: sim/não do Léo (lote G; 4º portão A ou B); D-20261217-master-4 (roteiro 7→3 dias, prazo 22/12 20h); [corrigido 30/12: CBS/IBS só em 01/03/2027, conferir fatura de MARÇO; jan/fev seguem com k atual] (era 08/01: fatura de janeiro); responder devolução se a Cria devolver de novo.
 
 ## 2026-12-19
 - Entregues (aguardam aceite): D-20261218-cria-1, D-20261217-master-4. Criada: D-20261219-trafego-1 (Turing, 22/12 12h).
 - Aposta: pausa antes de subir no dia D; anúncio novo com sufixo -t3; peças sem prazo no cartão atravessam a 1.0.9 sem refazer. Hipótese, sem histórico.
-- Próximos: sim/não do Léo (re-render sem prazo; no dia D, qual loja já mostra 3 dias); 1 linha do Gerenciador (algum nome com cr-f? texto dos 2 legados); 08/01/2027 fatura de janeiro.
+- Próximos: sim/não do Léo (re-render sem prazo; no dia D, qual loja já mostra 3 dias); 1 linha do Gerenciador (algum nome com cr-f? texto dos 2 legados); fatura de MARÇO/2027 (corrigido 30/12; era "janeiro").
 
 ## 2026-12-20
 - Entregue (aguarda aceite): D-20261217-cria-2 (r4). Bloqueada (lider): D-20261218-produto-1 (print do Davi).
 - Aposta: Android chega com valor no AppsFlyer, mas o elo do ID depende da versão em produção (hipótese, sem prova).
-- Próximos: print do Davi; D-20261217-master-4 (22/12 20h); 08/01/2027 fatura de janeiro.
+- Próximos: print do Davi; D-20261217-master-4 (22/12 20h); fatura de MARÇO/2027 (corrigido 30/12; era "janeiro").
 
 ## 2026-12-21 · Conselho r1
 - Meta pessoal: custo por venda dos Corretores até 70% do teto e lucro/dia de ~8% para 13% da meta em 7 dias até 27/12; leitura da venda sem notebook funcionando em 23/12. 1º número de campanha do MinhaMoto segue sem data: privado fechado (recusou 3 vias de novo em 21/12).
@@ -211,3 +211,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Aposta: com o fator escrito antes, o degrau 1 da 053 liga no minuto do sim mesmo sem UTMify: lucro/dia dos Corretores de ~15% pra 20–25% da meta em 7 dias (hipótese do plano de 28/12, sem coorte de degrau).
 - Devo: master-1 e professor-2 (no prazo). Me devem: Léo (053, 064, UTMify); Turing conferir D-20261224-dados-2 (~70 h).
 - Perguntas pro Léo: print/login da UTMify; 064; print do EMQ.
+
+## Atualização 30/12/2026
+- Meta pessoal: quando o Léo disser sim, degrau 1 da 053 no mesmo dia (portões da master-1 §2 prontos); toda mudança com 1 linha no dia.
+- Aposta: substituição Meta ÷ 0,88 nos degraus 1–2 mantém o custo real ≤ 70% do teto (hipótese minha, pista de 1 janela não conferida; troco pelo fator do Turing quando vier).
+- Entregues (aguardam aceite): D-20261228-master-1, -professor-2, -dados-3. Me devem: Turing (D-20261228-trafego-1, cobrança 2); Léo (053, 064, UTMify, portão S).
+- Próximos: fatura de MARÇO/2027 (não janeiro); conferir eventos automáticos até 10/01; leitura de 03/01.

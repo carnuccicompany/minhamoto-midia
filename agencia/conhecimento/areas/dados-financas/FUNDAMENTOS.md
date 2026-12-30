@@ -23,7 +23,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Número absoluto
 
 ## 3. Tributos que mexem na conta
 - **Anúncio na Meta no Brasil:** desde 2026 a Meta repassa tributos ao anunciante (o comunicado de 2025 fala em cerca de 12,15% sobre o valor do anúncio). Esse custo entra no CAC e no ROAS real. Confirmar na fatura.
-- **Reforma tributária (CBS e IBS):** CBS cobrada a partir de 01/01/2027 (Receita, 11/11/2026; 1º pagamento pode ir pra fevereiro se o Congresso aprovar); NFS-e nova pra software/conteúdo digital a partir de 01/03/2027 (NOVIDADES 11/11). 2026 é ano de teste (alíquotas simbólicas destacadas na nota, sem cobrança efetiva na maior parte dos casos); a transição real começa em 2027 com a CBS. Acompanhar com o contador o efeito no regime da Carnucci.
+- **Reforma tributária (CBS e IBS):** CBS cobrada a partir de 01/01/2027 (Receita, 11/11/2026; 1º pagamento pode ir pra fevereiro se o Congresso aprovar); NFS-e nova pra software/conteúdo digital a partir de 01/03/2027 (NOVIDADES 11/11). 2026 é ano de teste (alíquotas simbólicas destacadas na nota, sem cobrança efetiva na maior parte dos casos); a transição real começa em 2027 com a CBS. Acompanhar com o contador o efeito no regime da Carnucci. ⚠️ [mudou em 22/12: cobrança de CBS/IBS só em 01/03/2027, Ato Conjunto RFB/CGIBS 27; ver direcao-geral/NOVIDADES 28/12]
 - **Apple/Google:** recolhem e repassam tributos nas vendas das lojas conforme o país; o relatório financeiro da loja mostra o líquido.
 - Não sou contador: decisão tributária é do contador da empresa; o diretor traz o impacto em %.
 
