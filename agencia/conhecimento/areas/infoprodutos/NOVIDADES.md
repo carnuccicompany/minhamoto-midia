@@ -1,6 +1,19 @@
 # Infoprodutos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 25/12/2026. Pesquisado em 24/11, 25/11, 02/12, 04/12, 09/12, 16/12, 21/12 e 25/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 30/12/2026. Pesquisado em 24/11, 25/11, 02/12, 04/12, 09/12, 16/12, 21/12, 25/12 e 30/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 30/12/2026 (professor-chefe)
+
+### 18/12/2026 · Resolução BCB nº 639: Pix recebido à noite/fim de semana com limite a partir de 01/03/2027 (R$ 30 mil por período pra PJ não autorizada) [escritório de advocacia citando o ato; confirmar no BC]
+- Detalhe e fonte em `dados-financas/NOVIDADES.md` (30/12). **O que muda pra nós:** ~85% das vendas dos Corretores são Pix e o fim de semana vende; quem recebe é a Kavoo/Mercado Pago. Pergunta a fazer à Kavoo antes de 01/03/2027: "o recebimento de Pix de fim de semana tem teto?". Não muda nada hoje.
+- Mesmo artigo confirma em 01/03/2027 o comprovante de Pix sem link nem propaganda e a tela melhor do MED (prazo de 80 dias mantido) [já registrados em 21/12 e 25/12].
+- Fonte: https://direitodigital.adv.br/artigos/pix-em-2027-8-mudancas-nas-regras-do-banco-central-e-como-proteger-seu-dinheiro/
+
+### 28–29/12/2026 · Interno, não é mercado: plano Kavoo-Base em carência, suspensão marcada para 31/12 17h41 (e-mail de 28/12) [prova no privado, ALERTAS 29/12]
+- Registrado aqui porque muda a forma de trabalhar: checkout e entrega dos Corretores têm ponto único de falha. Aula do dia: `aulas/2026-12-30-contingencia-de-checkout-e-plataforma.md`. Decisão é do Léo (069).
+
+### Conferência
+- Matérias do Mixvale de 19/12 (três datas do Pix 2027) e 29/12 (crédito no Pix) não abriram: ficam só título. Senacon e Meta: nada novo achado depois de 25/12.
 
 ## Rodada de 25/12/2026 (professor-chefe)
 > Janela 21/12 a 25/12. Busca em Pix/BC, Meta, Senacon/Procon, Kavoo e checkout. **Nenhuma página abriu nesta rodada** (proxy bloqueia a leitura; só títulos e endereços da busca): tudo marcado [confirmar]. Nada novo achado em Kavoo, order bump ou política da Meta pra infoproduto. Nenhuma muda regra hoje.

@@ -72,3 +72,10 @@
 - Pista de imprensa pra Pix 2027 (confirmar no BC): https://www.letsmoney.com.br/banco-central/pix-med-contestacao-triagem-marco-2027/
 - Aviso de 25/12: nesta rotina o leitor de páginas não estava disponível e o proxy bloqueia sites fora da lista; novidades entraram só com título e endereço, marcadas [confirmar]. A próxima rodada com leitor abre o BC (MED 2027) primeiro.
 
+## Acrescentadas em 30/12/2026 (professor-chefe)
+- HeroSpark, migração de plataforma em 10 passos [fornecedor: usar o método, não os números]: https://herospark.com/guias/migracao-de-plataforma
+- Hotmart, central de ajuda (bloqueio de conta e saldo retido; corpo do artigo não abriu pro robô): https://help.hotmart.com/pt-br/article/208278538/
+- Tactus, bloqueio na Hotmart (termos de 2020; mapa de risco, não regra atual): https://tactus.com.br/bloqueio-hotmart/amp/
+- Inteligência Setorial, comparativo de taxas das plataformas (12/06/2026) [pista; conferir no oficial]: https://inteligenciasetorial.com.br/negocios/melhores-plataformas-para-vender-infoprodutos/
+- José Milagre Advocacia, Pix 2027 (Res. BCB 639, 587, 603) [pista; confirmar no BC]
+- A abrir na próxima: https://docs.utmify.com.br/envio-de-vendas (integrações da UTMify; não abriu em 30/12)

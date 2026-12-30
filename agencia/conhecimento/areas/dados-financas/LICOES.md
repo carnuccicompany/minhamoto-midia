@@ -3,6 +3,19 @@
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga. Mais novo em cima.
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 
+## Rodada de 30/12/2026 (professor-chefe) · lições de 24 a 30/12
+### Correções e decisões do Léo
+- **25/12 · MRR e retenção mês a mês viram métricas principais do MinhaMoto; o anual conta 1/12 por mês e o mensal é o recorrente de verdade.** **Regra:** todo relatório do MinhaMoto mostra MRR separado em mensal e anual (1/12) e a tabela de retenção por mês de entrada; o anual inteiro nunca vira receita do mês. **Prova:** `memoria/decisoes.md` 25/12.
+- **23/12 · "Active Trials" da RevenueCat inflado com quem está em carência: não usar.** **Regra:** teste = robô `revenuecat_testes` (em teste de verdade + cancelou no prazo); cartão recusado à parte. **Prova:** `memoria/decisoes.md` 23/12 20h40.
+### Lições da equipe
+- **24 → 28/12 · A ata do Conselho de 24/12 dizia que a coorte de 3 dias fechava em 26/12; o robô mostrava 29 e 30/12.** **Regra:** data em que uma coorte fecha sai do robô (data de cobrança prevista), nunca de conta de cabeça; quem escreve a data cita o arquivo. **Prova:** `memoria/decisoes.md` 28/12 noite (3).
+- **28/12 · "0,0% da meta da semana" era atraso do gráfico, não semana zerada (29/12 já mostrava 5,0%).** **Regra:** reforça 21/12: leitura do 1º dia da semana é "parcial, coleta HHhMM"; zero com venda vista em outro lugar = dado atrasado. **Prova:** CEREBRO.md 29/12 (linha meta).
+- **28/12 · "A Meta conta mais que a UTMify" não vale: +40% em 02/12, −40% em 19/12, igual em 25/12.** **Regra:** fator Meta÷UTMify só com 7 dias das duas fontes e sempre com o sentido escrito; nunca uma regra fixa. **Prova:** `memoria/decisoes.md` 28/12 noite (2); itens/D-20261228-mkt-1.json.
+- **28/12 · Demandas "aceitas" sem entrega voltaram para `em_andamento`.** **Regra:** aceite só fecha com entrega conferida (arquivo e prova). **Prova:** `memoria/decisoes.md` 28/12 noite (4); itens/D-20261228-dados-3.json.
+- **28/12 · Acerto: mapa build → versão (Stark) mostrou que o id do build é a hora do pacote, não a da loja.** **Regra:** coorte por versão usa a data de liberação em cada loja; sem ela, "sem dado + quem libera (Davi)". **Prova:** `demandas/entregas/D-20261228-dados-1.md`.
+- **28/12 · Acerto: o relatório de segunda pôs hora em toda % e separou a coorte de 3 dias da de 7.** **Prova:** itens/D-20261224-dados-3.json (aceita).
+- **30/12 (treino) · Fechamento do mês e DRE gerencial:** anual 1/12, receita bruta × comissão da loja, provisão de reembolso, ponte de caixa, export da Kavoo antes de 31/12 17h41. **Prova:** aulas/2026-12-30-fechamento-do-mes-e-dre-gerencial.md.
+
 ## Rodada de 23/12/2026 (professor-chefe) · lições de 16 a 23/12
 ### Correções e decisões do Léo
 - Nenhuma correção nova do Léo registrada de 16 a 23/12. As 4 respostas do caixa (059, D-20261216-professor-2) seguem sem resposta desde 17/12: a previsão de 13 semanas continua vazia. Regra da casa: "sem dado + quem libera", nunca número inventado.

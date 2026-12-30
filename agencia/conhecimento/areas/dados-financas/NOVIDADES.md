@@ -1,6 +1,20 @@
 # Dados e finanças: novidades (últimos 90 dias)
 
-Janela: 26/08/2026 a 23/12/2026. Pesquisado em 24/11, 30/11, 07/12, 16/12 e 23/12/2026. Em 07/12 não abriram: Apple Developer News, changelog da RevenueCat, PDF da Meta de 2025 (Apple e RevenueCat = "sem novidade confirmada"). Mais novo em cima.
+Janela: 26/08/2026 a 30/12/2026. Pesquisado em 24/11, 30/11, 07/12, 16/12, 23/12 e 30/12/2026. Em 07/12 não abriram: Apple Developer News, changelog da RevenueCat, PDF da Meta de 2025 (Apple e RevenueCat = "sem novidade confirmada"). Mais novo em cima.
+
+## 22/12/2026 · Resolução CGSN nº 199 (DOU 22/12, vale em 01/01/2027): a empresa corrige a "apuração assistida" de IBS/CBS quando a nota faltar ou estiver errada [imprensa citando o DOU; texto oficial não aberto]
+- A apuração assistida de IBS/CBS das micro e pequenas tem de ser corrigida pela própria empresa quando faltarem dados, houver dado incompleto, errado ou inconsistente nos documentos fiscais, ou operação sem nota eletrônica. Não fixa aumento de DAS. A matéria também diz que, a partir de 2027, a apuração mensal do Simples segue competência (fim do regime de caixa mensal), em linha com a CGSN 196.
+- **O que muda pra nós:** nota fiscal errada ou faltando vira imposto errado em 2027. O fechamento mensal (aula de 30/12) inclui conferir nota emitida × venda da Kavoo. Calendário: segue valendo o Ato Conjunto RFB/CGIBS nº 27 (22–23/12, em `direcao-geral/NOVIDADES.md`): cobrança de CBS/IBS só em 01/03/2027; a matéria da Contabilidade Clara de 11/12 (serviços e bens imateriais com IBS/CBS na nota em 01/01) é **anterior** ao Ato 27 — não usar sem o contador. Mesmo tema já está em D-20261228-professor-1.
+- Fontes: Terra Brasil Notícias (23/12/2026) https://terrabrasilnoticias.com/2026/12/simples-nacional-tera-ajustes-no-calculo-do-ibs-e-da-cbs-em-2027/ · Contabilidade Clara (11/12/2026) https://contabilidadeclara.com.br/ibs-cbs-simples-nacional-janeiro-marco-2027/ · Jovem Pan (25/11/2026, CGSN 196 e Defis em 31/03/2027) https://jovempan.com.br/economia/negocios/receita-federal-o-que-muda-na-nota-fiscal-e-no-das-do-simples-em-janeiro/
+
+## 18/12/2026 · Resolução BCB nº 639: limite de Pix **recebido** à noite, fim de semana e feriado a partir de 01/03/2027 [escritório de advocacia citando o número do ato; confirmar no BC]
+- Das 20h às 6h, sábado, domingo e feriado inteiros: limite de R$ 7 mil pra pessoa física/MEI e **R$ 30 mil pra pessoa jurídica** não autorizada pelo BC, por período; "O Pix não será proibido". Bancos avisam os clientes em jan–fev/2027. Mesmo artigo: Res. BCB 587 (boleto híbrido sem pagamento duplicado, 01/02/2027) e Res. BCB 603 (crédito oferecido durante o Pix, 01/07/2027).
+- **O que muda pra nós:** quem recebe o Pix dos Corretores é a plataforma/Mercado Pago, não a conta da empresa direto; o limite tende a não nos tocar, mas **conferir com a Kavoo/Mercado Pago antes de 01/03/2027** se o recebimento de fim de semana tem teto. Entra na previsão de caixa só se a resposta for "tem teto".
+- Fonte: José Milagre Advocacia (21/12/2026) https://direitodigital.adv.br/artigos/pix-em-2027-8-mudancas-nas-regras-do-banco-central-e-como-proteger-seu-dinheiro/ · oficial a abrir: https://www.bcb.gov.br/estabilidadefinanceira/pix
+
+## 30/12/2026 · Conferência (professor-chefe)
+- Apple Developer News sem item novo depois de 14/12 (página lida em 30/12). Play: nada depois de 09/12. Nada de imposto da Meta pra 2027 publicado que tenhamos achado: recalcular na 1ª fatura de janeiro (regra mantida).
+- Matérias do Mixvale de 19 e 29/12 (três datas do Pix; "Pix empréstimo") não abriram: só título.
 
 ## 23/12/2026 · Simples em janeiro de 2027: vendas a receber entram no DAS de dezembro, 1º DAS com IBS/CBS vence 20/02 [imprensa citando resoluções; confirmar com o contador]
 - **Resolução CGSN nº 196** (assinada 16/11, DOU 24/11/2026): quem usou **regime de caixa** em 2026 inclui na apuração de dezembro de 2026 "os valores ainda não recebidos até 31 de dezembro", inclusive parcelas a vencer; o que entrar depois não é tributado de novo. A partir de 2027 a receita é reconhecida, em regra, **na emissão do documento fiscal**. DAS de dezembro vence **20/01/2027**; **1ª guia com IBS e CBS = competência de janeiro, vence 20/02/2027**; Defis 2026 até 31/03/2027.

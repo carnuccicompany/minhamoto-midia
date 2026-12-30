@@ -43,3 +43,11 @@
 - Resolução CGSN nº 196 (regime de caixa → competência): imprensa https://paraibabusiness.com.br/simples-nacional-vendas-a-receber-entram-na-apuracao-de-dezembro-define-cgsn/ · https://jovempan.com.br/economia/negocios/receita-federal-o-que-muda-na-nota-fiscal-e-no-das-do-simples-em-janeiro/ (confirmar no DOU ou com o contador)
 - Método de autópsia de queda: Mansurova (TDS) https://towardsdatascience.com/anomaly-root-cause-analysis-101-98f63dd12016 · https://towardsdatascience.com/making-sense-of-kpi-changes/ · Uxcel https://uxcel.com/lessons/root-cause-analysis-and-diagnostics-450
 - Obs. (23/12): Mix Vale exagera título de ato tributário ("proíbe saída do Simples"); ler o corpo e confirmar no oficial.
+
+## Acrescentadas em 30/12/2026 (professor-chefe)
+- Stripe, metodologia de reconhecimento de receita (diferimento, reembolso de anual, taxas fora da receita): https://docs.stripe.com/revenue-recognition/methodology?locale=pt-BR
+- PayPro Global, receita diferida de SaaS (exemplo de 1/12 por mês): https://payproglobal.com/pt_br/respostas/o-que-e-receita-diferida-de-saas/ [alta qualidade, fornecedor]
+- Beancount, receita de app bruto × líquido (principal × agente) [pista; taxas a conferir no oficial]: https://beancount.io/pt/blog/2026/07/18/indie-app-developer-asc-606-revenue-recognition-net-vs-gross-guide
+- Terra Brasil Notícias (CGSN 199) e Contabilidade Clara (calendário IBS/CBS no Simples) [pista; confirmar no DOU/contador]
+- José Milagre Advocacia, Pix 2027 com números das resoluções do BC [pista; confirmar no BC]: https://direitodigital.adv.br/artigos/pix-em-2027-8-mudancas-nas-regras-do-banco-central-e-como-proteger-seu-dinheiro/
+- Mixvale: não abre pro robô (erro permanente); não usar como fonte.

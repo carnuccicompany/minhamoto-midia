@@ -1,6 +1,13 @@
 # Lojas: novidades (últimos 90 dias)
 
-Janela: 29/08/2026 a 23/12/2026. Pesquisado em 23/12/2026 (antes: 24/11, 27/11, 07/12, 16/12 e 21/12). Mais novo em cima.
+Janela: 29/08/2026 a 30/12/2026. Pesquisado em 30/12/2026 (antes: 24/11, 27/11, 07/12, 16/12, 21/12 e 23/12). Mais novo em cima.
+
+## 30/12/2026 · Conferência de prazos e páginas oficiais (professor-chefe) [OF, cópias de 27 a 30/12]
+- **Apple Developer News:** nenhum item depois de 14/12 (lido em 30/12). O release de 12/11 ("11122026a") é software do HomeView, não iOS.
+- **Play, anúncios:** só o de 09/12 em dezembro (memória/DEX em 15/02/2027 e selos de governo em "Deceptive Behavior"). **Tabela de prazos (lida 30/12 04h23 UTC):** 27/01/2027 (5 regras; a de desconto por elegibilidade não nos afeta) e 15/02/2027 (memória e DEX, nos afeta). Nada novo em março.
+- **Estado dos nossos prazos:** forma de recebimento do Play (047) venceu em 24/12 sem confirmação no Console registrada; trader: linha ao Davi passou de 28/12 para 01/01 (interno 15/01; Google 01/02/2027); Apple, classificação etária: 12/01/2027 (faltam 13 dias).
+- **Vitrine sem verba:** lidas as páginas oficiais de In-App Events (Apple) e Conteúdo promocional (Play) → aula de 30/12. Regras que valem pra nós: sem preço na metadata do evento (rejeição), Play sem texto na arte e só pra app com acesso às "Premium growth tools".
+- Fontes: https://developer.apple.com/news/ · https://support.google.com/googleplay/android-developer/announcements/13412212 · https://support.google.com/googleplay/android-developer/table/12921780 · https://developer.apple.com/app-store/in-app-events · https://support.google.com/googleplay/android-developer/answer/12932123
 
 ## 23/12/2026 · Conferência de prazos e páginas oficiais (professor-chefe) [OF, cópias de 20 e 21/12]
 - **Google Play, anúncios:** nenhum depois de 09/12/2026 (memória/DEX, selo de governo). Fonte: https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en

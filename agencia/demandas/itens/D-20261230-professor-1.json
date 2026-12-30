@@ -1,0 +1,27 @@
+{
+ "id": "D-20261230-professor-1",
+ "de": "professor",
+ "para": "mkt",
+ "copia": [
+  "master",
+  "master:secretario-do-conselho",
+  "trafego"
+ ],
+ "titulo": "Corretores: Plano B de 1 página se o checkout da Kavoo cair (Kavoo-Base suspende em 31/12 17h41) + 1 linha sim/não do checkout reserva pro Léo",
+ "por_que": "A Kavoo é ponto único de falha da venda e da entrega dos Corretores, que pagam o Protocolo. O Kavoo-Base está em carência com suspensão marcada para 31/12 17h41 (CEREBRO 29/12, ponta 1; 069 com o Léo); na carência de 01/12 o checkout caiu em 03/12. Checkout fora com anúncio ligado = gasto sem venda (lucro do dia negativo). Método em conhecimento/areas/infoprodutos/aulas/2026-12-30-contingencia-de-checkout-e-plataforma.md.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261230-professor-1.md com: (1) Plano B de até 1 página nos 3 cenários (checkout fora, entrega fora, saldo retido): quem percebe e como, 1º passo = pedir a pausa dos anúncios dos Corretores a quem opera a conta da Ana Paula (nunca pausar sozinho), recado ao Léo com print, atendimento pelo link direto do material, compra de teste antes de religar; (2) conferência escrita de que o material completo (PDF + 3 complementares + 2 planilhas) e o PDF do bump abrem pelo link direto sem login da Kavoo, ou 'não consegui conferir' dito; (3) 1 linha sim/não pronta pro Léo: 'abrimos conta numa 2ª plataforma com o mesmo produto, desligada, só pra emergência?', com o que precisa da Ana Paula e sem R$. Nada aberto, pago ou pausado por esta demanda.",
+ "prioridade": "P1",
+ "prazo": "2026-12-31T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-30T06:40:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-30T06:40:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 30/12)"
+  }
+ ]
+}

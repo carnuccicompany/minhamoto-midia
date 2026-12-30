@@ -46,3 +46,9 @@
 - Apple, ajuda do DSA (trader) no App Store Connect: https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-compliance-information · remoção na UE desde 17/02/2025: https://developer.apple.com/news/?id=einwn76m
 - NeoTeo, datas do trader no Play (01/12/2026, secundária): https://www.neoteo.com/en/google-play-sets-2027-dates-for-developer-status-and-address-disclosure
 - Obs. (23/12): a lista do Apple Developer News chega truncada aqui; abrir cada item pelo id.
+
+## Acrescentadas em 30/12/2026 (professor-chefe)
+- Apple, In-App Events (limites, texto, mídia, selos, métricas): https://developer.apple.com/app-store/in-app-events
+- App Store Connect Help, In-App Events (visão geral e selos): https://developer.apple.com/help/app-store-connect/offer-in-app-events/overview-of-in-app-events · https://developer.apple.com/help/app-store-connect/reference/in-app-events/in-app-event-badges
+- Play Console Help, Conteúdo promocional (envio, regras, métricas): https://support.google.com/googleplay/android-developer/answer/12932123 · https://support.google.com/googleplay/android-developer/answer/12932229 · diretrizes (PDF): https://services.google.com/fh/files/helpcenter/google_play_promotional_content_guidelines.pdf
+- A abrir na próxima (não abriram em 30/12): https://support.google.com/googleplay/android-developer/answer/12929029 (tipos e duração) · /answer/12929944 (tamanhos)
