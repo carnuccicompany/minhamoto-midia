@@ -448,3 +448,8 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - fiz: coleta 29/12 16:17Z (Play 1, App Store 6). Nenhuma avaliação nova sem resposta na loja; pendentes (Play d891710e 1★, App Store 3★ ...7784) já têm rascunho e já foram avisadas. Nada escrito nem publicado. Sem extra novo.
 - aprendi: coleta levou ~4 min (dois sleeps curtos). HEAD solto de novo (`git checkout main`).
 - pendente: OK do Léo nos rascunhos já avisados (não reavisar).
+
+## 2026-12-30 13:20
+- fiz: coleta 30/12 16:17Z (Play 1, App Store 6). Nenhuma avaliação nova sem resposta na loja; pendentes (Play d891710e 1★, App Store 3★ ...7784) já têm rascunho e já foram avisadas. Nada escrito nem publicado. Sem extra novo.
+- aprendi: coleta levou ~4 min (sleeps curtos separados). HEAD solto de novo (`git checkout main`).
+- pendente: OK do Léo nos rascunhos já avisados (não reavisar).
