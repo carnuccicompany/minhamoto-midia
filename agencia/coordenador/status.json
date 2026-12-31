@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-30T08:39:00-03:00",
+ "rodada": "2026-12-30T21:39:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "todas as MM habilitadas com último run SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado por falha.",
+  "resumo": "todas as MM habilitadas com último run SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: 0 P1 aberta/devolvida (4 P1 em_andamento; trafego-1 e master-1 venceram 29/12, ~1 dia, não 2d+) e 0 atrasadas 2d+; a Mesa semanal já roda hoje 10h37 BRT",
+  "Mesa de Demandas NÃO disparada (0 P1 aberta/devolvida, 0 atrasadas 2d+; Mesa já rodou hoje)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -27,11 +27,11 @@
   "Google Play (047): prazo de 24/12 passou sem confirmação nos arquivos; já avisado em 24/12, sem novo aviso; segue na PENDENCIAS/Briefing"
  ],
  "insights_diario": {
-  "data_utc_hoje": "2026-12-30",
+  "data_utc_hoje": "2026-12-31",
   "alerta": false,
   "ultimo_arquivo": "dados/insights-2026-12-30.json",
   "erros": [],
-  "linha": "último insights-2026-12-30.json coletado 2026-12-30T06:56-03:00 BRT · arquivo de hoje existe · erros vazio"
+  "linha": "último insights-2026-12-30.json coletado 2026-12-30T06:56-03:00 BRT · aguardando o cron das 23h41 BRT · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
@@ -40,7 +40,7 @@
   "P1_entregue_aguardando_conferencia": [
    "D-20261225-professor-1"
   ],
-  "mesa": "rodou 28/12 23h; Mesa semanal agendada hoje 10h37; sem disparo extra"
+  "mesa": "Mesa rodou 30/12 10h37 BRT; 0 P1 aberta/devolvida, 0 atrasadas 2d+ (produto-3 P2 devolvida vence hoje); não disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
