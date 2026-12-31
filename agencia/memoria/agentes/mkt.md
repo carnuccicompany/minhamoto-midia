@@ -284,3 +284,11 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 30/12/2026)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: Plano B aceito sem devolução e a Kavoo sem queda na virada.
+
+## 2026-12-31 (Conselho, rodada 1)
+- fiz: li ficha, estrutura, playbook, NUCLEO, memória, agenda, decisões, fios, quadro, boletim, metas, coordenador, resumo-pct.json, CEREBRO/PENDENCIAS (Kavoo). Escrevi agencia/conselho/rodadas/2026-12-31/mkt-r1.md; criei D-20261231-mkt-1 (Moneypenny) e -mkt-2 (Escobar); aceitei D-20261228-mkt-2 conferindo as linhas citadas.
+- aprendi: (1) resumo-pct.json de 30/12: Meta 23 a 29/12 com custo por compra 54% do teto e lucro/dia ~10% da meta (22 a 28/12: 49% e ~13%); AP-4 sem entrega há 5 dias; UTMify sem leitura desde 28/12. (2) Fonte secundária (komunikate.co, dez/2026): Pixel conta conversão no aparelho desde 12/11, ligado por padrão; pode explicar a divergência Meta × UTMify nos dois sentidos; oficial não abriu (WebFetch na página da Meta foi negado). (3) carnucci-dados segue negado.
+- pendente: Kavoo-Base 31/12 17h41 (sim/não do Léo); compra de teste; leitura de 03/01; Abecip oficial (mercado-2).
+
+## Minha ambição (atualizada em 31/12/2026)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: checkout provado depois da virada e a 053 só com portão cumprido, sem queda na Kavoo.

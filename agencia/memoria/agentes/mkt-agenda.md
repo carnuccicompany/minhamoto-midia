@@ -139,3 +139,9 @@
 
 ## Atualização 2026-12-30
 - Entreguei D-20261230-professor-1 (P1). Eu devo: ver se o Léo respondeu os 2 sim/não (checkout reserva; link aberto dos 4 bumps) e se a Kavoo-Base foi renovada antes de 31/12 17h41; depois da virada, compra de teste antes de qualquer verba nova (053). Cobrar: Léo (sim/não), Moneypenny (calendário por plano, 2 linhas Kavoo). Black Friday: NÃO. Pix: cancelado.
+
+## Atualização 2026-12-31 (rodada 1)
+- Iniciativa: "Virada sem queda: checkout provado antes de verba" (Kavoo renovada hoje 17h41, compra de teste dos 8 checks 01 ou 02/01, só então a 053). Alvo (hipótese, base Meta 08 a 14/12): clique → início ~16% → ~20% = custo por venda ~20% menor, compra ÷ início sem cair mais de 5% relativo; leitura 03/01 (D-20261228-mkt-3). Depende do Léo (renovar, sim/não, compra de teste), UTMify logada.
+- Número: sem dado de venda (UTMify parada desde 28/12 ~10h50). Pela Meta 23 a 29/12: custo por compra 54% do teto (49% antes), lucro/dia estimado ~10% da meta (13% antes).
+- Criei D-20261231-mkt-1 (Moneypenny, P1 01/01 09h, Kavoo renovou?) e -mkt-2 (Escobar, P2 03/01 12h, medição no dispositivo do Pixel). Aceitei D-20261228-mkt-2 (Disney, J2) no dia da entrega.
+- Eu devo: conferir D-20261228-mkt-1 (Turing, hoje 12h) e as 2 novas no dia da entrega. Cobrar: Turing (D-20261215-mkt-1, D-20261203-mkt-2), Greco (mercado-2), Léo via Shelby (069, 032, 053, 026). Black Friday: NÃO. Pix: cancelado.

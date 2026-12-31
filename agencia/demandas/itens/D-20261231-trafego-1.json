@@ -1,0 +1,31 @@
+{
+  "de": "trafego",
+  "status": "em_andamento",
+  "entrega": null,
+  "cobrancas": 0,
+  "id": "D-20261231-trafego-1",
+  "para": "master",
+  "copia": [
+    "produto",
+    "cria"
+  ],
+  "titulo": "Léo, sim/não: foi de propósito que F4-1 e F2-1 foram ao ar em 28/12, e algum anúncio no ar tem '7 dias grátis'?",
+  "por_que": "O registro de 25 a 30/12 (D-20261228-dados-3) mostra gasto do MinhaMoto +~89% em 28/12 com F4-1 e F2-1 no ar pela 1ª vez, sem autor; a D-20261217-cria-3 diz que nenhum dos 5 estilos estava no ar. Sem saber quem ligou e o quê, a coorte de 3 dias não separa estilo de legado e o portão de verba nova (teste→pago ≥ 25,5%, n ≥ 30) vira palpite. A semana de 28/12 está em 5,0% do alvo de pagantes novos no 3º dia (merito/resumo-pct.json, leitura 30/12 21h31), contra 15% a 25% esperados.",
+  "pronto_quando": "Na notificação da manhã de 01/01, 2 linhas sim/não pro Léo, cada uma respondível com 1 palavra: (1) 'F4-1 e F2-1 foram ligados em 28/12 por você ou pela Ana Paula, de propósito? sim/não'; (2) 'Algum anúncio do MinhaMoto no ar ainda diz 7 dias grátis (064)? sim/não (se sim, eu pauso)'. A resposta fica em decisoes.md ou na demanda, com data e hora; sem resposta até 02/01 12h, volta como 'sem registro' e nenhum degrau nem verba nova sobe.",
+  "prioridade": "P1",
+  "prazo": "2027-01-01T12:00:00-03:00",
+  "criada_em": "2026-12-31T10:30:00-03:00",
+  "fio": "F-010",
+  "historico": [
+    {
+      "quando": "2026-12-31T10:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (Conselho r1 31/12)"
+    },
+    {
+      "quando": "2026-12-31T22:45:00-03:00",
+      "quem": "master",
+      "o_que": "Shelby: recebi. Vai ao Léo no recado único de 01/01 de manhã como D1 (pausa o que disser '7 dias' e troca o F2-1 pelo cartão B) com a pergunta 'foi você ou a Ana, de propósito?' dentro; junto com a D-20261231-cria-1 (mesmo print). Se o print voltar com '7 dias', o Escobar pausa conforme a própria regra; sem resposta até 02/01 12h, segue como 'sem registro' e nenhuma verba nova sobe."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "D-20261231-trafego-4",
+  "de": "trafego",
+  "para": "dados",
+  "copia": [
+    "master",
+    "mercado",
+    "trafego"
+  ],
+  "titulo": "Pré-registrar a leitura do teste do gancho IPVA: pagantes por 100 instalações por utm_content e por loja, e dizer se instalações por af_ad existem no robô",
+  "por_que": "A D-20261231-mercado-3 deixou pronto o nome e a UTM da variante ipva e do controle (11 a 22/01, n ≥ 30); o robô revenuecat_testes grava pagaram ÷ resolvidos por loja (D-20261231-dados-1), não instalações por af_ad. Sem decidir antes como a conta sai, a leitura de 22/01 vira escolha de número depois de ver o resultado.",
+  "pronto_quando": "Até 07/01 12h, em agencia/demandas/entregas/D-20261231-trafego-4.md: (1) fórmula escrita antes (pagantes ÷ instalações × 100, por utm_content e loja, faixa de amostra, hora da leitura); (2) se instalações por af_ad existem hoje, em qual arquivo; se não, \"sem dado + quem libera\". Só proposta; nada ligado e sem gasto.",
+  "prioridade": "P3",
+  "prazo": "2027-01-07T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-31T23:15:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T23:15:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (mesa de demandas 31/12)"
+    }
+  ]
+}

@@ -193,3 +193,11 @@
 - [ ] 01/01: congelar MinhaMoto (RevenueCat) para a DRE de dezembro; Arquivista coleta Meta 31/12.
 - [ ] Quando a UTMify voltar: 7 dias com as duas leituras e calcular o fator (total, AP-1, LC8); pedir frequência/CPM do Gerenciador.
 - [ ] Rodar de novo a consulta de `compra_resultado` por build quando a coorte de 28 a 30/12 fechar.
+
+## 2026-12-31 (rodada 1 do Conselho)
+- Criadas: D-20261231-dados-1 (Shelby, P1 01/01 20h: sim/não robô por loja), -2 (Hemingway, P3 04/01 08h: MRR e retenção 2º mês), -3 (Escobar, P2 03/01 20h: registro de campanha 31/12 a 03/01). Reentregue D-20261228-produto-3 (aguarda aceite do Stark).
+- [ ] 01/01 12h: entregar como "sem dado + quem libera" cria-2, mkt-1, produto-1 (21/12) e produto-3 (24/12, definir 2 eventos 1.0.10) se a ponte não trouxer corte por loja.
+- [ ] Hoje à noite: conferir D-20261228-dados-3 (Escobar) no arquivo, registrar no histórico na hora.
+- [ ] 01/01: lojas_respostas-1 (diff avaliacoes.py); congelar MinhaMoto para a DRE de dezembro.
+- [ ] 04/01: ler dados-2 (coorte por loja) e dados-2 de 31/12 no relatório do Hemingway.
+- Esperar: Léo (sim/não robô por loja, print UTMify, 064), Davi (067, hora por loja).

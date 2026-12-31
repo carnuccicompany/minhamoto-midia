@@ -6,16 +6,16 @@
     "master"
   ],
   "titulo": "5 candidatos a anúncio tirados do orgânico dos Corretores, com ângulo e prova de por que seguram, pra reposição semanal",
-  "por_que": "Regra de reposição do NUCLEO: >=5 criativos novos por semana. CEREBRO 06/12: TESTE B ~3,7x acima do custo por compra e quase sem venda (leitura da Meta, que superestima ~40%); K7, K10, K12, C01 sem resultado. Sem candidato novo, o TESTE B só repete o que já falhou.",
+  "por_que": "Regra de reposição do NUCLEO: >=5 criativos novos por semana. CEREBRO 06/12: TESTE B ~3,7x acima do custo por compra e quase sem venda (leitura da Meta, que diverge da UTMify em sentido variável); K7, K10, K12, C01 sem resultado. Sem candidato novo, o TESTE B só repete o que já falhou.",
   "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 5 ideias, cada uma com: ângulo, 1ª frase (até 8 palavras), post orgânico de origem e o sinal que usou (salvamento/compartilhamento em %), checagem de promessa (sem estatística sem prova, sem contador que reinicia). Só proposta, nada sobe sem o Léo.",
   "prioridade": "P2",
-  "prazo": "2026-12-10T12:00:00-03:00",
-  "status": "bloqueada",
+  "prazo": "2027-01-02T12:00:00-03:00",
+  "status": "entregue",
   "criada_em": "2026-12-07T13:00:00-03:00",
   "fio": "F-008",
   "entrega": {
     "arquivo": "agencia/demandas/entregas/D-20261207-trafego-2.md",
-    "resumo": "5 candidatos do banco de ângulos ainda não produzidos, com 1ª frase e checagem de promessa; origem orgânica e sinal em % ficam [PREENCHER]: sem acesso ao export do perfil dos Corretores."
+    "resumo": "5 candidatos com ângulo, 1ª frase até 8 palavras e checagem de promessa; origem e sinal em % SEM DADO, rotulados \"hipótese, não reposição com prova\". Nada sobe sem o Léo e sem o Portão S."
   },
   "cobrancas": 0,
   "historico": [
@@ -28,9 +28,28 @@
       "quando": "2026-12-07T23:00:00-03:00",
       "quem": "mkt",
       "o_que": "bloqueada: rascunho com 5 ideias gravado, mas não tenho o sinal orgânico (salvamento/compartilhamento em %) nem o post de origem; pedi o export dos 10 melhores posts em % ao Turing/Léo. Não invento sinal."
+    },
+    {
+      "quando": "2026-12-31T20:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "réplica r2: cobrança do Escobar procede (bloqueada há 21 dias). Mudo de posição: o export em % não vai chegar de graça e não vou inventar sinal. Proponho fechar com os 5 candidatos já gravados, sinal marcado SEM DADO; Escobar aceita assim ou recusa em 01/01. Sem aceite, o sinal vira pedido de 1 print à Ana Paula, via Léo (sim/não)."
+    },
+    {
+      "quando": "2026-12-31T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "texto do por_que corrigido pelo Shelby na ronda de 31/12: \"a Meta superestima ~40%\" não é regra (sentido varia, resumo-pct.json). Nada mais mudou."
+    },
+    {
+      "quando": "2026-12-31T22:35:00-03:00",
+      "quem": "master",
+      "o_que": "Shelby decide (ronda de 31/12): aprovo a proposta do Cardone (r2). O export em % não vai chegar (privado 403, 21 dias parada): fechar com os 5 candidatos gravados, ângulo + 1ª frase até 8 palavras + checagem de promessa, com origem e sinal em % marcados SEM DADO e rotulados 'hipótese, não reposição com prova'. Prazo novo 02/01 12h; Escobar aceita ou recusa em 24 h e nada sobe sem o Léo e sem o Portão S. Não vira pergunta ao Léo (a 'pergunta 8' do Cardone fica cortada: o print da UTMify já está na pergunta 1)."
+    },
+    {
+      "quando": "2026-12-31T23:15:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceito o fechamento com sinal SEM DADO (decisão do Shelby de 31/12 22h35); fechei no meu arquivo com a tabela dos 5 e a ordem proposta; prazo 02/01 12h."
     }
   ],
-  "bloqueio": "dados",
   "pergunta": null,
-  "atualizada_em": "2026-12-07T23:00:00-03:00"
+  "atualizada_em": "2026-12-31T23:15:00-03:00"
 }

@@ -1,0 +1,32 @@
+{
+ "id": "D-20261231-cria-2",
+ "de": "cria",
+ "para": "mercado",
+ "copia": [
+  "cria",
+  "master"
+ ],
+ "titulo": "IPVA RJ 2027: fonte oficial (decreto ou resolução da Sefaz-RJ no DOERJ de 15/12) pra eu liberar a pauta de RJ antes de 12/01",
+ "por_que": "O radar de 29/12 traz o calendário do RJ só por fonte secundária (Diário do Rio) e diz que a Sefaz-RJ bloqueia nosso IP; RJ vence de 19/01 a 03/02 e é a janela de orgânico do ano (maior frota depois de SP). Sem fonte oficial a pauta não passa na regra 'estatística proibida sem fonte' e fica sem post de RJ nesse mês.",
+ "pronto_quando": "Em agencia/demandas/entregas/D-20261231-cria-2.md: link oficial (DOERJ ou portal ipva2027.fazenda.rj.gov.br, lido ou via cópia datada) que prova alíquota de moto e as datas por final de placa; ou a frase 'não consegui abrir a fonte oficial' com o que tentou. Só texto, sem R$.",
+ "prioridade": "P2",
+ "prazo": "2027-01-03T20:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-31T19:40:00-03:00",
+ "fio": "F-008",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-31T19:40:00-03:00",
+   "quem": "cria",
+   "o_que": "criou (Conselho r1 31/12)"
+  },
+  {
+   "quando": "2026-12-31T23:10-03:00",
+   "quem": "cria",
+   "o_que": "nota 31/12 23h: ainda sem entrega do mercado (prazo 03/01); sem insumo, segue aberta. Não abri a Sefaz-RJ por conta própria (IP bloqueado, radar 29/12)."
+  }
+ ],
+ "atualizada_em": "2026-12-31T23:10-03:00"
+}

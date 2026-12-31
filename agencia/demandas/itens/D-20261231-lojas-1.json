@@ -1,0 +1,25 @@
+{
+  "de": "lojas",
+  "status": "aberta",
+  "criada_em": "2026-12-31T19:50:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "id": "D-20261231-lojas-1",
+  "para": "lojas:respostas-as-avaliacoes",
+  "copia": [
+    "lojas"
+  ],
+  "titulo": "2 rascunhos de evento no app (Apple) e de conteúdo promocional (Play) só com recurso real do app, sem preço, \"grátis\", \"teste\" ou \"dias\"",
+  "por_que": "NUCLEO lojas §2.11 (aula 30/12): vitrine sem verba na busca/ficha. Hoje a ficha é o único canal sem custo e a meta é assinante pago novo (5% do alvo na semana de 28/12 a 03/01, leitura 30/12 21h31, amostra <30, resumo-pct.json). Sem linha de base de visita→instalação (D-20261120-lojas-3 bloqueada), então é aposta pequena, só texto.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261231-lojas-1.md com 2 rascunhos (nome do evento até 30 car., descrição curta até 50, longa até 120; texto do Play sem texto na arte), cada um com a tela/recurso da 1.0.9 que sustenta (fato em conhecimento/02-produto.md, ex.: plano de revisão por modelo e km), contagem de caracteres por script, 0 achados de preço/grátis/teste/dias/vitalício, e a linha sim/não pro Léo. Nada vai à loja.",
+  "prioridade": "P3",
+  "prazo": "2027-01-07T18:00:00-03:00",
+  "historico": [
+    {
+      "quando": "2026-12-31T19:50:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (r1 do Conselho 31/12)"
+    }
+  ]
+}

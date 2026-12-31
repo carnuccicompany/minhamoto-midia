@@ -1,0 +1,27 @@
+{
+  "id": "D-20261231-mercado_radar-de-concorrentes-2",
+  "de": "mercado:radar-de-concorrentes",
+  "para": "produto",
+  "copia": [
+    "mercado",
+    "master"
+  ],
+  "titulo": "Decidir com a tabela: o espaço 'lembrete de IPVA que já sabe a data do estado' justifica pedir o gancho ao Davi?",
+  "por_que": "A D-20261231-produto-1 mostra que, nas vitrines, só o Drivvo cita lembrete de IPVA (por data que o usuário define) e nenhum app de manutenção cita calendário por UF; a janela de SP/PR/RJ é 11 a 22/01. Falta o Produto cruzar com o que o código já faz (documentos-tela.tsx) antes de pedir ao Davi.",
+  "pronto_quando": "Linha no arquivo da demanda com 'pede ao Davi: sim/não' e o motivo em 2 linhas, sem preço nem prazo de teste. Anúncio não pode dizer 'nenhum concorrente faz' (só 'na vitrine deles não aparece').",
+  "prioridade": "P3",
+  "prazo": "2027-01-07T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-31T23:30:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T23:30:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "criou"
+    }
+  ],
+  "atualizada_em": "2026-12-31T23:30:00-03:00"
+}

@@ -8,10 +8,13 @@
 > **S2 · Pixel + servidor:** a Purchase aparece com origem "Navegador" **e** "Servidor" (API de Conversões) e diz "desduplicado"? sim/não. Se só Navegador: "só Pixel" (a Kavoo pode não mandar pelo servidor; hoje é **SEM DADO**). *[confirmar: detalhes do evento → origem/desduplicação]*
 > **S3 · Uma Purchase só, com valor e moeda:** existe só uma Purchase e ela traz valor e moeda, e nenhuma foi criada por evento automático? sim/não. *[confirmar: Configurar eventos → Eventos automáticos / Gerenciar eventos → Adicionados / Histórico; vale até 10/01]*
 > **S4 · Razão do dia:** compras da Meta de ontem ÷ pedidos pagos de ontem (Kavoo ou UTMify). Entre 0,8 e 1,1? sim/não (mande os dois números por print; eu faço a conta).
+> **S5 · Medição no dispositivo (D-20261231-mkt-2, 31/12):** Gerenciador de Eventos → Fontes de dados → Pixel dos Corretores → Configurações: a "medição no dispositivo" (on-device) está ligada ou desligada? sim (ligada) / não (desligada), com print. *[caminho e nome do item: confirmar na tela; pista de imprensa de dezembro, a página oficial da Meta não abriu, então não é fato]* **Não ligue nem desligue nada.**
 > **Extra (eventos automáticos, mesma tela):** "Compra" automática ligada? "Match more events" ligado? Só anote, **não ligue nada**.
 
-Leitura: S1–S4 todos sim ⇒ portão S "sim". Qualquer não ou sem print ⇒ **"sinal não provado"**: a 053 não sobe e o motivo vai pro NOTAS. EMQ < 6 [ESP, página oficial não fixa número] não para campanha: vira 1 pergunta ao Léo sobre o que o checkout manda (e-mail e telefone em hash), só com a política de privacidade da página cobrindo o envio.
+Leitura: S1–S4 todos sim (o S5 não reprova o portão: só decide qual fonte a regra da 053 usa, abaixo) ⇒ portão S "sim". Qualquer não ou sem print ⇒ **"sinal não provado"**: a 053 não sobe e o motivo vai pro NOTAS. EMQ < 6 [ESP, página oficial não fixa número] não para campanha: vira 1 pergunta ao Léo sobre o que o checkout manda (e-mail e telefone em hash), só com a política de privacidade da página cobrindo o envio.
 Cada resposta registra: data, hora, conta, conjunto de dados, quem tirou o print.
+
+> **Com a resposta do S5 (1 linha):** se **ligada**, a regra da 053 usa **pedidos pagos da UTMify**, não a compra da Meta, e o fator Meta ÷ UTMify só com 7 dias das duas fontes; se **desligada** ou sem print, vale a regra atual sem mudança.
 
 ## (2) Regra da razão (entra no pacote da 053)
 > **Razão = compras da Meta de ontem ÷ pedidos pagos de ontem. Acima de 1,1 por 2 dias seguidos = suspeita de duplicata ou compra disparando no Pix gerado: a escala congela (nada sobe; nada volta por isso) até a causa estar no NOTAS.** Abaixo de 0,8 = evento perdido: não é motivo de subir, é motivo de olhar o Pixel/servidor. Faixa 0,8–1,1 é a referência da aula (ESP, G2); ajusto com 14 dias medidos.

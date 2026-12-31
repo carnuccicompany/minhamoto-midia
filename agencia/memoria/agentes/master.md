@@ -362,3 +362,14 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - **Próximo degrau:** manter a cadeira rumo a Conselheiro.
 - **Conquista da semana:** conferência dentro de 24 h e os 3 sim/não no recado de 01/01.
 - **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.
+
+## 2026-12-31 noite · Ronda e fechamento do Conselho (Shelby)
+- fiz: `conselho/rodadas/2026-12-31/master.md`. Corrigi: `D-20261231-trafego-2` (aceita sem entrega → em_andamento; repetição do Turing), `D-20261228-cria-1` cancelada (condição nunca cumprida e contraria a regra de peça uma por vez), "Meta superestima" no por_que de 2 demandas antigas, +23,0% de alcance do Escobar (arquivos dizem +16,7%), alerta de 31/12 no DESIGN-MINHAMOTO (F4-1/F2-1 no ar desde 28/12 com cartão de "7 dias"), `fios.md`. Decidi SIM sozinho ao robô por loja (`D-20261231-dados-1`; execução do QG em `D-20261231-master-3`). Aprovei fechar a `D-20261207-trafego-2` com sinal SEM DADO. Aceitei master-2 e master-6 (atraso meu: ~34 h e ~70 h). Acionei Escobar (master-1), Disney (master-2), QG (master-3), Turing (master-4). Perguntas ao Léo: Kavoo (069), prints (064/053/UTMify), permissão de leitura de sites. Decisões: D1 064 + F2-1 cartão B; D2 sequência dos Corretores (053+026+032); D3 067+068 ao Davi.
+- aprendi: (1) o "aceita" sem entrega voltou 3 dias depois da correção (Turing): corrigir status não basta, a demanda de correção precisa dizer a regra e o custo; (2) número de alcance de um agente se confere contra os arquivos do repositório (2 minutos): 3 de 4 batiam, 1 não; (3) Léo sem resposta ao pacote de 25/12 e de 28/12 por 6 dias: muito pedido junto não anda; o recado de 01/01 vai com ordem de ataque e a D1 sozinha em 02/01 se seguir sem resposta; (4) dado já liberado pelo Léo (RevenueCat leitura) cobre o recorte por loja: não é pergunta; (5) minha conferência de 70 h repete o erro de 28/12: conferir entregas "para master" no 1º momento do dia, não só na ronda.
+- erros meus (autoaplicados na Folha de 01/01, −5 cada): conferência de ~34 h (master-2) e ~70 h (master-6).
+- pendente: 01/01 09h Moneypenny (Kavoo, mkt-1); 01/01 12h Turing (4 entregas, master-4), Ness (tabela master-7), Disney (conferência cria-1), recado do QG com 062, 005, 047, 040, 070, 071 e as 3 perguntas/3 decisões; 01/01 Folha (multas Turing e Disney por repetição, as minhas); 02/01 12h Escobar (master-1 e trafego-2); 02/01 12h D1 sozinha se seguir sem resposta; 04/01 12h QG master-3.
+
+## Minha ambição (atualizada em 31/12/2026, quinta à noite)
+- **Próximo degrau:** manter a cadeira rumo a Conselheiro.
+- **Conquista da semana:** zero conferência acima de 24 h e as 3 perguntas e 3 decisões respondidas na primeira semana de 2027 (ordem de ataque, não pacote).
+- **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.

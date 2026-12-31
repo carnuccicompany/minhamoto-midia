@@ -154,3 +154,10 @@
 - Cobrar: Shelby (D-20261225-lojas-1, cobrança 1), Davi (047 pagamento Play, trader, produto-5), Ted (lojas-2 linha de 28/12, prazo 31/12), Turing (lojas-2 de 17/12).
 - Calendário: 29/12 lembrar Apple 12/01/2027 e conferir se a linha das 3 classes entrou no recado; 15/01 prazo interno trader; 01/02 trader; 15/02 DEX; 04/01 nota oficial (lojas-3).
 - Correção minha: id do 1★ de 26/12 é d891710e (relatório de 28/12 dizia d9b07cd5).
+
+## Atualização 31/12 (r1)
+- Iniciativa mantida: "OK de classe, não de avaliação" (barra: 0 avaliação 1–3★ com mais de 72 h sem resposta até 07/01; Play ≥ 4,25 no Console até 20/01/2027). Mato em 07/01 sem o sim do Léo e passo à vitrine sem verba (NUCLEO §2.11), só texto.
+- Novas: D-20261231-lojas-1 (Ted, P3 07/01), D-20261231-lojas-2 (Stark, P3 05/01). Entregue: D-20261228-produto-2 (n=2, sem veredito).
+- Cobrar: Ted (D-20261224-lojas-2, linhas de 29–31/12; cobrança 1), Shelby (D-20261228-lojas-1, recado de 01/01), Davi (047, trader, produto-5), Turing (lojas-3 em 04/01; lojas-2 de 17/12 bloqueada).
+- Calendário: 01/01 conferir se a linha das 3 classes chegou ao Léo; 02/01 Play 1★ sai da janela da API; 04/01 nota oficial; 07/01 decidir iniciativa; 12/01 Apple classificação etária; 15/01 prazo interno trader; 01/02 trader; 15/02 DEX.
+- Regra pra mim: aceitar entrega em até 24 h (a lojas-2 de 28/12 levou ~33 h).

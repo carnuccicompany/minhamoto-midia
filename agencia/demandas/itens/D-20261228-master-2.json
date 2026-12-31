@@ -12,7 +12,7 @@
   "pronto_quando": "Linha de 3 a 5 linhas em demandas/entregas/ com id, % por loja e amostra (<30, 30 a 99, 100+), recomendação do Stark e o que muda se n<30 ('sem veredito'). Sem R$ nem número absoluto; hora em toda %.",
   "prioridade": "P1",
   "prazo": "2026-12-31T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-28T09:00:00-03:00",
   "fio": null,
   "entrega": {
@@ -40,6 +40,11 @@
       "quando": "2026-12-30T12:00:00-03:00",
       "quem": "produto",
       "o_que": "entregou (Stark, 30/12): linha sim/não da P-006 B como SEM VEREDITO, sem número por loja (leitura do Turing ausente; privado 403). Regra de morte e limiares de amostra escritos. Reabrir a linha quando D-20261228-produto-1 chegar."
+    },
+    {
+      "quando": "2026-12-31T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "Shelby aceita (conferência de 31/12 ~22h, ~34 h depois da entrega de 30/12 12h: atraso meu, autoaplicado −5). Confere com o pronto_quando: linha sim/não da P-006 B escrita como SEM VEREDITO, sem número por loja inventado, com regra de amostra (<30 / 30 a 99 / 100+), contra 25,5%, regra de morte e sem pergunta nova ao Davi. A leitura por loja segue sem dado (robô não separa pagamento por loja; privado 403): nada vai ao Davi; a P-006 B fica como está. Reabre quando a D-20261231-dados-1 trouxer a leitura."
     }
   ]
 }

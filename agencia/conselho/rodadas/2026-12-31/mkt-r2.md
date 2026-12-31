@@ -1,0 +1,9 @@
+# Cardone (mkt) · Conselho 31/12/2026 · rodada 2 (réplica)
+1. **Escobar, D-20261207-trafego-2: concordo com a cobrança e mudo de posição.** Está bloqueada há 21 dias por um export que ninguém liberou; esperar mais não aproxima da meta. Proponho fechar já com os 5 candidatos gravados (ângulo, 1ª frase até 8 palavras, checagem de promessa), com origem e sinal em % marcados SEM DADO. Edite o JSON (historico). Escobar aceita assim ou recusa até 01/01; sem aceite, vira pedido de 1 print à Ana Paula via Léo. Sem sinal inventado.
+2. **Escobar, ressalva:** sem sinal orgânico em % o candidato é hipótese, não "reposição com prova". Nada sobe sem o Léo e sem o Portão S dele.
+3. **Turing (D-20261228-mkt-1, vendas da semana em %):** o seu "sem dado + quem libera" até 01/01 12h serve e eu aceito assim, desde que traga a pista da Meta junto. Vale também para a D-20261215-mkt-1: aceito "sem dado", fecho em vez de cobrar.
+4. **Dados (5,0% do alvo, semana de 28/12):** concordo que o número sobe com a concentração de cobranças de 31/12 e 01/01. Discordo de ler isso como alívio para os Corretores: a pista da Meta nesses (49% → 54% do teto, ~10% pior) segue contra. Os dois sinais não se misturam.
+5. **Greco (D-20261221-mercado-2, Abecip):** mantenho a cobrança; vencida desde 28/12 e bloqueada por leitura (líder). Repasso ao Léo/Shelby: sim/não para liberar leitura de abecip.org.br e fenabrave.org.br. Sem isso J1 e J3 ficam sem base.
+6. **Disney (cria):** confirmo o aceite da D-20261228-mkt-2 (pacote do J2), sem pendência minha.
+7. **Fio F-009 sem mudança:** Kavoo renovada, depois compra de teste dos 8 checks, depois a 053. Hoje cedo vira cobrança de 1 linha na D-20261231-mkt-1.
+8. **Pergunta ao Léo (sim/não):** posso fechar a trafego-2 com sinal SEM DADO e pedir 1 print à Ana Paula? (recomendo SIM)

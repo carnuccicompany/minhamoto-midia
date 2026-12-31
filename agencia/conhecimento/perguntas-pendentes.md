@@ -78,3 +78,8 @@ Os diretores juntam aqui o que falta saber (o Shelby filtra). O Léo responde no
 - 064: os 2 anúncios legados do MinhaMoto dizem "7 dias grátis"? Se sim, pausar; no mesmo minuto, 1 print do Gerenciador de Eventos (EMQ) (Disney, Turing, Escobar, Stark, Bezos).
 - 067: o Davi liga a integração RevenueCat → PostHog (Turing, Stark).
 - UTMify: logar no Chrome da Carnucci ou 1 print dos 7 dias em % (Turing, Escobar, Cardone).
+
+## Aprovadas pelo Shelby, Conselho 31/12/2026 (sim/não; detalhes em conselho/rodadas/2026-12-31/master.md)
+- 069: a Kavoo-Base foi renovada e o checkout dos Corretores abre? Se suspensa, pausa AP-1 e LC8 até voltar? (Cardone, Escobar)
+- 064 e 053: 2 prints no mesmo toque: (a) Gerenciador com os 5 anúncios no ar (cartão final e texto: diz "7 dias"?) e (b) UTMify "7 dias" e "Ontem" em %. F4-1/F2-1 foram ligados em 28/12 de propósito? (Escobar, Disney, Turing, Stark, Bezos, Cardone)
+- Permissão de leitura de abecip.org.br, fenabrave.org.br e Sefaz SP/PR/RJ nas sessões do Radar? (Greco, Cardone, Sun Tzu)

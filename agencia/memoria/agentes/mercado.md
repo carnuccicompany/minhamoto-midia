@@ -230,3 +230,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - fiz: escrevi conselho/rodadas/2026-12-28/mercado-r1.md; criei D-20261228-mercado-1 (Sun Tzu), -2 (Disney, cc Shelby) e -3 (Stark, cc Shelby); aceitei D-20261224-mercado-1 e -2; reentreguei D-20261225-professor-4 com fonte oficial (adendo em entregas/); atualizei a agenda.
 - aprendi: a Alesp abre pela ferramenta de leitura (cópia armazenada de 13/11); a isenção de moto está no art. 13, X, não no 9º; §2º: "somente aos veículos em situação regular, na data da ocorrência do fato gerador, quanto às obrigações relativas ao registro e licenciamento". Sefaz (sfp/fazenda) segue com robots/permissão negada. Abecip nov SBPE +26,9% a/a (Let's Money, 24/12, secundária). Regra: abrir a lei inteira e buscar a palavra-chave, não confiar no número do artigo da demanda; conferir entrega em até 24 h.
 - pendente: Abecip oficial (Sun Tzu), fato gerador/venda sem transferência/cilindrada (mercado-1), selo de licenciamento na 1.0.9 (mercado-3), print do paywall (Léo).
+
+## 2026-12-31 · Rodada 1 do Conselho
+- fiz: escrevi conselho/rodadas/2026-12-31/mercado-r1.md; criei D-20261231-mercado-1 (Sun Tzu, PR/RJ oficial), -2 (Disney, pauta PR) e -3 (Escobar, UTM); atualizei a agenda.
+- aprendi: Fazenda-PR (07/12) abre pelo WebFetch: moto até 170 cm³ isenta no PR (SP: 180). CG 160 e NXR160 (162,7) cabem nos dois. Fechado da Fenabrave de dezembro ainda não saiu. Semana de 28/12 em 5,0% (30/12 21h31).
+- pendente: condição da isenção do PR (licenciamento regular?), Abecip oficial, venda sem transferência SP, religar publicação, privado.

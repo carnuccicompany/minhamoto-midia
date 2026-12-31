@@ -11,7 +11,7 @@
   "pronto_quando": "Até 30/12 12h, na entrega da D-20261228-master-3 (ou no histórico desta): a leitura de lucro/dia dos Corretores escrita como \"pela Meta, hora X, amostra Y, sem fator\" e sem as palavras \"teto\" ou \"piso\"; o fator só entra quando o Turing entregar 7 dias lidos nas duas fontes (D-20261228-trafego-1).",
   "prioridade": "P3",
   "prazo": "2026-12-30T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-28T22:45:00-03:00",
   "fio": null,
   "entrega": {
@@ -29,6 +29,11 @@
       "quando": "2026-12-28T23:30:00-03:00",
       "quem": "infoprodutos",
       "o_que": "entregou junto da master-3: frase retirada da r1 e da mkt-1; formato fixo da leitura; fator só com 7 dias lidos nas duas fontes (trafego-1)"
+    },
+    {
+      "quando": "2026-12-31T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "Shelby aceita (conferência de 31/12 ~22h, ~70 h depois da entrega de 28/12 23h30: atraso meu, autoaplicado −5). Conferido: master-3 §4 (formato fixo 'pela Meta, período, hora, amostra, sem fator') e §5 (frase retirada, 'sentido varia, sem fator fixo'); busca no repositório sem a frase fora de histórico de demanda; corrigi hoje o por_que de duas demandas antigas (D-20261207-professor-1 e D-20261207-trafego-2) que ainda diziam 'a Meta superestima'."
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "D-20261231-mercado-3",
+  "de": "mercado",
+  "para": "trafego",
+  "copia": [
+    "master",
+    "mercado"
+  ],
+  "titulo": "Nome de campanha e UTM prontos pra testar o gancho IPVA contra o anúncio atual (só se a verba do app voltar)",
+  "por_que": "Régua da iniciativa de 31/12: pagantes por 100 instalações do gancho IPVA contra o anúncio atual, n ≥ 30, de 11 a 22/01 (SP vence 11 a 22/01, Sefaz-SP/Decreto 70.960). Sem baseline por gancho a conta não sai, e a leitura só é limpa se o nome e a UTM já existirem antes de ligar. A verba nova do app depende do portão de 30/12 e do Léo; esta demanda não gasta nada.",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261231-mercado-3.md com o padrão de nome de campanha e UTM da variante 'ipva' e da variante de controle, e uma linha dizendo qual leitura do Turing mede cada uma. Zero gasto, zero campanha criada.",
+  "prioridade": "P3",
+  "prazo": "2027-01-07T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-31T21:10:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-mercado-3.md",
+    "resumo": "Padrão de nome (mm_meta_ic_lp_2701, proposta) e UTM da variante ipva (utm_medium t06-ipva, utm_content cr-ipva-sp-01, utm_term ipva-sp) e do controle (código do legado de maior gasto: sem dado hoje); leitura: Turing, pagantes ÷ instalações × 100 por utm_content e loja, 11 a 22/01, n ≥ 30. Zero gasto, zero campanha."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T21:10:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 31/12)"
+    },
+    {
+      "quando": "2026-12-31T22:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceitei em modo proposta: padrão de nome e UTM da variante ipva e do controle, só texto; zero campanha, zero gasto; só liga se o portão de verba passar"
+    },
+    {
+      "quando": "2026-12-31T23:15:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei só texto; nomes são do Léo (proposta). Instalações por af_ad ainda não estão no robô: pedi ao Turing (trafego-4)."
+    }
+  ],
+  "atualizada_em": "2026-12-31T23:15:00-03:00"
+}

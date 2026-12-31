@@ -1,0 +1,35 @@
+{
+  "de": "lojas",
+  "status": "entregue",
+  "criada_em": "2026-12-31T19:50:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-lojas-2.md",
+    "resumo": "As 4 telas: NÃO têm deep link na 1.0.9 (ramo fix/codigo-amigo; main ainda 1.0.2). Só há links de login, senha, e-mail e confirmar-e-mail (https só /api/public/confirmar-email). Custo p/ criar: ~1 dia + 1 ciclo de loja (1.0.10), decisão do Davi."
+  },
+  "cobrancas": 0,
+  "id": "D-20261231-lojas-2",
+  "para": "produto",
+  "copia": [
+    "produto",
+    "lojas"
+  ],
+  "titulo": "Dizer, por tela da 1.0.9 (Garagem, Plano de revisão, Manutenção, Histórico), se existe rota de deep link que abre direto nela (sim/não) e em qual build",
+  "por_que": "Evento no app da Apple e conteúdo promocional do Play (NUCLEO lojas §2.11, aula 30/12) exigem deep link pra tela prometida; sem rota, o clique cai na Home e a promessa de anúncio→loja→app (decisão de 26/11) quebra. Ligado à D-20261231-lojas-1.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261231-lojas-2.md: tabela de 4 telas com sim/não, o esquema da rota (sem segredo) e a versão em que passou a existir, conferido no código; se nenhuma tiver, dizer qual precisaria e o custo em 1 linha pro Davi decidir. Nada muda no app.",
+  "prioridade": "P3",
+  "prazo": "2027-01-05T18:00:00-03:00",
+  "historico": [
+    {
+      "quando": "2026-12-31T19:50:00-03:00",
+      "quem": "lojas",
+      "o_que": "criou (r1 do Conselho 31/12)"
+    },
+    {
+      "quando": "2026-12-31T21:00:00-03:00",
+      "quem": "produto",
+      "o_que": "entregou (Stark, mesa 31/12) com arquivo:linha; fonte origin/fix/codigo-amigo 5951c61"
+    }
+  ],
+  "atualizada_em": "2026-12-31T21:00:00-03:00"
+}

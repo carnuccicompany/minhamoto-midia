@@ -11,7 +11,7 @@
  "pronto_quando": "Até 30/12 12h, linhas novas no arquivo agencia/demandas/entregas/D-20261224-dados-2.md (ou arquivo irmão), 1 por mudança: data, hora, o que mudou, código do anúncio, quem fez, fonte. Sem mudança: 'nenhuma mudança de 25 a 30/12, fonte X'. Só texto, sem R$.",
  "prioridade": "P2",
  "prazo": "2026-12-30T12:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-28T16:00:00-03:00",
  "fio": "F-010",
  "entrega": {
@@ -34,7 +34,12 @@
    "quando": "2026-12-30T11:30-03:00",
    "quem": "trafego",
    "o_que": "entreguei só com o que o repositório mostra; lacunas viram sem dado + quem libera. Nenhuma mudança minha."
+  },
+  {
+   "quando": "2026-12-31T15:30-03:00",
+   "quem": "dados",
+   "o_que": "conferi e ACEITEI. Conferido: l.6 vs decisoes.md:225 (verba nova fora até 30/12); l.7 (gasto +~89% de 28/12, F4-1/F2-1 pela 1ª vez, ~34%, sem registro de autor) vs merito/resumo-pct.json de 29/12 22h55 (commit 063c382, linha 61, leitura 29/12 21h31) e a versão de 28/12 (260e594: só 3 legados); l.8 vs decisoes.md:216 (064 sem resposta); l.9 e l.10 honestas como 'sem dado + quem libera'; nenhum R$ nem número absoluto. Prazo cumprido (entregue 30/12 11h30). Ressalvas, sem devolver: (1) l.25 ficou velha: o resumo-pct.json de 30/12 22h58 (linha 61) já mostra 29/12 com gasto ~26% abaixo de 28/12, mesmos 5 anúncios e F ~36%, sem pausa nem troca visível; (2) l.21 diz 'os 2 legados + 1' e o resto fala em 3 legados, tratar como 3; (3) a lacuna que importa (quem e hora de F4-1/F2-1, cartão no ar, recarga) segue aberta e depende do Léo/Ana Paula (print do Histórico da conta): fica em trafego-1/064, não nesta demanda."
   }
  ],
- "atualizada_em": "2026-12-30T11:30-03:00"
+ "atualizada_em": "2026-12-31T15:30-03:00"
 }

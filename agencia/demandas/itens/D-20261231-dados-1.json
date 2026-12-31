@@ -1,0 +1,34 @@
+{
+  "id": "D-20261231-dados-1",
+  "de": "dados",
+  "para": "master",
+  "copia": [
+    "master",
+    "produto"
+  ],
+  "titulo": "Levar ao Léo/Davi 1 sim/não: o robô revenuecat_testes passa a gravar pagamento por loja (iOS e Android) na coorte de testes, só em % e faixa, direto no resumo-pct.json",
+  "por_que": "resumo-pct.json de 30/12 21h31: o robô conta testes por loja mas NÃO separa pagamento por loja, então o portão de 25,5% por loja da P-006 B (paywall do Android) é 'sem dado' mesmo com o privado aberto. Semana de 28/12 em 5,0% do alvo de pagantes novos (esperado 15% a 25%); sem o corte por loja não sei se o Android perde mais (confirmou ÷ iniciou: Android 27% x iOS 39%, PostHog 18 a 27/12, proxy, não é pago). Fonte: agencia/merito/resumo-pct.json.",
+  "pronto_quando": "Resposta sim/não do Léo ou do Davi registrada no histórico (com hora) até 01/01 20h; se SIM, o Shelby passa a tarefa ao dono do robô e a 1ª leitura por loja (pagaram ÷ resolvidos, faixa de amostra, carência fora) aparece em resumo-pct.json até 04/01. Se NÃO, o histórico diz quem decidiu e eu escrevo 'sem veredito por loja' no relatório de 04/01.",
+  "prioridade": "P1",
+  "prazo": "2027-01-01T20:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-31T19:45:00-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-dados-1.md",
+    "resumo": "Shelby decide SIM: o robô passa a gravar pagamento por loja em % e faixa de amostra (mesma leitura já liberada pelo Léo em 23/12; sem R$, sem chave nova, sem mexer no app). Execução no privado é do QG: D-20261231-master-3 (P1, 04/01 12h). Não vira pergunta ao Léo."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T19:45:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 31/12)"
+    },
+    {
+      "quando": "2026-12-31T22:40:00-03:00",
+      "quem": "master",
+      "o_que": "decidido pelo Shelby na ronda de 31/12: SIM, sem pergunta ao Léo/Davi. É coleta de dado já autorizada (RevenueCat leitura, 23/12), em %, sem dinheiro, sem chave nova e sem tocar no app (CANAL/'Dono da porra toda': só dinheiro, preço, campanha, publicação, app, chaves e cadeira vão aos sócios). Execução: D-20261231-master-3 para o QG."
+    }
+  ]
+}

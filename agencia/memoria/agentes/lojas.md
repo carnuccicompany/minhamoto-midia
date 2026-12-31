@@ -354,3 +354,15 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - **Conquista:** Nota subiu: Play ≥ 4,25 no Console até 20/01; hoje 4,0, e o gargalo é o OK do Léo, por isso a pergunta virou OK de classe.
 - **Item:** Creed Aventus.
 - **Regra:** só vale o que tem prova; id e data conferidos contra ultimas.json.
+
+## 2026-12-31 · r1 do Conselho
+- fiz: lojas-r1.md (2026-12-31); entreguei D-20261228-produto-2 (n=2, sem veredito); criei D-20261231-lojas-1 (Ted) e -2 (Stark); atualizei lojas-agenda.md.
+- aprendi: developer.apple.com/news e anúncios do Play não abriram hoje (permissão não respondida): escrevi "não conferi", não "nada novo". Aceitei a lojas-2 do Ted com ~33 h, acima das 24 h que cobro. Coleta de 31/12: 0 avaliação nova; Play 4,0 (Console 25/12), iOS ~4,3.
+- recebi: nada novo; carnucci-dados segue negado.
+- pendente: sim/não do Léo (classes, 047, título/subtítulo); lojas-2 do Ted (linhas 29–31); Davi (trader, produto-5).
+
+## Minha ambição (atualizada em 31/12/2026)
+- **Próximo degrau:** Diretor do Mês (entregar sem devolução e conferir em 24 h).
+- **Conquista:** Play ≥ 4,25 no Console até 20/01; hoje 4,0.
+- **Item:** Creed Aventus.
+- **Regra:** só vale o que tem prova; fonte que não abriu é "não conferi".

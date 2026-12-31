@@ -1,0 +1,40 @@
+{
+  "id": "D-20261231-mkt-2",
+  "de": "mkt",
+  "para": "trafego",
+  "copia": [
+    "mkt",
+    "master"
+  ],
+  "titulo": "Corretores: somar 1 linha ao Portão S da 053: a 'medição no dispositivo' do Pixel (Meta, 12/11/2026) está ligada ou desligada?",
+  "por_que": "A Meta e a UTMify divergem nos dois sentidos (Meta ~60% da UTMify em 19/12, bate em 25/12, ~12% abaixo na janela de 28/12; decisoes 28/12): sem causa, o fator Meta÷UTMify e o freio 'razão > 1,1' da 053 viram chute. Fonte secundária de dezembro (https://komunikate.co/meta-ads-updates-december-2026/) diz que desde 12/11 o Pixel conta algumas conversões no aparelho, ligado por padrão fora da UE e do Reino Unido, e pode subir a conversão reportada sem mais venda; a página oficial da Meta não abriu nesta rodada, então é pista, não fato.",
+  "pronto_quando": "Até 03/01 12h, a linha do Portão S em D-20261228-professor-2 ganha a 5ª pergunta sim/não pro Léo ou a Ana Paula, com print do Gerenciador de Eventos (Fontes de dados > Pixel dos Corretores > Configurações; caminho marcado [confirmar] se não for conhecido): 'medição no dispositivo: ligada ou desligada?'. Com a resposta, 1 linha: se ligada, a regra da 053 usa pedidos pagos da UTMify, não a compra da Meta, e o fator só com 7 dias das duas fontes. Nada é ligado, desligado ou editado por esta demanda.",
+  "prioridade": "P2",
+  "prazo": "2027-01-03T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-31T10:00:00-03:00",
+  "fio": "F-009",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-mkt-2.md",
+    "resumo": "S5 (medição no dispositivo ligada ou desligada?) entrou na mensagem única do Portão S em D-20261228-professor-2, com o caminho do Gerenciador de Eventos [confirmar na tela] e a leitura em 1 linha (ligada: 053 usa pedidos pagos da UTMify). Pista de imprensa, não fato. Nada ligado nem editado."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T10:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    },
+    {
+      "quando": "2026-12-31T22:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceitei: ponho a 5ª pergunta (medição no dispositivo, ligada ou desligada) na linha do Portão S até 03/01 12h; nada é ligado nem editado"
+    },
+    {
+      "quando": "2026-12-31T23:15:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei: 5ª pergunta no Portão S, sem reprovar o portão; resposta do Léo/Ana Paula até 03/01 12h, senão \"sem dado\"."
+    }
+  ],
+  "atualizada_em": "2026-12-31T23:15:00-03:00"
+}

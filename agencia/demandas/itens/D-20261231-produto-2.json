@@ -1,0 +1,26 @@
+{
+  "id": "D-20261231-produto-2",
+  "de": "produto",
+  "para": "lojas",
+  "copia": [
+    "produto",
+    "lojas"
+  ],
+  "titulo": "Datar (ou declarar sem data) as 7 avaliações de 1★ do Play sem data no banco, e dizer se a de 'assinatura' continua sem resposta",
+  "por_que": "A D-20261228-produto-2 contou n=2 só com avaliações datadas, mas banco-frases.json tem 7 avaliações de 1★ do Play sem data (sementes de respostas.json); uma é queixa de assinatura (c27bc698, status rascunho). Se alguma cair depois de 18/12, o gatilho da F-010 (cobrança/teste/preço) está subcontado.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261231-produto-2.md: tabela com id curto, tema, data real (Play Console/API ou publicada_em/descartada_em de respostas.json) ou 'sem data possível', antes/depois de 18/12, e se segue sem resposta; atualizar o total n= da D-20261228-produto-2 (sem texto de cliente além de citação curta). Sem veredito se n<30.",
+  "prioridade": "P3",
+  "prazo": "2027-01-05T18:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-31T21:00:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T21:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Stark, mesa 31/12)"
+    }
+  ]
+}

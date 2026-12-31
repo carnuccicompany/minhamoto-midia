@@ -217,3 +217,13 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Aposta: substituição Meta ÷ 0,88 nos degraus 1–2 mantém o custo real ≤ 70% do teto (hipótese minha, pista de 1 janela não conferida; troco pelo fator do Turing quando vier).
 - Entregues (aguardam aceite): D-20261228-master-1, -professor-2, -dados-3. Me devem: Turing (D-20261228-trafego-1, cobrança 2); Léo (053, 064, UTMify, portão S).
 - Próximos: fatura de MARÇO/2027 (não janeiro); conferir eventos automáticos até 10/01; leitura de 03/01.
+
+## 2026-12-31 · Conselho r1
+- Meta pessoal: 2 respostas do Léo (F4-1/F2-1 de propósito? "7 dias grátis" no ar?) até 02/01 12h e leitura de 03/01 por estilo; 053 liga no minuto do sim.
+- Criadas: D-20261231-trafego-1 (Shelby, P1 01/01 12h) e -2 (Turing, P2 03/01 21h).
+- Aposta: semana de 28/12 de 5% (30/12) a ≥ 15% do alvo e F2-1 ou F4-1 ≥ 25,5% com n ≥ 30 (hipótese minha, piso do plano de 28/12); abaixo, congelo verba nova.
+- Devo: nada vencido (professor-2 aguarda aceite). Me devem: Léo (053, 064, UTMify); Cardone (D-20261207-trafego-2); Produto (D-20261218-produto-1).
+
+## Atualização 31/12/2026 23h (mesa de demandas)
+- Entregues: master-1 (alcance corrigido), mercado-3 (nome e UTM IPVA), mkt-2 (S5 no Portão S), D-20261207-trafego-2 (SEM DADO). Bloqueada no Léo: cria-1 (print do Gerenciador; sim/não pronto).
+- Criadas: D-20261231-trafego-3 e -4 (Turing). Achado: o último quadro dos vídeos aprovados de F2-1 e F4-1 diz "7 dias grátis"; confirmar no print antes de propor pausa.

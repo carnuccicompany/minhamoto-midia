@@ -1,0 +1,35 @@
+{
+  "id": "D-20261231-mercado-1",
+  "de": "mercado",
+  "para": "mercado:radar-de-concorrentes",
+  "copia": [
+    "master",
+    "mercado"
+  ],
+  "titulo": "IPVA PR (isenção até 170 cm³) e IPVA RJ: condição e data em fonte oficial, antes do post de 05/01",
+  "por_que": "A Fazenda do PR publicou em 07/12 (https://www.fazenda.pr.gov.br/Noticia/Estado-divulga-calendario-de-vencimentos-do-IPVA-2027-confira-datas): cota única de 12 a 18/01, 6% à vista, motos de até 170 cm³ seguem isentas. CG 160 e NXR160 (162,7 cm³, ficha da Honda) cabem; é pauta nova que a casa ainda não tem. RJ tem calendário só em secundária (radar de 29/12) e a Sefaz-RJ bloqueia nosso IP. Sem a fonte oficial e a condição, a peça vira promessa (regra da professor-4). Efeito: gancho de janeiro do MinhaMoto; sem número esperado (sem baseline por gancho).",
+  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261231-mercado-1.md com: (1) PR: link oficial e frase copiada da isenção de até 170 cm³, dizendo se exige licenciamento/registro regulares e quem (pessoa física?); (2) RJ: link do portal ou decreto oficial com a alíquota de moto (2%) e a data do final 0; (3) onde não abrir, escrito 'não abriu' com a tentativa. Sem R$ da empresa, sem modelo fora da ficha Honda lida.",
+  "prioridade": "P2",
+  "prazo": "2027-01-02T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-31T21:10:00-03:00",
+  "fio": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-mercado-1.md",
+    "resumo": "PR: oficial lido (Fazenda-PR 07/12 + inciso XI art. 14 Lei 14.260 no projeto da AEN): moto até 170 cilindradas isenta, página e inciso sem condição; ato da SEFA do §4º não li. RJ: portal Sefaz-RJ não abriu (bloqueio de IP); 19/01 final 0 e 2% só por imprensa."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T21:10:00-03:00",
+      "quem": "mercado",
+      "o_que": "criou (Conselho 31/12)"
+    },
+    {
+      "quando": "2026-12-31T23:30:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "entreguei: PR com frase e link oficial; RJ não abriu, só imprensa"
+    }
+  ],
+  "atualizada_em": "2026-12-31T23:30:00-03:00"
+}

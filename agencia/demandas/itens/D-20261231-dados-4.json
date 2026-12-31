@@ -1,0 +1,27 @@
+{
+ "id": "D-20261231-dados-4",
+ "de": "dados",
+ "para": "master",
+ "copia": [
+  "dados",
+  "cria"
+ ],
+ "titulo": "Na execução da D-20261231-master-3, gravar também o pago por loja cortado por origem (anúncio × sem anúncio) e por plano, em % e faixa de amostra",
+ "por_que": "A D-20261228-cria-2 (cartão B da Cria) só tem veredito contra o legado se o pago por loja vier separado por origem; o PostHog já separa origem (confirmou÷iniciou Android 25,6% anúncio × 27,0% sem anúncio, 100+) mas não o pagamento. Sem o corte, a master-3 libera o portão de 25,5% por loja e deixa o B sem veredito.",
+ "pronto_quando": "Campo no robô revenuecat_testes e linha no resumo-pct.json: pagaram ÷ resolvidos por loja × origem (anúncio / sem anúncio), coortes de 18/12 em diante, só % e faixa de amostra (<30 = sem veredito), com hora da leitura. Se o robô não tiver origem, resposta 'sem dado' + quem libera.",
+ "prioridade": "P2",
+ "prazo": "2027-01-04T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-31T23:15:00-03:00",
+ "fio": "F-010",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-31T23:15:00-03:00",
+   "quem": "dados",
+   "o_que": "criou (entrega da D-20261231-master-4)"
+  }
+ ],
+ "atualizada_em": "2026-12-31T23:15:00-03:00"
+}

@@ -148,3 +148,9 @@
 - Prova de que errei: app não provar o aviso, cilindrada de líder acima de 180 cm³, ou gancho não passar da média.
 - Fechei D-20261225-professor-4 (8 h atrasada) e aceitei D-20261224-mercado-1 e -2.
 - Pendente: Abecip oficial (Sun Tzu, vencida 28/12 12h; Nov SBPE +26,9% a/a em secundária); print do paywall (pergunta ao Léo); privado fechado; aceite em 67%.
+
+## Atualização 31/12/2026 (rodada 1)
+- Iniciativa: **IPVA de janeiro por estado, com a condição na peça**. SP pronto em texto (mercado-2 de 28/12); PR é novo: Fazenda-PR (07/12) cota única 12 a 18/01, 6% à vista, moto até 170 cm³ isenta. Demandas D-20261231-mercado-1 (Sun Tzu, 02/01), -2 (Disney, 05/01), -3 (Escobar, UTM, 07/01).
+- Prova de que errei: condição do PR não abrir oficial; gancho não passar do controle em pagantes por 100 instalações (n ≥ 30, 11 a 22/01); fila parada (publicar.yml desligado) impede de postar.
+- Meta pessoal: aceite ≥ 70% e zero entrega tardia até a Folha de 01/01; cadeira em risco (062).
+- Pendente: Abecip oficial (Sun Tzu), venda sem transferência (Léo/Davi), print do paywall, privado.

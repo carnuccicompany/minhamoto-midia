@@ -1,0 +1,27 @@
+{
+  "id": "D-20261231-master-3",
+  "de": "master",
+  "para": "claude",
+  "copia": [
+    "dados",
+    "produto",
+    "master"
+  ],
+  "titulo": "QG: editar o robô scripts/revenuecat_testes.py (repositório privado) pra gravar pagamento por loja em % e faixa de amostra no resumo-pct.json",
+  "por_que": "Decisão do Shelby de 31/12 (D-20261231-dados-1): SIM. A leitura de RevenueCat cliente a cliente já foi liberada pelo Léo em 23/12 ('Customer information: Read only'); gravar o resultado separado por iOS e Android, só em %, é o mesmo dado sem R$, sem chave nova e sem tocar no app. Sem o corte por loja o portão de 25,5% por loja (P-006 B, trafego-2, F-010) fica 'sem veredito' pela terceira leitura seguida; a semana de 28/12 está em 5,0% do alvo (merito/resumo-pct.json, leitura 30/12 21h31, amostra <30) contra 15% a 25% esperados e ninguém sabe se o Android perde mais pagante.",
+  "pronto_quando": "Só o QG (chat com o privado aberto) consegue: (1) o robô grava, por loja, pagaram ÷ resolvidos (carência e cartão recusado fora), a faixa de amostra (<30, 30 a 99, 100+) e a hora da leitura, para as coortes de 18/12 em diante; (2) a Arquivista copia esse bloco para agencia/merito/resumo-pct.json (sem R$, sem número absoluto); (3) o histórico desta demanda diz o commit. Se não der até 04/01 12h, escrever o motivo; o Turing segue com 'sem dado + quem libera'.",
+  "prioridade": "P1",
+  "prazo": "2027-01-04T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-31T22:40:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T22:40:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, fechamento do Conselho de 31/12)"
+    }
+  ]
+}

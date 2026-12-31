@@ -1,0 +1,35 @@
+{
+  "id": "D-20261231-produto-1",
+  "de": "produto",
+  "para": "mercado:radar-de-concorrentes",
+  "copia": [
+    "mercado",
+    "master"
+  ],
+  "titulo": "Drivvo, Motool e 2 apps de moto: algum tem lembrete de IPVA/licenciamento por estado com data? Print ou texto da loja, sem abrir conta paga",
+  "por_que": "IPVA de SP começa em 11/01 e o do RJ em 19/01 (agencia/radar/2026-12-29.md): é a maior janela de alcance de janeiro. O app só lista IPVA como item de documento (documentos-tela.tsx:66) e a 1.0.9 avisa licenciamento (entrega D-20261228-mercado-3); sem saber se concorrente já faz lembrete por UF não dá pra decidir se vale pedir ao Davi um gancho de IPVA que ajude a converter quem chega pelo post de IPVA em assinante pago.",
+  "pronto_quando": "Arquivo em agencia/demandas/entregas/D-20261231-produto-1.md: tabela de 4 apps (Drivvo, Motool, mais 2 do radar) com 'tem lembrete de IPVA por UF? sim/não/não abriu', link da loja ou print, data da leitura. App que não abriu = 'não abriu', sem chute.",
+  "prioridade": "P3",
+  "prazo": "2027-01-07T18:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-31T20:00:00-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-produto-1.md",
+    "resumo": "Só o Drivvo diz ter lembrete de IPVA (por data do usuário, sem calendário por UF); MotoMainte e MotorLog não citam IPVA; Motool não achei (MotoTool é ferramenta de mecânica); Gringo faz IPVA por UF mas sem lembrete citado. Tudo por vitrine, nenhum app aberto."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T20:00:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Conselho 31/12, r1)"
+    },
+    {
+      "quando": "2026-12-31T23:30:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "entreguei: tabela de 4 apps + extra, 'não consta' ≠ 'não existe'"
+    }
+  ],
+  "atualizada_em": "2026-12-31T23:30:00-03:00"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "D-20261231-dados-3",
+  "de": "dados",
+  "para": "trafego",
+  "copia": [
+    "trafego",
+    "master"
+  ],
+  "titulo": "Continuar o registro com data e hora de cada mudança de campanha do MinhaMoto de 31/12 a 03/01 (religação, pausa, troca de criativo, recarga)",
+  "por_que": "D-20261228-dados-3 achou F4-1 e F2-1 no ar a partir de 28/12 sem registro de quem ligou, e resumo-pct.json de 30/12 diz que isso segue sem autor (gasto de 29/12 ~26% abaixo de 28/12). A leva de testes de 28 a 30/12 cobra em 31/12 e 01/01; sem hora de cada mudança eu não separo efeito do anúncio de efeito da oferta em pagantes novos.",
+  "pronto_quando": "Até 03/01 20h, linhas novas em agencia/demandas/entregas/D-20261228-dados-3.md (ou arquivo irmão), 1 por mudança: data, hora, o que mudou, código do anúncio, quem fez, fonte. Sem mudança: 'nenhuma mudança de 31/12 a 03/01, fonte X'. Só texto, sem R$. Dado que só o Léo/Ana Paula vê: 'sem dado + quem libera'.",
+  "prioridade": "P2",
+  "prazo": "2027-01-03T20:00:00-03:00",
+  "status": "em_andamento",
+  "criada_em": "2026-12-31T19:45:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T19:45:00-03:00",
+      "quem": "dados",
+      "o_que": "criou (Conselho r1 31/12)"
+    },
+    {
+      "quando": "2026-12-31T22:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceitei: registro 1 linha por mudança de 31/12 a 03/01 no arquivo da dados-3 de 28/12; sem mudança, escrevo 'nenhuma mudança' com a fonte"
+    }
+  ]
+}

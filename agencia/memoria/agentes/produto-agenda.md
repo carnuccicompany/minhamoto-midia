@@ -184,3 +184,11 @@
 - Entregue: D-20261228-master-2 (linha da P-006 B como "sem veredito": leitura por loja do Turing ainda não existe no repo; privado 403). Sem demanda nova.
 - Acompanhar: Turing em D-20261228-produto-1 e -3; ao chegar, trocar a linha por número e mandar ao Davi (31/12 12h); Davi: 067, 068, P-006 B.
 - Regra pra mim: entregar "sem veredito" com a régua escrita é melhor que atrasar; mas pedir ao Turing a data da leitura antes do prazo.
+
+## Rodada 31/12 (Conselho, r1)
+- Escrevi `conselho/rodadas/2026-12-31/produto-r1.md`; criei D-20261231-produto-1 (mercado, IPVA por UF nos concorrentes, 07/01). Pesquisa: Google Play Billing, ciclo de vida (carência e account hold: manter acesso, avisar, explicar suspensão) https://developer.android.com/google/play/billing/lifecycle/subscriptions. Sem privado.
+- Acompanhar: Turing em produto-1/-3 (28/12) e 221-produto-1, 224-produto-3; ao chegar a coorte, reabrir a linha da master-2; lojas em produto-2 (31/12 20h): só 1 avaliação nova no Play desde 18/12, n<30.
+- Regra pra mim: dado público (ultimas.json) já responde parte da demanda; usar antes de cobrar.
+
+## Minha ambição (atualizada em 31/12/2026)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (cartão recusado, 24/12). **Item:** Macallan 18. Só com prova.

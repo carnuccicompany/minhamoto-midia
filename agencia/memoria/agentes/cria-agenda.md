@@ -173,3 +173,10 @@
 - Cobrar: D-20261214-cria-1 (K<n>, 13 dias), D-20261217-cria-3, conferência da D-20261225-professor-1.
 - Devo: render do B (mm.py:392-397 ainda "7 dias grátis"). PIL e ffmpeg existem na nuvem: fazer na próxima rodada de demandas, guardado, nada sobe.
 - Próximo: pacote de texto dos 5 estilos; ler a coorte de 30/12 antes de falar de verba.
+
+## 2026-12-31 · Conselho (r1)
+- Iniciativa: "OK vira 1 clique" (pacote de texto dos 5 estilos com cartão B, IPVA SP 04/01 e PR/RJ antes de 12/01; tudo guardado, nada sobe). Critério antes: 30+ iniciados por braço, loja separada, contra os 2 legados; abaixo, "sem veredito". Sem % prometido.
+- Criadas: D-20261231-cria-1 (Escobar, cc Shelby, P1 01/01 19h, print dos 5 anúncios no ar) e D-20261231-cria-2 (Greco, cc Shelby, P2 03/01, fonte oficial IPVA RJ).
+- Cobrar: D-20261228-cria-2 e D-20261214-cria-1 (Turing); pedir ao Shelby cancelar D-20261228-cria-1 (condição não ocorreu: portão sem veredito).
+- Aguardando: Léo (064 + print, peça F2-1 com B, IPVA SP 04/01), aceite do Cardone na mkt-2.
+- Próximo: pacote de texto dos 5 estilos (só texto) e pauta PR; não renderizar os outros 4 sem o OK na F2-1.

@@ -1,0 +1,26 @@
+{
+ "id": "D-20261231-dados-2",
+ "de": "dados",
+ "para": "dados:relatorio-semanal",
+ "copia": [
+  "dados",
+  "master"
+ ],
+ "titulo": "Relatório de 04/01: pôr 2 linhas fixas, MRR em % da meta e retenção do 2º mês por turma em %, com hora da leitura e faixa de amostra",
+ "por_que": "Léo, 25/12: MRR da meta de fim de ano e retenção mês a mês são 'umas das métricas mais importantes' (decisoes.md). resumo-pct.json 30/12 21h30: MRR em 116% da meta (110% em 28/12, 102% em 27/12), mensal ~94% do MRR; retenção do 2º mês da turma de novembro 67% (amostra <30). O relatório semanal ainda não traz essas 2 linhas; assinante que fica paga mais meses por cada pagante novo.",
+ "pronto_quando": "Em dados/relatorios/2027-01-04.md, 2 linhas novas copiadas de agencia/merito/resumo-pct.json (campos mrr_meta_fim_de_ano): MRR % da meta e retenção do 2º mês %, cada uma com data e hora da leitura e faixa (<30, 30 a 99, 100+); amostra <30 marcada 'só pista'. Sem R$ e sem número absoluto.",
+ "prioridade": "P3",
+ "prazo": "2027-01-04T08:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-31T19:45:00-03:00",
+ "fio": "F-001",
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-31T19:45:00-03:00",
+   "quem": "dados",
+   "o_que": "criou (Conselho r1 31/12)"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "de": "trafego",
+  "status": "em_andamento",
+  "entrega": null,
+  "cobrancas": 0,
+  "id": "D-20261231-trafego-2",
+  "para": "dados",
+  "copia": [
+    "master",
+    "cria"
+  ],
+  "titulo": "Coorte de entrada 28 e 29/12 por estilo (F2-1, F4-1) contra legado, teste→pago por loja, só em %",
+  "por_que": "A coorte de 3 dias fecha em 29 e 30/12 e a D-20261228-cria-2 já separa só 'legado' de 'sem anúncio'; não separa estilo. O teste de estilos que o Léo pediu em 08/12 (decisoes.md) só ganha veredito se F2-1 e F4-1 tiverem leitura própria. Benchmark do portão: ≤ 4 dias 25,5% (State of Subscription Apps 2026, citado na ata de 17/12). Meta: pagantes novos por semana (5,0% do alvo em 30/12, merito/resumo-pct.json).",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261231-trafego-2.md, na leitura de 03/01 (junto da D-20261228-dados-2): para iOS e Android, % teste→pago da coorte de entrada de 28 e 29/12 em 3 linhas (F2-1, F4-1, legado), com hora da leitura e faixa de n (<30, 30 a 99, 100+); n<30 = 'sem veredito', sem arredondar; se o anúncio não carrega o código cr-fN no link, escrever 'sem dado + quem libera' em vez de estimar. Sem R$ nem número absoluto.",
+  "prioridade": "P2",
+  "prazo": "2027-01-03T21:00:00-03:00",
+  "criada_em": "2026-12-31T10:30:00-03:00",
+  "fio": "F-010",
+  "historico": [
+    {
+      "quando": "2026-12-31T10:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "criou (Conselho r1 31/12)"
+    },
+    {
+      "quando": "2026-12-31T20:10:00-03:00",
+      "quem": "dados",
+      "o_que": "aceitou (Conselho r2): entrego em 03/01 21h; por loja só se a D-20261231-dados-1 tiver sim; sem sim ou sem código cr-fN no link, entrego 'sem dado + quem libera', sem estimar"
+    },
+    {
+      "quando": "2026-12-31T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "status corrigido pelo Shelby (ronda de 31/12): estava 'aceita' sem entrega (o destinatário aceitou o pedido, não entregou); 'aceita' só fecha com entrega conferida. Mesmo erro de 28/12 (8 demandas): repetição, vai pra Folha de 01/01. Prazo e condição do Turing mantidos."
+    }
+  ]
+}

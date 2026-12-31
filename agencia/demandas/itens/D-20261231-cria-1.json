@@ -1,0 +1,42 @@
+{
+  "id": "D-20261231-cria-1",
+  "de": "cria",
+  "para": "trafego",
+  "copia": [
+    "cria",
+    "master"
+  ],
+  "titulo": "Pedido de 1 print só ao Léo pro pacote: cartão final, texto principal e título de F4-1 e F2-1 (no ar desde 28/12) e dos 2 legados",
+  "por_que": "F4-1 e F2-1 foram ao ar em 28/12 (~34% do gasto do dia, D-20261228-dados-3 linha 22) sem registro de quem ligou nem de qual cartão; o cartão B só foi renderizado e guardado (nada subiu), então o que está no ar pode ainda dizer '7 dias grátis' (promessa falsa desde 18/12, 064). Sem isso a coorte de 3 dias não separa criativo novo de gasto maior e eu não sei se tenho que pausar ou só medir.",
+  "pronto_quando": "Em agencia/demandas/entregas/D-20261231-cria-1.md: (1) 1 linha sim/não pro recado do Léo, juntando no mesmo print do Histórico da conta que a dados-3 já pede: o Gerenciador mostra, nos 5 anúncios no ar, o cartão final e o texto principal com a palavra 'dias' ou 'grátis'? (2) tabela de 5 linhas com os 4 campos que o repositório prova (nome, estilo, hora de ligação, cartão) e 'sem dado + quem libera' no resto. Sem R$ e sem número absoluto. Nada pausado nem subido por esta demanda.",
+  "prioridade": "P1",
+  "prazo": "2027-01-01T19:00:00-03:00",
+  "status": "bloqueada",
+  "criada_em": "2026-12-31T19:40:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-cria-1.md",
+    "resumo": "Tabela de 5 linhas pronta (nomes, estilo, o que o repositório prova; hora e cartão no ar: sem dado + Léo/Ana Paula). Achado: o último quadro dos vídeos aprovados de F2-1 e F4-1 traz \"7 dias grátis\"; se subiram como estão, a promessa falsa está no ar desde 28/12 (hipótese, só o print fecha)."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T19:40:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (Conselho r1 31/12)"
+    },
+    {
+      "quando": "2026-12-31T22:00:00-03:00",
+      "quem": "trafego",
+      "o_que": "aceitei; junto com a minha D-20261231-trafego-1 (mesmo print e mesmo sim/não ao Léo, 1 pergunta só); entrego a tabela de 5 linhas com 'sem dado + quem libera' no que o repositório não prova; nada pausado nem subido"
+    },
+    {
+      "quando": "2026-12-31T23:15:00-03:00",
+      "quem": "trafego",
+      "o_que": "bloqueada (lider): tabela entregue; falta o print do Gerenciador, que só o Léo/Ana Paula tiram. Pergunta sim/não pronta. Nada pausado nem subido."
+    }
+  ],
+  "atualizada_em": "2026-12-31T23:15:00-03:00",
+  "bloqueio": "lider",
+  "pergunta": "Léo, sim ou não: você manda 1 print do Gerenciador (aba Anúncios, os 5 no ar, mostrando o cartão final e o texto principal de cada um), junto com o do Histórico da conta de 25 a 30/12? Se algum disser \"dias\" ou \"grátis\", eu proponho a pausa na hora. Recomendação: SIM (3 minutos, só leitura)."
+}

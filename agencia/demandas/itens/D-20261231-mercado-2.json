@@ -1,0 +1,32 @@
+{
+ "id": "D-20261231-mercado-2",
+ "de": "mercado",
+ "para": "cria",
+ "copia": [
+  "master",
+  "mercado"
+ ],
+ "titulo": "Pauta nova: IPVA PR, moto até 170 cm³ isenta (com a condição), pra sair antes de 12/01 se o Léo aprovar",
+ "por_que": "PR vence de 12 a 18/01 (Fazenda-PR, 07/12, link na D-20261231-mercado-1). A pauta de SP já está pronta (D-20261228-mercado-2, aceita). A fila de posts está parada em 26 (publicar.yml desligado pelo Léo, status.json 31/12), então cada pauta pronta só vale se o Léo religar ou postar na mão. Texto pronto antes de 05/01 deixa o Léo decidir com tempo. Efeito: alcance orgânico de janeiro do MinhaMoto; sem número esperado.",
+ "pronto_quando": "Roteiro e legenda do carrossel em agencia/demandas/entregas/D-20261231-mercado-2.md, mesmo molde da D-20261228-mercado-2: escopo na capa ('Paraná, até 170 cm³'), frase oficial entre aspas com link, linha da condição, zero 'isenta pra todos', zero preço e zero prazo de teste. Só começa depois da D-20261231-mercado-1 (a condição vem de lá); se a condição não abrir, entrega o texto com 'condição não confirmada' e não promete. Nada sobe sem o Shelby revisar e o Léo aprovar.",
+ "prioridade": "P3",
+ "prazo": "2027-01-05T12:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2026-12-31T21:10:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-31T21:10:00-03:00",
+   "quem": "mercado",
+   "o_que": "criou (Conselho 31/12)"
+  },
+  {
+   "quando": "2026-12-31T23:10-03:00",
+   "quem": "cria",
+   "o_que": "nota 31/12 23h: sem insumo. Depende da D-20261231-mercado-1 (ainda aberta, sem entrega; a condição dos 170 cm³ vem de lá). Segue aberta; não escrevi roteiro sem a condição para não prometer isenção."
+  }
+ ],
+ "atualizada_em": "2026-12-31T23:10-03:00"
+}

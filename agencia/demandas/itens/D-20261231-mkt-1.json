@@ -1,0 +1,25 @@
+{
+  "id": "D-20261231-mkt-1",
+  "de": "mkt",
+  "para": "master:secretario-do-conselho",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Corretores: depois de 31/12 17h41, achar no Gmail (só leitura) se a Kavoo-Base renovou ou suspendeu e dizer em 1 linha",
+  "por_que": "A Kavoo-Base suspende em 31/12 às 17h41 (CEREBRO 29/12; PENDENCIAS item 1; 069 com o Léo); na carência de 01/12 o checkout caiu em 03/12 e as campanhas gastaram o dia sem venda (decisoes 03/12). Ninguém tem hoje o fato 'renovou ou não' escrito; sem ele, a 053 (+20% de verba) e a compra de teste partem no escuro e a meta de vendas da semana de 04/01 pode abrir com checkout fora.",
+  "pronto_quando": "Até 01/01 09h, 1 arquivo em agencia/demandas/entregas/D-20261231-mkt-1.md com: (1) uma linha 'renovou / suspendeu / sem e-mail', com data e hora do e-mail mais novo da Kavoo (assunto e remetente, sem texto de cliente, sem e-mail pessoal, sem valor em R$); (2) se achar, a data da próxima cobrança de cada plano (Base e Pro, separados); (3) se não achar nada, 'SEM DADO' e quem libera (Léo, pelo painel da Kavoo). Só leitura: não responder, não pagar, não pausar nada.",
+  "prioridade": "P1",
+  "prazo": "2027-01-01T09:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-31T10:00:00-03:00",
+  "fio": "F-009",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T10:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "criou"
+    }
+  ]
+}

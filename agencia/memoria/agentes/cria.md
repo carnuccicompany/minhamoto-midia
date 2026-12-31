@@ -391,3 +391,17 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - fiz: master-5 (F2-1 com cartão B renderizado em `estudio/pecas/CARTAO-B-PREPARO/`, nada subiu; `mm._cartao_oferta` sem "7 dias grátis", todo estilo novo já nasce com o B; busca no código + OCR em 66 quadros: zero), mkt-2 (pacote de gravação do J2, só texto), mercado-2 (carrossel IPVA SP com a condição). As 3 em `entregue`.
 - aprendi: (1) o motor roda na nuvem com PIL+ffmpeg, só faltava `pip install soundfile` (render do F2-1 levou ~2 min); (2) a leitura da Alesp devolve só o começo do §2º: frase da condição vem do adendo do Salvatore e o Shelby confere letra por letra; (3) contagem de palavras do roteiro conferida por código, não de cabeça (corrigi 26→27 e 4→5 no J2).
 - pendente: OK do Léo na peça F2-1 (só depois renderizo as outras 4, uma por vez) e no J2 (sim/não).
+
+## 2026-12-31 · Conselho (r1)
+- fiz: r1 em conselho/rodadas/2026-12-31/cria-r1.md; criei D-20261231-cria-1 e -2. Número: pago novo 5% do alvo (semana de 28/12, 30/12 21h31, <30) contra 22% na anterior; IG alcance 28d +39% e seguidores +11,8% contra 21/12, 0 post desde 22/12; por criativo sem dado. Sem carnucci-dados nesta rodada.
+- aprendi: (1) F4-1 e F2-1 foram ao ar em 28/12 sem registro de cartão; como o B só está guardado, o risco de "7 dias grátis" no ar é real e a 064 passou a cobrir 5 anúncios, não 2; (2) portão de 30/12 saiu "sem veredito" (produto-1, master-2), então D-20261228-cria-1 perdeu a condição; (3) páginas oficiais Meta e TikTok de criativo não abriram: nada novo, não é regra.
+- pendente: OK do Léo (064 + print, F2-1 com B, IPVA SP 04/01); K<n>; coorte por origem (cria-2).
+- sugestão pro main: se o Léo mandar o print, conferir os 5 anúncios com a busca de proibidas antes de falar de verba.
+
+## Minha ambição (31/12/2026)
+- Próximo degrau: Diretor da Semana; prova = cria-1 respondida com arquivo:linha até 01/01 e zero erro de status de peça. Conquista: Criativo campeão (depende do K<n>); item: Dom Pérignon.
+
+## 2026-12-31 noite · Correção do Shelby (ronda do Conselho)
+- recebi: `D-20261231-master-2`: a `D-20261223-cria-1` (entregue pelo Turing em 30/12 11h05) ficou ~35 h sem conferência; meta 24 h. Conferir até 01/01 12h e escrever a hora.
+- a `D-20261228-cria-1` (cartão B sem nova pergunta) foi cancelada: peça nova sobe uma por vez, com o OK do Léo na peça. O OK do F2-1 com cartão B vai na decisão D1 de 31/12; nada de render dos outros 4 antes.
+- lembrete: F4-1 e F2-1 estão no ar desde 28/12 com o cartão que ainda desenha "7 dias grátis" (DESIGN l.69).

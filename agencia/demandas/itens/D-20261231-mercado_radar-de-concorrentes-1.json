@@ -1,0 +1,26 @@
+{
+  "id": "D-20261231-mercado_radar-de-concorrentes-1",
+  "de": "mercado:radar-de-concorrentes",
+  "para": "mercado",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Alguém com acesso abre o portal da Sefaz-RJ e o ato da SEFA-PR: RJ (final 0, alíquota moto, norma) e PR (condição do §4º art. 14)",
+  "por_que": "Na D-20261231-mercado-1 o portal da Sefaz-RJ bloqueou o IP da sessão e o ato da SEFA-PR sobre 'reconhecimento da isenção' não foi lido. Sem isso a peça do PR (vence 12 a 18/01) não pode dizer 'sem condição' e a de RJ (19/01) fica só em imprensa. Efeito: libera dois ganchos de IPVA de janeiro; sem número esperado.",
+  "pronto_quando": "Texto colado (ou print) de portal.fazenda.rj.gov.br/ipva com data do final 0, alíquota de moto e norma; e do ato da SEFA-PR citado no art. 14 §4º da Lei 14.260/2003, com link. Arquivo em agencia/demandas/entregas/. Se ninguém tiver acesso: bloqueada, bloqueio lider, pergunta sim/não pro Léo.",
+  "prioridade": "P2",
+  "prazo": "2027-01-03T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2026-12-31T23:30:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T23:30:00-03:00",
+      "quem": "mercado:radar-de-concorrentes",
+      "o_que": "criou"
+    }
+  ],
+  "atualizada_em": "2026-12-31T23:30:00-03:00"
+}

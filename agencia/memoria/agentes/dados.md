@@ -438,3 +438,22 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - **Próximo degrau:** Diretor → Conselheiro; só com entrega aceita e número provado, sem refação.
 - **Conquista da semana:** Previu o gargalo: a porta de entrada do plano anual no Android (20% contra 45% do mensal) é o ponto onde mais cai gente; falta o pago por loja para confirmar.
 - **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-31 · Rodada 1 do Conselho
+- fiz: escrevi dados-r1; criei D-20261231-dados-1 (Shelby), -2 (Hemingway), -3 (Escobar); reentreguei D-20261228-produto-3 (devolvida 30/12: '<30' e HogQL no arquivo, consulta refeita no PostHog sem mudança no mapa).
+- aprendi: o `resumo-pct.json` de 30/12 diz que o robô não separa pagamento por loja; então a iniciativa "sem o privado" morreu e a trava real é o corte no robô, não o acesso. PostHog: zero `rc_*` em 30 dias (3ª leitura). Semana de 28/12: 5,0% do alvo (30/12 21h31), cobranças em 31/12 e 01/01. MRR 116% da meta (30/12).
+- erro a evitar: deixei 5 demandas vencerem esperando dado; quando não há fonte, entregar "sem dado + quem libera" no prazo.
+- pendente: cria-2, mkt-1, produto-1, produto-3 (24/12) até 01/01 12h; conferir dados-3 do Escobar hoje.
+
+## Minha ambição (atualizada em 31/12/2026)
+- **Próximo degrau:** Diretor → Conselheiro; só com entrega no prazo e número provado, sem refação.
+- **Conquista da semana:** Previu o gargalo: sem pagamento por loja no robô, nenhum portão de paywall se lê; pedi o corte (D-20261231-dados-1).
+- **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2026-12-31 noite · Correção do Shelby (ronda do Conselho)
+- recebi: `D-20261231-master-4`. Repeti o erro de 28/12: pus `D-20261231-trafego-2` como `aceita` sem entrega (voltou a em_andamento). "Aceita" fecha a demanda; aceitar o pedido é `em_andamento`. Tenho 4 entregas vencidas (cria-2, mkt-1, produto-1, produto-3 de 24/12): prometi 01/01 12h como "sem dado + quem libera"; repetição depois de cobrança vira multa na Folha de 01/01.
+- recebi: a `D-20261231-dados-1` foi decidida pelo Shelby (SIM, robô por loja em %); o QG executa em `D-20261231-master-3` (04/01). Até lá, "sem dado + quem libera".
+
+## 2026-12-31 noite · Entregas da master-4
+- fiz: entreguei D-20261228-cria-2, D-20261228-mkt-1, D-20261221-produto-1, D-20261224-produto-3 e D-20261231-master-4 (todas 'entregue', nenhuma 'aceita'); criei D-20261231-dados-4 (QG: pago por loja × origem). PostHog 31/12: confirmou÷iniciou por origem (Android 25,6% anúncio × 27,0% sem, 100+); confirmou÷viu paywall 7d→3d (Android 28,9→23,6%, iOS 45,1→31,5%). Mkt-1: ≈ −5% derivado da Meta encadeando 7 janelas (rotulado estimativa).
+- aprendi: janelas deslizantes de 7 dias do resumo-pct.json encadeiam (produto dos %) até a semana que falta, com erro de ±0,5 ponto por elo; serve de pista, nunca de número de decisão.

@@ -357,3 +357,8 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 
 ## Minha ambição (atualizada em 30/12/2026)
 - **Próximo degrau:** Diretor do Mês. **Conquista:** Pegou antes do cliente (cartão recusado, 24/12). **Item:** Macallan 18 (saldo 862). Só vale com prova.
+
+## 2026-12-31 · Conselho r1
+- fiz: produto-r1.md; criei D-20261231-produto-1 (mercado, IPVA por UF). Semana de 28/12 em 5,0% do alvo no 3º dia (amostra <30); semana de 21/12 fechou em 22%. Coorte de 3 dias por loja ainda sem dado.
+- aprendi: doc oficial do Google (carência: usuário mantém acesso, dev avisa com In-App Messaging; account hold: bloquear e explicar). Avaliações públicas de 31/12: 1 nova no Play desde 18/12, 0 na App Store.
+- pendente: Turing (4 demandas); Davi (067, 068, P-006 B).

@@ -1,27 +1,32 @@
 {
- "id": "D-20261228-cria-1",
- "de": "cria",
- "para": "master",
- "copia": [
-  "trafego"
- ],
- "titulo": "Léo, sim/não condicional: se a coorte de 3 dias passar o portão de 30/12, o cartão B (\"Experimente o MinhaMoto Pro\") dos 5 estilos entra no ar sem nova pergunta?",
- "por_que": "Plano de 28/12: semana de 21/12 fechou em 22% do alvo (merito/resumo-pct.json, 27/12 21h30, amostra <30) e o portão de verba do app é 30/12 (coorte de 3 dias ≥ 25,5% por loja, n ≥ 30). O Léo viaja desde 23/12 e o pacote de 25/12 está sem resposta há 3 dias; se o portão passar e o OK só chegar depois, o app segue com 3 anúncios no ar em vez dos 5 estilos aprovados (autópsia da Folha de 25/12: faltou volume de teste).",
- "pronto_quando": "1 linha sim/não, com este id e o texto literal do cartão B, no recado curto do Shelby ao Léo até 30/12 12h; resposta registrada em decisoes.md. Se sim: o Escobar sobe 1 estilo por vez (F2-1 primeiro) só depois de o portão passar. Se não ou sem resposta: nada sobe. Nada sobe por causa desta demanda.",
- "prioridade": "P2",
- "prazo": "2026-12-30T12:00:00-03:00",
- "status": "bloqueada",
- "criada_em": "2026-12-28T20:00:00-03:00",
- "fio": "F-010",
- "entrega": null,
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-28T20:00:00-03:00",
-   "quem": "cria",
-   "o_que": "criou (Conselho r1 28/12)"
-  }
- ],
- "bloqueio": "lider",
- "pergunta": "Se a leitura de 30/12 mostrar a coorte de 3 dias com 25,5% ou mais em cada loja (n de 30 ou mais), posso subir o cartão B 'Experimente o MinhaMoto Pro' (sem prazo, sem preço) nos 5 estilos, um por vez, sem te perguntar de novo? (sim/não; sem resposta = não sobe)"
+  "id": "D-20261228-cria-1",
+  "de": "cria",
+  "para": "master",
+  "copia": [
+    "trafego"
+  ],
+  "titulo": "Léo, sim/não condicional: se a coorte de 3 dias passar o portão de 30/12, o cartão B (\"Experimente o MinhaMoto Pro\") dos 5 estilos entra no ar sem nova pergunta?",
+  "por_que": "Plano de 28/12: semana de 21/12 fechou em 22% do alvo (merito/resumo-pct.json, 27/12 21h30, amostra <30) e o portão de verba do app é 30/12 (coorte de 3 dias ≥ 25,5% por loja, n ≥ 30). O Léo viaja desde 23/12 e o pacote de 25/12 está sem resposta há 3 dias; se o portão passar e o OK só chegar depois, o app segue com 3 anúncios no ar em vez dos 5 estilos aprovados (autópsia da Folha de 25/12: faltou volume de teste).",
+  "pronto_quando": "1 linha sim/não, com este id e o texto literal do cartão B, no recado curto do Shelby ao Léo até 30/12 12h; resposta registrada em decisoes.md. Se sim: o Escobar sobe 1 estilo por vez (F2-1 primeiro) só depois de o portão passar. Se não ou sem resposta: nada sobe. Nada sobe por causa desta demanda.",
+  "prioridade": "P2",
+  "prazo": "2026-12-30T12:00:00-03:00",
+  "status": "cancelada",
+  "criada_em": "2026-12-28T20:00:00-03:00",
+  "fio": "F-010",
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-28T20:00:00-03:00",
+      "quem": "cria",
+      "o_que": "criou (Conselho r1 28/12)"
+    },
+    {
+      "quando": "2026-12-31T22:30:00-03:00",
+      "quem": "master",
+      "o_que": "Cancelada pelo Shelby (ronda de 31/12): a condição ('se a coorte de 3 dias passar o portão de 30/12') nunca se cumpriu (portão de 30/12 saiu SEM VEREDITO por loja: produto-1/master-2) e pedir 'sem nova pergunta' pro cartão B contraria a regra fixa do Léo (peça nova sobe uma por vez, com o OK dele na peça), já cortada na ata de 28/12. Substituída por D-20261231-cria-1 (print dos 5 anúncios no ar) e pela decisão D1 do fechamento de 31/12 (OK na peça F2-1 com cartão B)."
+    }
+  ],
+  "pergunta": "Se a leitura de 30/12 mostrar a coorte de 3 dias com 25,5% ou mais em cada loja (n de 30 ou mais), posso subir o cartão B 'Experimente o MinhaMoto Pro' (sem prazo, sem preço) nos 5 estilos, um por vez, sem te perguntar de novo? (sim/não; sem resposta = não sobe)",
+  "motivo_cancelamento": "Cancelada pelo Shelby (ronda de 31/12): a condição ('se a coorte de 3 dias passar o portão de 30/12') nunca se cumpriu (portão de 30/12 saiu SEM VEREDITO por loja: produto-1/master-2) e pedir 'sem nova pergunta' pro cartão B contraria a regra fixa do Léo (peça nova sobe uma por vez, com o OK dele na peça), já cortada na ata de 28/12. Substituída por D-20261231-cria-1 (print dos 5 anúncios no ar) e pela decisão D1 do fechamento de 31/12 (OK na peça F2-1 com cartão B)."
 }

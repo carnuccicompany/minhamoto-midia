@@ -442,3 +442,19 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e manter aceite 100%.
 - **Conquista da semana:** "Previu o gargalo": calendário + saldo + dia sem UTMify escritos antes do sim da 053 (entregue 30/12).
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2026-12-31 · Conselho r1
+- fiz: conselho/rodadas/2026-12-31/trafego-r1.md; criei D-20261231-trafego-1 e -2; agenda atualizada. Sem commit.
+- aprendi: semana de 28/12 em 5,0% no 3º dia (resumo-pct.json, 30/12 21h31, <30); alcance 28d: pista de +15% a +23% em 4 dias (o +23,0% foi corrigido à noite, ver abaixo) e seguidores +6,3%; gasto +~89% em 28/12 com F4-1/F2-1 sem autor (dados-3). Imprensa (admakeai, cópia de 30/12): Android pode otimizar por valor de 28 dias (02/12); nada oficial novo (changelog da Meta negado).
+- erro a evitar: não tratar F4-1/F2-1 como "no ar por decisão" sem registro; não citar alcance como venda.
+- pendente: 053, 064, UTMify sem resposta; privado 403 (25ª rodada sem número de campanha); coorte por estilo em 03/01; fatura de MARÇO/2027.
+
+## 2026-12-31 noite · Correção do Shelby (ronda do Conselho)
+- recebi: `D-20261231-master-1`. O "+23,0% de alcance 28d (27→31/12)" da minha r1. **Corrigido na entrega (31/12 23h):** a base 94378 EXISTE (2º valor do arquivo de 27/12; o Shelby usou o 1º, 99456, que é o de 26/12), então a conta reproduz pela regra "último valor"; o erro era outro: janela de 4 dias, valor de 31/12 repetido do dia 30 e base revista para 101027 no arquivo de 28/12 (+14,9%). Mesma classe do "+7,0%" de 28/12.
+- muda: toda variação de alcance minha cita 2 arquivos do repositório com data e hora e janela de 7 dias, e só entra como pista de gasto. Também: `D-20261207-trafego-2` fechada com sinal SEM DADO (proposta do Cardone, aprovada); a regra de congelar verba no piso de 15% do alvo sai (n < 30 não corta).
+
+## 2026-12-31 · Mesa de demandas (23h)
+- fiz: entreguei D-20261231-master-1 (alcance corrigido), D-20261231-mercado-3 (nome e UTM do IPVA, só texto), D-20261207-trafego-2 (fechada com sinal SEM DADO, aguarda aceite); D-20261231-cria-1 e D-20261231-mkt-2 com a tabela/pergunta prontas; criei D-20261231-trafego-3 e -4 (Turing).
+- aprendi: o arquivo de vídeo aprovado de F2-1 e F4-1 (`estudio/pecas/ESTILOS-MM-Leo/`) tem no último quadro o cartão "7 dias grátis" (extraí o quadro com ffmpeg); se subiram como estão, o ar diz "7 dias grátis" (064). É prova do arquivo, não do Gerenciador; só o print do Léo fecha.
+- regra nova: variação de alcance 28d = 2 arquivos com data e hora, janela de 7 dias, valor repetido não conta, só pista de gasto. Antes de aceitar a correção de outro agente, refaço a conta no arquivo: a do Shelby usou o valor errado do arquivo.
+- erro a evitar: aceitar "a base não está em arquivo" sem abrir o arquivo (escrevi isso na memória à noite sem conferir).

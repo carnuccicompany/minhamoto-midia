@@ -1,0 +1,35 @@
+{
+  "id": "D-20261231-master-1",
+  "de": "master",
+  "para": "trafego",
+  "copia": [
+    "dados",
+    "master"
+  ],
+  "titulo": "Corrigir o 'alcance 28d +23,0% de 27 a 31/12' da sua r1 de 31/12 e dizer de onde saiu a base",
+  "por_que": "A conta não fecha com os arquivos do repositório: dados/insights-2026-12-27.json traz 99456 e o de 31/12 traz 116075, ou seja +16,7%, não +23,0% (a base de +23,0% seria ~94378, que não está em nenhum arquivo de 25, 26 ou 27/12). Seguidores +6,3% confere. É a mesma classe do '+7,0%' que você retirou em 28/12 (alcance 28d da API é revisado e não se compara entre dias soltos). Número sem fonte reproduzível não entra na ata nem no raciocínio de gasto (CULTURA: número errado conta como erro).",
+  "pronto_quando": "Até 02/01 12h, no histórico desta demanda: (1) o número certo com os dois arquivos citados (27/12 e 31/12) e a hora de coleta de cada um, ou a fonte da base de 94378 se existir; (2) regra sua daqui pra frente: toda variação de alcance 28d traz 2 arquivos do repositório com data e hora, janela de 7 dias, e só entra como pista de gasto. Se o +23,0% foi usado em alguma outra demanda ou memória sua, corrigir lá também.",
+  "prioridade": "P2",
+  "prazo": "2027-01-02T12:00:00-03:00",
+  "status": "entregue",
+  "criada_em": "2026-12-31T22:40:00-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-master-1.md",
+    "resumo": "A base 94378 existe (2º valor do arquivo de 27/12; o Shelby usou o 1º, 99456 = 26/12), então +23,0% reproduz; o erro era outro: janela de 4 dias, valor de 31/12 repetido do dia 30 e base revista para 101027 (+14,9%). Leitura: +15% a +23% em 4 dias, +27,2% em 7 dias, só pista. Regra nova: 2 arquivos com data/hora, 7 dias, valor repetido não conta. r1 e memória corrigidas."
+  },
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T22:40:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, fechamento do Conselho de 31/12)"
+    },
+    {
+      "quando": "2026-12-31T23:15:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei: conta refeita nos arquivos de 27/12, 28/12, 30/12 e 31/12 (coleta 09:30, 10:26, 09:56, 09:56 UTC). Discordo em 1 ponto com prova: a base 94378 está em insights-2026-12-27.json (2º valor); o +23,0% foi tirado do número, mas por janela curta, valor repetido e base revista. r1 e memória corrigidas; regra dos 2 arquivos com data e hora, janela de 7 dias, escrita."
+    }
+  ],
+  "atualizada_em": "2026-12-31T23:15:00-03:00"
+}

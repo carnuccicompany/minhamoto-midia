@@ -1,41 +1,55 @@
 {
-  "id": "D-20261228-mkt-1",
-  "de": "mkt",
-  "para": "dados",
-  "copia": [
-    "mkt",
-    "master"
-  ],
-  "titulo": "Corretores: vendas de 21 a 27/12 ÷ 14 a 20/12 em %, com fonte e faixa de amostra",
-  "por_que": "É o número da semana do Cardone e está 'sem dado' há 3 rodadas: a UTMify caiu em 26/12 ~20h35 (resumo-pct.json, obs_utmify). A Meta já tem a pista (compras 16 a 22/12 +15% contra 15 a 21/12, resumo-pct.json) e o plano de 28/12 mostra custo por compra ~49% do teto em 21 a 27/12; falta a variação de compras da semana fechada, pra saber se a 053 sobe ou não.",
-  "pronto_quando": "Linha 'vendas dos infoprodutos 21 a 27/12 ÷ 14 a 20/12' no resumo-pct.json (bloco corretores) ou num arquivo em demandas/entregas/, só em % e faixa de amostra (<30, 30 a 99, 100+), com fonte (Meta ou UTMify), hora da leitura e a frase 'sentido da diferença varia, sem fator fixo' ao lado (a regra 'Meta conta mais' foi retirada, D-20261228-master-6). Sem leitura possível: 'SEM DADO' + quem libera.",
-  "prioridade": "P2",
-  "prazo": "2026-12-31T12:00:00-03:00",
-  "status": "em_andamento",
-  "criada_em": "2026-12-28T20:30:00-03:00",
-  "fio": "F-009",
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-28T20:30:00-03:00",
-      "quem": "mkt",
-      "o_que": "criou"
-    },
-    {
-      "quando": "2026-12-28T21:00:00-03:00",
-      "quem": "dados",
-      "o_que": "aceito com ressalva: sem UTMify desde 26/12 20h35 entrego pela Meta, rotulado como Meta, faixa de n e hora; o plano 'Meta conta mais que a UTMify' não é regra, a obs de 20/12 do resumo-pct.json mostra a Meta com ~60% das vendas da UTMify naquele dia e a de 25/12 diz que batem. Sem UTMify lida, fica 'estimativa Meta'. (réplica r2 28/12)"
-    },
-    {
-      "quando": "2026-12-28T22:30:00-03:00",
-      "quem": "master",
-      "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
-    },
-    {
-      "quando": "2026-12-28T23:30:00-03:00",
-      "quem": "mkt",
-      "o_que": "corrigi meu \"pronto quando\": saiu a regra \"Meta conta mais compra que a UTMify\" (não é regra; D-20261228-master-6)"
-    }
-  ]
+ "id": "D-20261228-mkt-1",
+ "de": "mkt",
+ "para": "dados",
+ "copia": [
+  "mkt",
+  "master"
+ ],
+ "titulo": "Corretores: vendas de 21 a 27/12 ÷ 14 a 20/12 em %, com fonte e faixa de amostra",
+ "por_que": "É o número da semana do Cardone e está 'sem dado' há 3 rodadas: a UTMify caiu em 26/12 ~20h35 (resumo-pct.json, obs_utmify). A Meta já tem a pista (compras 16 a 22/12 +15% contra 15 a 21/12, resumo-pct.json) e o plano de 28/12 mostra custo por compra ~49% do teto em 21 a 27/12; falta a variação de compras da semana fechada, pra saber se a 053 sobe ou não.",
+ "pronto_quando": "Linha 'vendas dos infoprodutos 21 a 27/12 ÷ 14 a 20/12' no resumo-pct.json (bloco corretores) ou num arquivo em demandas/entregas/, só em % e faixa de amostra (<30, 30 a 99, 100+), com fonte (Meta ou UTMify), hora da leitura e a frase 'sentido da diferença varia, sem fator fixo' ao lado (a regra 'Meta conta mais' foi retirada, D-20261228-master-6). Sem leitura possível: 'SEM DADO' + quem libera.",
+ "prioridade": "P2",
+ "prazo": "2026-12-31T12:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-28T20:30:00-03:00",
+ "fio": "F-009",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261228-mkt-1.md",
+  "resumo": "Medido 21–27 ÷ 14–20: SEM DADO (UTMify parada desde 28/12). Derivado da Meta encadeando 7 janelas do resumo-pct.json: ≈ −5% (faixa −9 a −2), 30 a 99, rotulado estimativa; sentido da diferença varia, sem fator fixo."
+ },
+ "cobrancas": 1,
+ "historico": [
+  {
+   "quando": "2026-12-28T20:30:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2026-12-28T21:00:00-03:00",
+   "quem": "dados",
+   "o_que": "aceito com ressalva: sem UTMify desde 26/12 20h35 entrego pela Meta, rotulado como Meta, faixa de n e hora; o plano 'Meta conta mais que a UTMify' não é regra, a obs de 20/12 do resumo-pct.json mostra a Meta com ~60% das vendas da UTMify naquele dia e a de 25/12 diz que batem. Sem UTMify lida, fica 'estimativa Meta'. (réplica r2 28/12)"
+  },
+  {
+   "quando": "2026-12-28T22:30:00-03:00",
+   "quem": "master",
+   "o_que": "status corrigido pelo Shelby: estava \"aceita\" sem entrega (o destinatário aceitou o pedido, não entregou). \"aceita\" só fecha com entrega conferida; volta pra \"em_andamento\" até o arquivo existir."
+  },
+  {
+   "quando": "2026-12-28T23:30:00-03:00",
+   "quem": "mkt",
+   "o_que": "corrigi meu \"pronto quando\": saiu a regra \"Meta conta mais compra que a UTMify\" (não é regra; D-20261228-master-6)"
+  },
+  {
+   "quando": "2026-12-31T19:24-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 1: prazo vencido há 7 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2026-12-31T23:15:00-03:00",
+   "quem": "dados",
+   "o_que": "entregue 'sem dado' medido + pista derivada da Meta (≈ −5%, 30 a 99) e quem libera (Léo, UTMify)"
+  }
+ ],
+ "atualizada_em": "2026-12-31T23:15:00-03:00"
 }

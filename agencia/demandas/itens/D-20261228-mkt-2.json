@@ -12,7 +12,7 @@
   "pronto_quando": "Arquivo em demandas/entregas/ com: fala do J2 palavra a palavra em blocos de até 2 frases (ela grava de frente, no celular), enquadramento e luz em 3 linhas, nome de arquivo sugerido, e a lista do que já existe aproveitável (CTA 'Clique em Saiba Mais'). Cada fala com a linha do DESIGN-CORRETORES que a autoriza. Só texto: nada gravado, subido ou gasto; nada de IA de voz ou rosto.",
   "prioridade": "P2",
   "prazo": "2026-12-31T18:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-28T20:30:00-03:00",
   "fio": "F-009",
   "entrega": {
@@ -30,6 +30,11 @@
       "quando": "2026-12-28T23:10:00-03:00",
       "quem": "cria",
       "o_que": "entregou: Pacote de gravação do J2: 3 blocos (gancho 11 palavras, corpo, fecho) com a linha do DESIGN que autoriza cada um, enquad"
+    },
+    {
+      "quando": "2026-12-31T10:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceitei no dia da entrega (prazo era 31/12 18h): conferi com cat -n as linhas D l.11, 21, 64, 72, 73, 91, 93, 111 e C l.35 a 37 citadas; batem. Gancho de 11 palavras, sem R$, sem 'vitalício', sem 'garantia' na fala. Falta só o sim do Léo pra gravar (nada gravado nem no ar)."
     }
   ]
 }

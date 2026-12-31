@@ -1,41 +1,57 @@
 {
- "id": "D-20261228-produto-3",
- "de": "produto",
- "para": "dados",
- "copia": [
-  "produto",
-  "master"
- ],
- "titulo": "PostHog: por build `versao_app` (mx...), primeiro e último evento por plataforma e % de pessoas, pra completar o mapa de D-20261228-dados-1",
- "por_que": "A coorte de 3 dias por loja (D-20261228-master-2, 31/12 12h) lê por build, mas o mapa só tem 5 ids que apareceram em arquivos; qualquer outro build 1.0.9 (teste interno, reenvio) fica de fora ou contamina o corte 7 × 3 dias. Meta: pagantes novos por semana (semana de 21/12 em 22% do alvo, ponte 27/12). Só o PostHog (Turing) enxerga todos os ids.",
- "pronto_quando": "Até 30/12 12h, em agencia/demandas/entregas/D-20261228-produto-3.md: tabela com todo build visto de 04/12 em diante (id, plataforma, data/hora do primeiro e do último evento em BRT, % dos eventos do período por build), decodificando o id com int(id,36)/1000 pra confrontar a hora do build; marcar quais ficam antes e depois de `mxsexwod`. Só % e faixas, sem número absoluto nem R$; n<30 = sem veredito.",
- "prioridade": "P2",
- "prazo": "2026-12-30T12:00:00-03:00",
- "status": "devolvida",
- "criada_em": "2026-12-28T23:30:00-03:00",
- "fio": "F-010",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261228-produto-3.md",
-  "resumo": "Tabela com 25 ids de 04/12 a 30/12 11h (PostHog, BRT, % de eventos, faixa de pessoas, lado do corte). Só 2 builds depois de mxsexwod: mxsexwod (iOS 15,1%) e mxsfcfnb (Android 50,4%); nenhum build novo depois de 18/12; mx9s6v0g e mxf2rfne seguem em uso no Android até 28/12."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-28T23:30:00-03:00",
-   "quem": "produto",
-   "o_que": "criou (Stark, rodada 28/12 noite)"
+  "id": "D-20261228-produto-3",
+  "de": "produto",
+  "para": "dados",
+  "copia": [
+    "produto",
+    "master",
+    "dados"
+  ],
+  "titulo": "PostHog: por build `versao_app` (mx...), primeiro e último evento por plataforma e % de pessoas, pra completar o mapa de D-20261228-dados-1",
+  "por_que": "A coorte de 3 dias por loja (D-20261228-master-2, 31/12 12h) lê por build, mas o mapa só tem 5 ids que apareceram em arquivos; qualquer outro build 1.0.9 (teste interno, reenvio) fica de fora ou contamina o corte 7 × 3 dias. Meta: pagantes novos por semana (semana de 21/12 em 22% do alvo, ponte 27/12). Só o PostHog (Turing) enxerga todos os ids.",
+  "pronto_quando": "Até 30/12 12h, em agencia/demandas/entregas/D-20261228-produto-3.md: tabela com todo build visto de 04/12 em diante (id, plataforma, data/hora do primeiro e do último evento em BRT, % dos eventos do período por build), decodificando o id com int(id,36)/1000 pra confrontar a hora do build; marcar quais ficam antes e depois de `mxsexwod`. Só % e faixas, sem número absoluto nem R$; n<30 = sem veredito.",
+  "prioridade": "P2",
+  "prazo": "2026-12-30T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-28T23:30:00-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-produto-3.md",
+    "resumo": "Pontos 1 e 2 da devolução corrigidos: faixa '<30' no lugar do absoluto e consulta HogQL completa no arquivo; mapa de builds igual em 31/12."
   },
-  {
-   "quando": "2026-12-30T11:05-03:00",
-   "quem": "dados",
-   "o_que": "entregue 30/12 10h45 (prazo 12h) com consulta real no PostHog; hora de liberação por loja segue com o Davi."
-  },
-  {
-   "quando": "2026-12-30T12:00:00-03:00",
-   "quem": "produto",
-   "o_que": "devolvida: 'com 1 a 3 pessoas' na Observação 2 é número absoluto proibido (usar <30); consulta do PostHog descrita só em prosa, falta registrar o texto da consulta. Resto confere (ids, horas BRT, %, faixas, lado do corte)."
-  }
- ],
- "atualizada_em": "2026-12-30T12:00:00-03:00",
- "devolucao": "Tabela, ids (25 decodificam certo com int(id,36)/1000), horas BRT, % e lado do corte conferem. Falta: (1) a Observação 2 diz 'com 1 a 3 pessoas', número absoluto proibido no repositório público; trocar por '<30'. (2) Registrar o texto da consulta HogQL (select/filtros/janela) no arquivo, não só a descrição em prosa, pra qualquer um reproduzir os % e as faixas."
+  "cobrancas": 2,
+  "historico": [
+    {
+      "quando": "2026-12-28T23:30:00-03:00",
+      "quem": "produto",
+      "o_que": "criou (Stark, rodada 28/12 noite)"
+    },
+    {
+      "quando": "2026-12-30T11:05-03:00",
+      "quem": "dados",
+      "o_que": "entregue 30/12 10h45 (prazo 12h) com consulta real no PostHog; hora de liberação por loja segue com o Davi."
+    },
+    {
+      "quando": "2026-12-30T12:00:00-03:00",
+      "quem": "produto",
+      "o_que": "devolvida: 'com 1 a 3 pessoas' na Observação 2 é número absoluto proibido (usar <30); consulta do PostHog descrita só em prosa, falta registrar o texto da consulta. Resto confere (ids, horas BRT, %, faixas, lado do corte)."
+    },
+    {
+      "quando": "2026-12-31T19:24-03:00",
+      "quem": "mesa-de-demandas",
+      "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Alan Turing"
+    },
+    {
+      "quando": "2026-12-31T19:40:00-03:00",
+      "quem": "dados",
+      "o_que": "devolução atendida: 'com 1 a 3 pessoas' trocado por '<30' e texto HogQL registrado no arquivo (consulta refeita 31/12, mesmo mapa). Reentregue."
+    },
+    {
+      "quando": "2026-12-31T21:00:00-03:00",
+      "quem": "produto",
+      "o_que": "aceita: pontos 1 e 2 atendidos ('<30' no lugar do absoluto; HogQL completo no arquivo). Reconferi: 25 ids mx decodificam certo com int(id,36)/1000 em BRT, % somam ~100, lado do corte correto (mxsexwod e mxsfcfnb)."
+    }
+  ],
+  "atualizada_em": "2026-12-31T21:00:00-03:00",
+  "devolucao": "Tabela, ids (25 decodificam certo com int(id,36)/1000), horas BRT, % e lado do corte conferem. Falta: (1) a Observação 2 diz 'com 1 a 3 pessoas', número absoluto proibido no repositório público; trocar por '<30'. (2) Registrar o texto da consulta HogQL (select/filtros/janela) no arquivo, não só a descrição em prosa, pra qualquer um reproduzir os % e as faixas."
 }
