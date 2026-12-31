@@ -1,8 +1,8 @@
 {
- "rodada": "2026-12-30T21:39:00-03:00",
+ "rodada": "2026-12-31T08:39:00-03:00",
  "ok": true,
  "tarefas": {
-  "resumo": "todas as MM habilitadas com último run SUCCEEDED (Vigia PENDING = esta rodada); nada re-disparado.",
+  "resumo": "todas as MM habilitadas com último run SUCCEEDED (Vigia = esta rodada, PENDING); nada re-disparado.",
   "desativadas_nao_reativadas": [
    "produção diária",
    "MM: Vigia do Gmail (desativada 25/11)"
@@ -17,21 +17,21 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada (0 P1 aberta/devolvida, 0 atrasadas 2d+; Mesa já rodou hoje)",
+  "Mesa de Demandas NÃO disparada (0 P1 aberta/devolvida, 0 atrasadas 2d+; produto-3 P2 devolvida venceu 30/12 há <2d; Mesa rodou 30/12 10h37)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
   "fila parada em 26 posts (publicação automática desligada pelo Léo em 11/12; já avisado)",
   "trocar.yml: duplicatas no Instagram antigo (U021, DV15), correção espera OK do Léo (PENDENCIAS; não urgente)",
   "3 tarefas do Chrome do Léo suspensas por device_absent (já no Bilhete; sem notificação extra)",
-  "Google Play (047): prazo de 24/12 passou sem confirmação nos arquivos; já avisado em 24/12, sem novo aviso; segue na PENDENCIAS/Briefing"
+  "Google Play (047): sem confirmação desde 24/12; já avisado, sem novo aviso (PENDENCIAS/Briefing)"
  ],
  "insights_diario": {
   "data_utc_hoje": "2026-12-31",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-30.json",
+  "ultimo_arquivo": "dados/insights-2026-12-31.json",
   "erros": [],
-  "linha": "último insights-2026-12-30.json coletado 2026-12-30T06:56-03:00 BRT · aguardando o cron das 23h41 BRT · erros vazio"
+  "linha": "insights-2026-12-31.json coletado 06h56 BRT · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
@@ -40,7 +40,7 @@
   "P1_entregue_aguardando_conferencia": [
    "D-20261225-professor-1"
   ],
-  "mesa": "Mesa rodou 30/12 10h37 BRT; 0 P1 aberta/devolvida, 0 atrasadas 2d+ (produto-3 P2 devolvida vence hoje); não disparada"
+  "mesa": "Mesa rodou 30/12 10h37 BRT; 0 P1 aberta/devolvida, 0 atrasadas 2d+; não disparada"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
