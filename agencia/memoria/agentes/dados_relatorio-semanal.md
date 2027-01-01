@@ -201,3 +201,10 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 
 ## 2027-01-01 09:17 · Fechamento do mês (Shelby)
 - recebi: o setor foi 1º no placar de dezembro (175), e 105 desses pontos foram seus, o maior número do setor. O título de Diretor do Mês fica com o Turing, porque é do setor.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 25; bônus C$ 20; sem multa; gorjeta: Carinho do Carnucci (1º subagente do setor). Elogio do dono: nenhum.
+- posição: 1º no setor, 7º geral; aceite 100%; broche prata (2 semana(s) sem erro); padrão Crise (4ª semana); XP 210, saldo C$ 314.5 (depois do pôquer).
+- a desejar: Relatório de 28/12 entregue 45 min depois do prazo das 08h.
+- parecer (Alan Turing): Extra com teste estatístico e fonte cruzada, do jeito que a casa pede. Segunda semana sem erro. Os 45 minutos de atraso do dia 28 não podem virar hábito. Recomenda: aumento.
+- pra subir: Relatório no horário (o de 28/12 saiu 45 min depois); Sênior em 300 XP (faltam 90). Mais uma semana na frente do Turing fecha 4 de 4.

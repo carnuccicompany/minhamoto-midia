@@ -300,3 +300,11 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 01/01/2027)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: checkout provado antes de verba; só vale o que tem prova.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 120; bônus C$ 25; sem multa. Elogio do dono: nenhum.
+- posição: 1º no setor, 5º geral; aceite 100%; broche nenhum (0 semana(s) sem erro); padrão Crise (4ª semana); XP 80, saldo C$ 833.8 (depois do pôquer).
+- a desejar: Conferiu a mkt-2 da Disney com ~59 h (mais de 48 h): erro; Sem extra na semana.
+- parecer (Thomas Shelby): Quatro entregas aceitas sem refazer e coragem de fechar a trafego-2 com 'sem dado'. A conferência de 59 h custa o broche. Os Corretores pagam a empresa: quero a leitura de 03/01 no dia. Recomenda: manter.
+- pets: fraco: a Marnevali passou acuadinha e o Carnucci não foi (era ok).
+- pra subir: Conferir em até 24 h (a mkt-2 levou ~59 h) e trazer a leitura de 03/01 dos Corretores no dia.

@@ -1,10 +1,10 @@
 {
  "semana": {
-  "id": "trafego",
-  "nome": "Pablo Escobar",
-  "simbolo": "alvo",
-  "motivo": "Tráfego foi o setor que mais desenrolou limpo, com prova: 9 entregas aceitas (8 no prazo, a outra 2,5 h depois), nenhuma refação, aceite de 100% e 45 pontos. Entregou a regra de escala do AP-1 e LC8 com freio, a regra de verba sem o notebook e a linha sim/não da entrega parada de 21/12, tudo dentro do prazo. Ponto fraco: deixou 2 entregas do Stark (trafego-3) 95 h sem conferência.",
-  "data": "2026-12-25"
+  "id": "cria",
+  "nome": "Walt Disney",
+  "simbolo": "claquete",
+  "motivo": "Criativos foi o setor que mais desenrolou limpo, com prova: 7 entregas aceitas (6 no prazo, a outra 2 h depois), nenhuma refação, nenhum erro, aceite de 100% e 35 pontos. Entregou o F2-1 renderizado com o cartão B fora da fila, o pacote de gravação do J2, os carrosséis do IPVA SP e PR sem prometer isenção, a lista dos 13 renders com a oferta velha e conferiu (e devolveu com motivo) a cria-1 do Turing. Saiu do último lugar do trimestre pra semana limpa. Ponto fraco: a conferência da cria-1 levou ~36 h.",
+  "data": "2027-01-01"
  },
  "mes": {
   "mes": "2026-12",
@@ -95,6 +95,14 @@
     "mkt": 30,
     "cria": -115
    }
+  },
+  {
+   "semana": "2027-01-01",
+   "id": "cria",
+   "nome": "Walt Disney",
+   "simbolo": "claquete",
+   "motivo": "Criativos foi o setor que mais desenrolou limpo, com prova: 7 entregas aceitas (6 no prazo, a outra 2 h depois), nenhuma refação, nenhum erro, aceite de 100% e 35 pontos. Entregou o F2-1 renderizado com o cartão B fora da fila, o pacote de gravação do J2, os carrosséis do IPVA SP e PR sem prometer isenção, a lista dos 13 renders com a oferta velha e conferiu (e devolveu com motivo) a cria-1 do Turing. Saiu do último lugar do trimestre pra semana limpa. Ponto fraco: a conferência da cria-1 levou ~36 h.",
+   "data": "2027-01-01"
   }
  ]
 }

@@ -1,14 +1,14 @@
 {
  "regra": "ver README, seção Os pets",
- "semana": "2026-12-25",
+ "semana": "2027-01-01",
  "humor": {
-  "produto": "foda",
-  "trafego": "foda",
-  "lojas": "ok",
-  "mercado": "ok",
-  "mkt": "ok",
-  "dados": "fraco",
-  "cria": "fraco"
+  "mercado": "foda",
+  "cria": "foda",
+  "trafego": "ok",
+  "dados": "ok",
+  "produto": "ok",
+  "lojas": "fraco",
+  "mkt": "fraco"
  },
  "historico": [
   {
@@ -207,6 +207,38 @@
     ]
    },
    "nota": "Ranking dos setores (diretor + equipe): Produto 50, Tráfego 45, Lojas 45, Mercado 30, Infoprodutos 25, Dados 20, Criativos 10. Empate em 45 desfeito pelas entregas aceitas (Tráfego 9, Lojas 7). Terço de cima 2, meio 3, baixo 2."
+  },
+  {
+   "semana": "2027-01-01",
+   "humor": {
+    "mercado": "foda",
+    "cria": "foda",
+    "trafego": "ok",
+    "dados": "ok",
+    "produto": "ok",
+    "lojas": "fraco",
+    "mkt": "fraco"
+   },
+   "gorjetas": {
+    "mercado": [
+     "Fogo da Marnevali",
+     "Carinho do Carnucci"
+    ],
+    "cria": [
+     "Fogo da Marnevali",
+     "Carinho do Carnucci"
+    ],
+    "master:secretario-do-conselho": [
+     "Carinho do Carnucci"
+    ],
+    "dados:relatorio-semanal": [
+     "Carinho do Carnucci"
+    ],
+    "mercado:radar-de-concorrentes": [
+     "Carinho do Carnucci"
+    ]
+   },
+   "nota": "Ranking dos setores (diretor + equipe): Mercado 60, Criativos 35, Tráfego 35, Dados 25, Produto 25, Lojas 25, Infoprodutos 25. Empates pelas entregas aceitas (Criativos 7 × Tráfego 5; Dados 9, Produto 4, Lojas 4, Infoprodutos 4), depois erros (Infoprodutos 1) e multas (Lojas −5). Greco sobe a foda pelos pontos do Sun Tzu: ele mesmo fez 0."
   }
  ],
  "criterio": "Ranking dos setores pelos pontos da semana (bônus com prova − multas, diretor + equipe). 7 diretores: 2 de cima foda, 3 do meio ok, 2 de baixo fraco. Carinho do Carnucci pro subagente que ficou em 1º no próprio setor (passou o diretor). O Shelby fica fora: quem avalia é o Léo e o Davi."

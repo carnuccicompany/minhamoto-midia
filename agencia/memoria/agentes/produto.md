@@ -362,3 +362,11 @@ Setor: Produto · Cargo: Diretor · Playbook: agencia/diretoria/06-produto.md
 - fiz: produto-r1.md; criei D-20261231-produto-1 (mercado, IPVA por UF). Semana de 28/12 em 5,0% do alvo no 3º dia (amostra <30); semana de 21/12 fechou em 22%. Coorte de 3 dias por loja ainda sem dado.
 - aprendi: doc oficial do Google (carência: usuário mantém acesso, dev avisa com In-App Messaging; account hold: bloquear e explicar). Avaliações públicas de 31/12: 1 nova no Play desde 18/12, 0 na App Store.
 - pendente: Turing (4 demandas); Davi (067, 068, P-006 B).
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 120; bônus C$ 25; sem multa. Elogio do dono: nenhum.
+- posição: 1º no setor, 4º geral; aceite 100%; broche bronze (1 semana(s) sem erro); padrão Crise (4ª semana); XP 234, saldo C$ 987 (depois do pôquer).
+- a desejar: Três entregas do Turing (produto-1, produto-3 de 24/12) e a do Sun Tzu esperando conferência.
+- parecer (Thomas Shelby): Primeira semana sem erro desde que entrou no piloto. Conferiu rápido e devolveu com motivo. Agora confere as três que estão na mesa dele antes de 24 h. Recomenda: manter.
+- pets: ok: a Marnevali passou de olho (era foda).
+- pra subir: Conferir as 3 entregas paradas na sua mesa (produto-1 e -3 do Turing, produto-1 do Sun Tzu) em 24 h.

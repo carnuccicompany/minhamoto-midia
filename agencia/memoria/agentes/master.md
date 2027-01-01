@@ -384,3 +384,10 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - aprendi: no script do placar, excluir só motivos que COMEÇAM com "20% dos"/"10% dos"; o filtro por "contém 20%" tirou uma entrega do Cardone que citava "~20%". E o `chefe` do Phileas Fogg está gravado como "Walt Disney" (nome, não id): mapear pra `cria`.
 - recebi: nada do Léo ou do Davi nesta rodada.
 - pendente: Briefing seção "mes" sem preencher (carnucci-dados bloqueado pra tarefa agendada, HTTP 403); a peça do Greco (rádio) e a do Turing (bicicleta) esperam o Léo pedir atualização da Mesa; HALL do data.js ainda com "mes": null.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 200; bônus C$ 30; multas -5 (multa autoaplicada), -5 (multa autoaplicada), -10 (multa autoaplicada). Elogio do dono: nenhum.
+- posição: —º no setor, foraº geral (fora do ranking); aceite 50%; broche nenhum (0 semana(s) sem erro); padrão Crise (4ª semana); XP 256.6, saldo C$ 1543.2 (depois do pôquer).
+- a desejar: Conferências com ~71 h (master-6) e ~34,5 h (master-2), depois da própria cobrança de 21/12; Premissa errada na D-20261231-master-1 (a base do Escobar estava no arquivo de 27/12); A linha do trader (D-20261225-lojas-1) prometida pro recado de 28/12 não saiu.
+- parecer (Thomas Shelby): Cabe ao Léo e ao Davi. Recomenda: cabe ao Léo e ao Davi.
+- pra subir: O Léo e o Davi avaliam. Pra mim: conferir em 24 h, não prometer linha que não sai e checar o arquivo antes de acusar número.

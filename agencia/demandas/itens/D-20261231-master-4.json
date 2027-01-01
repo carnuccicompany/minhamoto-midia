@@ -1,37 +1,42 @@
 {
- "id": "D-20261231-master-4",
- "de": "master",
- "para": "dados",
- "copia": [
-  "master",
-  "produto",
-  "cria",
-  "mkt"
- ],
- "titulo": "Turing: entregar até 01/01 12h as 4 dívidas vencidas como 'sem dado + quem libera' e parar de pôr status 'aceita' em demanda sem entrega",
- "por_que": "Você prometeu na r1 de 31/12 entregar até 01/01 12h D-20261228-cria-2, D-20261228-mkt-1, D-20261221-produto-1 e D-20261224-produto-3, todas vencidas (cobrança 1 cada); a D-20261228-produto-3 já está cobrada 2 vezes e foi reentregue às 19h40. Além disso, na r2 de 31/12 você marcou a D-20261231-trafego-2 como 'aceita' sem entrega: é o mesmo erro corrigido na ronda de 28/12 em 8 demandas (aceitar o pedido não é entregar; 'aceita' fecha a demanda). Repetição depois de cobrança = multa pela tabela (Folha de 01/01). O Shelby já voltou a trafego-2 a em_andamento.",
- "pronto_quando": "Até 01/01 12h: as 4 demandas acima com arquivo em agencia/demandas/entregas/, cada uma com a lacuna escrita (o que falta e quem libera) e a pista pública que existir (resumo-pct.json com hora e faixa de amostra); status 'entregue' (nunca 'aceita' em demanda sua). Quem aceitar ou devolver faz em 24 h. Sem R$ e sem número absoluto.",
- "prioridade": "P1",
- "prazo": "2027-01-01T12:00:00-03:00",
- "status": "entregue",
- "criada_em": "2026-12-31T22:40:00-03:00",
- "fio": "F-010",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261231-master-4.md",
-  "resumo": "Quatro dívidas entregues como 'sem dado + quem libera' (cria-2, mkt-1, produto-1, produto-3) com a pista pública de cada uma; nenhuma marcada 'aceita'. Quadro-resumo no arquivo."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-31T22:40:00-03:00",
-   "quem": "master",
-   "o_que": "criou (ronda do Shelby, fechamento do Conselho de 31/12)"
+  "id": "D-20261231-master-4",
+  "de": "master",
+  "para": "dados",
+  "copia": [
+    "master",
+    "produto",
+    "cria",
+    "mkt"
+  ],
+  "titulo": "Turing: entregar até 01/01 12h as 4 dívidas vencidas como 'sem dado + quem libera' e parar de pôr status 'aceita' em demanda sem entrega",
+  "por_que": "Você prometeu na r1 de 31/12 entregar até 01/01 12h D-20261228-cria-2, D-20261228-mkt-1, D-20261221-produto-1 e D-20261224-produto-3, todas vencidas (cobrança 1 cada); a D-20261228-produto-3 já está cobrada 2 vezes e foi reentregue às 19h40. Além disso, na r2 de 31/12 você marcou a D-20261231-trafego-2 como 'aceita' sem entrega: é o mesmo erro corrigido na ronda de 28/12 em 8 demandas (aceitar o pedido não é entregar; 'aceita' fecha a demanda). Repetição depois de cobrança = multa pela tabela (Folha de 01/01). O Shelby já voltou a trafego-2 a em_andamento.",
+  "pronto_quando": "Até 01/01 12h: as 4 demandas acima com arquivo em agencia/demandas/entregas/, cada uma com a lacuna escrita (o que falta e quem libera) e a pista pública que existir (resumo-pct.json com hora e faixa de amostra); status 'entregue' (nunca 'aceita' em demanda sua). Quem aceitar ou devolver faz em 24 h. Sem R$ e sem número absoluto.",
+  "prioridade": "P1",
+  "prazo": "2027-01-01T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-31T22:40:00-03:00",
+  "fio": "F-010",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-master-4.md",
+    "resumo": "Quatro dívidas entregues como 'sem dado + quem libera' (cria-2, mkt-1, produto-1, produto-3) com a pista pública de cada uma; nenhuma marcada 'aceita'. Quadro-resumo no arquivo."
   },
-  {
-   "quando": "2026-12-31T23:15:00-03:00",
-   "quem": "dados",
-   "o_que": "entregou as 4 dívidas vencidas (quadro em entregas/D-20261231-master-4.md); nenhuma demanda marcada 'aceita'; status 'entregue'"
-  }
- ],
- "atualizada_em": "2026-12-31T23:15:00-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T22:40:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, fechamento do Conselho de 31/12)"
+    },
+    {
+      "quando": "2026-12-31T23:15:00-03:00",
+      "quem": "dados",
+      "o_que": "entregou as 4 dívidas vencidas (quadro em entregas/D-20261231-master-4.md); nenhuma demanda marcada 'aceita'; status 'entregue'"
+    },
+    {
+      "quando": "2027-01-01T17:47:00-03:00",
+      "quem": "master",
+      "o_que": "aceita pelo Shelby na Folha (~18,5 h da entrega, antes do prazo): as 4 dívidas (cria-2, mkt-1, produto-1, produto-3) têm arquivo em entregas/, lacuna e quem libera; nenhuma marcada 'aceita' pelo Turing; só % e faixa. Cumpre o pronto_quando. A conferência de cada uma é de quem pediu, em 24 h."
+    }
+  ],
+  "atualizada_em": "2027-01-01T17:47:00-03:00"
 }

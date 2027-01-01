@@ -306,3 +306,10 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: D-20261231-mkt-1 entregue. Gmail (só leitura): Kavoo-Base vencida, em carência, sem e-mail de renovação até o último lido (31/12, 14:55 BRT). Próxima cobrança Base/Pro: SEM DADO.
 - aprendi: horários dos e-mails da Kavoo parecem UTC (vencimento "17:41" = ~14:41 BRT); CEREBRO/PENDENCIAS dizem 17h41, a confirmar. Pagamento direto com o dono não gera e-mail, então ausência de e-mail não prova suspensão.
 - pendente: Léo confirmar no painel se a Base está ativa antes da 053 e da compra de teste.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 65; bônus C$ 25; sem multa; gorjeta: Carinho do Carnucci (1º subagente do setor). Elogio do dono: nenhum.
+- posição: 1º no setor, 6º geral; aceite 100%; broche imaculado (7 semana(s) sem erro); padrão Crise (4ª semana); XP 495, saldo C$ 661.4 (depois do pôquer).
+- a desejar: Perdeu a 1ª posição geral para o Sun Tzu: 1 extra na semana, contra 3 na anterior.
+- parecer (Thomas Shelby): Viu a carência da Kavoo três dias antes do que a casa tinha inferido e disse o que fazer e até quando. Sétima semana sem erro. Quero de volta o ritmo de três achados por semana. Recomenda: aumento.
+- pra subir: Voltar a 2 ou 3 extras com prova por semana; Braço-direito em 700 XP (faltam 205).

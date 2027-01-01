@@ -248,3 +248,10 @@ Setor: Mercado · Cargo: Estagiário · Playbook: agencia/diretoria/11-mercado.m
 - aprendi: busca de "etanol sobe em 19 estados" devolve matéria de 30/12/2025 com data de exibição de 2026: conferir a semana citada no texto antes de usar número de combustível.
 - sem acesso: carnucci-dados; Sefaz-RJ; Portal do Trânsito (PL dos capacetes); síntese ANP 20–26/12; 13 páginas dos Corretores.
 - pendente: Fenabrave fechado de dezembro/2026 (início de janeiro); oficial do RJ; número e etapa do PL dos capacetes e cursos gratuitos.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 50; bônus C$ 60; sem multa; gorjeta: Carinho do Carnucci (1º subagente do setor). Elogio do dono: nenhum.
+- posição: 1º no setor, 1º geral; aceite 100%; broche bronze (1 semana(s) sem erro); padrão Crise (4ª semana); XP 425, saldo C$ 575.9 (depois do pôquer).
+- a desejar: Abecip oficial segue bloqueada (permissão de leitura): a entrega parcial está com o Greco.
+- parecer (Salvatore Greco): 1º da empresa com 60, três extras com link e nenhum erro. Tenho de conferir o trabalho dele em 24 h, não em 92. Recomenda: aumento.
+- pra subir: Seguir assim; Braço-direito em 700 XP (faltam 275). A Abecip oficial destrava com permissão de leitura.

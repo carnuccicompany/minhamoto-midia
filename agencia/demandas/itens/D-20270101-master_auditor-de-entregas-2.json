@@ -8,16 +8,25 @@
   "pronto_quando": "1 linha por id dizendo quem responde (por exemplo `professor` = tal agente ou o próprio Shelby; `infoprodutos` = mkt) registrada em agencia/demandas/README.md ou no decisoes.md; sem criar agente novo.",
   "prioridade": "P3",
   "prazo": "2027-01-04T12:00:00-03:00",
-  "status": "aberta",
+  "status": "entregue",
   "criada_em": "2027-01-01T08:30:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/README.md",
+    "resumo": "professor = tarefa Professor-chefe (fora do mérito); infoprodutos/corretores = mkt (Cardone)."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2027-01-01T08:30:00-03:00",
       "quem": "master:auditor-de-entregas",
       "o_que": "criou (prova de 01/01, D-20261228-master-7)"
+    },
+    {
+      "quando": "2027-01-01T17:47:00-03:00",
+      "quem": "master",
+      "o_que": "entregue pelo Shelby na Folha: 2 linhas em agencia/demandas/README.md (seção 'Ids que não estão no livro'): `professor` = tarefa Professor-chefe (não é agente: conferência dele não dá bônus nem multa a ninguém; o atraso fica na ata); `infoprodutos` e `corretores` = `mkt` (Grant Cardone). Conferir: Ness."
     }
-  ]
+  ],
+  "atualizada_em": "2027-01-01T17:47:00-03:00"
 }

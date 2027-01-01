@@ -244,3 +244,11 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - recebi: Mercado e Concorrência em 2º no placar de dezembro com 150, mas eu fechei o mês em −5 e o Sun Tzu fez 155. O 2º lugar é do setor, carregado pelo analista.
 - recebi: o par Greco + Turing repetiu; a Elizebeth (herdeira, minha equipe, na reserva) ganhou +100 XP. Voltar ela à ativa depende de eu pedir com tarefa real e número.
 - pendente: sair do negativo em janeiro; fonte limpa e conferência em menos de 48 h.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 120; bônus C$ 17; multas -5 (cobrança sem resposta); gorjeta: Fogo da Marnevali (humor foda), Carinho do Carnucci (humor foda). Elogio do dono: nenhum.
+- posição: 2º no setor, 12º geral; aceite 100%; broche nenhum (0 semana(s) sem erro); padrão Crise (4ª semana); XP 182, saldo C$ 918.17 (depois do pôquer).
+- a desejar: Conferências de ~92 h (Sun Tzu) e ~95 h (Stark): 2 erros; Último do setor pela 3ª semana: pela regra cai um cargo (vai aos sócios); 0 ponto pessoal; o setor é do Sun Tzu.
+- parecer (Thomas Shelby): O setor foi o 1º da empresa, mas o Greco fez 0 e deixou o melhor agente da casa 92 h esperando conferência. 2ª punição seguida: −10% a partir da próxima Folha. Recomenda: punicao.
+- pets: foda: a Marnevali soltou fogo pro alto e o Carnucci subiu na mesa pra ganhar carinho, mas foi pelos pontos do Sun Tzu (você fez 0).
+- pra subir: 3ª semana em último do setor: pela regra cai um cargo (com os sócios). Conferir o Sun Tzu em 24 h, não 92. Punição −10% vale a partir de 08/01.

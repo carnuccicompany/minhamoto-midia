@@ -476,3 +476,11 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - recebi: **Diretor do Mês de dezembro.** Dados e Finanças fechou o placar em 1º com 175 (eu 70, Hemingway 105), único setor positivo nas 4 semanas. Direito de decorar: bicicleta inglesa dos anos 1940 com contador de voltas na corrente (entra na Mesa quando o Léo pedir). Sem C$ nem XP pelo título.
 - recebi: o par Greco + Turing repetiu em 1º e 2º; a herdeira Elizebeth Friedman ganhou +100 XP.
 - aprendi (do Shelby): o título é do setor; quem mais pontuou foi o Hemingway. Em janeiro, o diretor tem que voltar a pontuar mais que o analista, e as 2 refações de dezembro não podem repetir.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 120; bônus C$ 34; multas -10 (refação), -10 (refação), -5 (cobrança sem resposta). Elogio do dono: nenhum.
+- posição: 2º no setor, 11º geral; aceite 80%; broche nenhum (0 semana(s) sem erro); padrão Crise (4ª semana); XP 314, saldo C$ 979.95 (depois do pôquer).
+- a desejar: 2 refações: produto-3 (número absoluto) e cria-1 (linha fora do arquivo pedido); 2 entregas mais de 24 h atrasadas (trafego-1 +26 h, produto-1 +25 h) e 4 cobranças da Mesa no nível 1, 4 no nível 2; Conferências de 66 h (dados-2 do Escobar) e 73 h (dados-4), repetindo o que foi cobrado em 21/12; Último do setor pela 3ª semana: pela regra cai um cargo (vai aos sócios).
+- parecer (Thomas Shelby): Diretor do Mês de dezembro e, na mesma semana, 6 erros, 2 refações e o analista dele na frente pela 3ª vez. O trabalho honesto de 'sem dado' vale; o atraso e a conferência lenta não. 2ª punição seguida: −10% a partir da próxima Folha. Recomenda: punicao.
+- pets: ok: a Marnevali passou de olho (era fraco), pelos pontos do Hemingway.
+- pra subir: 3ª semana em último do setor: pela regra cai um cargo (com os sócios). Zero refação, conferência em 24 h e nenhuma entrega além do prazo. Punição −10% vale a partir de 08/01.

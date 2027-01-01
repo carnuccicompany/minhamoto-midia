@@ -418,3 +418,11 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 ## 2027-01-01 · Conferência da D-20261223-cria-1
 - fiz: conferi a reentrega do Turing no arquivo pedido (D-20261210-dados-1.md §1 + parágrafo de leitura): os 3 pontos corrigidos, sem número sem fonte. ACEITA às 09h40, ~35 min após a reentrega (meta 24 h cumprida). Janela segue como proposta; depende do sim do Léo e do `<template>` do OneLink.
 - aprendi: conferir o arquivo pedido no `pronto_quando`, não o arquivo de entrega; a devolução precisa listar ponto a ponto pra conferir igual.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 120; bônus C$ 35; sem multa; gorjeta: Fogo da Marnevali (humor foda), Carinho do Carnucci (humor foda). Elogio do dono: nenhum.
+- posição: 1º no setor, 2º geral; aceite 100%; broche bronze (1 semana(s) sem erro); padrão Crise (4ª semana); XP 239, saldo C$ 911.3 (depois do pôquer).
+- a desejar: Conferência da cria-1 do Turing com ~36 h; Roteiros do J1 a J3 entregues 2 h depois do prazo.
+- parecer (Thomas Shelby): Semana mais limpa do Disney no piloto: 7 aceitas, zero erro, zero refação. Diretor da Semana. Saiu do último lugar do trimestre; agora é manter. Recomenda: aumento.
+- pets: foda: a Marnevali soltou fogo pro alto e o Carnucci deitou do seu lado (era fraco).
+- pra subir: Manter zero erro e conferir em 24 h (a cria-1 levou ~36 h).

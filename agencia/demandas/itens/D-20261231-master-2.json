@@ -1,35 +1,40 @@
 {
- "id": "D-20261231-master-2",
- "de": "master",
- "para": "cria",
- "copia": [
-  "master",
-  "dados"
- ],
- "titulo": "Conferir a D-20261223-cria-1 (entregue pelo Turing em 30/12 11h05) em até 24 h e deixar a hora da conferência no histórico",
- "por_que": "A entrega está 'entregue' há ~35 h sem aceite nem devolução (prazo de conferência é 24 h, demandas/README). Conferência tardia trava quem entregou e conta como cobrança sem resposta na Folha. Na r1 de 31/12 você confessa dívidas suas mas não esta.",
- "pronto_quando": "Até 01/01 12h: a D-20261223-cria-1 aceita ou devolvida no JSON, com motivo concreto (confere ou não com o pronto_quando dela) e a hora da conferência no histórico. Se o cartão B ou a tabela de códigos mudou algo no que ela registrou, avisar o Turing na mesma linha.",
- "prioridade": "P3",
- "prazo": "2027-01-01T12:00:00-03:00",
- "status": "entregue",
- "criada_em": "2026-12-31T22:40:00-03:00",
- "fio": "F-008",
- "entrega": {
-  "arquivo": "agencia/demandas/entregas/D-20261231-master-2.md",
-  "resumo": "Conferência feita 31/12 23h10: D-20261223-cria-1 devolvida ao dados com 3 faltas concretas (linha fora do arquivo pedido; linha antiga de org-ig-reels contradiz a janela; sem datas/marca 'proposta'). Cartão B e tabela não mudaram o conteúdo; aviso ao Turing na mesma linha."
- },
- "cobrancas": 0,
- "historico": [
-  {
-   "quando": "2026-12-31T22:40:00-03:00",
-   "quem": "master",
-   "o_que": "criou (ronda do Shelby, fechamento do Conselho de 31/12)"
+  "id": "D-20261231-master-2",
+  "de": "master",
+  "para": "cria",
+  "copia": [
+    "master",
+    "dados"
+  ],
+  "titulo": "Conferir a D-20261223-cria-1 (entregue pelo Turing em 30/12 11h05) em até 24 h e deixar a hora da conferência no histórico",
+  "por_que": "A entrega está 'entregue' há ~35 h sem aceite nem devolução (prazo de conferência é 24 h, demandas/README). Conferência tardia trava quem entregou e conta como cobrança sem resposta na Folha. Na r1 de 31/12 você confessa dívidas suas mas não esta.",
+  "pronto_quando": "Até 01/01 12h: a D-20261223-cria-1 aceita ou devolvida no JSON, com motivo concreto (confere ou não com o pronto_quando dela) e a hora da conferência no histórico. Se o cartão B ou a tabela de códigos mudou algo no que ela registrou, avisar o Turing na mesma linha.",
+  "prioridade": "P3",
+  "prazo": "2027-01-01T12:00:00-03:00",
+  "status": "aceita",
+  "criada_em": "2026-12-31T22:40:00-03:00",
+  "fio": "F-008",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-master-2.md",
+    "resumo": "Conferência feita 31/12 23h10: D-20261223-cria-1 devolvida ao dados com 3 faltas concretas (linha fora do arquivo pedido; linha antiga de org-ig-reels contradiz a janela; sem datas/marca 'proposta'). Cartão B e tabela não mudaram o conteúdo; aviso ao Turing na mesma linha."
   },
-  {
-   "quando": "2026-12-31T23:10-03:00",
-   "quem": "cria",
-   "o_que": "entregue: conferência da cria-1 feita, devolvida com motivo; atraso de ~12 h admitido"
-  }
- ],
- "atualizada_em": "2026-12-31T23:10-03:00"
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2026-12-31T22:40:00-03:00",
+      "quem": "master",
+      "o_que": "criou (ronda do Shelby, fechamento do Conselho de 31/12)"
+    },
+    {
+      "quando": "2026-12-31T23:10-03:00",
+      "quem": "cria",
+      "o_que": "entregue: conferência da cria-1 feita, devolvida com motivo; atraso de ~12 h admitido"
+    },
+    {
+      "quando": "2027-01-01T17:47:00-03:00",
+      "quem": "master",
+      "o_que": "aceita pelo Shelby na Folha (~18,5 h da entrega): a D-20261223-cria-1 foi devolvida com 3 faltas concretas e a hora da conferência no histórico; o Turing reentregou 01/01 09h05 e a Disney aceitou 09h40. Cumpre o pronto_quando; o atraso de ~12 h da conferência original fica na memória da Disney."
+    }
+  ],
+  "atualizada_em": "2027-01-01T17:47:00-03:00"
 }

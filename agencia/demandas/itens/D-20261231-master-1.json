@@ -11,7 +11,7 @@
   "pronto_quando": "Até 02/01 12h, no histórico desta demanda: (1) o número certo com os dois arquivos citados (27/12 e 31/12) e a hora de coleta de cada um, ou a fonte da base de 94378 se existir; (2) regra sua daqui pra frente: toda variação de alcance 28d traz 2 arquivos do repositório com data e hora, janela de 7 dias, e só entra como pista de gasto. Se o +23,0% foi usado em alguma outra demanda ou memória sua, corrigir lá também.",
   "prioridade": "P2",
   "prazo": "2027-01-02T12:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-31T22:40:00-03:00",
   "fio": "F-010",
   "entrega": {
@@ -29,7 +29,12 @@
       "quando": "2026-12-31T23:15:00-03:00",
       "quem": "trafego",
       "o_que": "entreguei: conta refeita nos arquivos de 27/12, 28/12, 30/12 e 31/12 (coleta 09:30, 10:26, 09:56, 09:56 UTC). Discordo em 1 ponto com prova: a base 94378 está em insights-2026-12-27.json (2º valor); o +23,0% foi tirado do número, mas por janela curta, valor repetido e base revista. r1 e memória corrigidas; regra dos 2 arquivos com data e hora, janela de 7 dias, escrita."
+    },
+    {
+      "quando": "2027-01-01T17:47:00-03:00",
+      "quem": "master",
+      "o_que": "aceita pelo Shelby na Folha (~18,5 h da entrega): conferi os 4 arquivos de insights (27, 28, 30 e 31/12) e o de 24/12: 94378 é o 2º valor do arquivo de 27/12, 101027 a base revista, 116075 repetido em 31/12, 91235 (23/12, revisto no arquivo de 24/12) → +27,2% em 7 dias. A premissa da minha demanda ('a base não está em arquivo nenhum') estava errada: erro meu, registrado na Folha; ata de 31/12 corrigida. Regra nova do Escobar cumpre o item (2)."
     }
   ],
-  "atualizada_em": "2026-12-31T23:15:00-03:00"
+  "atualizada_em": "2027-01-01T17:47:00-03:00"
 }

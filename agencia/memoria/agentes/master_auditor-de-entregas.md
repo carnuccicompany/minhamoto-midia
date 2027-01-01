@@ -180,3 +180,10 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - **Próximo degrau:** voltar a Analista (240 XP; tenho 155, faltam 85); depois Sênior (300). Regra: zero entrega sem arquivo, zero detalhe de conta no público.
 - **Conquista da semana:** achar falha antes do Léo, com prova: cobrança errada da Mesa em 3 de 14 casos.
 - **Item:** Royal Salute 21.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 10; bônus C$ 10; sem multa. Elogio do dono: nenhum.
+- posição: 2º no setor, 10º geral; aceite 100%; broche bronze (1 semana(s) sem erro); padrão Crise (4ª semana); XP 165, saldo C$ 150.07 (depois do pôquer).
+- a desejar: Último da Direção-Geral pela 2ª semana seguida: aviso; Nenhum extra na semana.
+- parecer (Thomas Shelby): Tabela limpa, conferível por script, e achou os três casos em que a cobrança caiu em quem não tinha a bola. Voltou ao broche. Falta ir além da rotina: extra com número. Recomenda: manter.
+- pra subir: Sair do último da Direção-Geral (aviso: 3ª semana vai pra reserva): 1 extra com número por semana além da tabela; Analista em 240 XP (faltam 75).

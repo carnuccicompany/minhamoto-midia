@@ -43,10 +43,8 @@
   }
  },
  "empresa": "crise",
- "semana": "2026-12-25",
- "setores_rebaixados": {
-  "produto": "crise"
- },
+ "semana": "2027-01-01",
+ "setores_rebaixados": {},
  "historico": [
   {
    "semana": "2026-11-20",
@@ -93,6 +91,13 @@
     "produto": "crise"
    },
    "nota": "13% < 80% → Crise pela 3ª semana. Autópsia: as etapas com número estão perto ou acima da referência (abriu → teste 7,6% a 7,9% contra 5% a 6% da RevenueCat; teste → pago da coorte fechada de 06 a 13/12 em 35,9% dos resolvidos contra 37,4%). A que mais fica abaixo é teste → pago contando os pendentes (28%, 25% abaixo): Produto, já no piso. O que faltou foi volume de teste, que depende de verba (decisão dos sócios), sem culpado de setor."
+  },
+  {
+   "semana": "2027-01-01",
+   "empresa": "crise",
+   "meta": "22,0% do alvo (semana de 21 a 27/12), abaixo do degrau 1",
+   "setores_rebaixados": {},
+   "nota": "22% < 80% → Crise pela 4ª semana. Autópsia: nenhuma etapa medida abaixo da referência (abriu → teste 7,6% a 7,9% contra 5% a 6%; teste → pago da coorte de 18 a 24/12 em 25% dos resolvidos contra 25,5% para teste de até 4 dias, RevenueCat). Faltou volume de teste (verba é dos sócios): sem culpado de setor, ninguém desce um nível a mais. O Produto sai do registro de rebaixado."
   }
  ]
 }

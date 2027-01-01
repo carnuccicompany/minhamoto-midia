@@ -1,0 +1,749 @@
+{
+ "semana": "2027-01-01",
+ "meta": {
+  "status": "avaliada: semana de 21 a 27/12 fechada em 22,0% do alvo, abaixo do degrau 1 (a de 28/12 está em 6,0% no 4º dia)",
+  "pct": 22.0
+ },
+ "padrao_empresa": "crise",
+ "autopsia": "Nenhuma etapa medida ficou abaixo da referência: abriu → teste 7,6% a 7,9% contra 5% a 6% da RevenueCat (não Gaming; Utilities 6,5%) e teste → pago da coorte de 18 a 24/12 em 25% dos resolvidos (30 a 99, lojas e ofertas misturadas, só pista) contra 25,5% para teste de até 4 dias (mesma fonte). A semana bateu o plano (10% a 15%) mas ficou longe do alvo: faltou volume de teste, que depende de verba (decisão dos sócios). Sem número contra setor, sem culpado.",
+ "destaques": [
+  "mercado:radar-de-concorrentes",
+  "cria",
+  "trafego",
+  "produto"
+ ],
+ "em_risco": [
+  "dados",
+  "mercado"
+ ],
+ "agentes": [
+  {
+   "id": "master",
+   "nome": "Thomas Shelby",
+   "cargo": "Diretor-Geral",
+   "setor": "Direção-Geral",
+   "chefe": "Léo e Davi",
+   "broche": "nenhum",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 1,
+    "no_prazo": 1,
+    "refacoes": 0,
+    "erros": 3,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 50,
+    "xp_semana": 30.0,
+    "xp_total": 256.6,
+    "cs_semana": 210.0,
+    "saldo": 1543.2,
+    "moral": 50,
+    "pos_setor": null,
+    "pos_geral": null,
+    "semanas_sem_erro": 0
+   },
+   "produziu": [
+    {
+     "o_que": "Decidiu SIM ao robô gravar pagamento por loja (coleta já autorizada, sem dinheiro)",
+     "prova": "agencia/demandas/itens/D-20261231-dados-1.json"
+    },
+    {
+     "o_que": "Ronda de 28 e 31/12: 13 demandas 'aceita' sem entrega voltaram pra em_andamento",
+     "prova": "agencia/demandas/entregas/D-20261228-master-7.md §5"
+    },
+    {
+     "o_que": "Conferiu master-1, -2 e -4 em ~18,5 h, dentro das 24 h",
+     "prova": "agencia/demandas/itens/D-20261231-master-1.json"
+    }
+   ],
+   "a_desejar": [
+    "Conferências com ~71 h (master-6) e ~34,5 h (master-2), depois da própria cobrança de 21/12",
+    "Premissa errada na D-20261231-master-1 (a base do Escobar estava no arquivo de 27/12)",
+    "A linha do trader (D-20261225-lojas-1) prometida pro recado de 28/12 não saiu"
+   ],
+   "potencial": {
+    "nota": 3,
+    "rotulo": "Precisa provar",
+    "proximo_cargo": null,
+    "falta_xp": 0
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "Cabe ao Léo e ao Davi.",
+    "recomenda": "cabe ao Léo e ao Davi"
+   },
+   "elogio_sugerido": null
+  },
+  {
+   "id": "master:secretario-do-conselho",
+   "nome": "Moneypenny",
+   "cargo": "Sênior",
+   "setor": "Direção-Geral",
+   "chefe": "master",
+   "broche": "imaculado",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 1,
+    "no_prazo": 1,
+    "refacoes": 0,
+    "erros": 0,
+    "extras_aprovados": 1,
+    "extras_total": 1,
+    "aceite_pct": 100,
+    "xp_semana": 30.0,
+    "xp_total": 495.0,
+    "cs_semana": 93.0,
+    "saldo": 661.4,
+    "moral": 50,
+    "pos_setor": 1,
+    "pos_geral": 6,
+    "semanas_sem_erro": 7
+   },
+   "produziu": [
+    {
+     "o_que": "Aviso da Kavoo-Base em carência com suspensão em 31/12 17h41, 3 dias antes do inferido",
+     "prova": "merito/extras/2026-12-29-master_secretario-do-conselho.md"
+    },
+    {
+     "o_que": "Kavoo-Base pelo Gmail, só leitura, aceita pelo Cardone em 1 h",
+     "prova": "agencia/demandas/itens/D-20261231-mkt-1.json"
+    },
+    {
+     "o_que": "Vigia do Gmail com memória em 28, 29, 30/12 e 01/01",
+     "prova": "agencia/memoria/agentes/master_secretario-do-conselho.md"
+    }
+   ],
+   "a_desejar": [
+    "Perdeu a 1ª posição geral para o Sun Tzu: 1 extra na semana, contra 3 na anterior"
+   ],
+   "potencial": {
+    "nota": 5,
+    "rotulo": "Prodígio em ascensão",
+    "proximo_cargo": "Braço-direito",
+    "falta_xp": 205
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "Viu a carência da Kavoo três dias antes do que a casa tinha inferido e disse o que fazer e até quando. Sétima semana sem erro. Quero de volta o ritmo de três achados por semana.",
+    "recomenda": "aumento"
+   },
+   "elogio_sugerido": "Moneypenny, você viu o vencimento da Kavoo três dias antes de todo mundo e disse o que fazer. É isso que protege a venda dos Corretores."
+  },
+  {
+   "id": "master:auditor-de-entregas",
+   "nome": "Eliot Ness",
+   "cargo": "Estagiário",
+   "setor": "Direção-Geral",
+   "chefe": "master",
+   "broche": "bronze",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 1,
+    "no_prazo": 1,
+    "refacoes": 0,
+    "erros": 0,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 100,
+    "xp_semana": 10.0,
+    "xp_total": 165.0,
+    "cs_semana": 20.0,
+    "saldo": 150.07,
+    "moral": 50,
+    "pos_setor": 2,
+    "pos_geral": 10,
+    "semanas_sem_erro": 1
+   },
+   "produziu": [
+    {
+     "o_que": "Tabela de prova da Folha de 01/01: 51 entregas, 9 atrasadas, 15 conferências > 24 h, só do historico",
+     "prova": "agencia/demandas/entregas/D-20261228-master-7.md"
+    },
+    {
+     "o_que": "Apontou os ids professor e infoprodutos fora do livro (resolvido na Folha)",
+     "prova": "agencia/demandas/itens/D-20270101-master_auditor-de-entregas-2.json"
+    },
+    {
+     "o_que": "Coordenador/Vigia 08h39 e 21h39 todos os dias",
+     "prova": "agencia/coordenador/log.md"
+    }
+   ],
+   "a_desejar": [
+    "Último da Direção-Geral pela 2ª semana seguida: aviso",
+    "Nenhum extra na semana"
+   ],
+   "potencial": {
+    "nota": 3,
+    "rotulo": "Sólido",
+    "proximo_cargo": "Analista",
+    "falta_xp": 75
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "Tabela limpa, conferível por script, e achou os três casos em que a cobrança caiu em quem não tinha a bola. Voltou ao broche. Falta ir além da rotina: extra com número.",
+    "recomenda": "manter"
+   },
+   "elogio_sugerido": null
+  },
+  {
+   "id": "dados",
+   "nome": "Alan Turing",
+   "cargo": "Diretor",
+   "setor": "Dados e Finanças",
+   "chefe": "master",
+   "broche": "nenhum",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 8,
+    "no_prazo": 7,
+    "refacoes": 2,
+    "erros": 6,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 80,
+    "xp_semana": 34.0,
+    "xp_total": 314.0,
+    "cs_semana": 129.0,
+    "saldo": 979.95,
+    "moral": 50,
+    "pos_setor": 2,
+    "pos_geral": 11,
+    "semanas_sem_erro": 0
+   },
+   "produziu": [
+    {
+     "o_que": "4 dívidas vencidas entregues como 'sem dado + quem libera', com proxy PostHog rotulado",
+     "prova": "agencia/demandas/entregas/D-20261231-master-4.md"
+    },
+    {
+     "o_que": "Marcação de cobrança na coleta de avaliações, diff só leitura, aceita pelo Ted",
+     "prova": "agencia/demandas/itens/D-20261225-lojas_respostas-as-avaliacoes-1.json"
+    },
+    {
+     "o_que": "Definição do ~31% (denominador, numerador, builds) aceita pelo Greco",
+     "prova": "agencia/demandas/itens/D-20261225-mercado-1.json"
+    }
+   ],
+   "a_desejar": [
+    "2 refações: produto-3 (número absoluto) e cria-1 (linha fora do arquivo pedido)",
+    "2 entregas mais de 24 h atrasadas (trafego-1 +26 h, produto-1 +25 h) e 4 cobranças da Mesa no nível 1, 4 no nível 2",
+    "Conferências de 66 h (dados-2 do Escobar) e 73 h (dados-4), repetindo o que foi cobrado em 21/12",
+    "Último do setor pela 3ª semana: pela regra cai um cargo (vai aos sócios)"
+   ],
+   "potencial": {
+    "nota": 3,
+    "rotulo": "Precisa provar",
+    "proximo_cargo": null,
+    "falta_xp": 0
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "Diretor do Mês de dezembro e, na mesma semana, 6 erros, 2 refações e o analista dele na frente pela 3ª vez. O trabalho honesto de 'sem dado' vale; o atraso e a conferência lenta não. 2ª punição seguida: −10% a partir da próxima Folha.",
+    "recomenda": "punicao"
+   },
+   "elogio_sugerido": null
+  },
+  {
+   "id": "dados:relatorio-semanal",
+   "nome": "Ernest Hemingway",
+   "cargo": "Analista",
+   "setor": "Dados",
+   "chefe": "dados",
+   "broche": "prata",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 1,
+    "no_prazo": 0,
+    "refacoes": 0,
+    "erros": 0,
+    "extras_aprovados": 1,
+    "extras_total": 1,
+    "aceite_pct": 100,
+    "xp_semana": 25.0,
+    "xp_total": 210.0,
+    "cs_semana": 48.0,
+    "saldo": 314.5,
+    "moral": 50,
+    "pos_setor": 1,
+    "pos_geral": 7,
+    "semanas_sem_erro": 2
+   },
+   "produziu": [
+    {
+     "o_que": "Postagem começar com 3 a 5 por dia: 5 posts deram mediana 14 contra 6 do dia com 15 (p = 0,004)",
+     "prova": "merito/extras/2026-12-28-dados_relatorio-semanal.md"
+    },
+    {
+     "o_que": "Relatório de 28/12 com hora em toda %, coorte de 3 dias em linha própria",
+     "prova": "agencia/demandas/itens/D-20261224-dados-3.json"
+    }
+   ],
+   "a_desejar": [
+    "Relatório de 28/12 entregue 45 min depois do prazo das 08h"
+   ],
+   "potencial": {
+    "nota": 4,
+    "rotulo": "Prodígio em ascensão",
+    "proximo_cargo": "Sênior",
+    "falta_xp": 90
+   },
+   "parecer": {
+    "por": "Alan Turing",
+    "texto": "Extra com teste estatístico e fonte cruzada, do jeito que a casa pede. Segunda semana sem erro. Os 45 minutos de atraso do dia 28 não podem virar hábito.",
+    "recomenda": "aumento"
+   },
+   "elogio_sugerido": "Hemingway, o teste de 5 contra 15 posts por dia com p = 0,004 é o tipo de prova que decide. Obrigado."
+  },
+  {
+   "id": "mkt",
+   "nome": "Grant Cardone",
+   "cargo": "Diretor",
+   "setor": "Infoprodutos (Corretores)",
+   "chefe": "master",
+   "broche": "nenhum",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 4,
+    "no_prazo": 4,
+    "refacoes": 0,
+    "erros": 1,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 100,
+    "xp_semana": 25.0,
+    "xp_total": 80.0,
+    "cs_semana": 145.0,
+    "saldo": 833.8,
+    "moral": 50,
+    "pos_setor": 1,
+    "pos_geral": 5,
+    "semanas_sem_erro": 0
+   },
+   "produziu": [
+    {
+     "o_que": "Pacote de 10 minutos pelo celular da 026 e da 032",
+     "prova": "agencia/demandas/entregas/D-20261228-master-3.md"
+    },
+    {
+     "o_que": "Plano B se o checkout da Kavoo cair, nos 3 cenários",
+     "prova": "agencia/demandas/itens/D-20261230-professor-1.json"
+    },
+    {
+     "o_que": "Propôs fechar a trafego-2 parada há 21 dias sem inventar sinal",
+     "prova": "agencia/demandas/itens/D-20261207-trafego-2.json"
+    }
+   ],
+   "a_desejar": [
+    "Conferiu a mkt-2 da Disney com ~59 h (mais de 48 h): erro",
+    "Sem extra na semana"
+   ],
+   "potencial": {
+    "nota": 3,
+    "rotulo": "Sólido",
+    "proximo_cargo": null,
+    "falta_xp": 0
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "Quatro entregas aceitas sem refazer e coragem de fechar a trafego-2 com 'sem dado'. A conferência de 59 h custa o broche. Os Corretores pagam a empresa: quero a leitura de 03/01 no dia.",
+    "recomenda": "manter"
+   },
+   "elogio_sugerido": null
+  },
+  {
+   "id": "cria",
+   "nome": "Walt Disney",
+   "cargo": "Diretor",
+   "setor": "Criativos e Marketing",
+   "chefe": "master",
+   "broche": "bronze",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 7,
+    "no_prazo": 6,
+    "refacoes": 0,
+    "erros": 0,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 100,
+    "xp_semana": 50.0,
+    "xp_total": 239.0,
+    "cs_semana": 163.0,
+    "saldo": 911.3,
+    "moral": 50,
+    "pos_setor": 1,
+    "pos_geral": 2,
+    "semanas_sem_erro": 1
+   },
+   "produziu": [
+    {
+     "o_que": "F2-1 renderizado com o cartão B, guardado fora da fila",
+     "prova": "agencia/demandas/itens/D-20261228-master-5.json"
+    },
+    {
+     "o_que": "Pacote de gravação do J2 pro celular da Ana Paula",
+     "prova": "agencia/demandas/itens/D-20261228-mkt-2.json"
+    },
+    {
+     "o_que": "Carrosséis do IPVA SP e PR com frase oficial e sem prometer isenção",
+     "prova": "agencia/demandas/itens/D-20261231-mercado-2.json"
+    },
+    {
+     "o_que": "Lista dos 13 renders com a oferta velha (12 NÃO SUBIR)",
+     "prova": "agencia/demandas/itens/D-20270101-professor-2.json"
+    }
+   ],
+   "a_desejar": [
+    "Conferência da cria-1 do Turing com ~36 h",
+    "Roteiros do J1 a J3 entregues 2 h depois do prazo"
+   ],
+   "potencial": {
+    "nota": 4,
+    "rotulo": "Sólido",
+    "proximo_cargo": null,
+    "falta_xp": 0
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "Semana mais limpa do Disney no piloto: 7 aceitas, zero erro, zero refação. Diretor da Semana. Saiu do último lugar do trimestre; agora é manter.",
+    "recomenda": "aumento"
+   },
+   "elogio_sugerido": "Disney, semana limpa: sete entregas aceitas, zero erro, e o cartão B pronto sem subir nada sem OK. Assim se recupera."
+  },
+  {
+   "id": "trafego",
+   "nome": "Pablo Escobar",
+   "cargo": "Diretor",
+   "setor": "Tráfego",
+   "chefe": "master",
+   "broche": "bronze",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 5,
+    "no_prazo": 4,
+    "refacoes": 0,
+    "erros": 0,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 100,
+    "xp_semana": 35.0,
+    "xp_total": 225.0,
+    "cs_semana": 155.0,
+    "saldo": 1063.11,
+    "moral": 50,
+    "pos_setor": 1,
+    "pos_geral": 3,
+    "semanas_sem_erro": 1
+   },
+   "produziu": [
+    {
+     "o_que": "Achou o erro da premissa do Shelby: a base 94378 está no arquivo de 27/12; refez o alcance com 7 dias (+27,2%, só pista)",
+     "prova": "agencia/demandas/entregas/D-20261231-master-1.md"
+    },
+    {
+     "o_que": "Portão S da 053 com 4 linhas sim/não + 5ª pergunta do Pixel",
+     "prova": "agencia/demandas/itens/D-20261228-professor-2.json"
+    },
+    {
+     "o_que": "Calendário dos degraus da 053 com 3 freios",
+     "prova": "agencia/demandas/itens/D-20261228-master-1.json"
+    },
+    {
+     "o_que": "Recado de print no lugar do 'foi de propósito?'",
+     "prova": "agencia/demandas/itens/D-20270101-professor-1.json"
+    }
+   ],
+   "a_desejar": [
+    "Calendário da 053 (master-1) entregue ~23 h depois do prazo",
+    "O +23,0% da r1 de 31/12 usou janela de 4 dias e valor repetido"
+   ],
+   "potencial": {
+    "nota": 4,
+    "rotulo": "Sólido",
+    "proximo_cargo": null,
+    "falta_xp": 0
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "Discordou do chefe com prova e estava certo. Virou regra: 2 arquivos, 7 dias, valor repetido não conta. 2º aumento seguido: +10% a partir da próxima Folha.",
+    "recomenda": "aumento"
+   },
+   "elogio_sugerido": "Escobar, você discordou do Shelby com dois arquivos na mão e estava certo. Prova acima de cargo: é essa a casa."
+  },
+  {
+   "id": "produto",
+   "nome": "Tony Stark",
+   "cargo": "Diretor",
+   "setor": "Produto",
+   "chefe": "master",
+   "broche": "bronze",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 4,
+    "no_prazo": 4,
+    "refacoes": 0,
+    "erros": 0,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 100,
+    "xp_semana": 25.0,
+    "xp_total": 234.0,
+    "cs_semana": 145.0,
+    "saldo": 987.0,
+    "moral": 50,
+    "pos_setor": 1,
+    "pos_geral": 4,
+    "semanas_sem_erro": 1
+   },
+   "produziu": [
+    {
+     "o_que": "Aviso de licenciamento na 1.0.9 com arquivo:linha e commit",
+     "prova": "agencia/demandas/itens/D-20261228-mercado-3.json"
+    },
+    {
+     "o_que": "Mapa build → versão → loja, conferido pelo Turing",
+     "prova": "agencia/demandas/itens/D-20261228-dados-1.json"
+    },
+    {
+     "o_que": "Devolveu a produto-3 do Turing com motivo concreto em 1 h",
+     "prova": "agencia/demandas/itens/D-20261228-produto-3.json"
+    }
+   ],
+   "a_desejar": [
+    "Três entregas do Turing (produto-1, produto-3 de 24/12) e a do Sun Tzu esperando conferência"
+   ],
+   "potencial": {
+    "nota": 4,
+    "rotulo": "Sólido",
+    "proximo_cargo": null,
+    "falta_xp": 0
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "Primeira semana sem erro desde que entrou no piloto. Conferiu rápido e devolveu com motivo. Agora confere as três que estão na mesa dele antes de 24 h.",
+    "recomenda": "manter"
+   },
+   "elogio_sugerido": "Stark, primeira semana sem erro: entrega com linha de código, conferência em uma hora. Continua."
+  },
+  {
+   "id": "lojas",
+   "nome": "Jeff Bezos",
+   "cargo": "Diretor",
+   "setor": "Lojas e Clientes",
+   "chefe": "master",
+   "broche": "bronze",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 3,
+    "no_prazo": 3,
+    "refacoes": 0,
+    "erros": 0,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 100,
+    "xp_semana": 22.0,
+    "xp_total": 173.0,
+    "cs_semana": 125.0,
+    "saldo": 930.1,
+    "moral": 50,
+    "pos_setor": 1,
+    "pos_geral": 8,
+    "semanas_sem_erro": 1
+   },
+   "produziu": [
+    {
+     "o_que": "Avaliações de cobrança desde 18/12, n<30 = sem veredito",
+     "prova": "agencia/demandas/itens/D-20261228-produto-2.json"
+    },
+    {
+     "o_que": "Linha sim/não do trader no Play com lista de países",
+     "prova": "agencia/demandas/itens/D-20261223-professor-3.json"
+    },
+    {
+     "o_que": "3 ids da App Store explicados por id",
+     "prova": "agencia/demandas/itens/D-20261221-dados-4.json"
+    }
+   ],
+   "a_desejar": [
+    "Conferiu os textos-modelo do Ted com 33,5 h, repetindo a conferência lenta cobrada em 21/12",
+    "A entrega do Stark (lojas-2 de 31/12) segue sem conferência"
+   ],
+   "potencial": {
+    "nota": 3,
+    "rotulo": "Precisa provar",
+    "proximo_cargo": null,
+    "falta_xp": 0
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "Primeira semana em que o Bezos passa o Ted, sem erro e com três entregas no prazo. A multa é pela conferência lenta de novo. A queda (049) e a troca (062) continuam com os sócios.",
+    "recomenda": "manter"
+   },
+   "elogio_sugerido": null
+  },
+  {
+   "id": "lojas:respostas-as-avaliacoes",
+   "nome": "Ted Lasso",
+   "cargo": "Analista",
+   "setor": "Lojas",
+   "chefe": "lojas",
+   "broche": "prata",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 1,
+    "no_prazo": 1,
+    "refacoes": 0,
+    "erros": 0,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 100,
+    "xp_semana": 10.0,
+    "xp_total": 255.0,
+    "cs_semana": 37.5,
+    "saldo": 360.9,
+    "moral": 50,
+    "pos_setor": 2,
+    "pos_geral": 9,
+    "semanas_sem_erro": 2
+   },
+   "produziu": [
+    {
+     "o_que": "3 textos-modelo de resposta, conferidos por script, nada publicado",
+     "prova": "agencia/demandas/itens/D-20261228-lojas-2.json"
+    },
+    {
+     "o_que": "Conferiu a marcação de cobrança do Turing rodando numa cópia",
+     "prova": "agencia/demandas/itens/D-20261225-lojas_respostas-as-avaliacoes-1.json"
+    },
+    {
+     "o_que": "Coleta de avaliações todos os dias",
+     "prova": "agencia/memoria/agentes/lojas_respostas-as-avaliacoes.md"
+    }
+   ],
+   "a_desejar": [
+    "A linha de 29/12 da D-20261224-lojas-2 não entrou (prazo 31/12 18h, cobrança 1)",
+    "Nenhum extra na semana"
+   ],
+   "potencial": {
+    "nota": 4,
+    "rotulo": "Sólido",
+    "proximo_cargo": "Sênior",
+    "falta_xp": 45
+   },
+   "parecer": {
+    "por": "Jeff Bezos",
+    "texto": "Textos bons e conferidos. Mas a lojas-2 está parada desde o dia 28 e levou cobrança. Fecha ela antes da próxima coleta.",
+    "recomenda": "manter"
+   },
+   "elogio_sugerido": null
+  },
+  {
+   "id": "mercado",
+   "nome": "Salvatore Greco",
+   "cargo": "Diretor",
+   "setor": "Mercado e Concorrência",
+   "chefe": "master",
+   "broche": "nenhum",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 2,
+    "no_prazo": 1,
+    "refacoes": 0,
+    "erros": 2,
+    "extras_aprovados": 0,
+    "extras_total": 0,
+    "aceite_pct": 100,
+    "xp_semana": 32.0,
+    "xp_total": 182.0,
+    "cs_semana": 140.0,
+    "saldo": 918.17,
+    "moral": 50,
+    "pos_setor": 2,
+    "pos_geral": 12,
+    "semanas_sem_erro": 0
+   },
+   "produziu": [
+    {
+     "o_que": "Pauta do IPVA PR conferida contra a fonte oficial no mesmo dia",
+     "prova": "agencia/demandas/itens/D-20261231-mercado-2.json"
+    },
+    {
+     "o_que": "Isenção do IPVA SP com artigo e parágrafo da Alesp",
+     "prova": "agencia/demandas/itens/D-20261225-professor-4.json"
+    }
+   ],
+   "a_desejar": [
+    "Conferências de ~92 h (Sun Tzu) e ~95 h (Stark): 2 erros",
+    "Último do setor pela 3ª semana: pela regra cai um cargo (vai aos sócios)",
+    "0 ponto pessoal; o setor é do Sun Tzu"
+   ],
+   "potencial": {
+    "nota": 2,
+    "rotulo": "Em risco",
+    "proximo_cargo": null,
+    "falta_xp": 0
+   },
+   "parecer": {
+    "por": "Thomas Shelby",
+    "texto": "O setor foi o 1º da empresa, mas o Greco fez 0 e deixou o melhor agente da casa 92 h esperando conferência. 2ª punição seguida: −10% a partir da próxima Folha.",
+    "recomenda": "punicao"
+   },
+   "elogio_sugerido": null
+  },
+  {
+   "id": "mercado:radar-de-concorrentes",
+   "nome": "Sun Tzu",
+   "cargo": "Sênior",
+   "setor": "Mercado",
+   "chefe": "mercado",
+   "broche": "bronze",
+   "padrao": "crise",
+   "stats": {
+    "entregas": 2,
+    "no_prazo": 2,
+    "refacoes": 0,
+    "erros": 0,
+    "extras_aprovados": 3,
+    "extras_total": 3,
+    "aceite_pct": 100,
+    "xp_semana": 85.0,
+    "xp_total": 425.0,
+    "cs_semana": 113.0,
+    "saldo": 575.9,
+    "moral": 50,
+    "pos_setor": 1,
+    "pos_geral": 1,
+    "semanas_sem_erro": 1
+   },
+   "produziu": [
+    {
+     "o_que": "Factor DX 2027 com cronograma de revisão no app da Yamaha: contra-ângulo no BANCO",
+     "prova": "merito/extras/2026-12-29-mercado_radar-de-concorrentes.md"
+    },
+    {
+     "o_que": "Calendário do IPVA RJ 2027 achado no DO de 15/12: pauta até 12/01",
+     "prova": "agencia/radar/2026-12-29.md"
+    },
+    {
+     "o_que": "Tabela de 4 apps com lembrete de IPVA: 'não consta' ≠ 'não existe'",
+     "prova": "agencia/demandas/itens/D-20261231-produto-1.json"
+    }
+   ],
+   "a_desejar": [
+    "Abecip oficial segue bloqueada (permissão de leitura): a entrega parcial está com o Greco"
+   ],
+   "potencial": {
+    "nota": 5,
+    "rotulo": "Prodígio em ascensão",
+    "proximo_cargo": "Braço-direito",
+    "falta_xp": 275
+   },
+   "parecer": {
+    "por": "Salvatore Greco",
+    "texto": "1º da empresa com 60, três extras com link e nenhum erro. Tenho de conferir o trabalho dele em 24 h, não em 92.",
+    "recomenda": "aumento"
+   },
+   "elogio_sugerido": "Sun Tzu, três achados com link na mesma semana e o IPVA do RJ destravado. O radar é seu."
+  }
+ ]
+}

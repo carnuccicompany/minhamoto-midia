@@ -1,13 +1,58 @@
 {
- "atualizado": "2027-01-01T08:52-03:00",
+ "atualizado": "2027-01-01T17:54-03:00",
  "resumo": {
-  "abertas": 19,
-  "atrasadas": 1,
-  "entregues": 21,
-  "aceitas": 294,
+  "abertas": 18,
+  "atrasadas": 2,
+  "entregues": 19,
+  "aceitas": 297,
   "bloqueadas_lider": 68
  },
  "demandas": [
+  {
+   "de": "trafego",
+   "status": "em_andamento",
+   "entrega": null,
+   "cobrancas": 1,
+   "id": "D-20261231-trafego-1",
+   "para": "master",
+   "copia": [
+    "produto",
+    "cria"
+   ],
+   "titulo": "Léo, sim/não: foi de propósito que F4-1 e F2-1 foram ao ar em 28/12, e algum anúncio no ar tem '7 dias grátis'?",
+   "por_que": "O registro de 25 a 30/12 (D-20261228-dados-3) mostra gasto do MinhaMoto +~89% em 28/12 com F4-1 e F2-1 no ar pela 1ª vez, sem autor; a D-20261217-cria-3 diz que nenhum dos 5 estilos estava no ar. Sem saber quem ligou e o quê, a coorte de 3 dias não separa estilo de legado e o portão de verba nova (teste→pago ≥ 25,5%, n ≥ 30) vira palpite. A semana de 28/12 está em 5,0% do alvo de pagantes novos no 3º dia (merito/resumo-pct.json, leitura 30/12 21h31), contra 15% a 25% esperados.",
+   "pronto_quando": "Na notificação da manhã de 01/01, 2 linhas sim/não pro Léo, cada uma respondível com 1 palavra: (1) 'F4-1 e F2-1 foram ligados em 28/12 por você ou pela Ana Paula, de propósito? sim/não'; (2) 'Algum anúncio do MinhaMoto no ar ainda diz 7 dias grátis (064)? sim/não (se sim, eu pauso)'. A resposta fica em decisoes.md ou na demanda, com data e hora; sem resposta até 02/01 12h, volta como 'sem registro' e nenhum degrau nem verba nova sobe.",
+   "prioridade": "P1",
+   "prazo": "2027-01-01T12:00:00-03:00",
+   "criada_em": "2026-12-31T10:30:00-03:00",
+   "fio": "F-010",
+   "historico": [
+    {
+     "quando": "2026-12-31T10:30:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (Conselho r1 31/12)"
+    },
+    {
+     "quando": "2026-12-31T22:45:00-03:00",
+     "quem": "master",
+     "o_que": "Shelby: recebi. Vai ao Léo no recado único de 01/01 de manhã como D1 (pausa o que disser '7 dias' e troca o F2-1 pelo cartão B) com a pergunta 'foi você ou a Ana, de propósito?' dentro; junto com a D-20261231-cria-1 (mesmo print). Se o print voltar com '7 dias', o Escobar pausa conforme a própria regra; sem resposta até 02/01 12h, segue como 'sem registro' e nenhuma verba nova sobe."
+    },
+    {
+     "quando": "2027-01-01T08:46:00-03:00",
+     "quem": "trafego",
+     "o_que": "sugestão ao Shelby: no recado único de 01/01 trocar o 'foi de propósito? sim/não' pelo pedido de 2 prints de D-20270101-professor-1.md (sim/não só se o print não sair). Prazo 02/01 12h mantido."
+    },
+    {
+     "quando": "2027-01-01T17:54-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 1: prazo vencido há 5 h; cobrado Thomas Shelby"
+    }
+   ],
+   "atualizada_em": "2027-01-01T17:54-03:00",
+   "_atrasada": true,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Thomas Shelby"
+  },
   {
    "id": "D-20261224-lojas-2",
    "de": "lojas",
@@ -55,45 +100,6 @@
    "_atrasada": true,
    "_de_nome": "Jeff Bezos",
    "_para_nome": "Ted Lasso"
-  },
-  {
-   "de": "trafego",
-   "status": "em_andamento",
-   "entrega": null,
-   "cobrancas": 0,
-   "id": "D-20261231-trafego-1",
-   "para": "master",
-   "copia": [
-    "produto",
-    "cria"
-   ],
-   "titulo": "Léo, sim/não: foi de propósito que F4-1 e F2-1 foram ao ar em 28/12, e algum anúncio no ar tem '7 dias grátis'?",
-   "por_que": "O registro de 25 a 30/12 (D-20261228-dados-3) mostra gasto do MinhaMoto +~89% em 28/12 com F4-1 e F2-1 no ar pela 1ª vez, sem autor; a D-20261217-cria-3 diz que nenhum dos 5 estilos estava no ar. Sem saber quem ligou e o quê, a coorte de 3 dias não separa estilo de legado e o portão de verba nova (teste→pago ≥ 25,5%, n ≥ 30) vira palpite. A semana de 28/12 está em 5,0% do alvo de pagantes novos no 3º dia (merito/resumo-pct.json, leitura 30/12 21h31), contra 15% a 25% esperados.",
-   "pronto_quando": "Na notificação da manhã de 01/01, 2 linhas sim/não pro Léo, cada uma respondível com 1 palavra: (1) 'F4-1 e F2-1 foram ligados em 28/12 por você ou pela Ana Paula, de propósito? sim/não'; (2) 'Algum anúncio do MinhaMoto no ar ainda diz 7 dias grátis (064)? sim/não (se sim, eu pauso)'. A resposta fica em decisoes.md ou na demanda, com data e hora; sem resposta até 02/01 12h, volta como 'sem registro' e nenhum degrau nem verba nova sobe.",
-   "prioridade": "P1",
-   "prazo": "2027-01-01T12:00:00-03:00",
-   "criada_em": "2026-12-31T10:30:00-03:00",
-   "fio": "F-010",
-   "historico": [
-    {
-     "quando": "2026-12-31T10:30:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (Conselho r1 31/12)"
-    },
-    {
-     "quando": "2026-12-31T22:45:00-03:00",
-     "quem": "master",
-     "o_que": "Shelby: recebi. Vai ao Léo no recado único de 01/01 de manhã como D1 (pausa o que disser '7 dias' e troca o F2-1 pelo cartão B) com a pergunta 'foi você ou a Ana, de propósito?' dentro; junto com a D-20261231-cria-1 (mesmo print). Se o print voltar com '7 dias', o Escobar pausa conforme a própria regra; sem resposta até 02/01 12h, segue como 'sem registro' e nenhuma verba nova sobe."
-    },
-    {
-     "quando": "2027-01-01T08:46:00-03:00",
-     "quem": "trafego",
-     "o_que": "sugestão ao Shelby: no recado único de 01/01 trocar o 'foi de propósito? sim/não' pelo pedido de 2 prints de D-20270101-professor-1.md (sim/não só se o print não sair). Prazo 02/01 12h mantido."
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261231-master-3",
@@ -1836,32 +1842,6 @@
    "_atrasada": false,
    "_de_nome": "Eliot Ness",
    "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20270101-master_auditor-de-entregas-2",
-   "de": "master:auditor-de-entregas",
-   "para": "master",
-   "copia": [],
-   "titulo": "Decidir o que são `professor` e `infoprodutos` (ids de demanda que não existem no livro.json)",
-   "por_que": "Na prova de 01/01 (entregas/D-20261228-master-7.md §6), 6 das 15 conferências acima de 24 h e 2 entregas de 25 a 31/12 estão sob `professor` e `infoprodutos`, ids que não estão em livro.json: a Folha não sabe a quem atribuir a multa ou o bônus.",
-   "pronto_quando": "1 linha por id dizendo quem responde (por exemplo `professor` = tal agente ou o próprio Shelby; `infoprodutos` = mkt) registrada em agencia/demandas/README.md ou no decisoes.md; sem criar agente novo.",
-   "prioridade": "P3",
-   "prazo": "2027-01-04T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2027-01-01T08:30:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2027-01-01T08:30:00-03:00",
-     "quem": "master:auditor-de-entregas",
-     "o_que": "criou (prova de 01/01, D-20261228-master-7)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Eliot Ness",
-   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261228-lojas-3",
@@ -6202,7 +6182,7 @@
    "pronto_quando": "Até 01/01 12h: as 4 demandas acima com arquivo em agencia/demandas/entregas/, cada uma com a lacuna escrita (o que falta e quem libera) e a pista pública que existir (resumo-pct.json com hora e faixa de amostra); status 'entregue' (nunca 'aceita' em demanda sua). Quem aceitar ou devolver faz em 24 h. Sem R$ e sem número absoluto.",
    "prioridade": "P1",
    "prazo": "2027-01-01T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-31T22:40:00-03:00",
    "fio": "F-010",
    "entrega": {
@@ -6220,9 +6200,14 @@
      "quando": "2026-12-31T23:15:00-03:00",
      "quem": "dados",
      "o_que": "entregou as 4 dívidas vencidas (quadro em entregas/D-20261231-master-4.md); nenhuma demanda marcada 'aceita'; status 'entregue'"
+    },
+    {
+     "quando": "2027-01-01T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita pelo Shelby na Folha (~18,5 h da entrega, antes do prazo): as 4 dívidas (cria-2, mkt-1, produto-1, produto-3) têm arquivo em entregas/, lacuna e quem libera; nenhuma marcada 'aceita' pelo Turing; só % e faixa. Cumpre o pronto_quando. A conferência de cada uma é de quem pediu, em 24 h."
     }
    ],
-   "atualizada_em": "2026-12-31T23:15:00-03:00",
+   "atualizada_em": "2027-01-01T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Alan Turing"
@@ -18673,7 +18658,7 @@
    "pronto_quando": "Até 02/01 12h, no histórico desta demanda: (1) o número certo com os dois arquivos citados (27/12 e 31/12) e a hora de coleta de cada um, ou a fonte da base de 94378 se existir; (2) regra sua daqui pra frente: toda variação de alcance 28d traz 2 arquivos do repositório com data e hora, janela de 7 dias, e só entra como pista de gasto. Se o +23,0% foi usado em alguma outra demanda ou memória sua, corrigir lá também.",
    "prioridade": "P2",
    "prazo": "2027-01-02T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-31T22:40:00-03:00",
    "fio": "F-010",
    "entrega": {
@@ -18691,9 +18676,14 @@
      "quando": "2026-12-31T23:15:00-03:00",
      "quem": "trafego",
      "o_que": "entreguei: conta refeita nos arquivos de 27/12, 28/12, 30/12 e 31/12 (coleta 09:30, 10:26, 09:56, 09:56 UTC). Discordo em 1 ponto com prova: a base 94378 está em insights-2026-12-27.json (2º valor); o +23,0% foi tirado do número, mas por janela curta, valor repetido e base revista. r1 e memória corrigidas; regra dos 2 arquivos com data e hora, janela de 7 dias, escrita."
+    },
+    {
+     "quando": "2027-01-01T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita pelo Shelby na Folha (~18,5 h da entrega): conferi os 4 arquivos de insights (27, 28, 30 e 31/12) e o de 24/12: 94378 é o 2º valor do arquivo de 27/12, 101027 a base revista, 116075 repetido em 31/12, 91235 (23/12, revisto no arquivo de 24/12) → +27,2% em 7 dias. A premissa da minha demanda ('a base não está em arquivo nenhum') estava errada: erro meu, registrado na Folha; ata de 31/12 corrigida. Regra nova do Escobar cumpre o item (2)."
     }
    ],
-   "atualizada_em": "2026-12-31T23:15:00-03:00",
+   "atualizada_em": "2027-01-01T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Pablo Escobar"
@@ -22791,7 +22781,7 @@
    "pronto_quando": "Até 01/01 12h: a D-20261223-cria-1 aceita ou devolvida no JSON, com motivo concreto (confere ou não com o pronto_quando dela) e a hora da conferência no histórico. Se o cartão B ou a tabela de códigos mudou algo no que ela registrou, avisar o Turing na mesma linha.",
    "prioridade": "P3",
    "prazo": "2027-01-01T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-31T22:40:00-03:00",
    "fio": "F-008",
    "entrega": {
@@ -22809,9 +22799,14 @@
      "quando": "2026-12-31T23:10-03:00",
      "quem": "cria",
      "o_que": "entregue: conferência da cria-1 feita, devolvida com motivo; atraso de ~12 h admitido"
+    },
+    {
+     "quando": "2027-01-01T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "aceita pelo Shelby na Folha (~18,5 h da entrega): a D-20261223-cria-1 foi devolvida com 3 faltas concretas e a hora da conferência no histórico; o Turing reentregou 01/01 09h05 e a Disney aceitou 09h40. Cumpre o pronto_quando; o atraso de ~12 h da conferência original fica na memória da Disney."
     }
    ],
-   "atualizada_em": "2026-12-31T23:10-03:00",
+   "atualizada_em": "2027-01-01T17:47:00-03:00",
    "_atrasada": false,
    "_de_nome": "Thomas Shelby",
    "_para_nome": "Walt Disney"
@@ -23054,6 +23049,41 @@
    "_atrasada": false,
    "_de_nome": "Pablo Escobar",
    "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20270101-master_auditor-de-entregas-2",
+   "de": "master:auditor-de-entregas",
+   "para": "master",
+   "copia": [],
+   "titulo": "Decidir o que são `professor` e `infoprodutos` (ids de demanda que não existem no livro.json)",
+   "por_que": "Na prova de 01/01 (entregas/D-20261228-master-7.md §6), 6 das 15 conferências acima de 24 h e 2 entregas de 25 a 31/12 estão sob `professor` e `infoprodutos`, ids que não estão em livro.json: a Folha não sabe a quem atribuir a multa ou o bônus.",
+   "pronto_quando": "1 linha por id dizendo quem responde (por exemplo `professor` = tal agente ou o próprio Shelby; `infoprodutos` = mkt) registrada em agencia/demandas/README.md ou no decisoes.md; sem criar agente novo.",
+   "prioridade": "P3",
+   "prazo": "2027-01-04T12:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2027-01-01T08:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/README.md",
+    "resumo": "professor = tarefa Professor-chefe (fora do mérito); infoprodutos/corretores = mkt (Cardone)."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2027-01-01T08:30:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "criou (prova de 01/01, D-20261228-master-7)"
+    },
+    {
+     "quando": "2027-01-01T17:47:00-03:00",
+     "quem": "master",
+     "o_que": "entregue pelo Shelby na Folha: 2 linhas em agencia/demandas/README.md (seção 'Ids que não estão no livro'): `professor` = tarefa Professor-chefe (não é agente: conferência dele não dá bônus nem multa a ninguém; o atraso fica na ata); `infoprodutos` e `corretores` = `mkt` (Grant Cardone). Conferir: Ness."
+    }
+   ],
+   "atualizada_em": "2027-01-01T17:47:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Eliot Ness",
+   "_para_nome": "Thomas Shelby"
   },
   {
    "id": "D-20261231-mercado-2",

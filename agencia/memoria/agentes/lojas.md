@@ -366,3 +366,11 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - **Conquista:** Play ≥ 4,25 no Console até 20/01; hoje 4,0.
 - **Item:** Creed Aventus.
 - **Regra:** só vale o que tem prova; fonte que não abriu é "não conferi".
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 108; bônus C$ 22; multas -5 (cobrança sem resposta). Elogio do dono: nenhum.
+- posição: 1º no setor, 8º geral; aceite 100%; broche bronze (1 semana(s) sem erro); padrão Crise (4ª semana); XP 173, saldo C$ 930.1 (depois do pôquer).
+- a desejar: Conferiu os textos-modelo do Ted com 33,5 h, repetindo a conferência lenta cobrada em 21/12; A entrega do Stark (lojas-2 de 31/12) segue sem conferência.
+- parecer (Thomas Shelby): Primeira semana em que o Bezos passa o Ted, sem erro e com três entregas no prazo. A multa é pela conferência lenta de novo. A queda (049) e a troca (062) continuam com os sócios. Recomenda: manter.
+- pets: fraco: a Marnevali passou acuadinha e a Fartuzzi parou atrás da sua cadeira mais tempo (era ok).
+- pra subir: Conferir em 24 h (33,5 h nos textos do Ted repetiu a cobrança) e a lojas-2 do Stark.

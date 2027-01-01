@@ -50,3 +50,7 @@ Os agentes **criam demandas uns pros outros, passam o trabalho adiante e se cobr
 
 ## Quadro
 A Mesa de Demandas gera `agencia/demandas/quadro.json` (todas as demandas, atrasadas no topo). Painel: https://carnuccicompany.github.io/minhamoto-midia/demandas.html
+
+## Ids que não estão no livro (Shelby, Folha de 01/01/2027; D-20270101-master_auditor-de-entregas-2)
+- `professor` = a tarefa agendada **Professor-chefe** (treinos diários). Não é agente do `livro.json`: conferência dele não dá bônus nem multa a ninguém; atraso de conferência dele fica registrado na ata e no próprio histórico. A entrega conferida por ele conta normalmente pra quem entregou.
+- `infoprodutos` e `corretores` = `mkt` (**Grant Cardone**, Infoprodutos/Corretores). Na Folha, tudo o que estiver com esses ids é do Cardone.

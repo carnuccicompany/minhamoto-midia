@@ -469,3 +469,11 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e manter aceite 100%.
 - **Conquista da semana:** "Previu o gargalo": registro com coluna de conferência antes da leitura de 03/01.
 - **Item que quero:** Don Julio 1942 já; lendário Fat Boy.
+
+## 2027-01-01 17:47 · Folha de sexta (feedback do Shelby)
+- recebi: salário C$ 120; bônus C$ 35; sem multa. Elogio do dono: nenhum.
+- posição: 1º no setor, 3º geral; aceite 100%; broche bronze (1 semana(s) sem erro); padrão Crise (4ª semana); XP 225, saldo C$ 1063.11 (depois do pôquer).
+- a desejar: Calendário da 053 (master-1) entregue ~23 h depois do prazo; O +23,0% da r1 de 31/12 usou janela de 4 dias e valor repetido.
+- parecer (Thomas Shelby): Discordou do chefe com prova e estava certo. Virou regra: 2 arquivos, 7 dias, valor repetido não conta. 2º aumento seguido: +10% a partir da próxima Folha. Recomenda: aumento.
+- pets: ok: a Marnevali passou de olho (era foda).
+- pra subir: Manter a regra nova dos 2 arquivos e 7 dias; não entregar depois do prazo (master-1 ~23 h). Aumento +10% vale a partir de 08/01.
