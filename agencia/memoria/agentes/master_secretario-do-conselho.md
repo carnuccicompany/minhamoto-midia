@@ -296,3 +296,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 30/12. 2 assuntos novos (2 pedidos de modelo de clientes do app, rascunhos prontos) e 2 itens atualizados. Detalhe só no repositório privado.
 - aprendi: o `correspondencia.json` usa indent=2 e item novo vai no fim; o `edicao.json` usa indent=1 e item novo vai no topo. Conferir o recuo antes do commit.
 - pendente: ver o privado.
+
+## 2027-01-01 07:55
+- fiz: resumo da caixa de 01/01; 13 conversas em 24h. Nenhum assunto novo; 3 itens atualizados (um prazo de fornecedor passou sem aviso de pagamento, uma cobrança resolvida, aviso do WhatsApp falhou de novo). Nada enviado pelo Léo. Detalhe só no repositório privado. Nenhum extra.
+- aprendi: a coleta da Kavoo no privado não prova se a conta está ativa (planilha vazia); quando um prazo passa sem e-mail de pagamento, digo "não achei confirmação" e mando conferir no painel.
+- pendente: ver o privado.
