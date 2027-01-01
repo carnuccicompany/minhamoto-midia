@@ -1,5 +1,5 @@
 {
- "rodada": "2026-12-31T21:39:00-03:00",
+ "rodada": "2027-01-01T08:39:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as MM habilitadas com último run SUCCEEDED (Vigia = esta rodada, PENDING); nada re-disparado.",
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada (Conselho 31/12 19h23 já rodou a Mesa hoje; 3 P1 novas abertas/em andamento criadas nessa Mesa, prazos 01/01 09h, 01/01 12h e 04/01; 2 atrasadas P3, ambas <2d)",
+  "Mesa de Demandas disparada 1x (P1 abertas mkt-1 [prazo 01/01 09h], trafego-1 [12h], master-3 [04/01]; Mesa não rodou hoje; 0 atrasadas 2d+)",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -29,9 +29,9 @@
  "insights_diario": {
   "data_utc_hoje": "2027-01-01",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2026-12-31.json",
+  "ultimo_arquivo": "dados/insights-2027-01-01.json",
   "erros": [],
-  "linha": "último insights-2026-12-31.json coletado 06h56 BRT · aguardando cron 23h41 BRT · erros vazio"
+  "linha": "insights-2027-01-01.json coletado 07h17 BRT · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
@@ -44,7 +44,7 @@
   "P1_entregue_aguardando_conferencia": [
    "D-20261225-professor-1"
   ],
-  "mesa": "Mesa rodou 31/12 ~19h49 BRT (Conselho); 0 atrasadas 2d+; não disparada"
+  "mesa": "Mesa disparada 01/01 08h40 pelo Vigia (P1 abertas no prazo)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
