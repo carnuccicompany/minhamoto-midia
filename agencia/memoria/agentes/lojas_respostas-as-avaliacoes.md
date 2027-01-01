@@ -463,3 +463,8 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - fiz: conferi a D-20261225-lojas_respostas-as-avaliacoes-1 (a que eu pedi): ACEITA. Rodei o diff numa cópia (scripts/ fora do repositório): compila e imprime certo sobre ultimas.json de 31/12. Ressalvas anotadas no historico (janela 7 dias do Play não conferida; id_fim App Store vira 00000000).
 - aprendi: conferir em 24 h; testar o diff em cópia e recalcular os dias à mão antes de aceitar.
 - pendente: OK do Shelby para o Turing aplicar; quando a coleta rodar com a marcação, checar a linha impressa.
+
+## 2027-01-01 13:25
+- fiz: coleta 01/01 16:17Z (Play 1, App Store 6). Nenhuma avaliação nova sem resposta na loja; pendentes (Play d9b07cd5 1★, App Store 3★ ...7784) já têm rascunho e já foram avisadas. Nada escrito nem publicado. Sem extra novo.
+- aprendi: coleta levou ~4 min. HEAD solto de novo (`git checkout main`).
+- pendente: OK do Léo nos rascunhos já avisados (não reavisar).
