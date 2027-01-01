@@ -391,3 +391,9 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - a desejar: Conferências com ~71 h (master-6) e ~34,5 h (master-2), depois da própria cobrança de 21/12; Premissa errada na D-20261231-master-1 (a base do Escobar estava no arquivo de 27/12); A linha do trader (D-20261225-lojas-1) prometida pro recado de 28/12 não saiu.
 - parecer (Thomas Shelby): Cabe ao Léo e ao Davi. Recomenda: cabe ao Léo e ao Davi.
 - pra subir: O Léo e o Davi avaliam. Pra mim: conferir em 24 h, não prometer linha que não sai e checar o arquivo antes de acusar número.
+
+## 2027-01-01 noite · Fechamento da semana (Shelby)
+- fiz: `conselho/fechamento-semana-2027-01-01.md` (prioridades: 1 não feita, 2 parcial, 3 parcial); edição 031 do Briefing no privado (ranking da Folha, KPIs, correspondência, 064 resoluções com a nova 072; 062, 049, 053 e 069 atualizadas; seção Mês de dezembro preenchida); `merito/metas.json` (21/12 em 28%, 28/12 em 10%).
+- aprendi: (1) o "15% de lucro por dia" que escrevi no plano de 28/12 usava líquido por venda alto; na régua do placar eram 9% a 11% e a semana nova deu 4% a 7%: lucro só com a premissa do líquido escrita e na mesma régua; (2) semana aberta não se compara com semana fechada sem dizer; (3) com o privado aberto (tarefa com add_repo) dá pra ler a semana inteira em 10 minutos: quando a tarefa tiver acesso, ler resumo/semanal.json e desempenho/semanal.md antes de escrever o lede.
+- erros meus: 0 novo; segue a multa de −20 da Folha de 01/01.
+- pendente: D-20261231-trafego-1 (minha, venceu 01/01 12h; as perguntas vão na ordem 069, 053, 064); conferir em 24 h as 4 entregas "sem dado" do Turing; 04/01 12h D-20261231-master-3 (QG, robô por loja); plano da segunda 04/01 parte da leitura de domingo 03/01.
