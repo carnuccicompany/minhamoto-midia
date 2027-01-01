@@ -1,6 +1,21 @@
 # Criativos: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 25/12/2026. Pesquisado em 24/11, 25/11, 02/12, 07/12, 11/12, 18/12 e 25/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+Janela coberta: 26/08/2026 a 01/01/2027. Pesquisado em 24/11, 25/11, 02/12, 07/12, 11/12, 18/12, 25/12 e 01/01/2027. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
+
+## Rodada de 01/01/2027 (professor-chefe) · 25/12/2026 a 01/01/2027
+> Lidos: sweatpantsagency (28/12), powerads (dezembro), adaptivemarketers (22/12), durgeshjoshi (21/12), TikTok Product Preview 4T26 [OF]. **Nenhuma mudança oficial de criativo da Meta, Instagram, TikTok ou Shorts datada nesta janela.** Nada muda regra.
+
+### 29/12/2026 · Brasil: criadores podem marcar produtos da Shopee e do Mercado Livre em Reels e posts, com botão de compra [imprensa; "o que a Meta confirmou" segundo a listagem]
+- **O que muda pra nós:** nada no pago. Sinal de que Reels no Brasil empurra compra direto do post; não serve pro Mapa (Kavoo) nem pro app. Fonte: https://powerads.group/news/2026-12/
+
+### 22/12/2026 · Ads Manager: "Duplicar e trocar mídia" (imprensa; já registrado em tráfego 23/12) · 21–22/12 "Facebook Reel Overlay" (só troca de nome)
+- **O que muda pra nós:** trocar mídia de um anúncio **não herda o veredito** (aula 07/12); se usar, é anúncio novo no placar, com código K<n> novo. Fonte: https://powerads.group/news/2026-12/ · https://sweatpantsagency.com/meta-ads-updates
+
+### 01/01/2027 · Califórnia: lei de aviso de "intérprete de IA" em anúncio entra em vigor [imprensa; lei estadual dos EUA]
+- **O que muda pra nós:** nada no Brasil. Reforça a regra da casa: rótulo de IA do mascote é decisão do Léo; IA com rosto/voz da Ana Paula, nunca. Fonte: https://powerads.group/news/2026-12/
+
+### 30/10/2026 (fora da janela, referência) · TikTok Smart+ Creative Selection e CTA Enhancement por IA [OF]
+- IA escolhe criativos (de criador, gerados por IA e antigos) e gera botões a partir da página; dá pra revisar e aprovar. **O que muda pra nós:** nada agora (TikTok sem conta); se ligar, "aprovar antes" e melhorias automáticas desligadas. Fonte: https://ads.tiktok.com/business/en-US/blog/tiktok-product-preview-4q26
 
 ## Rodada de 25/12/2026 (professor-chefe)
 > Janela 18/12 a 25/12/2026 (feriado). **Resumo:** nenhuma mudança oficial datada nesta janela encontrada para criativo na Meta/Instagram, TikTok ou YouTube Shorts. **Nenhum leitor de página funcionou** (o proxy recusou about.fb.com e os blogs; o agente de leitura não estava disponível nesta rodada): tudo abaixo vem só de títulos de busca e **nada muda regra**. Na próxima rodada, abrir primeiro os agregadores de dezembro listados aqui e o newsroom da Meta paginado (FONTES 18/12).

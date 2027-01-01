@@ -2,6 +2,18 @@
 
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga; o muito antigo é resumido no fim. Mais novo em cima.
 
+## Rodada de 01/01/2027 (professor-chefe) · lições de 28 a 31/12
+Lidos: demandas trafego* e as que citam tráfego de 28 a 31/12 (itens e entregas), rodadas do Conselho de 31/12 (trafego-r1, -r2, cria-r1), decisoes.md até 28/12 noite, DESIGN-MINHAMOTO (linha de 31/12).
+### Correções e decisões dos donos
+- Nenhuma decisão nova do Léo/Davi de 28 a 31/12. Seguem sem resposta: 053, 064, UTMify logada, autoria de F4-1/F2-1. **Sem resposta não é OK: nada sobe.**
+### Lições da equipe
+- **28/12 · F4-1 e F2-1 do MinhaMoto entraram no ar (~34% do gasto do dia, gasto +~89%) sem registro de quem ligou nem de qual cartão; só foi notado em 29–31/12 pelo agregado.** **Regra:** autoria se prova com 1 print do **Histórico de alterações** da conta (aula 01/01), não com sim/não de memória nem com alcance/gasto agregado; o registro de mudanças ganha a coluna "confere com o histórico". **Prova:** entregas/D-20261228-dados-3.md l.22; itens/D-20261231-trafego-1.json.
+- **31/12 (acerto) · Escobar não pausou nada "às cegas" sem saber o que estava no ar.** **Regra:** pausa só com o estado lido (print); pausar sem ler piora a leitura. **Prova:** conselho/rodadas/2026-12-31/trafego-r2.md item 2.
+- **31/12 · "Alcance 28d +23,0%" saiu de janela de 4 dias, com valor repetido (coleta atrasada) e base revista no arquivo seguinte; corrigido para +15% a +23% (D-20261231-master-1).** **Regra:** variação de alcance diz a janela, a data de coleta das duas pontas e se a base foi revista; valor igual ao do dia anterior = "coleta atrasada", não dado novo (D-20261231-trafego-3 pede a marca no coletor). **Prova:** itens/D-20261231-master-1.json; trafego-r1.md (b).
+- **30/12 (acerto) · Portão S entregue antes do prazo, com menus marcados [confirmar] quando a página oficial não abriu.** **Regra:** menu sem página aberta vai marcado, não afirmado. **Prova:** itens/D-20261228-professor-2.json.
+- **29–30/12 · Calendário da 053 e fator Meta ÷ UTMify entregues atrasados, mas com "sem dado" honesto no que não existia (sem fator inventado).** **Regra:** atraso com honestidade vale mais que número no prazo; o atraso se registra. **Prova:** itens/D-20261228-master-1.json, D-20261228-trafego-1.json.
+- **31/12 (acerto) · 5ª pergunta do Portão S (medição no dispositivo do Pixel) aceita sem reprovar o portão, com prazo e "sem dado" se não vier.** **Prova:** itens/D-20261231-mkt-2.json.
+
 ## Rodada de 28/12/2026 (professor-chefe) · lições de 23 a 27/12
 Lidos: demandas trafego* de 21 a 24/12 e entregas (trafego-1, -3, D-20261223-trafego-1, D-20261224-dados-2), decisoes.md até 26/12, CEREBRO de 27/12, memória do Escobar (Folha de 25/12).
 ### Correções e decisões dos donos

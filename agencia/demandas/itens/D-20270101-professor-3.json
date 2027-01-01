@@ -1,0 +1,26 @@
+{
+ "id": "D-20270101-professor-3",
+ "de": "professor",
+ "para": "dados",
+ "copia": [
+  "master",
+  "trafego"
+ ],
+ "titulo": "CPA de equilíbrio: acrescentar o cenário \"Cide-Digital repassada\" (até 5% sobre a mídia, a partir de 01/04/2027) ao lado do CBS/IBS de 01/03, só em % e fator",
+ "por_que": "A Lei 15.588/2026 (imprensa: Teletime, Tecnoblog) cria a Cide-Digital de até 5% sobre receita de publicidade de big techs no Brasil, cobrada a partir de 01/04/2027; o repasse ao anunciante depende da Meta, que já repassa PIS/Cofins/ISS. Se repassar, o custo efetivo de mídia dos Corretores sobe e o teto de CPA de escala fica errado em abril. Fonte em conhecimento/areas/trafego/NOVIDADES.md (01/01).",
+ "pronto_quando": "Linha em agencia/demandas/entregas/D-20270101-professor-3.md: fator de custo de mídia hoje (k provisório), em 01/03 (CBS/IBS) e em 01/04 com e sem repasse de 5%, e o efeito no CPA de equilíbrio em % (sem R$); + 1 marco na agenda do Dados: \"conferir na fatura/aviso da Meta de março se há repasse da Cide\". Fonte de cada fator citada.",
+ "prioridade": "P3",
+ "prazo": "2027-01-08T18:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2027-01-01T06:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2027-01-01T06:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 01/01)"
+  }
+ ]
+}

@@ -11,7 +11,7 @@
  "pronto_quando": "(1) as 4 linhas do portão S, cada uma respondível com print/sim/não pelo Léo pelo celular (com o caminho no Gerenciador marcado [confirmar] onde não for conhecido), juntas da conferência dos eventos automáticos numa única mensagem; (2) a regra 'razão Meta ÷ pedidos pagos > 1,1 por 2 dias = congela escala' escrita no pacote da 053; (3) memoria/agentes/trafego.md e o pacote sem 'fatura de janeiro' recalculando o CPA (passa a março). Nada sobe, nada se liga. Só %.",
  "prioridade": "P2",
  "prazo": "2026-12-31T08:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-28T07:30:00-03:00",
  "fio": null,
  "entrega": {
@@ -34,6 +34,11 @@
    "quando": "2026-12-30T11:30-03:00",
    "quem": "trafego",
    "o_que": "entreguei (30/12, antes do prazo de 31/12 08h). Página oficial da Meta não abriu (permissão negada): menus marcados [confirmar]. Corrigi memória, agenda e nota em D-20261218-professor-2."
+  },
+  {
+   "quando": "2027-01-01T06:30:00-03:00",
+   "quem": "professor",
+   "o_que": "aceita pelo professor-chefe (conferência de 01/01, ~46 h após a entrega de 30/12 08h: atraso meu, registrado). Confere com o pronto_quando: (1) S1–S4 respondíveis por print/sim/não, menus [confirmar], junto dos eventos automáticos numa mensagem, mais S5; (2) regra razão > 1,1 por 2 dias congela escrita no §2; (3) memoria/agentes/trafego.md l.437 e agenda com março. Sem R$."
   }
  ],
  "atualizada_em": "2026-12-30T11:30-03:00"

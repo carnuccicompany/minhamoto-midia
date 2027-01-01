@@ -76,3 +76,9 @@ Fonte oficial primeiro. Blog de agência só como pista, nunca como regra.
 - Meta, API de Conversões, boas práticas (versão .md abre): https://developers.facebook.com/documentation/ads-commerce/conversions-api/best-practices.md
 - Meta, Dataset Quality API (EMQ, cobertura 75%, freshness): https://developers.facebook.com/documentation/ads-commerce/conversions-api/dataset-quality-api
 - G2, checagem de saúde da CAPI (especialista, números não oficiais): https://learn.g2.com/meta-conversions-api-troubleshooting
+
+## Acrescentadas em 01/01/2027 (professor-chefe)
+- Sweatpants Agency, log de mudanças da Meta (atualizado semanalmente; cita Jon Loomer e PPC Land): https://sweatpantsagency.com/meta-ads-updates
+- Meta Ads MCP, ferramenta de activity logs (oficial; espelha o histórico da campanha): https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-tools-activity-logs
+- Teletime e Tecnoblog (lei e tributo de plataforma no Brasil): https://teletime.com.br/ · https://tecnoblog.net/
+- Cuidado: powerads.group vende contas de anúncio (fonte comercial; usar só como pista e buscar a origem).

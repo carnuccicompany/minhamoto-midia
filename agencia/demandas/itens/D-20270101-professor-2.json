@@ -1,0 +1,26 @@
+{
+ "id": "D-20270101-professor-2",
+ "de": "professor",
+ "para": "cria",
+ "copia": [
+  "master",
+  "trafego"
+ ],
+ "titulo": "Lista dos renders com a oferta velha (\"7 dias grátis\", \"Depois, apenas R$ 19,90\") que ainda existem no repositório, cada um marcado NÃO SUBIR, e qual arquivo foi a fonte de F4-1 e F2-1",
+ "por_que": "O motor dos 5 estilos já desenha o cartão B (estudio/motores/estilos_mm/mm.py l.395–396), mas corrigir o motor não corrige o que já foi renderizado: F4-1 e F2-1 foram ao ar em 28/12 e o que roda pode ser render antigo com \"7 dias grátis\" (promessa falsa desde 18/12, DESIGN-MINHAMOTO 🚨 31/12). Se um render velho for reaproveitado na próxima subida, a promessa falsa volta. Lição de 01/01 em conhecimento/areas/criativos/LICOES.md.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20270101-professor-2.md com uma tabela: caminho do arquivo · data do render (git log) · oferta no cartão (lida no quadro final por OCR ou frame, com o resultado escrito) · NÃO SUBIR sim/não; + 1 linha dizendo qual arquivo do repositório tem o mesmo nome/tempo de F4-1 e F2-1 no ar (ou \"sem dado: falta o print da D-20261231-cria-1\"). Só leitura: nada apagado, renomeado ou subido.",
+ "prioridade": "P1",
+ "prazo": "2027-01-02T07:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2027-01-01T06:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2027-01-01T06:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 01/01)"
+  }
+ ]
+}

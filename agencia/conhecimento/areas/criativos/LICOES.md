@@ -2,6 +2,18 @@
 
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. A régua completa do Léo está em `agencia/DESIGN-MINHAMOTO.md` e `agencia/DESIGN-CORRETORES.md` (estas lições resumem, não substituem). Nada se apaga. Mais novo em cima.
 
+## Rodada de 01/01/2027 (professor-chefe) · lições de 26 a 31/12
+Lidos: demandas cria* e as que citam a Disney de 26 a 31/12 (itens e entregas), conselho/rodadas/2026-12-31/cria-r1.md, DESIGN-MINHAMOTO (linha de 31/12), estudio/motores/estilos_mm/mm.py l.9 e 392–397, decisoes.md até 28/12.
+### Erros e riscos (nunca repetir)
+- **28/12 · F4-1 "Leve isso pra oficina" e F2-1 "Acendeu no painel" foram ao ar sem registro de qual cartão; o motor já estava com o cartão B (mm.py l.395–396), mas o que roda pode ser render antigo com "7 dias grátis".** **Regra:** **corrigir o motor não corrige o que já foi renderizado nem o que está no ar.** Troca de oferta exige: (1) lista dos arquivos já renderizados com a oferta velha (pasta e data), marcados "NÃO SUBIR"; (2) inventário do que está no ar lido no Gerenciador (print), campo a campo (lição 25/12); (3) só então a peça nova. **Prova:** DESIGN-MINHAMOTO.md (🚨 31/12); itens/D-20261231-cria-1.json (bloqueada, falta print).
+- **28–31/12 · D-20261228-cria-1 ("sim/não condicional" ao Léo, pra cartão B subir "sem nova pergunta" se a coorte passasse) foi cancelada: a condição não se cumpriu e pular o OK na peça contraria "uma peça por vez".** **Regra:** pergunta ao Léo nunca pede OK antecipado de peça que ele não viu; condição que depende de leitura incerta não vira pergunta. **Prova:** itens/D-20261228-cria-1.json (Shelby, 31/12).
+- **31/12 · Conferência da D-20261223-cria-1 feita ~12 h depois do prazo (cobrada pelo Shelby).** **Regra:** conferir em 24 h o que os outros entregam pra você. **Prova:** itens/D-20261231-master-2.json.
+- **22–31/12 · Feed do @minhamoto.app parado 9 dias (publicar.yml desligado desde 11/12) enquanto pautas IPVA esperam OK.** **Regra:** pauta com data (IPVA SP 11–22/01) vai ao Léo com a data-limite escrita e o que se perde se passar; sem OK, não sai. **Prova:** cria-r1.md (b) e (g).
+### Acertos (repetir)
+- **28–30/12 · Cartão B renderizado no F2-1 e guardado fora da fila, com busca de proibidas no código e OCR de 66 quadros.** **Regra:** render de preparo = pasta fora de fila + busca de proibidas no código **e** na imagem. **Prova:** itens/D-20261228-master-5.json; estudio/pecas/CARTAO-B-PREPARO/.
+- **28–29/12 · Carrossel IPVA SP com a frase do §2º da lei entre aspas e link da Alesp, conferido letra por letra pelo Greco.** **Regra:** pauta que cita regra pública leva a frase oficial entre aspas e a condição na capa. **Prova:** itens/D-20261228-mercado-2.json.
+- **28/12 · Pacote de gravação do J2 com a linha do DESIGN que autoriza cada bloco, aceito pelo Cardone com `cat -n` das linhas.** **Prova:** itens/D-20261228-mkt-2.json.
+
 ## Rodada de 25/12/2026 (professor-chefe) · lições de 18 a 25/12
 > Nenhuma correção nova do Léo registrada na janela (decisoes.md sem linha de criativo depois de 18/12 16h15; o Léo viaja desde 23/12). As lições abaixo vêm das entregas, da memória do cria e do ERROS.
 

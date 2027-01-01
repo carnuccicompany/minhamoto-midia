@@ -3,6 +3,16 @@
 Cada acerto ou erro da casa vira lição: data · o que aconteceu · a regra · a prova. Correção do Léo vale mais que qualquer fonte e nunca se repete. Nada se apaga. Mais novo em cima.
 Semente de 25/11/2026 (professor-chefe), tirada de decisoes.md e das demandas de 20 a 24/11; o treino completo deste setor (leitura das entregas aceitas e devolvidas) vem no rodízio.
 
+## Rodada de 01/01/2027 (professor-chefe) · lições de 26 a 31/12
+Lidos: demandas mercado* e as que citam o Greco/Sun Tzu de 25 a 31/12 (itens e entregas), conselho/rodadas/2026-12-31/mercado-r1.md, decisoes.md até 28/12.
+### Lições da equipe
+- **26/12 · Resposta do IPVA SP (D-20261225-professor-4) saiu 8 h depois do prazo; a reentrega com o art. 13, X e §2º da Lei 13.296/2008 copiados da Alesp foi aceita.** **Regra:** prazo de pauta com data de peça é duro; se a fonte oficial não abre, entregar no prazo o "bloqueado: <o quê>" e reentregar com a fonte. **Prova:** itens/D-20261225-professor-4.json.
+- **28–29/12 (acerto) · Greco conferiu contra a Alesp a frase da data do fato gerador ("no dia 1° de janeiro de cada ano, em se tratando de veículo usado") e aceitou o "não achei" do Sun Tzu sobre venda sem transferência, com fontes tentadas.** **Regra:** aceite de fonte = frase conferida na página de hoje; "não achei até <data> + fontes tentadas" é entrega válida. **Prova:** itens/D-20261228-mercado-1.json.
+- **27–28/12 (acerto) · D-20261225-mercado-1: denominador, numerador, janela e builds definidos antes de comparar 33,1% × 27,2%.** **Regra:** nenhuma taxa se compara sem as 4 definições escritas lado a lado (vale também pra pesquisa de preço, aula 01/01). **Prova:** itens/D-20261225-mercado-1.json.
+- **31/12 (acerto) · Radar: "não consta" ≠ "não existe" na tabela de lembrete de IPVA dos concorrentes; IPVA RJ só em imprensa → virou pedido de fonte, não pauta.** **Prova:** itens/D-20261231-produto-1.json, D-20261231-mercado-1.json.
+- **28/12 → 01/01 · Abecip oficial de novembro (D-20261221-mercado-2) vencida desde 28/12; a imprensa já trouxe R$ 15,69 bi, +26,9% a/a (23/12).** **Regra:** com a imprensa lida, a demanda muda de "achar o número" pra "abrir o informativo oficial e conferir a frase"; J1/J3 só sobem com o oficial. **Prova:** NOVIDADES 01/01; mercado-r1.md (e).
+- **01/01 (treino) · Páginas de novembro/2025 (O Povo, Viva) aparecem nas buscas de "novembro 2026" com datas de cópia de 2026/2027.** **Regra:** conferir o **ano do dado** dentro do texto, não a data da cópia nem a URL. **Prova:** NOVIDADES 01/01.
+
 ## Rodada de 25/12/2026 (professor-chefe) · lições de 19 a 25/12
 
 ### Lições da equipe

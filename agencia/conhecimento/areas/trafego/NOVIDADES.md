@@ -1,6 +1,29 @@
 # Tráfego: novidades (histórico completo, mais novo em cima)
 
-Janela coberta: 26/08/2026 a 28/12/2026. Pesquisado em 24/11, 25/11, 30/11, 04/12, 09/12, 18/12, 23/12 e 28/12/2026. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+Janela coberta: 26/08/2026 a 01/01/2027. Pesquisado em 24/11, 25/11, 30/11, 04/12, 09/12, 18/12, 23/12, 28/12 e 01/01/2027. Histórico completo: nada se apaga; o muito antigo é resumido no fim. Só entra o que tem fonte e data. Mais novo em cima.
+
+## Rodada de 01/01/2027 (professor-chefe) · 28/12/2026 a 01/01/2027
+> Lidos (cópias de 28/12 a 01/01): sweatpantsagency (atualizada 28/12), powerads (dezembro inteiro), adaptivemarketers (22/12), nexohaven (14/12), durgeshjoshi (21/12), TikTok Product Preview 4T26 [OF] (30/10), Teletime, Tecnoblog e Convergência Digital (Lei 15.588). Página oficial da Meta de novidades não aberta. **Conclusão honesta: nenhuma mudança oficial de regra de campanha da Meta nesta janela.** O que pede atenção é 1 lei brasileira (custo de mídia a partir de abril) e 1 pista de posicionamento automático.
+
+### 15–16/12/2026 · Lei 15.588/2026 cria a Cide-Digital: até 5% sobre receita de publicidade de big techs no Brasil, cobrança a partir de 01/04/2027 [imprensa lida; texto da lei não aberto]
+- Sancionada sem vetos em 15/12, publicada no DOU em 16/12 (Teletime, Tecnoblog). "Alíquota de até 5%" sobre receitas no Brasil com "publicidade, intermediação de bens e serviços e exploração econômica de dados"; vale pra grupos com faturamento global ≥ €750 mi e ≥ R$ 100 mi de receita tributável no Brasil; pode cair até 75% pra quem emprega muito com carteira; "ainda deve publicar uma regulamentação específica". Tecnoblog: "A cobrança começa em 1º de abril de 2027"; "Um eventual repasse da Cide-Digital dependerá da política de cada plataforma"; lembra que a Meta já repassa PIS/Cofins e ISS aos anunciantes desde jan/2026. **Nenhuma declaração da Meta sobre repasse.**
+- **O que muda pra nós:** nada até abril. Se a Meta repassar, o custo efetivo de mídia sobe até ~5% na fatura → o CPA de equilíbrio recalcula (como o CBS/IBS em 01/03). Conferir o aviso da Meta na fatura de março e a regulamentação. Demanda de acompanhamento pro Dados/Financeiro via direção-geral (não urgente).
+- Fontes: https://teletime.com.br/16/12/2026/governo-sanciona-cide-digital/ · https://tecnoblog.net/noticias/comeca-a-valer-o-novo-imposto-sobre-big-techs-veja-o-que-muda/ · https://convergenciadigital.com.br/governo/governo-sanciona-lei-que-cria-impostos-para-big-techs/
+
+### Sem data · Posicionamentos de conjuntos de Leads, Promoção de App e Vendas migrando aos poucos para Advantage+ placements, com as escolhas manuais removidas [imprensa, sem data; pista]
+- Adaptive Marketers lista como mudança "gradual", sem data e sem página da Meta.
+- **O que muda pra nós:** nossa regra de conjunto novo é posicionamento **manual sem WhatsApp Status** (NUCLEO §1). Ao montar o próximo pacote, conferir se a opção manual ainda aparece; se sumiu, escrever "manual indisponível nesta conta, <data>" e levar ao Léo como sim/não (não subir com WhatsApp Status sem ele saber). Nada muda antes de print.
+- Fonte: https://blog.adaptivemarketers.com/meta-ads-updates.html
+
+### 22–24/12/2026 · Cookie opcional de 90 dias para dados de cliente em hash na API de Conversões; desligado por padrão; não aumenta a janela de atribuição [imprensa; Jon Loomer via sweatpants; relaciona-se ao "match more events"]
+- **O que muda pra nós:** entra na mesma conferência do Gerenciador de Eventos até 10/01 (anotar estado, não ligar sem o Léo). Fonte: https://sweatpantsagency.com/meta-ads-updates · https://powerads.group/news/2026-12/
+
+### 26/12/2026 · "Preferência de qualidade de lead" em 5 degraus para formulários instantâneos, para alguns anunciantes [imprensa]
+- **O que muda pra nós:** nada (não usamos formulário instantâneo). Fonte: https://powerads.group/news/2026-12/
+
+### 31/12/2026 · INTERPOL: Meta desativou 11 mil contas de anúncio e 222 mil contas de usuário em operação de 5 meses contra golpes [imprensa]
+- **O que muda pra nós:** risco de conta segue alto com comportamento "estranho" (várias contas no mesmo PC, como o congelamento do Dolphin de 26/12). Regra "uma conta Free por PC" e nada de evasão (aula 04/12) continuam. Fonte: https://powerads.group/news/2026-12/
+- TikTok: Product Preview 4T26 [OF] é de 30/10 (Smart+ Creative Selection, CTA Enhancement com IA pra tráfego web); nada datado na janela, nada específico de Brasil ou app. Fonte: https://ads.tiktok.com/business/en-US/blog/tiktok-product-preview-4q26
 
 ## Rodada de 28/12/2026 (professor-chefe) · 23/12 a 28/12
 > Lidos: adsuploader (cópia de 27/12, última atualização 15/12), admakeai (para em 07/12, "volta no início de janeiro"), adaptivemarketers (modificada 22/12), documentação oficial da API de Conversões (best practices .md e Dataset Quality API). Não abriu: Social Media Today (pedido de leitura sem resposta). **Conclusão honesta: nenhuma mudança oficial da Meta nesta janela; nada muda regra de campanha.** Festas: as fontes de imprensa pararam.

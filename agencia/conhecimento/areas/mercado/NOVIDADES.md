@@ -1,8 +1,25 @@
 # Mercado: novidades (últimos 90 dias)
 
-Janela: 26/08/2026 a 25/12/2026. Pesquisado em 24/11, 30/11, 09/12, 18/12 e 25/12/2026. Mais novo em cima. Números de mercado são públicos (Fenabrave), não da Carnucci.
+Janela: 26/08/2026 a 01/01/2027. Pesquisado em 24/11, 30/11, 09/12, 18/12, 25/12 e 01/01/2027. Mais novo em cima. Números de mercado são públicos (Fenabrave), não da Carnucci.
 
 
+
+## Rodada de 01/01/2027 (professor-chefe) · 25/12/2026 a 01/01/2027
+> Lidos: Paraíba Business (23/12, cita Abecip), Registro de Imóveis do Brasil (11/12, cita o BC), Terra Brasil Notícias (29/12, cita Fenabrave), car.blog.br (26/12, parcial de dezembro). O Povo e Viva lidos, mas são de **novembro/2025** (não usar como 2026). Oficiais (abecip.org.br, fenabrave.org.br) não abertos. Fechado de dezembro da Fenabrave ainda não saiu (sai nos primeiros dias úteis de janeiro).
+
+### 23/12/2026 · Abecip: SBPE de novembro/2026 = R$ 15,69 bi, +26,9% contra nov/2025 e +3,6% contra outubro; 40,7 mil imóveis; jan–nov R$ 176,9 bi (+27%) [imprensa lida, cita a Abecip; oficial não aberto] · resolve a dúvida de base de 25/12
+- Paraíba Business (23/12): "movimentaram R$ 15,69 bilhões no mês, crescimento de 26,9% em relação a novembro de 2025"; "de 3,6% na comparação com outubro"; "foram financiados 40,7 mil imóveis"; acumulado "R$ 176,9 bilhões, alta de 27%", 497 mil unidades (+21,8%). **A base do +27% é novembro/2025** (o título de 25/12 não dizia). O "R$ 12,4 bi em novembro" que aparecia é de **novembro/2025** (Viva, 29/12/2025): confirmado, não usar como 2026.
+- Poupança: retirada líquida de R$ 10,9 bi em novembro/2026, a maior de um novembro desde 1995 (Registro de Imóveis, citando o BC); jan–nov −R$ 71,7 bi.
+- **O que muda pra nós:** o ângulo "crédito crescendo, março assina" (J1/J3) fica mais forte, mas **continua travado até a Abecip oficial** (D-20261221-mercado-2). Texto possível quando liberar: "o financiamento com poupança cresceu em 2026" (sem número na peça sem a fonte oficial). Nuance: saque recorde da poupança é o combustível do SBPE acabando; não prometer "crédito fácil".
+- Fontes: https://paraibabusiness.com.br/credito-imobiliario-cresce-269-em-novembro-mas-saques-da-poupanca-se-intensificam/ · https://www.registrodeimoveis.org.br/poupanca-imobiliaria-registra-pior-novembro-desde-1995 · (nov/2025) https://viva.com.br/noticias/credito-imobiliario-atinge-r-124-bilhoes-em-novembro-queda-de-171-em-1-ano.html · oficial a abrir: https://www.abecip.org.br/imprensa/informativos-mensais
+
+### 26/12/2026 · Motos: parcial de dezembro até o dia 25 (Fenabrave via car.blog.br): CG 160 36.981, Pop 110i 22.416, Biz 21.389, NXR160 17.033 [imprensa; base de comparação confusa]
+- O artigo fala em variação "em relação ao mês de novembro", mas a CG parcial (36.981) está abaixo do novembro cheio (43.396): **não usar as % do artigo**. Ranking dos 4 líderes igual ao de novembro.
+- **O que muda pra nós:** as 4 líderes seguem as do pacote do Davi e das pautas IPVA (SP até 180 cc, PR até 170 cc). Fechado de dezembro e do ano: esperar a Fenabrave (e dizer de quem é; Abraciclo tem outra base).
+- Fonte: https://www.car.blog.br/2026/12/motos-mais-vendidas-dezembro-2026-dia-26.html · novembro (já registrado): https://terrabrasilnoticias.com/2026/12/motos-recuam-em-novembro-mas-emplacamentos-crescem-no-ano/
+
+### 15–16/12/2026 · Lei 15.588/2026 (Cide-Digital, até 5% sobre receita de publicidade de big techs, a partir de 01/04/2027) [imprensa] → ver tráfego/NOVIDADES 01/01
+- **O que muda pra nós:** possível alta no custo de mídia a partir de abril; entra no teto de escala e no CPA de equilíbrio só quando a Meta disser se repassa.
 
 ## Rodada de 25/12/2026 (professor-chefe) · 18/12 a 25/12
 

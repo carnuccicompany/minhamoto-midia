@@ -49,3 +49,10 @@
 - Dimensionamento de mercado de baixo pra cima (método): Umbrex https://umbrex.com/resources/market-sizing-playbook/bottom-up-market-sizing-methodology/ · HubSpot TAM/SAM/SOM https://blog.hubspot.com/marketing/tam-sam-som
 - Fazendas com IPVA 2027 ainda não lidas: SEF-SC https://www.sef.sc.gov.br/noticias/ · Sefaz-AL e Economia-GO (via LegisWeb https://www.legisweb.com.br/, secundária com o texto da norma).
 - Cuidado: leitura automática de abecip.org.br e sef.sc.gov.br bloqueada pelo proxy em 25/12 → pedir navegador ou liberação de rede pra fonte oficial.
+
+## Acrescentadas em 01/01/2027 (professor-chefe)
+- Umbrex, Van Westendorp (definições e amostra): https://umbrex.com/resources/frameworks/pricing-frameworks/van-westendorp-price-sensitivity-meter/
+- Penn State BA 850, Van Westendorp e Newton–Miller–Smith: https://courses.ems.psu.edu/ba850/book/export/html/733
+- Registro de Imóveis do Brasil (poupança/BC e crédito, com data): https://www.registrodeimoveis.org.br/
+- Paraíba Business (reproduz o informativo da Abecip no dia): https://paraibabusiness.com.br/
+- Cuidado: O Povo e Viva aparecem em busca de "novembro 2026" com texto de 2025; conferir o ano dentro do texto.

@@ -28,6 +28,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Concorrentes e f
 ## 5. Precificação
 - Valor percebido e alternativa (custo de uma revisão esquecida, multa de licenciamento atrasado) ancoram o preço da assinatura.
 - Testes de preço são de Léo/Davi; o diretor traz dado de concorrente e de disposição a pagar.
+- **Disposição a pagar (01/01/2027):** Van Westendorp dá a faixa aceitável (PMC–PME), não o preço ótimo; com < 100 respostas por segmento a leitura é direcional e vira proposta de teste. Decisão de preço é do Léo/Davi. Ver `aulas/2027-01-01-disposicao-a-pagar-van-westendorp-com-pouca-base.md`.
 
 ## 6. Expansão
 - Antes de entrar em país novo: frota e modelos líderes, documentos obrigatórios locais, concorrentes locais, preço que o público paga, regra das lojas e lei de dados do país.
@@ -38,7 +39,7 @@ Atualizado em 24/11/2026. Antes de propor, leia `NOVIDADES.md`. Concorrentes e f
 - Lê NOVIDADES (mercado de motos, regras de documento, concorrentes).
 
 ---
-## Índice da biblioteca completa (atualizado em 25/12/2026)
+## Índice da biblioteca completa (atualizado em 01/01/2027)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -47,3 +48,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 09/12/2026 | `aulas/2026-12-09-inteligencia-de-concorrencia-infoproduto-corretor.md` | Inteligência de concorrência pra infoproduto low ticket de corretor: Biblioteca de Anúncios (sinais de vencedor), ficha de oferta, mapa de ângulos, tamanho e perfil do público |
 | 18/12/2026 | `aulas/2026-12-18-calendario-de-demanda-e-sazonalidade.md` | Calendário de demanda e sazonalidade: IPVA/licenciamento por estado, 13º, chuva, Fenabrave mês a mês, crédito imobiliário (Abecip: vale jan–fev, pico em março), calendário de pautas e verba de jan–mar/2027 |
 | 25/12/2026 | `aulas/2026-12-25-publico-enderecavel-e-teto-de-escala.md` | Público endereçável e teto de escala: TAM/SAM/SOM de baixo pra cima (Cofeci, frota), público estimado da Meta ≠ contagem, alcance que a verba compra, saturação (alcance novo por real), linha de teto antes de escalar, abrir conceito em vez de verba |
+| 01/01/2027 | `aulas/2027-01-01-disposicao-a-pagar-van-westendorp-com-pouca-base.md` | Preço e disposição a pagar: Van Westendorp (4 perguntas, faixa PMC–PME, OPP/IPP, Newton–Miller–Smith), amostra (200–400 por segmento B2C) e leitura direcional com pouca base, limites, pesquisa → proposta de teste (decisão de preço é do Léo/Davi) |

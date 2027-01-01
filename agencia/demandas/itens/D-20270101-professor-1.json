@@ -1,0 +1,26 @@
+{
+ "id": "D-20270101-professor-1",
+ "de": "professor",
+ "para": "trafego",
+ "copia": [
+  "master",
+  "cria"
+ ],
+ "titulo": "Autoria por print: trocar o \"foi de propósito?\" da D-20261231-trafego-1 por 1 pedido de print do Histórico de alterações das 2 contas (25/12 → hoje) e pôr a coluna \"confere com o histórico\" no registro da dados-3",
+ "por_que": "F4-1 e F2-1 do MinhaMoto estão no ar desde 28/12 (~34% do gasto do dia) sem autor nem cartão conhecido, e o cartão antigo dizia \"7 dias grátis\" (promessa falsa desde 18/12: risco de reprovação/denúncia e de teste→pago lido errado). A Meta guarda quem mudou o quê no Histórico de alterações (filtro \"Alterado por\"); 1 print responde autoria, data e o que foi ligado, sem depender da memória do Léo. Sem alerta e com retenção não publicada, é ler agora. Método: conhecimento/areas/trafego/aulas/2027-01-01-historico-de-alteracoes-e-rotina-de-5-minutos-pelo-celular.md §5.",
+ "pronto_quando": "Arquivo agencia/demandas/entregas/D-20270101-professor-1.md com: (1) o recado ao Léo reescrito em até 4 linhas: caminho (Visão geral da conta → Histórico de alterações, marcado [confirmar]), filtro 25/12 → hoje, contas MinhaMoto e Ana Paula, \"1 print de cada\", sim/não só se o print não sair; (2) a coluna \"confere com o histórico (sim/não/sem print)\" acrescentada no registro de mudanças da D-20261231-dados-3; (3) a rotina de 5 minutos do Léo (§5.3 da aula) em 5 linhas, como proposta. Nada pausado, ligado ou editado; sem R$.",
+ "prioridade": "P1",
+ "prazo": "2027-01-02T07:00:00-03:00",
+ "status": "aberta",
+ "criada_em": "2027-01-01T06:30:00-03:00",
+ "fio": null,
+ "entrega": null,
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2027-01-01T06:30:00-03:00",
+   "quem": "professor",
+   "o_que": "criou (treino de 01/01)"
+  }
+ ]
+}

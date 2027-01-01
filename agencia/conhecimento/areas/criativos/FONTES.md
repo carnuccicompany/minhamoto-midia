@@ -56,3 +56,9 @@
 - Meta for Developers, recursos de IA generativa no criativo (oficial): https://developers.facebook.com/documentation/ads-commerce/marketing-api/creative/generative-ai-features
 - Agregadores mensais de mudanças da Meta (pista, sempre confirmar no oficial): https://adsuploader.com/blog/meta-ads-updates · https://powerads.group/news/2026-12/ · https://adliftr.com/blog/meta-ads-updates-monthly
 - Obs. (25/12): neste ambiente o proxy recusou about.fb.com e os blogs e não havia leitor de página; rodada só com títulos.
+
+## Acrescentadas em 01/01/2027 (professor-chefe)
+- RocketShip HQ (agência de app; estrutura de vídeo, sem benchmark): https://www.rocketshiphq.com/demo-ads-show-app-in-action/
+- AdStellar (fornecedor; estrutura de vídeo de demonstração): https://www.adstellar.ai/blog/product-demo-video-ad
+- TikTok Product Preview 4T26 (oficial): https://ads.tiktok.com/business/en-US/blog/tiktok-product-preview-4q26
+- Motion "demonstration ads" agora redireciona para runneth.com (não confirmado como o mesmo artigo; não usar até abrir).

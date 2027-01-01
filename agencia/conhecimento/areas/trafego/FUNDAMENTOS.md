@@ -66,9 +66,11 @@ Atualizado em 24/11/2026. Novidades da área ficam em `NOVIDADES.md` (sempre lei
 - Pede criativo novo à Disney antes da fadiga, com o ângulo que o dado sugere.
 - Confere se o rastreamento continua de pé (evento chegando, valor certo).
 - Lê `NOVIDADES.md` e as fontes oficiais; mudança de política ou produto vira demanda.
+- **Histórico de alterações (01/01/2027):** autoria de mudança se prova com print do Histórico de alterações (filtro "Alterado por"); sem alerta e sem retenção publicada, então ler em até 7 dias; rotina de 5 minutos do Léo pelo celular. Ver `aulas/2027-01-01-historico-de-alteracoes-e-rotina-de-5-minutos-pelo-celular.md`.
 
 ---
-## Índice da biblioteca completa (atualizado em 28/12/2026)
+
+## Índice da biblioteca completa (atualizado em 01/01/2027)
 Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o tema com grep) → `NOVIDADES.md` e `LICOES.md` (histórico com data e prova).
 
 | Data | Aula | Tema |
@@ -80,3 +82,4 @@ Camadas: `NUCLEO.md` (ler em toda tarefa) → este arquivo + `aulas/` (buscar o 
 | 2026-12-18 | `aulas/2026-12-18-remarketing-e-exclusoes-low-ticket.md` | Remarketing e exclusões no pós-Andromeda pra low ticket: público de compradores excluído, quem iniciou checkout, frequência, tamanho mínimo, quando remarketing pago não compensa, recuperação fora da Meta e holdout com pouca verba |
 | 2026-12-23 | `aulas/2026-12-23-entrega-parada-saldo-limites-e-regras-automaticas.md` | Anúncio que para sozinho e conta que roda sem dono: 7 travas (saldo pré-pago, pagamento recusado, limite de gasto da conta, limite diário da Meta, reprovação, pausa/regra, fim de agenda), diagnóstico em 10 minutos, conta à prova de viagem, regras automáticas como freio (notificar, corte com mínimo de dado, escala 1x/dia com teto) |
 | 2026-12-28 | `aulas/2026-12-28-qualidade-do-sinal-capi-emq-e-deduplicacao.md` | Qualidade do sinal: Pixel + API de Conversões, deduplicação por event_id, EMQ 0–10, cobertura 75%, freshness, compras Meta ÷ pedidos pagos, portão S antes da escala 053 |
+| 2027-01-01 | `aulas/2027-01-01-historico-de-alteracoes-e-rotina-de-5-minutos-pelo-celular.md` | Histórico de alterações da conta (quem mudou o quê, quando; filtro "Alterado por"; sem alerta, sem export, retenção não publicada), autoria por print em vez de pergunta, janela de leitura desde a última mudança significativa, rotina de 5 minutos do Léo pelo celular |
