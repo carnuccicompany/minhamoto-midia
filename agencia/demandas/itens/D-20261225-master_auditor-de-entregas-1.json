@@ -10,17 +10,25 @@
  "pronto_quando": "Proposta de 1 campo 'quando_real' no historico e o ajuste em scripts/quadro_demandas.py, com 1 demanda de teste; só leitura do repositório.",
  "prioridade": "P3",
  "prazo": "2027-01-01T18:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-25T01:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261225-master_auditor-de-entregas-1.md",
+  "resumo": "Campo 'quando_real' no histórico (preenchido por quem age) + checagem no quadro_demandas.py que conta atos de 02/01 em diante sem o campo (atos_sem_hora_real no resumo). Diff testado em cópia: resumo idêntico ao original e contagem correta com caso sintético. Não aplicado no repositório; falta README e OK do Shelby."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "master:auditor-de-entregas",
    "o_que": "criou (Mesa de Demandas 24/12)"
+  },
+  {
+   "quando": "2027-01-01T09:05-03:00",
+   "quem": "dados",
+   "o_que": "entregue 01/01 (~09h00), antes do prazo 18h; diff só testado em cópia."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2027-01-01T09:05-03:00"
 }

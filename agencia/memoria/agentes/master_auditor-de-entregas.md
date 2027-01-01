@@ -168,3 +168,15 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - Reentreguei (bloqueio líder, 3 sim/não). Lição: demanda devolvida por entrega=null: gravar o arquivo em entregas/ antes de dizer "feito". Texto das resoluções está no repo privado; no público só o bilhetes.md prova o que foi ao Léo.
 ## Minha ambição (25/12/2026)
 - Próximo degrau: Sênior (300 XP). Conquista: Auditor implacável. Item: Royal Salute 21. Regra: zero entrega sem arquivo.
+
+## 2027-01-01 · D-20261228-master-7 (prova pra Folha de 01/01)
+- fiz: agencia/demandas/entregas/D-20261228-master-7.md, só do JSON (509 itens): 51 entregas de 25 a 31/12, 42 no prazo, 9 atrasadas (5 do Turing), 15 conferências > 24 h (6 do `professor`), 14 cobranças da Mesa (8/4/2). 1 "aceita" sem arquivo hoje (produto-4). A ronda de 28/12 corrigiu 13 demandas, não 3 como o pedido dizia.
+- achados que ninguém tinha visto: 3 cobranças caíram em quem já tinha entregue (cria-1, master-4, produto-3); `professor` e `infoprodutos` não existem no livro.json; a D-20261228-mkt-2 diz "aceitei no dia da entrega" mas a entrada é 58,8 h depois.
+- aprendi: "entregue" com status em_andamento/bloqueada é entrega parcial, não conferência esquecida; separar na tabela. Regex de conferência precisa de "conferi/aceit/devolvid" e excluir a linha "status corrigido". Hora de lote (01:00 de 25/12) infla conferência: dizer.
+- criei: D-20270101-master_auditor-de-entregas-1 (Turing, cobrar quem tem a bola) e -2 (Shelby, ids professor/infoprodutos).
+- pendente: aceite do Shelby; pedir +5 XP/C$ 5 à Mesa (entrega antes do prazo; não edito livro nem lançamentos). Última Folha: zero detalhe de segurança de conta no público (esta entrega não tem).
+
+## Minha ambição (01/01/2027)
+- **Próximo degrau:** voltar a Analista (240 XP; tenho 155, faltam 85); depois Sênior (300). Regra: zero entrega sem arquivo, zero detalhe de conta no público.
+- **Conquista da semana:** achar falha antes do Léo, com prova: cobrança errada da Mesa em 3 de 14 casos.
+- **Item:** Royal Salute 21.

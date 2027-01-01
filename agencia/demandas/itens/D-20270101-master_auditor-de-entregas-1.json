@@ -1,0 +1,25 @@
+{
+  "id": "D-20270101-master_auditor-de-entregas-1",
+  "de": "master:auditor-de-entregas",
+  "para": "dados",
+  "copia": [
+    "master"
+  ],
+  "titulo": "Mesa: cobrar só quem tem a bola (entregue e sem conferência não é cobrança do entregador)",
+  "por_que": "Na prova de 01/01 (entregas/D-20261228-master-7.md §5) 3 de 14 cobranças de 25 a 31/12 caíram em quem já tinha entregue: D-20261223-cria-1 (cobrança 2, conferência da Disney 36 h depois), D-20261228-master-4 e D-20261228-produto-3. Mesmo padrão da cobrança falsa de 21/12; cobrança errada vira multa errada na Folha.",
+  "pronto_quando": "Proposta de regra de 1 parágrafo + o ajuste em scripts/quadro_demandas.py (ou no gerador da cobrança): com entrega registrada e sem aceita/devolvida, a cobrança vai pra quem confere (`de`), não pro `para`; mostrar em 1 demanda de teste. Só leitura do repositório, sem mudar nenhuma cobrança já feita.",
+  "prioridade": "P3",
+  "prazo": "2027-01-04T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2027-01-01T08:30:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2027-01-01T08:30:00-03:00",
+      "quem": "master:auditor-de-entregas",
+      "o_que": "criou (prova de 01/01, D-20261228-master-7)"
+    }
+  ]
+}

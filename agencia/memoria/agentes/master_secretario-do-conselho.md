@@ -301,3 +301,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - fiz: resumo da caixa de 01/01; 13 conversas em 24h. Nenhum assunto novo; 3 itens atualizados (um prazo de fornecedor passou sem aviso de pagamento, uma cobrança resolvida, aviso do WhatsApp falhou de novo). Nada enviado pelo Léo. Detalhe só no repositório privado. Nenhum extra.
 - aprendi: a coleta da Kavoo no privado não prova se a conta está ativa (planilha vazia); quando um prazo passa sem e-mail de pagamento, digo "não achei confirmação" e mando conferir no painel.
 - pendente: ver o privado.
+
+## 2027-01-01 08:00
+- fiz: D-20261231-mkt-1 entregue. Gmail (só leitura): Kavoo-Base vencida, em carência, sem e-mail de renovação até o último lido (31/12, 14:55 BRT). Próxima cobrança Base/Pro: SEM DADO.
+- aprendi: horários dos e-mails da Kavoo parecem UTC (vencimento "17:41" = ~14:41 BRT); CEREBRO/PENDENCIAS dizem 17h41, a confirmar. Pagamento direto com o dono não gera e-mail, então ausência de e-mail não prova suspensão.
+- pendente: Léo confirmar no painel se a Base está ativa antes da 053 e da compra de teste.

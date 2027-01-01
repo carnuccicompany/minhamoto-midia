@@ -201,3 +201,7 @@
 - [ ] 01/01: lojas_respostas-1 (diff avaliacoes.py); congelar MinhaMoto para a DRE de dezembro.
 - [ ] 04/01: ler dados-2 (coorte por loja) e dados-2 de 31/12 no relatório do Hemingway.
 - Esperar: Léo (sim/não robô por loja, print UTMify, 064), Davi (067, hora por loja).
+
+## Atualização 2027-01-01
+- Entregues: cria-1 (v2), lojas_respostas-1, auditor-de-entregas-1, trafego-3. Bloqueada pro Léo: mkt-3 (T0 e acesso). Criada: D-20270101-dados-1 (Escobar, valor revisto de alcance).
+- Próximo: cobrar o sim do Léo (org-ig-reels) e T0 dos Corretores; pedir ao Shelby OK pra aplicar os diffs de avaliacoes e quadro_demandas; leitura de 03/01 só quando houver T0.

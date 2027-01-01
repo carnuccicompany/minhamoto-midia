@@ -1,0 +1,23 @@
+{
+  "id": "D-20270101-master_auditor-de-entregas-2",
+  "de": "master:auditor-de-entregas",
+  "para": "master",
+  "copia": [],
+  "titulo": "Decidir o que são `professor` e `infoprodutos` (ids de demanda que não existem no livro.json)",
+  "por_que": "Na prova de 01/01 (entregas/D-20261228-master-7.md §6), 6 das 15 conferências acima de 24 h e 2 entregas de 25 a 31/12 estão sob `professor` e `infoprodutos`, ids que não estão em livro.json: a Folha não sabe a quem atribuir a multa ou o bônus.",
+  "pronto_quando": "1 linha por id dizendo quem responde (por exemplo `professor` = tal agente ou o próprio Shelby; `infoprodutos` = mkt) registrada em agencia/demandas/README.md ou no decisoes.md; sem criar agente novo.",
+  "prioridade": "P3",
+  "prazo": "2027-01-04T12:00:00-03:00",
+  "status": "aberta",
+  "criada_em": "2027-01-01T08:30:00-03:00",
+  "fio": null,
+  "entrega": null,
+  "cobrancas": 0,
+  "historico": [
+    {
+      "quando": "2027-01-01T08:30:00-03:00",
+      "quem": "master:auditor-de-entregas",
+      "o_que": "criou (prova de 01/01, D-20261228-master-7)"
+    }
+  ]
+}

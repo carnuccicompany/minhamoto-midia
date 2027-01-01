@@ -11,16 +11,25 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20270101-professor-2.md com uma tabela: caminho do arquivo · data do render (git log) · oferta no cartão (lida no quadro final por OCR ou frame, com o resultado escrito) · NÃO SUBIR sim/não; + 1 linha dizendo qual arquivo do repositório tem o mesmo nome/tempo de F4-1 e F2-1 no ar (ou \"sem dado: falta o print da D-20261231-cria-1\"). Só leitura: nada apagado, renomeado ou subido.",
  "prioridade": "P1",
  "prazo": "2027-01-02T07:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2027-01-01T06:30:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20270101-professor-2.md",
+  "resumo": "Varri 53 vídeos (OCR dos últimos 5 s): 12 terminam em \"7 dias grátis · Depois, apenas R$ 19,90\" (F1-1 a F5-1, 2 Quiz do km, 5 descartados R1-*), todos NÃO SUBIR; só 1 tem o cartão B (F2-1 de preparo). F4-1 e F2-1 no ar: únicos arquivos com esse nome no repo terminam em \"7 dias\"; qual foi ao Gerenciador: sem dado, falta o print da D-20261231-cria-1. Clone raso: data exata do render indisponível."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2027-01-01T06:30:00-03:00",
    "quem": "professor",
    "o_que": "criou (treino de 01/01)"
+  },
+  {
+   "quando": "2027-01-01T09:30:00-03:00",
+   "quem": "cria",
+   "o_que": "entreguei: tabela de 13 renders (12 NÃO SUBIR + cartão B), tabelas dos sem oferta e dos só com preço, fonte de F4-1/F2-1 (sem dado: falta o print). Só leitura, nada apagado/subido."
   }
- ]
+ ],
+ "atualizada_em": "2027-01-01T09:30:00-03:00"
 }

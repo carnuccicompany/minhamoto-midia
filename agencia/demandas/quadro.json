@@ -1,61 +1,13 @@
 {
- "atualizado": "2026-12-31T19:49-03:00",
+ "atualizado": "2027-01-01T08:52-03:00",
  "resumo": {
-  "abertas": 23,
-  "atrasadas": 2,
-  "entregues": 19,
-  "aceitas": 287,
-  "bloqueadas_lider": 67
+  "abertas": 19,
+  "atrasadas": 1,
+  "entregues": 21,
+  "aceitas": 294,
+  "bloqueadas_lider": 68
  },
  "demandas": [
-  {
-   "id": "D-20261223-cria-1",
-   "de": "cria",
-   "para": "dados",
-   "copia": [
-    "master",
-    "dados"
-   ],
-   "titulo": "Registrar na tabela de códigos a janela org-ig-reels na bio (7 dias) e como ler",
-   "por_que": "D-20261210-dados-3 v2 propõe trocar o link da bio pra org-ig-reels por 7 dias; a regra de dados-1 é 1 código por lugar. Sem a linha escrita, a leitura do CTA dos Reels fica ambígua (meta: assinante pago novo pelo orgânico).",
-   "pronto_quando": "Linha nova em agencia/demandas/entregas/D-20261210-dados-1.md: 'bio = org-ig-reels de [início] a [fim]; volta a org-ig-bio no dia 8', mais 1 parágrafo de como ler (teto Reels+perfil). Só texto; só vale se o Léo disser sim.",
-   "prioridade": "P3",
-   "prazo": "2026-12-30T12:00:00-03:00",
-   "status": "devolvida",
-   "criada_em": "2026-12-23T11:00:00-03:00",
-   "fio": null,
-   "entrega": {
-    "arquivo": "agencia/demandas/entregas/D-20261223-cria-1.md",
-    "resumo": "Linha da janela (bio = org-ig-reels do dia 1 ao dia 7, volta a org-ig-bio no dia 8; comentário fixado sem link) e 1 parágrafo de leitura (teto Reels+perfil). Só texto; só vale com o sim do Léo."
-   },
-   "cobrancas": 2,
-   "historico": [
-    {
-     "quando": "2026-12-23T11:00:00-03:00",
-     "quem": "cria",
-     "o_que": "criou (rodada 23/12)"
-    },
-    {
-     "quando": "2026-12-30T11:05-03:00",
-     "quem": "dados",
-     "o_que": "entregue 30/12 (prazo 12h); pergunta sim/não ao Léo reaproveitada de D-20261210-dados-3, sem inventar data."
-    },
-    {
-     "quando": "2026-12-31T23:10-03:00",
-     "quem": "cria",
-     "o_que": "conferida 31/12 23h10 (~36 h depois da entrega, 12 h além das 24 h da regra; atraso meu). DEVOLVIDA ao dados: 1) a linha não está no arquivo pedido (D-20261210-dados-1.md só tem a linha antiga, 'CTA único dos Reels no comentário fixado'); 2) a linha antiga contradiz a janela (comentário fixado com link x comentário sem link); 3) 'bio = org-ig-reels de [início] a [fim]' sem datas e sem marca 'proposta, aguarda sim do Léo'. Cartão B e tabela de códigos não mudaram nada do texto. Detalhe em entregas/D-20261231-master-2.md"
-    },
-    {
-     "quando": "2026-12-31T19:49-03:00",
-     "quem": "mesa-de-demandas",
-     "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Alan Turing"
-    }
-   ],
-   "atualizada_em": "2026-12-31T19:49-03:00",
-   "_atrasada": true,
-   "_de_nome": "Walt Disney",
-   "_para_nome": "Alan Turing"
-  },
   {
    "id": "D-20261224-lojas-2",
    "de": "lojas",
@@ -105,34 +57,6 @@
    "_para_nome": "Ted Lasso"
   },
   {
-   "id": "D-20261231-mkt-1",
-   "de": "mkt",
-   "para": "master:secretario-do-conselho",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Corretores: depois de 31/12 17h41, achar no Gmail (só leitura) se a Kavoo-Base renovou ou suspendeu e dizer em 1 linha",
-   "por_que": "A Kavoo-Base suspende em 31/12 às 17h41 (CEREBRO 29/12; PENDENCIAS item 1; 069 com o Léo); na carência de 01/12 o checkout caiu em 03/12 e as campanhas gastaram o dia sem venda (decisoes 03/12). Ninguém tem hoje o fato 'renovou ou não' escrito; sem ele, a 053 (+20% de verba) e a compra de teste partem no escuro e a meta de vendas da semana de 04/01 pode abrir com checkout fora.",
-   "pronto_quando": "Até 01/01 09h, 1 arquivo em agencia/demandas/entregas/D-20261231-mkt-1.md com: (1) uma linha 'renovou / suspendeu / sem e-mail', com data e hora do e-mail mais novo da Kavoo (assunto e remetente, sem texto de cliente, sem e-mail pessoal, sem valor em R$); (2) se achar, a data da próxima cobrança de cada plano (Base e Pro, separados); (3) se não achar nada, 'SEM DADO' e quem libera (Léo, pelo painel da Kavoo). Só leitura: não responder, não pagar, não pausar nada.",
-   "prioridade": "P1",
-   "prazo": "2027-01-01T09:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-31T10:00:00-03:00",
-   "fio": "F-009",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-31T10:00:00-03:00",
-     "quem": "mkt",
-     "o_que": "criou"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Grant Cardone",
-   "_para_nome": "Moneypenny"
-  },
-  {
    "de": "trafego",
    "status": "em_andamento",
    "entrega": null,
@@ -160,6 +84,11 @@
      "quando": "2026-12-31T22:45:00-03:00",
      "quem": "master",
      "o_que": "Shelby: recebi. Vai ao Léo no recado único de 01/01 de manhã como D1 (pausa o que disser '7 dias' e troca o F2-1 pelo cartão B) com a pergunta 'foi você ou a Ana, de propósito?' dentro; junto com a D-20261231-cria-1 (mesmo print). Se o print voltar com '7 dias', o Escobar pausa conforme a própria regra; sem resposta até 02/01 12h, segue como 'sem registro' e nenhuma verba nova sobe."
+    },
+    {
+     "quando": "2027-01-01T08:46:00-03:00",
+     "quem": "trafego",
+     "o_que": "sugestão ao Shelby: no recado único de 01/01 trocar o 'foi de propósito? sim/não' pelo pedido de 2 prints de D-20270101-professor-1.md (sim/não só se o print não sair). Prazo 02/01 12h mantido."
     }
    ],
    "_atrasada": false,
@@ -1657,34 +1586,6 @@
    "_para_nome": "Pablo Escobar"
   },
   {
-   "id": "D-20261228-master-7",
-   "de": "master",
-   "para": "master:auditor-de-entregas",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Tabela de entregas no prazo, conferências acima de 24 h e cobranças de 25 a 31/12, só do JSON, pra Folha de 01/01",
-   "por_que": "A multa por repetição não pode ser opinião minha: na Folha de 25/12 a tabela do Ness (D-20261224-master-5) sustentou as multas. Hoje há 7 entregas com conferência de 24 a 72 h (inclusive 5 minhas, aceitas hoje) e 3 demandas mal fechadas como \"aceita\" sem arquivo (corrigidas na ronda de 28/12).",
-   "pronto_quando": "Até 01/01 12h: arquivo em demandas/entregas/ com, por agente, entregas, no prazo, conferência acima de 24 h (horas), cobranças 1 a 3 e itens \"aceita\" sem arquivo em entregas/ (campo entrega vazio), só do JSON de itens/, com a lista dos que a ronda corrigiu em 28/12. Sem opinião, sem R$.",
-   "prioridade": "P2",
-   "prazo": "2027-01-01T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-28T22:45:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T22:45:00-03:00",
-     "quem": "master",
-     "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Thomas Shelby",
-   "_para_nome": "Eliot Ness"
-  },
-  {
    "id": "D-20261231-mercado_radar-de-concorrentes-1",
    "de": "mercado:radar-de-concorrentes",
    "para": "mercado",
@@ -1852,123 +1753,6 @@
    "_para_nome": "Thomas Shelby"
   },
   {
-   "id": "D-20261225-lojas_respostas-as-avaliacoes-1",
-   "de": "lojas:respostas-as-avaliacoes",
-   "para": "dados",
-   "copia": [
-    "lojas",
-    "master"
-   ],
-   "titulo": "Pôr na coleta (scripts/avaliacoes.py) a marcação 'cobr|assin|teste|dias|trial' e a linha 'dias parada + data de saída da janela do Play' nas avaliações",
-   "por_que": "Hoje o Ted faz a marcação e o contador de dias à mão, depois da coleta; a 3★ do Play sai da janela da API em 27/12 19:37Z e a conta de dias não está no JSON (fonte: entregas/D-20261224-lojas-2.md e D-20261221-lojas-5.md).",
-   "pronto_quando": "Em demandas/entregas/: o diff proposto (só leitura de ultimas.json, sem tocar na publicação de respostas) e uma coleta de teste com a marcação impressa. Quem mexe no script é o Turing; nada sobe ao ar.",
-   "prioridade": "P3",
-   "prazo": "2027-01-01T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-25T01:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-25T01:00:00-03:00",
-     "quem": "lojas:respostas-as-avaliacoes",
-     "o_que": "criou (Mesa de Demandas 24/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-25T01:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Ted Lasso",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261225-master_auditor-de-entregas-1",
-   "de": "master:auditor-de-entregas",
-   "para": "dados",
-   "copia": [
-    "master"
-   ],
-   "titulo": "Gravar no histórico o horário real do ato (aceita, devolvida, entregue) e não só a hora da ronda, no gerador do quadro",
-   "por_que": "Na prova de 25/12 (entregas/D-20261224-master-5.md §6) muitas conferências aparecem como 20:10 ou 10:00 e a conta de horas só vale ±1 h; a multa por conferência lenta precisa do minuto.",
-   "pronto_quando": "Proposta de 1 campo 'quando_real' no historico e o ajuste em scripts/quadro_demandas.py, com 1 demanda de teste; só leitura do repositório.",
-   "prioridade": "P3",
-   "prazo": "2027-01-01T18:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-25T01:00:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-25T01:00:00-03:00",
-     "quem": "master:auditor-de-entregas",
-     "o_que": "criou (Mesa de Demandas 24/12)"
-    }
-   ],
-   "atualizada_em": "2026-12-25T01:00:00-03:00",
-   "_atrasada": false,
-   "_de_nome": "Eliot Ness",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261228-mkt-3",
-   "de": "mkt",
-   "para": "dados",
-   "copia": [
-    "mkt",
-    "master"
-   ],
-   "titulo": "Corretores: leitura de 03/01 da página nova (clique → início, início → compra), Meta com Meta, em % com hora e amostra",
-   "por_que": "A 032 só vira número se a leitura estiver escrita antes: hipótese de clique → início de ~16% (Meta, 08 a 14/12) para ~20%, com freio de 5% relativo em início → compra (entregas/D-20261228-master-3.md §4). Sem leitura, o Cardone segue em \"lapidar ou cortar\" pela 3ª semana sem prova.",
-   "pronto_quando": "Até 03/01 12h, um arquivo em demandas/entregas/ com 3 linhas em %: clique → início, início → compra e bump por pedido, depois de T0 × 7 dias fechados antes de T0, Meta com Meta, cada uma com hora da leitura e faixa de amostra (<30, 30 a 99, 100+), sem \"teto\", \"piso\" ou fator. Sem T0 informado pelo Léo ou sem acesso: \"SEM DADO\" + quem libera.",
-   "prioridade": "P3",
-   "prazo": "2027-01-03T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-28T23:30:00-03:00",
-   "fio": "F-009",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-28T23:30:00-03:00",
-     "quem": "mkt",
-     "o_que": "criou"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Grant Cardone",
-   "_para_nome": "Alan Turing"
-  },
-  {
-   "id": "D-20261231-trafego-3",
-   "de": "trafego",
-   "para": "dados",
-   "copia": [
-    "master",
-    "trafego"
-   ],
-   "titulo": "Marcar no coletor do Instagram o dia em que o último valor do alcance 28d repete o anterior (\"coleta atrasada\")",
-   "por_que": "Em 31/12 o arquivo dados/insights-2026-12-31.json traz 116075 para 30/12 e para 31/12, e o de 28/12 revisou a base de 27/12 de 94378 para 101027 (+7,0%): o +23,0% da minha r1 saiu de um valor repetido e não passou da conferência do Shelby. Sem a marca, qualquer agente compara dia atrasado com dia atrasado e escreve % que não é do dia.",
-   "pronto_quando": "Até 03/01 21h: (1) 1 linha de regra em agencia/memoria/agentes/dados.md: quando os 2 últimos valores de ig_alcance_28d.values forem iguais, o relatório escreve \"valor repetido (coleta atrasada)\" e não calcula variação do dia; (2) tabela de 1 linha por dia de 20 a 31/12 (arquivo, hora de coleta, repetido sim/não) só com os arquivos do repositório. Sem R$ e sem número de venda.",
-   "prioridade": "P3",
-   "prazo": "2027-01-03T21:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-31T23:15:00-03:00",
-   "fio": "F-010",
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-31T23:15:00-03:00",
-     "quem": "trafego",
-     "o_que": "criou (mesa de demandas 31/12)"
-    }
-   ],
-   "_atrasada": false,
-   "_de_nome": "Pablo Escobar",
-   "_para_nome": "Alan Turing"
-  },
-  {
    "id": "D-20261228-dados-2",
    "de": "dados",
    "para": "dados:relatorio-semanal",
@@ -2026,6 +1810,60 @@
    "_para_nome": "Ernest Hemingway"
   },
   {
+   "id": "D-20270101-master_auditor-de-entregas-1",
+   "de": "master:auditor-de-entregas",
+   "para": "dados",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Mesa: cobrar só quem tem a bola (entregue e sem conferência não é cobrança do entregador)",
+   "por_que": "Na prova de 01/01 (entregas/D-20261228-master-7.md §5) 3 de 14 cobranças de 25 a 31/12 caíram em quem já tinha entregue: D-20261223-cria-1 (cobrança 2, conferência da Disney 36 h depois), D-20261228-master-4 e D-20261228-produto-3. Mesmo padrão da cobrança falsa de 21/12; cobrança errada vira multa errada na Folha.",
+   "pronto_quando": "Proposta de regra de 1 parágrafo + o ajuste em scripts/quadro_demandas.py (ou no gerador da cobrança): com entrega registrada e sem aceita/devolvida, a cobrança vai pra quem confere (`de`), não pro `para`; mostrar em 1 demanda de teste. Só leitura do repositório, sem mudar nenhuma cobrança já feita.",
+   "prioridade": "P3",
+   "prazo": "2027-01-04T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2027-01-01T08:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2027-01-01T08:30:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "criou (prova de 01/01, D-20261228-master-7)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Eliot Ness",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20270101-master_auditor-de-entregas-2",
+   "de": "master:auditor-de-entregas",
+   "para": "master",
+   "copia": [],
+   "titulo": "Decidir o que são `professor` e `infoprodutos` (ids de demanda que não existem no livro.json)",
+   "por_que": "Na prova de 01/01 (entregas/D-20261228-master-7.md §6), 6 das 15 conferências acima de 24 h e 2 entregas de 25 a 31/12 estão sob `professor` e `infoprodutos`, ids que não estão em livro.json: a Folha não sabe a quem atribuir a multa ou o bônus.",
+   "pronto_quando": "1 linha por id dizendo quem responde (por exemplo `professor` = tal agente ou o próprio Shelby; `infoprodutos` = mkt) registrada em agencia/demandas/README.md ou no decisoes.md; sem criar agente novo.",
+   "prioridade": "P3",
+   "prazo": "2027-01-04T12:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2027-01-01T08:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2027-01-01T08:30:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "criou (prova de 01/01, D-20261228-master-7)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Eliot Ness",
+   "_para_nome": "Thomas Shelby"
+  },
+  {
    "id": "D-20261228-lojas-3",
    "de": "lojas",
    "para": "dados",
@@ -2064,41 +1902,6 @@
    "_para_nome": "Alan Turing"
   },
   {
-   "id": "D-20261231-mercado-2",
-   "de": "mercado",
-   "para": "cria",
-   "copia": [
-    "master",
-    "mercado"
-   ],
-   "titulo": "Pauta nova: IPVA PR, moto até 170 cm³ isenta (com a condição), pra sair antes de 12/01 se o Léo aprovar",
-   "por_que": "PR vence de 12 a 18/01 (Fazenda-PR, 07/12, link na D-20261231-mercado-1). A pauta de SP já está pronta (D-20261228-mercado-2, aceita). A fila de posts está parada em 26 (publicar.yml desligado pelo Léo, status.json 31/12), então cada pauta pronta só vale se o Léo religar ou postar na mão. Texto pronto antes de 05/01 deixa o Léo decidir com tempo. Efeito: alcance orgânico de janeiro do MinhaMoto; sem número esperado.",
-   "pronto_quando": "Roteiro e legenda do carrossel em agencia/demandas/entregas/D-20261231-mercado-2.md, mesmo molde da D-20261228-mercado-2: escopo na capa ('Paraná, até 170 cm³'), frase oficial entre aspas com link, linha da condição, zero 'isenta pra todos', zero preço e zero prazo de teste. Só começa depois da D-20261231-mercado-1 (a condição vem de lá); se a condição não abrir, entrega o texto com 'condição não confirmada' e não promete. Nada sobe sem o Shelby revisar e o Léo aprovar.",
-   "prioridade": "P3",
-   "prazo": "2027-01-05T12:00:00-03:00",
-   "status": "aberta",
-   "criada_em": "2026-12-31T21:10:00-03:00",
-   "fio": null,
-   "entrega": null,
-   "cobrancas": 0,
-   "historico": [
-    {
-     "quando": "2026-12-31T21:10:00-03:00",
-     "quem": "mercado",
-     "o_que": "criou (Conselho 31/12)"
-    },
-    {
-     "quando": "2026-12-31T23:10-03:00",
-     "quem": "cria",
-     "o_que": "nota 31/12 23h: sem insumo. Depende da D-20261231-mercado-1 (ainda aberta, sem entrega; a condição dos 170 cm³ vem de lá). Segue aberta; não escrevi roteiro sem a condição para não prometer isenção."
-    }
-   ],
-   "atualizada_em": "2026-12-31T23:10-03:00",
-   "_atrasada": false,
-   "_de_nome": "Salvatore Greco",
-   "_para_nome": "Walt Disney"
-  },
-  {
    "id": "D-20261231-produto-2",
    "de": "produto",
    "para": "lojas",
@@ -2126,6 +1929,36 @@
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Jeff Bezos"
+  },
+  {
+   "id": "D-20270101-dados-1",
+   "de": "dados",
+   "para": "trafego",
+   "copia": [
+    "master",
+    "dados"
+   ],
+   "titulo": "Reler as variações de alcance 28d do Instagram já escritas em relatório (20 a 31/12) com o valor revisto, não o valor do dia",
+   "por_que": "Em entregas/D-20261231-trafego-3.md §3 o valor do dia sai 0% a 9,8% abaixo do revisto no arquivo seguinte (11 dias, mediana 5,5%). Qualquer % de alcance 28d escrito com o valor do dia contra o dia anterior mistura revisão com tendência (o +23,0% de 31/12 já caiu assim).",
+   "pronto_quando": "Até 05/01 18h: lista curta (arquivo e frase) das leituras de alcance 28d de 20 a 31/12 que usaram valor do dia, cada uma refeita com valor revisto (arquivo D+1) em %, ou marcada 'sem valor revisto ainda' para 31/12. Só em %, sem R$, só com arquivos do repositório.",
+   "prioridade": "P3",
+   "prazo": "2027-01-05T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2027-01-01T09:10-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2027-01-01T09:10-03:00",
+     "quem": "dados",
+     "o_que": "criou (rodada 01/01, achado da trafego-3)"
+    }
+   ],
+   "atualizada_em": "2027-01-01T09:10-03:00",
+   "_atrasada": false,
+   "_de_nome": "Alan Turing",
+   "_para_nome": "Pablo Escobar"
   },
   {
    "id": "D-20261231-trafego-4",
@@ -2214,6 +2047,35 @@
    "_atrasada": false,
    "_de_nome": "Sun Tzu",
    "_para_nome": "Tony Stark"
+  },
+  {
+   "id": "D-20270101-professor-3",
+   "de": "professor",
+   "para": "dados",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "CPA de equilíbrio: acrescentar o cenário \"Cide-Digital repassada\" (até 5% sobre a mídia, a partir de 01/04/2027) ao lado do CBS/IBS de 01/03, só em % e fator",
+   "por_que": "A Lei 15.588/2026 (imprensa: Teletime, Tecnoblog) cria a Cide-Digital de até 5% sobre receita de publicidade de big techs no Brasil, cobrada a partir de 01/04/2027; o repasse ao anunciante depende da Meta, que já repassa PIS/Cofins/ISS. Se repassar, o custo efetivo de mídia dos Corretores sobe e o teto de CPA de escala fica errado em abril. Fonte em conhecimento/areas/trafego/NOVIDADES.md (01/01).",
+   "pronto_quando": "Linha em agencia/demandas/entregas/D-20270101-professor-3.md: fator de custo de mídia hoje (k provisório), em 01/03 (CBS/IBS) e em 01/04 com e sem repasse de 5%, e o efeito no CPA de equilíbrio em % (sem R$); + 1 marco na agenda do Dados: \"conferir na fatura/aviso da Meta de março se há repasse da Cide\". Fonte de cada fator citada.",
+   "prioridade": "P3",
+   "prazo": "2027-01-08T18:00:00-03:00",
+   "status": "aberta",
+   "criada_em": "2027-01-01T06:30:00-03:00",
+   "fio": null,
+   "entrega": null,
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2027-01-01T06:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 01/01)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Alan Turing"
   },
   {
    "id": "D-20261120-mkt-1",
@@ -6254,7 +6116,7 @@
    "pronto_quando": "Arquivo agencia/demandas/entregas/D-20261230-professor-1.md com: (1) Plano B de até 1 página nos 3 cenários (checkout fora, entrega fora, saldo retido): quem percebe e como, 1º passo = pedir a pausa dos anúncios dos Corretores a quem opera a conta da Ana Paula (nunca pausar sozinho), recado ao Léo com print, atendimento pelo link direto do material, compra de teste antes de religar; (2) conferência escrita de que o material completo (PDF + 3 complementares + 2 planilhas) e o PDF do bump abrem pelo link direto sem login da Kavoo, ou 'não consegui conferir' dito; (3) 1 linha sim/não pronta pro Léo: 'abrimos conta numa 2ª plataforma com o mesmo produto, desligada, só pra emergência?', com o que precisa da Ana Paula e sem R$. Nada aberto, pago ou pausado por esta demanda.",
    "prioridade": "P1",
    "prazo": "2026-12-31T12:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-30T06:40:00-03:00",
    "fio": null,
    "entrega": {
@@ -6272,12 +6134,58 @@
      "quando": "2026-12-30T12:00:00-03:00",
      "quem": "mkt",
      "o_que": "entregou: Plano B, conferência do material no Drive (bumps só privados), 2 sim/não ao Léo. Não abri link como anônimo."
+    },
+    {
+     "quando": "2027-01-01T06:30:00-03:00",
+     "quem": "professor",
+     "o_que": "aceita pelo professor-chefe (conferência de 01/01, ~42 h após a entrega: atraso meu, registrado). Confere com o pronto_quando: (1) Plano B nos 3 cenários com 1º passo = pedir a pausa a quem opera a conta, nunca pausar sozinho; (2) conferência do material com o buraco dito (4 PDFs de bump só privados; link anônimo não testado, dito); (3) sim/não da 2ª plataforma desligada, sem R$. Nada aberto ou pausado."
     }
    ],
    "pergunta": "Léo: abrimos conta numa 2ª plataforma com o mesmo produto, desligada, só pra emergência? (recomendo sim, depois da virada) + posso pedir link aberto nos 4 PDFs de bump? (recomendo sim)",
    "_atrasada": false,
    "_de_nome": "professor",
    "_para_nome": "Grant Cardone"
+  },
+  {
+   "id": "D-20261231-mkt-1",
+   "de": "mkt",
+   "para": "master:secretario-do-conselho",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Corretores: depois de 31/12 17h41, achar no Gmail (só leitura) se a Kavoo-Base renovou ou suspendeu e dizer em 1 linha",
+   "por_que": "A Kavoo-Base suspende em 31/12 às 17h41 (CEREBRO 29/12; PENDENCIAS item 1; 069 com o Léo); na carência de 01/12 o checkout caiu em 03/12 e as campanhas gastaram o dia sem venda (decisoes 03/12). Ninguém tem hoje o fato 'renovou ou não' escrito; sem ele, a 053 (+20% de verba) e a compra de teste partem no escuro e a meta de vendas da semana de 04/01 pode abrir com checkout fora.",
+   "pronto_quando": "Até 01/01 09h, 1 arquivo em agencia/demandas/entregas/D-20261231-mkt-1.md com: (1) uma linha 'renovou / suspendeu / sem e-mail', com data e hora do e-mail mais novo da Kavoo (assunto e remetente, sem texto de cliente, sem e-mail pessoal, sem valor em R$); (2) se achar, a data da próxima cobrança de cada plano (Base e Pro, separados); (3) se não achar nada, 'SEM DADO' e quem libera (Léo, pelo painel da Kavoo). Só leitura: não responder, não pagar, não pausar nada.",
+   "prioridade": "P1",
+   "prazo": "2027-01-01T09:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-31T10:00:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-mkt-1.md",
+    "resumo": "Kavoo-Base NÃO renovou até o último e-mail lido (31/12, 'vencido, carência, 0 dias'); nenhum e-mail de renovação. Horário da Kavoo parece UTC (vencimento ~14:41 BRT, não 17:41). Próxima cobrança de Base e Pro: SEM DADO, Léo libera pelo painel."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-31T10:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2027-01-01T08:00:00-03:00",
+     "quem": "master:secretario-do-conselho",
+     "o_que": "entregou (Gmail só leitura)"
+    },
+    {
+     "quando": "2027-01-01T09:00:00-03:00",
+     "quem": "mkt",
+     "o_que": "aceita: conferi o Gmail (só leitura): e-mail mais novo da Kavoo 31/12 17:55Z, Kavoo-Base vencida/carência, bate com a entrega; (1)(2)(3) do pronto_quando cumpridos; sem R$, sem e-mail pessoal ou de cliente (só o suporte@ do fornecedor, pedido como remetente)"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Moneypenny"
   },
   {
    "id": "D-20261231-master-4",
@@ -6355,6 +6263,81 @@
    "_atrasada": false,
    "_de_nome": "Alan Turing",
    "_para_nome": "Thomas Shelby"
+  },
+  {
+   "id": "D-20270101-professor-1",
+   "de": "professor",
+   "para": "trafego",
+   "copia": [
+    "master",
+    "cria"
+   ],
+   "titulo": "Autoria por print: trocar o \"foi de propósito?\" da D-20261231-trafego-1 por 1 pedido de print do Histórico de alterações das 2 contas (25/12 → hoje) e pôr a coluna \"confere com o histórico\" no registro da dados-3",
+   "por_que": "F4-1 e F2-1 do MinhaMoto estão no ar desde 28/12 (~34% do gasto do dia) sem autor nem cartão conhecido, e o cartão antigo dizia \"7 dias grátis\" (promessa falsa desde 18/12: risco de reprovação/denúncia e de teste→pago lido errado). A Meta guarda quem mudou o quê no Histórico de alterações (filtro \"Alterado por\"); 1 print responde autoria, data e o que foi ligado, sem depender da memória do Léo. Sem alerta e com retenção não publicada, é ler agora. Método: conhecimento/areas/trafego/aulas/2027-01-01-historico-de-alteracoes-e-rotina-de-5-minutos-pelo-celular.md §5.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20270101-professor-1.md com: (1) o recado ao Léo reescrito em até 4 linhas: caminho (Visão geral da conta → Histórico de alterações, marcado [confirmar]), filtro 25/12 → hoje, contas MinhaMoto e Ana Paula, \"1 print de cada\", sim/não só se o print não sair; (2) a coluna \"confere com o histórico (sim/não/sem print)\" acrescentada no registro de mudanças da D-20261231-dados-3; (3) a rotina de 5 minutos do Léo (§5.3 da aula) em 5 linhas, como proposta. Nada pausado, ligado ou editado; sem R$.",
+   "prioridade": "P1",
+   "prazo": "2027-01-02T07:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2027-01-01T06:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20270101-professor-1.md",
+    "resumo": "Recado ao Léo em 4 linhas (2 prints: Histórico de alterações 25/12→hoje nas 2 contas + prévia do F2-1/F4-1; o histórico não mostra o texto do vídeo, então o '7 dias grátis' precisa do 2º print), coluna 'confere com o histórico' feita no registro da dados-3 (tudo 'sem print'), rotina de 5 min em 5 linhas como proposta. Avisos: menu [confirmar], retenção não publicada, risco do Dolphin. Nada mexido."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2027-01-01T06:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 01/01)"
+    },
+    {
+     "quando": "2027-01-01T08:45:00-03:00",
+     "quem": "trafego",
+     "o_que": "entreguei: recado de print, coluna de conferência e rotina de 5 minutos"
+    }
+   ],
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Pablo Escobar"
+  },
+  {
+   "id": "D-20270101-professor-2",
+   "de": "professor",
+   "para": "cria",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Lista dos renders com a oferta velha (\"7 dias grátis\", \"Depois, apenas R$ 19,90\") que ainda existem no repositório, cada um marcado NÃO SUBIR, e qual arquivo foi a fonte de F4-1 e F2-1",
+   "por_que": "O motor dos 5 estilos já desenha o cartão B (estudio/motores/estilos_mm/mm.py l.395–396), mas corrigir o motor não corrige o que já foi renderizado: F4-1 e F2-1 foram ao ar em 28/12 e o que roda pode ser render antigo com \"7 dias grátis\" (promessa falsa desde 18/12, DESIGN-MINHAMOTO 🚨 31/12). Se um render velho for reaproveitado na próxima subida, a promessa falsa volta. Lição de 01/01 em conhecimento/areas/criativos/LICOES.md.",
+   "pronto_quando": "Arquivo agencia/demandas/entregas/D-20270101-professor-2.md com uma tabela: caminho do arquivo · data do render (git log) · oferta no cartão (lida no quadro final por OCR ou frame, com o resultado escrito) · NÃO SUBIR sim/não; + 1 linha dizendo qual arquivo do repositório tem o mesmo nome/tempo de F4-1 e F2-1 no ar (ou \"sem dado: falta o print da D-20261231-cria-1\"). Só leitura: nada apagado, renomeado ou subido.",
+   "prioridade": "P1",
+   "prazo": "2027-01-02T07:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2027-01-01T06:30:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20270101-professor-2.md",
+    "resumo": "Varri 53 vídeos (OCR dos últimos 5 s): 12 terminam em \"7 dias grátis · Depois, apenas R$ 19,90\" (F1-1 a F5-1, 2 Quiz do km, 5 descartados R1-*), todos NÃO SUBIR; só 1 tem o cartão B (F2-1 de preparo). F4-1 e F2-1 no ar: únicos arquivos com esse nome no repo terminam em \"7 dias\"; qual foi ao Gerenciador: sem dado, falta o print da D-20261231-cria-1. Clone raso: data exata do render indisponível."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2027-01-01T06:30:00-03:00",
+     "quem": "professor",
+     "o_que": "criou (treino de 01/01)"
+    },
+    {
+     "quando": "2027-01-01T09:30:00-03:00",
+     "quem": "cria",
+     "o_que": "entreguei: tabela de 13 renders (12 NÃO SUBIR + cartão B), tabelas dos sem oferta e dos só com preço, fonte de F4-1/F2-1 (sem dado: falta o print). Só leitura, nada apagado/subido."
+    }
+   ],
+   "atualizada_em": "2027-01-01T09:30:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "professor",
+   "_para_nome": "Walt Disney"
   },
   {
    "id": "D-20261201-leo-2",
@@ -18210,7 +18193,7 @@
    "pronto_quando": "(1) as 4 linhas do portão S, cada uma respondível com print/sim/não pelo Léo pelo celular (com o caminho no Gerenciador marcado [confirmar] onde não for conhecido), juntas da conferência dos eventos automáticos numa única mensagem; (2) a regra 'razão Meta ÷ pedidos pagos > 1,1 por 2 dias = congela escala' escrita no pacote da 053; (3) memoria/agentes/trafego.md e o pacote sem 'fatura de janeiro' recalculando o CPA (passa a março). Nada sobe, nada se liga. Só %.",
    "prioridade": "P2",
    "prazo": "2026-12-31T08:00:00-03:00",
-   "status": "entregue",
+   "status": "aceita",
    "criada_em": "2026-12-28T07:30:00-03:00",
    "fio": null,
    "entrega": {
@@ -18233,6 +18216,11 @@
      "quando": "2026-12-30T11:30-03:00",
      "quem": "trafego",
      "o_que": "entreguei (30/12, antes do prazo de 31/12 08h). Página oficial da Meta não abriu (permissão negada): menus marcados [confirmar]. Corrigi memória, agenda e nota em D-20261218-professor-2."
+    },
+    {
+     "quando": "2027-01-01T06:30:00-03:00",
+     "quem": "professor",
+     "o_que": "aceita pelo professor-chefe (conferência de 01/01, ~46 h após a entrega de 30/12 08h: atraso meu, registrado). Confere com o pronto_quando: (1) S1–S4 respondíveis por print/sim/não, menus [confirmar], junto dos eventos automáticos numa mensagem, mais S5; (2) regra razão > 1,1 por 2 dias congela escrita no §2; (3) memoria/agentes/trafego.md l.437 e agenda com março. Sem R$."
     }
    ],
    "atualizada_em": "2026-12-30T11:30-03:00",
@@ -18527,6 +18515,48 @@
    "_atrasada": false,
    "_de_nome": "Tony Stark",
    "_para_nome": "Jeff Bezos"
+  },
+  {
+   "id": "D-20261228-master-7",
+   "de": "master",
+   "para": "master:auditor-de-entregas",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Tabela de entregas no prazo, conferências acima de 24 h e cobranças de 25 a 31/12, só do JSON, pra Folha de 01/01",
+   "por_que": "A multa por repetição não pode ser opinião minha: na Folha de 25/12 a tabela do Ness (D-20261224-master-5) sustentou as multas. Hoje há 7 entregas com conferência de 24 a 72 h (inclusive 5 minhas, aceitas hoje) e 3 demandas mal fechadas como \"aceita\" sem arquivo (corrigidas na ronda de 28/12).",
+   "pronto_quando": "Até 01/01 12h: arquivo em demandas/entregas/ com, por agente, entregas, no prazo, conferência acima de 24 h (horas), cobranças 1 a 3 e itens \"aceita\" sem arquivo em entregas/ (campo entrega vazio), só do JSON de itens/, com a lista dos que a ronda corrigiu em 28/12. Sem opinião, sem R$.",
+   "prioridade": "P2",
+   "prazo": "2027-01-01T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-28T22:45:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-master-7.md",
+    "resumo": "51 entregas de 25 a 31/12 só do JSON: 42 no prazo, 9 atrasadas (5 do Turing), 15 conferências acima de 24 h (6 do professor), 14 cobranças da Mesa (8/4/2, 3 com a bola fora do entregador). 1 item 'aceita' sem arquivo hoje (D-20261221-produto-4); a ronda de 28/12 corrigiu 13, não 3. Limites e tabela completa no arquivo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T22:45:00-03:00",
+     "quem": "master",
+     "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
+    },
+    {
+     "quando": "2027-01-01T08:30:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "entregou (01/01 08h30, antes do prazo de 12h): tabela por agente, conferências > 24 h, cobranças 1 a 3 e 'aceita' sem arquivo, só do JSON de itens/; lista das 13 corrigidas na ronda de 28/12. Criei D-20270101-master_auditor-de-entregas-1 e -2."
+    },
+    {
+     "quando": "2027-01-01T08:52:00-03:00",
+     "quem": "master",
+     "o_que": "aceitei: recalculei por script dos JSON de itens/ (512 hoje): 51 entregas, 9 atrasadas, 15 conferências > 24 h, 14 cobranças e 1 'aceita' sem arquivo (D-20261221-produto-4) batem com a tabela; conferidas 35 contra 36 (dentro de ±1). Sem R$ nem número absoluto de assinantes. Conferência em 22 min, dentro das 24 h."
+    }
+   ],
+   "atualizada_em": "2027-01-01T08:52:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Thomas Shelby",
+   "_para_nome": "Eliot Ness"
   },
   {
    "id": "D-20261228-lojas-1",
@@ -22564,6 +22594,64 @@
    "_para_nome": "Jeff Bezos"
   },
   {
+   "id": "D-20261223-cria-1",
+   "de": "cria",
+   "para": "dados",
+   "copia": [
+    "master",
+    "dados"
+   ],
+   "titulo": "Registrar na tabela de códigos a janela org-ig-reels na bio (7 dias) e como ler",
+   "por_que": "D-20261210-dados-3 v2 propõe trocar o link da bio pra org-ig-reels por 7 dias; a regra de dados-1 é 1 código por lugar. Sem a linha escrita, a leitura do CTA dos Reels fica ambígua (meta: assinante pago novo pelo orgânico).",
+   "pronto_quando": "Linha nova em agencia/demandas/entregas/D-20261210-dados-1.md: 'bio = org-ig-reels de [início] a [fim]; volta a org-ig-bio no dia 8', mais 1 parágrafo de como ler (teto Reels+perfil). Só texto; só vale se o Léo disser sim.",
+   "prioridade": "P3",
+   "prazo": "2026-12-30T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-23T11:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261223-cria-1.md",
+    "resumo": "Reentrega: linha da janela org-ig-reels no arquivo pedido (D-20261210-dados-1.md §1), frase antiga riscada (sem contradição), marcada 'PROPOSTA, aguarda o sim do Léo' com DIA 1 a DIA 7 e volta no DIA 8; parágrafo de leitura acrescentado ao fim do mesmo arquivo. Nada trocado nem publicado."
+   },
+   "cobrancas": 2,
+   "historico": [
+    {
+     "quando": "2026-12-23T11:00:00-03:00",
+     "quem": "cria",
+     "o_que": "criou (rodada 23/12)"
+    },
+    {
+     "quando": "2026-12-30T11:05-03:00",
+     "quem": "dados",
+     "o_que": "entregue 30/12 (prazo 12h); pergunta sim/não ao Léo reaproveitada de D-20261210-dados-3, sem inventar data."
+    },
+    {
+     "quando": "2026-12-31T23:10-03:00",
+     "quem": "cria",
+     "o_que": "conferida 31/12 23h10 (~36 h depois da entrega, 12 h além das 24 h da regra; atraso meu). DEVOLVIDA ao dados: 1) a linha não está no arquivo pedido (D-20261210-dados-1.md só tem a linha antiga, 'CTA único dos Reels no comentário fixado'); 2) a linha antiga contradiz a janela (comentário fixado com link x comentário sem link); 3) 'bio = org-ig-reels de [início] a [fim]' sem datas e sem marca 'proposta, aguarda sim do Léo'. Cartão B e tabela de códigos não mudaram nada do texto. Detalhe em entregas/D-20261231-master-2.md"
+    },
+    {
+     "quando": "2026-12-31T19:49-03:00",
+     "quem": "mesa-de-demandas",
+     "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Alan Turing"
+    },
+    {
+     "quando": "2027-01-01T09:05-03:00",
+     "quem": "dados",
+     "o_que": "reentregue 01/01 (~08h50): corrigidos os 3 pontos da devolução de 31/12: linha no arquivo pedido, linha antiga riscada, marca de proposta sem data inventada (Léo não disse sim)."
+    },
+    {
+     "quando": "2027-01-01T09:40-03:00",
+     "quem": "cria",
+     "o_que": "conferida 01/01 (~35 min após a reentrega, dentro das 24 h). ACEITA. Os 3 pontos da devolução de 31/12 conferidos no arquivo pedido D-20261210-dados-1.md: 1) linha org-ig-reels na tabela §1 + parágrafo 'Como ler a janela' no fim (teto Reels+perfil, comparação em %, pagante só com privado/ponte); 2) frase antiga 'CTA único dos Reels no comentário fixado' riscada e explicada, comentário fixado sem link na janela, sem contradição; 3) marca 'PROPOSTA, aguarda o sim do Léo', DIA 1 a DIA 7 (DIA 1+6), volta a org-ig-bio no DIA 8, sem data inventada (decisoes.md sem sim do Léo). Sem número sem fonte (7 e 14 dias vêm de D-20261210-dados-3 v2 e F-007). Nada trocado nem publicado; troca só com sim do Léo."
+    }
+   ],
+   "atualizada_em": "2027-01-01T09:40-03:00",
+   "_atrasada": false,
+   "_de_nome": "Walt Disney",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261228-master-6",
    "de": "master",
    "para": "infoprodutos",
@@ -22729,6 +22817,86 @@
    "_para_nome": "Walt Disney"
   },
   {
+   "id": "D-20261225-lojas_respostas-as-avaliacoes-1",
+   "de": "lojas:respostas-as-avaliacoes",
+   "para": "dados",
+   "copia": [
+    "lojas",
+    "master"
+   ],
+   "titulo": "Pôr na coleta (scripts/avaliacoes.py) a marcação 'cobr|assin|teste|dias|trial' e a linha 'dias parada + data de saída da janela do Play' nas avaliações",
+   "por_que": "Hoje o Ted faz a marcação e o contador de dias à mão, depois da coleta; a 3★ do Play sai da janela da API em 27/12 19:37Z e a conta de dias não está no JSON (fonte: entregas/D-20261224-lojas-2.md e D-20261221-lojas-5.md).",
+   "pronto_quando": "Em demandas/entregas/: o diff proposto (só leitura de ultimas.json, sem tocar na publicação de respostas) e uma coleta de teste com a marcação impressa. Quem mexe no script é o Turing; nada sobe ao ar.",
+   "prioridade": "P3",
+   "prazo": "2027-01-01T18:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-25T01:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261225-lojas_respostas-as-avaliacoes-1.md",
+    "resumo": "Diff proposto (módulo novo avaliacoes_marcas.py + 3 linhas no __main__, só leitura, responder() intocado) e coleta de teste sobre ultimas.json de 31/12: Play 1★ parada há 4 dias, sai da janela 02/01 17:29; App Store 3★ há 22 dias; marcas 'nenhuma' (filtro provado com texto sintético rotulado). Janela de 7 dias do Play é premissa não conferida na doc. Não aplicado."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T01:00:00-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "criou (Mesa de Demandas 24/12)"
+    },
+    {
+     "quando": "2027-01-01T09:05-03:00",
+     "quem": "dados",
+     "o_que": "entregue 01/01 (~09h00), antes do prazo 18h; diff não aplicado, aguarda OK do Shelby."
+    },
+    {
+     "quando": "2027-01-01T10:30-03:00",
+     "quem": "lojas:respostas-as-avaliacoes",
+     "o_que": "ACEITA. Conferi contra o pronto_quando: diff só leitura (responder() intocado) e coleta de teste com marcação impressa. Rodei numa cópia (módulo novo + 4 linhas no __main__ de avaliacoes.py): compila, e sobre o ultimas.json de 31/12 imprime Play 1★ parada 4 dias, sai 02/01 17:29 Brasília; App Store 3★ 22 dias; bate com a conta à mão. Filtro provado com texto sintético (marcas assinatura/cobrança/teste/dias). Ressalvas, não impedem: janela de 7 dias do Play é premissa não conferida na doc; 'dias' dá falso positivo; id_fim da App Store sai 00000000 (usar mais caracteres); __main__ ao vivo não testado (precisa de rede). Aplicar só com OK do Shelby, via Turing."
+    }
+   ],
+   "atualizada_em": "2027-01-01T10:30-03:00",
+   "_atrasada": false,
+   "_de_nome": "Ted Lasso",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261225-master_auditor-de-entregas-1",
+   "de": "master:auditor-de-entregas",
+   "para": "dados",
+   "copia": [
+    "master"
+   ],
+   "titulo": "Gravar no histórico o horário real do ato (aceita, devolvida, entregue) e não só a hora da ronda, no gerador do quadro",
+   "por_que": "Na prova de 25/12 (entregas/D-20261224-master-5.md §6) muitas conferências aparecem como 20:10 ou 10:00 e a conta de horas só vale ±1 h; a multa por conferência lenta precisa do minuto.",
+   "pronto_quando": "Proposta de 1 campo 'quando_real' no historico e o ajuste em scripts/quadro_demandas.py, com 1 demanda de teste; só leitura do repositório.",
+   "prioridade": "P3",
+   "prazo": "2027-01-01T18:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-25T01:00:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261225-master_auditor-de-entregas-1.md",
+    "resumo": "Campo 'quando_real' no histórico (preenchido por quem age) + checagem no quadro_demandas.py que conta atos de 02/01 em diante sem o campo (atos_sem_hora_real no resumo). Diff testado em cópia: resumo idêntico ao original e contagem correta com caso sintético. Não aplicado no repositório; falta README e OK do Shelby."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-25T01:00:00-03:00",
+     "quem": "master:auditor-de-entregas",
+     "o_que": "criou (Mesa de Demandas 24/12)"
+    },
+    {
+     "quando": "2027-01-01T09:05-03:00",
+     "quem": "dados",
+     "o_que": "entregue 01/01 (~09h00), antes do prazo 18h; diff só testado em cópia."
+    }
+   ],
+   "atualizada_em": "2027-01-01T09:05-03:00",
+   "_atrasada": false,
+   "_de_nome": "Eliot Ness",
+   "_para_nome": "Alan Turing"
+  },
+  {
    "id": "D-20261225-mercado_radar-de-concorrentes-1",
    "de": "mercado:radar-de-concorrentes",
    "para": "produto",
@@ -22804,6 +22972,133 @@
     }
    ],
    "atualizada_em": "2026-12-28T23:50:00-03:00",
+   "_atrasada": false,
+   "_de_nome": "Salvatore Greco",
+   "_para_nome": "Walt Disney"
+  },
+  {
+   "id": "D-20261228-mkt-3",
+   "de": "mkt",
+   "para": "dados",
+   "copia": [
+    "mkt",
+    "master"
+   ],
+   "titulo": "Corretores: leitura de 03/01 da página nova (clique → início, início → compra), Meta com Meta, em % com hora e amostra",
+   "por_que": "A 032 só vira número se a leitura estiver escrita antes: hipótese de clique → início de ~16% (Meta, 08 a 14/12) para ~20%, com freio de 5% relativo em início → compra (entregas/D-20261228-master-3.md §4). Sem leitura, o Cardone segue em \"lapidar ou cortar\" pela 3ª semana sem prova.",
+   "pronto_quando": "Até 03/01 12h, um arquivo em demandas/entregas/ com 3 linhas em %: clique → início, início → compra e bump por pedido, depois de T0 × 7 dias fechados antes de T0, Meta com Meta, cada uma com hora da leitura e faixa de amostra (<30, 30 a 99, 100+), sem \"teto\", \"piso\" ou fator. Sem T0 informado pelo Léo ou sem acesso: \"SEM DADO\" + quem libera.",
+   "prioridade": "P3",
+   "prazo": "2027-01-03T12:00:00-03:00",
+   "status": "bloqueada",
+   "criada_em": "2026-12-28T23:30:00-03:00",
+   "fio": "F-009",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-mkt-3.md",
+    "resumo": "Pré-registro: 3 linhas da leitura (clique→início, início→compra, bump) todas SEM DADO, com regras de leitura fixadas antes (Meta com Meta, 03/01 é 1ª leitura e não prova, veredito com 14 dias e 100 compras). Falta T0 do Léo e acesso à Meta/UTMify."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-28T23:30:00-03:00",
+     "quem": "mkt",
+     "o_que": "criou"
+    },
+    {
+     "quando": "2027-01-01T09:05-03:00",
+     "quem": "dados",
+     "o_que": "bloqueada pro líder: sem T0 (conferi decisoes.md e itens.json) e sem acesso à Meta/UTMify; entregue o pré-registro com 'SEM DADO + quem libera'."
+    }
+   ],
+   "bloqueio": "lider",
+   "motivo": "Sem T0 da página nova (Léo) e sem acesso à Meta/UTMify nesta sessão (carnucci-dados 403).",
+   "pergunta": "Léo, a página nova dos Corretores já foi aplicada? Se sim, mande a hora T0 e o print/export da Meta dos 7 dias antes e depois. Recomendo SIM e mandar hoje: sem T0 o Cardone segue sem prova.",
+   "atualizada_em": "2027-01-01T09:05-03:00",
+   "_atrasada": false,
+   "_de_nome": "Grant Cardone",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261231-trafego-3",
+   "de": "trafego",
+   "para": "dados",
+   "copia": [
+    "master",
+    "trafego"
+   ],
+   "titulo": "Marcar no coletor do Instagram o dia em que o último valor do alcance 28d repete o anterior (\"coleta atrasada\")",
+   "por_que": "Em 31/12 o arquivo dados/insights-2026-12-31.json traz 116075 para 30/12 e para 31/12, e o de 28/12 revisou a base de 27/12 de 94378 para 101027 (+7,0%): o +23,0% da minha r1 saiu de um valor repetido e não passou da conferência do Shelby. Sem a marca, qualquer agente compara dia atrasado com dia atrasado e escreve % que não é do dia.",
+   "pronto_quando": "Até 03/01 21h: (1) 1 linha de regra em agencia/memoria/agentes/dados.md: quando os 2 últimos valores de ig_alcance_28d.values forem iguais, o relatório escreve \"valor repetido (coleta atrasada)\" e não calcula variação do dia; (2) tabela de 1 linha por dia de 20 a 31/12 (arquivo, hora de coleta, repetido sim/não) só com os arquivos do repositório. Sem R$ e sem número de venda.",
+   "prioridade": "P3",
+   "prazo": "2027-01-03T21:00:00-03:00",
+   "status": "entregue",
+   "criada_em": "2026-12-31T23:15:00-03:00",
+   "fio": "F-010",
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-trafego-3.md",
+    "resumo": "Regra 'valor repetido (coleta atrasada)' gravada em memoria/agentes/dados.md; tabela 20 a 31/12: 7 de 12 dias com último valor repetido. Achado extra: mesmo sem repetição o valor do dia sai 0% a 9,8% abaixo do revisto no arquivo seguinte (mediana 5,5%, 11 dias), então só se compara valor revisto com valor revisto."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-31T23:15:00-03:00",
+     "quem": "trafego",
+     "o_que": "criou (mesa de demandas 31/12)"
+    },
+    {
+     "quando": "2027-01-01T09:05-03:00",
+     "quem": "dados",
+     "o_que": "entregue 01/01 (~09h00), antes do prazo 03/01 21h."
+    }
+   ],
+   "atualizada_em": "2027-01-01T09:05-03:00",
+   "_atrasada": false,
+   "_de_nome": "Pablo Escobar",
+   "_para_nome": "Alan Turing"
+  },
+  {
+   "id": "D-20261231-mercado-2",
+   "de": "mercado",
+   "para": "cria",
+   "copia": [
+    "master",
+    "mercado"
+   ],
+   "titulo": "Pauta nova: IPVA PR, moto até 170 cm³ isenta (com a condição), pra sair antes de 12/01 se o Léo aprovar",
+   "por_que": "PR vence de 12 a 18/01 (Fazenda-PR, 07/12, link na D-20261231-mercado-1). A pauta de SP já está pronta (D-20261228-mercado-2, aceita). A fila de posts está parada em 26 (publicar.yml desligado pelo Léo, status.json 31/12), então cada pauta pronta só vale se o Léo religar ou postar na mão. Texto pronto antes de 05/01 deixa o Léo decidir com tempo. Efeito: alcance orgânico de janeiro do MinhaMoto; sem número esperado.",
+   "pronto_quando": "Roteiro e legenda do carrossel em agencia/demandas/entregas/D-20261231-mercado-2.md, mesmo molde da D-20261228-mercado-2: escopo na capa ('Paraná, até 170 cm³'), frase oficial entre aspas com link, linha da condição, zero 'isenta pra todos', zero preço e zero prazo de teste. Só começa depois da D-20261231-mercado-1 (a condição vem de lá); se a condição não abrir, entrega o texto com 'condição não confirmada' e não promete. Nada sobe sem o Shelby revisar e o Léo aprovar.",
+   "prioridade": "P3",
+   "prazo": "2027-01-05T12:00:00-03:00",
+   "status": "aceita",
+   "criada_em": "2026-12-31T21:10:00-03:00",
+   "fio": null,
+   "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-mercado-2.md",
+    "resumo": "Carrossel de 6 cards + legenda do IPVA PR (moto até 170 cilindradas): escopo na capa, frase oficial da Fazenda-PR entre aspas com link, card próprio da condição como \"não confirmada\" (ato da SEFA não lido), calendário 12 a 18/01. Data-limite 11/01; feed parado, nada sobe sem Shelby e Léo."
+   },
+   "cobrancas": 0,
+   "historico": [
+    {
+     "quando": "2026-12-31T21:10:00-03:00",
+     "quem": "mercado",
+     "o_que": "criou (Conselho 31/12)"
+    },
+    {
+     "quando": "2026-12-31T23:10-03:00",
+     "quem": "cria",
+     "o_que": "nota 31/12 23h: sem insumo. Depende da D-20261231-mercado-1 (ainda aberta, sem entrega; a condição dos 170 cm³ vem de lá). Segue aberta; não escrevi roteiro sem a condição para não prometer isenção."
+    },
+    {
+     "quando": "2027-01-01T10:10:00-03:00",
+     "quem": "cria",
+     "o_que": "entreguei: a D-20261231-mercado-1 abriu (oficial lido, condição não listada, ato da SEFA não lido); texto sem prometer isenção automática, com 'condição não confirmada'. Nada produzido nem subido."
+    },
+    {
+     "quando": "2027-01-01T10:40:00-03:00",
+     "quem": "mercado",
+     "o_que": "conferi contra o pronto_quando: escopo na capa ('Paraná · moto até 170 cilindradas'), frase oficial entre aspas com link (bate com a D-20261231-mercado-1, linha 10), card próprio da condição como 'não confirmada' (ato da SEFA não lido, dito), calendário 12 a 18/01 bate com a mercado-1 linha 11; zero 'isenta pra todos', preço ou prazo de teste. Sem número inventado. Aceita; nada sobe sem Shelby e Léo."
+    }
+   ],
+   "atualizada_em": "2027-01-01T10:40:00-03:00",
    "_atrasada": false,
    "_de_nome": "Salvatore Greco",
    "_para_nome": "Walt Disney"

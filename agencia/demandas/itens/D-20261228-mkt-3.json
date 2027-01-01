@@ -1,26 +1,38 @@
 {
-  "id": "D-20261228-mkt-3",
-  "de": "mkt",
-  "para": "dados",
-  "copia": [
-    "mkt",
-    "master"
-  ],
-  "titulo": "Corretores: leitura de 03/01 da página nova (clique → início, início → compra), Meta com Meta, em % com hora e amostra",
-  "por_que": "A 032 só vira número se a leitura estiver escrita antes: hipótese de clique → início de ~16% (Meta, 08 a 14/12) para ~20%, com freio de 5% relativo em início → compra (entregas/D-20261228-master-3.md §4). Sem leitura, o Cardone segue em \"lapidar ou cortar\" pela 3ª semana sem prova.",
-  "pronto_quando": "Até 03/01 12h, um arquivo em demandas/entregas/ com 3 linhas em %: clique → início, início → compra e bump por pedido, depois de T0 × 7 dias fechados antes de T0, Meta com Meta, cada uma com hora da leitura e faixa de amostra (<30, 30 a 99, 100+), sem \"teto\", \"piso\" ou fator. Sem T0 informado pelo Léo ou sem acesso: \"SEM DADO\" + quem libera.",
-  "prioridade": "P3",
-  "prazo": "2027-01-03T12:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-28T23:30:00-03:00",
-  "fio": "F-009",
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-28T23:30:00-03:00",
-      "quem": "mkt",
-      "o_que": "criou"
-    }
-  ]
+ "id": "D-20261228-mkt-3",
+ "de": "mkt",
+ "para": "dados",
+ "copia": [
+  "mkt",
+  "master"
+ ],
+ "titulo": "Corretores: leitura de 03/01 da página nova (clique → início, início → compra), Meta com Meta, em % com hora e amostra",
+ "por_que": "A 032 só vira número se a leitura estiver escrita antes: hipótese de clique → início de ~16% (Meta, 08 a 14/12) para ~20%, com freio de 5% relativo em início → compra (entregas/D-20261228-master-3.md §4). Sem leitura, o Cardone segue em \"lapidar ou cortar\" pela 3ª semana sem prova.",
+ "pronto_quando": "Até 03/01 12h, um arquivo em demandas/entregas/ com 3 linhas em %: clique → início, início → compra e bump por pedido, depois de T0 × 7 dias fechados antes de T0, Meta com Meta, cada uma com hora da leitura e faixa de amostra (<30, 30 a 99, 100+), sem \"teto\", \"piso\" ou fator. Sem T0 informado pelo Léo ou sem acesso: \"SEM DADO\" + quem libera.",
+ "prioridade": "P3",
+ "prazo": "2027-01-03T12:00:00-03:00",
+ "status": "bloqueada",
+ "criada_em": "2026-12-28T23:30:00-03:00",
+ "fio": "F-009",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261228-mkt-3.md",
+  "resumo": "Pré-registro: 3 linhas da leitura (clique→início, início→compra, bump) todas SEM DADO, com regras de leitura fixadas antes (Meta com Meta, 03/01 é 1ª leitura e não prova, veredito com 14 dias e 100 compras). Falta T0 do Léo e acesso à Meta/UTMify."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-28T23:30:00-03:00",
+   "quem": "mkt",
+   "o_que": "criou"
+  },
+  {
+   "quando": "2027-01-01T09:05-03:00",
+   "quem": "dados",
+   "o_que": "bloqueada pro líder: sem T0 (conferi decisoes.md e itens.json) e sem acesso à Meta/UTMify; entregue o pré-registro com 'SEM DADO + quem libera'."
+  }
+ ],
+ "bloqueio": "lider",
+ "motivo": "Sem T0 da página nova (Léo) e sem acesso à Meta/UTMify nesta sessão (carnucci-dados 403).",
+ "pergunta": "Léo, a página nova dos Corretores já foi aplicada? Se sim, mande a hora T0 e o print/export da Meta dos 7 dias antes e depois. Recomendo SIM e mandar hoje: sem T0 o Cardone segue sem prova.",
+ "atualizada_em": "2027-01-01T09:05-03:00"
 }

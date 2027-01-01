@@ -292,3 +292,11 @@ Setor: Marketing · Cargo: Diretor · Playbook: agencia/diretoria/12-infoproduto
 
 ## Minha ambição (atualizada em 31/12/2026)
 - Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: checkout provado depois da virada e a 053 só com portão cumprido, sem queda na Kavoo.
+
+## 2027-01-01 · Conferência D-20261231-mkt-1
+- fiz: conferi a entrega da Moneypenny contra o pronto_quando e contra o Gmail (só leitura): último e-mail da Kavoo 31/12 17:55Z, "Plano vencido - carência - Kavoo-Base", igual ao arquivo. ACEITEI. Sem R$, sem dado de cliente.
+- aprendi: Kavoo-Base não renovou até o último e-mail; horário UTC sugere vencimento 14:41 BRT (inferência, confirmar no painel). Próxima cobrança: SEM DADO, Léo libera no painel. Não subir 053 nem compra de teste até o Léo confirmar.
+- pendente: Léo abrir o painel da Kavoo; 053 e compra de teste travadas até lá.
+
+## Minha ambição (atualizada em 01/01/2027)
+- Próximo degrau: Diretor do Mês. Conquista: Primeira venda atribuída. Item: Rolex Submariner. Esta semana: checkout provado antes de verba; só vale o que tem prova.

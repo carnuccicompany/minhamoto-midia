@@ -13,3 +13,7 @@
 ## 23/12 · pendências
 - 27/12: avisar o Léo da Kavoo (~03/01/2027, inferida) e do Workspace (30/12).
 - Conferir se a UTMify de ~23/12 gerou recibo (busca no Gmail em 24/12).
+
+## 01/01/2027 · pendências
+- Rebuscar no Gmail (from:kavoo.com.br) em 02/01 por renovação/suspensão da Kavoo-Base; avisar o Léo se a Base segue vencida (03/01 é o limite inferido da carência de 2 dias pelo e-mail de 28/12).
+- Confirmar com o Léo o fuso dos horários da Kavoo (UTC?) e corrigir CEREBRO/PENDENCIAS se for 14h41.

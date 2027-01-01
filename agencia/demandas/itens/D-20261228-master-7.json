@@ -10,16 +10,30 @@
   "pronto_quando": "Até 01/01 12h: arquivo em demandas/entregas/ com, por agente, entregas, no prazo, conferência acima de 24 h (horas), cobranças 1 a 3 e itens \"aceita\" sem arquivo em entregas/ (campo entrega vazio), só do JSON de itens/, com a lista dos que a ronda corrigiu em 28/12. Sem opinião, sem R$.",
   "prioridade": "P2",
   "prazo": "2027-01-01T12:00:00-03:00",
-  "status": "aberta",
+  "status": "aceita",
   "criada_em": "2026-12-28T22:45:00-03:00",
   "fio": null,
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-master-7.md",
+    "resumo": "51 entregas de 25 a 31/12 só do JSON: 42 no prazo, 9 atrasadas (5 do Turing), 15 conferências acima de 24 h (6 do professor), 14 cobranças da Mesa (8/4/2, 3 com a bola fora do entregador). 1 item 'aceita' sem arquivo hoje (D-20261221-produto-4); a ronda de 28/12 corrigiu 13, não 3. Limites e tabela completa no arquivo."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-28T22:45:00-03:00",
       "quem": "master",
       "o_que": "criou (ronda do Shelby, fechamento do Conselho de 28/12)"
+    },
+    {
+      "quando": "2027-01-01T08:30:00-03:00",
+      "quem": "master:auditor-de-entregas",
+      "o_que": "entregou (01/01 08h30, antes do prazo de 12h): tabela por agente, conferências > 24 h, cobranças 1 a 3 e 'aceita' sem arquivo, só do JSON de itens/; lista das 13 corrigidas na ronda de 28/12. Criei D-20270101-master_auditor-de-entregas-1 e -2."
+    },
+    {
+      "quando": "2027-01-01T08:52:00-03:00",
+      "quem": "master",
+      "o_que": "aceitei: recalculei por script dos JSON de itens/ (512 hoje): 51 entregas, 9 atrasadas, 15 conferências > 24 h, 14 cobranças e 1 'aceita' sem arquivo (D-20261221-produto-4) batem com a tabela; conferidas 35 contra 36 (dentro de ±1). Sem R$ nem número absoluto de assinantes. Conferência em 22 min, dentro das 24 h."
     }
-  ]
+  ],
+  "atualizada_em": "2027-01-01T08:52:00-03:00"
 }

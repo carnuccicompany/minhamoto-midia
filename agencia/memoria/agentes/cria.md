@@ -405,3 +405,16 @@ Setor: Criativos · Cargo: Diretor · Playbook: agencia/diretoria/04-criativos.m
 - recebi: `D-20261231-master-2`: a `D-20261223-cria-1` (entregue pelo Turing em 30/12 11h05) ficou ~35 h sem conferência; meta 24 h. Conferir até 01/01 12h e escrever a hora.
 - a `D-20261228-cria-1` (cartão B sem nova pergunta) foi cancelada: peça nova sobe uma por vez, com o OK do Léo na peça. O OK do F2-1 com cartão B vai na decisão D1 de 31/12; nada de render dos outros 4 antes.
 - lembrete: F4-1 e F2-1 estão no ar desde 28/12 com o cartão que ainda desenha "7 dias grátis" (DESIGN l.69).
+
+## 2027-01-01 · Rodada de demandas
+- fiz: entreguei D-20270101-professor-2 (P1): OCR dos últimos 5 s de 53 vídeos; 12 terminam em "7 dias grátis · Depois, apenas R$ 19,90" (F1-1 a F5-1, Quiz do km G1 e G2, 5 descartados R1-*), todos NÃO SUBIR; só o F2-1 de preparo tem o cartão B; F4-1 e F2-1 no ar: os únicos arquivos com esse nome no repo terminam em "7 dias", qual foi ao Gerenciador = sem dado (falta o print da D-20261231-cria-1). Entreguei também D-20261231-mercado-2 (IPVA PR, 6 cards + legenda, "condição não confirmada", data-limite 11/01). Não criei demanda nova.
+- aprendi: (1) o clone da nuvem é raso (51 commits): `git log` dá o mesmo primeiro commit pra todo vídeo (f2567e3, 28/12), então "data do render" só sai de FAMILIAS.md ou do clone inteiro; (2) mm.py já está sem o "7 dias" (l.392-397), mas `PROMPT-CHAT-CRIATIVOS-MINHAMOTO.md` l.94 e `BRIEFING.md` l.26 ainda abrem com "7 dias grátis liberado", com o aviso de oferta só no fim da linha: um chat novo pode recriar o cartão velho; (3) "Marque o amigo que ia zerar" está desenhado na tela de 11 dos 16 Quiz (estilo_5.py:88), pendente desde 18/12; (4) vídeos VENDA-MM-R1, VP02/VP03 e direcao-v2 A/B terminam em "por R$19,90" (sem prazo): não são "7 dias", mas o risco da folha por loja (LICOES 22/12) vale; (5) OCR com tesseract + ffmpeg funciona na nuvem e resolve em ~2,5 min 53 vídeos com 8 processos em paralelo.
+- pendente: print do Gerenciador (Léo, D-20261231-cria-1); OK do Léo no cartão B do F2-1; conferir a D-20261223-cria-1 (prazo do Shelby: 01/01 12h); Shelby revisa a frase da Fazenda-PR e o Léo decide a data da pauta PR (até 11/01).
+- sugestão pro main: (a) pôr no início de PROMPT-CHAT-CRIATIVOS l.94 e BRIEFING l.26 "cartão atual = B, sem prazo e sem preço"; (b) guardar que o clone da nuvem é raso (fonte: `git rev-parse --is-shallow-repository`, 01/01).
+
+## Minha ambição (01/01/2027)
+- Próximo degrau: Diretor da Semana; prova = as 2 entregas desta rodada aceitas sem devolução e a conferência da D-20261223-cria-1 feita dentro de 24 h. Conquista: Criativo campeão (depende do K<n>); item: Dom Pérignon.
+
+## 2027-01-01 · Conferência da D-20261223-cria-1
+- fiz: conferi a reentrega do Turing no arquivo pedido (D-20261210-dados-1.md §1 + parágrafo de leitura): os 3 pontos corrigidos, sem número sem fonte. ACEITA às 09h40, ~35 min após a reentrega (meta 24 h cumprida). Janela segue como proposta; depende do sim do Léo e do `<template>` do OneLink.
+- aprendi: conferir o arquivo pedido no `pronto_quando`, não o arquivo de entrega; a devolução precisa listar ponto a ponto pra conferir igual.

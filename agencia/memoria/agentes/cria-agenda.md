@@ -180,3 +180,9 @@
 - Cobrar: D-20261228-cria-2 e D-20261214-cria-1 (Turing); pedir ao Shelby cancelar D-20261228-cria-1 (condição não ocorreu: portão sem veredito).
 - Aguardando: Léo (064 + print, peça F2-1 com B, IPVA SP 04/01), aceite do Cardone na mkt-2.
 - Próximo: pacote de texto dos 5 estilos (só texto) e pauta PR; não renderizar os outros 4 sem o OK na F2-1.
+
+## Atualização 01/01/2027 (rodada de demandas)
+- Entregues (aguardam aceite): D-20270101-professor-2 (lista NÃO SUBIR: 12 vídeos com "7 dias grátis"; fonte de F4-1/F2-1 sem dado, falta o print) e D-20261231-mercado-2 (IPVA PR, condição não confirmada, data-limite 11/01).
+- Aposta: "OK vira 1 clique" segue: o Léo só precisa (1) do print, (2) do OK do cartão B no F2-1, (3) da data da pauta PR. Nada sobe sem ele.
+- A corrigir de minha parte (sem ação do Léo): pôr aviso "cartão atual = B" no começo do PROMPT-CHAT-CRIATIVOS l.94 e do BRIEFING l.26; re-render do Quiz sem "Marque o amigo" só depois do OK do Quiz 1.
+- Cobrar: D-20261231-cria-1 (print, Léo); conferência da D-20261223-cria-1 até 01/01 12h.

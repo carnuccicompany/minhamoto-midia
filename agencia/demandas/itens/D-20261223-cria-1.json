@@ -11,12 +11,12 @@
  "pronto_quando": "Linha nova em agencia/demandas/entregas/D-20261210-dados-1.md: 'bio = org-ig-reels de [início] a [fim]; volta a org-ig-bio no dia 8', mais 1 parágrafo de como ler (teto Reels+perfil). Só texto; só vale se o Léo disser sim.",
  "prioridade": "P3",
  "prazo": "2026-12-30T12:00:00-03:00",
- "status": "devolvida",
+ "status": "aceita",
  "criada_em": "2026-12-23T11:00:00-03:00",
  "fio": null,
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261223-cria-1.md",
-  "resumo": "Linha da janela (bio = org-ig-reels do dia 1 ao dia 7, volta a org-ig-bio no dia 8; comentário fixado sem link) e 1 parágrafo de leitura (teto Reels+perfil). Só texto; só vale com o sim do Léo."
+  "resumo": "Reentrega: linha da janela org-ig-reels no arquivo pedido (D-20261210-dados-1.md §1), frase antiga riscada (sem contradição), marcada 'PROPOSTA, aguarda o sim do Léo' com DIA 1 a DIA 7 e volta no DIA 8; parágrafo de leitura acrescentado ao fim do mesmo arquivo. Nada trocado nem publicado."
  },
  "cobrancas": 2,
  "historico": [
@@ -39,7 +39,17 @@
    "quando": "2026-12-31T19:49-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 2: prazo vencido há 31 h; cobrado Alan Turing"
+  },
+  {
+   "quando": "2027-01-01T09:05-03:00",
+   "quem": "dados",
+   "o_que": "reentregue 01/01 (~08h50): corrigidos os 3 pontos da devolução de 31/12: linha no arquivo pedido, linha antiga riscada, marca de proposta sem data inventada (Léo não disse sim)."
+  },
+  {
+   "quando": "2027-01-01T09:40-03:00",
+   "quem": "cria",
+   "o_que": "conferida 01/01 (~35 min após a reentrega, dentro das 24 h). ACEITA. Os 3 pontos da devolução de 31/12 conferidos no arquivo pedido D-20261210-dados-1.md: 1) linha org-ig-reels na tabela §1 + parágrafo 'Como ler a janela' no fim (teto Reels+perfil, comparação em %, pagante só com privado/ponte); 2) frase antiga 'CTA único dos Reels no comentário fixado' riscada e explicada, comentário fixado sem link na janela, sem contradição; 3) marca 'PROPOSTA, aguarda o sim do Léo', DIA 1 a DIA 7 (DIA 1+6), volta a org-ig-bio no DIA 8, sem data inventada (decisoes.md sem sim do Léo). Sem número sem fonte (7 e 14 dias vêm de D-20261210-dados-3 v2 e F-007). Nada trocado nem publicado; troca só com sim do Léo."
   }
  ],
- "atualizada_em": "2026-12-31T19:49-03:00"
+ "atualizada_em": "2027-01-01T09:40-03:00"
 }

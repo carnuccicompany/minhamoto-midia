@@ -11,10 +11,13 @@
  "pronto_quando": "Roteiro e legenda do carrossel em agencia/demandas/entregas/D-20261231-mercado-2.md, mesmo molde da D-20261228-mercado-2: escopo na capa ('Paraná, até 170 cm³'), frase oficial entre aspas com link, linha da condição, zero 'isenta pra todos', zero preço e zero prazo de teste. Só começa depois da D-20261231-mercado-1 (a condição vem de lá); se a condição não abrir, entrega o texto com 'condição não confirmada' e não promete. Nada sobe sem o Shelby revisar e o Léo aprovar.",
  "prioridade": "P3",
  "prazo": "2027-01-05T12:00:00-03:00",
- "status": "aberta",
+ "status": "aceita",
  "criada_em": "2026-12-31T21:10:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261231-mercado-2.md",
+  "resumo": "Carrossel de 6 cards + legenda do IPVA PR (moto até 170 cilindradas): escopo na capa, frase oficial da Fazenda-PR entre aspas com link, card próprio da condição como \"não confirmada\" (ato da SEFA não lido), calendário 12 a 18/01. Data-limite 11/01; feed parado, nada sobe sem Shelby e Léo."
+ },
  "cobrancas": 0,
  "historico": [
   {
@@ -26,7 +29,17 @@
    "quando": "2026-12-31T23:10-03:00",
    "quem": "cria",
    "o_que": "nota 31/12 23h: sem insumo. Depende da D-20261231-mercado-1 (ainda aberta, sem entrega; a condição dos 170 cm³ vem de lá). Segue aberta; não escrevi roteiro sem a condição para não prometer isenção."
+  },
+  {
+   "quando": "2027-01-01T10:10:00-03:00",
+   "quem": "cria",
+   "o_que": "entreguei: a D-20261231-mercado-1 abriu (oficial lido, condição não listada, ato da SEFA não lido); texto sem prometer isenção automática, com 'condição não confirmada'. Nada produzido nem subido."
+  },
+  {
+   "quando": "2027-01-01T10:40:00-03:00",
+   "quem": "mercado",
+   "o_que": "conferi contra o pronto_quando: escopo na capa ('Paraná · moto até 170 cilindradas'), frase oficial entre aspas com link (bate com a D-20261231-mercado-1, linha 10), card próprio da condição como 'não confirmada' (ato da SEFA não lido, dito), calendário 12 a 18/01 bate com a mercado-1 linha 11; zero 'isenta pra todos', preço ou prazo de teste. Sem número inventado. Aceita; nada sobe sem Shelby e Léo."
   }
  ],
- "atualizada_em": "2026-12-31T23:10-03:00"
+ "atualizada_em": "2027-01-01T10:40:00-03:00"
 }

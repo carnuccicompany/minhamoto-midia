@@ -227,3 +227,9 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 ## Atualização 31/12/2026 23h (mesa de demandas)
 - Entregues: master-1 (alcance corrigido), mercado-3 (nome e UTM IPVA), mkt-2 (S5 no Portão S), D-20261207-trafego-2 (SEM DADO). Bloqueada no Léo: cria-1 (print do Gerenciador; sim/não pronto).
 - Criadas: D-20261231-trafego-3 e -4 (Turing). Achado: o último quadro dos vídeos aprovados de F2-1 e F4-1 diz "7 dias grátis"; confirmar no print antes de propor pausa.
+
+## 2027-01-01 · Demanda do Professor
+- Meta pessoal: print do Histórico das 2 contas e da prévia F2-1/F4-1 em mãos até 02/01 12h; toda linha nova da dados-3 com a coluna de conferência.
+- Entregue (aguarda aceite): D-20270101-professor-1. Nenhuma demanda nova criada. Em andamento: D-20261231-dados-3 (03/01 20h).
+- Aposta: com o print, F4-1/F2-1 ganham autor e hora e a coorte de 3 dias por estilo (03/01) sai com janela certa (hipótese minha, depende do Léo conseguir abrir o histórico no celular).
+- Me devem: Léo (print, 053, 064, UTMify); Shelby (levar o pedido de print no recado de 01/01).

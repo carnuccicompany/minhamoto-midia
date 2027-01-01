@@ -11,17 +11,30 @@
  "pronto_quando": "Em demandas/entregas/: o diff proposto (só leitura de ultimas.json, sem tocar na publicação de respostas) e uma coleta de teste com a marcação impressa. Quem mexe no script é o Turing; nada sobe ao ar.",
  "prioridade": "P3",
  "prazo": "2027-01-01T18:00:00-03:00",
- "status": "aberta",
+ "status": "aceita",
  "criada_em": "2026-12-25T01:00:00-03:00",
  "fio": null,
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261225-lojas_respostas-as-avaliacoes-1.md",
+  "resumo": "Diff proposto (módulo novo avaliacoes_marcas.py + 3 linhas no __main__, só leitura, responder() intocado) e coleta de teste sobre ultimas.json de 31/12: Play 1★ parada há 4 dias, sai da janela 02/01 17:29; App Store 3★ há 22 dias; marcas 'nenhuma' (filtro provado com texto sintético rotulado). Janela de 7 dias do Play é premissa não conferida na doc. Não aplicado."
+ },
  "cobrancas": 0,
  "historico": [
   {
    "quando": "2026-12-25T01:00:00-03:00",
    "quem": "lojas:respostas-as-avaliacoes",
    "o_que": "criou (Mesa de Demandas 24/12)"
+  },
+  {
+   "quando": "2027-01-01T09:05-03:00",
+   "quem": "dados",
+   "o_que": "entregue 01/01 (~09h00), antes do prazo 18h; diff não aplicado, aguarda OK do Shelby."
+  },
+  {
+   "quando": "2027-01-01T10:30-03:00",
+   "quem": "lojas:respostas-as-avaliacoes",
+   "o_que": "ACEITA. Conferi contra o pronto_quando: diff só leitura (responder() intocado) e coleta de teste com marcação impressa. Rodei numa cópia (módulo novo + 4 linhas no __main__ de avaliacoes.py): compila, e sobre o ultimas.json de 31/12 imprime Play 1★ parada 4 dias, sai 02/01 17:29 Brasília; App Store 3★ 22 dias; bate com a conta à mão. Filtro provado com texto sintético (marcas assinatura/cobrança/teste/dias). Ressalvas, não impedem: janela de 7 dias do Play é premissa não conferida na doc; 'dias' dá falso positivo; id_fim da App Store sai 00000000 (usar mais caracteres); __main__ ao vivo não testado (precisa de rede). Aplicar só com OK do Shelby, via Turing."
   }
  ],
- "atualizada_em": "2026-12-25T01:00:00-03:00"
+ "atualizada_em": "2027-01-01T10:30-03:00"
 }

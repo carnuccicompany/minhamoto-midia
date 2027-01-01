@@ -458,3 +458,14 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - aprendi: o arquivo de vídeo aprovado de F2-1 e F4-1 (`estudio/pecas/ESTILOS-MM-Leo/`) tem no último quadro o cartão "7 dias grátis" (extraí o quadro com ffmpeg); se subiram como estão, o ar diz "7 dias grátis" (064). É prova do arquivo, não do Gerenciador; só o print do Léo fecha.
 - regra nova: variação de alcance 28d = 2 arquivos com data e hora, janela de 7 dias, valor repetido não conta, só pista de gasto. Antes de aceitar a correção de outro agente, refaço a conta no arquivo: a do Shelby usou o valor errado do arquivo.
 - erro a evitar: aceitar "a base não está em arquivo" sem abrir o arquivo (escrevi isso na memória à noite sem conferir).
+
+## 2027-01-01 · Demanda do Professor (D-20270101-professor-1)
+- fiz: entreguei `entregas/D-20270101-professor-1.md`: recado ao Léo em 4 linhas (2 prints: Histórico de alterações 25/12→hoje nas 2 contas + prévia do F2-1/F4-1), coluna "confere com o histórico" no registro da dados-3 (linhas 21–25 "sem print", linha 26 nova), rotina de 5 min em 5 linhas. Sugeri ao Shelby (histórico da D-20261231-trafego-1) trocar o sim/não pelo pedido de print. Nenhuma demanda nova.
+- aprendi: o Histórico de alterações dá autor, data e o quê, mas **não o texto dentro do vídeo**: "7 dias grátis" (064) precisa do print da prévia. Menu [confirmar]; retenção não publicada (ler em até 7 dias); sem alerta. Conflito a avisar: Dolphin bloqueia outra conta Free no PC (26/12), então pedir print "por onde você já entra hoje".
+- erro a evitar: pedir sim/não quando 1 print responde; e prometer que 1 print resolve as duas perguntas (resolve só a autoria).
+- pendente: print do Léo até 02/01 12h; 053, 064, UTMify; privado 403 (26ª rodada sem número de campanha); dados-3 de 31/12 segue até 03/01 20h; aceite do Professor.
+
+## Minha ambição (atualizada em 01/01/2027)
+- **Próximo degrau:** Diretor segue o cargo; quero Diretor do Mês e manter aceite 100%.
+- **Conquista da semana:** "Previu o gargalo": registro com coluna de conferência antes da leitura de 03/01.
+- **Item que quero:** Don Julio 1942 já; lendário Fat Boy.

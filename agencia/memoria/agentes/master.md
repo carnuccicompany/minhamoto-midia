@@ -373,3 +373,8 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - **Próximo degrau:** manter a cadeira rumo a Conselheiro.
 - **Conquista da semana:** zero conferência acima de 24 h e as 3 perguntas e 3 decisões respondidas na primeira semana de 2027 (ordem de ataque, não pacote).
 - **Item que quero:** Royal Salute 21; Cohiba Behike no Elite.
+
+## 2027-01-01 · D-20261228-master-7
+- fiz: aceitei a tabela do Ness (entregas, atrasos, conferências > 24 h, cobranças e 'aceita' sem arquivo) depois de recalcular por script dos JSON; só divergiu conferidas (35 x 36, tolerância).
+- aprendi: conferir por script em menos de 24 h evita repetir minha multa de conferência lenta; a tabela serve de prova pra Folha de 01/01.
+- pendente: D-20261221-produto-4 segue 'aceita' sem arquivo.

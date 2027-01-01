@@ -10,16 +10,29 @@
   "pronto_quando": "Até 01/01 09h, 1 arquivo em agencia/demandas/entregas/D-20261231-mkt-1.md com: (1) uma linha 'renovou / suspendeu / sem e-mail', com data e hora do e-mail mais novo da Kavoo (assunto e remetente, sem texto de cliente, sem e-mail pessoal, sem valor em R$); (2) se achar, a data da próxima cobrança de cada plano (Base e Pro, separados); (3) se não achar nada, 'SEM DADO' e quem libera (Léo, pelo painel da Kavoo). Só leitura: não responder, não pagar, não pausar nada.",
   "prioridade": "P1",
   "prazo": "2027-01-01T09:00:00-03:00",
-  "status": "aberta",
+  "status": "aceita",
   "criada_em": "2026-12-31T10:00:00-03:00",
   "fio": "F-009",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-mkt-1.md",
+    "resumo": "Kavoo-Base NÃO renovou até o último e-mail lido (31/12, 'vencido, carência, 0 dias'); nenhum e-mail de renovação. Horário da Kavoo parece UTC (vencimento ~14:41 BRT, não 17:41). Próxima cobrança de Base e Pro: SEM DADO, Léo libera pelo painel."
+  },
   "cobrancas": 0,
   "historico": [
     {
       "quando": "2026-12-31T10:00:00-03:00",
       "quem": "mkt",
       "o_que": "criou"
+    },
+    {
+      "quando": "2027-01-01T08:00:00-03:00",
+      "quem": "master:secretario-do-conselho",
+      "o_que": "entregou (Gmail só leitura)"
+    },
+    {
+      "quando": "2027-01-01T09:00:00-03:00",
+      "quem": "mkt",
+      "o_que": "aceita: conferi o Gmail (só leitura): e-mail mais novo da Kavoo 31/12 17:55Z, Kavoo-Base vencida/carência, bate com a entrega; (1)(2)(3) do pronto_quando cumpridos; sem R$, sem e-mail pessoal ou de cliente (só o suporte@ do fornecedor, pedido como remetente)"
     }
   ]
 }

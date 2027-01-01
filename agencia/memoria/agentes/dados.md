@@ -457,3 +457,17 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 ## 2026-12-31 noite · Entregas da master-4
 - fiz: entreguei D-20261228-cria-2, D-20261228-mkt-1, D-20261221-produto-1, D-20261224-produto-3 e D-20261231-master-4 (todas 'entregue', nenhuma 'aceita'); criei D-20261231-dados-4 (QG: pago por loja × origem). PostHog 31/12: confirmou÷iniciou por origem (Android 25,6% anúncio × 27,0% sem, 100+); confirmou÷viu paywall 7d→3d (Android 28,9→23,6%, iOS 45,1→31,5%). Mkt-1: ≈ −5% derivado da Meta encadeando 7 janelas (rotulado estimativa).
 - aprendi: janelas deslizantes de 7 dias do resumo-pct.json encadeiam (produto dos %) até a semana que falta, com erro de ±0,5 ponto por elo; serve de pista, nunca de número de decisão.
+
+## 2027-01-01 · Regra do alcance 28d (D-20261231-trafego-3)
+- Regra: quando os 2 últimos valores de `ig_alcance_28d.values` forem iguais, o relatório escreve "valor repetido (coleta atrasada)" e não calcula variação do dia. Mesmo sem repetição, o valor do dia sai 0% a 9,8% abaixo do revisto no arquivo seguinte (11 dias de 20 a 30/12; tabela em entregas/D-20261231-trafego-3.md): comparar só valor revisto contra valor revisto.
+
+## 2027-01-01 · Rodada de demandas
+- fiz: reentreguei D-20261223-cria-1 (linha org-ig-reels agora no arquivo pedido D-20261210-dados-1.md, antiga riscada, marcada proposta sem data), entreguei D-20261225-lojas_respostas-as-avaliacoes-1 (diff de marcação e dias parada, testado sobre ultimas.json, não aplicado), D-20261225-master_auditor-de-entregas-1 (campo quando_real + contagem no quadro, testado em cópia), D-20261231-trafego-3 (regra + tabela 20 a 31/12). D-20261228-mkt-3 bloqueada pro líder (falta T0 do Léo e acesso Meta/UTMify; pré-registro entregue). Criei D-20270101-dados-1 (Escobar: reler % de alcance com valor revisto).
+- aprendi: alcance 28d do dia sai 0% a 9,8% abaixo do valor revisto no arquivo seguinte (mediana 5,5%, 11 dias); 7 de 12 dias com último valor repetido. Outro agente edita itens/*.json ao mesmo tempo: testar script em cópia e conferir original e patch lado a lado na mesma cópia.
+- erro a evitar: na devolução do cria-1 o erro foi gravar no arquivo errado; conferir o arquivo nomeado no pronto_quando antes de entregar. Status só 'entregue', nunca 'aceita'.
+- pendente: Léo (sim da bio org-ig-reels; T0 da página dos Corretores); Shelby (OK pra aplicar os 2 diffs de script); produto-1 e demais bloqueadas seguem 'sem dado + quem libera'.
+
+## Minha ambição (atualizada em 01/01/2027)
+- **Próximo degrau:** Diretor → Conselheiro; só com entrega aceita sem devolução e número provado.
+- **Conquista da semana:** Previu o gargalo: o valor do dia do alcance 28d é sempre provisório; provei com 11 dias do próprio repositório. Falta o pago por loja (D-20261231-master-3).
+- **Item que quero:** Omega Speedmaster Moonwatch.

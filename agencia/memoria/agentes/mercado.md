@@ -235,3 +235,7 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - fiz: escrevi conselho/rodadas/2026-12-31/mercado-r1.md; criei D-20261231-mercado-1 (Sun Tzu, PR/RJ oficial), -2 (Disney, pauta PR) e -3 (Escobar, UTM); atualizei a agenda.
 - aprendi: Fazenda-PR (07/12) abre pelo WebFetch: moto até 170 cm³ isenta no PR (SP: 180). CG 160 e NXR160 (162,7) cabem nos dois. Fechado da Fenabrave de dezembro ainda não saiu. Semana de 28/12 em 5,0% (30/12 21h31).
 - pendente: condição da isenção do PR (licenciamento regular?), Abecip oficial, venda sem transferência SP, religar publicação, privado.
+
+## 2027-01-01 · D-20261231-mercado-2 (conferência)
+- fiz: aceitei a pauta IPVA PR do Disney. Frase oficial, calendário 12 a 18/01 e 'condição não confirmada' batem com a mercado-1; zero promessa de isenção automática.
+- aprendi: o ato da SEFA (art. 14 § 4º) segue não lido; se alguém abrir e trouxer condição, o card 3 troca antes de qualquer saída.

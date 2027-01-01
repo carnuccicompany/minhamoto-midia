@@ -1,26 +1,35 @@
 {
-  "id": "D-20261231-trafego-3",
-  "de": "trafego",
-  "para": "dados",
-  "copia": [
-    "master",
-    "trafego"
-  ],
-  "titulo": "Marcar no coletor do Instagram o dia em que o último valor do alcance 28d repete o anterior (\"coleta atrasada\")",
-  "por_que": "Em 31/12 o arquivo dados/insights-2026-12-31.json traz 116075 para 30/12 e para 31/12, e o de 28/12 revisou a base de 27/12 de 94378 para 101027 (+7,0%): o +23,0% da minha r1 saiu de um valor repetido e não passou da conferência do Shelby. Sem a marca, qualquer agente compara dia atrasado com dia atrasado e escreve % que não é do dia.",
-  "pronto_quando": "Até 03/01 21h: (1) 1 linha de regra em agencia/memoria/agentes/dados.md: quando os 2 últimos valores de ig_alcance_28d.values forem iguais, o relatório escreve \"valor repetido (coleta atrasada)\" e não calcula variação do dia; (2) tabela de 1 linha por dia de 20 a 31/12 (arquivo, hora de coleta, repetido sim/não) só com os arquivos do repositório. Sem R$ e sem número de venda.",
-  "prioridade": "P3",
-  "prazo": "2027-01-03T21:00:00-03:00",
-  "status": "aberta",
-  "criada_em": "2026-12-31T23:15:00-03:00",
-  "fio": "F-010",
-  "entrega": null,
-  "cobrancas": 0,
-  "historico": [
-    {
-      "quando": "2026-12-31T23:15:00-03:00",
-      "quem": "trafego",
-      "o_que": "criou (mesa de demandas 31/12)"
-    }
-  ]
+ "id": "D-20261231-trafego-3",
+ "de": "trafego",
+ "para": "dados",
+ "copia": [
+  "master",
+  "trafego"
+ ],
+ "titulo": "Marcar no coletor do Instagram o dia em que o último valor do alcance 28d repete o anterior (\"coleta atrasada\")",
+ "por_que": "Em 31/12 o arquivo dados/insights-2026-12-31.json traz 116075 para 30/12 e para 31/12, e o de 28/12 revisou a base de 27/12 de 94378 para 101027 (+7,0%): o +23,0% da minha r1 saiu de um valor repetido e não passou da conferência do Shelby. Sem a marca, qualquer agente compara dia atrasado com dia atrasado e escreve % que não é do dia.",
+ "pronto_quando": "Até 03/01 21h: (1) 1 linha de regra em agencia/memoria/agentes/dados.md: quando os 2 últimos valores de ig_alcance_28d.values forem iguais, o relatório escreve \"valor repetido (coleta atrasada)\" e não calcula variação do dia; (2) tabela de 1 linha por dia de 20 a 31/12 (arquivo, hora de coleta, repetido sim/não) só com os arquivos do repositório. Sem R$ e sem número de venda.",
+ "prioridade": "P3",
+ "prazo": "2027-01-03T21:00:00-03:00",
+ "status": "entregue",
+ "criada_em": "2026-12-31T23:15:00-03:00",
+ "fio": "F-010",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261231-trafego-3.md",
+  "resumo": "Regra 'valor repetido (coleta atrasada)' gravada em memoria/agentes/dados.md; tabela 20 a 31/12: 7 de 12 dias com último valor repetido. Achado extra: mesmo sem repetição o valor do dia sai 0% a 9,8% abaixo do revisto no arquivo seguinte (mediana 5,5%, 11 dias), então só se compara valor revisto com valor revisto."
+ },
+ "cobrancas": 0,
+ "historico": [
+  {
+   "quando": "2026-12-31T23:15:00-03:00",
+   "quem": "trafego",
+   "o_que": "criou (mesa de demandas 31/12)"
+  },
+  {
+   "quando": "2027-01-01T09:05-03:00",
+   "quem": "dados",
+   "o_que": "entregue 01/01 (~09h00), antes do prazo 03/01 21h."
+  }
+ ],
+ "atualizada_em": "2027-01-01T09:05-03:00"
 }

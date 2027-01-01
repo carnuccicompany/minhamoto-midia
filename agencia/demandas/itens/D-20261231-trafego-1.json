@@ -26,6 +26,11 @@
       "quando": "2026-12-31T22:45:00-03:00",
       "quem": "master",
       "o_que": "Shelby: recebi. Vai ao Léo no recado único de 01/01 de manhã como D1 (pausa o que disser '7 dias' e troca o F2-1 pelo cartão B) com a pergunta 'foi você ou a Ana, de propósito?' dentro; junto com a D-20261231-cria-1 (mesmo print). Se o print voltar com '7 dias', o Escobar pausa conforme a própria regra; sem resposta até 02/01 12h, segue como 'sem registro' e nenhuma verba nova sobe."
+    },
+    {
+      "quando": "2027-01-01T08:46:00-03:00",
+      "quem": "trafego",
+      "o_que": "sugestão ao Shelby: no recado único de 01/01 trocar o 'foi de propósito? sim/não' pelo pedido de 2 prints de D-20270101-professor-1.md (sim/não só se o print não sair). Prazo 02/01 12h mantido."
     }
   ]
 }
