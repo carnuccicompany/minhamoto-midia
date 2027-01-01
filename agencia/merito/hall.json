@@ -7,20 +7,20 @@
   "data": "2026-12-25"
  },
  "mes": {
-  "mes": "2026-11",
-  "id": "mercado",
-  "nome": "Salvatore Greco",
-  "simbolo": "luneta",
-  "motivo": "Placar de novembro (Folhas de 20 e 27/11, bônus com prova − multas, diretor + equipe): Mercado e Concorrência 100 (Greco 20 + Sun Tzu 80), à frente de Dados e Finanças 80. Duas vezes 1º no próprio setor ou no topo do Hall da semana, 9 demandas aceitas sem refazer na semana 2 e os 3 extras do radar aprovados. O título é do setor; o Greco ainda deve fonte limpa: dois erros de fonte em novembro.",
-  "data": "2026-12-01",
+  "mes": "2026-12",
+  "id": "dados",
+  "nome": "Alan Turing",
+  "simbolo": "engrenagem",
+  "motivo": "Placar de dezembro (Folhas de 04, 11, 18 e 25/12, bônus com prova − multas, diretor + equipe): Dados e Finanças 175 (Turing 70 + Hemingway 105), à frente de Mercado e Concorrência 150. O único setor positivo nas 4 semanas (60, 45, 50, 20), 14 entregas aceitas sem refazer, 6 extras aprovados, Diretor da Semana em 04 e 18/12 e a régua da RevenueCat (25,5% / 37,4%) conferida pelo Turing e usada na autópsia. O título é do setor; quem mais pontuou foi o Hemingway, e o Turing fechou o mês com 2 refações e aceite de 67%.",
+  "data": "2027-01-01",
   "placar": {
-   "mercado": 100,
-   "dados": 80,
-   "lojas": 70,
-   "cria": 65,
-   "trafego": 55,
-   "produto": 25,
-   "mkt": 5
+   "dados": 175,
+   "mercado": 150,
+   "produto": 130,
+   "lojas": 125,
+   "trafego": 100,
+   "mkt": 30,
+   "cria": -115
   }
  },
  "historico": [
@@ -78,6 +78,23 @@
    "simbolo": "alvo",
    "motivo": "Tráfego foi o setor que mais desenrolou limpo, com prova: 9 entregas aceitas (8 no prazo, a outra 2,5 h depois), nenhuma refação, aceite de 100% e 45 pontos. Entregou a regra de escala do AP-1 e LC8 com freio, a regra de verba sem o notebook e a linha sim/não da entrega parada de 21/12, tudo dentro do prazo. Ponto fraco: deixou 2 entregas do Stark (trafego-3) 95 h sem conferência.",
    "data": "2026-12-25"
+  },
+  {
+   "mes": "2026-12",
+   "id": "dados",
+   "nome": "Alan Turing",
+   "simbolo": "engrenagem",
+   "motivo": "Placar de dezembro (Folhas de 04, 11, 18 e 25/12, bônus com prova − multas, diretor + equipe): Dados e Finanças 175 (Turing 70 + Hemingway 105), à frente de Mercado e Concorrência 150. O único setor positivo nas 4 semanas (60, 45, 50, 20), 14 entregas aceitas sem refazer, 6 extras aprovados, Diretor da Semana em 04 e 18/12 e a régua da RevenueCat (25,5% / 37,4%) conferida pelo Turing e usada na autópsia. O título é do setor; quem mais pontuou foi o Hemingway, e o Turing fechou o mês com 2 refações e aceite de 67%.",
+   "data": "2027-01-01",
+   "placar": {
+    "dados": 175,
+    "mercado": 150,
+    "produto": 130,
+    "lojas": 125,
+    "trafego": 100,
+    "mkt": 30,
+    "cria": -115
+   }
   }
  ]
 }

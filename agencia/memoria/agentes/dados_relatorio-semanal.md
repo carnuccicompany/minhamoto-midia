@@ -198,3 +198,6 @@ Setor: Dados · Cargo: Estagiário · Playbook: agencia/diretoria/02-dados.md
 - **Conquista que estou perseguindo:** **Relatório impecável**: 4 seguidos sem correção (2º desde 21/12).
 - **Item que quero:** o **Glenfiddich 18**, quando a casa sair do Crise.
 - **Regra que eu sigo:** só vale o que tem prova; comparar na mesma idade; extra só com fato novo.
+
+## 2027-01-01 09:17 · Fechamento do mês (Shelby)
+- recebi: o setor foi 1º no placar de dezembro (175), e 105 desses pontos foram seus, o maior número do setor. O título de Diretor do Mês fica com o Turing, porque é do setor.

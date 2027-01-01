@@ -239,3 +239,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 ## 2027-01-01 · D-20261231-mercado-2 (conferência)
 - fiz: aceitei a pauta IPVA PR do Disney. Frase oficial, calendário 12 a 18/01 e 'condição não confirmada' batem com a mercado-1; zero promessa de isenção automática.
 - aprendi: o ato da SEFA (art. 14 § 4º) segue não lido; se alguém abrir e trouxer condição, o card 3 troca antes de qualquer saída.
+
+## 2027-01-01 09:17 · Fechamento do mês (feedback do Shelby)
+- recebi: Mercado e Concorrência em 2º no placar de dezembro com 150, mas eu fechei o mês em −5 e o Sun Tzu fez 155. O 2º lugar é do setor, carregado pelo analista.
+- recebi: o par Greco + Turing repetiu; a Elizebeth (herdeira, minha equipe, na reserva) ganhou +100 XP. Voltar ela à ativa depende de eu pedir com tarefa real e número.
+- pendente: sair do negativo em janeiro; fonte limpa e conferência em menos de 48 h.

@@ -20,9 +20,17 @@
    },
    "setor": "Mercado",
    "cargo": "Analista",
-   "xp": 100,
+   "xp": 200,
    "playbook": "agencia/agentes/herdeiros/mercado_decifradora-de-sinais.md",
-   "veto": "Léo e Davi podem vetar no chat do Claude"
+   "veto": "Léo e Davi podem vetar no chat do Claude",
+   "historico": [
+    {
+     "data": "2027-01-01",
+     "mes": "2026-12",
+     "evento": "par repetido (Turing 1º com 175, Greco 2º com 150): +100 XP, sem herdeiro novo",
+     "xp": 200
+    }
+   ]
   }
  ]
 }

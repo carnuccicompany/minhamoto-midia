@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2027-01-01",
  "piloto_desde": "2026-11-20",
  "moeda": "Carnutes (C$)",
  "cambio_estoque": "C$ 1 = R$ 20",
@@ -1569,7 +1569,7 @@
    "funcao": "Decifradora de sinais: transforma o que os concorrentes fazem (anúncios que rodam há mais tempo, preço, lançamentos, avaliações) em padrão com número e fonte, e diz o que a Carnucci faz antes deles.",
    "salario": 25,
    "saldo": 47.5,
-   "xp": 100.0,
+   "xp": 200.0,
    "moral": 50,
    "regra": "Quem vê primeiro e prova, ganha.",
    "jeito": "Calada como o Greco, lógica como o Turing. Lê o concorrente como mensagem cifrada: acha o padrão, conta quantas vezes ele aparece e só leva pra mesa o que tem fonte.",

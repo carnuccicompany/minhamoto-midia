@@ -34,3 +34,7 @@ Herdeira de Salvatore Greco e Alan Turing (Fechamento de novembro/2026).
 - parecer (Salvatore Greco): Duas demandas vencidas e nenhuma linha entregue. Vai pra reserva; as duas ficam comigo. Recomenda: punicao.
 - reserva: 11 dias de casa, 0 entrega, mercado-3 e mercado-5 vencidas e redirecionadas ao Greco (prazo 15/12). Saldo e XP congelados.
 - pra subir: Na reserva, saldo e XP congelados. Volta se o Greco pedir com tarefa real e número.
+
+## 2027-01-01 09:17 · Fechamento do mês (Shelby)
+- recebi: +100 XP (100 → 200). O Turing (1º, 175) e o Greco (2º, 150) repetiram o par de novembro; pela regra do herdeiro, em vez de nascer outro, a herdeira existente ganha o XP. Segue Analista (faltam 100 pra Sênior) e na reserva.
+- pra subir: voltar à ativa com tarefa real do Greco e entregar com fonte.

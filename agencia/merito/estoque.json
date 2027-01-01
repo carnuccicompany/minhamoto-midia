@@ -1,5 +1,5 @@
 {
- "consultado": "01/12/2026 (revisão do Fechamento de novembro: 60 itens com preço real conferidos; 15 mudaram; o resto mantido por variação < 3% ou falta de fonte nova)",
+ "consultado": "01/01/2027 (revisão do Fechamento de dezembro: 60 itens com preço real procurados; 8 mudaram com fonte, 10 confirmados, o resto mantido por falta de fonte nova ou fonte fraca/antiga)",
  "cambio": "C$ 1 = R$ 20",
  "itens": [
   {
@@ -55,18 +55,22 @@
    "consome": true,
    "fonte": "https://site.fastshop.com.br/tequila-don-julio-1942---750ml-158191/p",
    "categoria": "bebida",
-   "nivel_min": "Analista"
+   "nivel_min": "Analista",
+   "consultado": "01/01/2027",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: Fast Shop, preço cheio"
   },
   {
    "id": "dom",
    "nome": "Dom Pérignon Vintage",
    "tipo": "Champanhe",
-   "reais": 2533,
-   "cs": 127,
+   "reais": 3026.0,
+   "cs": 151,
    "consome": true,
    "fonte": "https://www.casasbahia.com.br/champagne-dom-perignon-vintage-luminous-s-estojo-750ml/p/1572657989",
    "categoria": "bebida",
-   "nivel_min": "Analista"
+   "nivel_min": "Analista",
+   "consultado": "01/01/2027",
+   "obs_preco": "Casas Bahia (parceiro), 750 ml, cópia de 08/12/2026"
   },
   {
    "id": "nespresso",
@@ -127,12 +131,14 @@
    "id": "rolex",
    "nome": "Rolex Submariner Date",
    "tipo": "Relógio",
-   "reais": 96000,
-   "cs": 4800,
+   "reais": 104800,
+   "cs": 5240,
    "consome": false,
    "fonte": "https://www.rolex.com/pt_br/watches/submariner/m126610ln-0001.html",
    "categoria": "relogio",
-   "nivel_min": "Diretor"
+   "nivel_min": "Diretor",
+   "consultado": "01/01/2027",
+   "obs_preco": "Rolex Brasil, preço sugerido do 126610LN"
   },
   {
    "id": "cachaca51",
@@ -144,8 +150,9 @@
    "fonte": "https://www.paodeacucar.com/produto/72566/cachaca-tradicional-51-garrafa-965ml",
    "categoria": "bebida",
    "nivel_min": "Estagiário",
-   "consultado": "01/12/2026",
-   "obs_preco": "Pão de Açúcar, 965 ml"
+   "consultado": "01/01/2027",
+   "obs_preco": "Pão de Açúcar, 965 ml",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: Pão de Açúcar"
   },
   {
    "id": "redlabel",
@@ -205,8 +212,9 @@
    "fonte": "https://www.magazineluiza.com.br/relogio-casio-unissex-vintage-a168wa-1wdf/p/fba8fa1kdh/re/rgma/",
    "categoria": "relogio",
    "nivel_min": "Estagiário",
-   "consultado": "01/12/2026",
-   "obs_preco": "Magalu (MisterTime), A168WA-1WDF"
+   "consultado": "01/01/2027",
+   "obs_preco": "Magalu (MisterTime), A168WA-1WDF",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: Magalu"
   },
   {
    "id": "tissot",
@@ -228,7 +236,9 @@
    "consome": false,
    "fonte": "https://www.rolex.com/pt-br/watches/cosmograph-daytona/all-models?group=0",
    "categoria": "relogio",
-   "nivel_min": "Diretor"
+   "nivel_min": "Diretor",
+   "consultado": "01/01/2027",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: Rolex Brasil, cópia de 29/12/2026"
   },
   {
    "id": "daytonaouro",
@@ -241,7 +251,9 @@
    "categoria": "relogio",
    "nivel_min": "Diretor",
    "lendario": true,
-   "so_com_conquista": "empresa_elite"
+   "so_com_conquista": "empresa_elite",
+   "consultado": "01/01/2027",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: Rolex Brasil (126518LN)"
   },
   {
    "id": "terno_micro",
@@ -274,7 +286,9 @@
    "consome": false,
    "fonte": "https://www.dafiti.com.br/HIGHSTIL-Terno-Slim-Fit-La-Xadrez---Azul-Marinho-15137250.html",
    "categoria": "terno",
-   "nivel_min": "Sênior"
+   "nivel_min": "Sênior",
+   "consultado": "01/01/2027",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: Dafiti (esgotado na data)"
   },
   {
    "id": "zegna",
@@ -308,10 +322,11 @@
    "cs": 2925,
    "consome": false,
    "fonte": "https://www.cartier.com.br/wssa0029-relogio-santos-de-cartier/p",
-   "consultado": "01/12/2026",
+   "consultado": "01/01/2027",
    "nivel_min": "Braço-direito",
    "obs": "\"a partir de\", segundo o site brasileiro da marca citado na matéria",
-   "obs_preco": "Site oficial Cartier BR, Santos médio aço WSSA0029"
+   "obs_preco": "Site oficial Cartier BR, Santos médio aço WSSA0029",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: cartier.com.br, 01/01/2027"
   },
   {
    "id": "speedmaster",
@@ -409,8 +424,9 @@
    "cs": 110,
    "consome": false,
    "fonte": "https://www.bulgari.com/pt-br/bolsas-e-acessorios/masculino/gravatas/formal-gravata-seda-azul-244097",
-   "consultado": "20/11/2026",
-   "nivel_min": "Analista"
+   "consultado": "01/01/2027",
+   "nivel_min": "Analista",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: Bulgari Brasil"
   },
   {
    "id": "terno_ra",
@@ -442,26 +458,27 @@
    "nome": "Óculos Ray-Ban Aviator Classic",
    "tipo": "Óculos",
    "categoria": "oculos",
-   "reais": 1290,
-   "cs": 64,
+   "reais": 1347.18,
+   "cs": 67,
    "consome": false,
-   "fonte": "https://www.dafiti.com.br/Oculos-de-Sol-Ray-Ban-Aviator-Classic-14420680.html",
-   "consultado": "20/11/2026",
-   "nivel_min": "Analista"
+   "fonte": "https://www.dafiti.com.br/Oculos-Solar-Ray-Ban-Aviador-RB3025-001%2F3M58-15331543.html",
+   "consultado": "01/01/2027",
+   "nivel_min": "Analista",
+   "obs_preco": "Dafiti, RB3025 dourado lente 58, cópia de 28/12/2026"
   },
   {
    "id": "sauvage",
    "nome": "Dior Sauvage Eau de Parfum 100 ml",
    "tipo": "Perfume",
    "categoria": "perfume",
-   "reais": 904.9,
-   "cs": 45,
+   "reais": 1065.0,
+   "cs": 53,
    "consome": true,
-   "fonte": "https://www.belezanaweb.com.br/sauvage-dior-eau-de-parfum-refilavel-perfume-masculino-100ml",
-   "consultado": "01/12/2026",
+   "fonte": "https://www.belezanaweb.com.br/produto/sauvage-dior-eau-de-parfum-refilavel-perfume-masculino-100ml/",
+   "consultado": "01/01/2027",
    "nivel_min": "Analista",
    "obs": "com desconto da loja (cheio R$ 1.065)",
-   "obs_preco": "Beleza na Web, EDP refilável 100 ml"
+   "obs_preco": "Beleza na Web, EDP 100 ml refilável, cópia de 30/12/2026"
   },
   {
    "id": "bleu_chanel",
@@ -472,22 +489,23 @@
    "cs": 57,
    "consome": true,
    "fonte": "https://www.drogaraia.com.br/perfume-bleu-de-chanel-eua-de-parfum-edp-100-ml-1452502.html",
-   "consultado": "01/12/2026",
+   "consultado": "01/01/2027",
    "nivel_min": "Analista",
-   "obs_preco": "Droga Raia, EDP 100 ml"
+   "obs_preco": "Droga Raia, EDP 100 ml",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: Droga Raia"
   },
   {
    "id": "oud_wood",
    "nome": "Tom Ford Oud Wood Eau de Parfum 50 ml",
    "tipo": "Perfume",
    "categoria": "perfume",
-   "reais": 2157.9,
-   "cs": 108,
+   "reais": 2347.9,
+   "cs": 117,
    "consome": true,
    "fonte": "https://www.belezanaweb.com.br/oud-wood-tom-ford-eau-de-parfum-perfume-unissex-50ml/",
-   "consultado": "01/12/2026",
+   "consultado": "01/01/2027",
    "nivel_min": "Analista",
-   "obs_preco": "Beleza na Web, EDP 50 ml"
+   "obs_preco": "Beleza na Web, 50 ml (cheio R$ 2.770, com 15% de desconto na página)"
   },
   {
    "id": "siglo6",
@@ -545,13 +563,13 @@
    "nome": "Moët & Chandon Brut Impérial 750 ml",
    "tipo": "Champanhe",
    "categoria": "bebida",
-   "reais": 370.41,
-   "cs": 19,
+   "reais": 529.9,
+   "cs": 26,
    "consome": true,
-   "fonte": "https://www.superadega.com.br/produtos/champagne-moet-chandon-brut-imperial-750ml/",
-   "consultado": "01/12/2026",
+   "fonte": "https://www.paodeacucar.com/produto/154431/champagne-frances-moet-imperial-brut-750ml",
+   "consultado": "01/01/2027",
    "nivel_min": "Estagiário",
-   "obs_preco": "Super Adega, Pix (cheio R$ 482,90)"
+   "obs_preco": "Pão de Açúcar, 750 ml, preço normal (a Superadega a R$ 370,41 não foi reconfirmada)"
   },
   {
    "id": "cristal",
@@ -570,13 +588,13 @@
    "nome": "Café Jacu Bird em grãos (lata 250 g)",
    "tipo": "Café",
    "categoria": "cafe",
-   "reais": 425.62,
-   "cs": 21,
+   "reais": 359.62,
+   "cs": 18,
    "consome": true,
-   "fonte": "https://www.magazineluiza.com.br/busca/jacubird/",
-   "consultado": "01/12/2026",
+   "fonte": "https://site.fastshop.com.br/cafe-jacu-bird-em-graos-250-g-113885/p",
+   "consultado": "01/01/2027",
    "nivel_min": "Estagiário",
-   "obs_preco": "Magalu (capsulasverdeshop), lata 250 g, Pix"
+   "obs_preco": "Fast Shop, grãos 250 g, cópia de 14/12/2026"
   },
   {
    "id": "poltrona_mole",
@@ -720,25 +738,27 @@
    "cs": 10500,
    "consome": false,
    "fonte": "https://tudodemotos.com.br/nova-ducati-panigale-v4-2026-brasil/",
-   "consultado": "20/11/2026",
+   "consultado": "01/01/2027",
    "nivel_min": "Diretor",
    "obs": "sem frete e impostos, segundo a matéria",
    "lendario": true,
-   "so_com_conquista": "criativo_campeao"
+   "so_com_conquista": "criativo_campeao",
+   "obs_conferido": "preço mantido, conferido em 01/01/2027: car.blog.br (lançamento)"
   },
   {
    "id": "porsche_911",
-   "nome": "Porsche 911 Carrera 2026",
+   "nome": "Porsche 911 Carrera 2027",
    "tipo": "Carro",
    "categoria": "garagem",
-   "reais": 980000,
-   "cs": 49000,
+   "reais": 990000,
+   "cs": 49500,
    "consome": false,
-   "fonte": "https://www.webmotors.com.br/porsche/911/2026",
-   "consultado": "20/11/2026",
+   "fonte": "https://configurator.porsche.com/pt-BR/mode/model/9921B2",
+   "consultado": "01/01/2027",
    "nivel_min": "Diretor",
    "lendario": true,
-   "so_com_conquista": "conselheiro"
+   "so_com_conquista": "conselheiro",
+   "obs_preco": "Configurador oficial Porsche Brasil, 911 Carrera ano-modelo 2027, preço base sugerido"
   },
   {
    "id": "jameson",

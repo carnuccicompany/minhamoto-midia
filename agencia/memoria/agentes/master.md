@@ -378,3 +378,9 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - fiz: aceitei a tabela do Ness (entregas, atrasos, conferências > 24 h, cobranças e 'aceita' sem arquivo) depois de recalcular por script dos JSON; só divergiu conferidas (35 x 36, tolerância).
 - aprendi: conferir por script em menos de 24 h evita repetir minha multa de conferência lenta; a tabela serve de prova pra Folha de 01/01.
 - pendente: D-20261221-produto-4 segue 'aceita' sem arquivo.
+
+## 2027-01-01 09:17 · Fechamento do mês (dezembro)
+- fiz: placar de dezembro (Turing 175, Greco 150, Stark 130, Bezos 125, Escobar 100, Cardone 30, Disney −115) em `merito/folhas/fechamento-2026-12.md`; Diretor do Mês = Alan Turing (hall.json); peça de decorar = bicicleta com contador de voltas (`merito/decorar-pendente.md`); par do herdeiro repetiu (Greco + Turing): Elizebeth +100 XP (200), sem herdeiro novo; estoque: 8 preços mudaram com fonte, 10 confirmados.
+- aprendi: no script do placar, excluir só motivos que COMEÇAM com "20% dos"/"10% dos"; o filtro por "contém 20%" tirou uma entrega do Cardone que citava "~20%". E o `chefe` do Phileas Fogg está gravado como "Walt Disney" (nome, não id): mapear pra `cria`.
+- recebi: nada do Léo ou do Davi nesta rodada.
+- pendente: Briefing seção "mes" sem preencher (carnucci-dados bloqueado pra tarefa agendada, HTTP 403); a peça do Greco (rádio) e a do Turing (bicicleta) esperam o Léo pedir atualização da Mesa; HALL do data.js ainda com "mes": null.

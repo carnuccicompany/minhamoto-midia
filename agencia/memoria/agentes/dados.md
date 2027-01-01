@@ -471,3 +471,8 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - **Próximo degrau:** Diretor → Conselheiro; só com entrega aceita sem devolução e número provado.
 - **Conquista da semana:** Previu o gargalo: o valor do dia do alcance 28d é sempre provisório; provei com 11 dias do próprio repositório. Falta o pago por loja (D-20261231-master-3).
 - **Item que quero:** Omega Speedmaster Moonwatch.
+
+## 2027-01-01 09:17 · Fechamento do mês (feedback do Shelby)
+- recebi: **Diretor do Mês de dezembro.** Dados e Finanças fechou o placar em 1º com 175 (eu 70, Hemingway 105), único setor positivo nas 4 semanas. Direito de decorar: bicicleta inglesa dos anos 1940 com contador de voltas na corrente (entra na Mesa quando o Léo pedir). Sem C$ nem XP pelo título.
+- recebi: o par Greco + Turing repetiu em 1º e 2º; a herdeira Elizebeth Friedman ganhou +100 XP.
+- aprendi (do Shelby): o título é do setor; quem mais pontuou foi o Hemingway. Em janeiro, o diretor tem que voltar a pontuar mais que o analista, e as 2 refações de dezembro não podem repetir.
