@@ -708,20 +708,30 @@ LEG = {0: "Você tá voltando|do trampo|e acende|a luz da injeção|no painel.|V
        4: "E mais:|ele te mostra|a hora de cada troca,|lubrificação e revisão,|pra você evitar|que isso aconteça.",
        5: "Sem achismo.|Sem pânico.|Explicado do jeito|que você entende."}
 DEST = {0: "injeção", 2: "conserta-motor", 3: "luz", 4: "troca|lubrificação|revisão", 5: "achismo|pânico|entende"}
+# Palavras-âncora das cenas (F2-1). As variações (VARS) trocam texto, legenda, destaques e âncoras; o visual é o mesmo.
+ANC = dict(acende="acende", motor="em conserta-motor", abre="abre", segundos="em segundos", sabe="sabe", luz="luz", significa="significa",
+           fazer="o que fazer", troca="troca", lub="lubrificação", rev="revisão", evitar="evitar", expl="Explicado")
+VARS = {}          # preenchido no fim do arquivo: "F2-2": dict(nome, leg, dest, anc)
+VOZ_N, VOZ_G, SAIDA = N_PECA, "G1", None
 MARCA = "minhamoto"                           # sempre em azul claro oficial (regra de 10/12)
 
 def _limpa(x): return "".join(ch for ch in x.lower() if ch.isalnum() or ch == "-")
 
 def prepara(g):
-    global TP
-    assert g == "G1", "rodada 2: só o G1 tem a narração nova (o G2 ainda está no texto antigo)"
-    TP = tp = voz.tempos(N_PECA, g); bt = 60 / som.bpm("suspense") / 2
+    global TP, LEG, DEST, ANC, VOZ_N, VOZ_G, SAIDA
+    if g in VARS:                                          # variação: F2-2, F2-3...
+        v = VARS[g]; LEG, DEST = v["leg"], v["dest"]; ANC = dict(ANC, **v.get("anc", {})); VOZ_N, VOZ_G = g, "G1"
+        SAIDA = os.path.join(PECAS, f"{g} - {v['nome']}")
+    else:
+        assert g == "G1", "rodada 2: só o G1 tem a narração nova (o G2 ainda está no texto antigo)"
+    A = ANC
+    TP = tp = voz.tempos(VOZ_N, VOZ_G); bt = 60 / som.bpm("suspense") / 2
     bate = lambda t: round(t / bt) * bt                     # corte no meio-tempo mais próximo da trilha
     ft = lambda i: voz.fala_t(tp, i); pt = lambda s, f, o=0: voz.palavra_t(tp, s, f, o)
     assert len(tp["falas"]) == 7, "o roteiro novo tem 7 falas"
-    T.g = g; T.luz = pt("luz", 0)
-    T.acende = pt("acende", 0) + 0.10                       # a luz acende em "acende"
-    T.cp = bate(pt("acende", 0) - 0.40)                     # rotina (3ª pessoa no corredor) -> painel, antes de a luz acender
+    T.g = g
+    T.acende = pt(A["acende"], 0) + 0.10                       # a luz acende em "acende"
+    T.cp = bate(pt(A["acende"], 0) - 0.40)                     # rotina (3ª pessoa no corredor) -> painel, antes de a luz acender
     if T.acende - T.cp < 0.32: T.cp -= bt
     T.c1 = bate(ft(1)[0] - 0.10)                            # painel -> piloto pensando
     if T.c1 < ft(0)[1] - 0.05: T.c1 += bt
@@ -732,18 +742,18 @@ def prepara(g):
     assert len(T.perg) == 3, "a fala 1 tem que ter três perguntas"
     T.q = [q[0]["t0"] for q in T.perg]
     T.c2 = bate(ft(2)[0] - 0.10)                            # -> luz pulsando
-    T.c2b = bate(pt("em conserta-motor", 2))                # -> motor em alerta
+    T.c2b = bate(pt(A["motor"], 2))                # -> motor em alerta
     T.c3 = bate(ft(3)[0] - 0.10)                            # corte seco -> moto encostada
     if T.c3 < ft(2)[1] - 0.12: T.c3 += bt
-    T.abre = max(pt("abre", 3), T.c3 + 0.9); T.rola = max(pt("em segundos", 3), T.abre + 0.7); T.zoom = max(pt("sabe", 3), T.rola + 0.55)
-    T.toque = max(pt("luz", 3), T.zoom + 0.6); T.selo = max(pt("significa", 3), T.toque) + 0.12; T.fazer = max(pt("o que fazer", 3), T.selo + 0.5)
+    T.abre = max(pt(A["abre"], 3), T.c3 + 0.9); T.rola = max(pt(A["segundos"], 3), T.abre + 0.7); T.zoom = max(pt(A["sabe"], 3), T.rola + 0.55)
+    T.toque = max(pt(A["luz"], 3), T.zoom + 0.6); T.selo = max(pt(A["significa"], 3), T.toque) + 0.12; T.fazer = max(pt(A["fazer"], 3), T.selo + 0.5)
     # fala 4: prevenção (Manutenção -> Saúde)
     T.nav1 = max(ft(4)[0] - 0.30, T.fazer + 0.6)
-    T.t_troca = max(pt("troca", 4), T.nav1 + NAV + 0.6); T.t_lub = max(pt("lubrificação", 4), T.t_troca + 0.4)
-    T.t_rev = max(pt("revisão", 4), T.t_lub + 0.5)
-    T.nav2 = max(pt("evitar", 4) - 0.35, T.t_rev + 0.6); T.t_ev = T.nav2 + NAV + 0.05
+    T.t_troca = max(pt(A["troca"], 4), T.nav1 + NAV + 0.6); T.t_lub = max(pt(A["lub"], 4), T.t_troca + 0.4)
+    T.t_rev = max(pt(A["rev"], 4), T.t_lub + 0.5)
+    T.nav2 = max(pt(A["evitar"], 4) - 0.35, T.t_rev + 0.6); T.t_ev = T.nav2 + NAV + 0.05
     # fala 5: volta pra explicação da PGM-FI
-    T.nav3 = max(ft(5)[0] - 0.25, T.t_ev + 0.6); T.causa = T.nav3 + 0.62; T.expl = max(pt("Explicado", 5), T.causa + 0.6)
+    T.nav3 = max(ft(5)[0] - 0.25, T.t_ev + 0.6); T.causa = T.nav3 + 0.62; T.expl = max(pt(A["expl"], 5), T.causa + 0.6)
     T.cta = ft(6)[0] - 0.05; T.sai = max(T.cta - 0.28, ft(5)[1] + 0.02); T.dur = round(T.cta + max(mm.CTA_DUR, ft(6)[1] - T.cta + 0.7), 3)
     T.cont = []
     T.leg = []; T.dest = []
@@ -1072,7 +1082,7 @@ def chaves():
     """Momentos-chave pra revisão rápida."""
     return [("1o quadro", 0.0), ("meio segundo", 0.5), ("rotina fim", T.cp - 0.05), ("painel antes", T.acende - 0.05), ("luz acende", T.acende + 0.08),
             ("luz close", T.acende + 0.95), ("voce sabe", T.c1 - 0.3),
-            ("balao 1", T.perg[0][-1]["t0"] + 0.2), ("balao 2", T.perg[1][1]["t0"] + 0.05), ("balao 3", T.perg[2][-1]["t0"] + 0.3),
+            ("balao 1", T.perg[0][-1]["t0"] + 0.2), ("balao 2", T.perg[1][-1]["t0"] + 0.05), ("balao 3", T.perg[2][-1]["t0"] + 0.3),
             ("luz pulsa", (T.c2 + T.c2b) / 2), ("motor", T.c2b + 0.5), ("encostou", T.c3 + 0.3), ("tira celular", T.abre - 0.05),
             ("celular entra", T.abre + 0.45), ("celular inteiro", T.rola - 0.03), ("rolou", T.zoom - 0.03), ("item toque", T.toque + 0.15),
             ("selo", T.selo + 0.3), ("fazer", T.fazer + 0.5), ("nav manut", T.nav1 + NAV / 2), ("manut", T.nav1 + 1.2),
@@ -1083,7 +1093,7 @@ def chaves():
 def main():
     import time
     g = sys.argv[1] if len(sys.argv) > 1 else "G1"; prepara(g); os.makedirs(TMP, exist_ok=True); os.makedirs(PECAS, exist_ok=True)
-    base = os.path.join(PECAS, f"R1-{N_PECA} - {NOME} - {g}")
+    base = SAIDA or os.path.join(PECAS, f"R1-{N_PECA} - {NOME} - {g}")
     if "--quadros" in sys.argv:
         pasta = os.path.join(TMP, f"quadros-{g}"); os.makedirs(pasta, exist_ok=True); so = [a for a in sys.argv[2:] if not a.startswith("--")]
         for i, (nome, t) in enumerate(chaves()):
@@ -1100,6 +1110,9 @@ def main():
            ("prova: em dia", T.t_ev + 0.6), ("explicação", T.expl + 1.0), ("CTA", T.cta + 3.4)]
     mm.folha_recortes([desenha(t) for _, t in rec], base + " - recortes.jpg", [r for r, _ in rec])
     print("pronto:", base + ".mp4")
+
+from variacoes_f2 import VARIACOES as _V        # texto das legendas e âncoras de cada variação (arquivo à parte)
+VARS.update(_V)
 
 if __name__ == "__main__":
     main()

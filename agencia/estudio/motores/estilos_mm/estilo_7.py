@@ -315,16 +315,19 @@ class Peca:
     ZS2 = dict(larg=780, cx=540, topo=552, rolar=1, ang=0.0)          # aproxima devagar (nunca parado)
 
     def __init__(s, g):
-        s.g = g; tp = voz.tempos(N, g); s.tp = tp
+        s.g = g; s.v = v = VARS.get(g, VAR_F41); tp = voz.tempos(g, "G1") if g in VARS else voz.tempos(N, g); s.tp = tp
         P = lambda tr, f=None, o=0: voz.palavra_t(tp, tr, f, o)
         s.P = P; s.F = [voz.fala_t(tp, i) for i in range(9)]
         pal = tp["palavras"]
         # ---- gancho (rodada 3): impressora já imprimindo forte no 1º quadro, cupom em branco com "?", frase grande
         w0 = [p for p in pal if p["fala"] == 0]; T = lambda i: w0[i]["t0"] - 0.04
-        s.kA1 = ("Nunca mais", [-0.3, T(1)]); s.kA2 = ("chegue na oficina", [T(2), T(3), T(4)])
-        s.kB1 = ("sem saber", [T(5), T(6)]); s.kB2 = ("exatamente", [T(7)]); s.kB3 = ("o que precisa fazer.", [T(8), T(9), T(10), T(11)])
-        s.t_fase = T(5) - 0.08                                            # "sem saber": troca de frase + carimbo "?"
-        s.t_exato = T(7)
+        ks, i = [], 0                                                     # 5 linhas do gancho (A1, A2 | B1, B2, B3); B3 pode ser vazia
+        for txt in v["gancho"]:
+            n = len(txt.split()) if txt else 0; ks.append((txt, [T(i + k) for k in range(n)])); i += n
+        ks[0][1][0] = -0.3
+        s.kA1, s.kA2, s.kB1, s.kB2, s.kB3 = ks
+        s.t_fase = s.kB1[1][0] + 0.04 - 0.08                              # 1ª linha B: troca de frase + carimbo "?"
+        s.t_exato = s.kB2[1][0]; s.t_gfim = w0[-1]["t0"]
         s.t_sai_gancho = s.F[1][0] - 0.12
         s.t_gtear = s.F[1][0] - 0.36                                      # o cupom em branco é arrancado
         cg = cupom_gancho(); s.cg = cg
@@ -397,7 +400,7 @@ class Peca:
         s.t_baixe = s.F[8][0]
         s.t_cta = s.t_baixe - 0.36
         s.t_sai5 = s.t_cta - 0.22
-        s.t_leve = P("leve", 8)
+        s.t_leve = P(v["cta_ancora"], 8)
         s.t_nota = max(s.t_leve - s.t_cta, 2.4)
         s.dur = round(max(s.t_cta + mm.CTA_DUR, s.F[8][1] + FIM_CTA), 3)
         cl = cupom_limpo(); s.cl = cl; LL = [(0.0, 0.0), (s.t_print2, 0.0)]; tt = s.t_print2
@@ -414,7 +417,8 @@ class Peca:
     # ---------- legenda ----------
     def legenda_blocos(s):
         tp = s.tp
-        cortes = {1: ["Você vai pra trocar o óleo…", "e sai com mais três itens", "na nota, sem saber", "se precisava."],
+        cortes, dest = s.v["cortes"], s.v["dest"]
+        _cortes_f41 = {1: ["Você vai pra trocar o óleo…", "e sai com mais três itens", "na nota, sem saber", "se precisava."],
                   2: ["E o que precisava", "mesmo às vezes", "fica pra trás."],
                   3: [None, "você cadastra a sua moto:", "o seu modelo,", "o seu ano."],
                   4: ["Ele mostra a saúde", "da sua moto", "e, pela quilometragem", "dela, quais", "componentes precisam",
@@ -423,8 +427,9 @@ class Peca:
                   6: ["E guarda o histórico", "de tudo que foi feito."],
                   7: ["Na oficina, você", "já chega sabendo", "o que trocar:", "não gasta à toa", "e evita prejuízo,",
                       "#trocando sempre na hora certa."]}
-        dest = {1: "óleo|três|itens", 2: "precisava|trás", 3: "moto|modelo|ano", 4: "saúde|quilometragem|troca|lubrificação|revisão|quando",
+        _dest_f41 = {1: "óleo|três|itens", 2: "precisava|trás", 3: "moto|modelo|ano", 4: "saúde|quilometragem|troca|lubrificação|revisão|quando",
                 5: "óleo|vela|fluido", 6: "histórico", 7: "sabendo|trocar|toa|prejuízo"}
+        if cortes is None: cortes, dest = _cortes_f41, _dest_f41
         s.blocos = []
         for f, lista in cortes.items():
             pal = [p for p in tp["palavras"] if p["fala"] == f]; i = 0
@@ -441,7 +446,7 @@ class Peca:
                 s.blocos.append(dict(txt=c, ini=b[0]["t0"] - 0.05, fim=b[-1]["t1"] + 0.3, dest=dest[f], f=f)); i += n
             assert i == len(pal), (f, i, len(pal))
         w0 = " ".join(p["w"] for p in tp["palavras"] if p["fala"] == 0)
-        assert w0 == " ".join(k[0] for k in (s.kA1, s.kA2, s.kB1, s.kB2, s.kB3)), w0
+        assert w0 == " ".join(k[0] for k in (s.kA1, s.kA2, s.kB1, s.kB2, s.kB3) if k[0]), w0
         for i, b in enumerate(s.blocos[:-1]):
             if s.blocos[i + 1]["ini"] - b["fim"] < 0.7: b["fim"] = s.blocos[i + 1]["ini"]
         for b in s.blocos:
@@ -703,13 +708,15 @@ class Peca:
         if fA < 1:
             tm1 = mm.cabe(s.kA1[0], 800, 134, 740, 1)[0]; tm2 = mm.cabe(s.kA2[0], 700, 84, 740, 1)[0]
             kin(img, s.kA1[0], W / 2, 1000 + dy - 90 * fA, 800, tm1, s.kA1[1], t, alpha=a * (1 - fA))
-            kin(img, s.kA2[0], W / 2, 1170 + dy - 90 * fA, 700, tm2, s.kA2[1], t, cor=(206, 218, 238), dest="oficina", alpha=a * (1 - fA))
+            kin(img, s.kA2[0], W / 2, 1170 + dy - 90 * fA, 700, tm2, s.kA2[1], t, cor=(206, 218, 238), dest=s.v["gancho_dest"], alpha=a * (1 - fA))
         if t >= s.t_fase - 0.1:
-            tb1 = mm.cabe(s.kB1[0], 800, 140, 740, 1)[0]; tb2 = mm.cabe(s.kB2[0], 800, 126, 740, 1)[0]; tb3 = mm.cabe(s.kB3[0], 700, 72, 740, 1)[0]
+            tb1 = mm.cabe(s.kB1[0], 800, 140, 740, 1)[0]; tb2 = mm.cabe(s.kB2[0], 800, 126, 740, 1)[0]
+            yb = (990, 1146, 1318) if s.kB3[0] else (1040, 1210, 0)       # sem 3ª linha: as duas descem pro centro
             mm.brilho(img, W / 2, 1130 + dy, 420, mm.LIMAO, 0.10 * a * ease(prog(t, s.t_fase, 0.4)))
-            kin(img, s.kB1[0], W / 2, 990 + dy, 800, tb1, s.kB1[1], t, cor=mm.LIMAO, alpha=a)
-            kin(img, s.kB2[0], W / 2, 1146 + dy, 800, tb2, s.kB2[1], t, cor=mm.LIMAO, alpha=a)
-            kin(img, s.kB3[0], W / 2, 1318 + dy, 700, tb3, s.kB3[1], t, alpha=a)
+            kin(img, s.kB1[0], W / 2, yb[0] + dy, 800, tb1, s.kB1[1], t, cor=mm.LIMAO, alpha=a)
+            kin(img, s.kB2[0], W / 2, yb[1] + dy, 800, tb2, s.kB2[1], t, cor=mm.LIMAO, alpha=a)
+            if s.kB3[0]:
+                tb3 = mm.cabe(s.kB3[0], 700, 72, 740, 1)[0]; kin(img, s.kB3[0], W / 2, yb[2] + dy, 700, tb3, s.kB3[1], t, alpha=a)
 
     def marca(s, img, t):
         """'No app MinhaMoto': ícone + nome no alto, ENTRANDO JUNTO com o celular (sem tela vazia depois do rasgo)."""
@@ -763,7 +770,7 @@ class Peca:
             mm.LIMAO = limao
         pn = prog(tc, s.t_nota, 0.5)
         if pn > 0:
-            mm.texto(img, "Leve a lista na próxima revisão", W / 2, 1236 + 14 * (1 - ease(pn)), 600, 40, (214, 226, 246), ease(pn), "lista", mm.LIMAO)
+            mm.texto(img, s.v["cta_nota"], W / 2, 1236 + 14 * (1 - ease(pn)), 600, 40, (214, 226, 246), ease(pn), s.v["cta_nota_dest"], mm.LIMAO)
 
 
 # =====================================================================================================================
@@ -937,12 +944,12 @@ def carimbo():
 # saída
 # =====================================================================================================================
 def caminhos(g):
-    base = os.path.join(voz.PECAS, f"R1-{N} - {NOME} - {g}")
+    base = os.path.join(voz.PECAS, f"{g} - {VARS[g]['nome']}") if g in VARS else os.path.join(voz.PECAS, f"R1-{N} - {NOME} - {g}")
     return base + ".mp4", base + " - folha.jpg", base + " - recortes.jpg"
 
 def tempos_chave(pc):
     P = pc.P
-    return dict(primeiro=0.0, nunca=0.6, sem_saber=pc.t_fase + 0.35, exatamente=P("exatamente", 0) + 0.35, gancho_fim=P("fazer.", 0) + 0.2,
+    return dict(primeiro=0.0, nunca=0.6, sem_saber=pc.t_fase + 0.35, exatamente=pc.t_exato + 0.35, gancho_fim=pc.t_gfim + 0.2,
                 rasgo_g=pc.t_gtear + 0.15, oleo_cupom=pc.t_oleo_p + 0.5,
                 tres_itens=pc.t_tot + 0.5, duvida=pc.t_duvida[2] + 0.2, esquecido=pc.t_cai + 0.35, total=pc.t_verm + 0.2,
                 rasgo=pc.t_rasga + 0.18, marca=P("MinhaMoto", 3) + 0.3, garagem=pc.t_cel + 0.9, modelo=P("modelo,", 3) + 0.3,
@@ -967,6 +974,7 @@ def confere(pc):
         assert not mm.fora_da_area((W / 2 - w / 2, cy - 48, W / 2 + w / 2, cy + 48), True), b
     assert 610 - mm.larg("MinhaMoto", 800, 96) / 2 >= 232 + 80 and 610 + mm.larg("MinhaMoto", 800, 96) / 2 <= mm.TX1   # marca ao lado do ícone
     for k, p, m in ((pc.kA1, 800, 134), (pc.kA2, 700, 84), (pc.kB1, 800, 140), (pc.kB2, 800, 126), (pc.kB3, 700, 72)):
+        if not k[0]: continue
         assert mm.larg(k[0], p, mm.cabe(k[0], p, m, 740, 1)[0]) <= 740, k
     assert W / 2 - 310 + 40 >= mm.TX0 and W / 2 + 310 - 40 <= mm.TX1
     assert W / 2 + 310 + 34 + 23 <= mm.TX1                                   # selinho "?"
@@ -1001,6 +1009,11 @@ def main():
                       rec_jpg, rotulos=["1º quadro", "gancho: sem saber", "+3 itens na nota", "a moto dele: modelo", "saúde 89%", "manutenção",
                                         "peças certas", "400 → 130", "na hora certa", "CTA"])
     print(mp4); print(folha_jpg); print(rec_jpg)
+
+# F4-1 (aprovado em 14/12): o texto do gancho, da legenda e do CTA que o motor usava fixo.
+VAR_F41 = dict(nome=NOME, gancho=["Nunca mais", "chegue na oficina", "sem saber", "exatamente", "o que precisa fazer."], gancho_dest="oficina",
+               cta_ancora="leve", cta_nota="Leve a lista na próxima revisão", cta_nota_dest="lista", cortes=None, dest=None)
+from variacoes_f4 import VARIACOES as VARS      # F4-2, F4-3...
 
 if __name__ == "__main__":
     main()
