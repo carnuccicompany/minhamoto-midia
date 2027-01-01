@@ -452,8 +452,10 @@ class Peca:
         for b in s.blocos:
             if b["f"] == 2 and b["fim"] > s.t_marca: b["fim"] = s.t_marca
             b["alto"] = 3 <= b["f"] <= 6                                  # cenas do app: legenda em cima
-            if b["f"] == 7 and b["fim"] > s.t_selo: b["fim"] = s.t_selo
+            if b["f"] == 7 and b["fim"] > s.t_selo - 0.15: b["fim"] = s.t_selo - 0.15         # o selo "Na hora certa" entra sozinho
         s.blocos[-1]["fim"] = min(s.blocos[-1]["fim"] + 0.2, s.t_cta)
+        for b in s.blocos:
+            if b["f"] == 7: b["fim"] = min(b["fim"], s.t_selo - 0.15)                 # nem o último bloco passa do selo
         s.leg_tam = LEG_TAM
         while max(mm.larg(b["txt"], 800, s.leg_tam) for b in s.blocos) > 700: s.leg_tam -= 2
 

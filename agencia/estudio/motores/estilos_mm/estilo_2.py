@@ -712,13 +712,13 @@ DEST = {0: "injeção", 2: "conserta-motor", 3: "luz", 4: "troca|lubrificação|
 ANC = dict(acende="acende", motor="em conserta-motor", abre="abre", segundos="em segundos", sabe="sabe", luz="luz", significa="significa",
            fazer="o que fazer", troca="troca", lub="lubrificação", rev="revisão", evitar="evitar", expl="Explicado")
 VARS = {}          # preenchido no fim do arquivo: "F2-2": dict(nome, leg, dest, anc)
-VOZ_N, VOZ_G, SAIDA = N_PECA, "G1", None
+VOZ_N, VOZ_G, SAIDA, CTA_NOTA = N_PECA, "G1", None, None
 MARCA = "minhamoto"                           # sempre em azul claro oficial (regra de 10/12)
 
 def _limpa(x): return "".join(ch for ch in x.lower() if ch.isalnum() or ch == "-")
 
 def prepara(g):
-    global TP, LEG, DEST, ANC, VOZ_N, VOZ_G, SAIDA
+    global TP, LEG, DEST, ANC, VOZ_N, VOZ_G, SAIDA, CTA_NOTA
     if g in VARS:                                          # variação: F2-2, F2-3...
         v = VARS[g]; LEG, DEST = v["leg"], v["dest"]; ANC = dict(ANC, **v.get("anc", {})); VOZ_N, VOZ_G = g, "G1"
         SAIDA = os.path.join(PECAS, f"{g} - {v['nome']}")
@@ -735,6 +735,9 @@ def prepara(g):
     if T.acende - T.cp < 0.32: T.cp -= bt
     T.c1 = bate(ft(1)[0] - 0.10)                            # painel -> piloto pensando
     if T.c1 < ft(0)[1] - 0.05: T.c1 += bt
+    T.c1_cedo = "c1" in A                                   # gancho longo (variação): corta pro piloto numa palavra do gancho
+    if T.c1_cedo: T.c1 = bate(pt(A["c1"], 0) - 0.10)
+    T.olhares = [(pt(w, 0), v) for w, v in A.get("olhares", [])]   # o piloto vira a cabeça em palavras do gancho
     pal1 = [p for p in tp["palavras"] if p["fala"] == 1]; T.perg = []; cur = []
     for p in pal1:                                          # as três perguntas da fala 1, palavra a palavra
         cur.append(p)
@@ -754,6 +757,8 @@ def prepara(g):
     T.nav2 = max(pt(A["evitar"], 4) - 0.35, T.t_rev + 0.6); T.t_ev = T.nav2 + NAV + 0.05
     # fala 5: volta pra explicação da PGM-FI
     T.nav3 = max(ft(5)[0] - 0.25, T.t_ev + 0.6); T.causa = T.nav3 + 0.62; T.expl = max(pt(A["expl"], 5), T.causa + 0.6)
+    if g in VARS and "cta_nota" in VARS[g]:
+        n_txt, n_dest, n_anc = VARS[g]["cta_nota"]; CTA_NOTA = (n_txt, n_dest, pt(n_anc, 6))
     T.cta = ft(6)[0] - 0.05; T.sai = max(T.cta - 0.28, ft(5)[1] + 0.02); T.dur = round(T.cta + max(mm.CTA_DUR, ft(6)[1] - T.cta + 0.7), 3)
     T.cont = []
     T.leg = []; T.dest = []
@@ -774,8 +779,9 @@ def legenda(img, t):
     """Bloco do momento; cada palavra entra quando é falada. 'MinhaMoto' em azul claro, palavras-chave em limão."""
     for i, b in enumerate(T.leg):
         fim = min(T.leg[i + 1][0]["t0"] - 0.04 if i + 1 < len(T.leg) else 1e9, b[-1]["t1"] + 0.45)
-        if b[0]["fala"] == 0: fim = min(fim, T.c1)                      # a legenda do gancho sai antes do primeiro balão
-        if b[0]["fala"] == 5: fim = min(fim, T.sai)                     # e a última sai junto com o celular
+        if b[0]["fala"] == 0: fim = min(fim, T.q[0] - 0.05 if T.c1_cedo else T.c1)   # a legenda do gancho sai antes do primeiro balão
+        if b[0]["fala"] == 5:                                           # e a última sai junto com o celular
+            fim = min(b[-1]["t1"] + 0.75, T.cta) if VOZ_N != N_PECA and i == len(T.leg) - 1 else min(fim, T.sai)   # variação: a frase final fica legível
         if not (b[0]["t0"] - 0.04 <= t < fim): continue
         tam = T.leg_tam; x = W / 2 - mm.larg(" ".join(p["w"] for p in b), 800, tam) / 2
         for p in b:
@@ -874,6 +880,9 @@ def cena_fora(t):
     dist, est = _andando(t); mt, R, tr, Rg = moto(**est); u = prog(t, T.c1, T.c2 - T.c1)
     q1, q2, q3 = T.q; e = lambda a, d=0.4: ease_io(prog(t, a, d))
     incl = 6 + 26 * e(T.c1 + 0.05, 0.35) - 20 * e(q2 - 0.1) + 22 * e(q3 - 0.1); vira = -20 * e(q2 - 0.1) + 14 * e(q3 - 0.1); tomba = 11 * e(q3 - 0.05)
+    if T.olhares:                                           # olha pra um lado e pro outro durante o gancho; volta antes do 1º balão
+        marcos = T.olhares + [(q1 - 0.45, 0.0)]; ant = 0.0
+        for t0, v in marcos: vira += (v - ant) * e(t0 - 0.1, 0.45); ant = v
     pose = dict(POSE_PILOTANDO, olha=(incl, vira, tomba)); pl = piloto(pose, R, tr)
     pos = (lerp(1.70, 1.20, u), lerp(1.38, 1.30, u), lerp(4.05, 3.60, u)); cam = camera(pos, (-0.02, 1.16, 0.55), lerp(41, 38, u), centro=(540, 1335))
     img = acaba(render3d(mundo(dist, t, [mt, pl], corredor=True), cam))
@@ -1037,6 +1046,9 @@ def cena_cta(t):
         mm.LIMAO = mm.AZUL_CLARO; mm.cta(img, tl, fundo=False)
     finally:
         mm.LIMAO = limao
+    if CTA_NOTA:                                                             # resto da fala do CTA, pequeno, embaixo do botão
+        pn = prog(tl, max(CTA_NOTA[2] - T.cta, 2.4), 0.5)
+        if pn > 0: mm.texto(img, CTA_NOTA[0], W / 2, 1236 + 14 * (1 - ease(pn)), 600, 40, (214, 226, 246), ease(pn), CTA_NOTA[1], mm.LIMAO)
     ag2 = prog(tl, 1.0, 0.5)                                                 # a metade de cima também não congela: brilhos piscando em volta do logo
     for i, (dx, dy) in enumerate(((-300, 340), (300, 360), (-370, 560), (370, 560), (-200, 270), (215, 260))):
         f = (tl * 0.75 + i * 0.29) % 1.0; kk = math.sin(math.pi * f) * ag2
