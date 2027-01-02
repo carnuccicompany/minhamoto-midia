@@ -1,5 +1,5 @@
 {
- "rodada": "2027-01-01T21:39:00-03:00",
+ "rodada": "2027-01-02T08:39:00-03:00",
  "ok": true,
  "tarefas": {
   "resumo": "todas as MM habilitadas com último run SUCCEEDED (Vigia = esta rodada, PENDING); nada re-disparado.",
@@ -17,7 +17,7 @@
  "pendentes_aprovacao": 0,
  "tiktok_916": "118/118",
  "acoes": [
-  "Mesa de Demandas NÃO disparada: já rodou hoje (disparo 08h40 + cobrança 17h54 no quadro)",
+  "Mesa de Demandas disparada 1x (08h40): P1 trafego-1 com prazo vencido em 01/01 e master-3 aberta, Mesa não rodou hoje",
   "Publicador não disparado: publicar.yml desligado pelo Léo (esperado)"
  ],
  "alertas": [
@@ -29,21 +29,21 @@
  "insights_diario": {
   "data_utc_hoje": "2027-01-02",
   "alerta": false,
-  "ultimo_arquivo": "dados/insights-2027-01-01.json",
+  "ultimo_arquivo": "dados/insights-2027-01-02.json",
   "erros": [],
-  "linha": "insights-2027-01-01.json coletado 07h17 BRT · aguardando cron 23h41 · erros vazio"
+  "linha": "insights-2027-01-02.json coletado 06h37 BRT · erros vazio"
  },
  "segredos": "vigia_segredos ok",
  "demandas": {
   "P1_aberta": [
-   "D-20261231-trafego-1 (prazo 01/01 12h vencido, cobrança 1 em 17h54)",
+   "D-20261231-trafego-1 (prazo 01/01 12h vencido)",
    "D-20261231-master-3 (prazo 04/01)"
   ],
   "atrasadas_2d+": [],
   "P1_entregue_aguardando_conferencia": [
    "D-20261225-professor-1"
   ],
-  "mesa": "Mesa já rodou 01/01 (disparada pelo Vigia 08h40; cobrança 17h54): não disparada"
+  "mesa": "Mesa disparada 02/01 08h40 (P1 aberta, ainda não tinha rodado hoje)"
  },
  "avaliacoes_play": {
   "demanda": "D-20261126-dados-3",
