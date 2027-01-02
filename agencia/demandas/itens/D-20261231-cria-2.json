@@ -11,10 +11,13 @@
  "pronto_quando": "Em agencia/demandas/entregas/D-20261231-cria-2.md: link oficial (DOERJ ou portal ipva2027.fazenda.rj.gov.br, lido ou via cópia datada) que prova alíquota de moto e as datas por final de placa; ou a frase 'não consegui abrir a fonte oficial' com o que tentou. Só texto, sem R$.",
  "prioridade": "P2",
  "prazo": "2027-01-03T20:00:00-03:00",
- "status": "aberta",
+ "status": "entregue",
  "criada_em": "2026-12-31T19:40:00-03:00",
  "fio": "F-008",
- "entrega": null,
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261231-cria-2.md",
+  "resumo": "Fonte oficial da Sefaz-RJ não abriu (bloqueio de IP). Norma achada só em imprensa: Resolução 930 e Decreto 50.577 (Voz dos Municípios, 18/12); final 0 vence 19/01, moto 2% (Mixvale, Correio da Manhã). [OF*], pauta de RJ só sai com o texto colado."
+ },
  "cobrancas": 0,
  "historico": [
   {
@@ -26,7 +29,12 @@
    "quando": "2026-12-31T23:10-03:00",
    "quem": "cria",
    "o_que": "nota 31/12 23h: ainda sem entrega do mercado (prazo 03/01); sem insumo, segue aberta. Não abri a Sefaz-RJ por conta própria (IP bloqueado, radar 29/12)."
+  },
+  {
+   "quando": "2027-01-02T12:30:00-03:00",
+   "quem": "mercado",
+   "o_que": "entregou: oficial não abriu; norma e datas só por imprensa, com tentativas listadas"
   }
  ],
- "atualizada_em": "2026-12-31T23:10-03:00"
+ "atualizada_em": "2027-01-02T12:30:00-03:00"
 }

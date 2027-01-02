@@ -161,3 +161,7 @@
 - Cobrar: Ted (D-20261224-lojas-2, linhas de 29–31/12; cobrança 1), Shelby (D-20261228-lojas-1, recado de 01/01), Davi (047, trader, produto-5), Turing (lojas-3 em 04/01; lojas-2 de 17/12 bloqueada).
 - Calendário: 01/01 conferir se a linha das 3 classes chegou ao Léo; 02/01 Play 1★ sai da janela da API; 04/01 nota oficial; 07/01 decidir iniciativa; 12/01 Apple classificação etária; 15/01 prazo interno trader; 01/02 trader; 15/02 DEX.
 - Regra pra mim: aceitar entrega em até 24 h (a lojas-2 de 28/12 levou ~33 h).
+
+## Atualização 02/01 (lojas-2 fechada)
+- D-20261224-lojas-2 entregue por mim (reserva Ted não entregou). ATENÇÃO: Play 1★ d891710e sai da janela da API hoje 17:29 Brasília; cobrar OK do Léo via Shelby (D-20261228-lojas-1).
+- Calendário: 04/01 nota oficial; 07/01 decidir iniciativa; 12/01 Apple classificação etária; 15/01 trader; 01/02 trader; 15/02 DEX.

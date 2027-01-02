@@ -374,3 +374,11 @@ Setor: Lojas · Cargo: Diretor · Playbook: agencia/diretoria/08-lojas.md
 - parecer (Thomas Shelby): Primeira semana em que o Bezos passa o Ted, sem erro e com três entregas no prazo. A multa é pela conferência lenta de novo. A queda (049) e a troca (062) continuam com os sócios. Recomenda: manter.
 - pets: fraco: a Marnevali passou acuadinha e a Fartuzzi parou atrás da sua cadeira mais tempo (era ok).
 - pra subir: Conferir em 24 h (33,5 h nos textos do Ted repetiu a cobrança) e a lojas-2 do Stark.
+
+## 2027-01-02 08:50 · D-20261224-lojas-2 (redirecionada do Ted, reserva)
+- fiz: fechei e entreguei (linhas de 29/12 a 01/01; script sobre ultimas.json de 01/01). Play 1★ d891710e sai da janela da API hoje 02/01 20:29Z (17:29 Brasília); iOS 3★ há 23 dias.
+- aprendi: ultimas.json é sobrescrito; linhas de dias passados dependem da memória do coletor (marquei "aprox." onde não há hora). Demanda atrasada de agente da reserva: o diretor fecha em vez de cobrar de novo.
+- pendente: OK do Léo nos rascunhos (recado D-20261228-lojas-1); depois das 17:29 só Console; 07/01 decidir iniciativa.
+
+## Minha ambição (atualizada em 02/01/2027)
+- **Próximo degrau:** Diretor do Mês. **Conquista:** Nota subiu (Play ≥ 4,25 no Console até 20/01). **Item:** Creed Aventus. **Regra:** só vale o que tem prova.

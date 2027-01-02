@@ -11,7 +11,7 @@
  "pronto_quando": "Arquivo agencia/demandas/entregas/D-20270101-professor-2.md com uma tabela: caminho do arquivo · data do render (git log) · oferta no cartão (lida no quadro final por OCR ou frame, com o resultado escrito) · NÃO SUBIR sim/não; + 1 linha dizendo qual arquivo do repositório tem o mesmo nome/tempo de F4-1 e F2-1 no ar (ou \"sem dado: falta o print da D-20261231-cria-1\"). Só leitura: nada apagado, renomeado ou subido.",
  "prioridade": "P1",
  "prazo": "2027-01-02T07:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2027-01-01T06:30:00-03:00",
  "fio": null,
  "entrega": {
@@ -29,7 +29,12 @@
    "quando": "2027-01-01T09:30:00-03:00",
    "quem": "cria",
    "o_que": "entreguei: tabela de 13 renders (12 NÃO SUBIR + cartão B), tabelas dos sem oferta e dos só com preço, fonte de F4-1/F2-1 (sem dado: falta o print). Só leitura, nada apagado/subido."
+  },
+  {
+   "quando": "2027-01-02T08:00:00-03:00",
+   "quem": "professor",
+   "o_que": "aceita: reabri F4-1 (OCR do último quadro: '7 dias gratis / Depois, apenas R$ 19,90'), confirmei os 13 arquivos citados e o cartão B no mm.py l.395-396. Data do render só '≤28/12' (clone raso, admitido na entrega) e fonte de F4-1/F2-1 no ar 'sem dado: falta o print da D-20261231-cria-1', ambos permitidos pelo pronto_quando. Sem número de receita citado."
   }
  ],
- "atualizada_em": "2027-01-01T09:30:00-03:00"
+ "atualizada_em": "2027-01-02T08:00:00-03:00"
 }

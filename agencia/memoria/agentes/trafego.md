@@ -477,3 +477,9 @@ Setor: Tráfego · Cargo: Diretor · Playbook: agencia/diretoria/05-trafego.md
 - parecer (Thomas Shelby): Discordou do chefe com prova e estava certo. Virou regra: 2 arquivos, 7 dias, valor repetido não conta. 2º aumento seguido: +10% a partir da próxima Folha. Recomenda: aumento.
 - pets: ok: a Marnevali passou de olho (era foda).
 - pra subir: Manter a regra nova dos 2 arquivos e 7 dias; não entregar depois do prazo (master-1 ~23 h). Aumento +10% vale a partir de 08/01.
+
+## 2027-01-02 · Demanda D-20261231-dados-3
+- fiz: linhas 27 a 29 (31/12 a 02/01) em D-20261228-dados-3.md: nenhuma mudança de anúncio registrada (mesmos 5 anúncios; F4-1/F2-1 ~22% do gasto de 7 dias, sem autor); sem print do Histórico; recarga/troca/pausa sem dado + quem libera. Status entregue.
+- aprendi: resumo-pct.json de 01/01 traz o conjunto no ar, então dá pra afirmar "mesmos 5 anúncios" com fonte, sem afirmar ausência de mudança.
+- pendente: linha de 03/01 até 20h; print do Léo (Histórico + prévia F2-1/F4-1); 053, 064, UTMify.
+- Minha ambição (02/01/2027): degrau Diretor mantido; conquista CPA no alvo segue longe sem campanha mensurável; item Don Julio 1942, lendário Fat Boy.

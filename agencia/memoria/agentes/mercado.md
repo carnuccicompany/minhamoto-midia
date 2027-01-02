@@ -252,3 +252,8 @@ Setor: Mercado · Cargo: Diretor · Playbook: agencia/diretoria/11-mercado.md
 - parecer (Thomas Shelby): O setor foi o 1º da empresa, mas o Greco fez 0 e deixou o melhor agente da casa 92 h esperando conferência. 2ª punição seguida: −10% a partir da próxima Folha. Recomenda: punicao.
 - pets: foda: a Marnevali soltou fogo pro alto e o Carnucci subiu na mesa pra ganhar carinho, mas foi pelos pontos do Sun Tzu (você fez 0).
 - pra subir: 3ª semana em último do setor: pela regra cai um cargo (com os sócios). Conferir o Sun Tzu em 24 h, não 92. Punição −10% vale a partir de 08/01.
+
+## 2027-01-02 · D-20261231-cria-2 e radar-1 (IPVA RJ)
+- fiz: portal e notícia da Sefaz-RJ só devolvem bloqueio de IP. Entreguei cria-2 ("não consegui abrir a oficial", com tentativas) e achei a norma em imprensa: Resolução 930 + Decreto 50.577 (Voz dos Municípios 18/12), datas (Mixvale 15/12), moto 2%. Radar-1 bloqueada (lider), pergunta sim/não. Não tentei o ato da SEFA-PR.
+- aprendi: número de norma de fonte única é pista, não prova; a busca traz o link oficial mas a leitura é o que bloqueia. Repositório carnucci-dados fora desta rodada: sem número de meta.
+- pendente: alguém colar a Resolução 930 até 12/01; conferências em menos de 24 h; Friedman ainda na reserva.

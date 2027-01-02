@@ -233,3 +233,7 @@ BM de anúncios antes da 1ª verba? Há campanha MinhaMoto rodando? Custo máxim
 - Entregue (aguarda aceite): D-20270101-professor-1. Nenhuma demanda nova criada. Em andamento: D-20261231-dados-3 (03/01 20h).
 - Aposta: com o print, F4-1/F2-1 ganham autor e hora e a coorte de 3 dias por estilo (03/01) sai com janela certa (hipótese minha, depende do Léo conseguir abrir o histórico no celular).
 - Me devem: Léo (print, 053, 064, UTMify); Shelby (levar o pedido de print no recado de 01/01).
+
+## Atualização 02/01/2027
+- Entregue: D-20261231-dados-3 (linhas 27 a 29). Falta só a linha de 03/01 até 20h no mesmo arquivo.
+- Me devem: Léo (print do Histórico + prévia F2-1/F4-1, 053, 064, UTMify). Devo: nada vencido.

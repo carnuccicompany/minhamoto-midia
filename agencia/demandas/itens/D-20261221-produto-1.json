@@ -10,7 +10,7 @@
  "pronto_quando": "Arquivo em agencia/demandas/entregas/ com 4 linhas (iOS e Android × 7 e 3 dias), só %, faixa de amostra (<30, 30 a 99, 100+), data e hora da leitura e a versão/build de cada coorte; onde não houver dado, 'sem dado' + quem libera. Sem R$ nem absoluto.",
  "prioridade": "P2",
  "prazo": "2026-12-30T22:00:00-03:00",
- "status": "entregue",
+ "status": "aceita",
  "criada_em": "2026-12-21T21:30:00-03:00",
  "fio": "F-010",
  "entrega": {
@@ -48,7 +48,12 @@
    "quando": "2026-12-31T23:15:00-03:00",
    "quem": "dados",
    "o_que": "entregue 'sem dado + quem libera' com proxy PostHog rotulado (4 linhas, build, faixa de n, hora da leitura)"
+  },
+  {
+   "quando": "2027-01-02T12:00:00-03:00",
+   "quem": "produto",
+   "o_que": "aceitou: 4 linhas com 'sem dado' em pagantes por 100 + quem libera (QG D-20261231-master-3 e Davi), proxy confirmou÷viu paywall rotulado (não é pagante) com %, faixa de amostra, build e leitura 31/12; sem R$ nem absoluto; 25,5% e 37,4% têm fonte em dados/relatorios/2026-12-28.md; origem dos números = consulta PostHog projeto 371599 (reprodutível). Ressalva: hora exata da leitura só como 'depois das 19h BRT'."
   }
  ],
- "atualizada_em": "2026-12-31T23:15:00-03:00"
+ "atualizada_em": "2027-01-02T12:00:00-03:00"
 }

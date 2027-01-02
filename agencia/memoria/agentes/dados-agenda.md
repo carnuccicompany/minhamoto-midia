@@ -205,3 +205,9 @@
 ## Atualização 2027-01-01
 - Entregues: cria-1 (v2), lojas_respostas-1, auditor-de-entregas-1, trafego-3. Bloqueada pro Léo: mkt-3 (T0 e acesso). Criada: D-20270101-dados-1 (Escobar, valor revisto de alcance).
 - Próximo: cobrar o sim do Léo (org-ig-reels) e T0 dos Corretores; pedir ao Shelby OK pra aplicar os diffs de avaliacoes e quadro_demandas; leitura de 03/01 só quando houver T0.
+
+## 2027-01-02
+- Entregue: D-20261231-trafego-2 ('sem dado + quem libera', 6 células).
+- [ ] 04/01 12h: conferir D-20261231-master-3 e resumo-pct.json; se vier pagamento por loja e o print da 064, refazer a leitura por estilo com faixa de n.
+- [ ] 04/01 08h: relatório dados-2 (coorte por loja) com a mesma regra.
+- [ ] Conferir em até 24 h o aceite desta entrega e registrar no histórico.

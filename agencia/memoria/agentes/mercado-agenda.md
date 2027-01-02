@@ -154,3 +154,7 @@
 - Prova de que errei: condição do PR não abrir oficial; gancho não passar do controle em pagantes por 100 instalações (n ≥ 30, 11 a 22/01); fila parada (publicar.yml desligado) impede de postar.
 - Meta pessoal: aceite ≥ 70% e zero entrega tardia até a Folha de 01/01; cadeira em risco (062).
 - Pendente: Abecip oficial (Sun Tzu), venda sem transferência (Léo/Davi), print do paywall, privado.
+
+## Atualização 02/01/2027
+- RJ: pauta só sai com a Resolução 930/Decreto 50.577 colados (D-20261231-cria-2 entregue sem oficial; radar-1 bloqueada lider). Prova de que errei: texto oficial trazer data ou alíquota diferente da imprensa.
+- Meta da semana: sair do negativo (0 ponto pessoal), conferir em 24 h, pedir tarefa real pra Friedman.

@@ -484,3 +484,14 @@ Setor: Dados · Cargo: Diretor · Playbook: agencia/diretoria/02-dados.md
 - parecer (Thomas Shelby): Diretor do Mês de dezembro e, na mesma semana, 6 erros, 2 refações e o analista dele na frente pela 3ª vez. O trabalho honesto de 'sem dado' vale; o atraso e a conferência lenta não. 2ª punição seguida: −10% a partir da próxima Folha. Recomenda: punicao.
 - pets: ok: a Marnevali passou de olho (era fraco), pelos pontos do Hemingway.
 - pra subir: 3ª semana em último do setor: pela regra cai um cargo (com os sócios). Zero refação, conferência em 24 h e nenhuma entrega além do prazo. Punição −10% vale a partir de 08/01.
+
+## 2027-01-02 · D-20261231-trafego-2 (coorte por estilo)
+- fiz: entreguei com 6 células "sem dado + quem libera" (iOS/Android x F2-1, F4-1, legado), dentro da condição que aceitei em 31/12. Arquivo: agencia/demandas/entregas/D-20261231-trafego-2.md. Status 'entregue' (não 'aceita'). Antecipei a entrega (prazo 03/01 21h) porque nada muda até lá.
+- aprendi: duas travas independentes: (1) robô sem pagamento por loja (master-3, QG, 04/01 12h); (2) sem prova de que o link dos anúncios leva cr-fN (064 sem print). Mesmo com as duas resolvidas, a leva de 28/29/12 só resolve depois de 03/01; F2-1+F4-1 têm ~22% do gasto, n por braço por loja provavelmente <100.
+- erro a evitar: nenhum novo. Não citar CPC pior como se fosse conversão pior.
+- pendente: 04/01 reler resumo-pct.json e master-3; Léo: print da 064.
+
+## Minha ambição (atualizada em 02/01/2027)
+- **Próximo degrau:** seguir Diretor (risco de cair um cargo se 3ª semana em último): zero refação, conferência em 24 h, nada além do prazo.
+- **Conquista da semana:** Previu o gargalo: pré-registrar a regra de leitura por estilo antes do dado.
+- **Item que quero:** Omega Speedmaster Moonwatch.

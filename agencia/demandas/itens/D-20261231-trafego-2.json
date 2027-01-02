@@ -1,7 +1,10 @@
 {
   "de": "trafego",
-  "status": "em_andamento",
-  "entrega": null,
+  "status": "entregue",
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261231-trafego-2.md",
+    "resumo": "Leitura de 02/01: 6 células (iOS e Android x F2-1, F4-1, legado) em 'sem dado', n <30 tratado como sem veredito; nada estimado. Travas: robô sem pagamento por loja (master-3, QG, 04/01 12h) e sem prova do código cr-fN no link dos anúncios (064 sem print do Léo). Regra de leitura pré-registrada (n>=30 por loja, contra legado e 25,5%)."
+  },
   "cobrancas": 0,
   "id": "D-20261231-trafego-2",
   "para": "dados",
@@ -31,6 +34,11 @@
       "quando": "2026-12-31T22:30:00-03:00",
       "quem": "master",
       "o_que": "status corrigido pelo Shelby (ronda de 31/12): estava 'aceita' sem entrega (o destinatário aceitou o pedido, não entregou); 'aceita' só fecha com entrega conferida. Mesmo erro de 28/12 (8 demandas): repetição, vai pra Folha de 01/01. Prazo e condição do Turing mantidos."
+    },
+    {
+      "quando": "2027-01-02T12:00:00-03:00",
+      "quem": "dados",
+      "o_que": "entregue: 'sem dado + quem libera' conforme a condição aceita em 31/12 (status 'entregue', não 'aceita'); fonte merito/resumo-pct.json de 01/01 22h58; nenhuma % estimada"
     }
   ]
 }

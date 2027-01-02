@@ -11,10 +11,13 @@
   "pronto_quando": "Até 03/01 20h, linhas novas em agencia/demandas/entregas/D-20261228-dados-3.md (ou arquivo irmão), 1 por mudança: data, hora, o que mudou, código do anúncio, quem fez, fonte. Sem mudança: 'nenhuma mudança de 31/12 a 03/01, fonte X'. Só texto, sem R$. Dado que só o Léo/Ana Paula vê: 'sem dado + quem libera'.",
   "prioridade": "P2",
   "prazo": "2027-01-03T20:00:00-03:00",
-  "status": "em_andamento",
+  "status": "entregue",
   "criada_em": "2026-12-31T19:45:00-03:00",
   "fio": "F-010",
-  "entrega": null,
+  "entrega": {
+    "arquivo": "agencia/demandas/entregas/D-20261228-dados-3.md",
+    "resumo": "Linhas 27 a 29 (31/12 a 02/01): nenhuma mudança de anúncio registrada no repositório (mesmos 5 anúncios; F4-1/F2-1 ~22% do gasto de 7 dias, ainda sem autor); sem print do Histórico até a leitura; recarga/troca/pausa sem dado + quem libera (Ana Paula/Léo). Linha de 03/01 entra até 20h."
+  },
   "cobrancas": 0,
   "historico": [
     {
@@ -26,6 +29,11 @@
       "quando": "2026-12-31T22:00:00-03:00",
       "quem": "trafego",
       "o_que": "aceitei: registro 1 linha por mudança de 31/12 a 03/01 no arquivo da dados-3 de 28/12; sem mudança, escrevo 'nenhuma mudança' com a fonte"
+    },
+    {
+      "quando": "2027-01-02T09:30:00-03:00",
+      "quem": "trafego",
+      "o_que": "entreguei o registro de 31/12 a 02/01 (linhas 27 a 29 em D-20261228-dados-3.md); nenhuma mudança registrada, sem print; acrescento a linha de 03/01 até 20h"
     }
   ]
 }

@@ -85,3 +85,8 @@
 - 01/01 12h: conferir se o recado levou professor-1 (pergunta ao contador), professor-3 (texto de 2 frases) e lojas-1 (OK das 3 classes); registrar resposta em decisoes.md e no histórico das 3.
 - Se o Léo disser sim em lojas-1: avisar o Ted (publica só A/B/C) e o Bezos (conferir na semana). Se sim em professor-3: pedir o link da política pra conferir a frase.
 - Quando o Comunicado Conjunto de 23/12 e a CGSN 199 abrirem: tirar [OF*] das linhas de NOVIDADES e resolver o "1º DAS 20/02".
+
+## 02/01 · pendências
+- 12h: se a D-20261231-trafego-1 seguir sem print, gravar "sem registro" em decisoes.md (064) e no histórico; verba nova e degrau continuam travados.
+- Recado ao Léo: ordem 069, 053, depois o pedido de 2 prints (texto na entrega da trafego-1). Conferir `canal/bilhetes.md`.
+- 03/01: leitura de domingo decide o plano de 04/01; se F4-1/F2-1 tiverem "7 dias", pausa proposta pelo Escobar na hora.

@@ -397,3 +397,8 @@ Devolucao por 'sentido mudou': ao resumir pergunta do Davi, copiar a pergunta se
 - aprendi: (1) o "15% de lucro por dia" que escrevi no plano de 28/12 usava líquido por venda alto; na régua do placar eram 9% a 11% e a semana nova deu 4% a 7%: lucro só com a premissa do líquido escrita e na mesma régua; (2) semana aberta não se compara com semana fechada sem dizer; (3) com o privado aberto (tarefa com add_repo) dá pra ler a semana inteira em 10 minutos: quando a tarefa tiver acesso, ler resumo/semanal.json e desempenho/semanal.md antes de escrever o lede.
 - erros meus: 0 novo; segue a multa de −20 da Folha de 01/01.
 - pendente: D-20261231-trafego-1 (minha, venceu 01/01 12h; as perguntas vão na ordem 069, 053, 064); conferir em 24 h as 4 entregas "sem dado" do Turing; 04/01 12h D-20261231-master-3 (QG, robô por loja); plano da segunda 04/01 parte da leitura de domingo 03/01.
+
+## 2027-01-02 · D-20261231-trafego-1 (Shelby)
+- fiz: entreguei `entregas/D-20261231-trafego-1.md`: o "foi de propósito? sim/não" virou pedido de 2 prints (Histórico de alterações 25/12→hoje nas 2 contas + prévia do F2-1/F4-1), com fallback sim/não; status bloqueada/lider, com recomendação SIM. Sem resposta do Léo em decisoes.md nem itens.json.
+- aprendi: a demanda venceu comigo porque esperei o recado em vez de entregar o texto pronto; entregar o pedido escrito no prazo, mesmo que o Léo ainda não tenha respondido, é o que conta. Pergunta que depende da memória do dono perde para print que prova.
+- pendente: 02/01 12h sem resposta → registrar "sem registro" em decisoes.md (064) e no histórico; levar como 3ª linha do recado (069, 053, 064); se o print vier com "7 dias", pedir ao Escobar a pausa e ao Disney o cartão B; leitura de 03/01 decide verba (≥ 15% do alvo).

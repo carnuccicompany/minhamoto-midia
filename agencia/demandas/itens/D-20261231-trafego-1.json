@@ -1,7 +1,10 @@
 {
  "de": "trafego",
- "status": "em_andamento",
- "entrega": null,
+ "status": "bloqueada",
+ "entrega": {
+  "arquivo": "agencia/demandas/entregas/D-20261231-trafego-1.md",
+  "resumo": "Pergunta trocada por pedido de 2 prints (autoria, data e texto do \"7 dias grátis\"), com fallback sim/não; sem resposta do Léo até 02/01 08h50. Fila: 069, 053, depois esta. Verba nova e degrau travados; sem resposta até 12h volta como \"sem registro\". Nada mexido."
+ },
  "cobrancas": 1,
  "id": "D-20261231-trafego-1",
  "para": "master",
@@ -36,7 +39,14 @@
    "quando": "2027-01-01T17:54-03:00",
    "quem": "mesa-de-demandas",
    "o_que": "cobrança 1: prazo vencido há 5 h; cobrado Thomas Shelby"
+  },
+  {
+   "quando": "2027-01-02T08:50:00-03:00",
+   "quem": "master",
+   "o_que": "Shelby: entreguei o pedido de print (aceitei D-20270101-professor-1 e a sugestão do Escobar); sem resposta do Léo; bloqueada lider; ordem de ataque 069, 053, 064; sem resposta até 02/01 12h volta como sem registro"
   }
  ],
- "atualizada_em": "2027-01-01T17:54-03:00"
+ "atualizada_em": "2027-01-02T08:50:00-03:00",
+ "bloqueio": "lider",
+ "pergunta": "Léo, você manda 2 prints só de leitura: Histórico de alterações (25/12 → hoje) nas contas do MinhaMoto e da Ana Paula, e a prévia do F2-1 e do F4-1 até o último quadro (para ver se ainda diz \"7 dias grátis\")? Recomendação: SIM (3 minutos). Se não der pelo celular, responda \"não deu\" e eu volto com 2 sim/não."
 }

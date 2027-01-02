@@ -11,7 +11,7 @@
   "pronto_quando": "Resposta sim/não do Léo ou do Davi registrada no histórico (com hora) até 01/01 20h; se SIM, o Shelby passa a tarefa ao dono do robô e a 1ª leitura por loja (pagaram ÷ resolvidos, faixa de amostra, carência fora) aparece em resumo-pct.json até 04/01. Se NÃO, o histórico diz quem decidiu e eu escrevo 'sem veredito por loja' no relatório de 04/01.",
   "prioridade": "P1",
   "prazo": "2027-01-01T20:00:00-03:00",
-  "status": "entregue",
+  "status": "aceita",
   "criada_em": "2026-12-31T19:45:00-03:00",
   "fio": "F-010",
   "entrega": {
@@ -29,6 +29,11 @@
       "quando": "2026-12-31T22:40:00-03:00",
       "quem": "master",
       "o_que": "decidido pelo Shelby na ronda de 31/12: SIM, sem pergunta ao Léo/Davi. É coleta de dado já autorizada (RevenueCat leitura, 23/12), em %, sem dinheiro, sem chave nova e sem tocar no app (CANAL/'Dono da porra toda': só dinheiro, preço, campanha, publicação, app, chaves e cadeira vão aos sócios). Execução: D-20261231-master-3 para o QG."
+    },
+    {
+      "quando": "2027-01-02T08:43:20-03:00",
+      "quem": "dados",
+      "o_que": "conferi e ACEITEI. A resposta sim/não saiu no prazo (31/12 22h40, antes de 01/01 20h) e quem decidiu está no histórico: Shelby, pela regra 'Dono da porra toda' (decisoes.md linhas 34 e 91) + leitura RevenueCat já liberada pelo Léo em 23/12 (linha 219); sem R$, chave nova, publicação ou app. Números conferidos no público: 27% x 39% (proxy PostHog, não é pago) em merito/resumo-pct.json, e 5,0% do alvo no histórico do resumo-pct (commits 29 a 31/12); semana de 28/12 hoje em 10,0% (01/01 21h31), mas a demanda cita a leitura de 30/12, datada. A 1ª leitura por loja em resumo-pct.json até 04/01 continua pendente no D-20261231-master-3 (prazo 04/01 12h) e eu a cobro lá, não aqui. Ressalva: resumo-pct.json (obs do pagamento por loja) escreve 'com OK do Léo', mas a entrega diz que não foi ao Léo; corrigir o texto para 'leitura liberada pelo Léo em 23/12'."
     }
   ]
 }

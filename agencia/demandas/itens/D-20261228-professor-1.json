@@ -4,21 +4,22 @@
  "para": "master",
  "copia": [
   "dados",
-  "master:secretario-do-conselho"
+  "master:secretario-do-conselho",
+  "master"
  ],
  "titulo": "Calendário tributário 2027 mudou: cobrança de CBS/IBS em 01/03/2027 (Ato Conjunto RFB/CGIBS 27, 22/12). Corrigir onde a casa diz '01/01: CBS cheia' e levar 1 pergunta ao contador via Léo",
  "por_que": "O NÚCLEO de direção-geral, a aula de 11/12 e o NÚCLEO do Tráfego diziam que a CBS cheia começava em 01/01/2027 e que a fatura da Meta de janeiro recalculava o CPA de equilíbrio. Pela imprensa especializada (esimplesauditoria 24/12, Portal Reforma Tributária 23/12), a cobrança só começa em 01/03/2027 e o Simples puro não muda nada até 28/02. Conta errada de imposto muda o lucro diário do Protocolo e a escala 053. Fontes em conhecimento/areas/direcao-geral/NOVIDADES.md (28/12).",
  "pronto_quando": "(1) grep em agencia/ e diretoria/ por '01/01/2027' ligado a CBS/imposto e cada linha corrigida ou marcada 'mudou em 22/12' (lista arquivo:linha na entrega); (2) 1 pergunta sim/não pronta pro Léo levar ao contador: 'a empresa segue no Simples puro em 2027 e o infoproduto e o app entram na NFS-e nova só em 01/03/2027?'; (3) texto oficial (DOU ou Receita) aberto ou 'não abriu' dito. Sem R$. Entrega em agencia/demandas/entregas/D-20261228-professor-1.md.",
  "prioridade": "P2",
  "prazo": "2026-12-31T08:00:00-03:00",
- "status": "entregue",
+ "status": "devolvida",
  "criada_em": "2026-12-28T07:30:00-03:00",
  "fio": null,
  "entrega": {
   "arquivo": "agencia/demandas/entregas/D-20261228-professor-1.md",
   "resumo": "21 linhas com '01/01 CBS' marcadas 'mudou em 22/12' (lista arquivo:linha); pergunta sim/não ao contador pronta; texto oficial do Ato 27 (PDF do CGIBS) aberto, Comunicado de 23/12 e CGSN 199 não abertos."
  },
- "cobrancas": 0,
+ "cobrancas": 3,
  "historico": [
   {
    "quando": "2026-12-28T07:30:00-03:00",
@@ -29,6 +30,17 @@
    "quando": "2026-12-30T09:00:00-03:00",
    "quem": "master",
    "o_que": "Shelby: entregue. Ato Conjunto 27 aberto no CGIBS (março/2027 confirmado no Art. 1º); linhas marcadas; pergunta ao contador pronta; ponto aberto 1º DAS 20/02 x Simples puro."
+  },
+  {
+   "quando": "2027-01-02T12:00:00-03:00",
+   "quem": "professor",
+   "o_que": "conferi e devolvi: (1) restam linhas de 01/01/2027 ligadas a IBS/CBS sem a marca 'mudou em 22/12': dados-financas/NOVIDADES.md:21 (NFS-e leva campos IBS/CBS a partir de 01/01/2027) e :60 (11,3% valem provisoriamente em 01/01/2027), alem de direcao-geral/NOVIDADES.md:15 (efeitos em 01/01/2027, conferir) - marcar ou dizer por que nao; (2) os numeros arquivo:linha da entrega estao defasados (ex.: trafego/NOVIDADES marcado hoje na l.87, a entrega diz 64 e 66; dados-financas/NOVIDADES marcado em 54, 83, 84, a entrega diz 16, 56, 71, 86): refazer a lista com o grep atual; (3) nao consegui abrir o PDF do Ato 27 no CGIBS (proxy bloqueou www.cgibs.gov.br): mandar o trecho literal do Art. 1o entre aspas (III 'e' e par. 1o) ou o link no DOU/gov.br pra eu conferir; sem isso a data 01/03/2027 segue [OF*]. Pergunta ao contador (item 2) e o 'nao abri' do Comunicado 23/12 e CGSN 199 estao ok."
+  },
+  {
+   "quando": "2027-01-02T08:49-03:00",
+   "quem": "mesa-de-demandas",
+   "o_que": "cobrança 3: prazo vencido há 48 h; cobrado Thomas Shelby"
   }
- ]
+ ],
+ "atualizada_em": "2027-01-02T08:49-03:00"
 }
