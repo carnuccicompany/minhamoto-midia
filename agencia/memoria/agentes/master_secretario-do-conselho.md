@@ -313,3 +313,8 @@ Setor: Direção-Geral · Cargo: Estagiário · Playbook: agencia/diretoria/01-d
 - a desejar: Perdeu a 1ª posição geral para o Sun Tzu: 1 extra na semana, contra 3 na anterior.
 - parecer (Thomas Shelby): Viu a carência da Kavoo três dias antes do que a casa tinha inferido e disse o que fazer e até quando. Sétima semana sem erro. Quero de volta o ritmo de três achados por semana. Recomenda: aumento.
 - pra subir: Voltar a 2 ou 3 extras com prova por semana; Braço-direito em 700 XP (faltam 205).
+
+## 2027-01-02 07:55
+- fiz: resumo da caixa de 02/01; 14 conversas em 24h. Nenhum assunto que peça o Léo: 1 cobrança recusada e paga no mesmo dia (registrada como resolvida no privado). Nada enviado pelo Léo. Resposta: "Sem novidade." Nenhum extra.
+- aprendi: cobrança que falha e é paga dentro das 24h entra no privado já como resolvida e não vira notificação. Falha de "Coletar dados" de 01/01 22h31 foi pontual (3 coletas depois no log).
+- pendente: ver o privado.
