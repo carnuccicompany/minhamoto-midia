@@ -475,3 +475,8 @@ Setor: Lojas · Cargo: Estagiário · Playbook: agencia/diretoria/08-lojas.md
 - a desejar: A linha de 29/12 da D-20261224-lojas-2 não entrou (prazo 31/12 18h, cobrança 1); Nenhum extra na semana.
 - parecer (Jeff Bezos): Textos bons e conferidos. Mas a lojas-2 está parada desde o dia 28 e levou cobrança. Fecha ela antes da próxima coleta. Recomenda: manter.
 - pra subir: Fechar a linha de 29/12 da D-20261224-lojas-2 já (vence como erro se passar de 24 h); Sênior em 300 XP (faltam 45).
+
+## 2027-01-02 13:25
+- fiz: coleta 02/01 16:18Z (Play 1, App Store 6). Nenhuma avaliação nova sem resposta na loja; pendentes (Play d9b07cd5 1★, App Store 3★ ...7784) já têm rascunho e já foram avisadas. Nada escrito nem publicado. Sem extra novo.
+- aprendi: coleta levou ~4 min. HEAD solto de novo (`git checkout main`).
+- pendente: OK do Léo nos rascunhos já avisados (não reavisar).
